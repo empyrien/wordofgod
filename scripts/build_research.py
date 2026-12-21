@@ -131,6 +131,9 @@ PAGE_DESCRIPTIONS = {
     "recipient-names/README.md": "Test whether the letters or number values of 6,869 texts give the recipient’s name, and count openings that play on it.",
     "recipient-names/protocol.md": "The sample, rules, controls and three addenda fixed before each part of the study of recipients’ names.",
     "recipient-names/reader-instructions.md": "The instructions given to two readers of twelve openings in photographed INBA volumes.",
+    "recipient-clues/README.md": "Read the recipient’s name from the call in a tablet of Bahá’u’lláh, test the rule on a held-out half, apply it where the catalogue is silent and check scribal headings in the manuscripts.",
+    "recipient-clues/protocol.md": "The rule, scoring, predictions and three addenda fixed before the held-out test and before the manuscript check.",
+    "recipient-clues/reader-instructions.md": "The instructions given to two readers of the headings at 34 places in photographed INBA volumes.",
     "letter-openings/README.md": "Read the chapter openings of the commentary on Joseph in two manuscripts and test the multiples of 171 on the Báb’s other works.",
     "letter-openings/protocol.md": "The sample, rules, predictions and two addenda fixed before each part of the study.",
     "letter-openings/judge-instructions.md": "The instructions for telling detached letters from ordinary words after the invocation.",
@@ -171,6 +174,7 @@ PAGE_DESCRIPTIONS = {
     "loose-paraphrase/README.md": "Read in manuscript order the words the Báb puts into Qur’ánic sentences when he changes two or more of their words.",
     "loose-paraphrase/protocol.md": "The gapped alignment, sequences, join score, power check and readers fixed before the held-out chapters were aligned.",
     "loose-paraphrase/readers.md": "The answers of two model readers to five unlabelled word lists.",
+    "doubled-letters/replay.md": "Replay the doubled-letter study with a fixed list of earlier paragraph references.",
     "doubled-letters/README.md": "Find whether the Báb and Bahá’u’lláh count a doubled letter once or twice when they state a word’s number.",
     "doubled-letters/protocol.md": "The searches, readers and planned test of both stages, written before each was run.",
     "doubled-letters/reader-instructions.md": "The instructions given to the four blind readers of votes and named places.",
@@ -305,6 +309,10 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+standing-orders/reproductions/word-bank-root-recurrence-benchmark.md
+standing-orders/reproductions/word_bank_root_recurrence_benchmark.py
+standing-orders/reproductions/word_bank_root_recurrence_benchmark.expected.txt
+book-of-talismans.md
 number-objects/README.md number-objects/protocol.md number-objects/reader-instructions.md number-objects/extract.py number-objects/score.py number-objects/frozen.sha256 number-objects/places.csv number-objects/readers-A.jsonl number-objects/readers-B.jsonl number-objects/codes.csv number-objects/test1.json number-objects/result.json number-objects/checks.csv
 names-photographs/README.md names-photographs/protocol.md names-photographs/reader-instructions.md names-photographs/reader-places.txt names-photographs/second-round-instructions.md names-photographs/geminate-prediction.md names-photographs/select.py names-photographs/score.py names-photographs/geminate.py names-photographs/frozen.sha256 names-photographs/places.json names-photographs/readings.json names-photographs/results.csv names-photographs/results.json names-photographs/second-readings.json names-photographs/geminate-readings.json names-photographs/geminate-result.json
 letter-objects/README.md letter-objects/protocol.md letter-objects/reader-instructions.md letter-objects/extract.py letter-objects/score.py letter-objects/touching.py letter-objects/frozen.sha256 letter-objects/protocol-2.md letter-objects/extract2.py letter-objects/score2.py letter-objects/frozen-2.sha256 letter-objects/places-2.csv letter-objects/readers-5.jsonl letter-objects/readers-6.jsonl letter-objects/readers-7.jsonl letter-objects/readers-8.jsonl letter-objects/readers-9.jsonl letter-objects/readers-10.jsonl letter-objects/readers-11.jsonl letter-objects/readers-12.jsonl letter-objects/codes-2.csv letter-objects/result-2.json letter-objects/places.csv letter-objects/readers-1.jsonl letter-objects/readers-2.jsonl letter-objects/readers-3.jsonl letter-objects/readers-4.jsonl letter-objects/codes.csv letter-objects/test1.json letter-objects/result.json letter-objects/touching.csv
@@ -588,7 +596,7 @@ opening-pointers/README.md opening-pointers/protocol.md opening-pointers/score.p
 bayan-reply/README.md bayan-reply/protocol.md bayan-reply/scan.py bayan-reply/results.json bayan-reply/names.py bayan-reply/names.json
 bayan-boundaries/README.md bayan-boundaries/score.py bayan-boundaries/passages.json bayan-boundaries/results.json
 book-pointers/README.md book-pointers/protocol.md book-pointers/score.py book-pointers/results.json
-word-bags/README.md word-bags/protocol.md word-bags/make_challenge.py word-bags/challenges.json
+word-bags/README.md word-bags/protocol.md word-bags/check_decoy_ranks.py word-bags/make_challenge.py word-bags/challenges.json
 word-bags/predict.py word-bags/predictions.json word-bags/check_answers.py word-bags/answers.json word-bags/results.json word-bags/dispersed.py word-bags/dispersed.json
 five-attributes/README.md five-attributes/score.py five-attributes/results.json
 attribute-pointers/README.md attribute-pointers/protocol.md attribute-pointers/score.py attribute-pointers/results.json attribute-pointers/inba61-page72.txt
@@ -646,6 +654,9 @@ day-letters/key.json day-letters/packets.json day-letters/readings.json day-lett
 recipient-names/README.md recipient-names/protocol.md recipient-names/reader-instructions.md recipient-names/common.py recipient-names/run.py recipient-names/control_b.py recipient-names/plant.py recipient-names/after.py recipient-names/roots.py recipient-names/roots_after.py recipient-names/habit.py recipient-names/make_names.py
 recipient-names/frozen.sha256 recipient-names/names.json recipient-names/roots.json recipient-names/controls.json recipient-names/controls-hits.csv recipient-names/control-b.json recipient-names/planted.json recipient-names/tests.json recipient-names/tests-hits.csv recipient-names/after.json recipient-names/equal-values.csv
 recipient-names/roots-result.json recipient-names/roots-hits.csv recipient-names/roots-after.json recipient-names/roots-after-hits.csv recipient-names/divine-names.csv recipient-names/formula.json recipient-names/reader-1.json recipient-names/reader-2.json
+recipient-clues/README.md recipient-clues/protocol.md recipient-clues/reader-instructions.md recipient-clues/clues.py recipient-clues/score.py recipient-clues/companion.py recipient-clues/apply.py recipient-clues/sample.py recipient-clues/kit.py recipient-clues/check.py recipient-clues/frozen.sha256
+recipient-clues/dev.csv recipient-clues/dev.json recipient-clues/test.csv recipient-clues/test.json recipient-clues/misses-sample.csv recipient-clues/misses.csv recipient-clues/companion-dev.csv recipient-clues/companion-dev.json recipient-clues/companion-test.csv recipient-clues/companion-test.json
+recipient-clues/predictions.csv recipient-clues/silent.json recipient-clues/manuscript-sample.csv recipient-clues/manuscript-kit.json recipient-clues/manuscript-key.json recipient-clues/manuscript-kit-2.json recipient-clues/reader-1.json recipient-clues/reader-2.json recipient-clues/manuscript-results.csv recipient-clues/manuscript-results.json
 letter-openings/README.md letter-openings/protocol.md letter-openings/judge-instructions.md letter-openings/wider-judge-instructions.md
 letter-openings/reader-instructions.md letter-openings/princeton-instructions.md letter-openings/extract.py letter-openings/score.py
 letter-openings/wider.py letter-openings/kit.py letter-openings/compare.py letter-openings/princeton.py
@@ -670,6 +681,7 @@ disputed-runs/chapter-57/key.json disputed-runs/chapter-57/kit-A.json disputed-r
 loose-paraphrase/README.md loose-paraphrase/protocol.md loose-paraphrase/readers.md loose-paraphrase/loose.py loose-paraphrase/score.py loose-paraphrase/tables.py
 loose-paraphrase/frozen.sha256 loose-paraphrase/dev.json loose-paraphrase/held.json loose-paraphrase/held-score.json loose-paraphrase/changed-words.csv
 loose-paraphrase/reader-lists.txt loose-paraphrase/reader-key.json
+doubled-letters/replay.py doubled-letters/replay.md doubled-letters/prior.json
 doubled-letters/README.md doubled-letters/protocol.md doubled-letters/reader-instructions.md doubled-letters/reader-items.md doubled-letters/stage2-items.md
 doubled-letters/doubled.py doubled-letters/stage2.py doubled-letters/make_kit.py doubled-letters/census.py doubled-letters/score.py
 doubled-letters/frozen.sha256 doubled-letters/frozen-stage2.sha256 doubled-letters/votes.csv doubled-letters/stage2-votes.csv doubled-letters/named.csv
@@ -1007,6 +1019,26 @@ DATASETS = {
     "recipient-names/formula.json": ("Last words of one opening formula and recipients named Akbar", "recipient-names/README.md"),
     "recipient-names/reader-1.json": ("First blind reading of twelve openings in INBA volumes", "recipient-names/README.md"),
     "recipient-names/reader-2.json": ("Second blind reading of twelve openings in INBA volumes", "recipient-names/README.md"),
+    "recipient-clues/dev.csv": ("The 844 predictions on the development half with the catalogue’s names and the score", "recipient-clues/README.md"),
+    "recipient-clues/dev.json": ("Totals of the rule on the development half, by cue and language", "recipient-clues/README.md"),
+    "recipient-clues/test.csv": ("The 847 predictions on the held-out half with the catalogue’s names and the score", "recipient-clues/README.md"),
+    "recipient-clues/test.json": ("Totals of the held-out test, with the shuffled comparison", "recipient-clues/README.md"),
+    "recipient-clues/misses-sample.csv": ("Thirty held-out predictions that are not exact, drawn at random", "recipient-clues/README.md"),
+    "recipient-clues/misses.csv": ("The same thirty misses with the class given to each", "recipient-clues/README.md"),
+    "recipient-clues/companion-dev.csv": ("Development tablets with the tablet that greets the most of the same people", "recipient-clues/README.md"),
+    "recipient-clues/companion-dev.json": ("Totals of the greeting-list match on the development half", "recipient-clues/README.md"),
+    "recipient-clues/companion-test.csv": ("Held-out tablets with the tablet that greets the most of the same people", "recipient-clues/README.md"),
+    "recipient-clues/companion-test.json": ("Totals of the greeting-list match on the held-out half", "recipient-clues/README.md"),
+    "recipient-clues/predictions.csv": ("The 127 tablets with an empty Recipient field for which the rule names someone", "recipient-clues/README.md"),
+    "recipient-clues/silent.json": ("Totals of the rule on the tablets with an empty Recipient field", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-sample.csv": ("The 22 predictions for silent tablets that have a photographed copy", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-kit.json": ("The 34 places given to the first reader of headings", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-key.json": ("Which tablet each place is, with the prediction and the catalogue’s names", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-kit-2.json": ("The 18 places given to the second reader of headings", "recipient-clues/README.md"),
+    "recipient-clues/reader-1.json": ("First blind reading of the headings at 34 places in INBA volumes", "recipient-clues/README.md"),
+    "recipient-clues/reader-2.json": ("Second blind reading of the headings at 18 places", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-results.csv": ("Both readings of each place with the verdict", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-results.json": ("Totals of the manuscript check for silent tablets and controls", "recipient-clues/README.md"),
     "letter-openings/candidates.json": ("The 81 words that follow the full invocation in the Báb’s other works", "letter-openings/README.md"),
     "letter-openings/judge-1.json": ("First reader’s sorting of the 81 words", "letter-openings/README.md"),
     "letter-openings/judge-2.json": ("Second reader’s sorting of the 81 words", "letter-openings/README.md"),
@@ -1073,6 +1105,7 @@ DATASETS = {
     "doubled-letters/census.csv": ("Numbers collected by earlier studies for words with a doubled consonant, valued both ways", "doubled-letters/README.md"),
     "doubled-letters/census.json": ("Tally of the census by author and fit", "doubled-letters/README.md"),
     "doubled-letters/result.json": ("Planned test outcome, stated votes, named places and the overall tally", "doubled-letters/README.md"),
+    "doubled-letters/prior.json": ("Reconstructed earlier paragraph addresses for both searches", "doubled-letters/replay.md"),
     "doubled-letters/search.json": ("Window counts, votes and chance means of stage 1", "doubled-letters/README.md"),
     "doubled-letters/stage2.json": ("Window counts, votes and chance means of stage 2", "doubled-letters/README.md"),
     "doubled-letters/lexicon.json": ("The 4,918 stems typed with a doubled letter in at least half their occurrences", "doubled-letters/README.md"),

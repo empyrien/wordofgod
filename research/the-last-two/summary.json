@@ -1,0 +1,313 @@
+{
+  "coverage": {
+    "SA": {
+      "records": 150,
+      "tokens": 1953272,
+      "paragraphs": 8824,
+      "will_groups": 1277
+    },
+    "SK": {
+      "records": 149,
+      "tokens": 2431170,
+      "paragraphs": 13518,
+      "will_groups": 1157
+    },
+    "BB": {
+      "records": 617,
+      "tokens": 1611548,
+      "paragraphs": 27613,
+      "will_groups": 1077,
+      "antecedent_unordered_bare": 1,
+      "antecedent_ordered_bare": 1,
+      "antecedent_unordered_affixed": 1,
+      "antecedent_ordered_affixed": 1
+    },
+    "BH": {
+      "records": 11417,
+      "tokens": 4275829,
+      "paragraphs": 75729,
+      "will_groups": 1945
+    },
+    "AB": {
+      "records": 10908,
+      "tokens": 2104844,
+      "paragraphs": 41645,
+      "will_groups": 73
+    },
+    "QU": {
+      "records": 114,
+      "tokens": 77429,
+      "paragraphs": 6236
+    }
+  },
+  "length_bands": {
+    "BH": {
+      "up_to_100": {
+        "paragraphs": 64119
+      },
+      "101_to_300": {
+        "paragraphs": 11588,
+        "complete_windows": 2,
+        "primary_windows": 2
+      },
+      "301_to_1000": {
+        "paragraphs": 22
+      }
+    },
+    "BB": {
+      "up_to_100": {
+        "paragraphs": 23490,
+        "complete_windows": 18,
+        "primary_windows": 16
+      },
+      "101_to_300": {
+        "paragraphs": 4099,
+        "complete_windows": 13,
+        "primary_windows": 11
+      },
+      "301_to_1000": {
+        "paragraphs": 23
+      },
+      "over_1000": {
+        "paragraphs": 1
+      }
+    },
+    "AB": {
+      "101_to_300": {
+        "paragraphs": 4464
+      },
+      "up_to_100": {
+        "paragraphs": 37161
+      },
+      "301_to_1000": {
+        "paragraphs": 20
+      }
+    },
+    "SA": {
+      "up_to_100": {
+        "paragraphs": 4670
+      },
+      "101_to_300": {
+        "paragraphs": 2227,
+        "complete_windows": 3,
+        "primary_windows": 3
+      },
+      "over_1000": {
+        "paragraphs": 335,
+        "complete_windows": 8,
+        "primary_windows": 6
+      },
+      "301_to_1000": {
+        "paragraphs": 1592,
+        "complete_windows": 7,
+        "primary_windows": 5
+      }
+    },
+    "SK": {
+      "up_to_100": {
+        "paragraphs": 9260,
+        "complete_windows": 1,
+        "primary_windows": 1
+      },
+      "301_to_1000": {
+        "paragraphs": 1650,
+        "complete_windows": 23,
+        "primary_windows": 15
+      },
+      "101_to_300": {
+        "paragraphs": 2100,
+        "complete_windows": 4,
+        "primary_windows": 4
+      },
+      "over_1000": {
+        "paragraphs": 508,
+        "complete_windows": 16,
+        "primary_windows": 11
+      }
+    },
+    "QU": {
+      "up_to_100": {
+        "paragraphs": 6235
+      },
+      "101_to_300": {
+        "paragraphs": 1
+      }
+    }
+  },
+  "stage_order_counts": {
+    "BH": {
+      "1234567": 2
+    },
+    "BB": {
+      "1234567": 27,
+      "1234657": 1,
+      "1243567": 1,
+      "1243576": 1,
+      "5672341": 1
+    },
+    "AB": {},
+    "SA": {
+      "1234567": 14,
+      "1234576": 2,
+      "4321765": 2
+    },
+    "SK": {
+      "1234567": 31,
+      "1235674": 1,
+      "1243576": 1,
+      "2345671": 3,
+      "3456712": 2,
+      "4567123": 2,
+      "5671234": 2,
+      "6712345": 1,
+      "7123456": 1
+    },
+    "QU": {}
+  },
+  "all_pair_windows": {
+    "67": 2,
+    "76": 1
+  },
+  "pair_windows_by_prefix": {
+    "67": {
+      "with_five": 2
+    },
+    "76": {
+      "without_five": 1
+    }
+  },
+  "stage_windows_with_first_to_first_gaps_at_most_eight": {
+    "BH": 2,
+    "BB": 31,
+    "AB": 0,
+    "SA": 18,
+    "SK": 44,
+    "QU": 0
+  },
+  "earliest_surface_forms": {
+    "ajal_then_kitab": {
+      "all": {
+        "earliest_opportunities": 2,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      },
+      "with_five": {
+        "earliest_opportunities": 2,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      },
+      "without_five": {}
+    },
+    "kitab_then_ajal": {
+      "all": {
+        "earliest_opportunities": 1,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      },
+      "with_five": {},
+      "without_five": {
+        "earliest_opportunities": 1,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      }
+    }
+  },
+  "reviewed_pair_windows": {
+    "nouns": 2,
+    "other": 1
+  },
+  "earliest_reviewed_noun_pairs": {
+    "ajal_then_kitab": {
+      "all": {
+        "earliest_opportunities": 2,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      },
+      "with_five": {
+        "earliest_opportunities": 2,
+        "ajal_exact_form": 0,
+        "kitab_exact_form": 0,
+        "both_exact_forms": 0,
+        "both_alla_ma_optional_qad": 0,
+        "ajal_other_verb_form": 0,
+        "kitab_other_verb_form": 0,
+        "ajal_repeated_noun_form": 0,
+        "kitab_repeated_noun_form": 0
+      },
+      "without_five": {}
+    },
+    "kitab_then_ajal": {
+      "all": {},
+      "with_five": {},
+      "without_five": {}
+    }
+  },
+  "earliest_reviewed_actions": {
+    "ajal_then_kitab": {
+      "all": {
+        "opportunities": 2,
+        "ajal_exact_person": 0,
+        "ajal_other_action": 0,
+        "ajal_uncertain": 0,
+        "ajal_none": 2,
+        "kitab_exact_person": 0,
+        "kitab_other_action": 0,
+        "kitab_uncertain": 0,
+        "kitab_none": 2,
+        "both_exact_person": 0,
+        "both_exact_person_and_alla_ma": 0,
+        "attributed_or_identified_quote": 1
+      },
+      "with_five": {
+        "opportunities": 2,
+        "ajal_exact_person": 0,
+        "ajal_other_action": 0,
+        "ajal_uncertain": 0,
+        "ajal_none": 2,
+        "kitab_exact_person": 0,
+        "kitab_other_action": 0,
+        "kitab_uncertain": 0,
+        "kitab_none": 2,
+        "both_exact_person": 0,
+        "both_exact_person_and_alla_ma": 0,
+        "attributed_or_identified_quote": 1
+      },
+      "without_five": {}
+    },
+    "kitab_then_ajal": {
+      "all": {},
+      "with_five": {},
+      "without_five": {}
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "BB": {
+    "all": {
+      "all": {
+        "types": 8779,
+        "nonzero_progressions": 10,
+        "positive_14": 2,
+        "examples": [
+          [
+            [
+              "قائم",
+              "قيوم",
+              "قدوس"
+            ],
+            14,
+            "BB00090",
+            19,
+            14
+          ],
+          [
+            [
+              "مليح",
+              "محمدي",
+              "علوي"
+            ],
+            14,
+            "BB00040",
+            49,
+            145
+          ]
+        ]
+      },
+      "same_initial_four_letters": {
+        "types": 70,
+        "nonzero_progressions": 1,
+        "positive_14": 1,
+        "examples": [
+          [
+            [
+              "قائم",
+              "قيوم",
+              "قدوس"
+            ],
+            14,
+            "BB00090",
+            19,
+            14
+          ]
+        ]
+      }
+    },
+    "without_examples": {
+      "all": {
+        "types": 8753,
+        "nonzero_progressions": 9,
+        "positive_14": 1,
+        "examples": [
+          [
+            [
+              "مليح",
+              "محمدي",
+              "علوي"
+            ],
+            14,
+            "BB00040",
+            49,
+            145
+          ]
+        ]
+      },
+      "same_initial_four_letters": {
+        "types": 68,
+        "nonzero_progressions": 0,
+        "positive_14": 0,
+        "examples": []
+      }
+    },
+    "pair_next_and_next_qaf": [
+      [
+        "BB00001",
+        79,
+        91,
+        null,
+        null
+      ],
+      [
+        "BB00035",
+        116,
+        24,
+        null,
+        null
+      ],
+      [
+        "BB00090",
+        19,
+        14,
+        "قدوس",
+        "قدوس"
+      ]
+    ],
+    "square_candidates": [
+      [
+        "BB00003",
+        5286,
+        "فاضرب نفس هو في عد نفسه"
+      ],
+      [
+        "BB00015",
+        103,
+        "فاضرب عدد هو في عد نفسه"
+      ],
+      [
+        "BB00041",
+        22,
+        "ضرب الها في نفسه"
+      ],
+      [
+        "BB00090",
+        18,
+        "ضرب في نفسه"
+      ]
+    ]
+  },
+  "BH": {
+    "all": {
+      "all": {
+        "types": 14192,
+        "nonzero_progressions": 13,
+        "positive_14": 0,
+        "examples": []
+      },
+      "same_initial_four_letters": {
+        "types": 200,
+        "nonzero_progressions": 0,
+        "positive_14": 0,
+        "examples": []
+      }
+    },
+    "without_examples": {
+      "all": {
+        "types": 14175,
+        "nonzero_progressions": 13,
+        "positive_14": 0,
+        "examples": [],
+        "alternative_keys": {
+          "real": 0,
+          "median": 0.0,
+          "q99": 1.0,
+          "p": 1.0
+        }
+      },
+      "same_initial_four_letters": {
+        "types": 200,
+        "nonzero_progressions": 0,
+        "positive_14": 0,
+        "examples": [],
+        "alternative_keys": {
+          "real": 0,
+          "median": 0.0,
+          "q99": 0.0,
+          "p": 1.0
+        }
+      }
+    },
+    "pair_next_and_next_qaf": [
+      [
+        "BH00004",
+        224,
+        65,
+        null,
+        null
+      ],
+      [
+        "BH00004",
+        224,
+        90,
+        null,
+        null
+      ],
+      [
+        "BH00006",
+        25,
+        5,
+        null,
+        null
+      ],
+      [
+        "BH00060",
+        27,
+        7,
+        null,
+        null
+      ],
+      [
+        "BH00360",
+        14,
+        5,
+        null,
+        null
+      ],
+      [
+        "BH01855",
+        1,
+        3,
+        null,
+        null
+      ],
+      [
+        "BH01867",
+        5,
+        78,
+        null,
+        null
+      ],
+      [
+        "BH02369",
+        1,
+        2,
+        null,
+        null
+      ],
+      [
+        "BH09953",
+        1,
+        3,
+        null,
+        null
+      ],
+      [
+        "BH11278",
+        2,
+        4,
+        "فرد",
+        "قدوس"
+      ],
+      [
+        "BH11640",
+        2,
+        6,
+        null,
+        null
+      ]
+    ],
+    "square_candidates": [],
+    "three_in_paragraph": [
+      [
+        "BH00005",
+        193,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        21,
+        394,
+        367
+      ],
+      [
+        "BH00053",
+        38,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        6,
+        399,
+        369
+      ],
+      [
+        "BH00106",
+        32,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        52,
+        92,
+        84
+      ],
+      [
+        "BH00194",
+        15,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        18,
+        67,
+        63
+      ],
+      [
+        "BH00291",
+        28,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        3,
+        11,
+        10
+      ],
+      [
+        "BH03657",
+        4,
+        [
+          "وجه",
+          "وهاب",
+          "يد"
+        ],
+        14,
+        75,
+        69
+      ]
+    ]
+  },
+  "BB_lexicon": {
+    "types": 117,
+    "candidates": {
+      "161": {
+        "قينا": 9
+      },
+      "165": {
+        "قداس": 1,
+        "قنوط": 1
+      },
+      "170": {
+        "قدوس": 99,
+        "قساط": 2,
+        "قليل": 2
+      },
+      "184": {}
+    }
+  }
+}

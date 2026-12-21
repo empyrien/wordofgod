@@ -1,0 +1,719 @@
+{
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "authors": {
+    "BB": {
+      "records": 642,
+      "families": 612,
+      "excluded": [
+        "BB00005",
+        "BB00011",
+        "BB00016",
+        "BB00034",
+        "BB00047",
+        "BB00066",
+        "BB00067",
+        "BB00277",
+        "BB00620"
+      ],
+      "counts": {
+        "paragraphs": 25510,
+        "words": 1481258,
+        "windows": 1405097,
+        "unvalued": 262,
+        "in_table": 419138
+      },
+      "orders": [
+        {
+          "axes": [
+            1,
+            10,
+            100,
+            1000
+          ],
+          "two": 1076,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            10,
+            1000,
+            100
+          ],
+          "two": 1017,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            100,
+            10,
+            1000
+          ],
+          "two": 973,
+          "three": 4,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            100,
+            1000,
+            10
+          ],
+          "two": 988,
+          "three": 4,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            1000,
+            10,
+            100
+          ],
+          "two": 987,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            1000,
+            100,
+            10
+          ],
+          "two": 879,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1,
+            100,
+            1000
+          ],
+          "two": 1479,
+          "three": 4,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1,
+            1000,
+            100
+          ],
+          "two": 1420,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            100,
+            1,
+            1000
+          ],
+          "two": 1275,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            100,
+            1000,
+            1
+          ],
+          "two": 1277,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1000,
+            1,
+            100
+          ],
+          "two": 1355,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1000,
+            100,
+            1
+          ],
+          "two": 1217,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1,
+            10,
+            1000
+          ],
+          "two": 467,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1,
+            1000,
+            10
+          ],
+          "two": 482,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            10,
+            1,
+            1000
+          ],
+          "two": 243,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            10,
+            1000,
+            1
+          ],
+          "two": 245,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1000,
+            1,
+            10
+          ],
+          "two": 354,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1000,
+            10,
+            1
+          ],
+          "two": 245,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            1,
+            10,
+            100
+          ],
+          "two": 897,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            1,
+            100,
+            10
+          ],
+          "two": 789,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            10,
+            1,
+            100
+          ],
+          "two": 1297,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            10,
+            100,
+            1
+          ],
+          "two": 1159,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            100,
+            1,
+            10
+          ],
+          "two": 318,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            100,
+            10,
+            1
+          ],
+          "two": 211,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        }
+      ],
+      "at_least": 24
+    },
+    "BH": {
+      "records": 11657,
+      "families": 11415,
+      "excluded": [
+        "BH00020"
+      ],
+      "counts": {
+        "paragraphs": 78801,
+        "words": 4508873,
+        "windows": 4274107,
+        "unvalued": 19939,
+        "in_table": 1207823
+      },
+      "orders": [
+        {
+          "axes": [
+            1,
+            10,
+            100,
+            1000
+          ],
+          "two": 2206,
+          "three": 3,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            10,
+            1000,
+            100
+          ],
+          "two": 2115,
+          "three": 3,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            100,
+            10,
+            1000
+          ],
+          "two": 2514,
+          "three": 8,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            100,
+            1000,
+            10
+          ],
+          "two": 2453,
+          "three": 8,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            1000,
+            10,
+            100
+          ],
+          "two": 2159,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1,
+            1000,
+            100,
+            10
+          ],
+          "two": 1441,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1,
+            100,
+            1000
+          ],
+          "two": 1774,
+          "three": 39,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1,
+            1000,
+            100
+          ],
+          "two": 1683,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            100,
+            1,
+            1000
+          ],
+          "two": 1934,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            100,
+            1000,
+            1
+          ],
+          "two": 1950,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1000,
+            1,
+            100
+          ],
+          "two": 1860,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            10,
+            1000,
+            100,
+            1
+          ],
+          "two": 1796,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1,
+            10,
+            1000
+          ],
+          "two": 1760,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1,
+            1000,
+            10
+          ],
+          "two": 1699,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            10,
+            1,
+            1000
+          ],
+          "two": 1339,
+          "three": 6,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            10,
+            1000,
+            1
+          ],
+          "two": 1355,
+          "three": 6,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1000,
+            1,
+            10
+          ],
+          "two": 1601,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            100,
+            1000,
+            10,
+            1
+          ],
+          "two": 1292,
+          "three": 6,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            1,
+            10,
+            100
+          ],
+          "two": 1927,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            1,
+            100,
+            10
+          ],
+          "two": 1209,
+          "three": 1,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            10,
+            1,
+            100
+          ],
+          "two": 1535,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            10,
+            100,
+            1
+          ],
+          "two": 1471,
+          "three": 0,
+          "four": 0,
+          "longest": 2,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            100,
+            1,
+            10
+          ],
+          "two": 1411,
+          "three": 2,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        },
+        {
+          "axes": [
+            1000,
+            100,
+            10,
+            1
+          ],
+          "two": 1071,
+          "three": 8,
+          "four": 0,
+          "longest": 3,
+          "locations": [],
+          "families": []
+        }
+      ],
+      "at_least": 24
+    }
+  }
+}

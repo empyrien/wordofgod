@@ -1,0 +1,100 @@
+{
+  "revision": "1bad006e697cffd7b3c22550dea96a5582e57e5e",
+  "inputs": {
+    "inba3": "7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189",
+    "inba29": "4b66895c7ad2398447f46a7b99255b798ff3dc0b430d50fd559dceb993862bcc",
+    "quran": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4"
+  },
+  "ran": [
+    "five-modes-rhyme/measure.py",
+    "names-modes-rhyme/measure.py",
+    "baha-modes-rhyme/measure.py",
+    "recipient-clues/score.py",
+    "recipient-clues/companion.py",
+    "name-code/code.py",
+    "recipient-clues/score.py",
+    "recipient-clues/companion.py",
+    "name-code/code.py",
+    "recipient-clues/apply.py",
+    "recipient-clues/sample.py",
+    "recipient-clues/check.py",
+    "name-code/predict.py",
+    "name-code/after.py",
+    "name-code/selfcheck.py",
+    "name-code/across.py",
+    "name-code/across_after.py",
+    "name-code/census.py",
+    "name-code/companion.py",
+    "number-riddles/people.py",
+    "number-riddles/score.py",
+    "number-riddles/score_second.py",
+    "number-riddles/after.py",
+    "number-riddles/azim.py",
+    "changed-word-reading/align.py",
+    "changed-word-reading/align.py",
+    "changed-word-reading/align.py",
+    "changed-word-reading/extract.py",
+    "changed-word-reading/score.py",
+    "changed-word-reading/tables.py",
+    "changed-word-reading/transfer.py",
+    "changed-word-reading/quotes.py",
+    "changed-word-reading/collate.py",
+    "changed-word-reading/second_text.py",
+    "changed-word-reading/manuscript-check/check.py",
+    "changed-word-reading/opening_letters.py",
+    "forty-two-verses/census.py",
+    "forty-two-verses/count.py",
+    "doubled-letters/doubled.py",
+    "doubled-letters/stage2.py",
+    "doubled-letters/make_kit.py",
+    "doubled-letters/census.py",
+    "doubled-letters/score.py",
+    "day-register/score.py",
+    "day-register/plant.py",
+    "day-register/concord.py",
+    "day-register/stones.py",
+    "day-register/values.py",
+    "letter-recipes/screen.py",
+    "letter-recipes/score.py",
+    "letter-recipes/after.py",
+    "names-photographs/select.py",
+    "names-photographs/score.py",
+    "names-photographs/geminate.py",
+    "persian-modes-rhyme/measure.py",
+    "persian-modes-rhyme/sensitivity.py"
+  ],
+  "diff": {
+    "doubled-letters/reader-items.md": [
+      "dd31e333974928fa96c6b197b847ee65cbd796215d197f3aa5e3702efc987668",
+      "31f1248952102df9494a1c128eadf6bd95471a1ac0d62c5767a05958ce0bacd7"
+    ],
+    "doubled-letters/reader-key.json": [
+      "49f40c20681dbf99fc178664489e65a76a5b5d81f41650cf445c20d46c31f7ec",
+      "8c3551076e605e1640f92f0293afff99836e94201fffb05491f64610a4d95d7c"
+    ],
+    "doubled-letters/search.json": [
+      "d6b91d78d8be9aea8f1393b4403908a4a34298b6385f45ed9e97481ff4058969",
+      "e5172cd45fece3ee6d308cd2e178421b10878a52933563171e90b25556a8d699"
+    ],
+    "doubled-letters/stage2.json": [
+      "2b2680f38e76a430aef756b8e6ded8b11b229072c4607669c8a6f54d8aba37c0",
+      "e7b9236f3b40e446ee1a9ebe2fda6bbeb6ce80808f53b16188f06d5ccb733d26"
+    ],
+    "doubled-letters/votes.csv": [
+      "5d900b21a4b4ab36f9c25367fedd457bae97f6b0bf12722ad308a31d7b0e083a",
+      "cf60a3db724643f67e172e51952892a0627ee71e4c06edef29159fc7bcc3f412"
+    ],
+    "five-modes-rhyme/result.json": [
+      "6f63c49bc9c0c829f7968c8c630247d8643a08b88b4d48e2647852f2d0a5dfb3",
+      "563cd541c06faf10adc1de98502d8a1e6e8e282fafc3e0d7c112a78bc15f3e97"
+    ],
+    "name-code/dev.json": [
+      "c804496f15089745b3219e24e45e12089a5fa324c38a45a9a97d00b0aa8e664d",
+      "79ac69c3337e0a662d9bd038c901907a687bff2e4175fd1fecc738a7b5b6be6f"
+    ],
+    "name-code/test.json": [
+      "0aa7c331071f7826985fe22ff21688b22223ed07778086d46373d8029d0793b3",
+      "5434717c5f26df1d60f490659cbe757ae5226254a085763c3ae01dab72ec8212"
+    ]
+  }
+}

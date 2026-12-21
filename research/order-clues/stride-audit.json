@@ -1,0 +1,5401 @@
+{
+  "host": {
+    "cases": 48,
+    "pairs": {
+      "00": 28,
+      "10": 19,
+      "01": 1
+    },
+    "upper_conditional": 2.002716064453125e-05,
+    "rows": [
+      {
+        "id": "A01",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2175,
+        "above": 20,
+        "tied": 1,
+        "target_start_score": -1859990,
+        "target_route_score": -1859990
+      },
+      {
+        "id": "A01",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2174,
+        "above": 64,
+        "tied": 1,
+        "target_start_score": -4923779,
+        "target_route_score": -4923779
+      },
+      {
+        "id": "A01",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 2175,
+        "above": 212,
+        "tied": 0,
+        "target_start_score": -1021255,
+        "target_route_score": -1859990
+      },
+      {
+        "id": "A01",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2176,
+        "above": 348,
+        "tied": 1,
+        "target_start_score": -10428705,
+        "target_route_score": -10428705
+      },
+      {
+        "id": "A01",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 2177,
+        "above": 211,
+        "tied": 0,
+        "target_start_score": -1534469,
+        "target_route_score": -1859990
+      },
+      {
+        "id": "A01",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2175,
+        "above": 10,
+        "tied": 1,
+        "target_start_score": 62179,
+        "target_route_score": 62179
+      },
+      {
+        "id": "A02",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 648,
+        "above": 6,
+        "tied": 1,
+        "target_start_score": -1280929,
+        "target_route_score": -1280929
+      },
+      {
+        "id": "A02",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 647,
+        "above": 117,
+        "tied": 1,
+        "target_start_score": -10983811,
+        "target_route_score": -10983811
+      },
+      {
+        "id": "A02",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 648,
+        "above": 25,
+        "tied": 0,
+        "target_start_score": 253894,
+        "target_route_score": -1280929
+      },
+      {
+        "id": "A02",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 649,
+        "above": 32,
+        "tied": 1,
+        "target_start_score": -6122906,
+        "target_route_score": -6122906
+      },
+      {
+        "id": "A02",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 650,
+        "above": 23,
+        "tied": 1,
+        "target_start_score": -1280929,
+        "target_route_score": -1280929
+      },
+      {
+        "id": "A02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 648,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": -1902946,
+        "target_route_score": -1902946
+      },
+      {
+        "id": "A03",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 756,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -4444659,
+        "target_route_score": -4444659
+      },
+      {
+        "id": "A03",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 755,
+        "above": 105,
+        "tied": 1,
+        "target_start_score": -11857494,
+        "target_route_score": -11857494
+      },
+      {
+        "id": "A03",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 756,
+        "above": 38,
+        "tied": 0,
+        "target_start_score": -3506326,
+        "target_route_score": -4444659
+      },
+      {
+        "id": "A03",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 757,
+        "above": 150,
+        "tied": 1,
+        "target_start_score": -13209177,
+        "target_route_score": -13209177
+      },
+      {
+        "id": "A03",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 758,
+        "above": 36,
+        "tied": 0,
+        "target_start_score": -4009376,
+        "target_route_score": -4444659
+      },
+      {
+        "id": "A03",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 756,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": -4978722,
+        "target_route_score": -4978722
+      },
+      {
+        "id": "A04",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 467,
+        "above": 16,
+        "tied": 1,
+        "target_start_score": -678679,
+        "target_route_score": -678679
+      },
+      {
+        "id": "A04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 466,
+        "above": 174,
+        "tied": 1,
+        "target_start_score": -13329572,
+        "target_route_score": -13329572
+      },
+      {
+        "id": "A04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 49,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -13329572,
+        "target_route_score": -13329572
+      },
+      {
+        "id": "A04",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 467,
+        "above": 47,
+        "tied": 1,
+        "target_start_score": -678679,
+        "target_route_score": -678679
+      },
+      {
+        "id": "A04",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 468,
+        "above": 21,
+        "tied": 1,
+        "target_start_score": -4527211,
+        "target_route_score": -4527211
+      },
+      {
+        "id": "A04",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 50,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": -4527211,
+        "target_route_score": -4527211
+      },
+      {
+        "id": "A04",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 469,
+        "above": 54,
+        "tied": 0,
+        "target_start_score": 641605,
+        "target_route_score": -678679
+      },
+      {
+        "id": "A04",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 467,
+        "above": 17,
+        "tied": 1,
+        "target_start_score": -3774917,
+        "target_route_score": -3774917
+      },
+      {
+        "id": "A05",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 365,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": -1457604,
+        "target_route_score": -1457604
+      },
+      {
+        "id": "A05",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 364,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -7380665,
+        "target_route_score": -7380665
+      },
+      {
+        "id": "A05",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 365,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -1457604,
+        "target_route_score": -1457604
+      },
+      {
+        "id": "A05",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 366,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -995065,
+        "target_route_score": -995065
+      },
+      {
+        "id": "A05",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 367,
+        "above": 33,
+        "tied": 0,
+        "target_start_score": 303173,
+        "target_route_score": -1457604
+      },
+      {
+        "id": "A05",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 365,
+        "above": 144,
+        "tied": 1,
+        "target_start_score": -16660483,
+        "target_route_score": -16660483
+      },
+      {
+        "id": "A06",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 373,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": -3270770,
+        "target_route_score": -3270770
+      },
+      {
+        "id": "A06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 372,
+        "above": 230,
+        "tied": 1,
+        "target_start_score": -20235902,
+        "target_route_score": -20235902
+      },
+      {
+        "id": "A06",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 373,
+        "above": 48,
+        "tied": 0,
+        "target_start_score": -1734713,
+        "target_route_score": -3270770
+      },
+      {
+        "id": "A06",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 374,
+        "above": 160,
+        "tied": 1,
+        "target_start_score": -17518258,
+        "target_route_score": -17518258
+      },
+      {
+        "id": "A06",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 375,
+        "above": 41,
+        "tied": 0,
+        "target_start_score": -2952803,
+        "target_route_score": -3270770
+      },
+      {
+        "id": "A06",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 373,
+        "above": 45,
+        "tied": 1,
+        "target_start_score": -10301680,
+        "target_route_score": -10301680
+      },
+      {
+        "id": "A07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 393,
+        "above": 32,
+        "tied": 1,
+        "target_start_score": -8698858,
+        "target_route_score": -8698858
+      },
+      {
+        "id": "A07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 392,
+        "above": 38,
+        "tied": 1,
+        "target_start_score": -9198983,
+        "target_route_score": -9198983
+      },
+      {
+        "id": "A07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 393,
+        "above": 179,
+        "tied": 0,
+        "target_start_score": -960101,
+        "target_route_score": -8698858
+      },
+      {
+        "id": "A07",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 394,
+        "above": 47,
+        "tied": 1,
+        "target_start_score": -9845720,
+        "target_route_score": -9845720
+      },
+      {
+        "id": "A07",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 395,
+        "above": 191,
+        "tied": 0,
+        "target_start_score": -8090524,
+        "target_route_score": -8698858
+      },
+      {
+        "id": "A07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 393,
+        "above": 17,
+        "tied": 1,
+        "target_start_score": -6230903,
+        "target_route_score": -6230903
+      },
+      {
+        "id": "A08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 527,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -3239549,
+        "target_route_score": -3239549
+      },
+      {
+        "id": "A08",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 526,
+        "above": 12,
+        "tied": 1,
+        "target_start_score": -6542583,
+        "target_route_score": -6542583
+      },
+      {
+        "id": "A08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 527,
+        "above": 61,
+        "tied": 0,
+        "target_start_score": -76892,
+        "target_route_score": -3239549
+      },
+      {
+        "id": "A08",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 528,
+        "above": 72,
+        "tied": 1,
+        "target_start_score": -10918866,
+        "target_route_score": -10918866
+      },
+      {
+        "id": "A08",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 529,
+        "above": 57,
+        "tied": 1,
+        "target_start_score": -3239549,
+        "target_route_score": -3239549
+      },
+      {
+        "id": "A08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 527,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": -3536354,
+        "target_route_score": -3536354
+      },
+      {
+        "id": "A09",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 382,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -1139952,
+        "target_route_score": -1139952
+      },
+      {
+        "id": "A09",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 381,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": -4125941,
+        "target_route_score": -4125941
+      },
+      {
+        "id": "A09",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 382,
+        "above": 15,
+        "tied": 0,
+        "target_start_score": 382721,
+        "target_route_score": -1139952
+      },
+      {
+        "id": "A09",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 383,
+        "above": 31,
+        "tied": 1,
+        "target_start_score": -10576876,
+        "target_route_score": -10576876
+      },
+      {
+        "id": "A09",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 384,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -1139952,
+        "target_route_score": -1139952
+      },
+      {
+        "id": "A09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 382,
+        "above": 18,
+        "tied": 1,
+        "target_start_score": -10251406,
+        "target_route_score": -10251406
+      },
+      {
+        "id": "A10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 817,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 372,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 816,
+        "above": 95,
+        "tied": 1,
+        "target_start_score": -10874459,
+        "target_route_score": -10874459
+      },
+      {
+        "id": "A10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 817,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 685,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 818,
+        "above": 304,
+        "tied": 1,
+        "target_start_score": -15103721,
+        "target_route_score": -15103721
+      },
+      {
+        "id": "A10",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 819,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 684,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1794581,
+        "target_route_score": 1794581
+      },
+      {
+        "id": "A10",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 817,
+        "above": 16,
+        "tied": 1,
+        "target_start_score": -6514377,
+        "target_route_score": -6514377
+      },
+      {
+        "id": "A11",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 405,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": -1873297,
+        "target_route_score": -1873297
+      },
+      {
+        "id": "A11",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 404,
+        "above": 12,
+        "tied": 1,
+        "target_start_score": -7705932,
+        "target_route_score": -7705932
+      },
+      {
+        "id": "A11",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 405,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -1873297,
+        "target_route_score": -1873297
+      },
+      {
+        "id": "A11",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 406,
+        "above": 210,
+        "tied": 1,
+        "target_start_score": -16491631,
+        "target_route_score": -16491631
+      },
+      {
+        "id": "A11",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 407,
+        "above": 15,
+        "tied": 1,
+        "target_start_score": -1873297,
+        "target_route_score": -1873297
+      },
+      {
+        "id": "A11",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 405,
+        "above": 10,
+        "tied": 1,
+        "target_start_score": -6733609,
+        "target_route_score": -6733609
+      },
+      {
+        "id": "A12",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 439,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 2111819,
+        "target_route_score": 2111819
+      },
+      {
+        "id": "A12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 438,
+        "above": 8,
+        "tied": 1,
+        "target_start_score": -3390049,
+        "target_route_score": -3390049
+      },
+      {
+        "id": "A12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 108,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -3390049,
+        "target_route_score": -3390049
+      },
+      {
+        "id": "A12",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 439,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 2111819,
+        "target_route_score": 2111819
+      },
+      {
+        "id": "A12",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 440,
+        "above": 9,
+        "tied": 1,
+        "target_start_score": -3347669,
+        "target_route_score": -3347669
+      },
+      {
+        "id": "A12",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 441,
+        "above": 3,
+        "tied": 0,
+        "target_start_score": 2707449,
+        "target_route_score": 2111819
+      },
+      {
+        "id": "A12",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 439,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1482103,
+        "target_route_score": 1482103
+      },
+      {
+        "id": "ar01",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 431,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 8697758,
+        "target_route_score": 8697758
+      },
+      {
+        "id": "ar01",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 430,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 5753125,
+        "target_route_score": 5753125
+      },
+      {
+        "id": "ar01",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 431,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 8697758,
+        "target_route_score": 8697758
+      },
+      {
+        "id": "ar01",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 432,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 1666087,
+        "target_route_score": 1666087
+      },
+      {
+        "id": "ar01",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 433,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 8697758,
+        "target_route_score": 8697758
+      },
+      {
+        "id": "ar01",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 431,
+        "above": 374,
+        "tied": 1,
+        "target_start_score": -25920993,
+        "target_route_score": -25920993
+      },
+      {
+        "id": "ar02",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1098,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1600778,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 396,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1600778,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1097,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 137006,
+        "target_route_score": 137006
+      },
+      {
+        "id": "ar02",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 390,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 137006,
+        "target_route_score": 137006
+      },
+      {
+        "id": "ar02",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1098,
+        "above": 37,
+        "tied": 0,
+        "target_start_score": 11246807,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 892,
+        "above": 34,
+        "tied": 0,
+        "target_start_score": 11246807,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1099,
+        "above": 38,
+        "tied": 1,
+        "target_start_score": -6386186,
+        "target_route_score": -6386186
+      },
+      {
+        "id": "ar02",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 386,
+        "above": 28,
+        "tied": 1,
+        "target_start_score": -6386186,
+        "target_route_score": -6386186
+      },
+      {
+        "id": "ar02",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1100,
+        "above": 28,
+        "tied": 0,
+        "target_start_score": 3819957,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 884,
+        "above": 25,
+        "tied": 0,
+        "target_start_score": 3819957,
+        "target_route_score": 1600778
+      },
+      {
+        "id": "ar02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1098,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": -3111879,
+        "target_route_score": -3111879
+      },
+      {
+        "id": "ar02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 403,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": -3111879,
+        "target_route_score": -3111879
+      },
+      {
+        "id": "ar03",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1181,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 15947603,
+        "target_route_score": 15947603
+      },
+      {
+        "id": "ar03",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1180,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 11787253,
+        "target_route_score": 11787253
+      },
+      {
+        "id": "ar03",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1181,
+        "above": 4,
+        "tied": 0,
+        "target_start_score": 17873551,
+        "target_route_score": 15947603
+      },
+      {
+        "id": "ar03",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1182,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 11111771,
+        "target_route_score": 11111771
+      },
+      {
+        "id": "ar03",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1183,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 15947603,
+        "target_route_score": 15947603
+      },
+      {
+        "id": "ar03",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1181,
+        "above": 626,
+        "tied": 1,
+        "target_start_score": -17269014,
+        "target_route_score": -17269014
+      },
+      {
+        "id": "ar04",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 601,
+        "above": 18,
+        "tied": 1,
+        "target_start_score": -2834463,
+        "target_route_score": -2834463
+      },
+      {
+        "id": "ar04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 600,
+        "above": 254,
+        "tied": 1,
+        "target_start_score": -14704446,
+        "target_route_score": -14704446
+      },
+      {
+        "id": "ar04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 258,
+        "above": 93,
+        "tied": 1,
+        "target_start_score": -14704446,
+        "target_route_score": -14704446
+      },
+      {
+        "id": "ar04",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 601,
+        "above": 92,
+        "tied": 0,
+        "target_start_score": -228125,
+        "target_route_score": -2834463
+      },
+      {
+        "id": "ar04",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 602,
+        "above": 458,
+        "tied": 1,
+        "target_start_score": -21747125,
+        "target_route_score": -21747125
+      },
+      {
+        "id": "ar04",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 268,
+        "above": 181,
+        "tied": 1,
+        "target_start_score": -21747125,
+        "target_route_score": -21747125
+      },
+      {
+        "id": "ar04",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 603,
+        "above": 98,
+        "tied": 0,
+        "target_start_score": -38611,
+        "target_route_score": -2834463
+      },
+      {
+        "id": "ar04",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 601,
+        "above": 84,
+        "tied": 1,
+        "target_start_score": -9410123,
+        "target_route_score": -9410123
+      },
+      {
+        "id": "ar05",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 412,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 5056473,
+        "target_route_score": 5056473
+      },
+      {
+        "id": "ar05",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 411,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 18906,
+        "target_route_score": 18906
+      },
+      {
+        "id": "ar05",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 412,
+        "above": 8,
+        "tied": 0,
+        "target_start_score": 8228852,
+        "target_route_score": 5056473
+      },
+      {
+        "id": "ar05",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 413,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1144606,
+        "target_route_score": 1144606
+      },
+      {
+        "id": "ar05",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 414,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 5056473,
+        "target_route_score": 5056473
+      },
+      {
+        "id": "ar05",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 412,
+        "above": 29,
+        "tied": 1,
+        "target_start_score": -8523838,
+        "target_route_score": -8523838
+      },
+      {
+        "id": "ar06",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 383,
+        "above": 12,
+        "tied": 1,
+        "target_start_score": -2401418,
+        "target_route_score": -2401418
+      },
+      {
+        "id": "ar06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 382,
+        "above": 187,
+        "tied": 1,
+        "target_start_score": -15835036,
+        "target_route_score": -15835036
+      },
+      {
+        "id": "ar06",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 383,
+        "above": 47,
+        "tied": 0,
+        "target_start_score": -1093052,
+        "target_route_score": -2401418
+      },
+      {
+        "id": "ar06",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 384,
+        "above": 23,
+        "tied": 1,
+        "target_start_score": -7346230,
+        "target_route_score": -7346230
+      },
+      {
+        "id": "ar06",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 143,
+        "above": 9,
+        "tied": 1,
+        "target_start_score": -7346230,
+        "target_route_score": -7346230
+      },
+      {
+        "id": "ar06",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 385,
+        "above": 43,
+        "tied": 0,
+        "target_start_score": 2224615,
+        "target_route_score": -2401418
+      },
+      {
+        "id": "ar06",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 383,
+        "above": 51,
+        "tied": 1,
+        "target_start_score": -10981025,
+        "target_route_score": -10981025
+      },
+      {
+        "id": "ar07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1033,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 574,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1032,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 343567,
+        "target_route_score": 343567
+      },
+      {
+        "id": "ar07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1033,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 999,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1034,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 2048737,
+        "target_route_score": 2048737
+      },
+      {
+        "id": "ar07",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 583,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 2048737,
+        "target_route_score": 2048737
+      },
+      {
+        "id": "ar07",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1035,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1003,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 13856594,
+        "target_route_score": 13856594
+      },
+      {
+        "id": "ar07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1033,
+        "above": 842,
+        "tied": 1,
+        "target_start_score": -23733169,
+        "target_route_score": -23733169
+      },
+      {
+        "id": "ar07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 573,
+        "above": 465,
+        "tied": 1,
+        "target_start_score": -23733169,
+        "target_route_score": -23733169
+      },
+      {
+        "id": "ar08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 821,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 22158765,
+        "target_route_score": 22158765
+      },
+      {
+        "id": "ar08",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 820,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 6719759,
+        "target_route_score": 6719759
+      },
+      {
+        "id": "ar08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 821,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 22158765,
+        "target_route_score": 22158765
+      },
+      {
+        "id": "ar08",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 822,
+        "above": 6,
+        "tied": 1,
+        "target_start_score": 2424262,
+        "target_route_score": 2424262
+      },
+      {
+        "id": "ar08",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 823,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 22158765,
+        "target_route_score": 22158765
+      },
+      {
+        "id": "ar08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 821,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -4084604,
+        "target_route_score": -4084604
+      },
+      {
+        "id": "ar09",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 603,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 3890090,
+        "target_route_score": 3890090
+      },
+      {
+        "id": "ar09",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 602,
+        "above": 12,
+        "tied": 1,
+        "target_start_score": -5746174,
+        "target_route_score": -5746174
+      },
+      {
+        "id": "ar09",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 603,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 3890090,
+        "target_route_score": 3890090
+      },
+      {
+        "id": "ar09",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 604,
+        "above": 44,
+        "tied": 1,
+        "target_start_score": -9909049,
+        "target_route_score": -9909049
+      },
+      {
+        "id": "ar09",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 605,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 3890090,
+        "target_route_score": 3890090
+      },
+      {
+        "id": "ar09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 603,
+        "above": 370,
+        "tied": 1,
+        "target_start_score": -21043929,
+        "target_route_score": -21043929
+      },
+      {
+        "id": "ar09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 132,
+        "above": 84,
+        "tied": 1,
+        "target_start_score": -21043929,
+        "target_route_score": -21043929
+      },
+      {
+        "id": "ar10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1492,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 2213811,
+        "target_route_score": 2213811
+      },
+      {
+        "id": "ar10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1491,
+        "above": 34,
+        "tied": 1,
+        "target_start_score": -4750632,
+        "target_route_score": -4750632
+      },
+      {
+        "id": "ar10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 599,
+        "above": 26,
+        "tied": 1,
+        "target_start_score": -4750632,
+        "target_route_score": -4750632
+      },
+      {
+        "id": "ar10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1492,
+        "above": 37,
+        "tied": 0,
+        "target_start_score": 4836725,
+        "target_route_score": 2213811
+      },
+      {
+        "id": "ar10",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1493,
+        "above": 41,
+        "tied": 1,
+        "target_start_score": -5468604,
+        "target_route_score": -5468604
+      },
+      {
+        "id": "ar10",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 599,
+        "above": 29,
+        "tied": 1,
+        "target_start_score": -5468604,
+        "target_route_score": -5468604
+      },
+      {
+        "id": "ar10",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1494,
+        "above": 33,
+        "tied": 0,
+        "target_start_score": 2327100,
+        "target_route_score": 2213811
+      },
+      {
+        "id": "ar10",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1492,
+        "above": 689,
+        "tied": 1,
+        "target_start_score": -18600677,
+        "target_route_score": -18600677
+      },
+      {
+        "id": "ar11",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 839,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -1743754,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 374,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -1743754,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 838,
+        "above": 81,
+        "tied": 1,
+        "target_start_score": -8888058,
+        "target_route_score": -8888058
+      },
+      {
+        "id": "ar11",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 839,
+        "above": 51,
+        "tied": 0,
+        "target_start_score": 1839386,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 752,
+        "above": 31,
+        "tied": 0,
+        "target_start_score": 1839386,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 840,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 324002,
+        "target_route_score": 324002
+      },
+      {
+        "id": "ar11",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 841,
+        "above": 61,
+        "tied": 0,
+        "target_start_score": 3777354,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 751,
+        "above": 40,
+        "tied": 0,
+        "target_start_score": 3777354,
+        "target_route_score": -1743754
+      },
+      {
+        "id": "ar11",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 839,
+        "above": 206,
+        "tied": 1,
+        "target_start_score": -13473971,
+        "target_route_score": -13473971
+      },
+      {
+        "id": "ar12",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 392,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4335318,
+        "target_route_score": 4335318
+      },
+      {
+        "id": "ar12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 391,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 1142340,
+        "target_route_score": 1142340
+      },
+      {
+        "id": "ar12",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 392,
+        "above": 1,
+        "tied": 0,
+        "target_start_score": 4502419,
+        "target_route_score": 4335318
+      },
+      {
+        "id": "ar12",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 393,
+        "above": 14,
+        "tied": 1,
+        "target_start_score": -4241132,
+        "target_route_score": -4241132
+      },
+      {
+        "id": "ar12",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 209,
+        "above": 10,
+        "tied": 1,
+        "target_start_score": -4241132,
+        "target_route_score": -4241132
+      },
+      {
+        "id": "ar12",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 394,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4335318,
+        "target_route_score": 4335318
+      },
+      {
+        "id": "ar12",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 392,
+        "above": 62,
+        "tied": 1,
+        "target_start_score": -10823049,
+        "target_route_score": -10823049
+      },
+      {
+        "id": "P01",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1455,
+        "above": 19,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 621,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1454,
+        "above": 70,
+        "tied": 1,
+        "target_start_score": -8475026,
+        "target_route_score": -8475026
+      },
+      {
+        "id": "P01",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 632,
+        "above": 37,
+        "tied": 1,
+        "target_start_score": -8475026,
+        "target_route_score": -8475026
+      },
+      {
+        "id": "P01",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1455,
+        "above": 80,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1202,
+        "above": 45,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1456,
+        "above": 665,
+        "tied": 1,
+        "target_start_score": -18751451,
+        "target_route_score": -18751451
+      },
+      {
+        "id": "P01",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 635,
+        "above": 285,
+        "tied": 1,
+        "target_start_score": -18751451,
+        "target_route_score": -18751451
+      },
+      {
+        "id": "P01",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1457,
+        "above": 81,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1201,
+        "above": 46,
+        "tied": 1,
+        "target_start_score": -3080303,
+        "target_route_score": -3080303
+      },
+      {
+        "id": "P01",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1455,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -1332674,
+        "target_route_score": -1332674
+      },
+      {
+        "id": "P01",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 622,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -1332674,
+        "target_route_score": -1332674
+      },
+      {
+        "id": "P02",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 760,
+        "above": 42,
+        "tied": 1,
+        "target_start_score": -7160081,
+        "target_route_score": -7160081
+      },
+      {
+        "id": "P02",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 759,
+        "above": 438,
+        "tied": 1,
+        "target_start_score": -18401190,
+        "target_route_score": -18401190
+      },
+      {
+        "id": "P02",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 760,
+        "above": 228,
+        "tied": 0,
+        "target_start_score": -3086115,
+        "target_route_score": -7160081
+      },
+      {
+        "id": "P02",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 761,
+        "above": 6,
+        "tied": 1,
+        "target_start_score": -1954692,
+        "target_route_score": -1954692
+      },
+      {
+        "id": "P02",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 422,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -1954692,
+        "target_route_score": -1954692
+      },
+      {
+        "id": "P02",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 762,
+        "above": 247,
+        "tied": 0,
+        "target_start_score": 1995606,
+        "target_route_score": -7160081
+      },
+      {
+        "id": "P02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 760,
+        "above": 79,
+        "tied": 1,
+        "target_start_score": -9517725,
+        "target_route_score": -9517725
+      },
+      {
+        "id": "P03",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2251,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -425231,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 919,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -425231,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2250,
+        "above": 27,
+        "tied": 1,
+        "target_start_score": -4266988,
+        "target_route_score": -4266988
+      },
+      {
+        "id": "P03",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 919,
+        "above": 23,
+        "tied": 1,
+        "target_start_score": -4266988,
+        "target_route_score": -4266988
+      },
+      {
+        "id": "P03",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 2251,
+        "above": 72,
+        "tied": 0,
+        "target_start_score": 2567342,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1943,
+        "above": 47,
+        "tied": 0,
+        "target_start_score": 2567342,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2252,
+        "above": 70,
+        "tied": 1,
+        "target_start_score": -6758118,
+        "target_route_score": -6758118
+      },
+      {
+        "id": "P03",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 918,
+        "above": 50,
+        "tied": 1,
+        "target_start_score": -6758118,
+        "target_route_score": -6758118
+      },
+      {
+        "id": "P03",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 2253,
+        "above": 66,
+        "tied": 1,
+        "target_start_score": -425231,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1943,
+        "above": 42,
+        "tied": 1,
+        "target_start_score": -425231,
+        "target_route_score": -425231
+      },
+      {
+        "id": "P03",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 2251,
+        "above": 154,
+        "tied": 1,
+        "target_start_score": -9413900,
+        "target_route_score": -9413900
+      },
+      {
+        "id": "P03",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 917,
+        "above": 101,
+        "tied": 1,
+        "target_start_score": -9413900,
+        "target_route_score": -9413900
+      },
+      {
+        "id": "P04",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 364,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": -2614666,
+        "target_route_score": -2614666
+      },
+      {
+        "id": "P04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 363,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -6606170,
+        "target_route_score": -6606170
+      },
+      {
+        "id": "P04",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 364,
+        "above": 35,
+        "tied": 0,
+        "target_start_score": 1173931,
+        "target_route_score": -2614666
+      },
+      {
+        "id": "P04",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 365,
+        "above": 43,
+        "tied": 1,
+        "target_start_score": -10529832,
+        "target_route_score": -10529832
+      },
+      {
+        "id": "P04",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 366,
+        "above": 15,
+        "tied": 0,
+        "target_start_score": -2214921,
+        "target_route_score": -2614666
+      },
+      {
+        "id": "P04",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 364,
+        "above": 21,
+        "tied": 1,
+        "target_start_score": -9070641,
+        "target_route_score": -9070641
+      },
+      {
+        "id": "P05",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 529,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1937718,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 147,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 1937718,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 528,
+        "above": 30,
+        "tied": 1,
+        "target_start_score": -6222069,
+        "target_route_score": -6222069
+      },
+      {
+        "id": "P05",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 529,
+        "above": 3,
+        "tied": 0,
+        "target_start_score": 2354997,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 382,
+        "above": 3,
+        "tied": 0,
+        "target_start_score": 2354997,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 530,
+        "above": 99,
+        "tied": 1,
+        "target_start_score": -11113672,
+        "target_route_score": -11113672
+      },
+      {
+        "id": "P05",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 531,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 1937718,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 379,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 1937718,
+        "target_route_score": 1937718
+      },
+      {
+        "id": "P05",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 529,
+        "above": 38,
+        "tied": 1,
+        "target_start_score": -6848813,
+        "target_route_score": -6848813
+      },
+      {
+        "id": "P05",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 146,
+        "above": 29,
+        "tied": 1,
+        "target_start_score": -6848813,
+        "target_route_score": -6848813
+      },
+      {
+        "id": "P06",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1596,
+        "above": 32,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 840,
+        "above": 29,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1595,
+        "above": 86,
+        "tied": 1,
+        "target_start_score": -5074223,
+        "target_route_score": -5074223
+      },
+      {
+        "id": "P06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 847,
+        "above": 74,
+        "tied": 1,
+        "target_start_score": -5074223,
+        "target_route_score": -5074223
+      },
+      {
+        "id": "P06",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1596,
+        "above": 163,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1451,
+        "above": 152,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1597,
+        "above": 282,
+        "tied": 1,
+        "target_start_score": -10565139,
+        "target_route_score": -10565139
+      },
+      {
+        "id": "P06",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 851,
+        "above": 207,
+        "tied": 1,
+        "target_start_score": -10565139,
+        "target_route_score": -10565139
+      },
+      {
+        "id": "P06",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1598,
+        "above": 163,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1454,
+        "above": 152,
+        "tied": 1,
+        "target_start_score": -910303,
+        "target_route_score": -910303
+      },
+      {
+        "id": "P06",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1596,
+        "above": 123,
+        "tied": 1,
+        "target_start_score": -6458643,
+        "target_route_score": -6458643
+      },
+      {
+        "id": "P06",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 845,
+        "above": 101,
+        "tied": 1,
+        "target_start_score": -6458643,
+        "target_route_score": -6458643
+      },
+      {
+        "id": "P07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1888,
+        "above": 9,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 809,
+        "above": 8,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1887,
+        "above": 783,
+        "tied": 1,
+        "target_start_score": -17308133,
+        "target_route_score": -17308133
+      },
+      {
+        "id": "P07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 803,
+        "above": 360,
+        "tied": 1,
+        "target_start_score": -17308133,
+        "target_route_score": -17308133
+      },
+      {
+        "id": "P07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1888,
+        "above": 83,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1559,
+        "above": 62,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1889,
+        "above": 115,
+        "tied": 1,
+        "target_start_score": -9182336,
+        "target_route_score": -9182336
+      },
+      {
+        "id": "P07",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 814,
+        "above": 70,
+        "tied": 1,
+        "target_start_score": -9182336,
+        "target_route_score": -9182336
+      },
+      {
+        "id": "P07",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1890,
+        "above": 91,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1561,
+        "above": 73,
+        "tied": 1,
+        "target_start_score": -2279516,
+        "target_route_score": -2279516
+      },
+      {
+        "id": "P07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1888,
+        "above": 81,
+        "tied": 1,
+        "target_start_score": -7910439,
+        "target_route_score": -7910439
+      },
+      {
+        "id": "P08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 670,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 271,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 669,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": -5041069,
+        "target_route_score": -5041069
+      },
+      {
+        "id": "P08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 670,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 570,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 671,
+        "above": 42,
+        "tied": 1,
+        "target_start_score": -10943168,
+        "target_route_score": -10943168
+      },
+      {
+        "id": "P08",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 267,
+        "above": 26,
+        "tied": 1,
+        "target_start_score": -10943168,
+        "target_route_score": -10943168
+      },
+      {
+        "id": "P08",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 672,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 578,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -1159434,
+        "target_route_score": -1159434
+      },
+      {
+        "id": "P08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 670,
+        "above": 64,
+        "tied": 1,
+        "target_start_score": -11526209,
+        "target_route_score": -11526209
+      },
+      {
+        "id": "P08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 264,
+        "above": 35,
+        "tied": 1,
+        "target_start_score": -11526209,
+        "target_route_score": -11526209
+      },
+      {
+        "id": "P09",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 446,
+        "above": 17,
+        "tied": 1,
+        "target_start_score": -6900023,
+        "target_route_score": -6900023
+      },
+      {
+        "id": "P09",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 445,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -5856456,
+        "target_route_score": -5856456
+      },
+      {
+        "id": "P09",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 446,
+        "above": 104,
+        "tied": 1,
+        "target_start_score": -6900023,
+        "target_route_score": -6900023
+      },
+      {
+        "id": "P09",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 447,
+        "above": 237,
+        "tied": 1,
+        "target_start_score": -18176552,
+        "target_route_score": -18176552
+      },
+      {
+        "id": "P09",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 448,
+        "above": 98,
+        "tied": 0,
+        "target_start_score": -6464517,
+        "target_route_score": -6900023
+      },
+      {
+        "id": "P09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 446,
+        "above": 42,
+        "tied": 1,
+        "target_start_score": -10554581,
+        "target_route_score": -10554581
+      },
+      {
+        "id": "P09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 207,
+        "above": 24,
+        "tied": 1,
+        "target_start_score": -10554581,
+        "target_route_score": -10554581
+      },
+      {
+        "id": "P10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 634,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 233,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 633,
+        "above": 16,
+        "tied": 1,
+        "target_start_score": -9099455,
+        "target_route_score": -9099455
+      },
+      {
+        "id": "P10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 230,
+        "above": 14,
+        "tied": 1,
+        "target_start_score": -9099455,
+        "target_route_score": -9099455
+      },
+      {
+        "id": "P10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 634,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 514,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 635,
+        "above": 8,
+        "tied": 1,
+        "target_start_score": -4643862,
+        "target_route_score": -4643862
+      },
+      {
+        "id": "P10",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 636,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 515,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": -221727,
+        "target_route_score": -221727
+      },
+      {
+        "id": "P10",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 634,
+        "above": 290,
+        "tied": 1,
+        "target_start_score": -18446011,
+        "target_route_score": -18446011
+      },
+      {
+        "id": "P10",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 233,
+        "above": 115,
+        "tied": 1,
+        "target_start_score": -18446011,
+        "target_route_score": -18446011
+      },
+      {
+        "id": "P11",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 471,
+        "above": 21,
+        "tied": 1,
+        "target_start_score": -8881740,
+        "target_route_score": -8881740
+      },
+      {
+        "id": "P11",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 470,
+        "above": 71,
+        "tied": 1,
+        "target_start_score": -13001771,
+        "target_route_score": -13001771
+      },
+      {
+        "id": "P11",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 157,
+        "above": 26,
+        "tied": 1,
+        "target_start_score": -13001771,
+        "target_route_score": -13001771
+      },
+      {
+        "id": "P11",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 471,
+        "above": 135,
+        "tied": 1,
+        "target_start_score": -8881740,
+        "target_route_score": -8881740
+      },
+      {
+        "id": "P11",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 472,
+        "above": 196,
+        "tied": 1,
+        "target_start_score": -17101634,
+        "target_route_score": -17101634
+      },
+      {
+        "id": "P11",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 158,
+        "above": 55,
+        "tied": 1,
+        "target_start_score": -17101634,
+        "target_route_score": -17101634
+      },
+      {
+        "id": "P11",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 473,
+        "above": 143,
+        "tied": 0,
+        "target_start_score": -6906279,
+        "target_route_score": -8881740
+      },
+      {
+        "id": "P11",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 471,
+        "above": 177,
+        "tied": 1,
+        "target_start_score": -16800648,
+        "target_route_score": -16800648
+      },
+      {
+        "id": "P12",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 457,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 6997908,
+        "target_route_score": 6997908
+      },
+      {
+        "id": "P12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 456,
+        "above": 15,
+        "tied": 1,
+        "target_start_score": -2022263,
+        "target_route_score": -2022263
+      },
+      {
+        "id": "P12",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 457,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 6997908,
+        "target_route_score": 6997908
+      },
+      {
+        "id": "P12",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 458,
+        "above": 6,
+        "tied": 1,
+        "target_start_score": -225749,
+        "target_route_score": -225749
+      },
+      {
+        "id": "P12",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 459,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 6997908,
+        "target_route_score": 6997908
+      },
+      {
+        "id": "P12",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 457,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 1059139,
+        "target_route_score": 1059139
+      },
+      {
+        "id": "fa01",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 926,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 16675004,
+        "target_route_score": 16675004
+      },
+      {
+        "id": "fa01",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 925,
+        "above": 255,
+        "tied": 1,
+        "target_start_score": -11699591,
+        "target_route_score": -11699591
+      },
+      {
+        "id": "fa01",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 926,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 16675004,
+        "target_route_score": 16675004
+      },
+      {
+        "id": "fa01",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 927,
+        "above": 48,
+        "tied": 1,
+        "target_start_score": -3785088,
+        "target_route_score": -3785088
+      },
+      {
+        "id": "fa01",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 928,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 16675004,
+        "target_route_score": 16675004
+      },
+      {
+        "id": "fa01",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 926,
+        "above": 615,
+        "tied": 1,
+        "target_start_score": -18704740,
+        "target_route_score": -18704740
+      },
+      {
+        "id": "fa02",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 906,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 12900628,
+        "target_route_score": 12900628
+      },
+      {
+        "id": "fa02",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 905,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1564499,
+        "target_route_score": 1564499
+      },
+      {
+        "id": "fa02",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 906,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 12900628,
+        "target_route_score": 12900628
+      },
+      {
+        "id": "fa02",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 907,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": -4614896,
+        "target_route_score": -4614896
+      },
+      {
+        "id": "fa02",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 908,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 12900628,
+        "target_route_score": 12900628
+      },
+      {
+        "id": "fa02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 906,
+        "above": 902,
+        "tied": 1,
+        "target_start_score": -37493704,
+        "target_route_score": -37493704
+      },
+      {
+        "id": "fa02",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 396,
+        "above": 395,
+        "tied": 1,
+        "target_start_score": -37493704,
+        "target_route_score": -37493704
+      },
+      {
+        "id": "fa03",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 371,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 904211,
+        "target_route_score": 904211
+      },
+      {
+        "id": "fa03",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 370,
+        "above": 2,
+        "tied": 1,
+        "target_start_score": 2022276,
+        "target_route_score": 2022276
+      },
+      {
+        "id": "fa03",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 371,
+        "above": 42,
+        "tied": 0,
+        "target_start_score": 2780124,
+        "target_route_score": 904211
+      },
+      {
+        "id": "fa03",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 372,
+        "above": 69,
+        "tied": 1,
+        "target_start_score": -6543650,
+        "target_route_score": -6543650
+      },
+      {
+        "id": "fa03",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 101,
+        "above": 15,
+        "tied": 1,
+        "target_start_score": -6543650,
+        "target_route_score": -6543650
+      },
+      {
+        "id": "fa03",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 373,
+        "above": 41,
+        "tied": 0,
+        "target_start_score": 5169909,
+        "target_route_score": 904211
+      },
+      {
+        "id": "fa03",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 371,
+        "above": 370,
+        "tied": 1,
+        "target_start_score": -25780591,
+        "target_route_score": -25780591
+      },
+      {
+        "id": "fa04",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 959,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 454,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 958,
+        "above": 39,
+        "tied": 1,
+        "target_start_score": -8741165,
+        "target_route_score": -8741165
+      },
+      {
+        "id": "fa04",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 456,
+        "above": 35,
+        "tied": 1,
+        "target_start_score": -8741165,
+        "target_route_score": -8741165
+      },
+      {
+        "id": "fa04",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 959,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 856,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 960,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1990487,
+        "target_route_score": 1990487
+      },
+      {
+        "id": "fa04",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 459,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 1990487,
+        "target_route_score": 1990487
+      },
+      {
+        "id": "fa04",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 961,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 866,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 12879495,
+        "target_route_score": 12879495
+      },
+      {
+        "id": "fa04",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 959,
+        "above": 941,
+        "tied": 1,
+        "target_start_score": -28584204,
+        "target_route_score": -28584204
+      },
+      {
+        "id": "fa04",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 455,
+        "above": 444,
+        "tied": 1,
+        "target_start_score": -28584204,
+        "target_route_score": -28584204
+      },
+      {
+        "id": "fa05",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 575,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 7682586,
+        "target_route_score": 7682586
+      },
+      {
+        "id": "fa05",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 574,
+        "above": 55,
+        "tied": 1,
+        "target_start_score": -8485474,
+        "target_route_score": -8485474
+      },
+      {
+        "id": "fa05",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 575,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 7682586,
+        "target_route_score": 7682586
+      },
+      {
+        "id": "fa05",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 576,
+        "above": 171,
+        "tied": 1,
+        "target_start_score": -12809634,
+        "target_route_score": -12809634
+      },
+      {
+        "id": "fa05",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 577,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 7682586,
+        "target_route_score": 7682586
+      },
+      {
+        "id": "fa05",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 575,
+        "above": 10,
+        "tied": 1,
+        "target_start_score": -5033379,
+        "target_route_score": -5033379
+      },
+      {
+        "id": "fa06",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 560,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 7701623,
+        "target_route_score": 7701623
+      },
+      {
+        "id": "fa06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 559,
+        "above": 12,
+        "tied": 1,
+        "target_start_score": -3545453,
+        "target_route_score": -3545453
+      },
+      {
+        "id": "fa06",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 258,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": -3545453,
+        "target_route_score": -3545453
+      },
+      {
+        "id": "fa06",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 560,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 7701623,
+        "target_route_score": 7701623
+      },
+      {
+        "id": "fa06",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 561,
+        "above": 7,
+        "tied": 1,
+        "target_start_score": 1605419,
+        "target_route_score": 1605419
+      },
+      {
+        "id": "fa06",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 263,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 1605419,
+        "target_route_score": 1605419
+      },
+      {
+        "id": "fa06",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 562,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": 7701623,
+        "target_route_score": 7701623
+      },
+      {
+        "id": "fa06",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 560,
+        "above": 71,
+        "tied": 1,
+        "target_start_score": -11137008,
+        "target_route_score": -11137008
+      },
+      {
+        "id": "fa07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 714,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 9684536,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 327,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 9684536,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 713,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4820678,
+        "target_route_score": 4820678
+      },
+      {
+        "id": "fa07",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 316,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4820678,
+        "target_route_score": 4820678
+      },
+      {
+        "id": "fa07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 714,
+        "above": 1,
+        "tied": 0,
+        "target_start_score": 9949686,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 625,
+        "above": 1,
+        "tied": 0,
+        "target_start_score": 9949686,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 715,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -4461260,
+        "target_route_score": -4461260
+      },
+      {
+        "id": "fa07",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 716,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 9684536,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 638,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 9684536,
+        "target_route_score": 9684536
+      },
+      {
+        "id": "fa07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 714,
+        "above": 124,
+        "tied": 1,
+        "target_start_score": -13199641,
+        "target_route_score": -13199641
+      },
+      {
+        "id": "fa07",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 326,
+        "above": 80,
+        "tied": 1,
+        "target_start_score": -13199641,
+        "target_route_score": -13199641
+      },
+      {
+        "id": "fa08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 436,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 222,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 435,
+        "above": 42,
+        "tied": 1,
+        "target_start_score": -10159467,
+        "target_route_score": -10159467
+      },
+      {
+        "id": "fa08",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 214,
+        "above": 24,
+        "tied": 1,
+        "target_start_score": -10159467,
+        "target_route_score": -10159467
+      },
+      {
+        "id": "fa08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 436,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 404,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 437,
+        "above": 83,
+        "tied": 1,
+        "target_start_score": -12424303,
+        "target_route_score": -12424303
+      },
+      {
+        "id": "fa08",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 438,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 404,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 4043762,
+        "target_route_score": 4043762
+      },
+      {
+        "id": "fa08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 436,
+        "above": 6,
+        "tied": 1,
+        "target_start_score": -2742298,
+        "target_route_score": -2742298
+      },
+      {
+        "id": "fa08",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 227,
+        "above": 5,
+        "tied": 1,
+        "target_start_score": -2742298,
+        "target_route_score": -2742298
+      },
+      {
+        "id": "fa09",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1454,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 630,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1453,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": 5426090,
+        "target_route_score": 5426090
+      },
+      {
+        "id": "fa09",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1454,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1250,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1455,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -1322316,
+        "target_route_score": -1322316
+      },
+      {
+        "id": "fa09",
+        "change": "added",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 636,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": -1322316,
+        "target_route_score": -1322316
+      },
+      {
+        "id": "fa09",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1456,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 1261,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 11644360,
+        "target_route_score": 11644360
+      },
+      {
+        "id": "fa09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1454,
+        "above": 35,
+        "tied": 1,
+        "target_start_score": -4484324,
+        "target_route_score": -4484324
+      },
+      {
+        "id": "fa09",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 630,
+        "above": 25,
+        "tied": 1,
+        "target_start_score": -4484324,
+        "target_route_score": -4484324
+      },
+      {
+        "id": "fa10",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1914,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 8548258,
+        "target_route_score": 8548258
+      },
+      {
+        "id": "fa10",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1913,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": -4522080,
+        "target_route_score": -4522080
+      },
+      {
+        "id": "fa10",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1914,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 8548258,
+        "target_route_score": 8548258
+      },
+      {
+        "id": "fa10",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1915,
+        "above": 183,
+        "tied": 1,
+        "target_start_score": -11083567,
+        "target_route_score": -11083567
+      },
+      {
+        "id": "fa10",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1916,
+        "above": 1,
+        "tied": 1,
+        "target_start_score": 8548258,
+        "target_route_score": 8548258
+      },
+      {
+        "id": "fa10",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1914,
+        "above": 600,
+        "tied": 1,
+        "target_start_score": -15777573,
+        "target_route_score": -15777573
+      },
+      {
+        "id": "fa11",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1074,
+        "above": 0,
+        "tied": 1,
+        "target_start_score": 5314408,
+        "target_route_score": 5314408
+      },
+      {
+        "id": "fa11",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1073,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 947611,
+        "target_route_score": 947611
+      },
+      {
+        "id": "fa11",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1074,
+        "above": 3,
+        "tied": 0,
+        "target_start_score": 6754099,
+        "target_route_score": 5314408
+      },
+      {
+        "id": "fa11",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1075,
+        "above": 4,
+        "tied": 1,
+        "target_start_score": -483961,
+        "target_route_score": -483961
+      },
+      {
+        "id": "fa11",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 1076,
+        "above": 5,
+        "tied": 0,
+        "target_start_score": 5740520,
+        "target_route_score": 5314408
+      },
+      {
+        "id": "fa11",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 1074,
+        "above": 985,
+        "tied": 1,
+        "target_start_score": -23539787,
+        "target_route_score": -23539787
+      },
+      {
+        "id": "fa12",
+        "change": "intact",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 573,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "intact",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 254,
+        "above": 3,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 572,
+        "above": 15,
+        "tied": 1,
+        "target_start_score": -6882729,
+        "target_route_score": -6882729
+      },
+      {
+        "id": "fa12",
+        "change": "omitted",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 245,
+        "above": 13,
+        "tied": 1,
+        "target_start_score": -6882729,
+        "target_route_score": -6882729
+      },
+      {
+        "id": "fa12",
+        "change": "omitted",
+        "search": "free",
+        "filter": "raw",
+        "starts": 573,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "omitted",
+        "search": "free",
+        "filter": "speech",
+        "starts": 496,
+        "above": 10,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "added",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 574,
+        "above": 87,
+        "tied": 1,
+        "target_start_score": -13830797,
+        "target_route_score": -13830797
+      },
+      {
+        "id": "fa12",
+        "change": "added",
+        "search": "free",
+        "filter": "raw",
+        "starts": 575,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "added",
+        "search": "free",
+        "filter": "speech",
+        "starts": 500,
+        "above": 11,
+        "tied": 1,
+        "target_start_score": 483603,
+        "target_route_score": 483603
+      },
+      {
+        "id": "fa12",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "raw",
+        "starts": 573,
+        "above": 68,
+        "tied": 1,
+        "target_start_score": -13744938,
+        "target_route_score": -13744938
+      },
+      {
+        "id": "fa12",
+        "change": "shuffled",
+        "search": "straight",
+        "filter": "speech",
+        "starts": 257,
+        "above": 34,
+        "tied": 1,
+        "target_start_score": -13744938,
+        "target_route_score": -13744938
+      }
+    ],
+    "note": "First digit is exact location on the real insertion, second on the same words shuffled. Retrospective one-sided sign comparison for controls only. Above and tied count starts at the score of the specified planted path. For free repair, only the better comparison score over all changes is used at each start. At a shifted or disrupted start, straight refers to the unadjusted route, not necessarily the inserted passage."
+  },
+  "coordinates": {
+    "19281F7": {
+      "pin": "BH00004",
+      "start": [
+        181,
+        62
+      ],
+      "stop": [
+        182,
+        77
+      ],
+      "group": "BB00060"
+    },
+    "E5293FF": {
+      "pin": "BH01887",
+      "start": [
+        6,
+        53
+      ],
+      "stop": [
+        8,
+        14
+      ],
+      "group": "BH01887"
+    },
+    "9352DAB": {
+      "pin": "BH00386",
+      "start": [
+        50,
+        3
+      ],
+      "stop": [
+        55,
+        3
+      ],
+      "group": "BH00386"
+    },
+    "D08044C": {
+      "pin": "BH01918",
+      "start": [
+        4,
+        19
+      ],
+      "stop": [
+        5,
+        61
+      ],
+      "group": "BH01918"
+    },
+    "99440BD": {
+      "pin": "BH05347",
+      "start": [
+        2,
+        16
+      ],
+      "stop": [
+        4,
+        32
+      ],
+      "group": "BH05347"
+    },
+    "102F0EA": {
+      "pin": "BH04743",
+      "start": [
+        2,
+        30
+      ],
+      "stop": [
+        5,
+        18
+      ],
+      "group": "BH04743"
+    },
+    "1FC594F": {
+      "pin": "BH00317",
+      "start": [
+        11,
+        69
+      ],
+      "stop": [
+        12,
+        62
+      ],
+      "group": "BH00317"
+    },
+    "9911FB1": {
+      "pin": "BH00113",
+      "start": [
+        31,
+        31
+      ],
+      "stop": [
+        32,
+        18
+      ],
+      "group": "BH00113"
+    },
+    "294C97A": {
+      "pin": "BH01092",
+      "start": [
+        4,
+        93
+      ],
+      "stop": [
+        5,
+        42
+      ],
+      "group": "BH01092"
+    },
+    "31BF2B6": {
+      "pin": "BH00244",
+      "start": [
+        21,
+        96
+      ],
+      "stop": [
+        22,
+        94
+      ],
+      "group": "BH00244"
+    },
+    "9E72579": {
+      "pin": "BH00669",
+      "start": [
+        15,
+        31
+      ],
+      "stop": [
+        16,
+        68
+      ],
+      "group": "BH00669"
+    },
+    "8F7898E": {
+      "pin": "BH00116",
+      "start": [
+        14,
+        37
+      ],
+      "stop": [
+        15,
+        10
+      ],
+      "group": "BH00116"
+    },
+    "A37721F": {
+      "pin": "BH01092",
+      "start": [
+        4,
+        114
+      ],
+      "stop": [
+        5,
+        63
+      ],
+      "group": "BH01092"
+    },
+    "115DDBC": {
+      "pin": "BH00312",
+      "start": [
+        19,
+        64
+      ],
+      "stop": [
+        20,
+        55
+      ],
+      "group": "BH00312"
+    },
+    "C7CC71A": {
+      "pin": "BH00010",
+      "start": [
+        116,
+        112
+      ],
+      "stop": [
+        117,
+        74
+      ],
+      "group": "BH00010"
+    },
+    "5D09CFC": {
+      "pin": "BH00403",
+      "start": [
+        2,
+        21
+      ],
+      "stop": [
+        3,
+        39
+      ],
+      "group": "BH00403"
+    },
+    "BE950E4": {
+      "pin": "BH00778",
+      "start": [
+        3,
+        26
+      ],
+      "stop": [
+        4,
+        49
+      ],
+      "group": "BH00778"
+    },
+    "CAF0C1F": {
+      "pin": "BH00293",
+      "start": [
+        10,
+        21
+      ],
+      "stop": [
+        10,
+        119
+      ],
+      "group": "BH00293"
+    },
+    "C48704F": {
+      "pin": "BH00875",
+      "start": [
+        14,
+        11
+      ],
+      "stop": [
+        14,
+        25
+      ],
+      "group": "BH00875"
+    },
+    "72E8781": {
+      "pin": "BH01279",
+      "start": [
+        8,
+        46
+      ],
+      "stop": [
+        8,
+        60
+      ],
+      "group": "BH01279"
+    },
+    "C0B1EA5": {
+      "pin": "BH00327",
+      "start": [
+        36,
+        15
+      ],
+      "stop": [
+        36,
+        29
+      ],
+      "group": "BH00327"
+    },
+    "ED8B79E": {
+      "pin": "BH01049",
+      "start": [
+        9,
+        29
+      ],
+      "stop": [
+        9,
+        43
+      ],
+      "group": "BH01049"
+    },
+    "C9A6E8D": {
+      "pin": "BH01495",
+      "start": [
+        8,
+        13
+      ],
+      "stop": [
+        8,
+        27
+      ],
+      "group": "BH01495"
+    },
+    "3D5C381": {
+      "pin": "BH01738",
+      "start": [
+        7,
+        35
+      ],
+      "stop": [
+        7,
+        49
+      ],
+      "group": "BH01738"
+    },
+    "11AF51D": {
+      "pin": "BH01039",
+      "start": [
+        11,
+        36
+      ],
+      "stop": [
+        11,
+        50
+      ],
+      "group": "BH01039"
+    },
+    "234F429": {
+      "pin": "BH01571",
+      "start": [
+        3,
+        40
+      ],
+      "stop": [
+        3,
+        54
+      ],
+      "group": "BH01571"
+    },
+    "6FB7C35": {
+      "pin": "BH01406",
+      "start": [
+        4,
+        24
+      ],
+      "stop": [
+        4,
+        38
+      ],
+      "group": "BH01406"
+    },
+    "CFED0EA": {
+      "pin": "BH01350",
+      "start": [
+        5,
+        8
+      ],
+      "stop": [
+        5,
+        22
+      ],
+      "group": "BH01350"
+    },
+    "701B683": {
+      "pin": "BH00374",
+      "start": [
+        15,
+        19
+      ],
+      "stop": [
+        15,
+        33
+      ],
+      "group": "BH00374"
+    },
+    "19BA6D8": {
+      "pin": "BH01375",
+      "start": [
+        4,
+        20
+      ],
+      "stop": [
+        4,
+        34
+      ],
+      "group": "BH01375"
+    }
+  },
+  "repeated_families": [
+    [
+      "A37721F",
+      "294C97A",
+      12
+    ]
+  ],
+  "overlaps": {
+    "19281F7": {
+      "any": {
+        "length": 3,
+        "span_position": 9,
+        "pin": "BB00004",
+        "line": 281,
+        "word_in_line": 5,
+        "instances": 55
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 9,
+        "pin": "BB00004",
+        "line": 281,
+        "word_in_line": 5,
+        "instances": 50
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 9,
+        "pin": "BB00004",
+        "line": 281,
+        "word_in_line": 5,
+        "instances": 55
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 9,
+        "pin": "BH02682",
+        "line": 2,
+        "word_in_line": 63,
+        "instances": 5
+      }
+    },
+    "E5293FF": {},
+    "9352DAB": {
+      "any": {
+        "length": 3,
+        "span_position": 5,
+        "pin": "BB00029",
+        "line": 27,
+        "word_in_line": 3,
+        "instances": 1
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 5,
+        "pin": "BB00029",
+        "line": 27,
+        "word_in_line": 3,
+        "instances": 1
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 5,
+        "pin": "BB00029",
+        "line": 27,
+        "word_in_line": 3,
+        "instances": 1
+      }
+    },
+    "D08044C": {
+      "any": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH04004",
+        "line": 2,
+        "word_in_line": 8,
+        "instances": 49
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH04004",
+        "line": 2,
+        "word_in_line": 8,
+        "instances": 49
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH04004",
+        "line": 2,
+        "word_in_line": 8,
+        "instances": 49
+      }
+    },
+    "99440BD": {},
+    "102F0EA": {
+      "any": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00415",
+        "line": 12,
+        "word_in_line": 56,
+        "instances": 18
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00415",
+        "line": 12,
+        "word_in_line": 56,
+        "instances": 11
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00415",
+        "line": 12,
+        "word_in_line": 56,
+        "instances": 18
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BB00109",
+        "line": 8,
+        "word_in_line": 94,
+        "instances": 6
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "AB00462",
+        "line": 2,
+        "word_in_line": 69,
+        "instances": 1
+      }
+    },
+    "1FC594F": {
+      "any": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00005",
+        "line": 350,
+        "word_in_line": 69,
+        "instances": 539
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00005",
+        "line": 350,
+        "word_in_line": 69,
+        "instances": 114
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00005",
+        "line": 350,
+        "word_in_line": 69,
+        "instances": 539
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00217",
+        "line": 28,
+        "word_in_line": 68,
+        "instances": 159
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "AB00175",
+        "line": 3,
+        "word_in_line": 2,
+        "instances": 266
+      }
+    },
+    "9911FB1": {
+      "any": {
+        "length": 3,
+        "span_position": 1,
+        "pin": "BB00005",
+        "line": 700,
+        "word_in_line": 87,
+        "instances": 130
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 1,
+        "pin": "BB00005",
+        "line": 700,
+        "word_in_line": 87,
+        "instances": 10
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 1,
+        "pin": "BB00005",
+        "line": 700,
+        "word_in_line": 87,
+        "instances": 130
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 1,
+        "pin": "BH07908",
+        "line": 2,
+        "word_in_line": 81,
+        "instances": 75
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 1,
+        "pin": "AB04930",
+        "line": 1,
+        "word_in_line": 65,
+        "instances": 45
+      }
+    },
+    "294C97A": {
+      "any": {
+        "length": 3,
+        "span_position": 4,
+        "pin": "BH00004",
+        "line": 241,
+        "word_in_line": 7,
+        "instances": 11
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 4,
+        "pin": "BH00004",
+        "line": 241,
+        "word_in_line": 7,
+        "instances": 5
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 4,
+        "pin": "BH00004",
+        "line": 241,
+        "word_in_line": 7,
+        "instances": 11
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 4,
+        "pin": "AB01878",
+        "line": 2,
+        "word_in_line": 56,
+        "instances": 6
+      }
+    },
+    "31BF2B6": {
+      "any": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BB00005",
+        "line": 1081,
+        "word_in_line": 56,
+        "instances": 154
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BB00005",
+        "line": 1081,
+        "word_in_line": 56,
+        "instances": 11
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BB00005",
+        "line": 1081,
+        "word_in_line": 56,
+        "instances": 154
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 5,
+        "pin": "BH00004",
+        "line": 286,
+        "word_in_line": 76,
+        "instances": 47
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "AB00314",
+        "line": 4,
+        "word_in_line": 134,
+        "instances": 96
+      }
+    },
+    "9E72579": {
+      "any": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BH00760",
+        "line": 12,
+        "word_in_line": 36,
+        "instances": 2
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BH00760",
+        "line": 12,
+        "word_in_line": 36,
+        "instances": 2
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 11,
+        "pin": "BH00760",
+        "line": 12,
+        "word_in_line": 36,
+        "instances": 2
+      }
+    },
+    "8F7898E": {},
+    "A37721F": {
+      "any": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00217",
+        "line": 21,
+        "word_in_line": 122,
+        "instances": 102
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00217",
+        "line": 21,
+        "word_in_line": 122,
+        "instances": 59
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00217",
+        "line": 21,
+        "word_in_line": 122,
+        "instances": 102
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BB00001",
+        "line": 117,
+        "word_in_line": 4,
+        "instances": 1
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "AB00161",
+        "line": 2,
+        "word_in_line": 49,
+        "instances": 42
+      }
+    },
+    "115DDBC": {
+      "any": {
+        "length": 3,
+        "span_position": 3,
+        "pin": "BH04829",
+        "line": 2,
+        "word_in_line": 10,
+        "instances": 15
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 3,
+        "pin": "BH04829",
+        "line": 2,
+        "word_in_line": 10,
+        "instances": 2
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 3,
+        "pin": "BH04829",
+        "line": 2,
+        "word_in_line": 10,
+        "instances": 15
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 3,
+        "pin": "AB00803",
+        "line": 4,
+        "word_in_line": 48,
+        "instances": 13
+      }
+    },
+    "C7CC71A": {
+      "any": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH01462",
+        "line": 6,
+        "word_in_line": 75,
+        "instances": 10
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH01462",
+        "line": 6,
+        "word_in_line": 75,
+        "instances": 1
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "BH01462",
+        "line": 6,
+        "word_in_line": 75,
+        "instances": 10
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 12,
+        "pin": "AB00091",
+        "line": 9,
+        "word_in_line": 42,
+        "instances": 9
+      }
+    },
+    "5D09CFC": {
+      "any": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH03909",
+        "line": 2,
+        "word_in_line": 20,
+        "instances": 4
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH03909",
+        "line": 2,
+        "word_in_line": 20,
+        "instances": 3
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH03909",
+        "line": 2,
+        "word_in_line": 20,
+        "instances": 4
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "AB03558",
+        "line": 1,
+        "word_in_line": 106,
+        "instances": 1
+      }
+    },
+    "BE950E4": {
+      "any": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00004",
+        "line": 754,
+        "word_in_line": 7,
+        "instances": 374
+      },
+      "BB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00004",
+        "line": 754,
+        "word_in_line": 7,
+        "instances": 116
+      },
+      "different_family": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BB00004",
+        "line": 754,
+        "word_in_line": 7,
+        "instances": 374
+      },
+      "BH": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "BH00383",
+        "line": 17,
+        "word_in_line": 36,
+        "instances": 242
+      },
+      "AB": {
+        "length": 3,
+        "span_position": 13,
+        "pin": "AB00089",
+        "line": 7,
+        "word_in_line": 14,
+        "instances": 16
+      }
+    },
+    "CAF0C1F": {}
+  },
+  "question_frame": {
+    "pattern": "Within one paragraph, هل then one through twelve words then لا and a word of 3 or more letters beginning with waw. Only the first qualifying لا per هل. Proximity heuristic, includes false positives. Less than three consecutive words of literal prose reuse has no entry in the overlap scan.",
+    "counts": {
+      "BB": {
+        "possible": 13
+      },
+      "BH": {
+        "possible": 310,
+        "lawh": 1,
+        "lawh_mahfuz": 1
+      },
+      "AB": {
+        "possible": 13
+      }
+    },
+    "examples": {
+      "BB": [
+        [
+          "BB00005",
+          437,
+          38,
+          44,
+          "ومثل"
+        ],
+        [
+          "BB00163",
+          11,
+          8,
+          16,
+          "وعزتك"
+        ],
+        [
+          "BB00163",
+          11,
+          27,
+          31,
+          "وعزتك"
+        ],
+        [
+          "BB00012",
+          220,
+          20,
+          26,
+          "ولا"
+        ],
+        [
+          "BB00085",
+          12,
+          32,
+          44,
+          "وكتاب"
+        ],
+        [
+          "BB00109",
+          8,
+          34,
+          44,
+          "وعزتك"
+        ]
+      ],
+      "BH": [
+        [
+          "BH00217",
+          24,
+          51,
+          63,
+          "ونفسه"
+        ],
+        [
+          "BH00518",
+          13,
+          42,
+          52,
+          "ونفسه"
+        ],
+        [
+          "BH00907",
+          7,
+          90,
+          98,
+          "وربنا"
+        ],
+        [
+          "BH01527",
+          4,
+          58,
+          64,
+          "ورب"
+        ],
+        [
+          "BH01558",
+          11,
+          11,
+          17,
+          "ونفسه"
+        ],
+        [
+          "BH01558",
+          11,
+          19,
+          24,
+          "وجماله"
+        ],
+        [
+          "BH00875",
+          1,
+          8,
+          13,
+          "وربك"
+        ],
+        [
+          "BH00875",
+          3,
+          49,
+          53,
+          "وربي"
+        ],
+        [
+          "BH00875",
+          4,
+          37,
+          40,
+          "وربكم"
+        ],
+        [
+          "BH00875",
+          6,
+          1,
+          10,
+          "ومظهر"
+        ],
+        [
+          "BH00875",
+          7,
+          9,
+          14,
+          "ومالك"
+        ],
+        [
+          "BH00875",
+          10,
+          21,
+          24,
+          "وربك"
+        ],
+        [
+          "BH00875",
+          14,
+          16,
+          21,
+          "ولوح"
+        ],
+        [
+          "BH00875",
+          16,
+          17,
+          23,
+          "ورب"
+        ],
+        [
+          "BH00875",
+          16,
+          27,
+          36,
+          "وفاطر"
+        ]
+      ],
+      "AB": [
+        [
+          "AB05960",
+          1,
+          41,
+          47,
+          "وربكم"
+        ],
+        [
+          "AB09000",
+          2,
+          1,
+          7,
+          "والله"
+        ],
+        [
+          "AB00023",
+          6,
+          8,
+          18,
+          "وحضرة"
+        ],
+        [
+          "AB05375",
+          3,
+          1,
+          7,
+          "والله"
+        ],
+        [
+          "AB07447",
+          2,
+          3,
+          7,
+          "ولكنني"
+        ],
+        [
+          "AB00083",
+          11,
+          23,
+          31,
+          "والذي"
+        ]
+      ]
+    }
+  },
+  "hidden": {
+    "pin": "BH00113",
+    "brl_sha256": "fdb9d60b21f6becf690bffc270c590ff0623d00cef923259699f9350ebd943f0",
+    "source_span": [
+      1212,
+      1310
+    ],
+    "lines": [
+      [
+        31,
+        31
+      ],
+      [
+        32,
+        18
+      ]
+    ],
+    "brl_positions": [
+      2817,
+      2824,
+      2831,
+      2838,
+      2845,
+      2852,
+      2859,
+      2866,
+      2873,
+      2880,
+      2887,
+      2894,
+      2901,
+      2908,
+      2915
+    ],
+    "brl_sayings": [
+      29,
+      30
+    ],
+    "brl_ids": [
+      "422038150",
+      "548550235",
+      "321896331"
+    ],
+    "changed": [
+      [
+        1294,
+        "بندهٴ",
+        "بنده",
+        false
+      ]
+    ],
+    "identical": 15
+  }
+}

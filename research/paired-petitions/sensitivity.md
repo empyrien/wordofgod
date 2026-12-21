@@ -1,0 +1,5 @@
+# What if the connector is إذ?
+
+After inspecting the failures in the three-position reading, I saw that the parser left the first position blank even when it contained a clear noun. In Yellow an intervening اذ blocked the modifier check in 27 rows. I had seen the word in the initial four-paragraph sample and did not include it in the plan. Keep the original results. Test exactly one addition, recognizing standalone اذ along with و immediately before كل in all four prayers. Compare the votes to the version already scored. No other change, no correction with the alphabet, no claim of a fresh test. An improved score would measure the effect of the parser.
+
+Also record the following illustration for BB00038. Within each of the 17 digitally paired rows only, emit one letter on agreement and **both letters in order** on disagreement. This rule was suggested by inspecting the two known gaps. A mismatch in an intact row would insert an unwanted letter. Count disagreements from this procedure on the outer slots of the four prayers with the new connector accepted. Count missing slots separately. Do not assume a transcription error on the basis of a mismatch alone.

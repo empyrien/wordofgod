@@ -1,0 +1,1368 @@
+{
+  "lengths": {
+    "linked": {
+      "4": 3,
+      "0": 6,
+      "2": 5,
+      "3": 11,
+      "5": 2,
+      "1": 1
+    },
+    "order": {
+      "0": 4,
+      "4": 9,
+      "3": 5,
+      "1": 3,
+      "5": 2,
+      "2": 4,
+      "6": 1
+    },
+    "other": {
+      "3": 8,
+      "4": 2,
+      "0": 7,
+      "2": 8,
+      "5": 3
+    },
+    "ordinary": {
+      "5": 4,
+      "8": 15,
+      "6": 4,
+      "7": 1,
+      "3": 2,
+      "4": 2
+    }
+  },
+  "spans": {
+    "linked": {},
+    "order": {
+      "score": 1
+    },
+    "other": {},
+    "ordinary": {
+      "hash": 10,
+      "score": 10
+    }
+  },
+  "ranking": [
+    [
+      "41fb408a01",
+      6,
+      5,
+      12,
+      -29269
+    ],
+    [
+      "c4fa514436",
+      17,
+      5,
+      11,
+      -43940
+    ],
+    [
+      "895926bb16",
+      12,
+      4,
+      16,
+      28101
+    ],
+    [
+      "36de9ca122",
+      15,
+      4,
+      16,
+      25355
+    ],
+    [
+      "3a492daa62",
+      1,
+      4,
+      16,
+      -41124
+    ],
+    [
+      "66522808c5",
+      8,
+      3,
+      16,
+      44151
+    ],
+    [
+      "085e8cb097",
+      11,
+      3,
+      16,
+      29870
+    ],
+    [
+      "d448121c18",
+      16,
+      3,
+      16,
+      6188
+    ],
+    [
+      "547846e10d",
+      5,
+      3,
+      16,
+      -5916
+    ],
+    [
+      "035e170758",
+      27,
+      3,
+      16,
+      -13988
+    ],
+    [
+      "8248dbcccc",
+      25,
+      3,
+      16,
+      -22565
+    ],
+    [
+      "802b4bdc0c",
+      28,
+      3,
+      16,
+      -23094
+    ],
+    [
+      "d41cfe8a7d",
+      18,
+      3,
+      11,
+      -26904
+    ],
+    [
+      "134e7af6d2",
+      9,
+      3,
+      16,
+      -27964
+    ],
+    [
+      "872297d91c",
+      20,
+      3,
+      9,
+      -36204
+    ],
+    [
+      "b544f8f6c0",
+      22,
+      3,
+      11,
+      -52645
+    ],
+    [
+      "101f1e8858",
+      19,
+      2,
+      14,
+      787
+    ],
+    [
+      "49c02bdad1",
+      4,
+      2,
+      16,
+      -19593
+    ],
+    [
+      "1045946c38",
+      23,
+      2,
+      9,
+      -28457
+    ],
+    [
+      "dccd98643e",
+      14,
+      2,
+      16,
+      -39440
+    ],
+    [
+      "68f3568f3e",
+      26,
+      2,
+      16,
+      -98406
+    ],
+    [
+      "f6763bfb8f",
+      24,
+      1,
+      16,
+      -32822
+    ],
+    [
+      "56db096822",
+      7,
+      0,
+      16,
+      50861
+    ],
+    [
+      "6b86db7faf",
+      3,
+      0,
+      16,
+      4434
+    ],
+    [
+      "f2bf634b2d",
+      10,
+      0,
+      16,
+      -13305
+    ],
+    [
+      "cb9c3cd343",
+      2,
+      0,
+      16,
+      -23558
+    ],
+    [
+      "83bc565a15",
+      21,
+      0,
+      11,
+      -27373
+    ],
+    [
+      "9380c1e038",
+      13,
+      0,
+      16,
+      -32434
+    ]
+  ],
+  "items": {
+    "3a492daa62": {
+      "n": 1,
+      "role": "linked",
+      "bounds": [
+        2,
+        5
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "41e63d85c7": {
+      "n": 1,
+      "role": "order",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "2248e7d3b7": {
+      "n": 1,
+      "role": "other",
+      "bounds": [
+        2,
+        4
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "a25851e8a3": {
+      "n": 1,
+      "role": "ordinary",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 4
+    },
+    "cb9c3cd343": {
+      "n": 2,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "5c1b19343a": {
+      "n": 2,
+      "role": "order",
+      "bounds": [
+        3,
+        6
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "6b4d377ae2": {
+      "n": 2,
+      "role": "other",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "bb0ce3cfab": {
+      "n": 2,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "6b86db7faf": {
+      "n": 3,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "7eaada3c3d": {
+      "n": 3,
+      "role": "order",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "e905d5f020": {
+      "n": 3,
+      "role": "other",
+      "bounds": [
+        3,
+        5
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "5b2758baff": {
+      "n": 3,
+      "role": "ordinary",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 4
+    },
+    "49c02bdad1": {
+      "n": 4,
+      "role": "linked",
+      "bounds": [
+        6,
+        7
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "0f539cfff6": {
+      "n": 4,
+      "role": "order",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "6b2927a72a": {
+      "n": 4,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "295cc59176": {
+      "n": 4,
+      "role": "ordinary",
+      "bounds": [
+        3,
+        8
+      ],
+      "length": 6,
+      "adjacent": 5
+    },
+    "547846e10d": {
+      "n": 5,
+      "role": "linked",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 2
+    },
+    "3f1945e25a": {
+      "n": 5,
+      "role": "order",
+      "bounds": [
+        5,
+        7
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "7dc593af0f": {
+      "n": 5,
+      "role": "other",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 2
+    },
+    "3fd17efafa": {
+      "n": 5,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        6
+      ],
+      "length": 6,
+      "adjacent": 5
+    },
+    "41fb408a01": {
+      "n": 6,
+      "role": "linked",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 1
+    },
+    "ddd23be450": {
+      "n": 6,
+      "role": "order",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "4bc47acc81": {
+      "n": 6,
+      "role": "other",
+      "bounds": [
+        5,
+        6
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "22f793a4e7": {
+      "n": 6,
+      "role": "ordinary",
+      "bounds": [
+        2,
+        8
+      ],
+      "length": 7,
+      "adjacent": 6
+    },
+    "56db096822": {
+      "n": 7,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "ba09f99492": {
+      "n": 7,
+      "role": "order",
+      "bounds": [
+        4,
+        7
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "eae6be72ac": {
+      "n": 7,
+      "role": "other",
+      "bounds": [
+        1,
+        5
+      ],
+      "length": 5,
+      "adjacent": 1
+    },
+    "1883fa2490": {
+      "n": 7,
+      "role": "ordinary",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 4
+    },
+    "66522808c5": {
+      "n": 8,
+      "role": "linked",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 2
+    },
+    "d4998b67fc": {
+      "n": 8,
+      "role": "order",
+      "bounds": [
+        2,
+        4
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "ce4b2f247f": {
+      "n": 8,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "28a68abe05": {
+      "n": 8,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "134e7af6d2": {
+      "n": 9,
+      "role": "linked",
+      "bounds": [
+        3,
+        5
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "90e72b3c9a": {
+      "n": 9,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "cc83fd6ccd": {
+      "n": 9,
+      "role": "other",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "58ff4e2c9b": {
+      "n": 9,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "f2bf634b2d": {
+      "n": 10,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "d4fc330372": {
+      "n": 10,
+      "role": "order",
+      "bounds": [
+        6,
+        6
+      ],
+      "length": 1,
+      "adjacent": 0
+    },
+    "47f72d518d": {
+      "n": 10,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "1f690080e0": {
+      "n": 10,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        6
+      ],
+      "length": 6,
+      "adjacent": 5
+    },
+    "085e8cb097": {
+      "n": 11,
+      "role": "linked",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 1
+    },
+    "ea13ee2370": {
+      "n": 11,
+      "role": "order",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "c0866679dc": {
+      "n": 11,
+      "role": "other",
+      "bounds": [
+        6,
+        7
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "a7fc63170a": {
+      "n": 11,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 2
+    },
+    "895926bb16": {
+      "n": 12,
+      "role": "linked",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "593b25ba61": {
+      "n": 12,
+      "role": "order",
+      "bounds": [
+        1,
+        5
+      ],
+      "length": 5,
+      "adjacent": 0
+    },
+    "fa6bbac0e2": {
+      "n": 12,
+      "role": "other",
+      "bounds": [
+        5,
+        6
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "6886f8fe81": {
+      "n": 12,
+      "role": "ordinary",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 3
+    },
+    "9380c1e038": {
+      "n": 13,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "55aa350035": {
+      "n": 13,
+      "role": "order",
+      "bounds": [
+        2,
+        3
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "db8c389213": {
+      "n": 13,
+      "role": "other",
+      "bounds": [
+        7,
+        8
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "aa2be334cc": {
+      "n": 13,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "dccd98643e": {
+      "n": 14,
+      "role": "linked",
+      "bounds": [
+        7,
+        8
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "491226c8f1": {
+      "n": 14,
+      "role": "order",
+      "bounds": [
+        2,
+        6
+      ],
+      "length": 5,
+      "adjacent": 0
+    },
+    "a5c5368dbf": {
+      "n": 14,
+      "role": "other",
+      "bounds": [
+        2,
+        4
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "5a9224dece": {
+      "n": 14,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "36de9ca122": {
+      "n": 15,
+      "role": "linked",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "4494399800": {
+      "n": 15,
+      "role": "order",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "0c05660e53": {
+      "n": 15,
+      "role": "other",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 0
+    },
+    "b481e50fb3": {
+      "n": 15,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "d448121c18": {
+      "n": 16,
+      "role": "linked",
+      "bounds": [
+        4,
+        6
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "70533f8bfc": {
+      "n": 16,
+      "role": "order",
+      "bounds": [
+        4,
+        4
+      ],
+      "length": 1,
+      "adjacent": 0
+    },
+    "9269b42472": {
+      "n": 16,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "24dbb18404": {
+      "n": 16,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "c4fa514436": {
+      "n": 17,
+      "role": "linked",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 0
+    },
+    "000c739494": {
+      "n": 17,
+      "role": "order",
+      "bounds": [
+        4,
+        4
+      ],
+      "length": 1,
+      "adjacent": 0
+    },
+    "3ab6266d61": {
+      "n": 17,
+      "role": "other",
+      "bounds": [
+        4,
+        5
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "bcf0bfe496": {
+      "n": 17,
+      "role": "ordinary",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 3
+    },
+    "d41cfe8a7d": {
+      "n": 18,
+      "role": "linked",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "1bdb297de0": {
+      "n": 18,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "aedb090dbe": {
+      "n": 18,
+      "role": "other",
+      "bounds": [
+        2,
+        4
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "69ae68d5e2": {
+      "n": 18,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "101f1e8858": {
+      "n": 19,
+      "role": "linked",
+      "bounds": [
+        7,
+        8
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "1c3f60bc68": {
+      "n": 19,
+      "role": "order",
+      "bounds": [
+        4,
+        6
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "2b01daf2fe": {
+      "n": 19,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "817ce60d67": {
+      "n": 19,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "872297d91c": {
+      "n": 20,
+      "role": "linked",
+      "bounds": [
+        6,
+        8
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "d9374458f7": {
+      "n": 20,
+      "role": "order",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "ee3469c387": {
+      "n": 20,
+      "role": "other",
+      "bounds": [
+        4,
+        5
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "45b0888ac0": {
+      "n": 20,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "83bc565a15": {
+      "n": 21,
+      "role": "linked",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "d8401cef2f": {
+      "n": 21,
+      "role": "order",
+      "bounds": [
+        1,
+        2
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "c26c7b965f": {
+      "n": 21,
+      "role": "other",
+      "bounds": [
+        5,
+        8
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "de3d887bc7": {
+      "n": 21,
+      "role": "ordinary",
+      "bounds": [
+        4,
+        8
+      ],
+      "length": 5,
+      "adjacent": 4
+    },
+    "b544f8f6c0": {
+      "n": 22,
+      "role": "linked",
+      "bounds": [
+        4,
+        6
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "aa0449eafc": {
+      "n": 22,
+      "role": "order",
+      "bounds": [
+        6,
+        7
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "bacb8713a4": {
+      "n": 22,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "6c1f4dfd28": {
+      "n": 22,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "1045946c38": {
+      "n": 23,
+      "role": "linked",
+      "bounds": [
+        1,
+        2
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "3fb90e6745": {
+      "n": 23,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "6ff2ba79cb": {
+      "n": 23,
+      "role": "other",
+      "bounds": [
+        3,
+        7
+      ],
+      "length": 5,
+      "adjacent": 0
+    },
+    "79a34e7cea": {
+      "n": 23,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "f6763bfb8f": {
+      "n": 24,
+      "role": "linked",
+      "bounds": [
+        5,
+        5
+      ],
+      "length": 1,
+      "adjacent": 0
+    },
+    "d4897e0527": {
+      "n": 24,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "ba2d837daa": {
+      "n": 24,
+      "role": "other",
+      "bounds": [
+        3,
+        5
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "3610f6da50": {
+      "n": 24,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "8248dbcccc": {
+      "n": 25,
+      "role": "linked",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "5dca8d98a9": {
+      "n": 25,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "17909cee56": {
+      "n": 25,
+      "role": "other",
+      "bounds": [
+        1,
+        3
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "f9d0048906": {
+      "n": 25,
+      "role": "ordinary",
+      "bounds": [
+        2,
+        4
+      ],
+      "length": 3,
+      "adjacent": 2
+    },
+    "68f3568f3e": {
+      "n": 26,
+      "role": "linked",
+      "bounds": [
+        3,
+        4
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "75eb4a20f6": {
+      "n": 26,
+      "role": "order",
+      "bounds": [
+        4,
+        5
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "7f942182a1": {
+      "n": 26,
+      "role": "other",
+      "bounds": [
+        6,
+        7
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "633cb6c7fb": {
+      "n": 26,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    },
+    "035e170758": {
+      "n": 27,
+      "role": "linked",
+      "bounds": [
+        3,
+        5
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "0c8a8e5682": {
+      "n": 27,
+      "role": "order",
+      "bounds": [
+        1,
+        4
+      ],
+      "length": 4,
+      "adjacent": 0
+    },
+    "38be591dbd": {
+      "n": 27,
+      "role": "other",
+      "bounds": [
+        0,
+        0
+      ],
+      "length": 0,
+      "adjacent": 0
+    },
+    "a8ba254988": {
+      "n": 27,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        6
+      ],
+      "length": 6,
+      "adjacent": 5
+    },
+    "802b4bdc0c": {
+      "n": 28,
+      "role": "linked",
+      "bounds": [
+        4,
+        6
+      ],
+      "length": 3,
+      "adjacent": 0
+    },
+    "0afb9c88b4": {
+      "n": 28,
+      "role": "order",
+      "bounds": [
+        3,
+        8
+      ],
+      "length": 6,
+      "adjacent": 0,
+      "matches": []
+    },
+    "017bbf0f9c": {
+      "n": 28,
+      "role": "other",
+      "bounds": [
+        6,
+        7
+      ],
+      "length": 2,
+      "adjacent": 0
+    },
+    "3bd53c2abe": {
+      "n": 28,
+      "role": "ordinary",
+      "bounds": [
+        1,
+        8
+      ],
+      "length": 8,
+      "adjacent": 7
+    }
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "BB": {
+    "extended": {
+      "plain": {
+        "اسم": 29,
+        "اسماء": 2,
+        "اعداد": 13,
+        "ايام": 1,
+        "باب": 1,
+        "حرف": 8,
+        "حروف": 78,
+        "عدد": 81,
+        "واحد": 39,
+        "يوم": 5
+      },
+      "prefix": {
+        "اسم": 2,
+        "حروف": 9,
+        "عدد": 3,
+        "واحد": 4,
+        "يوم": 1
+      }
+    },
+    "five": {
+      "plain": {
+        "اسم": 10,
+        "اسماء": 1,
+        "اعداد": 2,
+        "حروف": 47,
+        "عدد": 18,
+        "يوم": 1
+      },
+      "prefix": {
+        "اسم": 1,
+        "حروف": 6
+      }
+    }
+  },
+  "BH": {
+    "extended": {
+      "plain": {
+        "اسماء": 4,
+        "ايام": 7,
+        "حرف": 7,
+        "حروف": 1,
+        "عدد": 3,
+        "واحد": 42,
+        "يوم": 2
+      },
+      "prefix": {
+        "اسم": 10,
+        "اعداد": 1,
+        "ايام": 1,
+        "حرف": 3
+      }
+    },
+    "five": {
+      "plain": {
+        "حرف": 7,
+        "حروف": 1,
+        "واحد": 1
+      },
+      "prefix": {
+        "اسم": 3,
+        "حرف": 3
+      }
+    }
+  },
+  "fixed_all": {
+    "articles": 0,
+    "assumed_shadda": 7,
+    "count_wa": 36,
+    "final_ya_as_alif": 15,
+    "literal": 36,
+    "n": 37,
+    "omit_hamza": 36,
+    "primary": 36,
+    "pronounced": 36
+  },
+  "fixed_later": {
+    "articles": 0,
+    "assumed_shadda": 6,
+    "count_wa": 31,
+    "final_ya_as_alif": 13,
+    "literal": 31,
+    "n": 32,
+    "omit_hamza": 31,
+    "primary": 31,
+    "pronounced": 31
+  },
+  "fixed_prediction": {
+    "11": {
+      "الاواب": 1,
+      "البهاج": 6
+    },
+    "14": {
+      "الوهاب": 7
+    },
+    "16": {
+      "البدي": 6
+    },
+    "17": {
+      "البهي": 6
+    },
+    "18": {
+      "الحي": 6
+    }
+  },
+  "gemset": [
+    [
+      8,
+      5,
+      147
+    ]
+  ],
+  "has_gate": {
+    "articles": 63,
+    "assumed_shadda": 100,
+    "count_wa": 137,
+    "final_ya_as_alif": 117,
+    "n": 146,
+    "omit_hamza": 133,
+    "primary": 138,
+    "pronounced": 118
+  },
+  "letter": {
+    "articles": 20,
+    "assumed_shadda": 20,
+    "count_wa": 20,
+    "final_ya_as_alif": 20,
+    "n": 22,
+    "omit_hamza": 20,
+    "primary": 20,
+    "pronounced": 0
+  },
+  "mismatches": [
+    [
+      2,
+      7,
+      28,
+      "الابدي",
+      17
+    ],
+    [
+      6,
+      5,
+      106,
+      "الدال",
+      4
+    ],
+    [
+      6,
+      6,
+      107,
+      "الاد",
+      5
+    ],
+    [
+      6,
+      7,
+      108,
+      "الواو",
+      6
+    ],
+    [
+      6,
+      8,
+      109,
+      "الابد",
+      7
+    ],
+    [
+      6,
+      9,
+      110,
+      "الجاد",
+      8
+    ],
+    [
+      6,
+      10,
+      111,
+      "البهاء",
+      9
+    ],
+    [
+      6,
+      11,
+      112,
+      "الاواب",
+      10
+    ]
+  ],
+  "missing": {
+    "1": [
+      19
+    ],
+    "8": [
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "name": {
+    "articles": 0,
+    "assumed_shadda": 37,
+    "count_wa": 74,
+    "final_ya_as_alif": 53,
+    "n": 80,
+    "omit_hamza": 69,
+    "primary": 74,
+    "pronounced": 74
+  },
+  "nineteen": {
+    "articles": 0,
+    "assumed_shadda": 6,
+    "count_wa": 6,
+    "final_ya_as_alif": 6,
+    "n": 6,
+    "omit_hamza": 6,
+    "primary": 6,
+    "pronounced": 6
+  },
+  "openers": 145,
+  "ordinal": {
+    "articles": 44,
+    "assumed_shadda": 44,
+    "count_wa": 44,
+    "final_ya_as_alif": 44,
+    "n": 44,
+    "omit_hamza": 44,
+    "primary": 44,
+    "pronounced": 44
+  },
+  "results_by_head": {
+    "الاب": [
+      "name",
+      3,
+      4,
+      4
+    ],
+    "الابد": [
+      "name",
+      7,
+      5,
+      4
+    ],
+    "الابدي": [
+      "name",
+      17,
+      1,
+      0
+    ],
+    "الاحد": [
+      "name",
+      13,
+      7,
+      7
+    ],
+    "الاد": [
+      "name",
+      5,
+      5,
+      4
+    ],
+    "الالف": [
+      "letter",
+      1,
+      3,
+      3
+    ],
+    "الاواب": [
+      "name",
+      10,
+      6,
+      5
+    ],
+    "الاول": [
+      "ordinal",
+      1,
+      5,
+      5
+    ],
+    "الباء": [
+      "letter",
+      2,
+      2,
+      2
+    ],
+    "البدي": [
+      "name",
+      16,
+      7,
+      7
+    ],
+    "البهاء": [
+      "name",
+      9,
+      6,
+      5
+    ],
+    "البهاج": [
+      "name",
+      11,
+      7,
+      7
+    ],
+    "البهي": [
+      "name",
+      17,
+      7,
+      7
+    ],
+    "التاسع": [
+      "ordinal",
+      9,
+      2,
+      2
+    ],
+    "الثالث": [
+      "ordinal",
+      3,
+      2,
+      2
+    ],
+    "الثالث من بعد العشر": [
+      "ordinal",
+      13,
+      1,
+      1
+    ],
+    "الثامن": [
+      "ordinal",
+      8,
+      2,
+      2
+    ],
+    "الثاني": [
+      "ordinal",
+      2,
+      6,
+      6
+    ],
+    "الثاني بعد العشر": [
+      "ordinal",
+      12,
+      2,
+      2
+    ],
+    "الثاني من بعد العشر": [
+      "ordinal",
+      12,
+      4,
+      4
+    ],
+    "الثاني والعشر": [
+      "ordinal",
+      12,
+      2,
+      2
+    ],
+    "الجاد": [
+      "name",
+      8,
+      4,
+      3
+    ],
+    "الجاد والابد": [
+      "sum",
+      15,
+      1,
+      1
+    ],
+    "الجيم": [
+      "letter",
+      3,
+      2,
+      2
+    ],
+    "الحاء": [
+      "letter",
+      8,
+      2,
+      2
+    ],
+    "الحي": [
+      "name",
+      18,
+      7,
+      7
+    ],
+    "الخامس": [
+      "ordinal",
+      5,
+      2,
+      2
+    ],
+    "الخامس من بعد العشر": [
+      "ordinal",
+      15,
+      7,
+      7
+    ],
+    "الدال": [
+      "letter",
+      4,
+      7,
+      6
+    ],
+    "الرابع": [
+      "ordinal",
+      4,
+      2,
+      2
+    ],
+    "السابع": [
+      "ordinal",
+      7,
+      2,
+      2
+    ],
+    "السادس": [
+      "ordinal",
+      6,
+      3,
+      3
+    ],
+    "العاشر": [
+      "ordinal",
+      10,
+      2,
+      2
+    ],
+    "الهاء": [
+      "letter",
+      5,
+      1,
+      1
+    ],
+    "الواحد": [
+      "name",
+      19,
+      6,
+      6
+    ],
+    "الواو": [
+      "letter",
+      6,
+      5,
+      4
+    ],
+    "الوهاب": [
+      "name",
+      14,
+      8,
+      8
+    ]
+  },
+  "sum": {
+    "articles": 0,
+    "assumed_shadda": 0,
+    "count_wa": 0,
+    "final_ya_as_alif": 1,
+    "n": 1,
+    "omit_hamza": 1,
+    "primary": 1,
+    "pronounced": 1
+  },
+  "total": {
+    "articles": 64,
+    "assumed_shadda": 101,
+    "count_wa": 138,
+    "final_ya_as_alif": 118,
+    "n": 147,
+    "omit_hamza": 134,
+    "primary": 139,
+    "pronounced": 119
+  },
+  "unit_1": {
+    "articles": 13,
+    "assumed_shadda": 14,
+    "count_wa": 18,
+    "final_ya_as_alif": 15,
+    "n": 18,
+    "omit_hamza": 18,
+    "primary": 18,
+    "pronounced": 18
+  },
+  "unit_2": {
+    "articles": 6,
+    "assumed_shadda": 12,
+    "count_wa": 18,
+    "final_ya_as_alif": 15,
+    "n": 19,
+    "omit_hamza": 17,
+    "primary": 18,
+    "pronounced": 16
+  },
+  "unit_3": {
+    "articles": 9,
+    "assumed_shadda": 14,
+    "count_wa": 19,
+    "final_ya_as_alif": 16,
+    "n": 19,
+    "omit_hamza": 18,
+    "primary": 19,
+    "pronounced": 13
+  },
+  "unit_4": {
+    "articles": 7,
+    "assumed_shadda": 14,
+    "count_wa": 19,
+    "final_ya_as_alif": 16,
+    "n": 19,
+    "omit_hamza": 18,
+    "primary": 19,
+    "pronounced": 16
+  },
+  "unit_5": {
+    "articles": 12,
+    "assumed_shadda": 15,
+    "count_wa": 19,
+    "final_ya_as_alif": 16,
+    "n": 19,
+    "omit_hamza": 19,
+    "primary": 19,
+    "pronounced": 19
+  },
+  "unit_6": {
+    "articles": 6,
+    "assumed_shadda": 9,
+    "count_wa": 12,
+    "final_ya_as_alif": 9,
+    "n": 19,
+    "omit_hamza": 12,
+    "primary": 12,
+    "pronounced": 10
+  },
+  "unit_7": {
+    "articles": 5,
+    "assumed_shadda": 12,
+    "count_wa": 18,
+    "final_ya_as_alif": 16,
+    "n": 19,
+    "omit_hamza": 18,
+    "primary": 19,
+    "pronounced": 15
+  },
+  "unit_8": {
+    "articles": 6,
+    "assumed_shadda": 11,
+    "count_wa": 15,
+    "final_ya_as_alif": 15,
+    "n": 15,
+    "omit_hamza": 14,
+    "primary": 15,
+    "pronounced": 12
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "5": {
+    "as_good_or_better": {
+      "adjacent_pairs": 12,
+      "boundaries": 19,
+      "new_triples": 4,
+      "triples": 4,
+      "word_boundaries": 1,
+      "word_pairs": 1,
+      "word_triples": 1
+    },
+    "at": {
+      "adjacent_pairs": 18,
+      "boundaries": 9,
+      "new_triples": 1,
+      "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4 8/320/4.5.3",
+      "triples": 4,
+      "word_boundaries": 9,
+      "word_pairs": 16,
+      "word_triples": 4
+    },
+    "tested": 73
+  },
+  "7": {
+    "as_good_or_better": {
+      "adjacent_pairs": 121,
+      "boundaries": 121,
+      "new_triples": 121,
+      "triples": 121,
+      "word_boundaries": 121,
+      "word_pairs": 121,
+      "word_triples": 121
+    },
+    "at": {
+      "adjacent_pairs": 18,
+      "boundaries": 9,
+      "new_triples": 0,
+      "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4",
+      "triples": 3,
+      "word_boundaries": 7,
+      "word_pairs": 14,
+      "word_triples": 3
+    },
+    "tested": 121
+  },
+  "ideal_first_words": {
+    "adjacent_pairs": 18,
+    "boundaries": 9,
+    "new_triples": 0,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4",
+    "triples": 3,
+    "word_boundaries": 7,
+    "word_pairs": 14,
+    "word_triples": 3
+  },
+  "ideal_pi": {
+    "adjacent_pairs": 18,
+    "boundaries": 9,
+    "new_triples": 0,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4",
+    "triples": 3,
+    "word_boundaries": 7,
+    "word_pairs": 14,
+    "word_triples": 3
+  },
+  "ideal_printed": {
+    "adjacent_pairs": 15,
+    "boundaries": 10,
+    "new_triples": 0,
+    "triple_details": "2/144/8.6.5 4/240/7.6.4",
+    "triples": 2,
+    "word_boundaries": 6,
+    "word_pairs": 11,
+    "word_triples": 2
+  },
+  "interleaved": {
+    "adjacent_pairs": 16,
+    "boundaries": 9,
+    "new_triples": 1,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4 8/320/4.5.3",
+    "triples": 4,
+    "word_boundaries": 9,
+    "word_pairs": 15,
+    "word_triples": 4
+  },
+  "known_offsets": {
+    "adjacent_pairs": 18,
+    "boundaries": 9,
+    "new_triples": 1,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4 8/320/4.5.3",
+    "triples": 4,
+    "word_boundaries": 9,
+    "word_pairs": 16,
+    "word_triples": 4
+  },
+  "pi_direct": {
+    "adjacent_pairs": 16,
+    "boundaries": 9,
+    "new_triples": 4,
+    "triple_details": "1/96/7.11.3 2/144/9.11.1 4/240/10.11.2 8/320/2.1.3",
+    "triples": 4,
+    "word_boundaries": 0,
+    "word_pairs": 0,
+    "word_triples": 0
+  },
+  "pi_mixed": {
+    "adjacent_pairs": 16,
+    "boundaries": 9,
+    "new_triples": 1,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4 8/320/4.5.3",
+    "triples": 4,
+    "word_boundaries": 9,
+    "word_pairs": 15,
+    "word_triples": 4
+  },
+  "pi_reverse": {
+    "adjacent_pairs": 16,
+    "boundaries": 9,
+    "new_triples": 1,
+    "triple_details": "1/96/10.6.3 2/144/8.6.5 4/240/7.6.4 8/320/4.5.3",
+    "triples": 4,
+    "word_boundaries": 9,
+    "word_pairs": 15,
+    "word_triples": 4
+  }
+}

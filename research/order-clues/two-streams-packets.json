@@ -1,0 +1,1718 @@
+{
+  "sheets": {
+    "meadow": "aa4cd7abfde8d80107897eac889fa83d5a854417bea4b1a04bd1b5f0af67bf92",
+    "cloudbank": "c27f02bc3534a37cafad73ee7eea032e03b29bc887fac81c531326883900e101",
+    "lake": "8ec117485fcc39b4f9ffae94bc9806c1124f2765302c9807de1404556a6ec259",
+    "riverbank": "da6b53c9623e954a6f4e12364ddb9e6826353a5f025971d7322a6e380da2f2fb",
+    "star": "086947374199d47f63379222136a84082c63923e13337f06bfe1461e13e908a6",
+    "drum": "75943760589f57c1c1a1924b59e10c5ab11be1e80901ee2212a3d8f9cb793bf4",
+    "orange": "7d2b96683500dcd0cde7cae3ae0f68a765363641fc180fa83a422b2d705e9419",
+    "cherry": "a75eac556ba4a310e293830a987e4fadabefa6f7a60683d07904dd92f765a0c1",
+    "air": "afb53621c733a77b51bb91e7dc8746f14db2a2df29627968dad34c58194e251c",
+    "sky": "4c108215f99e1c946f9d7b6ed825101555ffcdba4f8bda67d95f7e4e70ddda4b"
+  },
+  "rows": [
+    {
+      "uid": "0F1B629921",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "58a5c1901b5e9ff153881f44bf4c2acadedf8f667aba65c797737f44821c26c6",
+      "pin": "BB00427",
+      "path": "weave1",
+      "group": "top",
+      "role": "actual",
+      "n": 5,
+      "positions": [
+        12,
+        17,
+        20,
+        25,
+        28,
+        33,
+        36,
+        41
+      ]
+    },
+    {
+      "uid": "FD87B5DF8F",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "b6fbe24fa867f3217c1c9bb52ad29ff573750150e56dab6c9f0a67ad3001acca",
+      "pin": "BB00427",
+      "path": "weave1",
+      "group": "top",
+      "role": "swap",
+      "n": 5,
+      "positions": [
+        12,
+        17,
+        28,
+        33,
+        20,
+        25,
+        36,
+        41
+      ]
+    },
+    {
+      "uid": "AB6172171D",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "99a6701d7c08597204c9d8c077a0bce04f072caee27001cbe08b03280c2865ab",
+      "pin": "BB00427",
+      "path": "weave1",
+      "group": "top",
+      "role": "other",
+      "n": 5,
+      "positions": [
+        20,
+        25,
+        28,
+        33,
+        12,
+        17,
+        36,
+        41
+      ]
+    },
+    {
+      "uid": "C8D5386EB6",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "ffa089c304649c6f5f73681f6f9e52f6c8d34a0b60263ffa8b3aa7e30531ea67",
+      "pin": "BB00427",
+      "path": "weave1",
+      "group": "top",
+      "role": "parallel",
+      "n": 5,
+      "positions": [
+        13,
+        16,
+        21,
+        24,
+        29,
+        32,
+        37,
+        40
+      ]
+    },
+    {
+      "uid": "BA88BC7F0D",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "f5c0392cf9d2f99509854cd7785cf206ffbcbd40edb9c6d9c6b4430bbe57403f",
+      "pin": "BB00411",
+      "path": "down1",
+      "group": "top",
+      "role": "actual",
+      "n": 2,
+      "positions": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36
+      ]
+    },
+    {
+      "uid": "B74D005567",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "c47d1d1ed717b353ae0f87511e084278cb64b4f38aed45532e083877848a9f27",
+      "pin": "BB00411",
+      "path": "down1",
+      "group": "top",
+      "role": "swap",
+      "n": 2,
+      "positions": [
+        8,
+        12,
+        24,
+        28,
+        16,
+        20,
+        32,
+        36
+      ]
+    },
+    {
+      "uid": "D034F26DDF",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "3fe024a87c631b3b29d27fe1f9ba6ebdc48c9c801f4710967e2f153decb51a96",
+      "pin": "BB00411",
+      "path": "down1",
+      "group": "top",
+      "role": "other",
+      "n": 2,
+      "positions": [
+        24,
+        28,
+        32,
+        36,
+        8,
+        12,
+        16,
+        20
+      ]
+    },
+    {
+      "uid": "6DF5BEB3FA",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "ed47831a6b123fb09943fd38b93ecf02858cce7ddeb511748a2834825a09512b",
+      "pin": "BB00250",
+      "path": "down2",
+      "group": "top",
+      "role": "actual",
+      "n": 2,
+      "positions": [
+        54,
+        62,
+        70,
+        78,
+        86,
+        94,
+        102,
+        110
+      ]
+    },
+    {
+      "uid": "C337BB394E",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "0a0a566a37ea8a617d70149929b67c95f3cc8f8962a7d7e71dfcabc8f27fc59d",
+      "pin": "BB00250",
+      "path": "down2",
+      "group": "top",
+      "role": "swap",
+      "n": 2,
+      "positions": [
+        54,
+        62,
+        86,
+        94,
+        70,
+        78,
+        102,
+        110
+      ]
+    },
+    {
+      "uid": "4C84BA2E5B",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "c23d28fcef725b12bdb2dbd504069614800f834d41ccfa07fafd2ac38d54d720",
+      "pin": "BB00250",
+      "path": "down2",
+      "group": "top",
+      "role": "other",
+      "n": 2,
+      "positions": [
+        70,
+        78,
+        86,
+        94,
+        54,
+        62,
+        102,
+        110
+      ]
+    },
+    {
+      "uid": "B1B7AB42C9",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "f4a7b797ff527e15037c61646425aa75d5c73557728807e2076b8cafbed72cdd",
+      "pin": "BB00250",
+      "path": "down2",
+      "group": "top",
+      "role": "parallel",
+      "n": 2,
+      "positions": [
+        53,
+        61,
+        69,
+        77,
+        85,
+        93,
+        101,
+        109
+      ]
+    },
+    {
+      "uid": "BC1ED8F1C8",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "0bbb898e87e4e12e26caf7ee899d1bb54f1e8f6df6fd36d2176784ee0deeadfc",
+      "pin": "BB00071",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 2,
+      "positions": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "uid": "810B528EF7",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "ac30c3e2a5d0ca8cc68dca4d240d5b7a20ebb96c5dad513e296c9b628f457394",
+      "pin": "BB00071",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 2,
+      "positions": [
+        75,
+        76,
+        79,
+        80,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    {
+      "uid": "D82F484338",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "e545299de60322ca6236efcd0bf7231927a8b0ad0f71550a9615cb9a6917d111",
+      "pin": "BB00071",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 2,
+      "positions": [
+        75,
+        76,
+        77,
+        78,
+        81,
+        82,
+        79,
+        80
+      ]
+    },
+    {
+      "uid": "4B1D497ACC",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "f11b3c3fd21105779009e0a153d789a22f18ccb380ee46111f27764be64eac6c",
+      "pin": "BB00005",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 220,
+      "positions": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "uid": "BAB5369FD6",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "b7ca1a5395d552a461c13a6edb3041543308b52d17726657f3affeee13974471",
+      "pin": "BB00005",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 220,
+      "positions": [
+        45,
+        46,
+        49,
+        50,
+        47,
+        48,
+        51,
+        52
+      ]
+    },
+    {
+      "uid": "8864A38E79",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "f6fe6978261b72f30e5ce80906c3d6f44205a79d1bcd43636c9bd9b6f743708a",
+      "pin": "BB00005",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 220,
+      "positions": [
+        45,
+        46,
+        51,
+        52,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "uid": "7C74F3BE52",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "53b5951701fdc417ed574dbc349970969a2210ef08c3719ac21ca6d84e85e894",
+      "pin": "BB00003",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 3739,
+      "positions": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "uid": "5DC0BF8C41",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "c65050dacbdf63d6d98f356ba1a0de82654ef5a2d228ec6ac8c11ba9d6d04f54",
+      "pin": "BB00003",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 3739,
+      "positions": [
+        93,
+        94,
+        97,
+        98,
+        95,
+        96,
+        99,
+        100
+      ]
+    },
+    {
+      "uid": "438B27A5C0",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "e248051124fa215404068fbdbd364ef76f0c2e08efdab7f6aec1016d3cbcbeda",
+      "pin": "BB00003",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 3739,
+      "positions": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        93,
+        94
+      ]
+    },
+    {
+      "uid": "517172F30E",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "af8952df70fbbb9ac2482185cca0f441ef02c32d4fcee3cfd08b54476ca78180",
+      "pin": "BB00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 183,
+      "positions": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "uid": "2D5D70FCEC",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "a56955ab2f84ae483cafea6befb182e997c3b7bdcefdfc8165f9cd007ff0cdbb",
+      "pin": "BB00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 183,
+      "positions": [
+        34,
+        35,
+        38,
+        39,
+        36,
+        37,
+        40,
+        41
+      ]
+    },
+    {
+      "uid": "8645AF8A8C",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "833a8403e380db9829cad3b215e94a4f08d0e6b76ebfa28712b7d0633b3245cc",
+      "pin": "BB00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 183,
+      "positions": [
+        36,
+        37,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "uid": "E67EE43BAE",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "7d5ede729658202591c60195b41d4aa924a76316f9ca353823a634e51510bcd4",
+      "pin": "BH00004",
+      "path": "down2",
+      "group": "top",
+      "role": "actual",
+      "n": 129,
+      "positions": [
+        49,
+        54,
+        59,
+        64,
+        69,
+        74,
+        79,
+        84
+      ]
+    },
+    {
+      "uid": "E7BE40B072",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "f6d9b668d635345d1218f0cd71d478b9a41d84e7ffb818e180aef48756bfb13f",
+      "pin": "BH00004",
+      "path": "down2",
+      "group": "top",
+      "role": "swap",
+      "n": 129,
+      "positions": [
+        49,
+        54,
+        69,
+        74,
+        59,
+        64,
+        79,
+        84
+      ]
+    },
+    {
+      "uid": "D53F878168",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "5356d9d580cb4b7aa0cfe1ded17621eb21eab39305623aea6d03189d87b70275",
+      "pin": "BH00004",
+      "path": "down2",
+      "group": "top",
+      "role": "other",
+      "n": 129,
+      "positions": [
+        69,
+        74,
+        79,
+        84,
+        49,
+        54,
+        59,
+        64
+      ]
+    },
+    {
+      "uid": "F49BFAC23E",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "59dc086ea063195e7bb8a999b04326726cd7c9ceb49d4bc7f91d00a59e71cb78",
+      "pin": "BH00004",
+      "path": "down2",
+      "group": "top",
+      "role": "parallel",
+      "n": 129,
+      "positions": [
+        48,
+        53,
+        58,
+        63,
+        68,
+        73,
+        78,
+        83
+      ]
+    },
+    {
+      "uid": "5EDCCE1BA9",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "72f2209bc6c0b51c6c7866ef15945a5dd827111c2f1d42fa422583f2015836a2",
+      "pin": "BH00181",
+      "path": "weave1",
+      "group": "top",
+      "role": "actual",
+      "n": 22,
+      "positions": [
+        3,
+        10,
+        15,
+        22,
+        27,
+        34,
+        39,
+        46
+      ]
+    },
+    {
+      "uid": "8E7ABF9426",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "0640bc4c664fc1179d242de7a19378a82cfe6f3126e868ab086ab77f9cb9efc7",
+      "pin": "BH00181",
+      "path": "weave1",
+      "group": "top",
+      "role": "swap",
+      "n": 22,
+      "positions": [
+        3,
+        10,
+        27,
+        34,
+        15,
+        22,
+        39,
+        46
+      ]
+    },
+    {
+      "uid": "A96CE7F4BD",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "fbf3ce7eac0d83aeeab44a3c4d9362bcee4263a0259a6a8832fa84222932fdc4",
+      "pin": "BH00181",
+      "path": "weave1",
+      "group": "top",
+      "role": "other",
+      "n": 22,
+      "positions": [
+        3,
+        10,
+        27,
+        34,
+        39,
+        46,
+        15,
+        22
+      ]
+    },
+    {
+      "uid": "E212FD2D72",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "c69c15c75edc82bc7f8aaa2b627073cebb83ca5d3fe6bd91921032f35558dddb",
+      "pin": "BH00181",
+      "path": "weave1",
+      "group": "top",
+      "role": "parallel",
+      "n": 22,
+      "positions": [
+        4,
+        9,
+        16,
+        21,
+        28,
+        33,
+        40,
+        45
+      ]
+    },
+    {
+      "uid": "FF039E4F61",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "797690a1f690afc44b788b9dfa119136a6db831e6c63f5d8eda0f78e6a4069c9",
+      "pin": "BH00181",
+      "path": "weave1",
+      "group": "top",
+      "role": "tail",
+      "n": 22,
+      "positions": [
+        51,
+        58,
+        63,
+        70,
+        75,
+        82,
+        87,
+        94
+      ]
+    },
+    {
+      "uid": "47A352E180",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "72f207b525f64219b93fc92c5aa8fb2b81e8b62719e1c0f5092be08459566421",
+      "pin": "BH08152",
+      "path": "down2",
+      "group": "top",
+      "role": "actual",
+      "n": 1,
+      "positions": [
+        16,
+        22,
+        28,
+        34,
+        40,
+        46,
+        52,
+        58
+      ]
+    },
+    {
+      "uid": "2D4348BEED",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "7cf5a7584ec717b14ac2e3675aabb01127f1c9ca60ba815261578c6d0ac2b893",
+      "pin": "BH08152",
+      "path": "down2",
+      "group": "top",
+      "role": "swap",
+      "n": 1,
+      "positions": [
+        16,
+        22,
+        40,
+        46,
+        28,
+        34,
+        52,
+        58
+      ]
+    },
+    {
+      "uid": "71510233F2",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "ab2f185a18fdb44c71db3cc4ebe3c5ec74c0aff05238a434cec93a23019ff15b",
+      "pin": "BH08152",
+      "path": "down2",
+      "group": "top",
+      "role": "other",
+      "n": 1,
+      "positions": [
+        40,
+        46,
+        16,
+        22,
+        28,
+        34,
+        52,
+        58
+      ]
+    },
+    {
+      "uid": "31E71D1D86",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "fee67484dd68f545fda303a3a30ef1f29276e0b218cbf6ad2dc3fe7013dc79b3",
+      "pin": "BH08152",
+      "path": "down2",
+      "group": "top",
+      "role": "parallel",
+      "n": 1,
+      "positions": [
+        13,
+        19,
+        25,
+        31,
+        37,
+        43,
+        49,
+        55
+      ]
+    },
+    {
+      "uid": "C290B852B8",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "cbda7a627a492994fc583bff61c4f4c54d7bd69dd3ad97128b87918a3b2ac63b",
+      "pin": "BH00181",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 20,
+      "positions": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ]
+    },
+    {
+      "uid": "9E98562699",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "baeca0e9d03738c07f88764b7c684dfe4ef96f18a05c542a64b64034bb2b7ccf",
+      "pin": "BH00181",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 20,
+      "positions": [
+        92,
+        93,
+        96,
+        97,
+        94,
+        95,
+        98,
+        99
+      ]
+    },
+    {
+      "uid": "B19BD012A1",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "86459a6350d43e015348fc450fb8ca603ff1a21212d0024a04fbae4acb79f567",
+      "pin": "BH00181",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 20,
+      "positions": [
+        96,
+        97,
+        92,
+        93,
+        94,
+        95,
+        98,
+        99
+      ]
+    },
+    {
+      "uid": "7FFD5CE2A4",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "fbd8517ae3635aae8cb61653a415da9dc1134ff9c4758bd7f130a6f3ba3e20de",
+      "pin": "BH00248",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 8,
+      "positions": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "uid": "C54A7A33ED",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "c81321e8c3d2e3745d005026e3c2d18b99eac5d301274d1931af8de5de92e155",
+      "pin": "BH00248",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 8,
+      "positions": [
+        53,
+        54,
+        57,
+        58,
+        55,
+        56,
+        59,
+        60
+      ]
+    },
+    {
+      "uid": "3C65900624",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "e9b0704532afbe72e9ede4018a8b06f365aad1777216343fecca6581e20367e1",
+      "pin": "BH00248",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 8,
+      "positions": [
+        59,
+        60,
+        57,
+        58,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "uid": "57D0BFA1EA",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "d112db8450b1e514b9778b68ac975e5b80bd5551f14979438249d0f43db0e6b0",
+      "pin": "BH00290",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 10,
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "uid": "B1A59216EE",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "1f6cb97d57d607695c4261252ac2f0011f110333b2389b9d0ac85c5e6879e771",
+      "pin": "BH00290",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 10,
+      "positions": [
+        16,
+        17,
+        20,
+        21,
+        18,
+        19,
+        22,
+        23
+      ]
+    },
+    {
+      "uid": "78315DAF99",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "9eb374828ccadf0c4d5c64dd195b14ba80da2937127e9283e1c893b5bdd774c7",
+      "pin": "BH00290",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 10,
+      "positions": [
+        22,
+        23,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "uid": "FB029F69FC",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "e8e9a951d87abe7d83ffb492ca409507e9dd8d620a88f98d16379913941361dc",
+      "pin": "BH00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "actual",
+      "n": 412,
+      "positions": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "uid": "F1B8D0B560",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "883e01650745a1fcf771bc793cb2bea87fb9d08cf91b3a1e482e8ba85940fb79",
+      "pin": "BH00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "swap",
+      "n": 412,
+      "positions": [
+        10,
+        11,
+        14,
+        15,
+        12,
+        13,
+        16,
+        17
+      ]
+    },
+    {
+      "uid": "2A66F55534",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "778c92d2709132de2bb641051dcf50c3681c19d553e26a1d484d220d4b78bea2",
+      "pin": "BH00004",
+      "path": "control",
+      "group": "ordinary",
+      "role": "other",
+      "n": 412,
+      "positions": [
+        10,
+        11,
+        16,
+        17,
+        14,
+        15,
+        12,
+        13
+      ]
+    },
+    {
+      "uid": "F1ED710B86",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "708d3e8265b7017a5ccd1fd398992c2db14f98d061ba57b928f99c4f60697104",
+      "pin": "AB01886",
+      "path": "down1",
+      "group": "top",
+      "role": "actual",
+      "n": 1,
+      "positions": [
+        113,
+        117,
+        121,
+        125,
+        129,
+        133,
+        137,
+        141
+      ]
+    },
+    {
+      "uid": "39F4C13532",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "b2fb7c29f933e440f847f162772817ed74b072c2b874603290e50bf6af2a4669",
+      "pin": "AB01886",
+      "path": "down1",
+      "group": "top",
+      "role": "swap",
+      "n": 1,
+      "positions": [
+        113,
+        117,
+        129,
+        133,
+        121,
+        125,
+        137,
+        141
+      ]
+    },
+    {
+      "uid": "9DD7771E2C",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "78f979c147522e214c8402b1f03874c5206093cb00aad7ede3913295ba643942",
+      "pin": "AB01886",
+      "path": "down1",
+      "group": "top",
+      "role": "other",
+      "n": 1,
+      "positions": [
+        129,
+        133,
+        137,
+        141,
+        121,
+        125,
+        113,
+        117
+      ]
+    },
+    {
+      "uid": "53E037F25A",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "96174a700e8cd45e267a37de4c1a45ca525e92c2e0fa8e0ac4b7259c1e2c3cbe",
+      "pin": "AB01886",
+      "path": "down1",
+      "group": "top",
+      "role": "parallel",
+      "n": 1,
+      "positions": [
+        114,
+        118,
+        122,
+        126,
+        130,
+        134,
+        138,
+        142
+      ]
+    },
+    {
+      "uid": "964F7015A2",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "2f187475e7ac54be1ac30e546afd8e384b5eb387db76d5dfc5d30ef20adc6079",
+      "pin": "IT10",
+      "path": "weave1",
+      "group": "top",
+      "role": "actual",
+      "n": 188,
+      "positions": [
+        147,
+        153,
+        157,
+        163,
+        167,
+        173,
+        177,
+        183
+      ]
+    },
+    {
+      "uid": "2A0281C5C1",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "83878acade3e41342ffcb4ce2b6a294f21cb0830ccb99e3b0ff24f8f9efd0508",
+      "pin": "IT10",
+      "path": "weave1",
+      "group": "top",
+      "role": "swap",
+      "n": 188,
+      "positions": [
+        147,
+        153,
+        167,
+        173,
+        157,
+        163,
+        177,
+        183
+      ]
+    },
+    {
+      "uid": "8EB95687F7",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "59f4ea6f73aff36f3042c6e469331661ef404053cce12b3154e2fd47f10e925e",
+      "pin": "IT10",
+      "path": "weave1",
+      "group": "top",
+      "role": "other",
+      "n": 188,
+      "positions": [
+        157,
+        163,
+        167,
+        173,
+        177,
+        183,
+        147,
+        153
+      ]
+    },
+    {
+      "uid": "AFDF4FF31B",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "dc61aabaa8a447d1bc12768c78d61b9daee858d34c79e7693eada4a6ecd8d323",
+      "pin": "IT10",
+      "path": "weave1",
+      "group": "top",
+      "role": "parallel",
+      "n": 188,
+      "positions": [
+        148,
+        152,
+        158,
+        162,
+        168,
+        172,
+        178,
+        182
+      ]
+    },
+    {
+      "uid": "9561EA3757",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "80462790736a3d48229108fabbbdc993c4c52cb4d012489f179ceb7b50bca90f",
+      "pin": "IT07",
+      "path": "down1",
+      "group": "additional",
+      "role": "actual",
+      "n": 648,
+      "positions": [
+        243,
+        247,
+        251,
+        255,
+        259,
+        263,
+        267,
+        271
+      ]
+    },
+    {
+      "uid": "F10F16A4AC",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "867a714204db184942ca23a2814ab5a4bf9ce5dc2a2eced05058bc2c276804ca",
+      "pin": "IT07",
+      "path": "down1",
+      "group": "additional",
+      "role": "swap",
+      "n": 648,
+      "positions": [
+        243,
+        247,
+        259,
+        263,
+        251,
+        255,
+        267,
+        271
+      ]
+    },
+    {
+      "uid": "3528B9AF84",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "68f44118e577d8d10e663a5cc93259b0e24dedae84a4f647ec2937e322e29963",
+      "pin": "IT07",
+      "path": "down1",
+      "group": "additional",
+      "role": "other",
+      "n": 648,
+      "positions": [
+        267,
+        271,
+        259,
+        263,
+        251,
+        255,
+        243,
+        247
+      ]
+    },
+    {
+      "uid": "99275068E9",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "a84ff779db498410d53db625050f168a9832765caf853be8fc586504e5e28bb2",
+      "pin": "IT05",
+      "path": "weave1",
+      "group": "additional",
+      "role": "actual",
+      "n": 937,
+      "positions": [
+        34,
+        42,
+        46,
+        54,
+        58,
+        66,
+        70,
+        78
+      ]
+    },
+    {
+      "uid": "759960EC86",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "e1de1fd0be7264ff8a197c9dafe22ffd06aa7e5862dcbd65e4e9f049f2638fd9",
+      "pin": "IT05",
+      "path": "weave1",
+      "group": "additional",
+      "role": "swap",
+      "n": 937,
+      "positions": [
+        34,
+        42,
+        58,
+        66,
+        46,
+        54,
+        70,
+        78
+      ]
+    },
+    {
+      "uid": "F710C45917",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "a60672a1e064af13a49768b410ca05f3028245a58e1737fa84871228fc583a72",
+      "pin": "IT05",
+      "path": "weave1",
+      "group": "additional",
+      "role": "other",
+      "n": 937,
+      "positions": [
+        34,
+        42,
+        70,
+        78,
+        46,
+        54,
+        58,
+        66
+      ]
+    },
+    {
+      "uid": "B18388C410",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "ea776bf5d5f6c92f131fd41ad081d6bba2416ac113f7f0d5519477647f825ddd",
+      "pin": "IT04",
+      "path": "down1",
+      "group": "additional",
+      "role": "actual",
+      "n": 790,
+      "positions": [
+        167,
+        171,
+        175,
+        179,
+        183,
+        187,
+        191,
+        195
+      ]
+    },
+    {
+      "uid": "0E25CDF3D8",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "abf05e4ab03f8ca0b235663813526f0c44fb9bd130f9bb3308cdcf8ee0a94c5c",
+      "pin": "IT04",
+      "path": "down1",
+      "group": "additional",
+      "role": "swap",
+      "n": 790,
+      "positions": [
+        167,
+        171,
+        183,
+        187,
+        175,
+        179,
+        191,
+        195
+      ]
+    },
+    {
+      "uid": "75F57DE0A2",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "2ae120310f217b276357e361f5ae91771b3beda60434dac92fd320c456fcef80",
+      "pin": "IT04",
+      "path": "down1",
+      "group": "additional",
+      "role": "other",
+      "n": 790,
+      "positions": [
+        167,
+        171,
+        191,
+        195,
+        183,
+        187,
+        175,
+        179
+      ]
+    },
+    {
+      "uid": "CC4A18642D",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "c902d89d79606148d88c003b42373a29eef207a9711c7e3a6d774f5424e9729f",
+      "pin": "IT02",
+      "path": "weave1",
+      "group": "additional",
+      "role": "actual",
+      "n": 3493,
+      "positions": [
+        30,
+        42,
+        46,
+        58,
+        62,
+        74,
+        78,
+        90
+      ]
+    },
+    {
+      "uid": "AA95FE76BA",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "671f97e729d9baba69816a94f6e39a0585ff570689abfa58af818cf99b7364b9",
+      "pin": "IT02",
+      "path": "weave1",
+      "group": "additional",
+      "role": "swap",
+      "n": 3493,
+      "positions": [
+        30,
+        42,
+        62,
+        74,
+        46,
+        58,
+        78,
+        90
+      ]
+    },
+    {
+      "uid": "A722E0442E",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "b889356ea540841057f2b86fcec7bff0d39698dacc9933f9dd2e7c9950538f07",
+      "pin": "IT02",
+      "path": "weave1",
+      "group": "additional",
+      "role": "other",
+      "n": 3493,
+      "positions": [
+        46,
+        58,
+        30,
+        42,
+        78,
+        90,
+        62,
+        74
+      ]
+    },
+    {
+      "uid": "DEE58AA56B",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "4fa1e3cef14f658e7467529aeaa1ac010c04517e356312fbf5e5d90b524577d5",
+      "pin": "IT06",
+      "path": "down1",
+      "group": "additional",
+      "role": "actual",
+      "n": 3142,
+      "positions": [
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48
+      ]
+    },
+    {
+      "uid": "29A5011459",
+      "labels": [
+        "orange",
+        "cherry"
+      ],
+      "sha256": "8e808670d0f87a16237e91bf92205737b85ed00ff2ec40735e763df04bd49304",
+      "pin": "IT06",
+      "path": "down1",
+      "group": "additional",
+      "role": "swap",
+      "n": 3142,
+      "positions": [
+        20,
+        24,
+        36,
+        40,
+        28,
+        32,
+        44,
+        48
+      ]
+    },
+    {
+      "uid": "1268535230",
+      "labels": [
+        "air",
+        "sky"
+      ],
+      "sha256": "c6683b2579221acdf269894aff4cafa84030218035119ec79d60014f7f69a401",
+      "pin": "IT06",
+      "path": "down1",
+      "group": "additional",
+      "role": "other",
+      "n": 3142,
+      "positions": [
+        44,
+        48,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40
+      ]
+    },
+    {
+      "uid": "8FA8048D02",
+      "labels": [
+        "meadow",
+        "cloudbank"
+      ],
+      "sha256": "74abe9a3c9283ac8d236566e85ccd272e056d307dac1ae18353989a61b256104",
+      "pin": "IT08",
+      "path": "down1",
+      "group": "additional",
+      "role": "actual",
+      "n": 2541,
+      "positions": [
+        290,
+        294,
+        298,
+        302,
+        306,
+        310,
+        314,
+        318
+      ]
+    },
+    {
+      "uid": "2914B4400E",
+      "labels": [
+        "lake",
+        "riverbank"
+      ],
+      "sha256": "b8d42fdbec6b78a2130cbed279677a2d6e438795d053286a59af52b2fcf07553",
+      "pin": "IT08",
+      "path": "down1",
+      "group": "additional",
+      "role": "swap",
+      "n": 2541,
+      "positions": [
+        290,
+        294,
+        306,
+        310,
+        298,
+        302,
+        314,
+        318
+      ]
+    },
+    {
+      "uid": "38C1F68F08",
+      "labels": [
+        "star",
+        "drum"
+      ],
+      "sha256": "6419321f4c7ded98bec0b28f0768008161eb8c962e775f7718648faa6f8d04a5",
+      "pin": "IT08",
+      "path": "down1",
+      "group": "additional",
+      "role": "other",
+      "n": 2541,
+      "positions": [
+        306,
+        310,
+        314,
+        318,
+        290,
+        294,
+        298,
+        302
+      ]
+    }
+  ]
+}

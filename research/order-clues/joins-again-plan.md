@@ -1,0 +1,9 @@
+# Can other passages tell two fluent orders apart?
+
+[Boundary test](edges-plan.md) · [Reader data](edges-ratings.json)
+
+In the boundary test the readers still accepted two 15-word ordinary passages after a single exchange. In [BH01039 ¶11](https://portlandiator.github.io/PI_browser/?id=BH01039&paragraph=11&lang=original) this exchanged بايد and بليغ. In [BH01495 ¶8](https://portlandiator.github.io/PI_browser/?id=BH01495&paragraph=8&lang=original) it exchanged مشرقها and مقام. Both have already been inspected, as have the original scores. The question is whether the other writings distinguish the two versions at precisely the points touched by the exchange. Test this on **all 12 ordinary** and **all 18 step-seven** pairs. These are diagnostic comparisons with answers known for the ordinary texts.
+
+Take the adjacent windows of two, three and four words inside the marked fifteen that include a changed position. Count each occurrence position in the selection once. At each such position ask whether that exact phrase occurs anywhere in one paragraph in a **different text family** in the pinned BB, BH and AB data, after the same conjunction rule. Report per author group and together. The comparison of first interest is the number of **changed three-word windows supported** in the original versus exchanged order. One attestation suffices. Include ties, all near matches by this measure, and references for checking. A common construction could easily occur in more than one family. Reuse can favor a familiar order even when an alternative makes sense. This test must not exclude new vocabulary.
+
+For the special question in BH00875, also allow the attached conjunction in وهل, keeping the rest of the original هل test fixed. Show what was missed by counting the bare word. Do not treat a count from one spelling as a fixed property of the passage.

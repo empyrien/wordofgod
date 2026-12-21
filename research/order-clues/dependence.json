@@ -1,0 +1,254 @@
+{
+  "both_forms": [],
+  "known_pair": {
+    "aligned": 211,
+    "common_prefix": 101,
+    "longest": 101,
+    "similarity": 0.9075268817204301,
+    "words": [
+      251,
+      214
+    ]
+  },
+  "masked": [
+    {
+      "aligned": 211,
+      "common_prefix": 101,
+      "distinct_shared": 199,
+      "ids": [
+        "BH03456",
+        "BH04148"
+      ],
+      "longest": 101,
+      "shorter_unique": 210,
+      "similarity": 0.9075268817204301,
+      "words": [
+        251,
+        214
+      ]
+    }
+  ],
+  "overlap": [
+    {
+      "aligned": 211,
+      "common_prefix": 101,
+      "distinct_shared": 199,
+      "ids": [
+        "BH03456",
+        "BH04148"
+      ],
+      "longest": 101,
+      "shorter_unique": 210,
+      "similarity": 0.9075268817204301,
+      "words": [
+        251,
+        214
+      ]
+    }
+  ],
+  "results": {
+    "2-172": {
+      "full60": {
+        "bb_ending": 1,
+        "bh_ending": 34,
+        "correct": 34,
+        "forecasts": {
+          "العلام": 6,
+          "المنان": 33
+        },
+        "misses_with_ending": 4,
+        "n": 39,
+        "ratio": "1/3262623",
+        "strongest": 28,
+        "tail": 3.065018544894706e-07,
+        "words": {
+          "العلام": 6,
+          "المستعان": 4,
+          "المنان": 28,
+          "الوهاب": 1
+        }
+      },
+      "full80": {
+        "bb_ending": 1,
+        "bh_ending": 34,
+        "correct": 34,
+        "forecasts": {
+          "العلام": 6,
+          "المنان": 33
+        },
+        "misses_with_ending": 4,
+        "n": 39,
+        "ratio": "1/3262623",
+        "strongest": 28,
+        "tail": 3.065018544894706e-07,
+        "words": {
+          "العلام": 6,
+          "المستعان": 4,
+          "المنان": 28,
+          "الوهاب": 1
+        }
+      },
+      "masked60": {
+        "bb_ending": 1,
+        "bh_ending": 34,
+        "correct": 34,
+        "forecasts": {
+          "العلام": 6,
+          "المنان": 33
+        },
+        "misses_with_ending": 4,
+        "n": 39,
+        "ratio": "1/3262623",
+        "strongest": 28,
+        "tail": 3.065018544894706e-07,
+        "words": {
+          "العلام": 6,
+          "المستعان": 4,
+          "المنان": 28,
+          "الوهاب": 1
+        }
+      },
+      "masked80": {
+        "bb_ending": 1,
+        "bh_ending": 34,
+        "correct": 34,
+        "forecasts": {
+          "العلام": 6,
+          "المنان": 33
+        },
+        "misses_with_ending": 4,
+        "n": 39,
+        "ratio": "1/3262623",
+        "strongest": 28,
+        "tail": 3.065018544894706e-07,
+        "words": {
+          "العلام": 6,
+          "المستعان": 4,
+          "المنان": 28,
+          "الوهاب": 1
+        }
+      },
+      "other_cues": {
+        "bb_ending": 0,
+        "bh_ending": 9,
+        "correct": 9,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 10
+        },
+        "misses_with_ending": 4,
+        "n": 13,
+        "ratio": "1/286",
+        "strongest": 6,
+        "tail": 0.0034965034965034965,
+        "words": {
+          "العلام": 3,
+          "المستعان": 4,
+          "المنان": 6
+        }
+      }
+    },
+    "3-172": {
+      "full60": {
+        "bb_ending": 0,
+        "bh_ending": 27,
+        "correct": 27,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 27
+        },
+        "misses_with_ending": 1,
+        "n": 30,
+        "ratio": "3/406",
+        "strongest": 26,
+        "tail": 0.007389162561576354,
+        "words": {
+          "العلام": 2,
+          "العليم": 1,
+          "المستعان": 1,
+          "المنان": 26
+        }
+      },
+      "full80": {
+        "bb_ending": 0,
+        "bh_ending": 27,
+        "correct": 27,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 27
+        },
+        "misses_with_ending": 1,
+        "n": 30,
+        "ratio": "3/406",
+        "strongest": 26,
+        "tail": 0.007389162561576354,
+        "words": {
+          "العلام": 2,
+          "العليم": 1,
+          "المستعان": 1,
+          "المنان": 26
+        }
+      },
+      "masked60": {
+        "bb_ending": 0,
+        "bh_ending": 27,
+        "correct": 27,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 27
+        },
+        "misses_with_ending": 1,
+        "n": 30,
+        "ratio": "3/406",
+        "strongest": 26,
+        "tail": 0.007389162561576354,
+        "words": {
+          "العلام": 2,
+          "العليم": 1,
+          "المستعان": 1,
+          "المنان": 26
+        }
+      },
+      "masked80": {
+        "bb_ending": 0,
+        "bh_ending": 27,
+        "correct": 27,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 27
+        },
+        "misses_with_ending": 1,
+        "n": 30,
+        "ratio": "3/406",
+        "strongest": 26,
+        "tail": 0.007389162561576354,
+        "words": {
+          "العلام": 2,
+          "العليم": 1,
+          "المستعان": 1,
+          "المنان": 26
+        }
+      },
+      "other_cues": {
+        "bb_ending": 0,
+        "bh_ending": 14,
+        "correct": 14,
+        "forecasts": {
+          "العلام": 3,
+          "المنان": 13
+        },
+        "misses_with_ending": 0,
+        "n": 16,
+        "ratio": "1/40",
+        "strongest": 13,
+        "tail": 0.025,
+        "words": {
+          "العلام": 2,
+          "العليم": 1,
+          "المنان": 13
+        }
+      }
+    }
+  },
+  "works": 82
+}

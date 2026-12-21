@@ -1,0 +1,20 @@
+# The missing alif that the copies did not supply
+
+[Question before collation](two-streams-word-plan.md) · [Stream experiment](two-streams.md) · [Sources, locations and image hashes](two-streams-sources.json)
+
+The Báb's [prayer for Jaʿfar al-Ṣādiq, BB00427 ¶5](https://portlandiator.github.io/PI_browser/?id=BB00427&paragraph=5&lang=original) has **ظهوراتك اظهره** in the digital text. The ending expected here by comparison with adjacent phrases and [BB00250 ¶2](https://portlandiator.github.io/PI_browser/?id=BB00250&paragraph=2&lang=original) was **اظهرها**. This looked like an unusually good opportunity to check one letter. We kept the short reading in every extraction.
+
+* The [Princeton 3 image](https://iiif-cloud.princeton.edu/iiif/2/85%2F48%2F56%2F85485650cae0472a955d394df11b7be9%2Fintermediate_file/full/full/0/default.jpg), right f. 76v near the top, has the short ending. A second AI reader using that page alone preferred the same reading with some uncertainty. There are ambiguities in the noun and the surrounding crowded terms. The following superlative ends clearly in ها.
+* [INBA 58, p. 108, line 9](https://www.datocms-assets.com/74307/1659042403-inba_v058.pdf#page=110) also appears to give اظهره. Compare the terminal stroke with the following اجذبها.
+* [Collection 3, pp. 75–76](https://bayanic.com/lib/scan/sacred/Point/Collection3/Collection_3.pdf#page=41) has the clearest contrast. On the last full line on the right, compare اقربها and اجذبها on either side of **اظهره**. The other seven rows then proceed across the break with the longer endings. The foreseen alif in BB00427 is unsupported in all three images. These are three copies of one text. Their genealogical relationships are unknown.
+* [INBA 6007C, p. 144, line 5, left of PDF p. 72](http://bluefin.live/wp-content/uploads/2023/05/INBA.6007C.pdf#page=72) gives **اظهرها** in the different prayer BB00250, as expected. An independent image reading concurs. This witness also has مشيتك after the mention of might, an apparent canceled repetition near منك, and صفاتك where the digital series has مقاماتك. The exact repeated width and local positions cannot simply be transplanted to the image. Full readings of the faint interlinear words are uncertain.
+
+In both digital passages the list includes اسمائك اكبرها, كلماتك اتمها and اياتك اعجبها. In BB00427 the first of those precedes the second. In BB00250 it follows the second. The latter prayer has the long ending at ظهوراتك, and اجلاها and اقدسها at تجلياتك and مقاماتك where the former has اجذبها and ارفعها. The source parallels provide more than one possible association.
+
+## Was the apparent exception real?
+
+The four-collection search found three instances of ظهورك اظهره, nine of ظهوراتك اظهرها, and one of ظهوراتك اظهره, all in the Báb’s inventory. For any four consecutive tokens of the form من or ومن, كل, a word ending اتك, and a word beginning with alif, **67 of 68** ended in ها. Restricting the screen to runs of three or more such parallel units, with the noun ending condition applied to the tested unit alone, gave **63 of 64**. Counting each family and word pair once gave 56 of 57 and 53 of 54. Counting each word pair only once across families gave 22 of 23 and 21 of 22. The lone exception in each comparison is this same passage. These are spelling counts. اتك can be part of a different construction. A transcription cannot be corrected on the strength of the majority.
+
+In the eight-row rectangle of BB00427 the spelling in question lies in the second column on the first row. A change of that last letter affects straight column two and the second alternating path. **Neither the selected primary path nor straight column one uses this cell.** The source issue provides no explanation for the primary score. No additional unrecorded alternatives were tried.
+
+[Code](two_stream_words.py) · [Counts, all target positions, every exception, runs and the two source lists](two-streams-words.json) · [A different grammatical comparison that did work](../paired-invocations/README.md)

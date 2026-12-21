@@ -1,0 +1,13 @@
+# The common factor in the three BH pairs
+
+After inspecting the doubling comparison for Bahá’u’lláh we saw something we did not predict. Across all 9,916 broad comparisons outside BH00154, just three distinct written pairs doubled in either direction. The smaller values are 51, 68 and 136. Their greatest common divisor is 17. One pair’s larger number is another’s smaller number. The four instances, their surrounding words, the earlier letter-key tests and the graph results are already known. One surface form starts with ا ل as part of the word for tablets. The initial filter was by written letters. It cannot guarantee an Arabic article.
+
+## Descriptive rarity after selection
+
+Hold the entire BH graph fixed. Draw 49,999 keys of each kind, unrestricted and article plus size-band preserving as in [the previous comparison](refrain-direction-plan.md), using NumPy default_rng(170051) restarted for each. For each key count unordered lexical pairs with a 2-to-1 ratio, removing duplicates across works. Among keys with exactly three, how many have any common divisor at least 17? How many also have the larger number of one pair equal to the smaller of another? Give every key with three or more pairs the chance to find **any** such triple. Include ties and give raw counts. Also count a common factor at least 2, and any linked pair, without the other condition. These comparisons broaden the target to all sufficiently large divisors. They do not price all other patterns, authors or prior choices. They are descriptive only.
+
+## Transfer before viewing new pairs
+
+Preserve the same BH representatives and exclude BH00154 again. Move **both** context words out by one place. Compare two nonoverlapping five-word spans within a work when the first and fifth words match. Ignore the immediate neighbors. Each centre must begin ال and have at least four letters, with no unknown letter in either span. Keep only different centres. Deduplicate unordered word pairs as before, excluding every pair in the original 9,916 comparisons and the motivating noun pair. No change to tokenization or abjad weights. This tests different lexical pairs in previously used books.
+
+The frozen target is an exact doubling in either direction with both values divisible by **17**. Count distinct pairs. Compare against 9,999 article and magnitude preserving keys with seed 170052. For a transfer require at least two new pairs in different works and an upper tail including ties at .05. Report also any new doubling and how many extend the original chain by an endpoint, without counting these as passes. Check the original readings against the accessible witnesses and assess sensitivity to the initial string, spelling and madda. Never read the three pairs as a sentence.

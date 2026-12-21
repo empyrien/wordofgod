@@ -1,0 +1,21 @@
+# Two in one direction, one in the other
+
+An unexpected detail in the [commentary on al-Ḥamd, BB00032 ¶19](https://portlandiator.github.io/PI_browser/?id=BB00032&paragraph=19&lang=original) connects two investigations. [One](../answerer/which-commentary-plan.md) led to this paragraph via a cross-reference. The [other](../seven-signs/plan.md) already fixed the order of twelve names. The commentary speaks of **‘Alí and Muḥammad twice** and **Muḥammad and ‘Alí once**, of the unseen and the visible, and of a questioner reflecting both names. A previous paragraph mentions a four before a three. The Cambridge copy of the work referring back to this commentary says God made the questioner’s name the name of the Answerer. We saw both texts before this proposal.
+
+## Why the order could matter
+
+Write down the Imáms in succession. Every immediate junction of these two personal names gives
+
+* **4 → 5** ‘Alí → Muḥammad
+* **8 → 9** ‘Alí → Muḥammad
+* **9 → 10** Muḥammad → ‘Alí
+
+Thus there are **two forward and one backward**. Including the Prophet before ‘Alí would give an additional backward pair. This is a reconstruction of a statement we already know. The labels «unseen» and «visible» do not by themselves tell us what to do with the two occurrences. They might refer to something quite different, such as a name above and a name below. The word for proofs may extend beyond the Twelve. The extra name phrase in one copy and four then three may support *Muḥammad ‘Alí* as a name for a questioner and *‘Alí Muḥammad* for the Báb as answerer. These are readings to check. They cannot identify an individual from a name shared by many people.
+
+## Tests fixed before further reading
+
+1. Check copies of the numerical words, of the transition into the two directions and of the address. Look for prior identifications and for explications of the Qur’anic refrain that would explain the pair without counting a succession. Check especially the reports the Báb attributes to an Imám. Keep quotations, manuscript variants, our paraphrases and our proposal apart.
+2. Enumerate immediately neighboring name pairs in the Twelve, the Fourteen (Muḥammad, ‘Alí, Fáṭimih, then the remaining Imáms) and twelve plus the Prophet alone. Check *all separations*, explicit wrap to the first, and filial relationships as alternative readings. Report the number of possible category sequences of lengths 12 and 14 with the fixed multiplicities, how many yield the two stated counts, and how many additionally yield these positions. Give a sensitivity check conditioning on the known endpoints. No probability of intent. The question and roster were seen before we formulated this reading.
+3. In the five collections, seek passages naming two occurrences of the two names, a four before a three in a name, an explicit identification of a person with these **two** names and the mention of unseen and visible in the same account. Count separate controls for order and for the use of the same refrain. Mark ordinary lists, ordinary patronymics and quoted traditions. Compare the roster alignments to every earlier, Báb and Bahá’u’lláh list in the [twelve-name study](../seven-signs/plan.md).
+4. **New check in the Báb and Bahá’u’lláh.** Hold out fresh explicit descriptions of a seven-letter name that state which part comes first. Include descriptions in words or digits referring to a triangle and a square, three and four, four and three. Before looking at the nearby names assign 3→4 to ‘Alí then Muḥammad and 4→3 to Muḥammad then ‘Alí. If both names are independently spelled out in the context check the order and the referent. Report the full controls, including the cases without these names or with different names. Avoid reading folded على as a name without clear contextual evidence. Separate earlier sightings from fresh ones, and mark cases that cannot be scored. A copied explanation does not validate a prediction of new text.
+5. Use the addresses and the two orders to look for an independent rule that could decide which of the two adjacent pairs to use. Do not introduce an arithmetic step, a reversal, a point or a diagonal unless the source specifies it. A demonstrable reading of an existing statement is interesting in its own right. It needs separate evidence before it can be applied as a general method for reading a new sequence.

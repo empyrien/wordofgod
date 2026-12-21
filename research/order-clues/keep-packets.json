@@ -1,0 +1,1932 @@
+{
+  "sheets": {
+    "cobalt": "8e5e56676428dc3a48c71670f386d4bffe46c40411b560b9b4544f759678beaf",
+    "gold": "65ebdde26b2ba5aad88b7f0f2c621cf8db5be41411e24f816ded88f2b48aff35",
+    "umber": "68142afe756f7e26b793dc2ec4c38c24e9443bc24b90513c5b91383a61ab892b",
+    "indigo": "c7cb3ce1132956bf21d29eec836ccdff2f253ac9c195d4f421f36e6e0dfc9aaf",
+    "pine": "9b23277c64d2758d4dfd1db14b3642eac341d3650afe85d522f4df374964755b",
+    "cloud": "34350b560a1523235df5b212e4b8624bc2668a65eb934c0246beb4fec211ebaf"
+  },
+  "rows": [
+    {
+      "uid": "45E734BEAF",
+      "case": "BB00418",
+      "word": 40,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "2dbf2c18df74437b61a22058bf78746759935c0d8f02ebc213d3aa633031f923",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "A2CC1A0577",
+      "case": "BB00417",
+      "word": 211,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "2ff562781ac92b43e61ca6db9233409fbd7f4250ff181f6e0b27b513749af551",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "D4BA6BD417",
+      "case": "BB00579",
+      "word": 20,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "a8d16ef1ac152fab3c4bd59df0dbd616f50de9cc9b5fbc56b84c4daf245a3a5f",
+      "need": [
+        4,
+        12
+      ],
+      "bridge": 6,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "478D6DDC33",
+      "case": "BB00660",
+      "word": 253,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "7dc796957a75beffb09b5561298a93aea9da9d71881ffb60226baa44e0366ede",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "E411F28FCE",
+      "case": "BB00025",
+      "word": 2863,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "85592ead7c5c0f58ad30cd7a0f3cba7cb3a6480c257121724b665ae9a79af716",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "C383C1C0D0",
+      "case": "BB00319",
+      "word": 18,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "fb282692dc86ffa77f0a451b77bc6cf754873d69e8c92f126c3326b54f22964e",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "13F0C95E90",
+      "case": "BB00426",
+      "word": 209,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "8d1891c8819b2fa164b5563eb8669fd2e567afc14820602fee71d1a5764720f7",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "E959AC24E9",
+      "case": "BB00480",
+      "word": 110,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "a1001462354510e7eb2dc2cebdd601e52b0fa8da5bda434d021cef6cb1b79f48",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "9834ADA09E",
+      "case": "BB00234",
+      "word": 822,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "301c8e16c3e4c4f347900df342321b902db5563a6ceae6c4ec0dc8a61b403f42",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 3,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "A9595820F8",
+      "case": "BB00355",
+      "word": 154,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "d7ad68de1ec5d547615062f9e5dd019ff50522a28b09d8b0241cd81508b9b9e2",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "2681E1AE4F",
+      "case": "BB00358",
+      "word": 423,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "cd1e4f5b410a29ab4227035500bb26a3c1df9fc2c25a5ba20fd58403bef88122",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "C71EF18A57",
+      "case": "BB00582",
+      "word": 14,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "fdc6db7f1afc376ba84a373a035d916966a4bdbb3f424f32d2641e9b48d83abc",
+      "need": [
+        7,
+        15
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": 4
+    },
+    {
+      "uid": "E0FEA66D4F",
+      "case": "BH05140",
+      "word": 60,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "05389251d3cdc0869528f66d4858dc7091ab9c4eaf9f630af5d6376066a01ca1",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "E087F6CE52",
+      "case": "BH01820",
+      "word": 338,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "706b55664c066b627dfbc2712c9b9d65e3ec55965a7fa46a5fc841000b1b082d",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "624140C107",
+      "case": "BH06113",
+      "word": 10,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "452a972473961f6ebc05ec264ff29d0b6238f4307de5323e22ea7880d0db4902",
+      "need": [
+        4,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 4
+    },
+    {
+      "uid": "A86578A8D5",
+      "case": "BH02990",
+      "word": 60,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "02074b1b190a4e4845383420c9b1fc32bf783ad483f3b9b59f1bb8357faf6961",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "29183B40A9",
+      "case": "BH05351",
+      "word": 13,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "c253b5da8f88c0cde5e78e43bcd266cb17fface23d2e154a1ff3f7ecdf926f1f",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "EBDFD2CE4B",
+      "case": "BH09198",
+      "word": 32,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "fffa29790b72987667f58f0a5807e586bc025a75f0f9f18406e88672c0027492",
+      "need": [
+        4,
+        12
+      ],
+      "bridge": 6,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "A13ACFE401",
+      "case": "BH11857",
+      "word": 5,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "ff365d9ca6434bfdbdeebdf6b33e87ce42cdda08c23dd1508b84a4a44725169d",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "63899D48CB",
+      "case": "BH09742",
+      "word": 5,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "2d66fb9e262f56361877262276fb38f7cac84d1ff0909a635fdae39896194d62",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "F989C89DAD",
+      "case": "BH06089",
+      "word": 38,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "f07cb1120450a3d6733ea1d5643f63fe953d717ba558575f7e3c133e27d03db4",
+      "need": [
+        7,
+        15
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "EFEEFCF5AB",
+      "case": "BH04995",
+      "word": 42,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "e7c9d6afd45b5c79ec57c27a6973e927fae7e2d28cf7dbf4934abcaa9957fecc",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "FB40A8C845",
+      "case": "BH03044",
+      "word": 46,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "6f55112028e58a639c243a8d600860c780edbe3edb826fcaf7ad70645ea7476c",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "120E40025F",
+      "case": "BH06989",
+      "word": 35,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "cf1584b97169188ee6e368ac8597baf8070c6c9908ea39a51f759df6a7cc7b1c",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 3,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "4D9D1E0F85",
+      "case": "BB00209",
+      "word": 58,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "5920fa7b3ec039b61d9a38a93b3d77d4971471712fcbd1a61fb971e178f745e6",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "1871103753",
+      "case": "BB00070",
+      "word": 2248,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "11eaab44544413ef62a4daa10a5602041fe671e8e38beeafbcf7d9abad7030e4",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    },
+    {
+      "uid": "0FE54BC79C",
+      "case": "BB00100",
+      "word": 464,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "2211bdf9e3b211f125dd926c2da35f857a6f9a504120daefa1143e0113b482ef",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 5,
+      "missing_original": null
+    },
+    {
+      "uid": "8D1F91DCF6",
+      "case": "BB00215",
+      "word": 858,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "10c5a6990d980bcafd37f9e5447ff8f055f711c0ac79f98f895427bee06fc616",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "87B40F5E41",
+      "case": "BH02242",
+      "word": 137,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "05dca2dbb45c578c2652f60f39fbe567e68b7db1befebcc6046632a818cb86b3",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "1B9781EF98",
+      "case": "BH09519",
+      "word": 42,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 18,
+      "sha256": "15ecd9a531e078bc36f0882688e96582c65f394fd64a4594637decd4fa05db25",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    },
+    {
+      "uid": "92AB69B4C1",
+      "case": "BH11731",
+      "word": 56,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "94bd714ac545f1d37445a238f27eb4dbdf20b93db62412acb8c85f24d57720e3",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "72C908B613",
+      "case": "BH09042",
+      "word": 64,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "cobalt",
+        "gold"
+      ],
+      "n": 21,
+      "sha256": "404589e47b548fe1871eb933459db4c71105e63c87525a28e008d18ea9bab255",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 5,
+      "missing_original": null
+    },
+    {
+      "uid": "B7416532F2",
+      "case": "BB00418",
+      "word": 40,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "02667d65c8df2e6ea549d8744a9bf697eaac74e5cceeea169c0f7ccc5b2c9423",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "0CE3CF87E3",
+      "case": "BB00417",
+      "word": 211,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "e28e9580c97f286949581ca87540caa25a0479bdeb781b5e5fa604816d3b4ad4",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "3A882241A1",
+      "case": "BB00579",
+      "word": 20,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "dcdcd8e6c5653f7321e0d6a28a5173fa9575fd3dd17c7ff402df325e5f5054f6",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "7E91E211F1",
+      "case": "BB00660",
+      "word": 253,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "367454e167624736d57147aa33efe6cf2b93e02b95bc8c432f950e1370380328",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "A79E7839E6",
+      "case": "BB00025",
+      "word": 2863,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "56b33134ef0f4ddc286aeac49946e963724bb9ac88ee94e5a289d71233a20803",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "B13910FFCA",
+      "case": "BB00319",
+      "word": 18,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "353fc73044ed829ef42cc49285728b163bc6a463d2965a870ea0e2abff6c80f4",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "D8E210BB3D",
+      "case": "BB00426",
+      "word": 209,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "dd741ea175769959f2d7c2746c338e2ec42ac57e1e11d6b31d7c667e7024b338",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "4D5B090B61",
+      "case": "BB00480",
+      "word": 110,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "ee8cef5c91296bcc1613ebc83841798ada2921201122724aeb8124d1dc343bec",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "87FC8EBB1F",
+      "case": "BB00234",
+      "word": 822,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "3b81801377c568a923aa786c60459d76b870497e9040eaea4011a499cb9c6f6a",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "0E858C0BE3",
+      "case": "BB00355",
+      "word": 154,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "65b77de1692f303ea91533ab51807bd107ba0745949bcb45ef5d47f22e70c6b9",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "700B347D00",
+      "case": "BB00358",
+      "word": 423,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "aa14d43b89ccfd1f5661aa3b3d95035e19b88e11d6afa3c35b55c1262dc9cd01",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "E467DC0CE0",
+      "case": "BB00582",
+      "word": 14,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "9de8498155da6522ddbe590cc78f33847302a911426ff3943e9e91262c424ca9",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 4
+    },
+    {
+      "uid": "0F4083B71C",
+      "case": "BH05140",
+      "word": 60,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "7f2182390ac9e190cf87a4f7e7b8abc8637fd1fdca8534f959c7472b71c08afd",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "2EB61ED55D",
+      "case": "BH01820",
+      "word": 338,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "b83a401f99ea62bd97bd68cf3b933a006b198716f3a11e9ff016508cc6d0ad32",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 3,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "60B0B9477A",
+      "case": "BH06113",
+      "word": 10,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "826dff06a1582c5e1670b905948041f9a4d03d2eb9da47a3cb8d5dfa2a673c88",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 4
+    },
+    {
+      "uid": "418648A893",
+      "case": "BH02990",
+      "word": 60,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "f3076f21c64244d197df561836cb1d534d65bc5ded921338bc3151a3f0c0a5a3",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "DD12DD65EF",
+      "case": "BH05351",
+      "word": 13,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "c7d56fa9d92df499c257b684a60a2bae1447a0ac4dc3e798992a11614ec918d9",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 12,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "F9A2ADE7E4",
+      "case": "BH09198",
+      "word": 32,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "f3c2daf673b9bb16b0a594cee9fc8a92b4e427088bb8176ddcc8fbb309862dfe",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "81383A78F8",
+      "case": "BH11857",
+      "word": 5,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "97aa0f93494725f1818d28ac072220a72e33f18f974b6da383daf47b0e1ad985",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "ECBDAD840F",
+      "case": "BH09742",
+      "word": 5,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "b920da67876fd37195292f3f28dfa797e754b380d4d66f82e78b98ccd4215f38",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 12,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "BBAF31B994",
+      "case": "BH06089",
+      "word": 38,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "96111252a0e701339e69c2e2e4817b27dd7854aedf27b42f5774a1471a6cb9b9",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "071A165DAD",
+      "case": "BH04995",
+      "word": 42,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "6cf08d3d2e8087d95b3fe8617e0dc0154cde48fbea7fb0eb67fde0fb76612d6f",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "12178C53D3",
+      "case": "BH03044",
+      "word": 46,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "15198749e99412a6acbe38dd312e5928c89014e83aa103a72c13022067b51c0e",
+      "need": [
+        7,
+        15
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "6CD7CC7929",
+      "case": "BH06989",
+      "word": 35,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "dafc4b700248c75c89e1d57d609903c643d3763511aa740d8752526f55657055",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "1FDC3A1951",
+      "case": "BB00361",
+      "word": 18,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "ba67ac152bcca02b1d821ce1b4a2daab4b11d6818b94d2cfa22d1613faa55450",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    },
+    {
+      "uid": "0B89FC3F66",
+      "case": "BB00146",
+      "word": 681,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "743d88c79fcdf2323d18653a4c2a997d1919be18d92887d32471de0413025841",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "9862070381",
+      "case": "BB00386",
+      "word": 299,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "0f017f39c8102ede66eec2ffdf35514da69ec0880a89745c22c2d043bff008fe",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "3FD170232E",
+      "case": "BB00357",
+      "word": 200,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "0200a13b5045050b86db87fed7b36c2e577db72fc47760bf646db30327077818",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    },
+    {
+      "uid": "57EA5162F0",
+      "case": "BH08135",
+      "word": 35,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "051c3c930a66dd05741d7936b38dc7bcf8c2110511def0aa40dd2ee4b03db918",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 5,
+      "missing_original": null
+    },
+    {
+      "uid": "698662A15D",
+      "case": "BH01485",
+      "word": 45,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 18,
+      "sha256": "db034df0d7fa75457dbd9e85437aa1282903bf9565a1aa18c41358e2e498b37e",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "C1AB5458FE",
+      "case": "BH02396",
+      "word": 111,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "00d544db9a44ef121991f45d9d974cd5fcb736f61c078477e4926c421aa21353",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 5,
+      "missing_original": null
+    },
+    {
+      "uid": "2C230C7A8F",
+      "case": "BH03267",
+      "word": 16,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "umber",
+        "indigo"
+      ],
+      "n": 21,
+      "sha256": "ae8686b53af69930de9b49272764bf49ec2481a1015d7cb522fd29955bb6e216",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    },
+    {
+      "uid": "C3D16AB482",
+      "case": "BB00418",
+      "word": 40,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "aabea15b4da8c5e461dc32c7bcb8864168ce62bf8ea378be95526a4e9bb61959",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 3,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "77F7880C03",
+      "case": "BB00417",
+      "word": 211,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "36cf00f88f35c919eeb6b6ea03b5684f4dcbc630b81eb13e0ffe23fffe22c400",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "03BF596B76",
+      "case": "BB00579",
+      "word": 20,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "cd929cbea6b5629b7edcf1fd44f56646c8c97545a2d038d85e75e0de358a0843",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "FFE03974BE",
+      "case": "BB00660",
+      "word": 253,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "222d04c86eab1c1ab26abaee37ee54678065b4fed918975397bbcc8765b635cc",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 12,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "DBF6C3B3B3",
+      "case": "BB00025",
+      "word": 2863,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "33b563f4184d3e2ebb4b61b8c954e5334e8cb2eb2c38e94b5b1e657eb5054c90",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "C73B6FC97C",
+      "case": "BB00319",
+      "word": 18,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "9c9c1a4b7757f4497e250834b0a6f9b6bc69ff4697f16a9f5f12856b9086fa94",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "897D5C9776",
+      "case": "BB00426",
+      "word": 209,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "140c3dd9e45b6c900496b72d6d5039f4ba7ccf8e3846b4a4602a5ec505ba3741",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "DCB6CEB1A4",
+      "case": "BB00480",
+      "word": 110,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "b369bf3f106b698beef2c5022fd655eebf1f2a707bd87ada9bb1eac40850c0a5",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "E0F977D9A7",
+      "case": "BB00234",
+      "word": 822,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "98361291ed38c048209c84dd4962b53e60a3b33b4b392ba525b4d17a237373b9",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "D120D18CEE",
+      "case": "BB00355",
+      "word": 154,
+      "language": "ar",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "b5f73f5bd6239536954da17d1d0c3b89169b92f37ba5f5ae3fca180034d52829",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "8F9FCC0C5A",
+      "case": "BB00358",
+      "word": 423,
+      "language": "ar",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "f25b77c0ce7befb185e1526f2e9216616e1e0d874c5280b0d011d93face4f786",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "94682018C8",
+      "case": "BB00582",
+      "word": 14,
+      "language": "ar",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "825b89cbcb13827c100d3233305ad9e7fcfc6ad8e802e4709573b6e6e5698701",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 4
+    },
+    {
+      "uid": "AF4D33782B",
+      "case": "BH05140",
+      "word": 60,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "2c9a2c1c6a6fe28767973a9ac9b00ca993e2a52ba18926c038fedeed38f30d5a",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "469B13456A",
+      "case": "BH01820",
+      "word": 338,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "f3f279894324c58fe47b00cb2f17a3d5795e957e94f48d0087c8bdeceaa6d9fb",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "A94848F9F0",
+      "case": "BH06113",
+      "word": 10,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "af783b58adbaf9f5e40a8cb83751010efa37969d07eb4397cd623b8be29466c8",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 4
+    },
+    {
+      "uid": "726C44FAB1",
+      "case": "BH02990",
+      "word": 60,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "69abcb7dd0ba7fc70c5a740ea30b90d64de2d1132a372982ab17cbb4e2fd7fd6",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 12,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "52FB0EC786",
+      "case": "BH05351",
+      "word": 13,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "406d4390beb4b1d8573b9b8e2e7dcb0fd2b011e31c5eff567479f72adec52cac",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "F5A47F9F44",
+      "case": "BH09198",
+      "word": 32,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "6f00afe6b1b5cdbc8d13210f1a8cafd546c314292f02646ff2e066676f7ca503",
+      "need": [
+        4,
+        15
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": 3
+    },
+    {
+      "uid": "BF39EF9659",
+      "case": "BH11857",
+      "word": 5,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "3cb11b80fe21f327ab10c2cda39b4871a6ab6bbfce7e41d6d4b44d41265d1c14",
+      "need": [
+        1,
+        9
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 3
+    },
+    {
+      "uid": "8ED5050222",
+      "case": "BH09742",
+      "word": 5,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "a0984f06d83043de85237ac654721f1b652aa292eb9f070eb7350d74fde8c980",
+      "need": [
+        10,
+        21
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 5
+    },
+    {
+      "uid": "B8FA0A2574",
+      "case": "BH06089",
+      "word": 38,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "fc161a916dc3f92868ac9bc98f301429c30c6573a138a773ae8b03823a943f09",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "D6B8CA035C",
+      "case": "BH04995",
+      "word": 42,
+      "language": "fa",
+      "kind": "lost",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "e528756755eed9f1d1a9d0ba40df7a55f7e31a20a98f90ed06aa44c4d2e0257d",
+      "need": [
+        10,
+        18
+      ],
+      "bridge": 15,
+      "swap": 5,
+      "missing_original": 6
+    },
+    {
+      "uid": "71B6F702C2",
+      "case": "BH03044",
+      "word": 46,
+      "language": "fa",
+      "kind": "source",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "19b603ced7b205fe3a7f82c5c1f9ac9069ac3f938fc0927e6d65676ec59e1883",
+      "need": [
+        7,
+        18
+      ],
+      "bridge": 12,
+      "swap": 4,
+      "missing_original": 5
+    },
+    {
+      "uid": "E8B05407C4",
+      "case": "BH06989",
+      "word": 35,
+      "language": "fa",
+      "kind": "swapped",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "98c8bb2b9ff7119ae6411dc706a586ae9a4447c8b7d0783617901469e7559433",
+      "need": [
+        1,
+        12
+      ],
+      "bridge": 6,
+      "swap": 2,
+      "missing_original": 2
+    },
+    {
+      "uid": "25B21A1F93",
+      "case": "BB00102",
+      "word": 477,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "c89c58a05f3eee54dfc9e7213c2933a47197d4bccb35230381ce4fab1c737934",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "5BDAC8E476",
+      "case": "BB00192",
+      "word": 151,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "758230cae6924403a4484b4d7bffeaab1e4684dfbe06231848b928e02bab1e11",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 3,
+      "missing_original": null
+    },
+    {
+      "uid": "CFA734A8ED",
+      "case": "BB00105",
+      "word": 239,
+      "language": "ar",
+      "kind": "filler_plain",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "cc6e3b8ebb0126fe863e845abc7daf5d76acb941caadbcf2a4783b20621387bf",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "F205B925CD",
+      "case": "BB00332",
+      "word": 364,
+      "language": "ar",
+      "kind": "filler_shuffle",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "c33ac17baf0cafa3516ad531b687c057eee673eb9db40a63f011d9eb8e23f2eb",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "662E7A0D7E",
+      "case": "BH04941",
+      "word": 76,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "f9cc378628480022edfb060c6e7f445a36b776df2c560d02e9ddb77e738c9342",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "87A60B7206",
+      "case": "BH03992",
+      "word": 156,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 18,
+      "sha256": "9f4b72ed731485fa50b5557c6cc1d1a0764783f01cad96f09aa76e0e29a07b26",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "229A0D2412",
+      "case": "BH03263",
+      "word": 223,
+      "language": "fa",
+      "kind": "filler_plain",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "2dede7686651ac9b740ddb496a69399104ab495e747019de0301791a00f9e091",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 2,
+      "missing_original": null
+    },
+    {
+      "uid": "DFC28560D0",
+      "case": "BH05020",
+      "word": 47,
+      "language": "fa",
+      "kind": "filler_shuffle",
+      "labels": [
+        "pine",
+        "cloud"
+      ],
+      "n": 21,
+      "sha256": "37a23cfc84a3496e26f6131bdd5d7b3c58bb44044829b3e4c96c8d94a9814684",
+      "need": [
+        7,
+        12
+      ],
+      "bridge": 9,
+      "swap": 4,
+      "missing_original": null
+    }
+  ]
+}

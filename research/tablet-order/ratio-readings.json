@@ -1,0 +1,1814 @@
+{
+  "results": {
+    "ordered": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "neighbor": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 6,
+      "full1": 4,
+      "full2": 4,
+      "full_both": 4,
+      "one_short_both": 1,
+      "minimum_2_each_side": 5
+    },
+    "shuffled": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "08D757": {
+      "batch": "rread",
+      "case": "entire/after",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          2,
+          4,
+          4,
+          4,
+          "الاحجاب"
+        ],
+        [
+          "BH01496",
+          2,
+          9,
+          9,
+          9,
+          "حيدر"
+        ],
+        [
+          "BH00209",
+          2,
+          9,
+          9,
+          9,
+          "الظهور"
+        ],
+        [
+          "BH00451",
+          2,
+          18,
+          21,
+          21,
+          "مسدود"
+        ],
+        [
+          "BH08591",
+          2,
+          27,
+          28,
+          28,
+          "بشاني"
+        ],
+        [
+          "BH01674",
+          2,
+          54,
+          58,
+          58,
+          "النافذة"
+        ]
+      ],
+      "text": "الاحجاب حيدر الظهور مسدود بشاني النافذة",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "“The appearance is blocked as regards my affair,” taking al-ẓuhūr as subject and bi-shaʾnī as a prepositional adjunct with the hamza unmarked. The adjunct is awkward and the peripheral nouns do not attach."
+        ],
+        [
+          3,
+          3,
+          5,
+          "“The manifestation is blocked, as regards my affair,” with the last phrase read as Arabic “concerning my affair.” The opening nouns and final “the window” do not fit that clause as one thought."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "DB2B6D": {
+      "batch": "rread",
+      "case": "entire/after",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          2,
+          5,
+          5,
+          5,
+          "في"
+        ],
+        [
+          "BH01496",
+          2,
+          10,
+          10,
+          10,
+          "علي"
+        ],
+        [
+          "BH00209",
+          2,
+          10,
+          10,
+          10,
+          "انه"
+        ],
+        [
+          "BH00451",
+          2,
+          19,
+          22,
+          22,
+          "است"
+        ],
+        [
+          "BH08591",
+          2,
+          28,
+          29,
+          29,
+          "عباد"
+        ],
+        [
+          "BH01674",
+          2,
+          55,
+          59,
+          60,
+          "وتعالي"
+        ]
+      ],
+      "text": "في علي انه است عباد وتعالي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“In ʿAlī” (1–2) is a possible Arabic pair. The particle and Persian copula have no shared predicate, and “and exalted” resembles part of a praise formula. No continuous thought."
+        ],
+        [
+          2,
+          1,
+          3,
+          "“About Ali, indeed he …” can be read as a fronted Arabic topic phrase introducing a left-to-right clause beginning. Persian “is” does not complete that Arabic construction, and the remaining words do not join it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "FC3CE3": {
+      "batch": "rread",
+      "case": "first/after",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          9,
+          1,
+          1,
+          1,
+          "هنيئا"
+        ],
+        [
+          "BH01496",
+          2,
+          2,
+          2,
+          2,
+          "اسم"
+        ],
+        [
+          "BH00209",
+          3,
+          2,
+          2,
+          2,
+          "فاز"
+        ],
+        [
+          "BH00451",
+          5,
+          2,
+          2,
+          2,
+          "لحضرتكم"
+        ],
+        [
+          "BH08591",
+          2,
+          2,
+          2,
+          2,
+          "محمد"
+        ],
+        [
+          "BH01674",
+          3,
+          2,
+          3,
+          3,
+          "اينكه"
+        ]
+      ],
+      "text": "هنيئا اسم فاز لحضرتكم محمد اينكه",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "“A name that won for you,” reading fāza as a verb in an Arabic relative clause after an indefinite noun. The sense is unusual. “Congratulations” is a common formula, but the line has no convincing unified syntax."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“A name attained victory for Your Excellency.” An indefinite subject can stand before the verb here, though a victorious “name” takes a figurative reading. The congratulatory formula, Muhammad, and Persian “that” do not all fit that clause."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "521749": {
+      "batch": "rread",
+      "case": "last/before",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          14,
+          27,
+          28,
+          28,
+          "ربنا"
+        ],
+        [
+          "BH01496",
+          7,
+          50,
+          53,
+          54,
+          "والبيان"
+        ],
+        [
+          "BH00209",
+          4,
+          91,
+          98,
+          98,
+          "الاديان"
+        ],
+        [
+          "BH00451",
+          9,
+          40,
+          44,
+          44,
+          "يشاء"
+        ],
+        [
+          "BH08591",
+          2,
+          85,
+          94,
+          94,
+          "عوالمك"
+        ],
+        [
+          "BH01674",
+          3,
+          73,
+          81,
+          81,
+          "شوند"
+        ]
+      ],
+      "text": "ربنا والبيان الاديان يشاء عوالمك شوند",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "“He wills your worlds,” with an implicit Arabic subject and “your worlds” as direct object. The sense is unusual and the final Persian verb does not attach in that reading. No single thought spans the line."
+        ],
+        [
+          2,
+          5,
+          6,
+          "Persian “[may] they become Your worlds,” if the first word, with its Arabic possessive suffix, is used as a predicate noun. “Our Lord,” “the Exposition,” “the religions,” and “He wills” do not read together with it as one thought."
+        ]
+      ],
+      "overlap": [
+        5,
+        5
+      ]
+    },
+    "A27A70": {
+      "batch": "rread",
+      "case": "last/before",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00451",
+          9,
+          38,
+          42,
+          42,
+          "الملك"
+        ],
+        [
+          "BH00451",
+          9,
+          39,
+          43,
+          43,
+          "من"
+        ],
+        [
+          "BH00451",
+          9,
+          40,
+          44,
+          44,
+          "يشاء"
+        ],
+        [
+          "BH00451",
+          9,
+          41,
+          45,
+          45,
+          "انه"
+        ],
+        [
+          "BH00451",
+          9,
+          42,
+          46,
+          46,
+          "لهو"
+        ],
+        [
+          "BH00451",
+          9,
+          43,
+          47,
+          47,
+          "العالم"
+        ]
+      ],
+      "text": "الملك من يشاء انه لهو العالم",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“[He gives] sovereignty to whomever He wishes. Indeed, He is the Knowing.” The first three words admit a clipped Arabic construction with two objects, followed directly by a conventional assurance about the same divine subject."
+        ],
+        [
+          3,
+          1,
+          6,
+          "“[He gives] dominion to whomever He wills. Indeed He is surely the Knowing.” A familiar two-object formula permits a clipped governing verb. The full run can express one connected assertion across the two clauses."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "8CD1F5": {
+      "batch": "rread",
+      "case": "first/after",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00013",
+          8,
+          79,
+          91,
+          91,
+          "الا"
+        ],
+        [
+          "BH00013",
+          8,
+          80,
+          92,
+          92,
+          "انت"
+        ],
+        [
+          "BH00013",
+          8,
+          81,
+          93,
+          93,
+          "المقتدر"
+        ],
+        [
+          "BH00013",
+          8,
+          82,
+          94,
+          94,
+          "العليم"
+        ],
+        [
+          "BH00013",
+          8,
+          83,
+          95,
+          95,
+          "الحكيم"
+        ],
+        [
+          "BH00013",
+          8,
+          84,
+          96,
+          96,
+          "انتهي"
+        ]
+      ],
+      "text": "الا انت المقتدر العليم الحكيم انتهي",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“Except You, the Powerful, the Knowing, the Wise,” a common Arabic invocation fragment with an implied preceding exclusion. The last verb can be read as a closing marker and is outside the invocation’s syntax."
+        ],
+        [
+          2,
+          1,
+          5,
+          "“Except You, the Powerful, the Knowing, the Wise.” The epithets are in apposition to “You” in an exception clipped at the left. The sixth word is a separate end marker, so only the first five share a syntax."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "2E97AB": {
+      "batch": "rread",
+      "case": "first/after",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          8,
+          84,
+          96,
+          96,
+          "انتهي"
+        ],
+        [
+          "BH01496",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH00209",
+          3,
+          1,
+          1,
+          1,
+          "قد"
+        ],
+        [
+          "BH00451",
+          5,
+          1,
+          1,
+          1,
+          "روحي"
+        ],
+        [
+          "BH08591",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH01674",
+          3,
+          1,
+          1,
+          2,
+          "وبعد"
+        ]
+      ],
+      "text": "انتهي يا قد روحي يا وبعد",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“I finish” or “it ended” is an isolated verb, while the vocatives are interrupted and “and afterward” is a common transition. No connected wording spans them."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A closing verb, two occurrences of the vocative particle, a perfect marker, “my spirit,” and “and after.” The adjacent words do not make a continuous syntactic thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "451C64": {
+      "batch": "rread",
+      "case": "entire/after",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          2,
+          9,
+          9,
+          9,
+          "الظهور"
+        ],
+        [
+          "BH00013",
+          2,
+          4,
+          4,
+          4,
+          "الاحجاب"
+        ],
+        [
+          "BH08591",
+          2,
+          27,
+          28,
+          28,
+          "بشاني"
+        ],
+        [
+          "BH01496",
+          2,
+          9,
+          9,
+          9,
+          "حيدر"
+        ],
+        [
+          "BH01674",
+          2,
+          54,
+          58,
+          58,
+          "النافذة"
+        ],
+        [
+          "BH00451",
+          2,
+          18,
+          21,
+          21,
+          "مسدود"
+        ]
+      ],
+      "text": "الظهور الاحجاب بشاني حيدر النافذة مسدود",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“The window” and “blocked” suggest a pair, but the Arabic predicate disagrees in gender and a Persian reading would require a clipped copula with an unusual Arabic-form subject. No convincing continuous thought."
+        ],
+        [
+          2,
+          5,
+          6,
+          "“The window [is] blocked” reads as a clipped Persian predicate with an Arabic noun and a Persian loan adjective. In Arabic the adjective would need feminine agreement. The earlier nouns and name do not lead into it as one thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "CA08C1": {
+      "batch": "rread",
+      "case": "last/after",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          16,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH01496",
+          8,
+          1,
+          1,
+          2,
+          "واينكه"
+        ],
+        [
+          "BH00209",
+          5,
+          1,
+          1,
+          1,
+          "باري"
+        ],
+        [
+          "BH00451",
+          10,
+          1,
+          1,
+          1,
+          "نذكر"
+        ],
+        [
+          "BH08591",
+          2,
+          91,
+          100,
+          101,
+          "والمهيمن"
+        ],
+        [
+          "BH01674",
+          3,
+          78,
+          86,
+          86,
+          "انتهي"
+        ]
+      ],
+      "text": "يا واينكه باري نذكر والمهيمن انتهي",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "“And that, at any rate, we mention [something]” allows Persian conjunction and adverb followed by an Arabic verb. The conjunctor and scope of the verb are uncertain. The opening vocative and closing words do not form one thought with it."
+        ],
+        [
+          2,
+          2,
+          4,
+          "“And that, anyway, we mention …” Persian “and that” and “anyway” can introduce the Arabic verb “we mention.” The uncompleted “O” and the final divine epithet and closing verb do not form one thought with it."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "3006FE": {
+      "batch": "rread",
+      "case": "first/after",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          3,
+          1,
+          1,
+          1,
+          "قد"
+        ],
+        [
+          "BH00013",
+          8,
+          84,
+          96,
+          96,
+          "انتهي"
+        ],
+        [
+          "BH08591",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH01496",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH01674",
+          3,
+          1,
+          1,
+          2,
+          "وبعد"
+        ],
+        [
+          "BH00451",
+          5,
+          1,
+          1,
+          1,
+          "روحي"
+        ]
+      ],
+      "text": "قد انتهي يا يا وبعد روحي",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "“I may finish,” reading the verb as first-person imperfect with unmarked initial hamza. The repeated vocative and “and after my soul” do not complete the same thought."
+        ],
+        [
+          3,
+          1,
+          2,
+          "“It has come to an end,” a complete Arabic closing formula if the final letter is read as alif maqṣūra. The repeated open vocatives and “and after, my spirit” do not share that thought."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "C25479": {
+      "batch": "rread",
+      "case": "scaled/after",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          3,
+          15,
+          16,
+          16,
+          "به"
+        ],
+        [
+          "BH00013",
+          9,
+          9,
+          9,
+          9,
+          "العناية"
+        ],
+        [
+          "BH08591",
+          2,
+          30,
+          31,
+          31,
+          "اخذ"
+        ],
+        [
+          "BH01496",
+          2,
+          12,
+          12,
+          12,
+          "بهائي"
+        ],
+        [
+          "BH01674",
+          3,
+          60,
+          67,
+          67,
+          "باشند"
+        ],
+        [
+          "BH00451",
+          5,
+          24,
+          26,
+          26,
+          "كرد"
+        ]
+      ],
+      "text": "به العناية اخذ بهائي باشند كرد",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "“[That they] be Baháʼí,” a Persian clause with an implicit plural subject and subjunctive copula. The surrounding preposition, nominal and verbal forms supply no continuous frame for it."
+        ],
+        [
+          2,
+          1,
+          2,
+          "Persian “by providence,” using the Arabic noun. “Took,” Bahá’í, and the two Persian verb forms do not extend the prepositional phrase into a single thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6B6475": {
+      "batch": "rread",
+      "case": "entire/before",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          133,
+          5,
+          5,
+          5,
+          "كتاب"
+        ],
+        [
+          "BH01496",
+          9,
+          3,
+          3,
+          3,
+          "من"
+        ],
+        [
+          "BH00209",
+          38,
+          27,
+          29,
+          29,
+          "اين"
+        ],
+        [
+          "BH00451",
+          20,
+          37,
+          38,
+          38,
+          "در"
+        ],
+        [
+          "BH08591",
+          2,
+          63,
+          70,
+          70,
+          "ان"
+        ],
+        [
+          "BH01674",
+          7,
+          62,
+          68,
+          68,
+          "ما"
+        ]
+      ],
+      "text": "كتاب من اين در ان ما",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "“A book, from where?” is an elliptical Arabic question with the topic first. The same first two words could be Persian “my book.” The remaining words do not complete either reading."
+        ],
+        [
+          2,
+          4,
+          6,
+          "Persian “in that [thing], we …” is a prepositional phrase followed by a subject at the clipped edge. Alternatively “this door” can be read at positions three and four. These fragments and “book” do not make one thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1E365E": {
+      "batch": "rread",
+      "case": "entire/before",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          38,
+          28,
+          30,
+          30,
+          "حين"
+        ],
+        [
+          "BH00013",
+          133,
+          6,
+          6,
+          6,
+          "اينقدر"
+        ],
+        [
+          "BH08591",
+          2,
+          64,
+          71,
+          71,
+          "تجعلني"
+        ],
+        [
+          "BH01496",
+          9,
+          4,
+          4,
+          4,
+          "افق"
+        ],
+        [
+          "BH01674",
+          7,
+          63,
+          69,
+          69,
+          "تطير"
+        ],
+        [
+          "BH00451",
+          20,
+          38,
+          39,
+          39,
+          "اخر"
+        ]
+      ],
+      "text": "حين اينقدر تجعلني افق تطير اخر",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "“You make another fly,” reading the first verb as the Arabic causative tuṭayyiru and the second word as its masculine object. The earlier words do not join this clause."
+        ],
+        [
+          3,
+          3,
+          4,
+          "Arabic “you make me a horizon,” with “horizon” as the second object. A markedly figurative reading. “When,” Persian “this much,” and the final flying words do not give a single thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "DA0134": {
+      "batch": "rread",
+      "case": "last/after",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00209",
+          5,
+          1,
+          1,
+          1,
+          "باري"
+        ],
+        [
+          "BH00209",
+          5,
+          2,
+          2,
+          2,
+          "قد"
+        ],
+        [
+          "BH00209",
+          5,
+          3,
+          3,
+          3,
+          "قضت"
+        ],
+        [
+          "BH00209",
+          5,
+          4,
+          4,
+          4,
+          "الايام"
+        ],
+        [
+          "BH00209",
+          5,
+          5,
+          5,
+          6,
+          "ومضت"
+        ],
+        [
+          "BH00209",
+          5,
+          6,
+          7,
+          7,
+          "الليالي"
+        ]
+      ],
+      "text": "باري قد قضت الايام ومضت الليالي",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“At any rate, the days have passed and the nights have gone by.” A Persian discourse marker can introduce the two coordinated Arabic clauses as one thought. The first word might instead be a short invocation meaning “my Creator.”"
+        ],
+        [
+          3,
+          1,
+          6,
+          "“Anyway, the days have passed and the nights have gone by.” Persian discourse marker followed by parallel Arabic perfect clauses. All six words fit the thought."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "3F7FA9": {
+      "batch": "rread",
+      "case": "scaled/after",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          9,
+          9,
+          9,
+          9,
+          "العناية"
+        ],
+        [
+          "BH01496",
+          2,
+          12,
+          12,
+          12,
+          "بهائي"
+        ],
+        [
+          "BH00209",
+          3,
+          15,
+          16,
+          16,
+          "به"
+        ],
+        [
+          "BH00451",
+          5,
+          24,
+          26,
+          26,
+          "كرد"
+        ],
+        [
+          "BH08591",
+          2,
+          30,
+          31,
+          31,
+          "اخذ"
+        ],
+        [
+          "BH01674",
+          3,
+          60,
+          67,
+          67,
+          "باشند"
+        ]
+      ],
+      "text": "العناية بهائي به كرد اخذ باشند",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "“[He or she] made [it] better,” allowing literary Persian beh kard. The surrounding nouns and the final verbal material do not link naturally to this clause."
+        ],
+        [
+          2,
+          1,
+          2,
+          "“The providence of Bahá’í,” if the definite Arabic noun is borrowed into Persian and takes unwritten ezafe. The remaining particles and verb forms do not form a coherent continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3916B6": {
+      "batch": "rread",
+      "case": "scaled/after",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          9,
+          10,
+          10,
+          11,
+          "والحيوة"
+        ],
+        [
+          "BH01496",
+          2,
+          13,
+          13,
+          14,
+          "وعنايتي"
+        ],
+        [
+          "BH00209",
+          3,
+          16,
+          17,
+          17,
+          "الله"
+        ],
+        [
+          "BH00451",
+          5,
+          25,
+          27,
+          27,
+          "كه"
+        ],
+        [
+          "BH08591",
+          2,
+          31,
+          32,
+          32,
+          "نموده"
+        ],
+        [
+          "BH01674",
+          3,
+          61,
+          68,
+          69,
+          "وبذكر"
+        ]
+      ],
+      "text": "والحيوة وعنايتي الله كه نموده وبذكر",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“And life, and a favor that God has bestowed,” reading ʿināyatī as Persian indefinite and “that God has bestowed” as a relative clause with a clipped perfect auxiliary. Reading the noun as Arabic “my care” would break that syntax. The final “and at the mention of” starts a new fragment."
+        ],
+        [
+          2,
+          3,
+          5,
+          "“God, who has done [so],” with Persian relative marker and a participial form whose auxiliary can be implicit. The preceding “and life and my providence” and trailing “and by mention” do not make one thought with this segment."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "7759D6": {
+      "batch": "rread",
+      "case": "last/after",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00013",
+          16,
+          2,
+          2,
+          2,
+          "يوسف"
+        ],
+        [
+          "BH01496",
+          8,
+          2,
+          3,
+          3,
+          "ارادهٴ"
+        ],
+        [
+          "BH00209",
+          5,
+          2,
+          2,
+          2,
+          "قد"
+        ],
+        [
+          "BH00451",
+          10,
+          2,
+          2,
+          2,
+          "في"
+        ],
+        [
+          "BH08591",
+          2,
+          92,
+          102,
+          102,
+          "العزيز"
+        ],
+        [
+          "BH01674",
+          4,
+          1,
+          1,
+          1,
+          "از"
+        ]
+      ],
+      "text": "يوسف ارادهٴ قد في العزيز از",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“In the Mighty [one]” (4–5) is an Arabic prepositional pair. The nearby qad lacks a following verb, and the final Persian az lacks its complement. The whole does not connect."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Yusuf,” a form suggesting Persian “will of” with written ezafe, then Arabic “already/in/the Mighty” and Persian “from.” The written ezafe gets in the way of Arabic “Yusuf wanted him.” No continuous thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "70FD18": {
+      "batch": "rread",
+      "case": "entire/before",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          133,
+          6,
+          6,
+          6,
+          "اينقدر"
+        ],
+        [
+          "BH01496",
+          9,
+          4,
+          4,
+          4,
+          "افق"
+        ],
+        [
+          "BH00209",
+          38,
+          28,
+          30,
+          30,
+          "حين"
+        ],
+        [
+          "BH00451",
+          20,
+          38,
+          39,
+          39,
+          "اخر"
+        ],
+        [
+          "BH08591",
+          2,
+          64,
+          71,
+          71,
+          "تجعلني"
+        ],
+        [
+          "BH01674",
+          7,
+          63,
+          69,
+          69,
+          "تطير"
+        ]
+      ],
+      "text": "اينقدر افق حين اخر تجعلني تطير",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“At another time” (3–4) is a plausible Arabic pair. “You make me” and “you fly” have incompatible subjects for the reading “you make me fly.” No single thought spans the line."
+        ],
+        [
+          2,
+          3,
+          5,
+          "“At another time you make me …” Arabic temporal phrase modifying the causative, with the required continuation left open. The final “you/she fly/flies” does not supply the expected complement, and the first two words do not join the thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8FE728": {
+      "batch": "rread",
+      "case": "scaled/after",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00013",
+          9,
+          6,
+          6,
+          6,
+          "قد"
+        ],
+        [
+          "BH00013",
+          9,
+          7,
+          7,
+          7,
+          "شربت"
+        ],
+        [
+          "BH00013",
+          9,
+          8,
+          8,
+          8,
+          "ماء"
+        ],
+        [
+          "BH00013",
+          9,
+          9,
+          9,
+          9,
+          "العناية"
+        ],
+        [
+          "BH00013",
+          9,
+          10,
+          10,
+          11,
+          "والحيوة"
+        ],
+        [
+          "BH00013",
+          9,
+          11,
+          12,
+          12,
+          "من"
+        ]
+      ],
+      "text": "قد شربت ماء العناية والحيوة من",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“I have drunk the water of providence and life from [something].” The subject could also be second person or feminine third person. All six words connect, with the final preposition awaiting its object."
+        ],
+        [
+          3,
+          1,
+          6,
+          "“Indeed, you/I drank the water of providence and life from …” The unvocalized verb allows either person. The final “from” fits the thought and its object is clipped off."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "8D171A": {
+      "batch": "rread",
+      "case": "entire/before",
+      "role": "prose",
+      "loci": [
+        [
+          "BH01674",
+          7,
+          60,
+          66,
+          66,
+          "لتجد"
+        ],
+        [
+          "BH01674",
+          7,
+          61,
+          67,
+          67,
+          "منه"
+        ],
+        [
+          "BH01674",
+          7,
+          62,
+          68,
+          68,
+          "ما"
+        ],
+        [
+          "BH01674",
+          7,
+          63,
+          69,
+          69,
+          "تطير"
+        ],
+        [
+          "BH01674",
+          7,
+          64,
+          70,
+          70,
+          "به"
+        ],
+        [
+          "BH01674",
+          7,
+          65,
+          71,
+          71,
+          "في"
+        ]
+      ],
+      "text": "لتجد منه ما تطير به في",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“So that you may find in it something with which you fly in [something].” The Arabic purpose clause contains an indefinite relative construction. All six words connect, with the final preposition awaiting its object."
+        ],
+        [
+          3,
+          1,
+          6,
+          "“So that you may find in it what you fly by, in …” Arabic relative construction with a resumptive pronoun in “by it.” All six words fit the clause, with the final preposition awaiting its object."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "F45A39": {
+      "batch": "rread",
+      "case": "last/before",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          4,
+          92,
+          99,
+          99,
+          "انه"
+        ],
+        [
+          "BH00013",
+          14,
+          28,
+          29,
+          29,
+          "الحكيم"
+        ],
+        [
+          "BH08591",
+          2,
+          86,
+          95,
+          95,
+          "انك"
+        ],
+        [
+          "BH01496",
+          7,
+          51,
+          55,
+          55,
+          "انه"
+        ],
+        [
+          "BH01674",
+          3,
+          74,
+          82,
+          82,
+          "انه"
+        ],
+        [
+          "BH00451",
+          9,
+          41,
+          45,
+          45,
+          "انه"
+        ]
+      ],
+      "text": "انه الحكيم انك انه انه انه",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "“Indeed, he is the Wise,” a conventional Arabic clause with definite predicate. The following “indeed you” and repeated “indeed he” are uncompleted openings."
+        ],
+        [
+          3,
+          1,
+          2,
+          "“Indeed He is the Wise,” a complete Arabic nominal clause. “Indeed you” and the following repeated “indeed he/it” start clauses and supply no predicates, so the whole does not share a syntax."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "54EBD5": {
+      "batch": "rread",
+      "case": "last/after",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00209",
+          5,
+          1,
+          1,
+          1,
+          "باري"
+        ],
+        [
+          "BH00013",
+          16,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH08591",
+          2,
+          91,
+          100,
+          101,
+          "والمهيمن"
+        ],
+        [
+          "BH01496",
+          8,
+          1,
+          1,
+          2,
+          "واينكه"
+        ],
+        [
+          "BH01674",
+          3,
+          78,
+          86,
+          86,
+          "انتهي"
+        ],
+        [
+          "BH00451",
+          10,
+          1,
+          1,
+          1,
+          "نذكر"
+        ]
+      ],
+      "text": "باري يا والمهيمن واينكه انتهي نذكر",
+      "judgments": [
+        [
+          2,
+          4,
+          5,
+          "“And that I finish,” a possible Persian conjunction introducing an Arabic clause with unmarked initial hamza. “We mention” changes person and lacks a connective. The invocatory words do not supply a continuous frame."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Anyway” or “my Creator,” then an open vocative, “and the Overseer,” Persian “and that,” and two conflicting finite verbs. The isolated formula words do not link as one thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "7D1279": {
+      "batch": "rread",
+      "case": "entire/after",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08591",
+          2,
+          24,
+          25,
+          25,
+          "مينمايد"
+        ],
+        [
+          "BH08591",
+          2,
+          25,
+          26,
+          26,
+          "سبحانالله"
+        ],
+        [
+          "BH08591",
+          2,
+          26,
+          27,
+          27,
+          "غفلت"
+        ],
+        [
+          "BH08591",
+          2,
+          27,
+          28,
+          28,
+          "بشاني"
+        ],
+        [
+          "BH08591",
+          2,
+          28,
+          29,
+          29,
+          "عباد"
+        ],
+        [
+          "BH08591",
+          2,
+          29,
+          30,
+          30,
+          "را"
+        ]
+      ],
+      "text": "مينمايد سبحانالله غفلت بشاني عباد را",
+      "judgments": [
+        [
+          2,
+          3,
+          6,
+          "“Negligence [subject], to such a degree [adverb], the servants [object],” a possible Persian fragment clipped before its verb. The preceding verb and “glory be to God” do not provide that completion."
+        ],
+        [
+          2,
+          4,
+          6,
+          "Persian “in such a manner [that] the servants [object] …,” with a loosely implicit relative connector and the governing verb clipped away. The opening verb, praise formula, and “heedlessness” do not join it in one thought."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "E85939": {
+      "batch": "rread",
+      "case": "last/before",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00013",
+          14,
+          28,
+          29,
+          29,
+          "الحكيم"
+        ],
+        [
+          "BH01496",
+          7,
+          51,
+          55,
+          55,
+          "انه"
+        ],
+        [
+          "BH00209",
+          4,
+          92,
+          99,
+          99,
+          "انه"
+        ],
+        [
+          "BH00451",
+          9,
+          41,
+          45,
+          45,
+          "انه"
+        ],
+        [
+          "BH08591",
+          2,
+          86,
+          95,
+          95,
+          "انك"
+        ],
+        [
+          "BH01674",
+          3,
+          74,
+          82,
+          82,
+          "انه"
+        ]
+      ],
+      "text": "الحكيم انه انه انه انك انه",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“The Wise” is a common epithet. The following repetitions of “indeed he” and “indeed you” do not yield a predicate or continuous clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“The Wise,” then repeated “indeed he/it” with one “indeed you.” The particles lack predicates in this order, so they do not express a continuous thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

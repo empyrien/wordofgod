@@ -1,0 +1,3270 @@
+{
+  "seed": 6248191,
+  "n_trials": 999,
+  "note": "The main score ranks outputs for blind review. Sums are log2 association in millionths, per pair means are in bits. The order test on a winner is selected. The common-permutation maximum comparison is descriptive. Word positions and slot orders are 1-based. Indices into sorted windows are 0-based. Full series and all ties are reproduced by read_streams.py and generate().",
+  "split": {
+    "excluded": {
+      "records": {
+        "BB": 2
+      },
+      "families": 2
+    },
+    "explore": {
+      "records": {
+        "BB": 273,
+        "BH": 4652
+      },
+      "families": 4795
+    },
+    "related": {
+      "records": {
+        "AB": 2242
+      },
+      "families": 2242
+    },
+    "repeat": {
+      "records": {
+        "BB": 128,
+        "BH": 2314
+      },
+      "families": 2405
+    },
+    "train": {
+      "records": {
+        "AB": 8660,
+        "BB": 248,
+        "BH": 4692
+      },
+      "families": 13489
+    }
+  },
+  "training": {
+    "ar": {
+      "paragraphs": 26884,
+      "tokens": 1600326
+    },
+    "fa": {
+      "paragraphs": 25339,
+      "tokens": 1536084
+    }
+  },
+  "repeat": {
+    "eligible": {
+      "between": {
+        "windows": 8325,
+        "few_distinct": 6645,
+        "-": 282,
+        "ar": 1398
+      },
+      "after": {
+        "windows": 9832,
+        "few_distinct": 7120,
+        "ar": 2292,
+        "-": 363,
+        "fa": 57
+      },
+      "three": {
+        "windows": 2863,
+        "ar": 656,
+        "-": 97,
+        "fa": 62,
+        "few_distinct": 2048
+      }
+    },
+    "positions_hash": "a2c4122e7305a22797593dbae1303a7e936d92c60a6e2ad73b690f8f92250900",
+    "screens": {
+      "between/ar": {
+        "cases": 1398,
+        "works": 33,
+        "families": 33,
+        "distinct": 1219,
+        "observed": {
+          "n": 1398,
+          "mean": -1.3976636812112542,
+          "p025": -4.970843333333334,
+          "median": -0.91505225,
+          "p975": 0.5066893333333333,
+          "max": 5.842473833333333
+        },
+        "by_family_max": {
+          "n": 33,
+          "mean": -0.596885595959596,
+          "p025": -3.5367583333333332,
+          "median": -0.4609225,
+          "p975": 5.842473833333333,
+          "max": 5.842473833333333
+        },
+        "by_family_mean": {
+          "n": 33,
+          "mean": -1.6844658775422678,
+          "p025": -4.294644083333333,
+          "median": -1.4854960714285714,
+          "p975": 0.02331369892473118,
+          "max": 0.02331369892473118
+        },
+        "main": {
+          "index": 337,
+          "pin": "BB00011",
+          "family": "BB00011",
+          "positions": [
+            28545,
+            28552,
+            28559,
+            28566,
+            28573,
+            28580,
+            28587
+          ],
+          "marker_hash": "0eddd72bee2a04d4a829c834bf3cc1936a7251cf50c588ce668b83720caab91d",
+          "n": 7,
+          "hash": "3f6cc5abb6eb2080dd4593d9eaec7f89aa9fdef136484fd552fe695bb0a330cf",
+          "sum_micro": 35054843,
+          "mean_bits": 5.842473833333333,
+          "supported": 6,
+          "seen_pairs": 6,
+          "all_orders": {
+            "ge": 1,
+            "tied": 1,
+            "total": 5040,
+            "max_sum_micro": 35054843
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "cc9342e43dc3815d8f85ad814c8f377bd7bf3ea20f4b186f0bad76695e17408f",
+              "sum_micro": -23207376,
+              "mean_bits": -3.867896,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 7,
+              "hash": "6f5365de7af4c38f81ea06e5da1f5f45e6ed22192755d02fa78c15d406126546",
+              "sum_micro": -29147886,
+              "mean_bits": -4.857981,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-2": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "3": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-3": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "4": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-4": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "5": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-5": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            }
+          },
+          "comparison": {
+            "positions": [
+              28545,
+              28559,
+              28573,
+              28587,
+              28601,
+              28615,
+              28629
+            ],
+            "n": 7,
+            "hash": "6b12af25c812547b9b17b2f3496a3365c5b2776b608888bb4d27c2c442bcc099",
+            "sum_micro": -4391229,
+            "mean_bits": -0.7318715,
+            "supported": 6,
+            "seen_pairs": 2
+          }
+        },
+        "ties": [
+          {
+            "index": 337,
+            "pin": "BB00011",
+            "positions": [
+              28545,
+              28552,
+              28559,
+              28566,
+              28573,
+              28580,
+              28587
+            ]
+          },
+          {
+            "index": 338,
+            "pin": "BB00011",
+            "positions": [
+              28552,
+              28559,
+              28566,
+              28573,
+              28580,
+              28587,
+              28594
+            ]
+          }
+        ],
+        "comparisons": {
+          "n": 988,
+          "wins": 406,
+          "ties": 163,
+          "mean_delta_bits": 0.04799837128879893
+        },
+        "shifted": {
+          "1": {
+            "known_marker": true,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.9638371294706727,
+              "p025": -6.0,
+              "median": -3.252805,
+              "p975": 1.587231,
+              "max": 3.558809
+            },
+            "index": 365,
+            "hash": "2b94519ada1dbfe787d2b89e37dd0d7d824370a981185d414b3f04fab1e6390d",
+            "max_tied": 1
+          },
+          "-1": {
+            "known_marker": true,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -3.1805873226037193,
+              "p025": -6.0,
+              "median": -4.691655,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 150,
+            "hash": "c93a86216eb4702b7a1ac94a6661923392e09d6491a00c0106ec182787656108",
+            "max_tied": 66
+          },
+          "2": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -3.737651363614688,
+              "p025": -6.0,
+              "median": -4.691655,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 59,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 38
+          },
+          "-2": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -3.514047994992847,
+              "p025": -6.0,
+              "median": -4.71664,
+              "p975": 1.587231,
+              "max": 2.994675
+            },
+            "index": 1103,
+            "hash": "c850a0db607a1b707c9aff59c4aa697f1543de9317a7479dae8c61bc3eef7e9a",
+            "max_tied": 3
+          },
+          "3": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.519776902479733,
+              "p025": -6.0,
+              "median": -3.377256,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 239,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 49
+          },
+          "-3": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.7820031444921316,
+              "p025": -6.0,
+              "median": -3.0410955,
+              "p975": 1.04112,
+              "max": 6.0
+            },
+            "index": 79,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 14
+          },
+          "4": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.265729356342394,
+              "p025": -6.0,
+              "median": -2.155511,
+              "p975": 0.0180095,
+              "max": 6.0
+            },
+            "index": 152,
+            "hash": "a7b662ba2c7a6d682d369cd2f38a8c09c82200614f9580deb89c14be61f9726f",
+            "max_tied": 9
+          },
+          "-4": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.140995877443968,
+              "p025": -6.0,
+              "median": -2.1685366666666663,
+              "p975": 5.084132,
+              "max": 6.0
+            },
+            "index": 845,
+            "hash": "6d3d9fc59b90179922a1cf2cfab8bb78edeebe61c8986ed947c30060ce4a2b30",
+            "max_tied": 34
+          },
+          "5": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.5156596875298045,
+              "p025": -4.900502166666667,
+              "median": -2.80292,
+              "p975": 1.04112,
+              "max": 6.0
+            },
+            "index": 968,
+            "hash": "c6b780e8521be37697f3662716403d303f32b735fe57cc4449387be4324b43fc",
+            "max_tied": 21
+          },
+          "-5": {
+            "known_marker": false,
+            "n": 1398,
+            "summary": {
+              "n": 1398,
+              "mean": -2.5946580888173583,
+              "p025": -6.0,
+              "median": -2.482674,
+              "p975": 1.587231,
+              "max": 4.345572
+            },
+            "index": 961,
+            "hash": "35a9a0d4a17275f1f86a2d19efd438bb09e857f913a89377e1e88fb978e38808",
+            "max_tied": 3
+          }
+        },
+        "continuation": {
+          "n": 944,
+          "observed": {
+            "n": 944,
+            "mean": -1.3863940132415256,
+            "p025": -4.970843333333334,
+            "median": -0.8832630833333334,
+            "p975": 0.4945965,
+            "max": 5.178210333333333
+          },
+          "next": {
+            "n": 944,
+            "mean": -1.268243935911017,
+            "p025": -4.048077166666666,
+            "median": -0.7842053333333333,
+            "p975": 0.5066893333333333,
+            "max": 5.842473833333333
+          }
+        },
+        "permuted": {
+          "trials": 999,
+          "max_ge": 1,
+          "tail_plus1": 0.002,
+          "maxima": {
+            "n": 999,
+            "mean": 2.1682332308975645,
+            "p025": 1.0,
+            "median": 1.8926906666666667,
+            "p975": 4.001569333333333,
+            "max": 5.842473833333333
+          },
+          "first": {
+            "index": 967,
+            "order": [
+              6,
+              2,
+              5,
+              1,
+              4,
+              7,
+              3
+            ],
+            "sum_micro": 11093109
+          }
+        },
+        "extendible": {
+          "index": 335,
+          "pin": "BB00011",
+          "family": "BB00011",
+          "positions": [
+            28531,
+            28538,
+            28545,
+            28552,
+            28559,
+            28566,
+            28573
+          ],
+          "marker_hash": "0eddd72bee2a04d4a829c834bf3cc1936a7251cf50c588ce668b83720caab91d",
+          "n": 7,
+          "hash": "b301832c5fda78ff8509c322cd8cc4625c76d4a6c284cb2ad5f43d20e1cd6615",
+          "sum_micro": 31069262,
+          "mean_bits": 5.178210333333333,
+          "supported": 6,
+          "seen_pairs": 6,
+          "all_orders": {
+            "ge": 2,
+            "tied": 1,
+            "total": 5040,
+            "max_sum_micro": 31394760
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "cc9342e43dc3815d8f85ad814c8f377bd7bf3ea20f4b186f0bad76695e17408f",
+              "sum_micro": -23207376,
+              "mean_bits": -3.867896,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 7,
+              "hash": "6f5365de7af4c38f81ea06e5da1f5f45e6ed22192755d02fa78c15d406126546",
+              "sum_micro": -29147886,
+              "mean_bits": -4.857981,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-2": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "3": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-3": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "4": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-4": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "5": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-5": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            }
+          },
+          "next": {
+            "positions": [
+              28580,
+              28587,
+              28594,
+              28601,
+              28608,
+              28615,
+              28622
+            ],
+            "n": 7,
+            "hash": "f5c4a621d8a6145595c837cd8fe38d300bb72fd200c5c6e72a01dce59c747314",
+            "sum_micro": 10755684,
+            "mean_bits": 1.792614,
+            "supported": 6,
+            "seen_pairs": 3
+          },
+          "comparison": {
+            "positions": [
+              28531,
+              28545,
+              28559,
+              28573,
+              28587,
+              28601,
+              28615
+            ],
+            "n": 7,
+            "hash": "571a9e62f721ced9ff3c3b641dfadf86839b1f7a4d373230f7a7ae7520680884",
+            "sum_micro": -2858892,
+            "mean_bits": -0.476482,
+            "supported": 6,
+            "seen_pairs": 3
+          }
+        },
+        "extendible_ties": [
+          335
+        ]
+      },
+      "between/fa": {
+        "cases": 0
+      },
+      "after/ar": {
+        "cases": 2292,
+        "works": 73,
+        "families": 73,
+        "distinct": 2123,
+        "observed": {
+          "n": 2292,
+          "mean": -1.7623020151977895,
+          "p025": -4.881039,
+          "median": -1.6430348333333333,
+          "p975": 0.4245235,
+          "max": 5.842473833333333
+        },
+        "by_family_max": {
+          "n": 73,
+          "mean": -1.1010664611872147,
+          "p025": -5.147232833333334,
+          "median": -0.9506661666666667,
+          "p975": 2.4780751666666667,
+          "max": 5.842473833333333
+        },
+        "by_family_mean": {
+          "n": 73,
+          "mean": -2.1877897524156302,
+          "p025": -5.147232833333334,
+          "median": -2.216369299145299,
+          "p975": 0.0,
+          "max": 0.10627883333333334
+        },
+        "main": {
+          "index": 826,
+          "pin": "BB00011",
+          "family": "BB00011",
+          "positions": [
+            28545,
+            28552,
+            28559,
+            28566,
+            28573,
+            28580,
+            28587
+          ],
+          "marker_hash": "ba966bbb4a3aa51a0900ffa7f9bd6919e618088bf49350c65a04fc5c0b619084",
+          "n": 7,
+          "hash": "3f6cc5abb6eb2080dd4593d9eaec7f89aa9fdef136484fd552fe695bb0a330cf",
+          "sum_micro": 35054843,
+          "mean_bits": 5.842473833333333,
+          "supported": 6,
+          "seen_pairs": 6,
+          "all_orders": {
+            "ge": 1,
+            "tied": 1,
+            "total": 5040,
+            "max_sum_micro": 35054843
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "cc9342e43dc3815d8f85ad814c8f377bd7bf3ea20f4b186f0bad76695e17408f",
+              "sum_micro": -23207376,
+              "mean_bits": -3.867896,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 7,
+              "hash": "6f5365de7af4c38f81ea06e5da1f5f45e6ed22192755d02fa78c15d406126546",
+              "sum_micro": -29147886,
+              "mean_bits": -4.857981,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-2": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "3": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-3": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "4": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-4": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "5": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-5": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            }
+          },
+          "comparison": {
+            "positions": [
+              28545,
+              28559,
+              28573,
+              28587,
+              28601,
+              28615,
+              28629
+            ],
+            "n": 7,
+            "hash": "6b12af25c812547b9b17b2f3496a3365c5b2776b608888bb4d27c2c442bcc099",
+            "sum_micro": -4391229,
+            "mean_bits": -0.7318715,
+            "supported": 6,
+            "seen_pairs": 2
+          }
+        },
+        "ties": [
+          {
+            "index": 826,
+            "pin": "BB00011",
+            "positions": [
+              28545,
+              28552,
+              28559,
+              28566,
+              28573,
+              28580,
+              28587
+            ]
+          },
+          {
+            "index": 827,
+            "pin": "BB00011",
+            "positions": [
+              28552,
+              28559,
+              28566,
+              28573,
+              28580,
+              28587,
+              28594
+            ]
+          }
+        ],
+        "comparisons": {
+          "n": 1399,
+          "wins": 626,
+          "ties": 171,
+          "mean_delta_bits": 0.09779147093161782
+        },
+        "shifted": {
+          "1": {
+            "known_marker": false,
+            "n": 2291,
+            "summary": {
+              "n": 2291,
+              "mean": -2.559793548159464,
+              "p025": -6.0,
+              "median": -2.4580756666666663,
+              "p975": 0.4986821666666667,
+              "max": 2.5555405
+            },
+            "index": 1765,
+            "hash": "f9791bff17746c7da1ecec16cc91ef661882815d479a92ac1e41fb44ee39238c",
+            "max_tied": 1
+          },
+          "-1": {
+            "known_marker": true,
+            "n": 2292,
+            "summary": {
+              "n": 2292,
+              "mean": -2.1429170392670156,
+              "p025": -6.0,
+              "median": -3.377256,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 293,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 255
+          },
+          "2": {
+            "known_marker": false,
+            "n": 2290,
+            "summary": {
+              "n": 2290,
+              "mean": -3.2430231030567684,
+              "p025": -6.0,
+              "median": -3.485565,
+              "p975": 1.6982156666666668,
+              "max": 6.0
+            },
+            "index": 392,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 25
+          },
+          "-2": {
+            "known_marker": true,
+            "n": 2292,
+            "summary": {
+              "n": 2292,
+              "mean": -3.8948653346422337,
+              "p025": -6.0,
+              "median": -4.813204,
+              "p975": 1.587231,
+              "max": 6.0
+            },
+            "index": 641,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 8
+          },
+          "3": {
+            "known_marker": false,
+            "n": 2290,
+            "summary": {
+              "n": 2290,
+              "mean": -2.553801848908297,
+              "p025": -6.0,
+              "median": -2.9141555833333337,
+              "p975": 4.150679333333334,
+              "max": 6.0
+            },
+            "index": 603,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 35
+          },
+          "-3": {
+            "known_marker": false,
+            "n": 2292,
+            "summary": {
+              "n": 2292,
+              "mean": -2.345630237347295,
+              "p025": -6.0,
+              "median": -2.104337,
+              "p975": 1.093159,
+              "max": 6.0
+            },
+            "index": 427,
+            "hash": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+            "max_tied": 26
+          },
+          "4": {
+            "known_marker": false,
+            "n": 2290,
+            "summary": {
+              "n": 2290,
+              "mean": -2.250859460917031,
+              "p025": -6.0,
+              "median": -2.1757524166666666,
+              "p975": 1.040735,
+              "max": 2.4780751666666667
+            },
+            "index": 1592,
+            "hash": "d12631f1fa58aa7196633802b01844791563971d36ed1586a1f94abc322c5041",
+            "max_tied": 1
+          },
+          "-4": {
+            "known_marker": false,
+            "n": 2292,
+            "summary": {
+              "n": 2292,
+              "mean": -2.3418846590314137,
+              "p025": -6.0,
+              "median": -2.60304775,
+              "p975": 5.084132,
+              "max": 6.0
+            },
+            "index": 523,
+            "hash": "c93a86216eb4702b7a1ac94a6661923392e09d6491a00c0106ec182787656108",
+            "max_tied": 47
+          },
+          "5": {
+            "known_marker": false,
+            "n": 2290,
+            "summary": {
+              "n": 2290,
+              "mean": -2.1858568723435226,
+              "p025": -4.808461,
+              "median": -2.180114,
+              "p975": 0.8141026666666666,
+              "max": 6.0
+            },
+            "index": 1580,
+            "hash": "c6b780e8521be37697f3662716403d303f32b735fe57cc4449387be4324b43fc",
+            "max_tied": 19
+          },
+          "-5": {
+            "known_marker": false,
+            "n": 2291,
+            "summary": {
+              "n": 2291,
+              "mean": -2.596422227266114,
+              "p025": -6.0,
+              "median": -2.4557813333333334,
+              "p975": 1.04112,
+              "max": 4.345572
+            },
+            "index": 1563,
+            "hash": "35a9a0d4a17275f1f86a2d19efd438bb09e857f913a89377e1e88fb978e38808",
+            "max_tied": 3
+          }
+        },
+        "continuation": {
+          "n": 1315,
+          "observed": {
+            "n": 1315,
+            "mean": -1.5111450064638785,
+            "p025": -4.970843333333334,
+            "median": -1.173847,
+            "p975": 0.6987741666666667,
+            "max": 5.178210333333333
+          },
+          "next": {
+            "n": 1315,
+            "mean": -1.5027812408111534,
+            "p025": -4.7885625,
+            "median": -1.0893421666666667,
+            "p975": 1.0,
+            "max": 5.842473833333333
+          }
+        },
+        "permuted": {
+          "trials": 999,
+          "max_ge": 1,
+          "tail_plus1": 0.002,
+          "maxima": {
+            "n": 999,
+            "mean": 2.3604692992992993,
+            "p025": 1.492601,
+            "median": 2.1875223333333333,
+            "p975": 3.9394853333333333,
+            "max": 5.842473833333333
+          },
+          "first": {
+            "index": 1573,
+            "order": [
+              6,
+              2,
+              5,
+              1,
+              4,
+              7,
+              3
+            ],
+            "sum_micro": 11093109
+          }
+        },
+        "extendible": {
+          "index": 824,
+          "pin": "BB00011",
+          "family": "BB00011",
+          "positions": [
+            28531,
+            28538,
+            28545,
+            28552,
+            28559,
+            28566,
+            28573
+          ],
+          "marker_hash": "ba966bbb4a3aa51a0900ffa7f9bd6919e618088bf49350c65a04fc5c0b619084",
+          "n": 7,
+          "hash": "b301832c5fda78ff8509c322cd8cc4625c76d4a6c284cb2ad5f43d20e1cd6615",
+          "sum_micro": 31069262,
+          "mean_bits": 5.178210333333333,
+          "supported": 6,
+          "seen_pairs": 6,
+          "all_orders": {
+            "ge": 2,
+            "tied": 1,
+            "total": 5040,
+            "max_sum_micro": 31394760
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "cc9342e43dc3815d8f85ad814c8f377bd7bf3ea20f4b186f0bad76695e17408f",
+              "sum_micro": -23207376,
+              "mean_bits": -3.867896,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 7,
+              "hash": "6f5365de7af4c38f81ea06e5da1f5f45e6ed22192755d02fa78c15d406126546",
+              "sum_micro": -29147886,
+              "mean_bits": -4.857981,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-2": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "3": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-3": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "4": {
+              "n": 7,
+              "hash": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+              "sum_micro": -19516830,
+              "mean_bits": -3.252805,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-4": {
+              "n": 7,
+              "hash": "ba5af34e42a7b554081b27f380d7d4c4239f012819e97c2ff9e63241c71e50c7",
+              "sum_micro": -3763320,
+              "mean_bits": -0.62722,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "5": {
+              "n": 7,
+              "hash": "a9840e42dfb4409c7827643e1dbf435023cf7344f06c5400a2987df1ef91d75a",
+              "sum_micro": 2306802,
+              "mean_bits": 0.384467,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "-5": {
+              "n": 7,
+              "hash": "84d58d72c277171231966a6ad67b58ae60a7de76227b50a093b7d04183a08c26",
+              "sum_micro": -28850766,
+              "mean_bits": -4.808461,
+              "supported": 6,
+              "seen_pairs": 6
+            }
+          },
+          "next": {
+            "positions": [
+              28580,
+              28587,
+              28594,
+              28601,
+              28608,
+              28615,
+              28622
+            ],
+            "n": 7,
+            "hash": "f5c4a621d8a6145595c837cd8fe38d300bb72fd200c5c6e72a01dce59c747314",
+            "sum_micro": 10755684,
+            "mean_bits": 1.792614,
+            "supported": 6,
+            "seen_pairs": 3
+          },
+          "comparison": {
+            "positions": [
+              28531,
+              28545,
+              28559,
+              28573,
+              28587,
+              28601,
+              28615
+            ],
+            "n": 7,
+            "hash": "571a9e62f721ced9ff3c3b641dfadf86839b1f7a4d373230f7a7ae7520680884",
+            "sum_micro": -2858892,
+            "mean_bits": -0.476482,
+            "supported": 6,
+            "seen_pairs": 3
+          }
+        },
+        "extendible_ties": [
+          824
+        ]
+      },
+      "after/fa": {
+        "cases": 57,
+        "works": 24,
+        "families": 24,
+        "distinct": 57,
+        "observed": {
+          "n": 57,
+          "mean": -2.245214187134503,
+          "p025": -4.9485965,
+          "median": -2.1810621666666665,
+          "p975": 0.9257501666666667,
+          "max": 1.6386131666666666
+        },
+        "by_family_max": {
+          "n": 24,
+          "mean": -1.6883497916666668,
+          "p025": -4.6632545,
+          "median": -1.5738628333333333,
+          "p975": 1.6386131666666666,
+          "max": 1.6386131666666666
+        },
+        "by_family_mean": {
+          "n": 24,
+          "mean": -2.058303128213183,
+          "p025": -4.6632545,
+          "median": -1.8970069375,
+          "p975": 1.6386131666666666,
+          "max": 1.6386131666666666
+        },
+        "main": {
+          "index": 5,
+          "pin": "BH00125",
+          "family": "BH00125",
+          "positions": [
+            2297,
+            2475,
+            2619,
+            2622,
+            2625,
+            2628,
+            2631
+          ],
+          "marker_hash": "5eacb6bc53d1cc01da0d116278801c51ba0363ec5dc54750f78ebab3cdb1218f",
+          "n": 7,
+          "hash": "17d668e2df45884d728a8970f75d0ab534b0e744af298d9122d520c7550cca07",
+          "sum_micro": 9831679,
+          "mean_bits": 1.6386131666666668,
+          "supported": 6,
+          "seen_pairs": 2,
+          "all_orders": {
+            "ge": 642,
+            "tied": 348,
+            "total": 5040,
+            "max_sum_micro": 23142019
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "413761e7dd7ebbc9d3f29ba43fda51cf8771cb246de8b6539a42768745843ff4",
+              "sum_micro": -21910463,
+              "mean_bits": -3.6517438333333336,
+              "supported": 6,
+              "seen_pairs": 1
+            },
+            "-1": {
+              "n": 7,
+              "hash": "e6d1406fc4e856b794b079ebffbf5203e6a6b707de983b36e160bdde548ea531",
+              "sum_micro": -25209804,
+              "mean_bits": -4.201634,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 7,
+              "hash": "e6405062643d6c38bf21f765f908970a15014134e50e4c6ed61b72dd544a39ae",
+              "sum_micro": -22872849,
+              "mean_bits": -3.8121415,
+              "supported": 6,
+              "seen_pairs": 1
+            },
+            "-2": {
+              "n": 7,
+              "hash": "aa35de8982cb876b3efb8f1b68f3848be97c309e4344b0cf7251a25deeeef7ae",
+              "sum_micro": -32291850,
+              "mean_bits": -5.381975,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "3": {
+              "n": 7,
+              "hash": "1ba20b142185b30b931493fb7c59fbe42f1bce7be0ec8d7e94ab87ad0211e484",
+              "sum_micro": -4053762,
+              "mean_bits": -0.675627,
+              "supported": 6,
+              "seen_pairs": 1
+            },
+            "-3": {
+              "n": 7,
+              "hash": "eee6b7d754577da7fe3bd2bd9158250031afa22f79efb82071651a3107f26872",
+              "sum_micro": 4678072,
+              "mean_bits": 0.7796786666666666,
+              "supported": 4,
+              "seen_pairs": 1
+            },
+            "4": {
+              "n": 7,
+              "hash": "c641c76449c5e7f83f7a0bbe4b19cd8b338bc6e5422ec1b499bab13030c9820d",
+              "sum_micro": -27586649,
+              "mean_bits": -4.597774833333333,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-4": {
+              "n": 7,
+              "hash": "5d225a2d793f43e4f493c0f569f09843f8a2e9f66b3b8a4a5fc9d92170b648b8",
+              "sum_micro": -21172174,
+              "mean_bits": -3.5286956666666667,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "5": {
+              "n": 7,
+              "hash": "98343998ae144dc280a54071a600a15f326d2658134bf3a63aab903c03576b20",
+              "sum_micro": -17239495,
+              "mean_bits": -2.8732491666666666,
+              "supported": 5,
+              "seen_pairs": 0
+            },
+            "-5": {
+              "n": 7,
+              "hash": "4d1b0eadef5d846ecb1a623f909c859e619b18624936b1bf2d69ff8ba96cf9da",
+              "sum_micro": -23437334,
+              "mean_bits": -3.9062223333333335,
+              "supported": 6,
+              "seen_pairs": 2
+            }
+          }
+        },
+        "ties": [
+          {
+            "index": 5,
+            "pin": "BH00125",
+            "positions": [
+              2297,
+              2475,
+              2619,
+              2622,
+              2625,
+              2628,
+              2631
+            ]
+          }
+        ],
+        "comparisons": {
+          "n": 4,
+          "wins": 3,
+          "ties": 0,
+          "mean_delta_bits": 0.550160875
+        },
+        "shifted": {
+          "1": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.333240634502924,
+              "p025": -4.552109833333333,
+              "median": -2.7349633333333334,
+              "p975": 1.2335285,
+              "max": 2.6120221666666663
+            },
+            "index": 43,
+            "hash": "90fbfa0d09ef87a84e7636ab5629efdf1a82d7bcf44db01d0ca2d0a2c7f69fb0",
+            "max_tied": 1
+          },
+          "-1": {
+            "known_marker": true,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -4.292972754385964,
+              "p025": -6.0,
+              "median": -4.83065,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 43,
+            "hash": "b22af2f3ad30d20190501abee5db2c558bd4360369742679334d6db2174d39d4",
+            "max_tied": 2
+          },
+          "2": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.5553194210526313,
+              "p025": -4.329452666666667,
+              "median": -2.6911068333333334,
+              "p975": 1.5869836666666668,
+              "max": 3.1763258333333333
+            },
+            "index": 43,
+            "hash": "e04d3b6593279fa349d3ae1ec277c5bdced7688255d820ef6d50e093f4625e48",
+            "max_tied": 1
+          },
+          "-2": {
+            "known_marker": true,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.3515453333333336,
+              "p025": -6.0,
+              "median": -0.156987,
+              "p975": 6.0,
+              "max": 6.0
+            },
+            "index": 43,
+            "hash": "b22af2f3ad30d20190501abee5db2c558bd4360369742679334d6db2174d39d4",
+            "max_tied": 2
+          },
+          "3": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.415338988304094,
+              "p025": -4.889707666666667,
+              "median": -2.5731278333333334,
+              "p975": 0.0,
+              "max": 0.0
+            },
+            "index": 43,
+            "hash": "0425178b61456504a37fd9febbce1a76e869ddb15b5aa74c5c9ffeed1d5d9abc",
+            "max_tied": 2
+          },
+          "-3": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -1.9531470321637427,
+              "p025": -6.0,
+              "median": -1.9935716666666667,
+              "p975": 0.0,
+              "max": 0.7796786666666666
+            },
+            "index": 5,
+            "hash": "eee6b7d754577da7fe3bd2bd9158250031afa22f79efb82071651a3107f26872",
+            "max_tied": 1
+          },
+          "4": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.743226207602339,
+              "p025": -4.9405465,
+              "median": -2.6689371666666664,
+              "p975": -0.15652566666666665,
+              "max": -0.04909633333333334
+            },
+            "index": 4,
+            "hash": "1818a24b2e7747e5899610658df8e8df71e5237c605049c3c2d5866c019a43f5",
+            "max_tied": 1
+          },
+          "-4": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.503151584795322,
+              "p025": -4.813949833333333,
+              "median": -2.6591363333333335,
+              "p975": 1.2595093333333331,
+              "max": 2.9798306666666665
+            },
+            "index": 44,
+            "hash": "328d3a03eaa47a345f420fcd7e23efd339d462fdc6ad43228d00795a20d318ae",
+            "max_tied": 1
+          },
+          "5": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -2.7374955087719295,
+              "p025": -5.0002645,
+              "median": -2.8371646666666663,
+              "p975": 0.019615166666666666,
+              "max": 0.3268645
+            },
+            "index": 43,
+            "hash": "caf4b6e2dce41fc7807a5e586decbe2541d1694fbe2e27e24a06f771327af76e",
+            "max_tied": 1
+          },
+          "-5": {
+            "known_marker": false,
+            "n": 57,
+            "summary": {
+              "n": 57,
+              "mean": -1.9855564152046783,
+              "p025": -4.600415833333333,
+              "median": -2.2494396666666665,
+              "p975": 2.2223655,
+              "max": 2.7985326666666666
+            },
+            "index": 44,
+            "hash": "a547103eead1451b95657e560a88977f2953b574dbc8940004d2e0c22ec253b9",
+            "max_tied": 1
+          }
+        },
+        "continuation": {
+          "n": 2,
+          "observed": {
+            "n": 2,
+            "mean": -2.3927895833333332,
+            "p025": -3.110190333333333,
+            "median": -2.3927895833333332,
+            "p975": -1.6753888333333333,
+            "max": -1.6753888333333333
+          },
+          "next": {
+            "n": 2,
+            "mean": -2.4761094999999997,
+            "p025": -2.7711568333333334,
+            "median": -2.4761094999999997,
+            "p975": -2.1810621666666665,
+            "max": -2.1810621666666665
+          }
+        },
+        "permuted": {
+          "trials": 999,
+          "max_ge": 310,
+          "tail_plus1": 0.311,
+          "maxima": {
+            "n": 999,
+            "mean": 1.1839354055722389,
+            "p025": 0.0,
+            "median": 1.160219,
+            "p975": 3.1156665,
+            "max": 3.857003166666667
+          },
+          "first": {
+            "index": 5,
+            "order": [
+              6,
+              2,
+              5,
+              1,
+              4,
+              7,
+              3
+            ],
+            "sum_micro": 9831679
+          }
+        },
+        "extendible": {
+          "index": 31,
+          "pin": "BH00527",
+          "family": "BH00527",
+          "positions": [
+            422,
+            433,
+            454,
+            487,
+            671,
+            709,
+            791
+          ],
+          "marker_hash": "19ab338c47fd513c43b51850fb45a514c430b7687a707555a47b499cabad63f7",
+          "n": 7,
+          "hash": "18563991abfaeab102b515f61a4036fbc15c1747dac34b09a431117384ecd6e6",
+          "sum_micro": -10052333,
+          "mean_bits": -1.6753888333333333,
+          "supported": 6,
+          "seen_pairs": 2,
+          "all_orders": {
+            "ge": 912,
+            "tied": 28,
+            "total": 5040,
+            "max_sum_micro": 6424516
+          },
+          "shifts": {
+            "1": {
+              "n": 7,
+              "hash": "7b35f2f99daf79baf2ce427a852ff68d2ae7beae560fb948cc7702cf0653d7c8",
+              "sum_micro": -16484974,
+              "mean_bits": -2.7474956666666666,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 7,
+              "hash": "9d2a8f558ba60f284689c43a5f050b5d042aa4d1bdab6048137d9b67ffdd5bc8",
+              "sum_micro": -28983900,
+              "mean_bits": -4.83065,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "2": {
+              "n": 7,
+              "hash": "743c7ed38ee1d1f3453b8840cc39cc573e836f9a8d47c18fb25d99716bf0bc41",
+              "sum_micro": -7253865,
+              "mean_bits": -1.2089775,
+              "supported": 6,
+              "seen_pairs": 3
+            },
+            "-2": {
+              "n": 7,
+              "hash": "d632421a85d3bacbab6596f685a876842efa5f314f56ebcc2ec0cac85b9e9d6b",
+              "sum_micro": -941922,
+              "mean_bits": -0.156987,
+              "supported": 6,
+              "seen_pairs": 6
+            },
+            "3": {
+              "n": 7,
+              "hash": "87e4b389b96cb0710032a6f5be95cfcec8bd930657a9c0b6efc044f3abb84ee7",
+              "sum_micro": -5353716,
+              "mean_bits": -0.892286,
+              "supported": 4,
+              "seen_pairs": 2
+            },
+            "-3": {
+              "n": 7,
+              "hash": "e125f1a93134b03312635bd621bd5333f22110a108d9c65a2e6bb2a00d4c24f3",
+              "sum_micro": -12410991,
+              "mean_bits": -2.0684985,
+              "supported": 6,
+              "seen_pairs": 3
+            },
+            "4": {
+              "n": 7,
+              "hash": "94473aaa1d338d43af46685d091b75f1c8ebab5dda832a51857ad251ee3c92c0",
+              "sum_micro": -12598705,
+              "mean_bits": -2.0997841666666663,
+              "supported": 6,
+              "seen_pairs": 2
+            },
+            "-4": {
+              "n": 7,
+              "hash": "5584480b794dae788f8bc5bff077e61664cf1953bc35d96defbea008bd29a77f",
+              "sum_micro": -14538761,
+              "mean_bits": -2.4231268333333333,
+              "supported": 6,
+              "seen_pairs": 1
+            },
+            "5": {
+              "n": 7,
+              "hash": "d2e98a26e15056a008bc2168580523c7a965877d6cf6cad54f2c6d942bcc68ad",
+              "sum_micro": -18983450,
+              "mean_bits": -3.1639083333333335,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-5": {
+              "n": 7,
+              "hash": "35f98b8f20d7fa4e8317ce1908c9cdc5e1ebe0ab4640d2326546a2fad99943d2",
+              "sum_micro": -7152773,
+              "mean_bits": -1.1921288333333333,
+              "supported": 6,
+              "seen_pairs": 2
+            }
+          },
+          "next": {
+            "positions": [
+              814,
+              838,
+              853,
+              890,
+              1012,
+              1107,
+              1126
+            ],
+            "n": 7,
+            "hash": "d12f65c665d8d3d350132cd1ca8584a02d968d7fef76af4baf2939f14a0cd101",
+            "sum_micro": -16626941,
+            "mean_bits": -2.7711568333333334,
+            "supported": 6,
+            "seen_pairs": 1
+          },
+          "comparison": {
+            "positions": [
+              422,
+              454,
+              671,
+              791,
+              838,
+              890,
+              1107
+            ],
+            "n": 7,
+            "hash": "d5b8aa8f6f47c9122104541d7e1b69f7dafebe5b369f1ee2d8a09b74bc9d6b52",
+            "sum_micro": -12766821,
+            "mean_bits": -2.1278035,
+            "supported": 6,
+            "seen_pairs": 2
+          }
+        },
+        "extendible_ties": [
+          31
+        ]
+      },
+      "three/ar": {
+        "cases": 656,
+        "works": 89,
+        "families": 88,
+        "distinct": 656,
+        "observed": {
+          "n": 656,
+          "mean": -2.4714507734375,
+          "p025": -4.62167875,
+          "median": -2.4814755,
+          "p975": -0.146240625,
+          "max": 1.187777625
+        },
+        "by_family_max": {
+          "n": 88,
+          "mean": -1.8938809261363636,
+          "p025": -4.43507425,
+          "median": -1.8589315625,
+          "p975": 0.543336,
+          "max": 1.187777625
+        },
+        "by_family_mean": {
+          "n": 88,
+          "mean": -2.5340916759590875,
+          "p025": -4.530830875,
+          "median": -2.5162668799542685,
+          "p975": -1.1122829250000001,
+          "max": -0.528633
+        },
+        "main": {
+          "index": 18,
+          "pin": "BB00009",
+          "family": "BB00009",
+          "positions": [
+            2090,
+            2170,
+            2130,
+            2173,
+            2217,
+            2195,
+            2220,
+            2284,
+            2252
+          ],
+          "marker_hash": "3a0de735ac53f4d28a3ef4d73d9d31734c45cf71cca9a0c90ef7e47587b74b44",
+          "n": 9,
+          "hash": "2f24034fafe4efcc3da589d53f2020bca0469bee34b7601b0bd41ff007da7f2d",
+          "sum_micro": 9502221,
+          "mean_bits": 1.187777625,
+          "supported": 8,
+          "seen_pairs": 7,
+          "all_orders": {
+            "ge": 12,
+            "tied": 12,
+            "total": 362880,
+            "max_sum_micro": 9502221
+          },
+          "fixed_orders": {
+            "columns": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": 9502221,
+                "highest": 9502221,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -12095961,
+                "highest": 4277991,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -12684389,
+                "highest": 2819614,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -16292283,
+                "highest": 3391924,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -14252549,
+                "highest": 6865927,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -20344119,
+                "highest": 1631602,
+                "ge": false,
+                "max_ge": false
+              }
+            ],
+            "blocks": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": 9502221,
+                "highest": 9502221,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -10020336,
+                "highest": 7437740,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -10020336,
+                "highest": 6830017,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": 1050579,
+                "highest": 11487840,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -1568694,
+                "highest": 7553107,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -10020336,
+                "highest": 10362947,
+                "ge": false,
+                "max_ge": true
+              }
+            ]
+          },
+          "shifts": {
+            "1": {
+              "n": 9,
+              "hash": "a32df6088a6da7c55fe73f619af836d9e265ac3271508e884086bd8335a5cb54",
+              "sum_micro": -13051481,
+              "mean_bits": -1.631435125,
+              "supported": 6,
+              "seen_pairs": 3
+            },
+            "-1": {
+              "n": 9,
+              "hash": "ab67b5d381ccb785e1adba56565515165d7669a707ac261422bf00595141f825",
+              "sum_micro": -30285719,
+              "mean_bits": -3.785714875,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 9,
+              "hash": "155f46ddba5a6d78d55c967edada5333a80b467ce299c3ec1b7adee25e1ad40b",
+              "sum_micro": -19456786,
+              "mean_bits": -2.43209825,
+              "supported": 8,
+              "seen_pairs": 2
+            },
+            "-2": {
+              "n": 9,
+              "hash": "458d0d226aea46839775b8c88bf55092d813a88fe9856432ab1b1b89e120e6fa",
+              "sum_micro": -33782819,
+              "mean_bits": -4.222852375,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "3": {
+              "n": 9,
+              "hash": "399d215e7c32b26f9fc5618fbbaba40316b5a18faf4aed950892b5a27aeefe70",
+              "sum_micro": -25374537,
+              "mean_bits": -3.171817125,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "-3": {
+              "n": 9,
+              "hash": "8bae823a09253415e697ba7c4c199203c0496a4b5cc901f7a1b7ece02d5121ee",
+              "sum_micro": -18799287,
+              "mean_bits": -2.349910875,
+              "supported": 8,
+              "seen_pairs": 5
+            },
+            "4": {
+              "n": 9,
+              "hash": "35cafa9db92f4c4977c92a4a23649c5d7c871b99f9b7e4fe74b4288d545cd491",
+              "sum_micro": -42363697,
+              "mean_bits": -5.295462125,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "-4": {
+              "n": 9,
+              "hash": "a1388cfc132f6215833fa1e32a55b4648fe66140af0c60fec2554a4ed5ad044a",
+              "sum_micro": -38596450,
+              "mean_bits": -4.82455625,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "5": {
+              "n": 9,
+              "hash": "b8bba2794daee51d2a0232b07ea23d8526d0d52f03cba92dba552d3d65a74b56",
+              "sum_micro": -30450937,
+              "mean_bits": -3.806367125,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "-5": {
+              "n": 9,
+              "hash": "8471d9b8bdf771cf033f98a67f636a0ee38940012a068b1c75c53e82912afd7c",
+              "sum_micro": -21573886,
+              "mean_bits": -2.69673575,
+              "supported": 7,
+              "seen_pairs": 0
+            }
+          },
+          "comparison": {
+            "positions": [
+              2091,
+              2169,
+              2130,
+              2174,
+              2216,
+              2195,
+              2221,
+              2283,
+              2252
+            ],
+            "n": 9,
+            "hash": "2c88bcaf0746188a64c1dbeee73800b5c13e8bcfdbf5698ce74dc3f47cf8032e",
+            "sum_micro": -28867985,
+            "mean_bits": -3.608498125,
+            "supported": 8,
+            "seen_pairs": 1
+          }
+        },
+        "ties": [
+          {
+            "index": 18,
+            "pin": "BB00009",
+            "positions": [
+              2090,
+              2170,
+              2130,
+              2173,
+              2217,
+              2195,
+              2220,
+              2284,
+              2252
+            ]
+          }
+        ],
+        "comparisons": {
+          "n": 656,
+          "wins": 360,
+          "ties": 0,
+          "mean_delta_bits": 0.24149149904725611
+        },
+        "shifted": {
+          "1": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.8895034544588416,
+              "p025": -5.048006125,
+              "median": -2.9752756875,
+              "p975": -0.35285275,
+              "max": 0.48122675
+            },
+            "index": 303,
+            "hash": "879dd1192bf0fb858f17692e45da9724057f62142b5ec7731d75f514b9841209",
+            "max_tied": 1
+          },
+          "-1": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.754876431402439,
+              "p025": -4.843793,
+              "median": -2.836714875,
+              "p975": -0.2636755,
+              "max": 0.408641625
+            },
+            "index": 450,
+            "hash": "c36cde5c34c0d39fa86c67259d551e29f794e503f746d8226aeaf69f97679f91",
+            "max_tied": 1
+          },
+          "2": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.6683557652439025,
+              "p025": -5.2271055,
+              "median": -2.7292454375,
+              "p975": -0.001338375,
+              "max": 2.6468265
+            },
+            "index": 612,
+            "hash": "78fc90b21259c8930233a730c9d8e498f0d5c735e1c55a125829c7ca741c9abe",
+            "max_tied": 1
+          },
+          "-2": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.9267233915777435,
+              "p025": -4.926496875,
+              "median": -2.986658625,
+              "p975": -0.19772525,
+              "max": 1.135108875
+            },
+            "index": 274,
+            "hash": "7775897ff307ecceacb3406eee858880dd152a06ef4164576f90c812977fbfd1",
+            "max_tied": 2
+          },
+          "3": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.4638926189024386,
+              "p025": -4.508092875,
+              "median": -2.5510200000000003,
+              "p975": 0.024524375,
+              "max": 1.930135375
+            },
+            "index": 408,
+            "hash": "8d8d1d90ef93dcad8f0cb200ffeb371fbce634ff4fc9d0e63eb0a604ac325278",
+            "max_tied": 2
+          },
+          "-3": {
+            "known_marker": false,
+            "n": 655,
+            "summary": {
+              "n": 655,
+              "mean": -2.638326807442748,
+              "p025": -4.677642625,
+              "median": -2.726459375,
+              "p975": -0.3717835,
+              "max": 1.082034875
+            },
+            "index": 482,
+            "hash": "a617df749e4575fd674acb3264ee5163835f863ffe828c147ea4512ace326d45",
+            "max_tied": 1
+          },
+          "4": {
+            "known_marker": false,
+            "n": 656,
+            "summary": {
+              "n": 656,
+              "mean": -2.6474208951981706,
+              "p025": -4.752766125,
+              "median": -2.6727845625000004,
+              "p975": -0.3558355,
+              "max": 1.068182375
+            },
+            "index": 226,
+            "hash": "695267393bc3e79b2f0fe68accca46f99813955c0823cc9994306e11aafca082",
+            "max_tied": 1
+          },
+          "-4": {
+            "known_marker": false,
+            "n": 655,
+            "summary": {
+              "n": 655,
+              "mean": -2.514015442938931,
+              "p025": -4.649029375,
+              "median": -2.699091,
+              "p975": 0.143599625,
+              "max": 1.7410655
+            },
+            "index": 280,
+            "hash": "74dbe67d58ef7de753e4afc5647b1d92bc62efe4194eab76551b42a07b23865f",
+            "max_tied": 1
+          },
+          "5": {
+            "known_marker": false,
+            "n": 655,
+            "summary": {
+              "n": 655,
+              "mean": -2.579105462977099,
+              "p025": -4.64624075,
+              "median": -2.678661125,
+              "p975": -0.251114375,
+              "max": 2.312078125
+            },
+            "index": 542,
+            "hash": "bfc62921457d590d3a84d3693379465dc2153853e8f7d25cb5820214476662a1",
+            "max_tied": 1
+          },
+          "-5": {
+            "known_marker": false,
+            "n": 654,
+            "summary": {
+              "n": 654,
+              "mean": -2.5622222807721715,
+              "p025": -4.71509275,
+              "median": -2.6154398125,
+              "p975": -0.337857375,
+              "max": 1.930135375
+            },
+            "index": 420,
+            "hash": "8d8d1d90ef93dcad8f0cb200ffeb371fbce634ff4fc9d0e63eb0a604ac325278",
+            "max_tied": 4
+          }
+        },
+        "continuation": {
+          "n": 84,
+          "observed": {
+            "n": 84,
+            "mean": -2.3957303482142858,
+            "p025": -4.284712125,
+            "median": -2.25033075,
+            "p975": -0.58098625,
+            "max": -0.381418125
+          },
+          "next": {
+            "n": 84,
+            "mean": -2.4646183273809528,
+            "p025": -4.68960675,
+            "median": -2.3833016875,
+            "p975": -0.219672125,
+            "max": 0.287766875
+          }
+        },
+        "permuted": {
+          "trials": 999,
+          "max_ge": 157,
+          "tail_plus1": 0.158,
+          "maxima": {
+            "n": 999,
+            "mean": 0.7852833606106107,
+            "p025": 0.202426625,
+            "median": 0.71779225,
+            "p975": 1.6975525,
+            "max": 2.165882125
+          },
+          "first": {
+            "index": 169,
+            "order": [
+              5,
+              7,
+              9,
+              1,
+              4,
+              6,
+              3,
+              8,
+              2
+            ],
+            "sum_micro": 2607647
+          }
+        },
+        "extendible": {
+          "index": 134,
+          "pin": "BB00009",
+          "family": "BB00009",
+          "positions": [
+            27430,
+            27584,
+            27507,
+            27587,
+            27679,
+            27633,
+            27682,
+            27802,
+            27742
+          ],
+          "marker_hash": "3a0de735ac53f4d28a3ef4d73d9d31734c45cf71cca9a0c90ef7e47587b74b44",
+          "n": 9,
+          "hash": "cd210e0040a052b13f1110bd3cfae3fd33ecf2e66bd9e8831969f33ea1dba79b",
+          "sum_micro": -3051345,
+          "mean_bits": -0.381418125,
+          "supported": 6,
+          "seen_pairs": 4,
+          "all_orders": {
+            "ge": 26400,
+            "tied": 192,
+            "total": 362880,
+            "max_sum_micro": 5362699
+          },
+          "fixed_orders": {
+            "columns": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -3051345,
+                "highest": 9502221,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -10396290,
+                "highest": 4277991,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -8213021,
+                "highest": 2819614,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -11611160,
+                "highest": 3391924,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -9051345,
+                "highest": 6865927,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -8136996,
+                "highest": 1631602,
+                "ge": false,
+                "max_ge": true
+              }
+            ],
+            "blocks": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -3051345,
+                "highest": 9502221,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -8163820,
+                "highest": 7437740,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": 77716,
+                "highest": 6830017,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -3855679,
+                "highest": 11487840,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -2968154,
+                "highest": 7553107,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -5922284,
+                "highest": 10362947,
+                "ge": false,
+                "max_ge": true
+              }
+            ]
+          },
+          "shifts": {
+            "1": {
+              "n": 9,
+              "hash": "323f2289eb33e316e431bd63d62040752e087dda5f2126ee547f2d6de9db34e7",
+              "sum_micro": -40194798,
+              "mean_bits": -5.02434975,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 9,
+              "hash": "e2108ecadf6bd173d6f8e53a6d30d1edccc0a0e8e059390edbeef58b67e894d4",
+              "sum_micro": -35102585,
+              "mean_bits": -4.387823125,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 9,
+              "hash": "83e5ec354677f9d6e2e67d2e99269495e593e39b840a78c85c9cc3e912c3741a",
+              "sum_micro": -29752756,
+              "mean_bits": -3.7190945,
+              "supported": 6,
+              "seen_pairs": 0
+            },
+            "-2": {
+              "n": 9,
+              "hash": "e4b25c8505aef09aeca76b4c1051776a0f5edf7eb5cb1f2e7ce3ea432e1f224a",
+              "sum_micro": -17858711,
+              "mean_bits": -2.232338875,
+              "supported": 8,
+              "seen_pairs": 2
+            },
+            "3": {
+              "n": 9,
+              "hash": "a1a79f6856e1510da0b944e650f575cbb10a0e5e988c4d4c60b3084aca2e9730",
+              "sum_micro": -25131290,
+              "mean_bits": -3.14141125,
+              "supported": 6,
+              "seen_pairs": 2
+            },
+            "-3": {
+              "n": 9,
+              "hash": "faafcb168c87970fb680e2d38a6e4f431bbabb85716f8e00c6e48302177dd263",
+              "sum_micro": -16946860,
+              "mean_bits": -2.1183575,
+              "supported": 6,
+              "seen_pairs": 3
+            },
+            "4": {
+              "n": 9,
+              "hash": "970c9b496e3641d1f87007138ddfc2de058bd5b5d3fe1b113ffa656ee448afcf",
+              "sum_micro": -19674997,
+              "mean_bits": -2.459374625,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-4": {
+              "n": 9,
+              "hash": "ccada07c4fa1b64682e0a0e7747d87a0e220f43084be18bc78f35e287da9feec",
+              "sum_micro": -34891393,
+              "mean_bits": -4.361424125,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "5": {
+              "n": 9,
+              "hash": "45cdfa081c12634a581abb6a71a84b559866ec6f56bfe114b056c3ce69ed73a7",
+              "sum_micro": -20664176,
+              "mean_bits": -2.583022,
+              "supported": 8,
+              "seen_pairs": 2
+            },
+            "-5": {
+              "n": 9,
+              "hash": "2248463469f266b931408e4ce6c231e138ccfe53de656c61ab9849dfea8ec5b7",
+              "sum_micro": -28697171,
+              "mean_bits": -3.587146375,
+              "supported": 8,
+              "seen_pairs": 0
+            }
+          },
+          "next": {
+            "positions": [
+              27805,
+              27911,
+              27858,
+              27914,
+              28094,
+              28004,
+              28097,
+              28201,
+              28149
+            ],
+            "n": 9,
+            "hash": "3046d7ffaff8a87b6a81c7c4e6c9fe678ae808dc4f83aefa306659e3234d5d13",
+            "sum_micro": -5586300,
+            "mean_bits": -0.6982875,
+            "supported": 5,
+            "seen_pairs": 4
+          },
+          "comparison": {
+            "positions": [
+              27431,
+              27583,
+              27507,
+              27588,
+              27678,
+              27633,
+              27683,
+              27801,
+              27742
+            ],
+            "n": 9,
+            "hash": "4ee0ef71fd2348945241b11fedcc442347226df132c05e42df1496a1b5470276",
+            "sum_micro": -19051668,
+            "mean_bits": -2.3814585,
+            "supported": 6,
+            "seen_pairs": 0
+          }
+        },
+        "extendible_ties": [
+          134
+        ]
+      },
+      "three/fa": {
+        "cases": 62,
+        "works": 35,
+        "families": 35,
+        "distinct": 62,
+        "observed": {
+          "n": 62,
+          "mean": -3.171572816532258,
+          "p025": -5.264556375,
+          "median": -3.2868703125,
+          "p975": -1.1191025,
+          "max": -1.05706225
+        },
+        "by_family_max": {
+          "n": 35,
+          "mean": -2.8687061428571425,
+          "p025": -4.526461625,
+          "median": -2.9845935,
+          "p975": -1.05706225,
+          "max": -1.05706225
+        },
+        "by_family_mean": {
+          "n": 35,
+          "mean": -3.1644966654761904,
+          "p025": -4.526461625,
+          "median": -3.29487325,
+          "p975": -1.3503685,
+          "max": -1.3503685
+        },
+        "main": {
+          "index": 48,
+          "pin": "BH01456",
+          "family": "BH01456",
+          "positions": [
+            279,
+            293,
+            286,
+            296,
+            310,
+            303,
+            313,
+            341,
+            327
+          ],
+          "marker_hash": "0b3ee65c867b1d12eabb72e20126fd25bc5a9324350bb8fe8495e265f2c4cef0",
+          "n": 9,
+          "hash": "a212ed5fbc149c2109e9d46087e3867d390244bb3126dc3d46ae9fee04e32f28",
+          "sum_micro": -8456498,
+          "mean_bits": -1.05706225,
+          "supported": 4,
+          "seen_pairs": 1,
+          "all_orders": {
+            "ge": 55440,
+            "tied": 2376,
+            "total": 362880,
+            "max_sum_micro": 2480698
+          },
+          "fixed_orders": {
+            "columns": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -8456498,
+                "highest": -8456498,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -10801109,
+                "highest": -3892469,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -16315682,
+                "highest": 843029,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -13431486,
+                "highest": -2630892,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -13431486,
+                "highest": -643856,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -13169885,
+                "highest": -988916,
+                "ge": false,
+                "max_ge": true
+              }
+            ],
+            "blocks": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -8456498,
+                "highest": -8456498,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -12946059,
+                "highest": -8952820,
+                "ge": false,
+                "max_ge": false
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -8456498,
+                "highest": -8456498,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -7431486,
+                "highest": -2952820,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -12946059,
+                "highest": -3361380,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -7431486,
+                "highest": -2952820,
+                "ge": true,
+                "max_ge": true
+              }
+            ]
+          },
+          "shifts": {
+            "1": {
+              "n": 9,
+              "hash": "d38844ed2c6f28f0bd65f1a9f1bd31c4123605776d43dfb25edf4e26f5853ba4",
+              "sum_micro": -40351893,
+              "mean_bits": -5.043986625,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 9,
+              "hash": "87184ba72432db378e30282a3b41827396aefc8830de2dfc8627a47cfb1d555f",
+              "sum_micro": -43623314,
+              "mean_bits": -5.45291425,
+              "supported": 8,
+              "seen_pairs": 0
+            },
+            "2": {
+              "n": 9,
+              "hash": "aeddf9249ae381c60266d7bed601e86ddcd2ed459bdac63fb54421f9ac8d20e7",
+              "sum_micro": -33676921,
+              "mean_bits": -4.209615125,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "-2": {
+              "n": 9,
+              "hash": "9b589b9688f19afc46627d916fcf7a247cbd170eb59c853dc3f2d5f33b59800b",
+              "sum_micro": -40009092,
+              "mean_bits": -5.0011365,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "3": {
+              "n": 9,
+              "hash": "161b2330a91aa513628fcaa0ea23a9e6fc3e5508746aae8a3a7a07784025496a",
+              "sum_micro": -26471942,
+              "mean_bits": -3.30899275,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-3": {
+              "n": 9,
+              "hash": "55b2c5b7128305776ec5f956933980cc53c0160ad51dd02136d5713067fb5dce",
+              "sum_micro": -16819597,
+              "mean_bits": -2.102449625,
+              "supported": 6,
+              "seen_pairs": 2
+            },
+            "4": {
+              "n": 9,
+              "hash": "a0568628058dfb2942b999415cd587ad73ccd8d736edc1a5d6e53c78c15951a7",
+              "sum_micro": -18267051,
+              "mean_bits": -2.283381375,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-4": {
+              "n": 9,
+              "hash": "287561bab04add7bc4b199f4073125b1a517fda840097991c48cbbd903199848",
+              "sum_micro": -26696048,
+              "mean_bits": -3.337006,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "5": {
+              "n": 9,
+              "hash": "f8f43d30db6a52c059de170eed8319283e51d930745a9f70ea028a58ce340e6f",
+              "sum_micro": -21590937,
+              "mean_bits": -2.698867125,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-5": {
+              "n": 9,
+              "hash": "04caacb758e94a46fc7409224324c6c216e02efa34b15f8543a0c7e5ab91fd20",
+              "sum_micro": -11107130,
+              "mean_bits": -1.38839125,
+              "supported": 8,
+              "seen_pairs": 4
+            }
+          },
+          "comparison": {
+            "positions": [
+              280,
+              292,
+              286,
+              297,
+              309,
+              303,
+              314,
+              340,
+              327
+            ],
+            "n": 9,
+            "hash": "7eeec99ffeabaef5ca90958708f9ebc43b5aff06d9b63dced16444619477eb77",
+            "sum_micro": -25799185,
+            "mean_bits": -3.224898125,
+            "supported": 8,
+            "seen_pairs": 2
+          }
+        },
+        "ties": [
+          {
+            "index": 48,
+            "pin": "BH01456",
+            "positions": [
+              279,
+              293,
+              286,
+              296,
+              310,
+              303,
+              313,
+              341,
+              327
+            ]
+          }
+        ],
+        "comparisons": {
+          "n": 62,
+          "wins": 24,
+          "ties": 0,
+          "mean_delta_bits": -0.35561516532258064
+        },
+        "shifted": {
+          "1": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -3.37301745967742,
+              "p025": -5.820089375,
+              "median": -3.488151375,
+              "p975": -0.90083275,
+              "max": -0.000614375
+            },
+            "index": 54,
+            "hash": "a92b20e273c8a967b1561173a0ab27e7b1a8f26573d4c1139a78152358e1a4e2",
+            "max_tied": 1
+          },
+          "-1": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -3.0346521875,
+              "p025": -5.41735775,
+              "median": -3.155706125,
+              "p975": -0.15878225,
+              "max": 1.37514775
+            },
+            "index": 30,
+            "hash": "a407bad8eaff1bed26901def22c9b500ec6c0a95b2d4ef9c3647ed3257292d7f",
+            "max_tied": 1
+          },
+          "2": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -3.0357625544354834,
+              "p025": -5.178530125,
+              "median": -3.293362,
+              "p975": 0.88825975,
+              "max": 1.45949275
+            },
+            "index": 30,
+            "hash": "4b8205af5f33d8d680c60d6b64f9add301882838f5a30ad11ef7cf174dbc1cb2",
+            "max_tied": 1
+          },
+          "-2": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -3.2668667943548386,
+              "p025": -5.418416625,
+              "median": -3.050194125,
+              "p975": -1.277850125,
+              "max": -1.104923625
+            },
+            "index": 55,
+            "hash": "91007dc0b30d46394f2f8241f14948f44fe2099780c8bd444d78fd7f5f5132c2",
+            "max_tied": 1
+          },
+          "3": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -2.7771950000000003,
+              "p025": -4.593067125,
+              "median": -2.7275613749999996,
+              "p975": -1.238753625,
+              "max": -0.966240125
+            },
+            "index": 12,
+            "hash": "c7de2c70b0fa00d305a0f90d56d263b1e3a90a72275495b487dc30250af34775",
+            "max_tied": 1
+          },
+          "-3": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -3.2010739112903233,
+              "p025": -5.086372,
+              "median": -3.2608373750000004,
+              "p975": -1.192140875,
+              "max": -0.862698875
+            },
+            "index": 20,
+            "hash": "56baa63625503fa212c62c00441c2566969793045952b7bda24e6283efca8b8d",
+            "max_tied": 1
+          },
+          "4": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -2.9655043850806453,
+              "p025": -4.522870375,
+              "median": -3.1013264375,
+              "p975": -0.283665875,
+              "max": 0.665241
+            },
+            "index": 34,
+            "hash": "0bb080857dc2e33a559776561a3b694d1f5c2dd4ee4788f8fad5caf082f59abe",
+            "max_tied": 1
+          },
+          "-4": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -2.7473483528225797,
+              "p025": -4.608744375,
+              "median": -2.8146486875,
+              "p975": -0.5264915,
+              "max": 1.133758875
+            },
+            "index": 30,
+            "hash": "846bdb88735f805c7a2db20e21bd70173cc7f62eb1cf36a81ffd554455b9b4cb",
+            "max_tied": 1
+          },
+          "5": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -2.725130201612903,
+              "p025": -4.470018875,
+              "median": -2.832060625,
+              "p975": -0.5777565,
+              "max": 1.4065425
+            },
+            "index": 30,
+            "hash": "bd434fc424f6e2f40036ce9848e56c0c6bfe000439b660fad5301413306c68fa",
+            "max_tied": 1
+          },
+          "-5": {
+            "known_marker": false,
+            "n": 62,
+            "summary": {
+              "n": 62,
+              "mean": -2.874482875,
+              "p025": -4.608744375,
+              "median": -3.0161369375,
+              "p975": -0.752813125,
+              "max": -0.5974945
+            },
+            "index": 30,
+            "hash": "31cf2cf96de99d9fc7b4ea5d154cb0bc9fe60798e172cada9fead0ce5e58454d",
+            "max_tied": 1
+          }
+        },
+        "continuation": {
+          "n": 1,
+          "observed": {
+            "n": 1,
+            "mean": -3.613883875,
+            "p025": -3.613883875,
+            "median": -3.613883875,
+            "p975": -3.613883875,
+            "max": -3.613883875
+          },
+          "next": {
+            "n": 1,
+            "mean": -5.50169675,
+            "p025": -5.50169675,
+            "median": -5.50169675,
+            "p975": -5.50169675,
+            "max": -5.50169675
+          }
+        },
+        "permuted": {
+          "trials": 999,
+          "max_ge": 975,
+          "tail_plus1": 0.976,
+          "maxima": {
+            "n": 999,
+            "mean": -0.39361967755255256,
+            "p025": -1.055764625,
+            "median": -0.457217375,
+            "p975": 0.5837405,
+            "max": 1.538787625
+          },
+          "first": {
+            "index": 35,
+            "order": [
+              5,
+              7,
+              9,
+              1,
+              4,
+              6,
+              3,
+              8,
+              2
+            ],
+            "sum_micro": 1918938
+          }
+        },
+        "extendible": {
+          "index": 8,
+          "pin": "BH00075",
+          "family": "BH00075",
+          "positions": [
+            860,
+            880,
+            870,
+            883,
+            1007,
+            945,
+            1010,
+            1040,
+            1025
+          ],
+          "marker_hash": "19ab338c47fd513c43b51850fb45a514c430b7687a707555a47b499cabad63f7",
+          "n": 9,
+          "hash": "9b2127cdd289420cc9a600f5345dee487a8870288ffa6d49d514733ff8eb0839",
+          "sum_micro": -28911071,
+          "mean_bits": -3.613883875,
+          "supported": 6,
+          "seen_pairs": 1,
+          "all_orders": {
+            "ge": 288816,
+            "tied": 6104,
+            "total": 362880,
+            "max_sum_micro": -1813470
+          },
+          "fixed_orders": {
+            "columns": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -28911071,
+                "highest": -8456498,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -25155187,
+                "highest": -3892469,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -26414129,
+                "highest": 843029,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -34911071,
+                "highest": -2630892,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -28911071,
+                "highest": -643856,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -23005620,
+                "highest": -988916,
+                "ge": true,
+                "max_ge": true
+              }
+            ],
+            "blocks": [
+              {
+                "order": [
+                  1,
+                  2,
+                  3
+                ],
+                "window": -28911071,
+                "highest": -8456498,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  1,
+                  3,
+                  2
+                ],
+                "window": -25703761,
+                "highest": -8952820,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  1,
+                  3
+                ],
+                "window": -32827819,
+                "highest": -8456498,
+                "ge": false,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  2,
+                  3,
+                  1
+                ],
+                "window": -25703761,
+                "highest": -2952820,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  1,
+                  2
+                ],
+                "window": -21787013,
+                "highest": -3361380,
+                "ge": true,
+                "max_ge": true
+              },
+              {
+                "order": [
+                  3,
+                  2,
+                  1
+                ],
+                "window": -25703761,
+                "highest": -2952820,
+                "ge": true,
+                "max_ge": true
+              }
+            ]
+          },
+          "shifts": {
+            "1": {
+              "n": 9,
+              "hash": "dc585d912ede102da599ea505891ea68d14af97859d1ce81dfcefc70f1b3bfc3",
+              "sum_micro": -38318735,
+              "mean_bits": -4.789841875,
+              "supported": 7,
+              "seen_pairs": 0
+            },
+            "-1": {
+              "n": 9,
+              "hash": "d86126447b77a3409c11d3203b5372adad533d4f5bad00c6cfdc29ea54c7c198",
+              "sum_micro": -16070996,
+              "mean_bits": -2.0088745,
+              "supported": 4,
+              "seen_pairs": 1
+            },
+            "2": {
+              "n": 9,
+              "hash": "c14b4b1853c4aef3c8829fc08838eb1d702b98b5a9268dc1173b6c80ec5221c0",
+              "sum_micro": -21682984,
+              "mean_bits": -2.710373,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-2": {
+              "n": 9,
+              "hash": "3253e0b4bc1a199747cd6300ef0d9c82a6e9446e7343def8326638cc98c44b45",
+              "sum_micro": -28698051,
+              "mean_bits": -3.587256375,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "3": {
+              "n": 9,
+              "hash": "aa22eba86fff5b71e0a24f23facbce3c2205267968048bab60eb123015ec0af1",
+              "sum_micro": -24680120,
+              "mean_bits": -3.085015,
+              "supported": 8,
+              "seen_pairs": 3
+            },
+            "-3": {
+              "n": 9,
+              "hash": "25ea77a2b9f22adb63dbc1bfa82380b249b44ad82a98414187f5c893fd32bfea",
+              "sum_micro": -24131950,
+              "mean_bits": -3.01649375,
+              "supported": 6,
+              "seen_pairs": 1
+            },
+            "4": {
+              "n": 9,
+              "hash": "39e289b036cbcd98476e8bb89023b2f2a5d93ccb7406cf35d4fb4d756f664e0c",
+              "sum_micro": -28715995,
+              "mean_bits": -3.589499375,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "-4": {
+              "n": 9,
+              "hash": "3ece302bce53cfc6ebd9a30791440e030825f022af663068c0cf2bccbb5fef7e",
+              "sum_micro": -17174148,
+              "mean_bits": -2.1467685,
+              "supported": 6,
+              "seen_pairs": 2
+            },
+            "5": {
+              "n": 9,
+              "hash": "ac7efd9c42ed28256e07052ba2c1536167133b3006fc61b2418cdc083a20b246",
+              "sum_micro": -27305144,
+              "mean_bits": -3.413143,
+              "supported": 8,
+              "seen_pairs": 1
+            },
+            "-5": {
+              "n": 9,
+              "hash": "e64e70e41c62a8ca272f8e79d705c00c0201f6ff6cec3241b01e22296a3d8281",
+              "sum_micro": -28858350,
+              "mean_bits": -3.60729375,
+              "supported": 8,
+              "seen_pairs": 4
+            }
+          },
+          "next": {
+            "positions": [
+              1043,
+              1079,
+              1061,
+              1082,
+              1094,
+              1088,
+              1097,
+              1225,
+              1161
+            ],
+            "n": 9,
+            "hash": "d5d117f2062d245ef84f6f80963e99b64a3201596c75b9f7938f5c5e1f6cbda3",
+            "sum_micro": -44013574,
+            "mean_bits": -5.50169675,
+            "supported": 8,
+            "seen_pairs": 0
+          },
+          "comparison": {
+            "positions": [
+              861,
+              879,
+              870,
+              884,
+              1006,
+              945,
+              1011,
+              1039,
+              1025
+            ],
+            "n": 9,
+            "hash": "f21bc76b119acea0c289bdb61834de376b95ce6b14cf5aa7e888b96a2a1d11ca",
+            "sum_micro": -1662491,
+            "mean_bits": -0.207811375,
+            "supported": 3,
+            "seen_pairs": 2
+          }
+        },
+        "extendible_ties": [
+          8
+        ]
+      }
+    }
+  }
+}

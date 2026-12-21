@@ -1,0 +1,129 @@
+{
+  "actual": "رواصسبقعظكحذمشلطغفهجخد",
+  "candidates": 15,
+  "comparisons": {
+    "abjad": {
+      "consecutive": 0,
+      "differences": 0,
+      "inversions": 118,
+      "order": "ابجدهوحطكلمسعفصقرشخذظغ",
+      "prefix": 0,
+      "reversed": 0,
+      "same": 0
+    },
+    "hijai": {
+      "consecutive": 2,
+      "differences": 0,
+      "inversions": 109,
+      "order": "ابجحخدذرسشصطظعغفقكلمهو",
+      "prefix": 0,
+      "reversed": 1,
+      "same": 0
+    },
+    "q68": {
+      "consecutive": 1,
+      "differences": 0,
+      "inversions": 77,
+      "order": "والقمسطربعهكجغخظفصدذحش",
+      "prefix": 0,
+      "reversed": 1,
+      "same": 0
+    },
+    "with_basmala": {
+      "consecutive": 0,
+      "differences": 0,
+      "inversions": 81,
+      "order": "بسمالهرحوقطعكجغخظفصدذش",
+      "prefix": 0,
+      "reversed": 1,
+      "same": 1
+    }
+  },
+  "families": {
+    "1": [
+      "ا",
+      "ق",
+      "غ"
+    ],
+    "2": [
+      "ب",
+      "ك",
+      "ر"
+    ],
+    "3": [
+      "ج",
+      "ل",
+      "ش"
+    ],
+    "4": [
+      "د",
+      "م"
+    ],
+    "5": [
+      "ه"
+    ],
+    "6": [
+      "و",
+      "س",
+      "خ"
+    ],
+    "7": [
+      "ع",
+      "ذ"
+    ],
+    "8": [
+      "ح",
+      "ف"
+    ],
+    "9": [
+      "ط",
+      "ص",
+      "ظ"
+    ]
+  },
+  "groups": {
+    "ا": 3,
+    "ب": 8,
+    "ج": 2,
+    "ح": 7,
+    "خ": 2,
+    "د": 1,
+    "ذ": 1,
+    "ر": 7,
+    "س": 4,
+    "ش": 3,
+    "ص": 2,
+    "ط": 1,
+    "ظ": 1,
+    "ع": 6,
+    "غ": 3,
+    "ف": 4,
+    "ق": 9,
+    "ك": 4,
+    "ل": 1,
+    "م": 9,
+    "ه": 1,
+    "و": 7
+  },
+  "method_totals": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    8
+  ],
+  "missing": "زينتثض",
+  "names": 86,
+  "totals": {
+    "agree": 13,
+    "agree_at_rank": 7,
+    "all": 22,
+    "figures": 13,
+    "figures_rank": 7,
+    "hits": 22,
+    "ranks": 14,
+    "without_brackets": 20
+  },
+  "with_figures": 8
+}

@@ -1,0 +1,1971 @@
+{
+  "1": {
+    "centered": {
+      "total": {
+        "n": 43,
+        "wins": 27,
+        "ties": 14,
+        "losses": 2,
+        "ordinary": 111,
+        "exchanged": 49,
+        "difference_histogram": {
+          "-1": 2,
+          "0": 14,
+          "1": 8,
+          "2": 11,
+          "3": 2,
+          "4": 2,
+          "5": 4
+        },
+        "sign_two_sided": 1.6242265701293945e-06,
+        "sign_numerator": 872,
+        "sign_denominator": 536870912
+      },
+      "by_stratum": {
+        "ar": {
+          "n": 21,
+          "wins": 11,
+          "ties": 9,
+          "losses": 1,
+          "ordinary": 56,
+          "exchanged": 29,
+          "difference_histogram": {
+            "-1": 1,
+            "0": 9,
+            "1": 4,
+            "2": 3,
+            "3": 1,
+            "5": 3
+          },
+          "sign_two_sided": 0.00634765625,
+          "sign_numerator": 26,
+          "sign_denominator": 4096
+        },
+        "fa": {
+          "n": 22,
+          "wins": 16,
+          "ties": 5,
+          "losses": 1,
+          "ordinary": 55,
+          "exchanged": 20,
+          "difference_histogram": {
+            "-1": 1,
+            "0": 5,
+            "1": 4,
+            "2": 8,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "sign_two_sided": 0.000274658203125,
+          "sign_numerator": 36,
+          "sign_denominator": 131072
+        },
+        "composed": {
+          "n": 21,
+          "wins": 9,
+          "ties": 11,
+          "losses": 1,
+          "ordinary": 47,
+          "exchanged": 26,
+          "difference_histogram": {
+            "-1": 1,
+            "0": 11,
+            "1": 3,
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          },
+          "sign_two_sided": 0.021484375,
+          "sign_numerator": 22,
+          "sign_denominator": 1024
+        },
+        "source": {
+          "n": 22,
+          "wins": 18,
+          "ties": 3,
+          "losses": 1,
+          "ordinary": 64,
+          "exchanged": 23,
+          "difference_histogram": {
+            "-1": 1,
+            "0": 3,
+            "1": 5,
+            "2": 9,
+            "4": 1,
+            "5": 3
+          },
+          "sign_two_sided": 7.62939453125e-05,
+          "sign_numerator": 40,
+          "sign_denominator": 524288
+        }
+      },
+      "cases": [
+        {
+          "id": "distance-A01",
+          "host": "BH00700",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A02",
+          "host": "BH00916",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-A03",
+          "host": "BH00914",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A04",
+          "host": "BH00717",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-A05",
+          "host": "BH00710",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 3,
+          "difference": 0
+        },
+        {
+          "id": "distance-A06",
+          "host": "BH00336",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-A07",
+          "host": "BH01026",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A08",
+          "host": "BH00696",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-A09",
+          "host": "BH00898",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-A10",
+          "host": "BH00791",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-A12",
+          "host": "BH00792",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00947",
+          "host": "BH01000",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 5,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00899",
+          "host": "BH00334",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 1,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH00629",
+          "host": "BH00596",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00705",
+          "host": "BH00777",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 3,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00613",
+          "host": "BH00482",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 2,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00348",
+          "host": "BH00787",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH01002",
+          "host": "BH00608",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 4,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00425",
+          "host": "BH00677",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 2,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00286",
+          "host": "BH00380",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00903",
+          "host": "BH00578",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-P01",
+          "host": "BH00997",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 3,
+          "difference": 0
+        },
+        {
+          "id": "distance-P02",
+          "host": "BH00432",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P03",
+          "host": "BH00579",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-P04",
+          "host": "BH00357",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 2,
+          "difference": 1
+        },
+        {
+          "id": "distance-P05",
+          "host": "BH04772",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 3,
+          "difference": -1
+        },
+        {
+          "id": "distance-P08",
+          "host": "BH00866",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P09",
+          "host": "BH00880",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 2,
+          "difference": 3
+        },
+        {
+          "id": "distance-P10",
+          "host": "BH00269",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-P11",
+          "host": "BH00377",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-P12",
+          "host": "BH00614",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00698",
+          "host": "BH00678",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00638",
+          "host": "BH00754",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH11663",
+          "host": "BH00392",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00882",
+          "host": "BH00294",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH01050",
+          "host": "BH00212",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00238",
+          "host": "BH00507",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00862",
+          "host": "BH00512",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00527",
+          "host": "BH00465",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00279",
+          "host": "BH00726",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00713",
+          "host": "BH00617",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00472",
+          "host": "BH00479",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00812",
+          "host": "BH00738",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        }
+      ]
+    },
+    "raw": {
+      "total": {
+        "n": 43,
+        "wins": 27,
+        "ties": 11,
+        "losses": 5,
+        "ordinary": 114,
+        "exchanged": 55,
+        "difference_histogram": {
+          "-4": 1,
+          "-3": 1,
+          "-2": 1,
+          "-1": 2,
+          "0": 11,
+          "1": 8,
+          "2": 7,
+          "3": 4,
+          "4": 4,
+          "5": 4
+        },
+        "sign_two_sided": 0.00011307420209050179,
+        "sign_numerator": 485650,
+        "sign_denominator": 4294967296
+      },
+      "by_stratum": {
+        "ar": {
+          "n": 21,
+          "wins": 9,
+          "ties": 7,
+          "losses": 5,
+          "ordinary": 55,
+          "exchanged": 39,
+          "difference_histogram": {
+            "-4": 1,
+            "-3": 1,
+            "-2": 1,
+            "-1": 2,
+            "0": 7,
+            "1": 2,
+            "2": 3,
+            "4": 1,
+            "5": 3
+          },
+          "sign_two_sided": 0.4239501953125,
+          "sign_numerator": 6946,
+          "sign_denominator": 16384
+        },
+        "fa": {
+          "n": 22,
+          "wins": 18,
+          "ties": 4,
+          "losses": 0,
+          "ordinary": 59,
+          "exchanged": 16,
+          "difference_histogram": {
+            "0": 4,
+            "1": 6,
+            "2": 4,
+            "3": 4,
+            "4": 3,
+            "5": 1
+          },
+          "sign_two_sided": 7.62939453125e-06,
+          "sign_numerator": 2,
+          "sign_denominator": 262144
+        },
+        "composed": {
+          "n": 21,
+          "wins": 11,
+          "ties": 7,
+          "losses": 3,
+          "ordinary": 53,
+          "exchanged": 30,
+          "difference_histogram": {
+            "-3": 1,
+            "-2": 1,
+            "-1": 1,
+            "0": 7,
+            "1": 3,
+            "2": 3,
+            "3": 1,
+            "4": 3,
+            "5": 1
+          },
+          "sign_two_sided": 0.057373046875,
+          "sign_numerator": 940,
+          "sign_denominator": 16384
+        },
+        "source": {
+          "n": 22,
+          "wins": 16,
+          "ties": 4,
+          "losses": 2,
+          "ordinary": 61,
+          "exchanged": 25,
+          "difference_histogram": {
+            "-4": 1,
+            "-1": 1,
+            "0": 4,
+            "1": 5,
+            "2": 4,
+            "3": 3,
+            "4": 1,
+            "5": 3
+          },
+          "sign_two_sided": 0.001312255859375,
+          "sign_numerator": 344,
+          "sign_denominator": 262144
+        }
+      },
+      "cases": [
+        {
+          "id": "distance-A01",
+          "host": "BH00700",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A02",
+          "host": "BH00916",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-A03",
+          "host": "BH00914",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 5,
+          "difference": -3
+        },
+        {
+          "id": "distance-A04",
+          "host": "BH00717",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 3,
+          "difference": 0
+        },
+        {
+          "id": "distance-A05",
+          "host": "BH00710",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-A06",
+          "host": "BH00336",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 1,
+          "difference": -1
+        },
+        {
+          "id": "distance-A07",
+          "host": "BH01026",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A08",
+          "host": "BH00696",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-A09",
+          "host": "BH00898",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-A10",
+          "host": "BH00791",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 3,
+          "difference": -2
+        },
+        {
+          "id": "distance-A12",
+          "host": "BH00792",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 3,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00947",
+          "host": "BH01000",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 4,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00899",
+          "host": "BH00334",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 4,
+          "difference": -4
+        },
+        {
+          "id": "distance-BH00629",
+          "host": "BH00596",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00705",
+          "host": "BH00777",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00613",
+          "host": "BH00482",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 4,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00348",
+          "host": "BH00787",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH01002",
+          "host": "BH00608",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 3,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH00425",
+          "host": "BH00677",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 3,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00286",
+          "host": "BH00380",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00903",
+          "host": "BH00578",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-P01",
+          "host": "BH00997",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-P02",
+          "host": "BH00432",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P03",
+          "host": "BH00579",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-P04",
+          "host": "BH00357",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P05",
+          "host": "BH04772",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 3,
+          "difference": 1
+        },
+        {
+          "id": "distance-P08",
+          "host": "BH00866",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P09",
+          "host": "BH00880",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-P10",
+          "host": "BH00269",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 5,
+          "difference": 0
+        },
+        {
+          "id": "distance-P11",
+          "host": "BH00377",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-P12",
+          "host": "BH00614",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00698",
+          "host": "BH00678",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00638",
+          "host": "BH00754",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH11663",
+          "host": "BH00392",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00882",
+          "host": "BH00294",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH01050",
+          "host": "BH00212",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 1,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00238",
+          "host": "BH00507",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00862",
+          "host": "BH00512",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00527",
+          "host": "BH00465",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 2,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00279",
+          "host": "BH00726",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00713",
+          "host": "BH00617",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00472",
+          "host": "BH00479",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00812",
+          "host": "BH00738",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        }
+      ]
+    }
+  },
+  "2": {
+    "centered": {
+      "total": {
+        "n": 42,
+        "wins": 25,
+        "ties": 10,
+        "losses": 7,
+        "ordinary": 98,
+        "exchanged": 35,
+        "difference_histogram": {
+          "-2": 1,
+          "-1": 6,
+          "0": 10,
+          "1": 8,
+          "2": 4,
+          "3": 2,
+          "4": 6,
+          "5": 5
+        },
+        "sign_two_sided": 0.0021024015732109547,
+        "sign_numerator": 9029746,
+        "sign_denominator": 4294967296
+      },
+      "by_stratum": {
+        "ar": {
+          "n": 22,
+          "wins": 13,
+          "ties": 6,
+          "losses": 3,
+          "ordinary": 48,
+          "exchanged": 21,
+          "difference_histogram": {
+            "-1": 3,
+            "0": 6,
+            "1": 7,
+            "3": 2,
+            "4": 3,
+            "5": 1
+          },
+          "sign_two_sided": 0.021270751953125,
+          "sign_numerator": 1394,
+          "sign_denominator": 65536
+        },
+        "fa": {
+          "n": 20,
+          "wins": 12,
+          "ties": 4,
+          "losses": 4,
+          "ordinary": 50,
+          "exchanged": 14,
+          "difference_histogram": {
+            "-2": 1,
+            "-1": 3,
+            "0": 4,
+            "1": 1,
+            "2": 4,
+            "4": 3,
+            "5": 4
+          },
+          "sign_two_sided": 0.076812744140625,
+          "sign_numerator": 5034,
+          "sign_denominator": 65536
+        },
+        "composed": {
+          "n": 19,
+          "wins": 10,
+          "ties": 5,
+          "losses": 4,
+          "ordinary": 43,
+          "exchanged": 24,
+          "difference_histogram": {
+            "-2": 1,
+            "-1": 3,
+            "0": 5,
+            "1": 4,
+            "2": 2,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "sign_two_sided": 0.1795654296875,
+          "sign_numerator": 2942,
+          "sign_denominator": 16384
+        },
+        "source": {
+          "n": 23,
+          "wins": 15,
+          "ties": 5,
+          "losses": 3,
+          "ordinary": 55,
+          "exchanged": 11,
+          "difference_histogram": {
+            "-1": 3,
+            "0": 5,
+            "1": 4,
+            "2": 2,
+            "3": 1,
+            "4": 4,
+            "5": 4
+          },
+          "sign_two_sided": 0.007537841796875,
+          "sign_numerator": 1976,
+          "sign_denominator": 262144
+        }
+      },
+      "cases": [
+        {
+          "id": "distance-A01",
+          "host": "BH00700",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 2,
+          "difference": -1
+        },
+        {
+          "id": "distance-A02",
+          "host": "BH00916",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-A03",
+          "host": "BH00914",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 4,
+          "difference": -1
+        },
+        {
+          "id": "distance-A04",
+          "host": "BH00717",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-A05",
+          "host": "BH00710",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-A06",
+          "host": "BH00336",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-A07",
+          "host": "BH01026",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-A08",
+          "host": "BH00696",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-A09",
+          "host": "BH00898",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-A11",
+          "host": "BH00881",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-A12",
+          "host": "BH00792",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00636",
+          "host": "BH01066",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00947",
+          "host": "BH01000",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00899",
+          "host": "BH00334",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00629",
+          "host": "BH00596",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00705",
+          "host": "BH00777",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 1,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00478",
+          "host": "BH00921",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00613",
+          "host": "BH00482",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00348",
+          "host": "BH00787",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH01002",
+          "host": "BH00608",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00286",
+          "host": "BH00380",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 2,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH00903",
+          "host": "BH00578",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P02",
+          "host": "BH00432",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-P04",
+          "host": "BH00357",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-P05",
+          "host": "BH04772",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-P06",
+          "host": "BH00954",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-P08",
+          "host": "BH00866",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-P09",
+          "host": "BH00880",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 5,
+          "difference": -1
+        },
+        {
+          "id": "distance-P11",
+          "host": "BH00377",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 3,
+          "difference": -2
+        },
+        {
+          "id": "distance-P12",
+          "host": "BH00614",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00698",
+          "host": "BH00678",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00638",
+          "host": "BH00754",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH11663",
+          "host": "BH00392",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 1,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH00882",
+          "host": "BH00294",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 1,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH01050",
+          "host": "BH00212",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00238",
+          "host": "BH00507",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00862",
+          "host": "BH00512",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00527",
+          "host": "BH00465",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00279",
+          "host": "BH00726",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00713",
+          "host": "BH00617",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00472",
+          "host": "BH00479",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00812",
+          "host": "BH00738",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        }
+      ]
+    },
+    "raw": {
+      "total": {
+        "n": 42,
+        "wins": 24,
+        "ties": 13,
+        "losses": 5,
+        "ordinary": 100,
+        "exchanged": 46,
+        "difference_histogram": {
+          "-3": 1,
+          "-2": 1,
+          "-1": 3,
+          "0": 13,
+          "1": 5,
+          "2": 8,
+          "3": 6,
+          "4": 2,
+          "5": 3
+        },
+        "sign_two_sided": 0.0005461126565933228,
+        "sign_numerator": 293192,
+        "sign_denominator": 536870912
+      },
+      "by_stratum": {
+        "ar": {
+          "n": 22,
+          "wins": 13,
+          "ties": 8,
+          "losses": 1,
+          "ordinary": 56,
+          "exchanged": 25,
+          "difference_histogram": {
+            "-1": 1,
+            "0": 8,
+            "1": 4,
+            "2": 4,
+            "3": 2,
+            "4": 1,
+            "5": 2
+          },
+          "sign_two_sided": 0.0018310546875,
+          "sign_numerator": 30,
+          "sign_denominator": 16384
+        },
+        "fa": {
+          "n": 20,
+          "wins": 11,
+          "ties": 5,
+          "losses": 4,
+          "ordinary": 44,
+          "exchanged": 21,
+          "difference_histogram": {
+            "-3": 1,
+            "-2": 1,
+            "-1": 2,
+            "0": 5,
+            "1": 1,
+            "2": 4,
+            "3": 4,
+            "4": 1,
+            "5": 1
+          },
+          "sign_two_sided": 0.11846923828125,
+          "sign_numerator": 3882,
+          "sign_denominator": 32768
+        },
+        "composed": {
+          "n": 19,
+          "wins": 7,
+          "ties": 9,
+          "losses": 3,
+          "ordinary": 39,
+          "exchanged": 25,
+          "difference_histogram": {
+            "-2": 1,
+            "-1": 2,
+            "0": 9,
+            "1": 1,
+            "2": 3,
+            "3": 2,
+            "5": 1
+          },
+          "sign_two_sided": 0.34375,
+          "sign_numerator": 352,
+          "sign_denominator": 1024
+        },
+        "source": {
+          "n": 23,
+          "wins": 17,
+          "ties": 4,
+          "losses": 2,
+          "ordinary": 61,
+          "exchanged": 21,
+          "difference_histogram": {
+            "-3": 1,
+            "-1": 1,
+            "0": 4,
+            "1": 4,
+            "2": 5,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          },
+          "sign_two_sided": 0.000728607177734375,
+          "sign_numerator": 382,
+          "sign_denominator": 524288
+        }
+      },
+      "cases": [
+        {
+          "id": "distance-A01",
+          "host": "BH00700",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 2,
+          "difference": -1
+        },
+        {
+          "id": "distance-A02",
+          "host": "BH00916",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 2,
+          "difference": 2
+        },
+        {
+          "id": "distance-A03",
+          "host": "BH00914",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 5,
+          "difference": 0
+        },
+        {
+          "id": "distance-A04",
+          "host": "BH00717",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-A05",
+          "host": "BH00710",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-A06",
+          "host": "BH00336",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 2,
+          "difference": 2
+        },
+        {
+          "id": "distance-A07",
+          "host": "BH01026",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-A08",
+          "host": "BH00696",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-A09",
+          "host": "BH00898",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-A11",
+          "host": "BH00881",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-A12",
+          "host": "BH00792",
+          "language": "ar",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00636",
+          "host": "BH01066",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00947",
+          "host": "BH01000",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00899",
+          "host": "BH00334",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 0,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00629",
+          "host": "BH00596",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 1,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00705",
+          "host": "BH00777",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 5,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00478",
+          "host": "BH00921",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 2,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00613",
+          "host": "BH00482",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 1,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00348",
+          "host": "BH00787",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH01002",
+          "host": "BH00608",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00286",
+          "host": "BH00380",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 3,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH00903",
+          "host": "BH00578",
+          "language": "ar",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P02",
+          "host": "BH00432",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-P04",
+          "host": "BH00357",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-P05",
+          "host": "BH04772",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 3,
+          "exchanged": 3,
+          "difference": 0
+        },
+        {
+          "id": "distance-P06",
+          "host": "BH00954",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-P08",
+          "host": "BH00866",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 2,
+          "difference": -1
+        },
+        {
+          "id": "distance-P09",
+          "host": "BH00880",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 4,
+          "exchanged": 4,
+          "difference": 0
+        },
+        {
+          "id": "distance-P11",
+          "host": "BH00377",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 3,
+          "difference": -2
+        },
+        {
+          "id": "distance-P12",
+          "host": "BH00614",
+          "language": "fa",
+          "origin": "composed",
+          "ordinary": 1,
+          "exchanged": 1,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH00698",
+          "host": "BH00678",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00638",
+          "host": "BH00754",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 0,
+          "difference": 0
+        },
+        {
+          "id": "distance-BH11663",
+          "host": "BH00392",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 0,
+          "exchanged": 1,
+          "difference": -1
+        },
+        {
+          "id": "distance-BH00882",
+          "host": "BH00294",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 1,
+          "difference": 1
+        },
+        {
+          "id": "distance-BH01050",
+          "host": "BH00212",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 1,
+          "exchanged": 4,
+          "difference": -3
+        },
+        {
+          "id": "distance-BH00238",
+          "host": "BH00507",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 1,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00862",
+          "host": "BH00512",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 5,
+          "exchanged": 0,
+          "difference": 5
+        },
+        {
+          "id": "distance-BH00527",
+          "host": "BH00465",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 1,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00279",
+          "host": "BH00726",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 4,
+          "exchanged": 0,
+          "difference": 4
+        },
+        {
+          "id": "distance-BH00713",
+          "host": "BH00617",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 3,
+          "exchanged": 0,
+          "difference": 3
+        },
+        {
+          "id": "distance-BH00472",
+          "host": "BH00479",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        },
+        {
+          "id": "distance-BH00812",
+          "host": "BH00738",
+          "language": "fa",
+          "origin": "source",
+          "ordinary": 2,
+          "exchanged": 0,
+          "difference": 2
+        }
+      ]
+    }
+  }
+}

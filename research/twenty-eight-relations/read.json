@@ -1,0 +1,79 @@
+{
+  "by_ends": {
+    "n": 19,
+    "nearest": 11
+  },
+  "counts": {
+    "drop-article": {
+      "distinct_attempts": 54,
+      "inside_alphabet": 1,
+      "pairs": 1,
+      "same_length": 1,
+      "unsubstituted_match": 1,
+      "with_partner_match": 0
+    },
+    "insertion": {
+      "distinct_attempts": 1468,
+      "inside_alphabet": 15,
+      "pairs": 16,
+      "same_length": 1,
+      "unsubstituted_match": 0,
+      "with_partner_match": 0
+    },
+    "literal-BB": {
+      "distinct_attempts": 198,
+      "inside_alphabet": 2,
+      "pairs": 2,
+      "same_length": 1,
+      "unsubstituted_match": 0,
+      "with_partner_match": 0
+    },
+    "literal-BH": {
+      "distinct_attempts": 567,
+      "inside_alphabet": 7,
+      "pairs": 7,
+      "same_length": 6,
+      "unsubstituted_match": 0,
+      "with_partner_match": 0
+    },
+    "pair-with-articles": {
+      "distinct_attempts": 1459,
+      "inside_alphabet": 15,
+      "pairs": 16,
+      "same_length": 0,
+      "unsubstituted_match": 0,
+      "with_partner_match": 0
+    },
+    "repeated-lists": {
+      "distinct_attempts": 6711,
+      "inside_alphabet": 71,
+      "pairs": 79,
+      "same_length": 79,
+      "unsubstituted_match": 74,
+      "with_partner_match": 0
+    },
+    "same-article": {
+      "distinct_attempts": 189,
+      "inside_alphabet": 2,
+      "pairs": 2,
+      "same_length": 0,
+      "unsubstituted_match": 0,
+      "with_partner_match": 0
+    }
+  },
+  "pairs": 123,
+  "reading": {
+    "books": {
+      "BB": 651,
+      "BH": 11661
+    },
+    "candidates": 327,
+    "long_sum": 199,
+    "matches": 17091,
+    "original_recalled": 15,
+    "other": 6,
+    "out_original": 12,
+    "outside": 15,
+    "recombined_echo": 3
+  }
+}

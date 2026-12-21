@@ -1,0 +1,254 @@
+{
+  "primary": {
+    "actual": {
+      "محمد": 7,
+      "نبيل": 4
+    },
+    "methods": {
+      "left": {
+        "correct": 5,
+        "fallback": 4,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 2,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      },
+      "projected_letters": {
+        "correct": 0,
+        "covered": 0
+      },
+      "projected_total": {
+        "correct": 0,
+        "covered": 0
+      },
+      "right": {
+        "correct": 5,
+        "fallback": 0,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 5,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      },
+      "values": {
+        "correct": 5,
+        "fallback": 0,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 5,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      }
+    },
+    "n": 11,
+    "right_vs_values_disagreement": 0,
+    "stronger_constant": 7,
+    "training_constant": 4
+  },
+  "scored": [
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 1,
+      "pin": "BH02437",
+      "word": 22
+    },
+    {
+      "answer": "نبيل",
+      "correct": {
+        "left": true,
+        "right": true,
+        "values": true
+      },
+      "first": true,
+      "paragraph": 2,
+      "pin": "BH00210",
+      "word": 169
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 2,
+      "pin": "BH01804",
+      "word": 18
+    },
+    {
+      "answer": "نبيل",
+      "correct": {
+        "left": true,
+        "right": true,
+        "values": true
+      },
+      "first": true,
+      "paragraph": 1,
+      "pin": "BH05670",
+      "word": 29
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": true,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 17,
+      "pin": "BH00394",
+      "word": 87
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 2,
+      "pin": "BH02463",
+      "word": 20
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 3,
+      "pin": "BH03924",
+      "word": 20
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": true,
+        "values": true
+      },
+      "first": true,
+      "paragraph": 1,
+      "pin": "BH02135",
+      "word": 25
+    },
+    {
+      "answer": "نبيل",
+      "correct": {
+        "left": true,
+        "right": true,
+        "values": true
+      },
+      "first": true,
+      "paragraph": 2,
+      "pin": "BH04972",
+      "word": 33
+    },
+    {
+      "answer": "محمد",
+      "correct": {
+        "left": false,
+        "right": false,
+        "values": false
+      },
+      "first": true,
+      "paragraph": 1,
+      "pin": "BH10835",
+      "word": 14
+    },
+    {
+      "answer": "نبيل",
+      "correct": {
+        "left": true,
+        "right": true,
+        "values": true
+      },
+      "first": true,
+      "paragraph": 2,
+      "pin": "BH00447",
+      "word": 12
+    }
+  ],
+  "without_training_copies": {
+    "actual": {
+      "محمد": 7,
+      "نبيل": 4
+    },
+    "methods": {
+      "left": {
+        "correct": 5,
+        "fallback": 4,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 2,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      },
+      "projected_letters": {
+        "correct": 0,
+        "covered": 0
+      },
+      "projected_total": {
+        "correct": 0,
+        "covered": 0
+      },
+      "right": {
+        "correct": 5,
+        "fallback": 0,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 5,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      },
+      "values": {
+        "correct": 5,
+        "fallback": 0,
+        "forecast_counts": {
+          "محمد": 1,
+          "نبيل": 10
+        },
+        "holm": 1.0,
+        "nonfallback_correct": 5,
+        "p": 0.6363636363636364,
+        "permutations": 330,
+        "tail": 210
+      }
+    },
+    "n": 11,
+    "right_vs_values_disagreement": 0,
+    "stronger_constant": 7,
+    "training_constant": 4
+  }
+}

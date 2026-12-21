@@ -10,6 +10,8 @@
 
 ## Read the result on its own terms
 
+Keep a searchable form and a written form at **the same word positions**. Give readers the written forms, preserving hamzas and other marks in both candidates and comparisons. Record any normalized replay separately. In [thirty short excerpts](research/word-endings/README.md), the same search spelling could hide a distinction visible in قرأنا. Before excluding an unfamiliar spelling on grammatical grounds, check how the author uses it elsewhere. For example, [اسمائهم can be a subject](research/explanations/fragment.md). Review sentence boundaries in the source after the blind judgments. A genuine excerpt can end just as a new sentence begins.
+
 Save the uninterrupted original-script output and all source positions. If it is long, supply a way to reproduce all of it. Keep the words in the delivered order. A fragment may begin or end mid-sentence. A reader can mark a missing subject at the boundary and still explain a verb and its object. Require an account of the words **inside** the fragment, especially the transitions between distant source locations. Record unparsed words and incompatible interpretations. A phrase that works only after a change belongs in a separate experiment.
 
 For example, an investigator might take the word that varies inside each occurrence of a refrain. Six related nouns could result simply because the refrain calls for nouns. If the six words form a clause, which words are grammatically connected? Does it express a definite thought? Does the relation continue into the next six without a change of rule?

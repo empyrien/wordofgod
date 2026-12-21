@@ -1,0 +1,160 @@
+{
+  "method": "Masked fragments in two fresh AI contexts of the same model. No proposed reading. The order tests, interlinear word, and INBA 35 control alone were masked. Separate direct readings in title-copies.md were not masked.",
+  "readers": {
+    "c": [
+      "f",
+      "s",
+      "q",
+      "m"
+    ],
+    "d": [
+      "q",
+      "m",
+      "s",
+      "f"
+    ]
+  },
+  "rendering": "Princeton JPEG windows are centered at x, y from top left, scaled by the third number and cropped to the stated width and height. Grayscale, zero rotation. INBA parameters are PDF page, pdftoppm -scale-to, x, y, width and height, identical to M8 in opening-images.json. Rendered file digests can vary by implementation.",
+  "documents": {
+    "ms3-8.jpg": {
+      "manifest": "https://figgy.princeton.edu/concern/scanned_resources/efeb6168-f50e-4e82-a64b-35e74c139804/manifest",
+      "canvas": 8,
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/a7%2F10%2F32%2Fa710320b0d9f43a6ad1d541473a76bf6%2Fintermediate_file/full/full/0/default.jpg",
+      "sha256": "037dcd1f04dc1df2ca3a816919d76b94cd69d015337ddd22fff9439775ad9f8b"
+    },
+    "ms3-18.jpg": {
+      "manifest": "https://figgy.princeton.edu/concern/scanned_resources/efeb6168-f50e-4e82-a64b-35e74c139804/manifest",
+      "canvas": 18,
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/c0%2Fab%2F8c%2Fc0ab8cd3d9124c5b87d555afea8e3266%2Fintermediate_file/full/full/0/default.jpg",
+      "sha256": "997b1183f1e464d58bc44f3de9f60870abbbfe1735e2f05356adafd5c11f8de0"
+    },
+    "ms3-19.jpg": {
+      "manifest": "https://figgy.princeton.edu/concern/scanned_resources/efeb6168-f50e-4e82-a64b-35e74c139804/manifest",
+      "canvas": 19,
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/1b%2F86%2F64%2F1b8664e57fad46cdb512a79fc15b84f8%2Fintermediate_file/full/full/0/default.jpg",
+      "sha256": "c3c19b957d54e54ae4ca52f7a34cfda7c2621e85ac9b4d82bc688d9a7f71472d"
+    },
+    "ms7-5.jpg": {
+      "manifest": "https://figgy.princeton.edu/concern/scanned_resources/54ad8c7c-3c7d-4eef-97e5-1fc02bf7b1ec/manifest",
+      "canvas": 5,
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/58%2Ff4%2F59%2F58f459fa55d64c4f900d10e0f6578edc%2Fintermediate_file/full/full/0/default.jpg",
+      "sha256": "3f673db9d72ee1552f90fac1edbca5dced17fcbbfbdea5ed333b6d6b17637749"
+    },
+    "mk4511.pdf": {
+      "url": "http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4511.pdf",
+      "pages": [
+        14
+      ],
+      "sha256": "69702dbc9349c6b273dfb105a148856a4fa492cb6ae60c98de08c0c5beba60bc"
+    },
+    "v031.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659043611-inba_v031.pdf",
+      "pages": [
+        24,
+        25
+      ],
+      "sha256": "03e910035faad4ed2ca9a048da8cc40b7b2ae94e22b76061c70c1bb446d84ef9"
+    },
+    "v035.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659043003-inba_v035.pdf",
+      "pages": [
+        24
+      ],
+      "sha256": "e8879b4d18f744d42aacaa8cc5ab319d7b0ae9541463ebda4ea48c7610635715"
+    },
+    "v048.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659043208-inba_v048.pdf",
+      "pages": [
+        82
+      ],
+      "sha256": "ea0a4be9f28572d61ed7e3aa776782a576ee206119d51735ee4bbce5dda7a6c0"
+    },
+    "v049.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659043036-inba_v049.pdf",
+      "pages": [
+        182
+      ],
+      "sha256": "346103a680dc433921b419964a825242adabd538bc35c6d7d6e9cef9944df3d5"
+    },
+    "v092.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659040813-inba_v092-dark.pdf",
+      "pages": [
+        138
+      ],
+      "sha256": "910843d047422fa59ee19cd890cdcfea2abf6c4dfb47064d2261324bc215ba4d"
+    },
+    "v084.pdf": {
+      "url": "https://www.datocms-assets.com/74307/1659547133-inba_v084.pdf",
+      "pages": [
+        498
+      ],
+      "sha256": "766ba093bfbc9795f979ce41d9518515a0b2683cdfa01ae7c0876bbb6c06a1a3"
+    },
+    "aq7.pdf": {
+      "url": "https://bahai-library.com/bahailib/567.pdf",
+      "pages": [
+        824,
+        825
+      ],
+      "sha256": "39050e381a9ac43aeb60bfe9da2e33d3ef07b4606171f90a21e03f826b74219c"
+    },
+    "swa5-221.gif": {
+      "url": "https://reference.bahai.org/fa/t/ab/SWA5/images/221.gif",
+      "pages": [
+        221
+      ],
+      "sha256": "3f3be2d8ba17aebb8a29b384a532245827503c9b11d1a098bb3efcaa60cdca68"
+    }
+  },
+  "masked": {
+    "f": {
+      "document": "ms3-18.jpg",
+      "params": [
+        915,
+        1553,
+        2.05,
+        1510,
+        328
+      ],
+      "sha256": "12a3a06ff1014043b26aa691e5ce8682f2c7cc94fbb81be90fad98f45d1dbaae",
+      "shared_reading_summary": "العالي العلي الأعلى. Tentative interlinear المكنون."
+    },
+    "m": {
+      "document": "ms3-19.jpg",
+      "params": [
+        1709,
+        235,
+        1.8,
+        1316,
+        221
+      ],
+      "sha256": "2c712e891c51f72ecd67a9bc129a54f1d6e1218c49092791284abbe68305fc58",
+      "shared_reading_summary": "Readers favored الأنور and final الأبهى الأعلى."
+    },
+    "s": {
+      "document": "v035.pdf",
+      "params": [
+        24,
+        3910,
+        1990,
+        1980,
+        1180,
+        282
+      ],
+      "sha256": "df40eedd2231f02bf0dd1198d0e3b24f7219be42a21e2c0f1001ec1926f9ca97",
+      "shared_reading_summary": "هو العلي العالي الأعلى"
+    },
+    "q": {
+      "document": "ms7-5.jpg",
+      "params": [
+        1900,
+        270,
+        1.65,
+        1470,
+        230
+      ],
+      "sha256": "4ea9e32fdf771bf0d681ad938c1833809fdc243bf269d5824778da0b66547069",
+      "shared_reading_summary": "Different inks. Both readers preferred العظيم at the far end."
+    }
+  }
+}

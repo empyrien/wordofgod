@@ -1,0 +1,1628 @@
+{
+  "conventional": {
+    "AB": {
+      "conventional_192": {
+        "clusters": 14,
+        "order_FHS": 14,
+        "order_FSH": 1,
+        "order_HSF": 5,
+        "order_SHF": 1,
+        "records": 14,
+        "tuples": 21
+      }
+    },
+    "BB": {
+      "conventional_192": {
+        "clusters": 9,
+        "order_FHS": 19,
+        "order_FSH": 21,
+        "order_HFS": 4,
+        "order_HSF": 19,
+        "order_SHF": 6,
+        "records": 5,
+        "tuples": 69
+      }
+    },
+    "BH": {
+      "conventional_192": {
+        "clusters": 14,
+        "order_FHS": 5,
+        "order_FSH": 4,
+        "order_HFS": 3,
+        "order_HSF": 9,
+        "order_SFH": 3,
+        "order_SHF": 11,
+        "records": 14,
+        "tuples": 35
+      }
+    },
+    "QU": {
+      "conventional_192": {
+        "clusters": 1,
+        "order_FHS": 3,
+        "order_FSH": 1,
+        "records": 1,
+        "tuples": 4
+      }
+    },
+    "SA": {
+      "conventional_192": {
+        "clusters": 17,
+        "order_FHS": 17,
+        "order_FSH": 6,
+        "order_HFS": 11,
+        "order_HSF": 11,
+        "order_SFH": 6,
+        "order_SHF": 10,
+        "records": 13,
+        "tuples": 61
+      }
+    },
+    "SK": {
+      "conventional_192": {
+        "clusters": 20,
+        "order_FHS": 29,
+        "order_FSH": 31,
+        "order_HSF": 8,
+        "order_SFH": 18,
+        "order_SHF": 12,
+        "records": 13,
+        "tuples": 98
+      }
+    }
+  },
+  "coverage": {
+    "AB": {
+      "records": 10908,
+      "tokens": 2104844
+    },
+    "BB": {
+      "records": 617,
+      "tokens": 1611548
+    },
+    "BH": {
+      "records": 11417,
+      "tokens": 4275829
+    },
+    "QU": {
+      "records": 114,
+      "tokens": 77429
+    },
+    "SA": {
+      "records": 150,
+      "tokens": 1953272
+    },
+    "SK": {
+      "records": 149,
+      "tokens": 2431170
+    }
+  },
+  "geometry": {
+    "AB": {
+      "broad": {
+        "anchor_records": 10,
+        "anchors": 13,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 1,
+        "records_any_FS": 1,
+        "records_any_HS": 1,
+        "records_any_joint": 1,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 0,
+        "anchors": 0,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    },
+    "BB": {
+      "broad": {
+        "anchor_records": 29,
+        "anchors": 69,
+        "anchors_192_joint": 5,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 10,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 1,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 1,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 6,
+        "records_any_FS": 17,
+        "records_any_HS": 6,
+        "records_any_joint": 6,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 11,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 3,
+        "order_FGH": 2,
+        "order_GFH": 8,
+        "order_GHF": 4,
+        "order_HFG": 1,
+        "order_HGF": 5,
+        "records": 3,
+        "tuples": 20
+      },
+      "broad_192_FHS": {
+        "clusters": 3,
+        "order_FGHS": 4,
+        "order_FGSH": 2,
+        "order_GFHS": 8,
+        "order_GFSH": 16,
+        "order_GHFS": 1,
+        "order_GHSF": 3,
+        "order_HSFG": 1,
+        "order_HSGF": 5,
+        "records": 3,
+        "tuples": 40
+      },
+      "broad_192_FS": {
+        "clusters": 9,
+        "order_FGS": 10,
+        "order_FSG": 8,
+        "order_GFS": 14,
+        "order_GSF": 19,
+        "order_SFG": 1,
+        "order_SGF": 22,
+        "records": 7,
+        "tuples": 74
+      },
+      "broad_192_HS": {
+        "clusters": 3,
+        "order_GHS": 5,
+        "order_GSH": 4,
+        "order_HSG": 1,
+        "records": 3,
+        "tuples": 10
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 6,
+        "order_FGS": 4,
+        "order_FSG": 8,
+        "order_GFS": 1,
+        "order_GSF": 16,
+        "order_SGF": 16,
+        "records": 5,
+        "tuples": 45
+      },
+      "broad_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 7,
+        "order_FGS": 4,
+        "order_FSG": 8,
+        "order_GFS": 1,
+        "order_GSF": 16,
+        "order_SGF": 17,
+        "records": 6,
+        "tuples": 46
+      },
+      "broad_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FH": {
+        "clusters": 1,
+        "order_GHF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "broad_48_FHS": {
+        "clusters": 1,
+        "order_GHSF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "broad_48_FS": {
+        "clusters": 2,
+        "order_GSF": 1,
+        "order_SGF": 1,
+        "records": 2,
+        "tuples": 2
+      },
+      "broad_48_HS": {
+        "clusters": 1,
+        "order_GHS": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 1,
+        "order_SGF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 1,
+        "order_SGF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 7,
+        "anchors": 9,
+        "anchors_192_joint": 2,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 1,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 1,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 3,
+        "records_any_FS": 6,
+        "records_any_HS": 3,
+        "records_any_joint": 3,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 3,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 2,
+        "order_FGH": 2,
+        "order_GFH": 8,
+        "order_GHF": 2,
+        "records": 2,
+        "tuples": 12
+      },
+      "literal_192_FHS": {
+        "clusters": 2,
+        "order_FGHS": 4,
+        "order_FGSH": 2,
+        "order_GFHS": 8,
+        "order_GFSH": 16,
+        "order_GHSF": 2,
+        "records": 2,
+        "tuples": 32
+      },
+      "literal_192_FS": {
+        "clusters": 3,
+        "order_FGS": 6,
+        "order_FSG": 2,
+        "order_GFS": 12,
+        "order_GSF": 2,
+        "records": 3,
+        "tuples": 22
+      },
+      "literal_192_HS": {
+        "clusters": 2,
+        "order_GHS": 3,
+        "order_GSH": 4,
+        "records": 2,
+        "tuples": 7
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 1,
+        "order_FSG": 2,
+        "records": 1,
+        "tuples": 2
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 1,
+        "order_FSG": 2,
+        "records": 1,
+        "tuples": 2
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 1,
+        "order_GHF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "literal_48_FHS": {
+        "clusters": 1,
+        "order_GHSF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "literal_48_FS": {
+        "clusters": 1,
+        "order_GSF": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "literal_48_HS": {
+        "clusters": 1,
+        "order_GHS": 1,
+        "records": 1,
+        "tuples": 1
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    },
+    "BH": {
+      "broad": {
+        "anchor_records": 9,
+        "anchors": 10,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 2,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 6,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 6,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "order_SFG": 1,
+        "records": 2,
+        "tuples": 3
+      },
+      "broad_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "order_SFG": 1,
+        "records": 2,
+        "tuples": 3
+      },
+      "broad_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "order_SFG": 1,
+        "records": 2,
+        "tuples": 3
+      },
+      "broad_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 0,
+        "anchors": 0,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    },
+    "QU": {
+      "broad": {
+        "anchor_records": 0,
+        "anchors": 0,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 0,
+        "anchors": 0,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    },
+    "SA": {
+      "broad": {
+        "anchor_records": 18,
+        "anchors": 65,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 12,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 2,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 13,
+        "records_any_FS": 17,
+        "records_any_HS": 13,
+        "records_any_joint": 13,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 4,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FS": {
+        "clusters": 2,
+        "order_FGS": 4,
+        "order_GFS": 16,
+        "records": 2,
+        "tuples": 20
+      },
+      "broad_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 2,
+        "order_FGS": 4,
+        "order_GFS": 16,
+        "records": 2,
+        "tuples": 20
+      },
+      "broad_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 2,
+        "order_FGS": 4,
+        "order_GFS": 16,
+        "records": 2,
+        "tuples": 20
+      },
+      "broad_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "records": 2,
+        "tuples": 2
+      },
+      "broad_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "records": 2,
+        "tuples": 2
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 2,
+        "order_FGS": 2,
+        "records": 2,
+        "tuples": 2
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 0,
+        "anchors": 0,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    },
+    "SK": {
+      "broad": {
+        "anchor_records": 31,
+        "anchors": 157,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 3,
+        "anchors_192_miss_HS": 1,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 17,
+        "records_any_FS": 30,
+        "records_any_HS": 17,
+        "records_any_joint": 17,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 13,
+        "records_any_miss_HS": 0
+      },
+      "broad_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_FS": {
+        "clusters": 2,
+        "order_GSF": 5,
+        "records": 2,
+        "tuples": 5
+      },
+      "broad_192_HS": {
+        "clusters": 1,
+        "order_HGS": 1,
+        "order_HSG": 1,
+        "order_SHG": 1,
+        "records": 1,
+        "tuples": 3
+      },
+      "broad_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_miss_FS": {
+        "clusters": 2,
+        "order_GSF": 5,
+        "records": 2,
+        "tuples": 5
+      },
+      "broad_192_miss_HS": {
+        "clusters": 1,
+        "order_HGS": 1,
+        "order_HSG": 1,
+        "order_SHG": 1,
+        "records": 1,
+        "tuples": 3
+      },
+      "broad_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_192_partial_FS": {
+        "clusters": 2,
+        "order_GSF": 5,
+        "records": 2,
+        "tuples": 5
+      },
+      "broad_192_partial_HS": {
+        "clusters": 1,
+        "order_HGS": 1,
+        "order_HSG": 1,
+        "order_SHG": 1,
+        "records": 1,
+        "tuples": 3
+      },
+      "broad_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "broad_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal": {
+        "anchor_records": 1,
+        "anchors": 1,
+        "anchors_192_joint": 0,
+        "anchors_192_miss_FH": 0,
+        "anchors_192_miss_FS": 0,
+        "anchors_192_miss_HS": 0,
+        "anchors_48_joint": 0,
+        "anchors_48_miss_FH": 0,
+        "anchors_48_miss_FS": 0,
+        "anchors_48_miss_HS": 0,
+        "records_any_FH": 0,
+        "records_any_FS": 0,
+        "records_any_HS": 0,
+        "records_any_joint": 0,
+        "records_any_miss_FH": 0,
+        "records_any_miss_FS": 0,
+        "records_any_miss_HS": 0
+      },
+      "literal_192_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_192_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FHS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_miss_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FH": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_FS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      },
+      "literal_48_partial_HS": {
+        "clusters": 0,
+        "records": 0,
+        "tuples": 0
+      }
+    }
+  }
+}

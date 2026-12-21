@@ -1,0 +1,4846 @@
+{
+  "results": {
+    "prose": {
+      "total": 17,
+      "full1": 8,
+      "full2": 9,
+      "full_both": 8,
+      "one_short_both": 3,
+      "minimum_2_each_side": 10
+    },
+    "neighbor": {
+      "total": 17,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffled": {
+      "total": 17,
+      "full1": 0,
+      "full2": 1,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 1
+    },
+    "ordered": {
+      "total": 17,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "F286F8": {
+      "batch": "persian-titles",
+      "case": "بنام خداوند … يكتا",
+      "role": "prose",
+      "loci": [
+        [
+          "BH05333",
+          2,
+          1,
+          1,
+          1,
+          "اينمظلوم"
+        ],
+        [
+          "BH05333",
+          2,
+          2,
+          2,
+          2,
+          "در"
+        ],
+        [
+          "BH05333",
+          2,
+          3,
+          3,
+          3,
+          "ليالي"
+        ],
+        [
+          "BH05333",
+          2,
+          4,
+          4,
+          5,
+          "وايام"
+        ],
+        [
+          "BH05333",
+          2,
+          5,
+          6,
+          6,
+          "اهل"
+        ],
+        [
+          "BH05333",
+          2,
+          6,
+          7,
+          7,
+          "ارض"
+        ]
+      ],
+      "text": "اينمظلوم در ليالي وايام اهل ارض",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "This Wronged One, in the nights and days of the people of the earth. Persian ezafe can attach اهل ارض to ايام or the coordinated time phrase. The main predicate lies beyond the row."
+        ],
+        [
+          2,
+          1,
+          6,
+          "This Wronged One, during the nights and days of the people of the earth … . The temporal phrase is introduced by dar. Ahl at word five governs arḍ at word six by ezafe and qualifies the preceding time expression."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "53EC02": {
+      "batch": "persian-titles",
+      "case": "بنام خداوند … يكتا",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH05333",
+          2,
+          2,
+          2,
+          2,
+          "در"
+        ],
+        [
+          "BH04823",
+          2,
+          2,
+          2,
+          2,
+          "متعدده"
+        ],
+        [
+          "BH01161",
+          2,
+          2,
+          2,
+          3,
+          "ومقدس"
+        ],
+        [
+          "BH00873",
+          2,
+          2,
+          2,
+          2,
+          "انجناب"
+        ],
+        [
+          "BH06975",
+          2,
+          2,
+          2,
+          2,
+          "در"
+        ],
+        [
+          "BH04334",
+          2,
+          2,
+          2,
+          2,
+          "جعفر"
+        ]
+      ],
+      "text": "در متعدده ومقدس انجناب در جعفر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Various and sacred are a plausible adjective pair. Neither در introduces a clear complement in the sequence where it stands."
+        ],
+        [
+          0,
+          0,
+          0,
+          "“In,” “numerous,” “and sacred,” “His Honor,” “in,” and “Jaʿfar” do not yield a clear governing phrase or clause in order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "257D95": {
+      "batch": "persian-titles",
+      "case": "بنام خداوند … يكتا",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01161",
+          2,
+          1,
+          1,
+          1,
+          "پاك"
+        ],
+        [
+          "BH05333",
+          2,
+          1,
+          1,
+          1,
+          "اينمظلوم"
+        ],
+        [
+          "BH06975",
+          2,
+          1,
+          1,
+          1,
+          "انشاءالله"
+        ],
+        [
+          "BH04823",
+          2,
+          1,
+          1,
+          1,
+          "كتب"
+        ],
+        [
+          "BH04334",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ],
+        [
+          "BH00873",
+          2,
+          1,
+          1,
+          1,
+          "مكتوب"
+        ]
+      ],
+      "text": "پاك اينمظلوم انشاءالله كتب يا مكتوب",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "This Wronged One, God willing, wrote, if كتب is Arabic kataba with the Persian noun phrase as left topic. It could instead be the Persian plural books, which leaves the clause unsecured."
+        ],
+        [
+          3,
+          2,
+          4,
+          "This Wronged One wrote [it], God willing. Kutub “books” is an alternate reading of kataba. Yā maktūb can be a separate vocative or the second half of a Persian alternative and does not attach securely."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "68D0EE": {
+      "batch": "persian-titles",
+      "case": "بنام خداوند … يكتا",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH05333",
+          2,
+          1,
+          1,
+          1,
+          "اينمظلوم"
+        ],
+        [
+          "BH04823",
+          2,
+          1,
+          1,
+          1,
+          "كتب"
+        ],
+        [
+          "BH01161",
+          2,
+          1,
+          1,
+          1,
+          "پاك"
+        ],
+        [
+          "BH00873",
+          2,
+          1,
+          1,
+          1,
+          "مكتوب"
+        ],
+        [
+          "BH06975",
+          2,
+          1,
+          1,
+          1,
+          "انشاءالله"
+        ],
+        [
+          "BH04334",
+          2,
+          1,
+          1,
+          1,
+          "يا"
+        ]
+      ],
+      "text": "اينمظلوم كتب پاك مكتوب انشاءالله يا",
+      "judgments": [
+        [
+          2,
+          4,
+          5,
+          "Written, God willing. The participle can be predicative about something named to the left, with the conventional parenthesis following. يا opens another unit."
+        ],
+        [
+          3,
+          1,
+          2,
+          "This Wronged One wrote [it]. Kataba can be a finite Arabic predicate with the preceding Persian subject. If read kutub “books,” no predicate is clear. Pāk and maktūb do not form a secure object in that order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3588C3": {
+      "batch": "persian",
+      "case": "both/pre/changed/BH00273",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          84,
+          94,
+          94,
+          "الله"
+        ],
+        [
+          "BH00407",
+          3,
+          41,
+          45,
+          45,
+          "بخط"
+        ],
+        [
+          "BH00270",
+          3,
+          37,
+          40,
+          40,
+          "نثار"
+        ],
+        [
+          "BH00842",
+          5,
+          38,
+          41,
+          41,
+          "ذكر"
+        ],
+        [
+          "BH02655",
+          2,
+          9,
+          9,
+          9,
+          "الي"
+        ],
+        [
+          "BH05589",
+          2,
+          25,
+          31,
+          31,
+          "بيان"
+        ],
+        [
+          "BH01046",
+          2,
+          32,
+          35,
+          35,
+          "چه"
+        ]
+      ],
+      "text": "الله بخط نثار ذكر الي بيان چه",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "In the handwriting is a stock phrase and remembrance, oblation, toward, exposition and what do not form a secure continuation in this order."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“In the hand/script of” and “mention toward” are isolated openings. Nithār could name the hand or mean an offering. No secure connection joins the pieces."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "05C32A": {
+      "batch": "persian",
+      "case": "persian/pre/literal/BH00599",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          83,
+          90,
+          90,
+          "باسم"
+        ],
+        [
+          "BH00167",
+          3,
+          22,
+          23,
+          23,
+          "شكر"
+        ],
+        [
+          "BH00013",
+          12,
+          65,
+          73,
+          73,
+          "فم"
+        ],
+        [
+          "BH00036",
+          6,
+          104,
+          113,
+          113,
+          "چنانچه"
+        ],
+        [
+          "BH00035",
+          2,
+          57,
+          63,
+          63,
+          "كند"
+        ],
+        [
+          "BH00025",
+          4,
+          61,
+          67,
+          67,
+          "كتاب"
+        ]
+      ],
+      "text": "باسم شكر فم چنانچه كند كتاب",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "In the name, thanks, mouth, if or as, may he do, book. A chain meaning in the name of a mouth's thanks is possible on paper but semantically weak."
+        ],
+        [
+          1,
+          0,
+          0,
+          "In the name of, thanks, mouth, as/if, may do, book. The first expression is a formula opening and the later words do not establish a clear role for the book."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3060A5": {
+      "batch": "persian",
+      "case": "both/pre/literal/BH00140",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          6,
+          7,
+          7,
+          "حضرت"
+        ],
+        [
+          "BH00067",
+          5,
+          2,
+          3,
+          3,
+          "دستخط"
+        ],
+        [
+          "BH00048",
+          10,
+          65,
+          74,
+          74,
+          "گذشتهاند"
+        ],
+        [
+          "BH00009",
+          2,
+          24,
+          27,
+          27,
+          "ليس"
+        ],
+        [
+          "BH00016",
+          16,
+          27,
+          29,
+          30,
+          "وفوقهما"
+        ],
+        [
+          "BH00025",
+          4,
+          60,
+          66,
+          66,
+          "در"
+        ]
+      ],
+      "text": "حضرت دستخط گذشتهاند ليس وفوقهما در",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Honorific presence or person, handwriting, they have passed, is not, and above those two, in. Neither the Persian nor the Arabic material gives a secure clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Presence,” “handwritten letter,” and “they have passed” have no secure subject relation here. Arabic laysa and wa-fawqahumā and Persian dar remain uncompleted."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "950F35": {
+      "batch": "persian",
+      "case": "persian/post/literal/BH00599",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          86,
+          93,
+          94,
+          "وعنايت"
+        ],
+        [
+          "BH00167",
+          3,
+          24,
+          25,
+          25,
+          "عالميانرا"
+        ],
+        [
+          "BH00013",
+          12,
+          67,
+          75,
+          75,
+          "احديه"
+        ],
+        [
+          "BH00036",
+          6,
+          106,
+          115,
+          115,
+          "امكان"
+        ],
+        [
+          "BH00035",
+          2,
+          59,
+          66,
+          66,
+          "نمايد"
+        ],
+        [
+          "BH00025",
+          4,
+          63,
+          69,
+          69,
+          "مذكور"
+        ]
+      ],
+      "text": "وعنايت عالميانرا احديه امكان نمايد مذكور",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And the favor of the people of the world is a possible object expression with را, or one might seek a verb of granting favor. The next words supply no secure continuation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The opening could mean “and the favor of the inhabitants of the world,” marked as an object by rā. Aḥadiyya and possibility, followed by may make and mentioned, do not yield a secure predication in order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6B94BA": {
+      "batch": "persian",
+      "case": "both/pre/changed/BH00273",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          81,
+          90,
+          91,
+          "واضلهم"
+        ],
+        [
+          "BH00273",
+          11,
+          82,
+          92,
+          92,
+          "عن"
+        ],
+        [
+          "BH00273",
+          11,
+          83,
+          93,
+          93,
+          "صراط"
+        ],
+        [
+          "BH00273",
+          11,
+          84,
+          94,
+          94,
+          "الله"
+        ],
+        [
+          "BH00273",
+          11,
+          85,
+          95,
+          95,
+          "الظاهر"
+        ],
+        [
+          "BH00273",
+          11,
+          86,
+          96,
+          96,
+          "الباهر"
+        ],
+        [
+          "BH00273",
+          11,
+          87,
+          97,
+          97,
+          "المستقيم"
+        ]
+      ],
+      "text": "واضلهم عن صراط الله الظاهر الباهر المستقيم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "And he led them astray from the path of God, the manifest, radiant, straight path. All three adjectives can modify صراط through the genitive construction. المستقيم confirms the path as their head."
+        ],
+        [
+          3,
+          1,
+          7,
+          "And He led them astray from the manifest, resplendent, straight path of God. ʿAn governs the construct ṣirāṭ Allāh. Al-bāhir and al-mustaqīm at words six and seven continue the adjectives of the path."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "4CAAC9": {
+      "batch": "persian",
+      "case": "both/post/changed/BH00273",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          89,
+          99,
+          99,
+          "لله"
+        ],
+        [
+          "BH00407",
+          3,
+          44,
+          48,
+          48,
+          "جناب"
+        ],
+        [
+          "BH00270",
+          3,
+          41,
+          44,
+          44,
+          "شايد"
+        ],
+        [
+          "BH00842",
+          5,
+          41,
+          44,
+          44,
+          "مزين"
+        ],
+        [
+          "BH02655",
+          2,
+          13,
+          13,
+          13,
+          "يوم"
+        ],
+        [
+          "BH05589",
+          2,
+          28,
+          34,
+          34,
+          "توجه"
+        ],
+        [
+          "BH01046",
+          2,
+          35,
+          38,
+          39,
+          "ومذكور"
+        ]
+      ],
+      "text": "لله جناب شايد مزين يوم توجه ومذكور",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "On the day of turning or the day of attention. يوم can introduce توجه in a genitive relation or Persian ezafe. The preceding adjective lacks a clear link and ومذكور is unattached."
+        ],
+        [
+          2,
+          2,
+          4,
+          "His Honor may [be] adorned. Shāyad introduces the modal reading and muzayyan is a predicative adjective awaiting a finite verb. The following day of turning has no clear role without further context."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "D1BD7F": {
+      "batch": "persian",
+      "case": "both/pre/literal/BH00140",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          7,
+          8,
+          8,
+          "معبود"
+        ],
+        [
+          "BH00067",
+          5,
+          3,
+          4,
+          4,
+          "ان"
+        ],
+        [
+          "BH00048",
+          10,
+          66,
+          75,
+          76,
+          "وبجهل"
+        ],
+        [
+          "BH00009",
+          2,
+          25,
+          28,
+          28,
+          "في"
+        ],
+        [
+          "BH00016",
+          16,
+          28,
+          31,
+          32,
+          "ودونهما"
+        ],
+        [
+          "BH00025",
+          4,
+          61,
+          67,
+          67,
+          "كتاب"
+        ]
+      ],
+      "text": "معبود ان وبجهل في ودونهما كتاب",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "And apart from the two is a book. دونهما is a fronted locative predicate and كتاب its indefinite subject."
+        ],
+        [
+          3,
+          5,
+          6,
+          "And below/besides the two of them is a book. Dūnahumā is a fronted locative predicate and kitāb the indefinite subject."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "FA12B3": {
+      "batch": "persian",
+      "case": "both/post/number/BH00827",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00827",
+          3,
+          41,
+          45,
+          45,
+          "انچه"
+        ],
+        [
+          "BH00698",
+          2,
+          74,
+          82,
+          82,
+          "بوده"
+        ],
+        [
+          "BH02950",
+          3,
+          11,
+          12,
+          12,
+          "ميخواند"
+        ],
+        [
+          "BH02747",
+          2,
+          17,
+          19,
+          19,
+          "را"
+        ],
+        [
+          "BH01353",
+          2,
+          7,
+          7,
+          7,
+          "بينياز"
+        ],
+        [
+          "BH01509",
+          1,
+          21,
+          21,
+          21,
+          "از"
+        ]
+      ],
+      "text": "انچه بوده ميخواند را بينياز از",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "What there has been, he reads. انچه بوده can serve as an unmarked free-relative object before ميخواند. را after the finite verb does not securely extend the reading."
+        ],
+        [
+          2,
+          1,
+          2,
+          "What has been. Ānche introduces a fused relative with būde as its predicate. The next recites/reads verb and delayed rā cannot be integrated confidently."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "693089": {
+      "batch": "persian",
+      "case": "both/pre/literal/BH00140",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          4,
+          4,
+          4,
+          "ذكر"
+        ],
+        [
+          "BH00140",
+          2,
+          5,
+          5,
+          6,
+          "وبيان"
+        ],
+        [
+          "BH00140",
+          2,
+          6,
+          7,
+          7,
+          "حضرت"
+        ],
+        [
+          "BH00140",
+          2,
+          7,
+          8,
+          8,
+          "معبود"
+        ],
+        [
+          "BH00140",
+          2,
+          8,
+          9,
+          10,
+          "ومالك"
+        ],
+        [
+          "BH00140",
+          2,
+          9,
+          11,
+          11,
+          "غيب"
+        ]
+      ],
+      "text": "ذكر وبيان حضرت معبود ومالك غيب",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "Mention and exposition of the Presence of the Adored One and Possessor of the unseen. The ezafe chain links the honorific to معبود, and غيب completes مالك."
+        ],
+        [
+          2,
+          1,
+          6,
+          "Mention and exposition of the Worshiped Presence and Owner of the unseen. The ezafe chain links bayān to ḥaḍrat and mālik at word five governs ghayb at word six."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "7766C8": {
+      "batch": "persian",
+      "case": "both/post/number/BH00827",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH02950",
+          3,
+          11,
+          12,
+          12,
+          "ميخواند"
+        ],
+        [
+          "BH00827",
+          3,
+          41,
+          45,
+          45,
+          "انچه"
+        ],
+        [
+          "BH01353",
+          2,
+          7,
+          7,
+          7,
+          "بينياز"
+        ],
+        [
+          "BH00698",
+          2,
+          74,
+          82,
+          82,
+          "بوده"
+        ],
+        [
+          "BH01509",
+          1,
+          21,
+          21,
+          21,
+          "از"
+        ],
+        [
+          "BH02747",
+          2,
+          17,
+          19,
+          19,
+          "را"
+        ]
+      ],
+      "text": "ميخواند انچه بينياز بوده از را",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "He reads what had been independent of … . از belongs to the predicate بينياز بوده and opens the complement. را cannot supply the complement alone."
+        ],
+        [
+          2,
+          1,
+          6,
+          "He reads what has been free of … . The fused relative is the postverbal object. Az at word six introduces the complement of bīniyāz, but final rā cannot supply its noun."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "E37C8F": {
+      "batch": "persian",
+      "case": "persian/post/literal/BH00599",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          83,
+          90,
+          90,
+          "باسم"
+        ],
+        [
+          "BH00599",
+          4,
+          84,
+          91,
+          91,
+          "دوست"
+        ],
+        [
+          "BH00599",
+          4,
+          85,
+          92,
+          92,
+          "يكتا"
+        ],
+        [
+          "BH00599",
+          4,
+          86,
+          93,
+          94,
+          "وعنايت"
+        ],
+        [
+          "BH00599",
+          4,
+          87,
+          95,
+          95,
+          "محبوب"
+        ],
+        [
+          "BH00599",
+          4,
+          88,
+          96,
+          96,
+          "بيهمتا"
+        ]
+      ],
+      "text": "باسم دوست يكتا وعنايت محبوب بيهمتا",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "In the name of the One Friend and by the favor of the peerless Beloved. The two nominal invocations coordinate. بيهمتا modifies محبوب by Persian ezafe."
+        ],
+        [
+          2,
+          1,
+          6,
+          "In the name of the One Friend and [by] the favor of the Matchless Beloved. The coordination links nām and ʿināyat and bīhamtā at word six modifies maḥbūb."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "6137BB": {
+      "batch": "persian",
+      "case": "both/post/literal/BH00140",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          10,
+          12,
+          13,
+          "وشهودي"
+        ],
+        [
+          "BH00067",
+          5,
+          6,
+          7,
+          7,
+          "بمثابهٴ"
+        ],
+        [
+          "BH00048",
+          10,
+          69,
+          79,
+          79,
+          "جستهاند"
+        ],
+        [
+          "BH00009",
+          2,
+          28,
+          31,
+          31,
+          "هو"
+        ],
+        [
+          "BH00016",
+          16,
+          31,
+          35,
+          35,
+          "منع"
+        ],
+        [
+          "BH00025",
+          4,
+          64,
+          70,
+          71,
+          "ومسطور"
+        ]
+      ],
+      "text": "وشهودي بمثابهٴ جستهاند هو منع ومسطور",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "He prohibited [it], taking منع as the Arabic perfect manaʿa. ومسطور means and inscribed, with no clear predicate structure continuing the clause."
+        ],
+        [
+          0,
+          0,
+          0,
+          "“And a witness/the seen,” “in the manner of,” and “they have sought” do not make a clear Persian construction here. Arabic huwa and the following ambiguous manʿ/manaʿa do not settle the remainder."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3E9ACD": {
+      "batch": "persian",
+      "case": "both/post/changed/BH00273",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          88,
+          98,
+          98,
+          "الحمد"
+        ],
+        [
+          "BH00407",
+          3,
+          43,
+          47,
+          47,
+          "فؤاد"
+        ],
+        [
+          "BH00270",
+          3,
+          40,
+          43,
+          43,
+          "نمايم"
+        ],
+        [
+          "BH00842",
+          5,
+          40,
+          43,
+          43,
+          "عالميان"
+        ],
+        [
+          "BH02655",
+          2,
+          12,
+          12,
+          12,
+          "اين"
+        ],
+        [
+          "BH05589",
+          2,
+          27,
+          33,
+          33,
+          "عالميان"
+        ],
+        [
+          "BH01046",
+          2,
+          34,
+          37,
+          37,
+          "عالم"
+        ]
+      ],
+      "text": "الحمد فؤاد نمايم عالميان اين عالميان عالم",
+      "judgments": [
+        [
+          2,
+          5,
+          7,
+          "These people of the world, with possible ezafe before عالم. The preceding words do not give it a secure syntactic role."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Praise, heart, I may make/show, the worlds. The later “this” and repeated world words do not settle the syntax of the verb or its object."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "FFCFB1": {
+      "batch": "persian",
+      "case": "persian/post/literal/BH00599",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00013",
+          12,
+          67,
+          75,
+          75,
+          "احديه"
+        ],
+        [
+          "BH00599",
+          4,
+          86,
+          93,
+          94,
+          "وعنايت"
+        ],
+        [
+          "BH00035",
+          2,
+          59,
+          66,
+          66,
+          "نمايد"
+        ],
+        [
+          "BH00167",
+          3,
+          24,
+          25,
+          25,
+          "عالميانرا"
+        ],
+        [
+          "BH00025",
+          4,
+          63,
+          69,
+          69,
+          "مذكور"
+        ],
+        [
+          "BH00036",
+          6,
+          106,
+          115,
+          115,
+          "امكان"
+        ]
+      ],
+      "text": "احديه وعنايت نمايد عالميانرا مذكور امكان",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And may he show kindness to the people of the world. عالميانرا can be the postposed marked beneficiary of عنايت نمايد."
+        ],
+        [
+          3,
+          2,
+          4,
+          "And may He favor the inhabitants of the world. ʿInāyat namāyad makes a Persian compound predicate and ʿālamiyān-rā identifies the recipients. “Mentioned” and “possibility” lack a clear attachment."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "6DCEE7": {
+      "batch": "persian",
+      "case": "persian/pre/literal/BH00599",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          82,
+          89,
+          89,
+          "انشاءالله"
+        ],
+        [
+          "BH00167",
+          3,
+          21,
+          22,
+          22,
+          "صدهزار"
+        ],
+        [
+          "BH00013",
+          12,
+          64,
+          72,
+          72,
+          "از"
+        ],
+        [
+          "BH00036",
+          6,
+          103,
+          112,
+          112,
+          "شدند"
+        ],
+        [
+          "BH00035",
+          2,
+          56,
+          62,
+          62,
+          "تازه"
+        ],
+        [
+          "BH00025",
+          4,
+          60,
+          66,
+          66,
+          "در"
+        ]
+      ],
+      "text": "انشاءالله صدهزار از شدند تازه در",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "They became new in …, with the predicate تازه following the verb and در opening a locative. از cannot connect the preceding number to شدند directly."
+        ],
+        [
+          2,
+          4,
+          6,
+          "They became fresh in … . Shudand precedes its predicative adjective tāza and dar at word six opens a locative complement. The earlier “one hundred thousand from” does not attach."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "BAAC4C": {
+      "batch": "persian",
+      "case": "persian/post/literal/BH00599",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          87,
+          95,
+          95,
+          "محبوب"
+        ],
+        [
+          "BH00167",
+          3,
+          25,
+          26,
+          26,
+          "كه"
+        ],
+        [
+          "BH00013",
+          12,
+          68,
+          76,
+          76,
+          "ظاهر"
+        ],
+        [
+          "BH00036",
+          6,
+          107,
+          116,
+          116,
+          "را"
+        ],
+        [
+          "BH00035",
+          2,
+          60,
+          67,
+          68,
+          "واين"
+        ],
+        [
+          "BH00025",
+          4,
+          64,
+          70,
+          71,
+          "ومسطور"
+        ]
+      ],
+      "text": "محبوب كه ظاهر را واين ومسطور",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "The Beloved who [acts on] the manifest thing … . كه introduces a relative and را marks ظاهر as its possible object. The following conjunction opens another unit without supplying the verb."
+        ],
+        [
+          2,
+          1,
+          4,
+          "The Beloved who [verb] the outward/apparent [thing]. Ke opens the relative and rā marks ẓāhir as its object. The rest supplies no coherent relative predicate."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "BD437D": {
+      "batch": "persian",
+      "case": "both/post/literal/BH00140",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          6,
+          7,
+          7,
+          "حضرت"
+        ],
+        [
+          "BH00140",
+          2,
+          7,
+          8,
+          8,
+          "معبود"
+        ],
+        [
+          "BH00140",
+          2,
+          8,
+          9,
+          10,
+          "ومالك"
+        ],
+        [
+          "BH00140",
+          2,
+          9,
+          11,
+          11,
+          "غيب"
+        ],
+        [
+          "BH00140",
+          2,
+          10,
+          12,
+          13,
+          "وشهودي"
+        ],
+        [
+          "BH00140",
+          2,
+          11,
+          14,
+          14,
+          "را"
+        ]
+      ],
+      "text": "حضرت معبود ومالك غيب وشهودي را",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "The Presence of the Adored One and a possessor of the unseen and witnessed, marked as object. حضرت links by ezafe to معبود, and the joined و before شهودي coordinates a complement of مالك. The final ي can mark indefiniteness."
+        ],
+        [
+          2,
+          1,
+          6,
+          "The Worshiped Presence and Owner of the unseen and seen [realms]. Ghayb and shuhūd are paired under mālik, with final yā potentially indefinite. Rā at word six marks the whole phrase as an object."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "E5028C": {
+      "batch": "persian",
+      "case": "both/pre/changed/BH00273",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          83,
+          93,
+          93,
+          "صراط"
+        ],
+        [
+          "BH00407",
+          3,
+          40,
+          44,
+          44,
+          "كه"
+        ],
+        [
+          "BH00270",
+          3,
+          36,
+          39,
+          39,
+          "را"
+        ],
+        [
+          "BH00842",
+          5,
+          37,
+          40,
+          40,
+          "بطراز"
+        ],
+        [
+          "BH02655",
+          2,
+          8,
+          8,
+          8,
+          "يقربك"
+        ],
+        [
+          "BH05589",
+          2,
+          24,
+          30,
+          30,
+          "نير"
+        ],
+        [
+          "BH01046",
+          2,
+          31,
+          34,
+          34,
+          "از"
+        ]
+      ],
+      "text": "صراط كه را بطراز يقربك نير از",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "A luminary brings you near. يقربك is a verb with attached object and نير its possible postverbal subject. The Persian از does not give a secure continuation."
+        ],
+        [
+          2,
+          4,
+          5,
+          "By means of an ornament/style He brings you near. Bi-ṭarāz can be an instrumental phrase modifying yuqarribuka. The following nīr/nayyir and az lack a firm attachment."
+        ]
+      ],
+      "overlap": [
+        5,
+        5
+      ]
+    },
+    "E27AAE": {
+      "batch": "persian",
+      "case": "both/post/number/BH00827",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00827",
+          3,
+          42,
+          46,
+          46,
+          "از"
+        ],
+        [
+          "BH00698",
+          2,
+          75,
+          83,
+          83,
+          "او"
+        ],
+        [
+          "BH02950",
+          3,
+          12,
+          13,
+          13,
+          "بگو"
+        ],
+        [
+          "BH02747",
+          2,
+          18,
+          20,
+          20,
+          "در"
+        ],
+        [
+          "BH01353",
+          2,
+          8,
+          8,
+          8,
+          "را"
+        ],
+        [
+          "BH01509",
+          1,
+          22,
+          22,
+          22,
+          "خاك"
+        ]
+      ],
+      "text": "از او بگو در را خاك",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "Speak of him. از او is the complement of the imperative بگو."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Speak of him. Az ū supplies the topic of the Persian imperative begū. Dar rā khāk has no comparable connection to it."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "2413F7": {
+      "batch": "persian",
+      "case": "both/pre/changed/BH00273",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00270",
+          3,
+          37,
+          40,
+          40,
+          "نثار"
+        ],
+        [
+          "BH00273",
+          11,
+          84,
+          94,
+          94,
+          "الله"
+        ],
+        [
+          "BH02655",
+          2,
+          9,
+          9,
+          9,
+          "الي"
+        ],
+        [
+          "BH00407",
+          3,
+          41,
+          45,
+          45,
+          "بخط"
+        ],
+        [
+          "BH05589",
+          2,
+          25,
+          31,
+          31,
+          "بيان"
+        ],
+        [
+          "BH00842",
+          5,
+          38,
+          41,
+          41,
+          "ذكر"
+        ],
+        [
+          "BH01046",
+          2,
+          32,
+          35,
+          35,
+          "چه"
+        ]
+      ],
+      "text": "نثار الله الي بخط بيان ذكر چه",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "God's oblation, toward … . نثار can govern الله in a genitive construction and الي opens a directional complement. بخط cannot itself complete الي as written."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“In the script of the Bayān” is possible with ezafe. “Offering, God, to” does not connect to it in order, and “mention of what” does not supply a verb or complement for it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0AC965": {
+      "batch": "persian",
+      "case": "persian/pre/literal/BH00599",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00599",
+          4,
+          80,
+          87,
+          87,
+          "ديده"
+        ],
+        [
+          "BH00599",
+          4,
+          81,
+          88,
+          88,
+          "شوند"
+        ],
+        [
+          "BH00599",
+          4,
+          82,
+          89,
+          89,
+          "انشاءالله"
+        ],
+        [
+          "BH00599",
+          4,
+          83,
+          90,
+          90,
+          "باسم"
+        ],
+        [
+          "BH00599",
+          4,
+          84,
+          91,
+          91,
+          "دوست"
+        ],
+        [
+          "BH00599",
+          4,
+          85,
+          92,
+          92,
+          "يكتا"
+        ]
+      ],
+      "text": "ديده شوند انشاءالله باسم دوست يكتا",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "May they be seen, God willing. باسم دوست يكتا is a separate invocation."
+        ],
+        [
+          3,
+          1,
+          6,
+          "May they be seen, God willing, in the name of the One Friend. The prayer is parenthetic, bāsm introduces the invocation, and yiktā at word six modifies dūst."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "355DD5": {
+      "batch": "persian",
+      "case": "both/post/number/BH00827",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00827",
+          3,
+          38,
+          41,
+          41,
+          "امري"
+        ],
+        [
+          "BH00827",
+          3,
+          39,
+          42,
+          42,
+          "قادر"
+        ],
+        [
+          "BH00827",
+          3,
+          40,
+          43,
+          44,
+          "وتوانا"
+        ],
+        [
+          "BH00827",
+          3,
+          41,
+          45,
+          45,
+          "انچه"
+        ],
+        [
+          "BH00827",
+          3,
+          42,
+          46,
+          46,
+          "از"
+        ],
+        [
+          "BH00827",
+          3,
+          43,
+          47,
+          47,
+          "درياي"
+        ]
+      ],
+      "text": "امري قادر وتوانا انچه از درياي",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "Whatever is from the sea of … . از درياي gives a source with a missing ezafe complement, within the free relative opened by انچه. قادر وتوانا are a separate pair of attributes."
+        ],
+        [
+          2,
+          4,
+          6,
+          "What is from the sea of … . Az introduces the source and the final word takes an ezafe complement. The preceding words can describe a powerful, capable command, with no clear link."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "E2605D": {
+      "batch": "persian",
+      "case": "both/post/literal/BH00140",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00140",
+          2,
+          9,
+          11,
+          11,
+          "غيب"
+        ],
+        [
+          "BH00067",
+          5,
+          5,
+          6,
+          6,
+          "فؤاد"
+        ],
+        [
+          "BH00048",
+          10,
+          68,
+          78,
+          78,
+          "تمسك"
+        ],
+        [
+          "BH00009",
+          2,
+          27,
+          30,
+          30,
+          "الا"
+        ],
+        [
+          "BH00016",
+          16,
+          30,
+          34,
+          34,
+          "بر"
+        ],
+        [
+          "BH00025",
+          4,
+          63,
+          69,
+          69,
+          "مذكور"
+        ]
+      ],
+      "text": "غيب فؤاد تمسك الا بر مذكور",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The isolated terms include unseen, heart, clinging or taking hold, except, and mentioned. No secure connected phrase extends across them."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“The unseen of the heart” is a possible isolated noun pair. Tamassak(a) and illā do not form an intelligible exceptive construction with the following Persian phrase as written."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1AEB6F": {
+      "batch": "persian",
+      "case": "both/pre/literal/BH00140",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00048",
+          10,
+          66,
+          75,
+          76,
+          "وبجهل"
+        ],
+        [
+          "BH00140",
+          2,
+          7,
+          8,
+          8,
+          "معبود"
+        ],
+        [
+          "BH00016",
+          16,
+          28,
+          31,
+          32,
+          "ودونهما"
+        ],
+        [
+          "BH00067",
+          5,
+          3,
+          4,
+          4,
+          "ان"
+        ],
+        [
+          "BH00025",
+          4,
+          61,
+          67,
+          67,
+          "كتاب"
+        ],
+        [
+          "BH00009",
+          2,
+          25,
+          28,
+          28,
+          "في"
+        ]
+      ],
+      "text": "وبجهل معبود ودونهما ان كتاب في",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "A book in …, with the locative left open. Words 1–2 can mean through ignorance of an object of worship, and ودونهما is an isolated expression meaning and apart from the two."
+        ],
+        [
+          2,
+          4,
+          6,
+          "Indeed a book is in … . Kitāb can be the noun governed by inna, with fī opening its locative predicate. The preceding “and below the two” is unattached in this reading."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "B1CEA6": {
+      "batch": "persian",
+      "case": "both/post/literal/BH00140",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00048",
+          10,
+          68,
+          78,
+          78,
+          "تمسك"
+        ],
+        [
+          "BH00140",
+          2,
+          9,
+          11,
+          11,
+          "غيب"
+        ],
+        [
+          "BH00016",
+          16,
+          30,
+          34,
+          34,
+          "بر"
+        ],
+        [
+          "BH00067",
+          5,
+          5,
+          6,
+          6,
+          "فؤاد"
+        ],
+        [
+          "BH00025",
+          4,
+          63,
+          69,
+          69,
+          "مذكور"
+        ],
+        [
+          "BH00009",
+          2,
+          27,
+          30,
+          30,
+          "الا"
+        ]
+      ],
+      "text": "تمسك غيب بر فؤاد مذكور الا",
+      "judgments": [
+        [
+          2,
+          3,
+          5,
+          "Upon the aforementioned heart. مذكور modifies فؤاد by Persian ezafe. The preceding تمسك غيب and trailing الا do not attach securely."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Upon the aforementioned heart” is possible from bar fūʾād-e madhkūr. Tamassuk normally takes an immediately governed object/prepositional phrase and the intervening “unseen” has no clear role."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B6C6CA": {
+      "batch": "persian",
+      "case": "persian/pre/literal/BH00599",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00013",
+          12,
+          65,
+          73,
+          73,
+          "فم"
+        ],
+        [
+          "BH00599",
+          4,
+          83,
+          90,
+          90,
+          "باسم"
+        ],
+        [
+          "BH00035",
+          2,
+          57,
+          63,
+          63,
+          "كند"
+        ],
+        [
+          "BH00167",
+          3,
+          22,
+          23,
+          23,
+          "شكر"
+        ],
+        [
+          "BH00025",
+          4,
+          61,
+          67,
+          67,
+          "كتاب"
+        ],
+        [
+          "BH00036",
+          6,
+          104,
+          113,
+          113,
+          "چنانچه"
+        ]
+      ],
+      "text": "فم باسم كند شكر كتاب چنانچه",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "May he give thanks for the book. This takes كند شكر in literary verb-first order, and كتاب as an ezafe complement of شكر."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Mouth, in the name of, may do, thanks, book, as/if. The verb fails to link the expressions in this order and the final conjunction has no complement."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "95856B": {
+      "batch": "persian",
+      "case": "both/post/changed/BH00273",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00270",
+          3,
+          40,
+          43,
+          43,
+          "نمايم"
+        ],
+        [
+          "BH00273",
+          11,
+          88,
+          98,
+          98,
+          "الحمد"
+        ],
+        [
+          "BH02655",
+          2,
+          12,
+          12,
+          12,
+          "اين"
+        ],
+        [
+          "BH00407",
+          3,
+          43,
+          47,
+          47,
+          "فؤاد"
+        ],
+        [
+          "BH05589",
+          2,
+          27,
+          33,
+          33,
+          "عالميان"
+        ],
+        [
+          "BH00842",
+          5,
+          40,
+          43,
+          43,
+          "عالميان"
+        ],
+        [
+          "BH01046",
+          2,
+          34,
+          37,
+          37,
+          "عالم"
+        ]
+      ],
+      "text": "نمايم الحمد اين فؤاد عالميان عالميان عالم",
+      "judgments": [
+        [
+          2,
+          3,
+          5,
+          "This heart of mankind, with فؤاد linked to عالميان by ezafe. The repeated عالميان could begin the separate phrase people of the world."
+        ],
+        [
+          2,
+          3,
+          5,
+          "This heart of the worlds. The demonstrative introduces a nominal phrase with ezafe from fūʾād to ʿālamiyān. The repeated worlds/world words do not extend the chain naturally."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "9E3805": {
+      "batch": "persian",
+      "case": "both/post/changed/BH00273",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00273",
+          11,
+          85,
+          95,
+          95,
+          "الظاهر"
+        ],
+        [
+          "BH00273",
+          11,
+          86,
+          96,
+          96,
+          "الباهر"
+        ],
+        [
+          "BH00273",
+          11,
+          87,
+          97,
+          97,
+          "المستقيم"
+        ],
+        [
+          "BH00273",
+          11,
+          88,
+          98,
+          98,
+          "الحمد"
+        ],
+        [
+          "BH00273",
+          11,
+          89,
+          99,
+          99,
+          "لله"
+        ],
+        [
+          "BH00273",
+          11,
+          90,
+          100,
+          100,
+          "العلي"
+        ],
+        [
+          "BH00273",
+          11,
+          91,
+          101,
+          101,
+          "العظيم"
+        ]
+      ],
+      "text": "الظاهر الباهر المستقيم الحمد لله العلي العظيم",
+      "judgments": [
+        [
+          3,
+          4,
+          7,
+          "Praise belongs to God, the Exalted, the Great. The last two words qualify الله. The opening three adjectives have their head to the left or outside the row."
+        ],
+        [
+          3,
+          4,
+          7,
+          "Praise be to God, the Most High, the Magnificent. Lillāh predicates al-ḥamd. The sixth and seventh words are epithets attached to Allāh. The first three adjectives precede the doxology without a clear attachment to it."
+        ]
+      ],
+      "overlap": [
+        4,
+        7
+      ]
+    },
+    "2EB6F3": {
+      "batch": "short",
+      "case": "short/pre/BH00189",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00189",
+          3,
+          85,
+          91,
+          91,
+          "حسب"
+        ],
+        [
+          "BH11375",
+          20,
+          32,
+          34,
+          34,
+          "انه"
+        ],
+        [
+          "BH00169",
+          11,
+          77,
+          83,
+          84,
+          "والارض"
+        ],
+        [
+          "BH11694",
+          5,
+          80,
+          86,
+          86,
+          "ربه"
+        ],
+        [
+          "BH01832",
+          4,
+          49,
+          53,
+          53,
+          "انه"
+        ]
+      ],
+      "text": "حسب انه والارض ربه انه",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "حسب انه can begin he supposed that …, but the following earth expression cannot complete it. The last two words do not furnish a clear predication."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Ḥasiba annahu could begin “he supposed that he …,” but “and the earth” cannot fill its predicate as written. The later “his lord” and innahu lack a clear link."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "EF8259": {
+      "batch": "short",
+      "case": "short/post/BH00847",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01758",
+          2,
+          95,
+          100,
+          100,
+          "انچه"
+        ],
+        [
+          "BH00847",
+          9,
+          43,
+          48,
+          48,
+          "بالنير"
+        ],
+        [
+          "BH03137",
+          2,
+          13,
+          15,
+          16,
+          "واگر"
+        ],
+        [
+          "BH00193",
+          7,
+          32,
+          34,
+          34,
+          "عباد"
+        ],
+        [
+          "BH05316",
+          3,
+          35,
+          35,
+          35,
+          "قضي"
+        ]
+      ],
+      "text": "انچه بالنير واگر عباد قضي",
+      "judgments": [
+        [
+          2,
+          3,
+          4,
+          "And if the servants … . عباد can supply the subject of the incomplete Persian conditional. قضي does not securely provide its verb."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“What,” “with the luminary,” “and if,” “servants,” and “he decreed” have no secure construction. Nominal ʿibād gives no clear subject or object of qaḍā after the Persian conditional."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "88F263": {
+      "batch": "short",
+      "case": "short/pre/BH00206",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01418",
+          4,
+          39,
+          41,
+          41,
+          "ربكم"
+        ],
+        [
+          "BH00206",
+          6,
+          100,
+          107,
+          107,
+          "يخبرك"
+        ],
+        [
+          "BH05032",
+          3,
+          30,
+          32,
+          32,
+          "المقام"
+        ],
+        [
+          "BH00374",
+          6,
+          106,
+          114,
+          114,
+          "انه"
+        ],
+        [
+          "BH05179",
+          2,
+          43,
+          49,
+          49,
+          "المقام"
+        ]
+      ],
+      "text": "ربكم يخبرك المقام انه المقام",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "The station informs you that it is the station. المقام can be the personified postverbal subject. ربكم is unattached."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Your Lord tells you the station. Yukhbiruka takes the information conveyed, here al-maqām. The following innahu al-maqām would restate it without a clear syntactic role."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "BB4EA1": {
+      "batch": "short",
+      "case": "short/pre/BH00847",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          39,
+          44,
+          44,
+          "فوالذي"
+        ],
+        [
+          "BH00847",
+          9,
+          40,
+          45,
+          45,
+          "انار"
+        ],
+        [
+          "BH00847",
+          9,
+          41,
+          46,
+          46,
+          "افق"
+        ],
+        [
+          "BH00847",
+          9,
+          42,
+          47,
+          47,
+          "العالم"
+        ],
+        [
+          "BH00847",
+          9,
+          43,
+          48,
+          48,
+          "بالنير"
+        ]
+      ],
+      "text": "فوالذي انار افق العالم بالنير",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "By Him who illumined the horizon of the world with the luminary. The oath introduces a complete relative clause, and بالنير modifies انار."
+        ],
+        [
+          2,
+          1,
+          5,
+          "By Him who illumined the horizon of the world with the luminary. The relative clause identifies the one sworn by. Bi-l-nayyir marks the means and the oath's response is open."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "96CBDD": {
+      "batch": "short",
+      "case": "short/pre/BH00373",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00373",
+          4,
+          34,
+          35,
+          35,
+          "بهاء"
+        ],
+        [
+          "BH00549",
+          8,
+          47,
+          52,
+          52,
+          "سبقت"
+        ],
+        [
+          "BH00278",
+          4,
+          156,
+          172,
+          172,
+          "انه"
+        ],
+        [
+          "BH00542",
+          2,
+          68,
+          76,
+          76,
+          "حسب"
+        ],
+        [
+          "BH01039",
+          3,
+          44,
+          49,
+          49,
+          "انه"
+        ]
+      ],
+      "text": "بهاء سبقت انه حسب انه",
+      "judgments": [
+        [
+          2,
+          3,
+          5,
+          "Indeed he supposed that he … . حسب can be the perfect ḥasiba governing the unfinished content clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Bahāʾ and precedence can pair as a nominal expression. Reading sabaqat as Arabic “she preceded” leaves uncertain agreement and the subsequent inna forms do not resolve it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C3D4BF": {
+      "batch": "short",
+      "case": "short/pre/BH00715",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00715",
+          2,
+          45,
+          53,
+          54,
+          "وسلطانه"
+        ],
+        [
+          "BH00418",
+          9,
+          72,
+          76,
+          76,
+          "نشهد"
+        ],
+        [
+          "BH00079",
+          4,
+          63,
+          70,
+          70,
+          "الا"
+        ],
+        [
+          "BH05316",
+          3,
+          32,
+          32,
+          32,
+          "بودند"
+        ],
+        [
+          "BH03137",
+          2,
+          9,
+          11,
+          11,
+          "خدمة"
+        ]
+      ],
+      "text": "وسلطانه نشهد الا بودند خدمة",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And His sovereignty and we testify are separate formulaic pieces. The exception particle lacks a complement and the switch to Persian supplies no clear clause."
+        ],
+        [
+          2,
+          2,
+          3,
+          "We testify that no … . Read allā as an lā introducing testimony. The following Persian plural past “they were” cannot directly complete that Arabic complement."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "59128A": {
+      "batch": "short",
+      "case": "short/pre/BH11693",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH11693",
+          3,
+          38,
+          43,
+          43,
+          "وجه"
+        ],
+        [
+          "BH00123",
+          10,
+          70,
+          78,
+          78,
+          "فرمايد"
+        ],
+        [
+          "BH04362",
+          1,
+          60,
+          66,
+          66,
+          "گردد"
+        ],
+        [
+          "BH01263",
+          5,
+          69,
+          77,
+          77,
+          "لدي"
+        ],
+        [
+          "BH01300",
+          9,
+          50,
+          53,
+          53,
+          "الشكر"
+        ]
+      ],
+      "text": "وجه فرمايد گردد لدي الشكر",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "May he turn his face or direct his attention, with وجه as the object of the honorific فرمايد. گردد supplies a second finite verb without a connector."
+        ],
+        [
+          2,
+          2,
+          3,
+          "May he direct that it should come about. Farmāyad can govern an asyndetic subjunctive gardad. Wajh and the Arabic expression ladā/ladayya al-shukr have no certain role in the clause."
+        ]
+      ],
+      "overlap": [
+        2,
+        2
+      ]
+    },
+    "80A8BA": {
+      "batch": "short",
+      "case": "short/pre/BH00206",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00206",
+          6,
+          99,
+          106,
+          106,
+          "كذلك"
+        ],
+        [
+          "BH00374",
+          6,
+          105,
+          113,
+          113,
+          "نمانند"
+        ],
+        [
+          "BH01418",
+          4,
+          38,
+          40,
+          40,
+          "ان"
+        ],
+        [
+          "BH05179",
+          2,
+          42,
+          48,
+          48,
+          "بهذا"
+        ],
+        [
+          "BH05032",
+          3,
+          29,
+          31,
+          31,
+          "هذا"
+        ]
+      ],
+      "text": "كذلك نمانند ان بهذا هذا",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "They do not remain thus. The Arabic-form adverb can modify the Persian plural verb."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Thus” and “they do not remain” could loosely go together across Arabic and Persian. The following demonstratives supply no clear continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "D5575C": {
+      "batch": "short",
+      "case": "short/pre/BH00068",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01418",
+          4,
+          39,
+          41,
+          41,
+          "ربكم"
+        ],
+        [
+          "BH00068",
+          13,
+          119,
+          134,
+          135,
+          "وهو"
+        ],
+        [
+          "BH05032",
+          3,
+          30,
+          32,
+          32,
+          "المقام"
+        ],
+        [
+          "BH00374",
+          6,
+          106,
+          114,
+          114,
+          "انه"
+        ],
+        [
+          "BH05179",
+          2,
+          43,
+          49,
+          49,
+          "المقام"
+        ]
+      ],
+      "text": "ربكم وهو المقام انه المقام",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he is the station. Words 4–5 independently repeat the assertion with انه, and ربكم is unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "And He is the station. Huwa is the subject and al-maqām the predicate. The isolated rabbukum may be a prior tail, and the final inna clause repeats the predication."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "068C0F": {
+      "batch": "short",
+      "case": "short/pre/BH00373",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00373",
+          4,
+          33,
+          34,
+          34,
+          "عليهم"
+        ],
+        [
+          "BH00549",
+          8,
+          46,
+          51,
+          51,
+          "رحمته"
+        ],
+        [
+          "BH00278",
+          4,
+          155,
+          171,
+          171,
+          "كند"
+        ],
+        [
+          "BH00542",
+          2,
+          67,
+          75,
+          75,
+          "المظلوم"
+        ],
+        [
+          "BH01039",
+          3,
+          43,
+          48,
+          48,
+          "نفرمايد"
+        ]
+      ],
+      "text": "عليهم رحمته كند المظلوم نفرمايد",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "Upon them be His mercy. The locative is the fronted predicate of the nominal blessing. Words 4–5 alternatively read may the Wronged One not decree."
+        ],
+        [
+          3,
+          1,
+          2,
+          "Upon them be His mercy. The locative ʿalayhim comes before its nominal subject. The Persian “may he do” and “may the Wronged One not order/do” cannot both be part of this clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "409490": {
+      "batch": "short",
+      "case": "short/pre/BH00068",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00068",
+          13,
+          118,
+          133,
+          133,
+          "كريم"
+        ],
+        [
+          "BH00374",
+          6,
+          105,
+          113,
+          113,
+          "نمانند"
+        ],
+        [
+          "BH01418",
+          4,
+          38,
+          40,
+          40,
+          "ان"
+        ],
+        [
+          "BH05179",
+          2,
+          42,
+          48,
+          48,
+          "بهذا"
+        ],
+        [
+          "BH05032",
+          3,
+          29,
+          31,
+          31,
+          "هذا"
+        ]
+      ],
+      "text": "كريم نمانند ان بهذا هذا",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "They do not remain generous. كريم is the Persian predicative adjective before the negative plural verb."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Karīm means noble or generous and namānand can mean they do not remain. In/anna, bi-hādhā, and hādhā give no clear Arabic continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E270F0": {
+      "batch": "short",
+      "case": "short/pre/BH00707",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00707",
+          6,
+          1,
+          1,
+          1,
+          "قد"
+        ],
+        [
+          "BH00707",
+          6,
+          2,
+          2,
+          2,
+          "حضر"
+        ],
+        [
+          "BH00707",
+          6,
+          3,
+          3,
+          3,
+          "العبد"
+        ],
+        [
+          "BH00707",
+          6,
+          4,
+          4,
+          4,
+          "الحاضر"
+        ],
+        [
+          "BH00707",
+          6,
+          5,
+          5,
+          6,
+          "وعرض"
+        ]
+      ],
+      "text": "قد حضر العبد الحاضر وعرض",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "The servant who is present has appeared and made a submission. الحاضر modifies العبد, and عرض shares that subject."
+        ],
+        [
+          3,
+          1,
+          5,
+          "The attendant servant appeared and presented [something]. Qad marks the perfect and the subject is shared by the verb joined with wa."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "FAEC7B": {
+      "batch": "short",
+      "case": "short/pre/BH00206",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00206",
+          6,
+          98,
+          105,
+          105,
+          "نما"
+        ],
+        [
+          "BH00206",
+          6,
+          99,
+          106,
+          106,
+          "كذلك"
+        ],
+        [
+          "BH00206",
+          6,
+          100,
+          107,
+          107,
+          "يخبرك"
+        ],
+        [
+          "BH00206",
+          6,
+          101,
+          108,
+          108,
+          "الخبير"
+        ],
+        [
+          "BH00206",
+          6,
+          102,
+          109,
+          110,
+          "ويعلمك"
+        ]
+      ],
+      "text": "نما كذلك يخبرك الخبير ويعلمك",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "Thus the All-Informed tells you and teaches you. The final verb has the same subject as يخبرك."
+        ],
+        [
+          3,
+          2,
+          5,
+          "Thus the All-Informed tells you and teaches you. Kadhālika modifies yukhbiruka and the subject carries through the conjoined verb. Namā is a prior Persian imperative or verb fragment."
+        ]
+      ],
+      "overlap": [
+        2,
+        5
+      ]
+    },
+    "5B5F9D": {
+      "batch": "short",
+      "case": "short/pre/BH00715",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00715",
+          2,
+          46,
+          55,
+          55,
+          "انه"
+        ],
+        [
+          "BH00418",
+          9,
+          73,
+          77,
+          77,
+          "انه"
+        ],
+        [
+          "BH00079",
+          4,
+          64,
+          71,
+          71,
+          "الله"
+        ],
+        [
+          "BH05316",
+          3,
+          33,
+          33,
+          33,
+          "ولكن"
+        ],
+        [
+          "BH03137",
+          2,
+          10,
+          12,
+          12,
+          "ربك"
+        ]
+      ],
+      "text": "انه انه الله ولكن ربك",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "Indeed He is God, but your Lord … . ولكن opens an adversative continuation with ربك as its first nominal. The initial duplicated انه is left out."
+        ],
+        [
+          3,
+          2,
+          3,
+          "Indeed He is God. The first innahu is uncompleted and “but your Lord” introduces a separate open predication."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "77ED8F": {
+      "batch": "short",
+      "case": "short/pre/BH00707",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00707",
+          6,
+          3,
+          3,
+          3,
+          "العبد"
+        ],
+        [
+          "BH00733",
+          15,
+          22,
+          23,
+          23,
+          "ربنا"
+        ],
+        [
+          "BH11870",
+          3,
+          86,
+          94,
+          94,
+          "ربنا"
+        ],
+        [
+          "BH00381",
+          25,
+          100,
+          115,
+          115,
+          "الله"
+        ],
+        [
+          "BH01092",
+          5,
+          164,
+          186,
+          186,
+          "انه"
+        ]
+      ],
+      "text": "العبد ربنا ربنا الله انه",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "Our Lord is God, with ربنا as subject and الله as predicate. The other ربنا and final انه do not extend the clause securely."
+        ],
+        [
+          3,
+          3,
+          4,
+          "Our Lord is God. Rabbunā and Allāh make a nominal sentence. The earlier servant and repeated rabbunā, and the final innahu, have no certain attachment."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "F14EB3": {
+      "batch": "short",
+      "case": "short/pre/BH00189",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00169",
+          11,
+          77,
+          83,
+          84,
+          "والارض"
+        ],
+        [
+          "BH00189",
+          3,
+          85,
+          91,
+          91,
+          "حسب"
+        ],
+        [
+          "BH01832",
+          4,
+          49,
+          53,
+          53,
+          "انه"
+        ],
+        [
+          "BH11375",
+          20,
+          32,
+          34,
+          34,
+          "انه"
+        ],
+        [
+          "BH11694",
+          5,
+          80,
+          86,
+          86,
+          "ربه"
+        ]
+      ],
+      "text": "والارض حسب انه انه ربه",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "Indeed, he is his lord. The first انه could follow حسب as the start of what someone supposed, but lacks a clear completion there."
+        ],
+        [
+          3,
+          4,
+          5,
+          "Indeed he is his lord. The possessive is in the predicate of the inna clause. The earlier repeated innahu has no clear attachment."
+        ]
+      ],
+      "overlap": [
+        4,
+        5
+      ]
+    },
+    "E6DF79": {
+      "batch": "short",
+      "case": "short/pre/BH00707",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH11870",
+          3,
+          86,
+          94,
+          94,
+          "ربنا"
+        ],
+        [
+          "BH00707",
+          6,
+          3,
+          3,
+          3,
+          "العبد"
+        ],
+        [
+          "BH01092",
+          5,
+          164,
+          186,
+          186,
+          "انه"
+        ],
+        [
+          "BH00733",
+          15,
+          22,
+          23,
+          23,
+          "ربنا"
+        ],
+        [
+          "BH00381",
+          25,
+          100,
+          115,
+          115,
+          "الله"
+        ]
+      ],
+      "text": "ربنا العبد انه ربنا الله",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "Indeed, our Lord is God. The pronoun of انه can anticipate the nominal sentence whose predicate is الله."
+        ],
+        [
+          3,
+          3,
+          5,
+          "Indeed He is our Lord, God. Allāh at word five can stand in apposition to rabbunā. The earlier “our Lord, the servant” is unintegrated."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "3EC7A4": {
+      "batch": "short",
+      "case": "short/pre/BH00715",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00715",
+          2,
+          44,
+          52,
+          52,
+          "قدرته"
+        ],
+        [
+          "BH00715",
+          2,
+          45,
+          53,
+          54,
+          "وسلطانه"
+        ],
+        [
+          "BH00715",
+          2,
+          46,
+          55,
+          55,
+          "انه"
+        ],
+        [
+          "BH00715",
+          2,
+          47,
+          56,
+          56,
+          "هو"
+        ],
+        [
+          "BH00715",
+          2,
+          48,
+          57,
+          57,
+          "المقتدر"
+        ]
+      ],
+      "text": "قدرته وسلطانه انه هو المقتدر",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "Indeed He is the Powerful. قدرته وسلطانه means His power and His sovereignty as an earlier nominal fragment."
+        ],
+        [
+          3,
+          3,
+          5,
+          "Indeed He is the Almighty. Innahu introduces the nominal predication, with the explicit huwa. “His power and His sovereignty” belongs to an earlier construction."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "2A69C2": {
+      "batch": "short",
+      "case": "short/post/BH00847",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          43,
+          48,
+          48,
+          "بالنير"
+        ],
+        [
+          "BH00193",
+          7,
+          32,
+          34,
+          34,
+          "عباد"
+        ],
+        [
+          "BH01758",
+          2,
+          95,
+          100,
+          100,
+          "انچه"
+        ],
+        [
+          "BH05316",
+          3,
+          35,
+          35,
+          35,
+          "قضي"
+        ],
+        [
+          "BH03137",
+          2,
+          13,
+          15,
+          16,
+          "واگر"
+        ]
+      ],
+      "text": "بالنير عباد انچه قضي واگر",
+      "judgments": [
+        [
+          2,
+          3,
+          4,
+          "What was decreed, reading قضي as passive Arabic in a Persian free relative. واگر opens a new conditional."
+        ],
+        [
+          2,
+          3,
+          4,
+          "What He decreed. Persian ānche heads a fused relative with Arabic qaḍā. The final “and if” opens a new construction with no following condition."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "A3AE2A": {
+      "batch": "short",
+      "case": "short/pre/BH11693",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH11693",
+          3,
+          39,
+          44,
+          44,
+          "مولي"
+        ],
+        [
+          "BH00123",
+          10,
+          71,
+          79,
+          79,
+          "انه"
+        ],
+        [
+          "BH04362",
+          1,
+          61,
+          67,
+          67,
+          "انه"
+        ],
+        [
+          "BH01263",
+          5,
+          70,
+          78,
+          78,
+          "الله"
+        ],
+        [
+          "BH01300",
+          9,
+          51,
+          54,
+          54,
+          "لله"
+        ]
+      ],
+      "text": "مولي انه انه الله لله",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "Indeed He is God. The neighboring لله is a separate prepositional expression with no clear attachment."
+        ],
+        [
+          3,
+          3,
+          4,
+          "Indeed He is God. A complete Arabic inna clause. The adjacent earlier inna and final lillāh do not naturally govern or complete it."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "BE3A05": {
+      "batch": "short",
+      "case": "short/pre/BH00847",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01758",
+          2,
+          92,
+          97,
+          97,
+          "الله"
+        ],
+        [
+          "BH00847",
+          9,
+          41,
+          46,
+          46,
+          "افق"
+        ],
+        [
+          "BH03137",
+          2,
+          10,
+          12,
+          12,
+          "ربك"
+        ],
+        [
+          "BH00193",
+          7,
+          30,
+          32,
+          32,
+          "لوجه"
+        ],
+        [
+          "BH05316",
+          3,
+          33,
+          33,
+          33,
+          "ولكن"
+        ]
+      ],
+      "text": "الله افق ربك لوجه ولكن",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The horizon of your Lord, in Arabic genitive construction. لوجه opens a phrase whose complement is missing before ولكن."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Ufuq rabbika could mean “the horizon of your Lord.” Li-wajh opens a purposive expression, but wa-lākin interrupts it and the adjacent words do not provide a coherent predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E5B071": {
+      "batch": "short",
+      "case": "short/pre/BH11693",
+      "role": "prose",
+      "loci": [
+        [
+          "BH11693",
+          3,
+          37,
+          42,
+          42,
+          "امام"
+        ],
+        [
+          "BH11693",
+          3,
+          38,
+          43,
+          43,
+          "وجه"
+        ],
+        [
+          "BH11693",
+          3,
+          39,
+          44,
+          44,
+          "مولي"
+        ],
+        [
+          "BH11693",
+          3,
+          40,
+          45,
+          45,
+          "العالم"
+        ],
+        [
+          "BH11693",
+          3,
+          41,
+          46,
+          46,
+          "عرض"
+        ]
+      ],
+      "text": "امام وجه مولي العالم عرض",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "Before the face of the Lord of the world, he made a submission. The opening four words form a nested genitive expression modifying عرض."
+        ],
+        [
+          3,
+          1,
+          5,
+          "Before the face of the Lord of the world, he made a submission. Amāma governs the construct chain and ʿaraḍa can be a finite verb with its object understood."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "45759C": {
+      "batch": "short",
+      "case": "short/pre/BH00068",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00068",
+          13,
+          119,
+          134,
+          135,
+          "وهو"
+        ],
+        [
+          "BH00374",
+          6,
+          106,
+          114,
+          114,
+          "انه"
+        ],
+        [
+          "BH01418",
+          4,
+          39,
+          41,
+          41,
+          "ربكم"
+        ],
+        [
+          "BH05179",
+          2,
+          43,
+          49,
+          49,
+          "المقام"
+        ],
+        [
+          "BH05032",
+          3,
+          30,
+          32,
+          32,
+          "المقام"
+        ]
+      ],
+      "text": "وهو انه ربكم المقام المقام",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And He, indeed He is your Lord. The first pronoun is a topic and انه resumes it, with ربكم as predicate. The repeated المقام lacks an attachment."
+        ],
+        [
+          3,
+          2,
+          3,
+          "Indeed He is your Lord. Innahu introduces the nominal predication. The earlier wa-huwa can be a hanging topic, but the repeated al-maqām has no clear relation."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "451C26": {
+      "batch": "short",
+      "case": "short/pre/BH00206",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00206",
+          6,
+          100,
+          107,
+          107,
+          "يخبرك"
+        ],
+        [
+          "BH00374",
+          6,
+          106,
+          114,
+          114,
+          "انه"
+        ],
+        [
+          "BH01418",
+          4,
+          39,
+          41,
+          41,
+          "ربكم"
+        ],
+        [
+          "BH05179",
+          2,
+          43,
+          49,
+          49,
+          "المقام"
+        ],
+        [
+          "BH05032",
+          3,
+          30,
+          32,
+          32,
+          "المقام"
+        ]
+      ],
+      "text": "يخبرك انه ربكم المقام المقام",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "He informs you that he is your Lord. Both occurrences of المقام are left over."
+        ],
+        [
+          3,
+          1,
+          3,
+          "He informs you that He is your Lord. The anna clause supplies what is communicated by yukhbiruka. The repeated al-maqām lies outside this construction."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "FE8DCF": {
+      "batch": "short",
+      "case": "short/pre/BH11693",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH04362",
+          1,
+          61,
+          67,
+          67,
+          "انه"
+        ],
+        [
+          "BH11693",
+          3,
+          39,
+          44,
+          44,
+          "مولي"
+        ],
+        [
+          "BH01300",
+          9,
+          51,
+          54,
+          54,
+          "لله"
+        ],
+        [
+          "BH00123",
+          10,
+          71,
+          79,
+          79,
+          "انه"
+        ],
+        [
+          "BH01263",
+          5,
+          70,
+          78,
+          78,
+          "الله"
+        ]
+      ],
+      "text": "انه مولي لله انه الله",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "Indeed he is a patron belonging to God. لله qualifies مولي or follows as another predicate. Words 4–5 can independently mean indeed He is God."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Indeed he is a client or ally of God. Lillāh can qualify the indefinite mawlā or serve as a second predicate. “Indeed He is God” is a separate assertion."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "972F2A": {
+      "batch": "short",
+      "case": "short/pre/BH00847",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          41,
+          46,
+          46,
+          "افق"
+        ],
+        [
+          "BH00193",
+          7,
+          30,
+          32,
+          32,
+          "لوجه"
+        ],
+        [
+          "BH01758",
+          2,
+          92,
+          97,
+          97,
+          "الله"
+        ],
+        [
+          "BH05316",
+          3,
+          33,
+          33,
+          33,
+          "ولكن"
+        ],
+        [
+          "BH03137",
+          2,
+          10,
+          12,
+          12,
+          "ربك"
+        ]
+      ],
+      "text": "افق لوجه الله ولكن ربك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "For the sake of God is a stock expression. But your Lord begins an adversative whose preceding assertion and following predicate are absent."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Awake for God's sake. Afiq can be the imperative of afāqa and li-wajhi llāh gives its purpose. If read ufuq “horizon,” only the purposive phrase is clear. Wa-lākin opens a new incomplete clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E662A1": {
+      "batch": "short",
+      "case": "short/pre/BH00373",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00278",
+          4,
+          156,
+          172,
+          172,
+          "انه"
+        ],
+        [
+          "BH00373",
+          4,
+          34,
+          35,
+          35,
+          "بهاء"
+        ],
+        [
+          "BH01039",
+          3,
+          44,
+          49,
+          49,
+          "انه"
+        ],
+        [
+          "BH00549",
+          8,
+          47,
+          52,
+          52,
+          "سبقت"
+        ],
+        [
+          "BH00542",
+          2,
+          68,
+          76,
+          76,
+          "حسب"
+        ]
+      ],
+      "text": "انه بهاء انه سبقت حسب",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "Indeed it preceded, in accordance with … . The perfect verb is feminine and حسب opens a qualifier. Words 1–2 can independently mean indeed it is glory."
+        ],
+        [
+          3,
+          1,
+          2,
+          "Indeed it is splendor. Bahāʾ can predicate what the pronoun in innahu refers to. The following innahu, sabqat and ḥasab do not make a secure continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "CE2E21": {
+      "batch": "short",
+      "case": "short/pre/BH00189",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00189",
+          3,
+          84,
+          90,
+          90,
+          "نازل"
+        ],
+        [
+          "BH11375",
+          20,
+          31,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00169",
+          11,
+          76,
+          82,
+          82,
+          "السموات"
+        ],
+        [
+          "BH11694",
+          5,
+          79,
+          85,
+          85,
+          "ان"
+        ],
+        [
+          "BH01832",
+          4,
+          48,
+          52,
+          52,
+          "فرمايد"
+        ]
+      ],
+      "text": "نازل نمانند السموات ان فرمايد",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "May they not remain descended or revealed. نازل can be the predicative adjective of نمانند. السموات does not supply a secure continuation."
+        ],
+        [
+          3,
+          1,
+          2,
+          "May they not remain low/descended. Nāzil can act as a predicative adjective with the negative verb namānand. The heavens and the final Persian verb remain syntactically loose."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "7E7C8E": {
+      "batch": "short",
+      "case": "short/pre/BH00715",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00079",
+          4,
+          64,
+          71,
+          71,
+          "الله"
+        ],
+        [
+          "BH00715",
+          2,
+          46,
+          55,
+          55,
+          "انه"
+        ],
+        [
+          "BH03137",
+          2,
+          10,
+          12,
+          12,
+          "ربك"
+        ],
+        [
+          "BH00418",
+          9,
+          73,
+          77,
+          77,
+          "انه"
+        ],
+        [
+          "BH05316",
+          3,
+          33,
+          33,
+          33,
+          "ولكن"
+        ]
+      ],
+      "text": "الله انه ربك انه ولكن",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "Indeed He is your Lord. The preceding الله does not have a secure role and the second انه runs into an incomplete adversative."
+        ],
+        [
+          3,
+          1,
+          3,
+          "God, indeed He is your Lord. Allāh can be the topic resumed by the pronoun in innahu. The repeated innahu and “but” provide no second predicate."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "3DA901": {
+      "batch": "short",
+      "case": "short/pre/BH00373",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00373",
+          4,
+          32,
+          33,
+          33,
+          "افنان"
+        ],
+        [
+          "BH00373",
+          4,
+          33,
+          34,
+          34,
+          "عليهم"
+        ],
+        [
+          "BH00373",
+          4,
+          34,
+          35,
+          35,
+          "بهاء"
+        ],
+        [
+          "BH00373",
+          4,
+          35,
+          36,
+          36,
+          "الرحمن"
+        ],
+        [
+          "BH00373",
+          4,
+          36,
+          37,
+          37,
+          "بعضي"
+        ]
+      ],
+      "text": "افنان عليهم بهاء الرحمن بعضي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "Afnán, upon them be the glory of the Merciful. The named group is a topic and the pronoun in عليهم resumes it. The Arabic nominal blessing ends at الرحمن."
+        ],
+        [
+          3,
+          1,
+          4,
+          "The Afnān, upon them be the Glory of the All-Merciful. The plural pronoun in the locative resumes Afnān as topic and bahāʾ al-Raḥmān is the postponed subject. Baʿḍī starts a new Persian expression."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "07B9F4": {
+      "batch": "short",
+      "case": "short/post/BH00847",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          44,
+          49,
+          49,
+          "الاعظم"
+        ],
+        [
+          "BH00193",
+          7,
+          33,
+          35,
+          35,
+          "را"
+        ],
+        [
+          "BH01758",
+          2,
+          96,
+          101,
+          101,
+          "در"
+        ],
+        [
+          "BH05316",
+          3,
+          36,
+          36,
+          37,
+          "ويقضي"
+        ],
+        [
+          "BH03137",
+          2,
+          14,
+          17,
+          17,
+          "از"
+        ]
+      ],
+      "text": "الاعظم را در ويقضي از",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The greatest as marked object, in … . Persian را marks the object and در opens a locative. The Arabic finite verb ويقضي does not complete it."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“The Most Great [one],” followed by Persian object marker rā, is an isolated object opening. Dar and az cannot be completed by the intervening Arabic “and He decrees.”"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "99E9CD": {
+      "batch": "short",
+      "case": "short/post/BH00847",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          41,
+          46,
+          46,
+          "افق"
+        ],
+        [
+          "BH00847",
+          9,
+          42,
+          47,
+          47,
+          "العالم"
+        ],
+        [
+          "BH00847",
+          9,
+          43,
+          48,
+          48,
+          "بالنير"
+        ],
+        [
+          "BH00847",
+          9,
+          44,
+          49,
+          49,
+          "الاعظم"
+        ],
+        [
+          "BH00847",
+          9,
+          45,
+          50,
+          50,
+          "جميع"
+        ]
+      ],
+      "text": "افق العالم بالنير الاعظم جميع",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "The horizon of the world, with the most great luminary. The object and instrumental phrase can continue an illumination clause begun to the left. الاعظم modifies النير. جميع needs another attachment."
+        ],
+        [
+          2,
+          1,
+          4,
+          "The horizon of the world, by means of the Most Great Luminary. The likely governing verb is to the left of the fragment. Al-aʿẓam qualifies al-nayyir and jamīʿ has no clear continuation."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "2C8084": {
+      "batch": "short",
+      "case": "short/pre/BH00707",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00707",
+          6,
+          2,
+          2,
+          2,
+          "حضر"
+        ],
+        [
+          "BH00733",
+          15,
+          21,
+          22,
+          22,
+          "ان"
+        ],
+        [
+          "BH11870",
+          3,
+          85,
+          93,
+          93,
+          "لسان"
+        ],
+        [
+          "BH00381",
+          25,
+          99,
+          114,
+          114,
+          "ان"
+        ],
+        [
+          "BH01092",
+          5,
+          163,
+          185,
+          185,
+          "عنده"
+        ]
+      ],
+      "text": "حضر ان لسان ان عنده",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Was present, that, tongue, that, with him. The sequence has no secure complement of حضر or complete nominal assertion."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Inna lisān” could start “indeed a tongue …” and ʿindahu means “with him” or “in his presence.” The intervening an/inna prevents an uninterrupted predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3074A5": {
+      "batch": "short",
+      "case": "short/pre/BH00068",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00068",
+          13,
+          117,
+          132,
+          132,
+          "جواد"
+        ],
+        [
+          "BH00068",
+          13,
+          118,
+          133,
+          133,
+          "كريم"
+        ],
+        [
+          "BH00068",
+          13,
+          119,
+          134,
+          135,
+          "وهو"
+        ],
+        [
+          "BH00068",
+          13,
+          120,
+          136,
+          136,
+          "الغفور"
+        ],
+        [
+          "BH00068",
+          13,
+          121,
+          137,
+          137,
+          "الرحيم"
+        ]
+      ],
+      "text": "جواد كريم وهو الغفور الرحيم",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "And He is the Forgiving, the Merciful. جواد كريم is an adjacent pair of attributes without a conjunction to connect it to the pronoun."
+        ],
+        [
+          3,
+          3,
+          5,
+          "And He is the Forgiving, the Merciful. Huwa is the subject and the divine epithets make its predicate. The initial two epithets have no overt link in this order."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "CDD27A": {
+      "batch": "short",
+      "case": "short/pre/BH00847",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00847",
+          9,
+          40,
+          45,
+          45,
+          "انار"
+        ],
+        [
+          "BH00193",
+          7,
+          29,
+          31,
+          31,
+          "خالصا"
+        ],
+        [
+          "BH01758",
+          2,
+          91,
+          96,
+          96,
+          "كتب"
+        ],
+        [
+          "BH05316",
+          3,
+          32,
+          32,
+          32,
+          "بودند"
+        ],
+        [
+          "BH03137",
+          2,
+          9,
+          11,
+          11,
+          "خدمة"
+        ]
+      ],
+      "text": "انار خالصا كتب بودند خدمة",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "He shone in purity, if انار is intransitive and خالصا is circumstantial. كتب could be books or he wrote, and the remaining sequence does not give a secure continuation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "One vocalization gives “he illumined, sincerely, books,” with kutub as the object, but the manner phrase is semantically awkward. Kataba “he wrote” is also possible and the Persian verb does not resolve it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "5E0403": {
+      "batch": "short",
+      "case": "short/pre/BH00189",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00189",
+          3,
+          83,
+          89,
+          89,
+          "است"
+        ],
+        [
+          "BH00189",
+          3,
+          84,
+          90,
+          90,
+          "نازل"
+        ],
+        [
+          "BH00189",
+          3,
+          85,
+          91,
+          91,
+          "حسب"
+        ],
+        [
+          "BH00189",
+          3,
+          86,
+          92,
+          92,
+          "الامر"
+        ],
+        [
+          "BH00189",
+          3,
+          87,
+          93,
+          93,
+          "ارسال"
+        ]
+      ],
+      "text": "است نازل حسب الامر ارسال",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "Revealed pursuant to the order. حسب الامر modifies نازل. ارسال can begin a separate dispatch expression."
+        ],
+        [
+          3,
+          1,
+          4,
+          "It has been revealed, pursuant to the command. The copula precedes nāzil and ḥasaba l-amr modifies the predication. Final “dispatch” lacks a clear syntactic role."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    }
+  }
+}

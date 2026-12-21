@@ -1,0 +1,1246 @@
+{
+  "tallies": {
+    "BB": {
+      "extended0": {
+        "all": 22462,
+        "aligned": 4672,
+        "same": 2,
+        "same_aligned": 2,
+        "other": 2,
+        "other_aligned": 2
+      },
+      "extended-1": {
+        "all": 20083,
+        "aligned": 4672,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "extended1": {
+        "all": 22457,
+        "aligned": 4672
+      },
+      "strict0": {
+        "all": 11028,
+        "aligned": 2930,
+        "other": 1,
+        "other_aligned": 1
+      },
+      "strict-1": {
+        "all": 9871,
+        "aligned": 2930
+      },
+      "strict1": {
+        "all": 11027,
+        "aligned": 2930
+      },
+      "fixed": {
+        "all": 59,
+        "matching_0": 58,
+        "outside": 59,
+        "aligned": 23,
+        "matching_1": 1
+      }
+    },
+    "BH": {
+      "extended0": {
+        "all": 39591,
+        "aligned": 2271,
+        "other": 2,
+        "other_aligned": 1
+      },
+      "extended-1": {
+        "all": 35359,
+        "aligned": 2274,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "extended1": {
+        "all": 39514,
+        "aligned": 2268,
+        "other": 2,
+        "other_aligned": 1
+      },
+      "strict0": {
+        "all": 15346,
+        "aligned": 732
+      },
+      "strict-1": {
+        "all": 13839,
+        "aligned": 734
+      },
+      "strict1": {
+        "all": 15292,
+        "aligned": 730
+      },
+      "fixed": {
+        "all": 87,
+        "matching_0": 87,
+        "outside": 87,
+        "aligned": 5
+      }
+    },
+    "AB": {
+      "extended0": {
+        "all": 8291,
+        "aligned": 410,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "strict0": {
+        "all": 5286,
+        "aligned": 247,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "extended-1": {
+        "all": 7346,
+        "aligned": 413,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "strict-1": {
+        "all": 4715,
+        "aligned": 248,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "extended1": {
+        "all": 8238,
+        "aligned": 407,
+        "other": 2,
+        "other_aligned": 1
+      },
+      "strict1": {
+        "all": 5249,
+        "aligned": 246,
+        "other": 1,
+        "other_aligned": 0
+      },
+      "fixed": {
+        "all": 34,
+        "matching_0": 34,
+        "outside": 34,
+        "aligned": 1
+      }
+    },
+    "IT": {
+      "extended0": {
+        "all": 33074,
+        "aligned": 6799
+      },
+      "extended-1": {
+        "all": 29401,
+        "aligned": 6799
+      },
+      "extended1": {
+        "all": 33074,
+        "aligned": 6799
+      },
+      "strict0": {
+        "all": 4697,
+        "aligned": 691
+      },
+      "strict-1": {
+        "all": 4180,
+        "aligned": 691
+      },
+      "strict1": {
+        "all": 4697,
+        "aligned": 691
+      },
+      "fixed": {
+        "all": 31,
+        "matching_0": 31,
+        "outside": 31,
+        "aligned": 3
+      }
+    }
+  },
+  "fixed": {
+    "same": {
+      "AB": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "BB": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "BH": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "IT": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      }
+    },
+    "cross": {
+      "AB": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "BB": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "BH": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      },
+      "IT": {
+        "hits": 0,
+        "records": 0,
+        "families": 0
+      }
+    }
+  },
+  "families": {
+    "strict_same_0": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "strict_cross_0": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "strict_same_-1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "strict_cross_-1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "strict_same_1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "strict_cross_1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_same_0": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 2,
+          "records": 1,
+          "families": 1
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 2,
+          "records": 1,
+          "families": 1
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_cross_0": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_same_-1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_cross_-1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_same_1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    },
+    "extended_cross_1": {
+      "all": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      },
+      "aligned": {
+        "AB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BB": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "BH": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        },
+        "IT": {
+          "hits": 0,
+          "records": 0,
+          "families": 0
+        }
+      }
+    }
+  },
+  "near_summary": {
+    "AB": {
+      "hits": 0,
+      "records": 0,
+      "families": 0
+    },
+    "BB": {
+      "hits": 1,
+      "records": 1,
+      "families": 1
+    },
+    "BH": {
+      "hits": 0,
+      "records": 0,
+      "families": 0
+    },
+    "IT": {
+      "hits": 0,
+      "records": 0,
+      "families": 0
+    }
+  },
+  "hits": [
+    {
+      "pin": "BB00005",
+      "family": "BB00005",
+      "local": [
+        [
+          619,
+          4
+        ],
+        [
+          619,
+          6
+        ],
+        [
+          619,
+          9
+        ],
+        [
+          619,
+          11
+        ]
+      ],
+      "i": 39314,
+      "d": 5,
+      "offset": 2,
+      "shift": 0,
+      "kind": "same",
+      "strict": false,
+      "equal": true,
+      "suffix": "تك",
+      "positions": [
+        39314,
+        39316,
+        39319,
+        39321
+      ],
+      "words": [
+        "عرفتك",
+        "معروف",
+        "وصفتك",
+        "موصوف"
+      ]
+    },
+    {
+      "pin": "BB00005",
+      "family": "BB00005",
+      "local": [
+        [
+          619,
+          9
+        ],
+        [
+          619,
+          11
+        ],
+        [
+          619,
+          26
+        ],
+        [
+          619,
+          28
+        ]
+      ],
+      "i": 39319,
+      "d": 17,
+      "offset": 2,
+      "shift": 0,
+      "kind": "same",
+      "strict": false,
+      "equal": true,
+      "suffix": "تك",
+      "positions": [
+        39319,
+        39321,
+        39336,
+        39338
+      ],
+      "words": [
+        "وصفتك",
+        "موصوف",
+        "طلبتك",
+        "مطلوب"
+      ]
+    }
+  ],
+  "near": [
+    {
+      "pin": "BB00426",
+      "family": "BB00426",
+      "local": [
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          22
+        ],
+        [
+          9,
+          30
+        ]
+      ],
+      "i": 219,
+      "d": 10,
+      "offset": 8,
+      "positions": [
+        219,
+        227,
+        229,
+        237
+      ],
+      "words": [
+        "عرفتك",
+        "اموصوف",
+        "وصفتك",
+        "المعروف"
+      ],
+      "expected": [
+        "الموصوف",
+        "المعروف"
+      ]
+    }
+  ],
+  "source": {
+    "inventory": {
+      "n": 62,
+      "segments": [
+        {
+          "start": 1,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "وحدتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "العزيز",
+            "المحبوب"
+          ]
+        },
+        {
+          "start": 11,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "عرفتك"
+          ],
+          "ending": [
+            "وبانك",
+            "انت",
+            "انت",
+            "المتعزز",
+            "اموصوف"
+          ]
+        },
+        {
+          "start": 21,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبيك",
+            "وصفتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "المتقدر",
+            "المعروف"
+          ]
+        },
+        {
+          "start": 31,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "قدستك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "المتقدس",
+            "القيدوس"
+          ]
+        },
+        {
+          "start": 41,
+          "n": 11,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "نزهتك"
+          ],
+          "ending": [
+            "انك",
+            "انت",
+            "انت",
+            "النزه",
+            "المتنزه",
+            "السبوح"
+          ]
+        },
+        {
+          "start": 52,
+          "n": 11,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "عظمتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "العظام",
+            "المقتدم",
+            "القدوم"
+          ]
+        }
+      ],
+      "hits": [],
+      "near": [
+        {
+          "i": 12,
+          "d": 10,
+          "offset": 8,
+          "positions": [
+            12,
+            20,
+            22,
+            30
+          ],
+          "words": [
+            "عرفتك",
+            "اموصوف",
+            "وصفتك",
+            "المعروف"
+          ],
+          "expected": [
+            "الموصوف",
+            "المعروف"
+          ]
+        }
+      ],
+      "control": {
+        "ordinary": {
+          "gain": [
+            -8211,
+            34641,
+            -22270,
+            -94091,
+            -21266
+          ],
+          "center": [
+            1377300,
+            2318454,
+            766782,
+            16266,
+            904158
+          ],
+          "before": 21615
+        },
+        "exchanged": {
+          "gain": [
+            50224,
+            7372,
+            -4354,
+            -94091,
+            -21266
+          ],
+          "center": [
+            2318454,
+            1377300,
+            822774,
+            -357726,
+            530166
+          ],
+          "before": 6032
+        },
+        "gain_call": 2,
+        "joint_call": 2,
+        "repaired_score": 56256,
+        "fixed_option_2": 56256
+      }
+    },
+    "published": {
+      "n": 61,
+      "segments": [
+        {
+          "start": 1,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "وحدتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "العزيز",
+            "المحبوب"
+          ]
+        },
+        {
+          "start": 11,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "عرفتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "المتعزز",
+            "الموصوف"
+          ]
+        },
+        {
+          "start": 21,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "وصفتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "المتقدر",
+            "المعروف"
+          ]
+        },
+        {
+          "start": 31,
+          "n": 10,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "قدستك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "المتقدس",
+            "القيدوس"
+          ]
+        },
+        {
+          "start": 41,
+          "n": 10,
+          "pronouns": 1,
+          "first": [
+            "وبك",
+            "نزهتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "النزاه",
+            "المتنزه",
+            "السبوح"
+          ]
+        },
+        {
+          "start": 51,
+          "n": 11,
+          "pronouns": 2,
+          "first": [
+            "وبك",
+            "عظمتك"
+          ],
+          "ending": [
+            "بانك",
+            "انت",
+            "انت",
+            "العظام",
+            "المقتدم",
+            "القدوم"
+          ]
+        }
+      ],
+      "hits": [
+        {
+          "i": 12,
+          "d": 10,
+          "offset": 8,
+          "shift": 0,
+          "kind": "cross",
+          "strict": true,
+          "equal": true,
+          "suffix": "تك",
+          "positions": [
+            12,
+            20,
+            22,
+            30
+          ],
+          "words": [
+            "عرفتك",
+            "الموصوف",
+            "وصفتك",
+            "المعروف"
+          ]
+        }
+      ],
+      "near": [],
+      "control": {
+        "ordinary": {
+          "gain": [
+            -8211,
+            34641,
+            -22270,
+            -82606,
+            -18265
+          ],
+          "center": [
+            1323726,
+            2092386,
+            611298,
+            40344,
+            767622
+          ],
+          "before": 14804
+        },
+        "exchanged": {
+          "gain": [
+            50224,
+            7372,
+            -4354,
+            -82606,
+            -18265
+          ],
+          "center": [
+            2092386,
+            1323726,
+            667290,
+            -333648,
+            393630
+          ],
+          "before": -779
+        },
+        "gain_call": 2,
+        "joint_call": 2,
+        "repaired_score": 49445,
+        "fixed_option_2": 49445
+      }
+    }
+  }
+}

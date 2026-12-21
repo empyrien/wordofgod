@@ -27,6 +27,8 @@ So figures do not work as a general check on typed words.
 
 ## What the Báb’s figures are
 
+**Later source check.** The table preserves the words scored in the original comparison. At BB00032 ¶45 the [later reading](https://github.com/empyrien/wordofgod/blob/dd255f0fefe429df237bab8e73b81fddb3683bf4/research/third-word/README.md) favors الرحمن as the subject of 328. Neither the ordinary written count (329) nor omission of the full article (298) fits it. Wahid Azal suggests omitting the initial alif alone. The [figure 66 visible in the manuscripts at ¶26](https://github.com/empyrien/wordofgod/blob/dd255f0fefe429df237bab8e73b81fddb3683bf4/research/third-word/gaps.md) is absent from the typed input, so it was outside the original sample.
+
 I then read his 66 places. Many are dates, verse markers, page numbers or parts of tables. The figures stated to be a word’s number are these ([`stated.csv`](stated.csv)):
 
 | Word | Without “the” | As written | Figure | Place |

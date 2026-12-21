@@ -1,0 +1,599 @@
+{
+  "wisdom": {
+    "prior": {
+      "امطار": {
+        "marked": {
+          "n": 2,
+          "bay": 0,
+          "tib": 1,
+          "irf": 1,
+          "other": 0
+        },
+        "controls": {
+          "n": 6,
+          "bay": 5,
+          "tib": 0,
+          "irf": 1,
+          "other": 0
+        }
+      },
+      "بشمس": {
+        "marked": {
+          "n": 2,
+          "bay": 0,
+          "tib": 2,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 2,
+          "bay": 1,
+          "tib": 0,
+          "irf": 1,
+          "other": 0
+        }
+      },
+      "بشموس": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 1,
+          "bay": 1,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "شمس": {
+        "marked": {
+          "n": 2,
+          "bay": 0,
+          "tib": 2,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 13,
+          "bay": 8,
+          "tib": 1,
+          "irf": 2,
+          "other": 2
+        }
+      },
+      "ماء": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 0,
+          "bay": 0,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "مائدة": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 1,
+          "bay": 1,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "و": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 29,
+          "bay": 5,
+          "tib": 0,
+          "irf": 0,
+          "other": 24
+        }
+      }
+    },
+    "image": {
+      "sun": {
+        "marked": {
+          "n": 5,
+          "bay": 0,
+          "tib": 5,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 16,
+          "bay": 10,
+          "tib": 1,
+          "irf": 3,
+          "other": 2
+        }
+      },
+      "امطار": {
+        "marked": {
+          "n": 2,
+          "bay": 0,
+          "tib": 1,
+          "irf": 1,
+          "other": 0
+        },
+        "controls": {
+          "n": 6,
+          "bay": 5,
+          "tib": 0,
+          "irf": 1,
+          "other": 0
+        }
+      },
+      "ماء": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 0,
+          "bay": 0,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "مائدة": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 1,
+          "bay": 1,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "و": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 29,
+          "bay": 5,
+          "tib": 0,
+          "irf": 0,
+          "other": 24
+        }
+      }
+    },
+    "year": {
+      "": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 112,
+          "bay": 64,
+          "tib": 7,
+          "irf": 3,
+          "other": 38
+        }
+      },
+      "1290": {
+        "marked": {
+          "n": 5,
+          "bay": 0,
+          "tib": 5,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 33,
+          "bay": 18,
+          "tib": 4,
+          "irf": 2,
+          "other": 9
+        }
+      },
+      "1296": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 8,
+          "bay": 4,
+          "tib": 0,
+          "irf": 1,
+          "other": 3
+        }
+      },
+      "1298": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 20,
+          "bay": 13,
+          "tib": 0,
+          "irf": 1,
+          "other": 6
+        }
+      },
+      "1300": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 5,
+          "bay": 2,
+          "tib": 1,
+          "irf": 0,
+          "other": 2
+        }
+      },
+      "1302": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 0,
+          "irf": 1,
+          "other": 0
+        },
+        "controls": {
+          "n": 8,
+          "bay": 4,
+          "tib": 1,
+          "irf": 2,
+          "other": 1
+        }
+      }
+    },
+    "label": {
+      "": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 112,
+          "bay": 64,
+          "tib": 7,
+          "irf": 3,
+          "other": 38
+        }
+      },
+      "1290 [1873] or earlier": {
+        "marked": {
+          "n": 2,
+          "bay": 0,
+          "tib": 2,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 23,
+          "bay": 11,
+          "tib": 3,
+          "irf": 1,
+          "other": 8
+        }
+      },
+      "1290-05 [1873-Jun]": {
+        "marked": {
+          "n": 3,
+          "bay": 0,
+          "tib": 3,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 6,
+          "bay": 4,
+          "tib": 1,
+          "irf": 0,
+          "other": 1
+        }
+      },
+      "1296 ? [1878-1879]": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 6,
+          "bay": 4,
+          "tib": 0,
+          "irf": 0,
+          "other": 2
+        }
+      },
+      "1298-06-18 [1881-May-18]": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 0,
+          "bay": 0,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "1300-10-22 [1883-Aug-26]": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 1,
+          "irf": 0,
+          "other": 0
+        },
+        "controls": {
+          "n": 0,
+          "bay": 0,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      },
+      "1302-02 [1884-Nov]": {
+        "marked": {
+          "n": 1,
+          "bay": 0,
+          "tib": 0,
+          "irf": 1,
+          "other": 0
+        },
+        "controls": {
+          "n": 0,
+          "bay": 0,
+          "tib": 0,
+          "irf": 0,
+          "other": 0
+        }
+      }
+    },
+    "drop_1290": {
+      "marked": {
+        "n": 5,
+        "bay": 0,
+        "tib": 4,
+        "irf": 1,
+        "other": 0
+      },
+      "controls": {
+        "n": 472,
+        "bay": 354,
+        "tib": 14,
+        "irf": 21,
+        "other": 83
+      }
+    },
+    "drop_solar": {
+      "marked": {
+        "n": 5,
+        "bay": 0,
+        "tib": 4,
+        "irf": 1,
+        "other": 0
+      },
+      "controls": {
+        "n": 512,
+        "bay": 377,
+        "tib": 20,
+        "irf": 23,
+        "other": 92
+      }
+    },
+    "drop_both": {
+      "marked": {
+        "n": 3,
+        "bay": 0,
+        "tib": 2,
+        "irf": 1,
+        "other": 0
+      },
+      "controls": {
+        "n": 462,
+        "bay": 347,
+        "tib": 14,
+        "irf": 20,
+        "other": 81
+      }
+    },
+    "same_prior": {
+      "marked": {
+        "n": 10,
+        "bay": 0,
+        "tib": 9,
+        "irf": 1,
+        "other": 0
+      },
+      "controls": {
+        "n": 52,
+        "bay": 21,
+        "tib": 1,
+        "irf": 4,
+        "other": 26
+      }
+    },
+    "all": {
+      "marked": {
+        "n": 10,
+        "bay": 0,
+        "tib": 9,
+        "irf": 1,
+        "other": 0
+      },
+      "controls": {
+        "n": 528,
+        "bay": 387,
+        "tib": 21,
+        "irf": 26,
+        "other": 94
+      }
+    },
+    "same_as_rains": [
+      [
+        "BH00585",
+        "5",
+        "1302-02 [1884-Nov]",
+        "العرفان"
+      ],
+      [
+        "BH03864",
+        "5",
+        "1290-05 [1873-Jun]",
+        "التبيان"
+      ]
+    ]
+  },
+  "mirror": [
+    [
+      "BH00948",
+      17,
+      36,
+      "شمس",
+      "البيان",
+      "separate"
+    ]
+  ],
+  "skip": [
+    "BH00585",
+    "BH00830",
+    "BH00884",
+    "BH01700",
+    "BH02338",
+    "BH03864",
+    "BH05521",
+    "BH08713",
+    "BH09005",
+    "BH09507",
+    "BH11283"
+  ],
+  "transfer": {
+    "all": {
+      "n": 159,
+      "bay": 0,
+      "tib": 6,
+      "irf": 1,
+      "other": 152,
+      "avoid": 46,
+      "no_alternative": 2,
+      "works": 156,
+      "nouns": 45
+    },
+    "usual": {
+      "n": 3,
+      "bay": 0,
+      "tib": 2,
+      "irf": 0,
+      "other": 1,
+      "avoid": 2,
+      "no_alternative": 0,
+      "works": 3,
+      "nouns": 1
+    },
+    "tied": {
+      "n": 0,
+      "bay": 0,
+      "tib": 0,
+      "irf": 0,
+      "other": 0,
+      "avoid": 0,
+      "no_alternative": 0,
+      "works": 0,
+      "nouns": 0
+    },
+    "lower": {
+      "n": 149,
+      "bay": 0,
+      "tib": 3,
+      "irf": 1,
+      "other": 145,
+      "avoid": 41,
+      "no_alternative": 0,
+      "works": 146,
+      "nouns": 37
+    },
+    "small": {
+      "n": 7,
+      "bay": 0,
+      "tib": 1,
+      "irf": 0,
+      "other": 6,
+      "avoid": 3,
+      "no_alternative": 2,
+      "works": 7,
+      "nouns": 7
+    }
+  },
+  "primary": {
+    "المعاني": {
+      "n": 3,
+      "bay": 0,
+      "tib": 2,
+      "irf": 0,
+      "other": 1,
+      "avoid": 2,
+      "no_alternative": 0,
+      "works": 3,
+      "nouns": 1
+    }
+  }
+}

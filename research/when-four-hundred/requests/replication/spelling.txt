@@ -1,0 +1,63 @@
+All 7,237 eligible works screened. Original proposals checked against the frozen file.
+Counts by trial are after qad / same preceding word / unrestricted preceding word.
+Contrast | context keys | target windows | new | lost | changed word | other row change
+spelling only | 16 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+1 | 2 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+2 | 2 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+12 | 4 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+3 | 3 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+13 | 5 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+23 | 5 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+123 | 7 | 0 | 0/0/0 | 0/0/0 | 0/0/0 | 0/0/0
+4 | 2 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+14 | 4 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+24 | 4 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+124 | 6 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+34 | 5 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+134 | 7 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+234 | 7 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+1234 | 9 | 10 | 0/0/0 | 0/0/0 | 0/0/0 | 1/1/5
+Distinct targets across all contrasts. Position, width, previous word, [answer], visible ending.
+Columns per proposal: forecast, ordinary, opposite, support, options, first example.
+A dash means no proposal. S is the spelling change alone. Digits indicate additional edits.
+BH05771 4.34 3 الذي [يشهد] كل شيء بقدرتك
+  any original خلقت شهد خالق 1 1 BB00003.1399.39
+  any S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  any 4,14,24,124,34,134,234,1234 خلقت شهد خالق 1 1 BB00003.1399.39
+BH05771 4.35 2 يشهد [كل] شيء بقدرتك
+  No unrestricted spelling proposal. Separate ordinary and unrestricted opposite controls.
+  original كل من variants كل كل
+BH07679 2.55 3 الذي [اقر] كل شيء بقدرتك
+  any original خلقت شهد خالق 1 1 BB00003.1399.39
+  any S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  any 4,14,24,124,34,134,234,1234 خلقت شهد خالق 1 1 BB00003.1399.39
+BH07679 2.56 2 اقر [كل] شيء بقدرتك
+  No unrestricted spelling proposal. Separate ordinary and unrestricted opposite controls.
+  original كل من variants كل كل
+BH07688 2.20 3 الذي [شهد] كل شيء بقدرتك
+  any original خلقت شهد خالق 1 1 BB00003.1399.39
+  any S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  any 4,14,24,124,34,134,234,1234 خلقت شهد خالق 1 1 BB00003.1399.39
+BH07688 2.21 2 شهد [كل] شيء بقدرتك
+  No unrestricted spelling proposal. Separate ordinary and unrestricted opposite controls.
+  original كل من variants كل كل
+BH07779 4.25 3 مواهبك [يشهد] كل شيء بقدرتك
+  any original خلقت شهد خالق 1 1 BB00003.1399.39
+  any S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  any 4,14,24,124,34,134,234,1234 خلقت شهد خالق 1 1 BB00003.1399.39
+BH07779 4.26 2 يشهد [كل] شيء بقدرتك
+  No unrestricted spelling proposal. Separate ordinary and unrestricted opposite controls.
+  original كل من variants كل كل
+BH08275 3.35 3 قد [شهد] كل شيء بقدرتك
+  qad original خلقت شهد خلق 1 1 BB00003.1399.39
+  qad S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  qad 4,14,24,124,34,134,234,1234 خلقت شهد خلق 1 1 BB00003.1399.39
+  same original خلقت شهد خلق 1 1 BB00003.1399.39
+  same S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  same 4,14,24,124,34,134,234,1234 خلقت شهد خلق 1 1 BB00003.1399.39
+  any original خلقت شهد خالق 1 1 BB00003.1399.39
+  any S,1,2,12,3,13,23,123 خلقت شهد خلق 2 1 BB00003.602.2
+  any 4,14,24,124,34,134,234,1234 خلقت شهد خالق 1 1 BB00003.1399.39
+BH08275 3.36 2 شهد [كل] شيء بقدرتك
+  No unrestricted spelling proposal. Separate ordinary and unrestricted opposite controls.
+  original كل من variants كل كل

@@ -1,0 +1,116 @@
+{
+  "calibration_n": 1100,
+  "calibration_wins": 1100,
+  "comparisons": 183,
+  "counts": {
+    "original": {
+      "above": 4,
+      "n": 16,
+      "parseable": 11
+    },
+    "recombined": {
+      "above": 1,
+      "bonf05": 0,
+      "max05": 4,
+      "n": 183,
+      "parseable": 87
+    }
+  },
+  "global_p": 0.001,
+  "lengths": {
+    "15": {
+      "eligible": 3967,
+      "genuine_median": -2.07813,
+      "genuine_wins": 100,
+      "mixed_median": -4.16439,
+      "mixed_pass": 0,
+      "threshold": -2.720840079006
+    },
+    "16": {
+      "eligible": 3958,
+      "genuine_median": -2.2287,
+      "genuine_wins": 100,
+      "mixed_median": -4.11508,
+      "mixed_pass": 0,
+      "threshold": -2.766918132594
+    },
+    "19": {
+      "eligible": 3761,
+      "genuine_median": -2.15934,
+      "genuine_wins": 100,
+      "mixed_median": -4.23688,
+      "mixed_pass": 0,
+      "threshold": -2.739939416201
+    },
+    "20": {
+      "eligible": 3716,
+      "genuine_median": -2.14805,
+      "genuine_wins": 100,
+      "mixed_median": -4.28711,
+      "mixed_pass": 0,
+      "threshold": -2.671588851179
+    },
+    "23": {
+      "eligible": 3651,
+      "genuine_median": -2.17848,
+      "genuine_wins": 100,
+      "mixed_median": -4.36572,
+      "mixed_pass": 0,
+      "threshold": -2.814993570935
+    },
+    "26": {
+      "eligible": 3578,
+      "genuine_median": -2.24718,
+      "genuine_wins": 100,
+      "mixed_median": -4.29855,
+      "mixed_pass": 0,
+      "threshold": -2.744773734664
+    },
+    "28": {
+      "eligible": 3545,
+      "genuine_median": -2.18337,
+      "genuine_wins": 100,
+      "mixed_median": -4.34725,
+      "mixed_pass": 0,
+      "threshold": -2.56978405035
+    },
+    "112": {
+      "eligible": 2695,
+      "genuine_median": -2.151,
+      "genuine_wins": 100,
+      "mixed_median": -4.47084,
+      "mixed_pass": 0,
+      "threshold": -2.414351136744
+    },
+    "113": {
+      "eligible": 2683,
+      "genuine_median": -2.16588,
+      "genuine_wins": 100,
+      "mixed_median": -4.52156,
+      "mixed_pass": 0,
+      "threshold": -2.460025917089
+    },
+    "151": {
+      "eligible": 2196,
+      "genuine_median": -2.09935,
+      "genuine_wins": 100,
+      "mixed_median": -4.50063,
+      "mixed_pass": 0,
+      "threshold": -2.411807224544
+    },
+    "356": {
+      "eligible": 536,
+      "genuine_median": -2.18966,
+      "genuine_wins": 100,
+      "mixed_median": -4.52575,
+      "mixed_pass": 0,
+      "threshold": -2.45433131016
+    }
+  },
+  "reserved_paragraphs": 4029,
+  "seed": 803351,
+  "shuffles": 999,
+  "train_plus_reserve": 10908,
+  "training_words": 1899462,
+  "vocabulary": 75511
+}

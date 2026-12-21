@@ -1,0 +1,4954 @@
+{
+  "seed": 1722621,
+  "trials": 9999,
+  "report": {
+    "inventory/plain/BB": {
+      "five": 29,
+      "eligible_pairs": 40,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/plain/BH": {
+      "five": 4,
+      "eligible_pairs": 86,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 10,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 7,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/plain/AB": {
+      "five": 8,
+      "eligible_pairs": 143,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 15,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 52,
+        "families": {
+          "4": 52
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/plain/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/plain/both": {
+      "five": 33,
+      "eligible_pairs": 152,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 20,
+        "paths": 11,
+        "families": {
+          "4": 11
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 15,
+        "paths": 5,
+        "families": {
+          "4": 5
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/plain/all": {
+      "five": 93,
+      "eligible_pairs": 520,
+      "reverse_double": {
+        "pairs": 9,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 45,
+        "paths": 48,
+        "families": {
+          "4": 48
+        },
+        "sequences": 14,
+        "independent_four": 14,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 56,
+        "paths": 71,
+        "families": {
+          "4": 71
+        },
+        "sequences": 16,
+        "independent_four": 16,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/BB": {
+      "five": 29,
+      "eligible_pairs": 40,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/BH": {
+      "five": 4,
+      "eligible_pairs": 167,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 7,
+        "families": {
+          "4": 7
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 14,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/AB": {
+      "five": 12,
+      "eligible_pairs": 203,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 17,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 38,
+        "paths": 55,
+        "families": {
+          "4": 55
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/both": {
+      "five": 33,
+      "eligible_pairs": 290,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 42,
+        "paths": 28,
+        "families": {
+          "4": 28
+        },
+        "sequences": 10,
+        "independent_four": 10,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 16,
+        "families": {
+          "4": 16
+        },
+        "sequences": 9,
+        "independent_four": 9,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "inventory/waw/all": {
+      "five": 97,
+      "eligible_pairs": 764,
+      "reverse_double": {
+        "pairs": 13,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 72,
+        "paths": 68,
+        "families": {
+          "4": 68
+        },
+        "sequences": 21,
+        "independent_four": 21,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 82,
+        "paths": 124,
+        "families": {
+          "4": 124
+        },
+        "sequences": 38,
+        "independent_four": 38,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/plain/BB": {
+      "five": 29,
+      "eligible_pairs": 42,
+      "reverse_double": {
+        "pairs": 2,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 2,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 5,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 8,
+        "paths": 6,
+        "families": {
+          "4": 5,
+          "3": 1
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "single_edit/plain/BH": {
+      "five": 4,
+      "eligible_pairs": 86,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 10,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 7,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/plain/AB": {
+      "five": 8,
+      "eligible_pairs": 143,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 15,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 52,
+        "families": {
+          "4": 52
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/plain/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/plain/both": {
+      "five": 33,
+      "eligible_pairs": 154,
+      "reverse_double": {
+        "pairs": 4,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 6,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 20,
+        "families": {
+          "4": 20
+        },
+        "sequences": 6,
+        "independent_four": 6,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 17,
+        "paths": 13,
+        "families": {
+          "4": 12,
+          "3": 1
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "single_edit/plain/all": {
+      "five": 93,
+      "eligible_pairs": 522,
+      "reverse_double": {
+        "pairs": 10,
+        "paths": 10,
+        "families": {
+          "4": 10
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 6,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 46,
+        "paths": 57,
+        "families": {
+          "4": 57
+        },
+        "sequences": 16,
+        "independent_four": 16,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 58,
+        "paths": 79,
+        "families": {
+          "4": 78,
+          "3": 1
+        },
+        "sequences": 18,
+        "independent_four": 18,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "single_edit/waw/BB": {
+      "five": 29,
+      "eligible_pairs": 42,
+      "reverse_double": {
+        "pairs": 2,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 2,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 5,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 8,
+        "paths": 6,
+        "families": {
+          "4": 5,
+          "3": 1
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "single_edit/waw/BH": {
+      "five": 4,
+      "eligible_pairs": 167,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 7,
+        "families": {
+          "4": 7
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 14,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/waw/AB": {
+      "five": 12,
+      "eligible_pairs": 203,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 17,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 38,
+        "paths": 55,
+        "families": {
+          "4": 55
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/waw/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "single_edit/waw/both": {
+      "five": 33,
+      "eligible_pairs": 292,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 3,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 15,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 43,
+        "paths": 41,
+        "families": {
+          "4": 41
+        },
+        "sequences": 12,
+        "independent_four": 12,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 9,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 31,
+        "paths": 34,
+        "families": {
+          "4": 33,
+          "3": 1
+        },
+        "sequences": 12,
+        "independent_four": 12,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "single_edit/waw/all": {
+      "five": 97,
+      "eligible_pairs": 766,
+      "reverse_double": {
+        "pairs": 14,
+        "paths": 11,
+        "families": {
+          "4": 11
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 3,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 15,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 73,
+        "paths": 81,
+        "families": {
+          "4": 81
+        },
+        "sequences": 23,
+        "independent_four": 23,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 9,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 84,
+        "paths": 148,
+        "families": {
+          "4": 147,
+          "3": 1
+        },
+        "sequences": 42,
+        "independent_four": 42,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 7,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/plain/BB": {
+      "five": 29,
+      "eligible_pairs": 42,
+      "reverse_double": {
+        "pairs": 2,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 2,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 5,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 8,
+        "paths": 6,
+        "families": {
+          "4": 5,
+          "3": 1
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/plain/BH": {
+      "five": 4,
+      "eligible_pairs": 86,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 10,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 7,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/plain/AB": {
+      "five": 8,
+      "eligible_pairs": 143,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 15,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 52,
+        "families": {
+          "4": 52
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/plain/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/plain/both": {
+      "five": 33,
+      "eligible_pairs": 154,
+      "reverse_double": {
+        "pairs": 4,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 6,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 20,
+        "families": {
+          "4": 20
+        },
+        "sequences": 6,
+        "independent_four": 6,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 17,
+        "paths": 13,
+        "families": {
+          "4": 12,
+          "3": 1
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/plain/all": {
+      "five": 93,
+      "eligible_pairs": 522,
+      "reverse_double": {
+        "pairs": 10,
+        "paths": 10,
+        "families": {
+          "4": 10
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 6,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 38,
+          "ge": 38,
+          "tail": 0.0039,
+          "hist": {
+            "0": 9961,
+            "1": 38
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 46,
+        "paths": 57,
+        "families": {
+          "4": 57
+        },
+        "sequences": 16,
+        "independent_four": 16,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 58,
+        "paths": 79,
+        "families": {
+          "4": 78,
+          "3": 1
+        },
+        "sequences": 18,
+        "independent_four": 18,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/waw/BB": {
+      "five": 29,
+      "eligible_pairs": 42,
+      "reverse_double": {
+        "pairs": 2,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 2,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 9,
+          "ge": 9,
+          "tail": 0.001,
+          "hist": {
+            "0": 9990,
+            "1": 9
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 5,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 2,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 8,
+        "paths": 6,
+        "families": {
+          "4": 5,
+          "3": 1
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 1,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/waw/BH": {
+      "five": 4,
+      "eligible_pairs": 167,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 7,
+        "families": {
+          "4": 7
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 14,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/waw/AB": {
+      "five": 12,
+      "eligible_pairs": 203,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 17,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 38,
+        "paths": 55,
+        "families": {
+          "4": 55
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/waw/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "published/waw/both": {
+      "five": 33,
+      "eligible_pairs": 292,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 3,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 15,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 43,
+        "paths": 41,
+        "families": {
+          "4": 41
+        },
+        "sequences": 12,
+        "independent_four": 12,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 9,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 31,
+        "paths": 34,
+        "families": {
+          "4": 33,
+          "3": 1
+        },
+        "sequences": 12,
+        "independent_four": 12,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 6,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "published/waw/all": {
+      "five": 97,
+      "eligible_pairs": 766,
+      "reverse_double": {
+        "pairs": 14,
+        "paths": 11,
+        "families": {
+          "4": 11
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 3,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "null": {
+        "possible": 15,
+        "possible_sequences": 1,
+        "target_possible": true,
+        "total": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        },
+        "max_by_gap": {
+          "observed": 1,
+          "any": 80,
+          "ge": 80,
+          "tail": 0.0081,
+          "hist": {
+            "0": 9919,
+            "1": 80
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 73,
+        "paths": 81,
+        "families": {
+          "4": 81
+        },
+        "sequences": 23,
+        "independent_four": 23,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 9,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reverse_any": {
+        "pairs": 84,
+        "paths": 148,
+        "families": {
+          "4": 147,
+          "3": 1
+        },
+        "sequences": 42,
+        "independent_four": 42,
+        "complete": 1,
+        "independent_five": 1,
+        "instances": 7,
+        "backward": 0,
+        "target": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "without_letter/plain/BB": {
+      "five": 29,
+      "eligible_pairs": 40,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/plain/BH": {
+      "five": 4,
+      "eligible_pairs": 86,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 10,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 7,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/plain/AB": {
+      "five": 8,
+      "eligible_pairs": 143,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 15,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 52,
+        "families": {
+          "4": 52
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/plain/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/plain/both": {
+      "five": 33,
+      "eligible_pairs": 152,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 20,
+        "paths": 11,
+        "families": {
+          "4": 11
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 15,
+        "paths": 5,
+        "families": {
+          "4": 5
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/plain/all": {
+      "five": 93,
+      "eligible_pairs": 520,
+      "reverse_double": {
+        "pairs": 9,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 45,
+        "paths": 48,
+        "families": {
+          "4": 48
+        },
+        "sequences": 14,
+        "independent_four": 14,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 56,
+        "paths": 71,
+        "families": {
+          "4": 71
+        },
+        "sequences": 16,
+        "independent_four": 16,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/BB": {
+      "five": 29,
+      "eligible_pairs": 40,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/BH": {
+      "five": 4,
+      "eligible_pairs": 167,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 7,
+        "families": {
+          "4": 7
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 14,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/AB": {
+      "five": 12,
+      "eligible_pairs": 203,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 17,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 38,
+        "paths": 55,
+        "families": {
+          "4": 55
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/both": {
+      "five": 33,
+      "eligible_pairs": 290,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 42,
+        "paths": 28,
+        "families": {
+          "4": 28
+        },
+        "sequences": 10,
+        "independent_four": 10,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 16,
+        "families": {
+          "4": 16
+        },
+        "sequences": 9,
+        "independent_four": 9,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "without_letter/waw/all": {
+      "five": 97,
+      "eligible_pairs": 764,
+      "reverse_double": {
+        "pairs": 13,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 72,
+        "paths": 68,
+        "families": {
+          "4": 68
+        },
+        "sequences": 21,
+        "independent_four": 21,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 82,
+        "paths": 124,
+        "families": {
+          "4": 124
+        },
+        "sequences": 38,
+        "independent_four": 38,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/BB": {
+      "five": 7,
+      "eligible_pairs": 35,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/BH": {
+      "five": 4,
+      "eligible_pairs": 86,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 10,
+        "paths": 2,
+        "families": {
+          "4": 2
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 7,
+        "paths": 1,
+        "families": {
+          "4": 1
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/AB": {
+      "five": 8,
+      "eligible_pairs": 143,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 15,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 52,
+        "families": {
+          "4": 52
+        },
+        "sequences": 2,
+        "independent_four": 2,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/both": {
+      "five": 11,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 20,
+        "paths": 11,
+        "families": {
+          "4": 11
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 15,
+        "paths": 5,
+        "families": {
+          "4": 5
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/plain/all": {
+      "five": 71,
+      "eligible_pairs": 512,
+      "reverse_double": {
+        "pairs": 9,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 44,
+        "paths": 47,
+        "families": {
+          "4": 47
+        },
+        "sequences": 14,
+        "independent_four": 14,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 56,
+        "paths": 71,
+        "families": {
+          "4": 71
+        },
+        "sequences": 16,
+        "independent_four": 16,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/BB": {
+      "five": 7,
+      "eligible_pairs": 35,
+      "reverse_double": {
+        "pairs": 1,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 4,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/BH": {
+      "five": 4,
+      "eligible_pairs": 167,
+      "reverse_double": {
+        "pairs": 3,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 21,
+        "paths": 7,
+        "families": {
+          "4": 7
+        },
+        "sequences": 5,
+        "independent_four": 5,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 14,
+        "paths": 3,
+        "families": {
+          "4": 3
+        },
+        "sequences": 3,
+        "independent_four": 3,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/AB": {
+      "five": 12,
+      "eligible_pairs": 203,
+      "reverse_double": {
+        "pairs": 7,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 17,
+        "paths": 24,
+        "families": {
+          "4": 24
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 38,
+        "paths": 55,
+        "families": {
+          "4": 55
+        },
+        "sequences": 4,
+        "independent_four": 4,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/IT": {
+      "five": 52,
+      "eligible_pairs": 147,
+      "reverse_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 0,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/both": {
+      "five": 11,
+      "eligible_pairs": 284,
+      "reverse_double": {
+        "pairs": 6,
+        "paths": 0,
+        "families": {},
+        "sequences": 0,
+        "independent_four": 0,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 42,
+        "paths": 28,
+        "families": {
+          "4": 28
+        },
+        "sequences": 10,
+        "independent_four": 10,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 29,
+        "paths": 16,
+        "families": {
+          "4": 16
+        },
+        "sequences": 9,
+        "independent_four": 9,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "held/waw/all": {
+      "five": 75,
+      "eligible_pairs": 755,
+      "reverse_double": {
+        "pairs": 13,
+        "paths": 8,
+        "families": {
+          "4": 8
+        },
+        "sequences": 1,
+        "independent_four": 1,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "null": {
+        "possible": 0,
+        "possible_sequences": 0,
+        "target_possible": false,
+        "total": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        },
+        "max_by_gap": {
+          "observed": 0,
+          "any": 0,
+          "ge": 9999,
+          "tail": 1.0,
+          "hist": {
+            "0": 9999
+          }
+        }
+      },
+      "any_double": {
+        "pairs": 71,
+        "paths": 67,
+        "families": {
+          "4": 67
+        },
+        "sequences": 21,
+        "independent_four": 21,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reverse_any": {
+        "pairs": 82,
+        "paths": 124,
+        "families": {
+          "4": 124
+        },
+        "sequences": 38,
+        "independent_four": 38,
+        "complete": 0,
+        "independent_five": 0,
+        "instances": 0,
+        "backward": 0,
+        "target": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

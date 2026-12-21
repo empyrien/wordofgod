@@ -1,0 +1,270 @@
+{
+  "input_sha256": [
+    "a5a8c78698d513b0c87e9c62cb5a4c7f9c98c7e74b22174a22c8d02812fb60e8",
+    "1083622ee6e6818d3e84f7c383eeb854a47daeda39b7502a33271e075e4cb479"
+  ],
+  "eligible": {
+    "works": 11343,
+    "paragraphs": 64238,
+    "tokens": 2943625,
+    "branching": 586034,
+    "strict_branching": 54191
+  },
+  "excluded": {
+    "unvalued": 11489,
+    "other_family_member": 3155
+  },
+  "training_edges": {
+    "ar": 1474363,
+    "fa": 1392571
+  },
+  "by_remainder": [
+    {
+      "numeric": 151667,
+      "joint": 30633,
+      "expected": 30472.579392,
+      "excess": 160.420608,
+      "strict": 2856,
+      "strict_expected": 2833.384006,
+      "boundaries": {
+        "-": 14,
+        "ar": 32,
+        "fa": 6
+      }
+    },
+    {
+      "numeric": 152802,
+      "joint": 30794,
+      "expected": 30560.997502,
+      "excess": 233.002498,
+      "strict": 2830,
+      "strict_expected": 2826.510251,
+      "boundaries": {
+        "ar": 34,
+        "-": 18,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 153434,
+      "joint": 31056,
+      "expected": 30766.654813,
+      "excess": 289.345187,
+      "strict": 2904,
+      "strict_expected": 2856.504518,
+      "boundaries": {
+        "ar": 27,
+        "-": 12,
+        "fa": 12
+      }
+    },
+    {
+      "numeric": 154512,
+      "joint": 30677,
+      "expected": 30701.664637,
+      "excess": -24.664637,
+      "strict": 2935,
+      "strict_expected": 2854.259272,
+      "boundaries": {
+        "ar": 23,
+        "-": 16,
+        "fa": 6
+      }
+    },
+    {
+      "numeric": 152758,
+      "joint": 30616,
+      "expected": 30646.087333,
+      "excess": -30.087333,
+      "strict": 2881,
+      "strict_expected": 2846.50447,
+      "boundaries": {
+        "ar": 34,
+        "-": 15,
+        "fa": 8
+      }
+    },
+    {
+      "numeric": 153589,
+      "joint": 31588,
+      "expected": 30773.141145,
+      "excess": 814.858855,
+      "strict": 2748,
+      "strict_expected": 2829.053496,
+      "boundaries": {
+        "ar": 33,
+        "-": 15,
+        "fa": 8
+      }
+    },
+    {
+      "numeric": 152735,
+      "joint": 31081,
+      "expected": 30615.642554,
+      "excess": 465.357446,
+      "strict": 2837,
+      "strict_expected": 2820.106994,
+      "boundaries": {
+        "ar": 29,
+        "-": 12,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 155618,
+      "joint": 30374,
+      "expected": 30851.188559,
+      "excess": -477.188559,
+      "strict": 2879,
+      "strict_expected": 2852.662699,
+      "boundaries": {
+        "-": 10,
+        "ar": 25,
+        "fa": 8
+      }
+    },
+    {
+      "numeric": 159295,
+      "joint": 31276,
+      "expected": 31734.139787,
+      "excess": -458.139787,
+      "strict": 2973,
+      "strict_expected": 2926.538389,
+      "boundaries": {
+        "-": 16,
+        "ar": 21,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 153995,
+      "joint": 30684,
+      "expected": 30787.761844,
+      "excess": -103.761844,
+      "strict": 2817,
+      "strict_expected": 2830.760962,
+      "boundaries": {
+        "ar": 26,
+        "-": 9,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 152522,
+      "joint": 30679,
+      "expected": 30602.574129,
+      "excess": 76.425871,
+      "strict": 2772,
+      "strict_expected": 2835.550205,
+      "boundaries": {
+        "ar": 31,
+        "-": 21,
+        "fa": 11
+      }
+    },
+    {
+      "numeric": 165587,
+      "joint": 30609,
+      "expected": 31808.151506,
+      "excess": -1199.151506,
+      "strict": 2839,
+      "strict_expected": 2936.381723,
+      "boundaries": {
+        "-": 15,
+        "ar": 34,
+        "fa": 11
+      }
+    },
+    {
+      "numeric": 153013,
+      "joint": 30676,
+      "expected": 30504.379582,
+      "excess": 171.620418,
+      "strict": 2778,
+      "strict_expected": 2837.033155,
+      "boundaries": {
+        "ar": 28,
+        "-": 19,
+        "fa": 9
+      }
+    },
+    {
+      "numeric": 156893,
+      "joint": 31048,
+      "expected": 31153.25518,
+      "excess": -105.25518,
+      "strict": 2950,
+      "strict_expected": 2866.162709,
+      "boundaries": {
+        "-": 10,
+        "ar": 30,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 155085,
+      "joint": 30518,
+      "expected": 30834.143546,
+      "excess": -316.143546,
+      "strict": 2851,
+      "strict_expected": 2835.940634,
+      "boundaries": {
+        "-": 19,
+        "ar": 23,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 152401,
+      "joint": 31037,
+      "expected": 30685.063639,
+      "excess": 351.936361,
+      "strict": 2902,
+      "strict_expected": 2831.48885,
+      "boundaries": {
+        "ar": 31,
+        "-": 21,
+        "fa": 13
+      }
+    },
+    {
+      "numeric": 158625,
+      "joint": 31182,
+      "expected": 31482.514424,
+      "excess": -300.514424,
+      "strict": 2860,
+      "strict_expected": 2932.998238,
+      "boundaries": {
+        "ar": 37,
+        "-": 12,
+        "fa": 6
+      }
+    },
+    {
+      "numeric": 155212,
+      "joint": 30995,
+      "expected": 30486.010929,
+      "excess": 508.989071,
+      "strict": 2786,
+      "strict_expected": 2809.215771,
+      "boundaries": {
+        "-": 13,
+        "ar": 36,
+        "fa": 7
+      }
+    },
+    {
+      "numeric": 153882,
+      "joint": 30511,
+      "expected": 30568.049498,
+      "excess": -57.049498,
+      "strict": 2793,
+      "strict_expected": 2829.943658,
+      "boundaries": {
+        "-": 13,
+        "ar": 22,
+        "fa": 7
+      }
+    }
+  ]
+}

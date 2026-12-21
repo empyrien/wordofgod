@@ -1,0 +1,1564 @@
+{
+  "sermon": {
+    "original": {
+      "words": [
+        {
+          "raw": "بآیات",
+          "letters": [
+            "ب",
+            "ا",
+            "ي",
+            "ا",
+            "ت"
+          ],
+          "values": [
+            2,
+            1,
+            10,
+            1,
+            400
+          ],
+          "adjusted": [
+            1,
+            0,
+            9,
+            0,
+            399
+          ],
+          "total": 414,
+          "count": 5
+        },
+        {
+          "raw": "الحزن",
+          "letters": [
+            "ا",
+            "ل",
+            "ح",
+            "ز",
+            "ن"
+          ],
+          "values": [
+            1,
+            30,
+            8,
+            7,
+            50
+          ],
+          "adjusted": [
+            0,
+            29,
+            7,
+            6,
+            49
+          ],
+          "total": 96,
+          "count": 5
+        }
+      ],
+      "value": 510,
+      "length": 10,
+      "adjusted": 500
+    },
+    "main": {
+      "name": "PI",
+      "body_tokens": 138,
+      "ending_tokens": 8,
+      "word": "الثاء",
+      "body": 533,
+      "closing": 33,
+      "value": 533,
+      "difference": 500,
+      "unit": 500,
+      "body_match": true,
+      "difference_match": true,
+      "joint": true
+    },
+    "marks": {
+      "tokens": 2,
+      "raw_letters": 10,
+      "normalized": 10,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 0
+    },
+    "unextended_length": 23,
+    "conventions": [
+      {
+        "change": "as written",
+        "value": 510,
+        "length": 10,
+        "adjusted": 500,
+        "hit": true
+      },
+      {
+        "change": "one madda alif counted twice",
+        "value": 510,
+        "length": 11,
+        "adjusted": 499,
+        "hit": false
+      },
+      {
+        "change": "one madda alif valued twice",
+        "value": 511,
+        "length": 10,
+        "adjusted": 501,
+        "hit": false
+      },
+      {
+        "change": "expand both",
+        "value": 511,
+        "length": 11,
+        "adjusted": 500,
+        "hit": true
+      },
+      {
+        "change": "omit one alif in both",
+        "value": 509,
+        "length": 9,
+        "adjusted": 500,
+        "hit": true
+      },
+      {
+        "change": "madda as one written letter, with value zero",
+        "value": 509,
+        "length": 10,
+        "adjusted": 499,
+        "hit": false
+      },
+      {
+        "change": "shadda expanded (none here)",
+        "value": 510,
+        "length": 10,
+        "adjusted": 500,
+        "hit": true
+      },
+      {
+        "change": "omit or give zero to standalone hamzas (none here)",
+        "value": 510,
+        "length": 10,
+        "adjusted": 500,
+        "hit": true
+      }
+    ],
+    "slots": [
+      {
+        "lower_gap": 2,
+        "words": [
+          {
+            "raw": "حمامة",
+            "letters": [
+              "ح",
+              "م",
+              "ا",
+              "م",
+              "ة"
+            ],
+            "values": [
+              8,
+              40,
+              1,
+              40,
+              5
+            ],
+            "adjusted": [
+              7,
+              39,
+              0,
+              39,
+              4
+            ],
+            "total": 94,
+            "count": 5
+          },
+          {
+            "raw": "الثاء",
+            "letters": [
+              "ا",
+              "ل",
+              "ث",
+              "ا",
+              "ء"
+            ],
+            "values": [
+              1,
+              30,
+              500,
+              1,
+              1
+            ],
+            "adjusted": [
+              0,
+              29,
+              499,
+              0,
+              0
+            ],
+            "total": 533,
+            "count": 5
+          }
+        ],
+        "value": 627,
+        "length": 10,
+        "adjusted": 617
+      },
+      {
+        "lower_gap": 3,
+        "words": [
+          {
+            "raw": "الثاء",
+            "letters": [
+              "ا",
+              "ل",
+              "ث",
+              "ا",
+              "ء"
+            ],
+            "values": [
+              1,
+              30,
+              500,
+              1,
+              1
+            ],
+            "adjusted": [
+              0,
+              29,
+              499,
+              0,
+              0
+            ],
+            "total": 533,
+            "count": 5
+          },
+          {
+            "raw": "بايات",
+            "letters": [
+              "ب",
+              "ا",
+              "ي",
+              "ا",
+              "ت"
+            ],
+            "values": [
+              2,
+              1,
+              10,
+              1,
+              400
+            ],
+            "adjusted": [
+              1,
+              0,
+              9,
+              0,
+              399
+            ],
+            "total": 414,
+            "count": 5
+          }
+        ],
+        "value": 947,
+        "length": 10,
+        "adjusted": 937
+      },
+      {
+        "lower_gap": 4,
+        "words": [
+          {
+            "raw": "بايات",
+            "letters": [
+              "ب",
+              "ا",
+              "ي",
+              "ا",
+              "ت"
+            ],
+            "values": [
+              2,
+              1,
+              10,
+              1,
+              400
+            ],
+            "adjusted": [
+              1,
+              0,
+              9,
+              0,
+              399
+            ],
+            "total": 414,
+            "count": 5
+          },
+          {
+            "raw": "الحزن",
+            "letters": [
+              "ا",
+              "ل",
+              "ح",
+              "ز",
+              "ن"
+            ],
+            "values": [
+              1,
+              30,
+              8,
+              7,
+              50
+            ],
+            "adjusted": [
+              0,
+              29,
+              7,
+              6,
+              49
+            ],
+            "total": 96,
+            "count": 5
+          }
+        ],
+        "value": 510,
+        "length": 10,
+        "adjusted": 500
+      }
+    ],
+    "per_clause": [
+      {
+        "row": 1,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          7,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 2,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          7,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 3,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          5,
+          2,
+          6
+        ],
+        "letters": 21
+      },
+      {
+        "row": 4,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          5,
+          2,
+          6
+        ],
+        "letters": 21
+      },
+      {
+        "row": 5,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          5,
+          2,
+          6
+        ],
+        "letters": 21
+      },
+      {
+        "row": 6,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          6,
+          2,
+          6
+        ],
+        "letters": 23
+      },
+      {
+        "row": 7,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          6,
+          2,
+          6
+        ],
+        "letters": 23
+      },
+      {
+        "row": 8,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          6,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 9,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          7,
+          2,
+          6
+        ],
+        "letters": 25
+      },
+      {
+        "row": 10,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          5,
+          2,
+          6
+        ],
+        "letters": 21
+      },
+      {
+        "row": 11,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          6,
+          2,
+          6
+        ],
+        "letters": 23
+      },
+      {
+        "row": 12,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          6,
+          2,
+          6
+        ],
+        "letters": 23
+      },
+      {
+        "row": 13,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          7,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 14,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          5,
+          2,
+          6
+        ],
+        "letters": 22
+      },
+      {
+        "row": 15,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          6,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 16,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          6,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 17,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          6,
+          2,
+          6
+        ],
+        "letters": 23
+      },
+      {
+        "row": 18,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          6,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 19,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          6,
+          2,
+          6
+        ],
+        "letters": 24
+      },
+      {
+        "row": 20,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          6,
+          2,
+          6
+        ],
+        "letters": 22
+      },
+      {
+        "row": 21,
+        "word_lengths": [
+          3,
+          2,
+          3,
+          6,
+          2,
+          6
+        ],
+        "letters": 22
+      },
+      {
+        "row": 22,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          8,
+          2,
+          6
+        ],
+        "letters": 26
+      },
+      {
+        "row": 23,
+        "word_lengths": [
+          3,
+          2,
+          4,
+          8,
+          2,
+          6
+        ],
+        "letters": 25
+      },
+      {
+        "row": 24,
+        "word_lengths": [
+          3,
+          2,
+          5,
+          5,
+          5,
+          5,
+          2,
+          6
+        ],
+        "letters": 33
+      }
+    ],
+    "variants": [
+      {
+        "name": "alternative noun الثاء",
+        "body_tokens": 138,
+        "ending_tokens": 8,
+        "word": "الثاء",
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "name": "alternative noun الثا",
+        "body_tokens": 138,
+        "ending_tokens": 8,
+        "word": "الثا",
+        "body": 533,
+        "closing": 32,
+        "value": 532,
+        "difference": 501,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "alternative noun الثناء",
+        "body_tokens": 138,
+        "ending_tokens": 8,
+        "word": "الثناء",
+        "body": 533,
+        "closing": 34,
+        "value": 583,
+        "difference": 499,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "alternative noun السناء",
+        "body_tokens": 138,
+        "ending_tokens": 8,
+        "word": "السناء",
+        "body": 533,
+        "closing": 34,
+        "value": 143,
+        "difference": 499,
+        "unit": 60,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "alternative noun البهاء",
+        "body_tokens": 138,
+        "ending_tokens": 8,
+        "word": "البهاء",
+        "body": 533,
+        "closing": 34,
+        "value": 40,
+        "difference": 499,
+        "unit": 2,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      }
+    ],
+    "final_words": [
+      {
+        "words": [
+          {
+            "raw": "الا",
+            "letters": [
+              "ا",
+              "ل",
+              "ا"
+            ],
+            "values": [
+              1,
+              30,
+              1
+            ],
+            "adjusted": [
+              0,
+              29,
+              0
+            ],
+            "total": 32,
+            "count": 3
+          }
+        ],
+        "value": 32,
+        "length": 3,
+        "adjusted": 29
+      },
+      {
+        "words": [
+          {
+            "raw": "انّ",
+            "letters": [
+              "ا",
+              "ن"
+            ],
+            "values": [
+              1,
+              50
+            ],
+            "adjusted": [
+              0,
+              49
+            ],
+            "total": 51,
+            "count": 2
+          }
+        ],
+        "value": 51,
+        "length": 2,
+        "adjusted": 49
+      },
+      {
+        "words": [
+          {
+            "raw": "حمامة",
+            "letters": [
+              "ح",
+              "م",
+              "ا",
+              "م",
+              "ة"
+            ],
+            "values": [
+              8,
+              40,
+              1,
+              40,
+              5
+            ],
+            "adjusted": [
+              7,
+              39,
+              0,
+              39,
+              4
+            ],
+            "total": 94,
+            "count": 5
+          }
+        ],
+        "value": 94,
+        "length": 5,
+        "adjusted": 89
+      },
+      {
+        "words": [
+          {
+            "raw": "الثّآء",
+            "letters": [
+              "ا",
+              "ل",
+              "ث",
+              "ا",
+              "ء"
+            ],
+            "values": [
+              1,
+              30,
+              500,
+              1,
+              1
+            ],
+            "adjusted": [
+              0,
+              29,
+              499,
+              0,
+              0
+            ],
+            "total": 533,
+            "count": 5
+          }
+        ],
+        "value": 533,
+        "length": 5,
+        "adjusted": 528
+      },
+      {
+        "words": [
+          {
+            "raw": "بآیات",
+            "letters": [
+              "ب",
+              "ا",
+              "ي",
+              "ا",
+              "ت"
+            ],
+            "values": [
+              2,
+              1,
+              10,
+              1,
+              400
+            ],
+            "adjusted": [
+              1,
+              0,
+              9,
+              0,
+              399
+            ],
+            "total": 414,
+            "count": 5
+          }
+        ],
+        "value": 414,
+        "length": 5,
+        "adjusted": 409
+      },
+      {
+        "words": [
+          {
+            "raw": "الحزن",
+            "letters": [
+              "ا",
+              "ل",
+              "ح",
+              "ز",
+              "ن"
+            ],
+            "values": [
+              1,
+              30,
+              8,
+              7,
+              50
+            ],
+            "adjusted": [
+              0,
+              29,
+              7,
+              6,
+              49
+            ],
+            "total": 96,
+            "count": 5
+          }
+        ],
+        "value": 96,
+        "length": 5,
+        "adjusted": 91
+      },
+      {
+        "words": [
+          {
+            "raw": "قد",
+            "letters": [
+              "ق",
+              "د"
+            ],
+            "values": [
+              100,
+              4
+            ],
+            "adjusted": [
+              99,
+              3
+            ],
+            "total": 104,
+            "count": 2
+          }
+        ],
+        "value": 104,
+        "length": 2,
+        "adjusted": 102
+      },
+      {
+        "words": [
+          {
+            "raw": "استنقر",
+            "letters": [
+              "ا",
+              "س",
+              "ت",
+              "ن",
+              "ق",
+              "ر"
+            ],
+            "values": [
+              1,
+              60,
+              400,
+              50,
+              100,
+              200
+            ],
+            "adjusted": [
+              0,
+              59,
+              399,
+              49,
+              99,
+              199
+            ],
+            "total": 811,
+            "count": 6
+          }
+        ],
+        "value": 811,
+        "length": 6,
+        "adjusted": 805
+      }
+    ]
+  },
+  "incomplete": {
+    "pin": "BB00067",
+    "paragraph": 12,
+    "word": "الالف",
+    "value": 142,
+    "body": 143,
+    "available": 7,
+    "remaining": 35
+  },
+  "contrast_after_dove": {
+    "all_with_follower": {
+      "BB": 8,
+      "BH": 297,
+      "AB": 22,
+      "IT": 2
+    },
+    "restricted_set": [
+      {
+        "pin": "BH01060",
+        "paragraph": 4,
+        "first": 37,
+        "form": [
+          "حمامة",
+          "الثناء"
+        ],
+        "value": 583
+      },
+      {
+        "pin": "BH11748",
+        "paragraph": 2,
+        "first": 19,
+        "form": [
+          "حمامة",
+          "البهاء"
+        ],
+        "value": 40
+      },
+      {
+        "pin": "BH11784",
+        "paragraph": 1,
+        "first": 28,
+        "form": [
+          "حمامة",
+          "البهاء"
+        ],
+        "value": 40
+      },
+      {
+        "pin": "BH00181",
+        "paragraph": 22,
+        "first": 141,
+        "form": [
+          "حمامة",
+          "الثاء"
+        ],
+        "value": 533
+      },
+      {
+        "pin": "BH02007",
+        "paragraph": 6,
+        "first": 60,
+        "form": [
+          "حمامة",
+          "السناء"
+        ],
+        "value": 143
+      }
+    ]
+  },
+  "witness_lengths": [
+    {
+      "name": "BB00021 PI",
+      "body_tokens": 9,
+      "ending_tokens": 8,
+      "word": "الباء",
+      "body": 34,
+      "closing": 33,
+      "value": 35,
+      "difference": 1,
+      "unit": 2,
+      "body_match": false,
+      "difference_match": false,
+      "joint": false
+    },
+    {
+      "name": "BB00021 prefix waw, rest held at normalized lengths",
+      "body_tokens": 9,
+      "ending_tokens": 8,
+      "word": "الباء",
+      "body": 35,
+      "closing": 33,
+      "value": 35,
+      "difference": 2,
+      "unit": 2,
+      "body_match": true,
+      "difference_match": true,
+      "joint": true
+    },
+    {
+      "name": "BB00021 prefix waw, include the object of بعد",
+      "body_tokens": 9,
+      "ending_tokens": 9,
+      "word": "الباء",
+      "body": 35,
+      "closing": 38,
+      "value": 35,
+      "difference": -3,
+      "unit": 2,
+      "body_match": true,
+      "difference_match": false,
+      "joint": false
+    },
+    {
+      "name": "BH03994 PI",
+      "body_tokens": 10,
+      "ending_tokens": 8,
+      "word": "الحاء",
+      "body": 40,
+      "closing": 32,
+      "value": 41,
+      "difference": 8,
+      "unit": 8,
+      "body_match": false,
+      "difference_match": true,
+      "joint": false
+    },
+    {
+      "name": "BH03994 NNY p122",
+      "body_tokens": 10,
+      "ending_tokens": 8,
+      "word": "الحاء",
+      "body": 40,
+      "closing": 31,
+      "value": 41,
+      "difference": 9,
+      "unit": 8,
+      "body_match": false,
+      "difference_match": false,
+      "joint": false
+    },
+    {
+      "name": "BH03994 include initial هو as a control",
+      "body_tokens": 11,
+      "ending_tokens": 8,
+      "word": "الحاء",
+      "body": 42,
+      "closing": 32,
+      "value": 41,
+      "difference": 10,
+      "unit": 8,
+      "body_match": false,
+      "difference_match": false,
+      "joint": false
+    },
+    {
+      "name": "IT01 OpenITI",
+      "body_tokens": 10,
+      "ending_tokens": 8,
+      "word": "الباء",
+      "body": 36,
+      "closing": 34,
+      "value": 35,
+      "difference": 2,
+      "unit": 2,
+      "body_match": false,
+      "difference_match": true,
+      "joint": false
+    },
+    {
+      "name": "IT01 include remainder of honorific",
+      "body_tokens": 10,
+      "ending_tokens": 10,
+      "word": "الباء",
+      "body": 36,
+      "closing": 42,
+      "value": 35,
+      "difference": -6,
+      "unit": 2,
+      "body_match": false,
+      "difference_match": false,
+      "joint": false
+    }
+  ],
+  "nearby_forms": [
+    {
+      "words": [
+        {
+          "raw": "بآيات",
+          "letters": [
+            "ب",
+            "ا",
+            "ي",
+            "ا",
+            "ت"
+          ],
+          "values": [
+            2,
+            1,
+            10,
+            1,
+            400
+          ],
+          "adjusted": [
+            1,
+            0,
+            9,
+            0,
+            399
+          ],
+          "total": 414,
+          "count": 5
+        },
+        {
+          "raw": "الثناء",
+          "letters": [
+            "ا",
+            "ل",
+            "ث",
+            "ن",
+            "ا",
+            "ء"
+          ],
+          "values": [
+            1,
+            30,
+            500,
+            50,
+            1,
+            1
+          ],
+          "adjusted": [
+            0,
+            29,
+            499,
+            49,
+            0,
+            0
+          ],
+          "total": 583,
+          "count": 6
+        }
+      ],
+      "value": 997,
+      "length": 11,
+      "adjusted": 986
+    },
+    {
+      "words": [
+        {
+          "raw": "بآيات",
+          "letters": [
+            "ب",
+            "ا",
+            "ي",
+            "ا",
+            "ت"
+          ],
+          "values": [
+            2,
+            1,
+            10,
+            1,
+            400
+          ],
+          "adjusted": [
+            1,
+            0,
+            9,
+            0,
+            399
+          ],
+          "total": 414,
+          "count": 5
+        },
+        {
+          "raw": "الأحزان",
+          "letters": [
+            "ا",
+            "ل",
+            "ا",
+            "ح",
+            "ز",
+            "ا",
+            "ن"
+          ],
+          "values": [
+            1,
+            30,
+            1,
+            8,
+            7,
+            1,
+            50
+          ],
+          "adjusted": [
+            0,
+            29,
+            0,
+            7,
+            6,
+            0,
+            49
+          ],
+          "total": 98,
+          "count": 7
+        }
+      ],
+      "value": 512,
+      "length": 12,
+      "adjusted": 500
+    },
+    {
+      "words": [
+        {
+          "raw": "بيت",
+          "letters": [
+            "ب",
+            "ي",
+            "ت"
+          ],
+          "values": [
+            2,
+            10,
+            400
+          ],
+          "adjusted": [
+            1,
+            9,
+            399
+          ],
+          "total": 412,
+          "count": 3
+        },
+        {
+          "raw": "الحزن",
+          "letters": [
+            "ا",
+            "ل",
+            "ح",
+            "ز",
+            "ن"
+          ],
+          "values": [
+            1,
+            30,
+            8,
+            7,
+            50
+          ],
+          "adjusted": [
+            0,
+            29,
+            7,
+            6,
+            49
+          ],
+          "total": 96,
+          "count": 5
+        }
+      ],
+      "value": 508,
+      "length": 8,
+      "adjusted": 500
+    },
+    {
+      "words": [
+        {
+          "raw": "بيت",
+          "letters": [
+            "ب",
+            "ي",
+            "ت"
+          ],
+          "values": [
+            2,
+            10,
+            400
+          ],
+          "adjusted": [
+            1,
+            9,
+            399
+          ],
+          "total": 412,
+          "count": 3
+        },
+        {
+          "raw": "الأحزان",
+          "letters": [
+            "ا",
+            "ل",
+            "ا",
+            "ح",
+            "ز",
+            "ا",
+            "ن"
+          ],
+          "values": [
+            1,
+            30,
+            1,
+            8,
+            7,
+            1,
+            50
+          ],
+          "adjusted": [
+            0,
+            29,
+            0,
+            7,
+            6,
+            0,
+            49
+          ],
+          "total": 98,
+          "count": 7
+        }
+      ],
+      "value": 510,
+      "length": 10,
+      "adjusted": 500
+    },
+    {
+      "words": [
+        {
+          "raw": "بما",
+          "letters": [
+            "ب",
+            "م",
+            "ا"
+          ],
+          "values": [
+            2,
+            40,
+            1
+          ],
+          "adjusted": [
+            1,
+            39,
+            0
+          ],
+          "total": 43,
+          "count": 3
+        },
+        {
+          "raw": "ناديت",
+          "letters": [
+            "ن",
+            "ا",
+            "د",
+            "ي",
+            "ت"
+          ],
+          "values": [
+            50,
+            1,
+            4,
+            10,
+            400
+          ],
+          "adjusted": [
+            49,
+            0,
+            3,
+            9,
+            399
+          ],
+          "total": 465,
+          "count": 5
+        }
+      ],
+      "value": 508,
+      "length": 8,
+      "adjusted": 500
+    },
+    {
+      "words": [
+        {
+          "raw": "اسمه",
+          "letters": [
+            "ا",
+            "س",
+            "م",
+            "ه"
+          ],
+          "values": [
+            1,
+            60,
+            40,
+            5
+          ],
+          "adjusted": [
+            0,
+            59,
+            39,
+            4
+          ],
+          "total": 106,
+          "count": 4
+        },
+        {
+          "raw": "اسم",
+          "letters": [
+            "ا",
+            "س",
+            "م"
+          ],
+          "values": [
+            1,
+            60,
+            40
+          ],
+          "adjusted": [
+            0,
+            59,
+            39
+          ],
+          "total": 101,
+          "count": 3
+        }
+      ],
+      "value": 207,
+      "length": 7,
+      "adjusted": 200
+    },
+    {
+      "words": [
+        {
+          "raw": "محمد",
+          "letters": [
+            "م",
+            "ح",
+            "م",
+            "د"
+          ],
+          "values": [
+            40,
+            8,
+            40,
+            4
+          ],
+          "adjusted": [
+            39,
+            7,
+            39,
+            3
+          ],
+          "total": 92,
+          "count": 4
+        },
+        {
+          "raw": "حجته",
+          "letters": [
+            "ح",
+            "ج",
+            "ت",
+            "ه"
+          ],
+          "values": [
+            8,
+            3,
+            400,
+            5
+          ],
+          "adjusted": [
+            7,
+            2,
+            399,
+            4
+          ],
+          "total": 416,
+          "count": 4
+        }
+      ],
+      "value": 508,
+      "length": 8,
+      "adjusted": 500
+    },
+    {
+      "words": [
+        {
+          "raw": "حجته",
+          "letters": [
+            "ح",
+            "ج",
+            "ت",
+            "ه"
+          ],
+          "values": [
+            8,
+            3,
+            400,
+            5
+          ],
+          "adjusted": [
+            7,
+            2,
+            399,
+            4
+          ],
+          "total": 416,
+          "count": 4
+        },
+        {
+          "raw": "في",
+          "letters": [
+            "ف",
+            "ي"
+          ],
+          "values": [
+            80,
+            10
+          ],
+          "adjusted": [
+            79,
+            9
+          ],
+          "total": 90,
+          "count": 2
+        }
+      ],
+      "value": 506,
+      "length": 6,
+      "adjusted": 500
+    }
+  ],
+  "warning": "All numeric checks refer to the specified transcription or described changes. The listed word substitutions are diagnostics only. They are not reconstructions of the Princeton text."
+}

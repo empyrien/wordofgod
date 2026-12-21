@@ -1,0 +1,196 @@
+{
+  "pairs": {
+    "BB_0_exact": {
+      "all": {
+        "DQ": 5,
+        "QD": 34
+      },
+      "both": 2,
+      "closest": {
+        "DQ": 2,
+        "QD": 16
+      },
+      "labels": {
+        "3+": 1,
+        "3-": 1
+      },
+      "pairs": 39,
+      "works": 18
+    },
+    "BB_0_family": {
+      "all": {
+        "DQ": 8,
+        "QD": 57
+      },
+      "both": 2,
+      "closest": {
+        "DQ": 4,
+        "QD": 23
+      },
+      "labels": {
+        "3+": 1,
+        "3-": 1
+      },
+      "pairs": 65,
+      "works": 27
+    },
+    "BB_0_heads": {
+      "kinds": {
+        "other": 66
+      },
+      "pairs": 66,
+      "works": 22
+    },
+    "BB_0_short": {
+      "all": {
+        "DQ": 18,
+        "QD": 25
+      },
+      "both": 5,
+      "closest": {
+        "DQ": 7,
+        "QD": 14
+      },
+      "labels": {},
+      "pairs": 43,
+      "works": 21
+    },
+    "BB_1_exact": {
+      "all": {
+        "DQ": 3,
+        "QD": 1
+      },
+      "both": 1,
+      "closest": {
+        "DQ": 1
+      },
+      "labels": {},
+      "pairs": 4,
+      "works": 1
+    },
+    "BB_1_family": {
+      "all": {
+        "DQ": 3,
+        "QD": 1
+      },
+      "both": 1,
+      "closest": {
+        "DQ": 1
+      },
+      "labels": {},
+      "pairs": 4,
+      "works": 1
+    },
+    "BB_1_heads": {
+      "kinds": {
+        "other": 2
+      },
+      "pairs": 2,
+      "works": 1
+    },
+    "BB_1_short": {
+      "all": {
+        "QD": 1
+      },
+      "both": 0,
+      "closest": {
+        "QD": 1
+      },
+      "labels": {},
+      "pairs": 1,
+      "works": 1
+    },
+    "BH_0_exact": {
+      "all": {
+        "QD": 2
+      },
+      "both": 0,
+      "closest": {
+        "QD": 2
+      },
+      "labels": {},
+      "pairs": 2,
+      "works": 2
+    },
+    "BH_0_family": {
+      "all": {
+        "QD": 3
+      },
+      "both": 0,
+      "closest": {
+        "QD": 3
+      },
+      "labels": {},
+      "pairs": 3,
+      "works": 3
+    },
+    "BH_0_heads": {
+      "kinds": {
+        "other": 14
+      },
+      "pairs": 14,
+      "works": 12
+    },
+    "BH_0_short": {
+      "all": {
+        "QD": 3
+      },
+      "both": 0,
+      "closest": {
+        "QD": 3
+      },
+      "labels": {},
+      "pairs": 3,
+      "works": 3
+    },
+    "BH_1_exact": {
+      "all": {
+        "QD": 1
+      },
+      "both": 0,
+      "closest": {
+        "QD": 1
+      },
+      "labels": {
+        "1+": 1
+      },
+      "pairs": 1,
+      "works": 1
+    },
+    "BH_1_family": {
+      "all": {
+        "QD": 1
+      },
+      "both": 0,
+      "closest": {
+        "QD": 1
+      },
+      "labels": {
+        "1+": 1
+      },
+      "pairs": 1,
+      "works": 1
+    },
+    "BH_1_heads": {
+      "kinds": {
+        "exact+": 1
+      },
+      "pairs": 1,
+      "works": 1
+    },
+    "BH_1_short": {
+      "all": {},
+      "both": 0,
+      "closest": {},
+      "labels": {},
+      "pairs": 0,
+      "works": 0
+    }
+  },
+  "population": {
+    "BB0": 616,
+    "BB1": 1,
+    "BH0": 11412,
+    "BH1": 2
+  }
+}

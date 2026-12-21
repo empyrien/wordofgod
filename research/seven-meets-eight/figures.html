@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Four runs in nineteen figures · The Báb’s table</title>
+<style>
+:root{--paper:#fcfaf3;--ink:#113d3d;--muted:#466561;--rule:#b6c8bc;--warm:#984916;--tile:#f3f1e8;--leaf:#dcece2;--ser:Georgia,'Times New Roman',serif;--ar:"Geeza Pro","Noto Naskh Arabic",Tahoma,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.42 -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;margin:auto;padding:34px clamp(15px,4.2vw,66px) 40px}
+h1,h2,p{margin:0} p+p{margin-top:10px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+bdi{font-family:var(--ar);font-size:1.22em}
+header{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:19px}
+.eyebrow, .key, .eyecount{font-size:12px;font-weight:650;letter-spacing:.139em;text-transform:uppercase;color:var(--muted)}
+.eyecount{color:var(--warm)}
+h1{font:normal clamp(33px,4.2vw,55px)/1.08 var(--ser);letter-spacing:-.025em;margin:24px 0 12px}
+.dek{font-size:clamp(16px,1.46vw,19px);max-width:820px;color:#385b57}
+.controls{display:flex;gap:8px;margin:23px 0 10px;flex-wrap:wrap}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{background:none;border:1px solid var(--rule);border-radius:7px;padding:9px 13px;font-size:15px}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #af5409;outline-offset:3px;position:relative;z-index:2}
+button:hover{border-color:var(--ink)}
+.note,figcaption,footer{font-size:14px;color:var(--muted)}
+#sourceNote{min-height:21px}
+[hidden]{display:none!important}
+#changes{align-items:center;display:flex;gap:10px 14px;flex-wrap:wrap;margin:12px 0;padding:14px;border-radius:9px;background:#f4eee0;font-size:14px}
+#changes input[type=range]{width:min(260px,74vw);accent-color:var(--ink);flex:1;min-width:155px}
+#changes input[type=checkbox]{accent-color:var(--ink)}
+#readings{margin-top:12px;padding:12px 14px;background:#f5ecda;border-radius:7px}
+#readings label{font-weight:550;margin-right:12px}#readings input{accent-color:var(--ink)}
+td button.estimate{text-decoration:underline;text-underline-offset:2.5px;border-color:var(--warm)}
+output{min-width:38px;display:inline-block;font-size:19px;color:var(--warm)}
+#changes button{padding:6px 10px;border-color:#9eab9d}
+#changes label{display:flex;gap:8px;align-items:center}
+.layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:clamp(18px,3vw,45px);margin:23px 0 27px;align-items:start}
+figure{margin:0;min-width:0}
+.liner{display:flex;gap:5px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}
+table{table-layout:fixed;width:100%;border-spacing:3px;font-size:clamp(12px,1.24vw,16px);font-variant-numeric:tabular-nums}
+th,td{padding:0;text-align:center}
+th{font-weight:600;color:var(--muted);font-size:13px}
+th:first-child{width:5%}
+thead th{padding-bottom:4px}
+th small{display:block;color:var(--warm);font-size:11px;font-weight:500}
+td button{display:block;min-height:28px;width:100%;font:inherit;border:1px solid transparent;background:var(--tile);padding:3px 0;border-radius:4px}
+tr.band td button:not([data-mark]){background:#efefe6}
+td button.empty{color:var(--muted);background-color:transparent!important;border-color:#d7ded4}
+td button[data-mark]{font-weight:650;box-shadow:inset 0 -2px 0 #0002}
+[data-mark="0"]{background:#d6eae0;color:#0d5143}
+[data-mark="1"]{background:#d9e8f4;color:#154866}
+[data-mark="2"]{background:#e9e1f3;color:#4d336c}
+[data-mark="3"]{background:#f8dfaf;color:#783a00}
+[data-mark="4"]{background:#efdddb;color:#77392b}
+td button.selected{outline:2px solid var(--ink);outline-offset:-2px}
+td button.choice{background:var(--ink)!important;color:#fff!important}
+td button:focus-visible{outline:3px solid #bc5809;outline-offset:0}
+figcaption{padding-top:9px}
+h2{font:normal 30px/1.12 var(--ser);letter-spacing:-.01em;margin:8px 0 12px}
+.runs{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0 15px}
+.runs button{flex:1;min-width:61px;line-height:1.2;font-size:23px;padding:10px 6px;font-family:var(--ser);border:1px solid transparent}
+.runs button[aria-current=true]{border-color:currentColor;box-shadow:0 0 0 1px currentColor}
+.runs small{display:block;margin-top:6px;font:13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.inspector{padding:15px 18px;background:#eaf1e9;border-radius:9px;margin:17px 0}
+.detail{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.detail bdi{font-size:34px}
+#letterMath,#formula{font-size:16px}
+#formula{color:#76431d}
+#places{display:flex;flex-direction:column;gap:5px}
+#places button{display:flex;justify-content:space-between;align-items:center;line-height:1.2;padding:7px 10px;text-align:left}
+#places button bdi{font-size:22px}
+#places button[aria-current=true]{border-color:var(--ink);background:#f4faf3}
+#info{margin-top:12px}
+.divider{border-top:1px solid var(--rule);padding-top:16px;margin-top:18px}
+#switch{margin:15px 0 4px;color:var(--warm);border-color:#b78c66}
+footer{border-top:1px solid var(--rule);padding-top:20px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 19px;margin-top:10px}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1.62fr) minmax(274px,1fr);gap:16px}main{padding-inline:22px}table{font-size:13px;border-spacing:2px}td button{min-height:31px} .runs{gap:5px} .runs button{min-width:56px}}
+@media(max-width:820px){main{max-width:660px;padding:20px 15px 30px}.layout{display:flex;flex-direction:column;gap:18px;margin-top:17px}.layout>*{width:100%}.infoArea{display:contents}.before{order:0}.sheet{order:1}.after{order:2}.inspector{margin:8px 0 0}.eyebrow,.key,.eyecount{font-size:10.5px}.runs{margin-bottom:10px}table{font-size:clamp(10px,2.9vw,15px)}th{font-size:11px}td button{min-height:31px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:17px}.controls button{padding:10px 2px;font-size:14px}h1{margin:17px 0 8px}h2{font-size:26px;margin-top:4px}header{gap:6px;padding-bottom:13px}#places{gap:4px}#places button{font-size:14px}#places button bdi{font-size:19px}#places button{padding:5px 9px}.before .note{font-size:13px}#switch{margin:11px 0 0}.after .divider{padding-top:4px;border:0;margin-top:0}#changes{gap:8px} #changes input[type=range]{flex-basis:80%}}
+@media(max-width:409px){table{border-spacing:1px}td button{letter-spacing:-.03em;font-family:"Arial Narrow",Arial,sans-serif}th small{font-size:9px}main{padding-inline:11px}.liner .note{font-size:12px}.inspector{padding:10px 13px}.detail bdi{font-size:27px}.key{letter-spacing:.09em}}
+@media(max-width:345px){table{font-size:9.7px}.controls button{font-size:13px}.runs small{font-size:11px}.eyecount{font-size:10px}.runs button{font-size:19px}.detail{gap:6px}td button{letter-spacing:-.05em}}
+@media print{main{padding:0}.layout{display:grid;grid-template-columns:1.65fr 1fr;gap:13px}body{font-size:12px;print-color-adjust:exact}header,footer nav,#switch,.controls button[aria-pressed=false]{display:none}table{font-size:10px;border-spacing:1px}td button{min-height:18px;padding:1px}h1{font-size:32px;margin:0 0 8px}.inspector{padding:6px}.infoArea{display:block}.note,figcaption,footer{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="eyebrow">Word of God &nbsp; / &nbsp; The Báb · Panj Sha’n</span><span class="eyecount">19 figures &nbsp; × &nbsp; 11 lines</span></header>
+<h1>Four runs in nineteen figures</h1>
+<p class="dek">Look for a number that appears in three consecutive rows. It can move across the page. The four runs start at <strong>1, 2, 4 and 8</strong>. See what happens to the last one when you use ordinary multiplication.</p>
+<div class="controls" role="group" aria-label="What to count">
+<button data-mode="printed" aria-pressed="true">Written numbers</button>
+<button data-mode="words" aria-pressed="false">Letter sums</button>
+<button data-mode="plain" aria-pressed="false">Products</button>
+<button data-mode="model" aria-pressed="false">Adjust line 5</button>
+</div>
+<div id="changes" hidden>
+<label for="delta">Change from row 6 <output id="amount" for="delta">−4</output></label>
+<input type="range" min="-36" max="36" step="1" value="-4" id="delta" aria-label="Line five adjustment from row six">
+<button id="restore">Use −4</button><button id="zero">Use 0</button>
+<label><input type="checkbox" id="also"> Add 20 to line 7 from row 7</label>
+</div>
+<p class="note" id="sourceNote"></p>
+<div id="readings" hidden><label><input type="checkbox" id="variant"> Try two manuscript readings</label> <span class="note">Use <bdi lang="ar">وازع</bdi> at 3.3 and <bdi lang="ar">علم</bdi> at 4.5. This changes only those two positions.</span></div>
+<noscript>This guide needs JavaScript. The four starts and all twelve readings are also in the study’s README.</noscript>
+<div class="layout">
+<figure class="sheet">
+<div class="liner"><span class="key">← Count lines from the right</span><span class="note">Base values in brown</span></div>
+<table aria-label="Nineteen figures with eleven lines each, from the right" dir="rtl"><thead id="heading"></thead><tbody id="board"></tbody></table>
+<figcaption>Choose a cell to see its word and arithmetic. Arrow keys move across the grid. The display follows the manuscript’s direction. Each printed figure occupies two lines on the page.</figcaption>
+</figure>
+<aside class="infoArea">
+<section class="before">
+<div aria-live="polite" aria-atomic="true"><div class="key" id="count"></div><h2 id="headline"></h2></div>
+<div class="runs" id="runs" role="group" aria-label="Select a run"></div>
+<div id="places" role="group" aria-label="Inspect the three positions"></div>
+<div class="inspector" aria-live="polite" aria-atomic="true"><div class="key" id="address"></div>
+<div id="detail" class="detail"></div><div id="formula"></div><div id="comparison" class="note"></div></div>
+</section>
+<div class="after">
+<p id="info"></p><button id="switch"></button>
+<div class="divider">
+<div class="key">What survives?</div>
+<p style="margin-top:8px">The first three runs come from the starting values. The fourth needs a change. Names repeated elsewhere in this table support a shift of −4, but leave its starting row uncertain.</p>
+<p>The next doubling would begin at 16. No number spans rows 16, 17 and 18 here. The pattern describes this table. It supplies no reading direction for prose.</p>
+</div>
+</div>
+</aside>
+</div>
+<footer>
+<p><strong>Readings vary.</strong> The numbers come from the Ocean of Lights transcription. Words are normalized from the Partial Inventory. Two Princeton copies have different words in earlier rows. The optional substitutions are a sensitivity test on two cells. They do not represent a complete manuscript. The three 320s are visible in Princeton 2. The same table in different copies counts as one example.</p>
+<nav aria-label="Sources"><a href="https://oceanoflights.org/bab-japa-11-16-fa/">Ocean of Lights</a><a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1509&amp;lang=original">Inventory · ¶1509</a><a href="https://portlandiator.github.io/PI_browser/?id=BH00132&amp;paragraph=28&amp;lang=original">Bahá’u’lláh’s explanation</a><a href="https://iiif-cloud.princeton.edu/iiif/2/31%2Fda%2Fcc%2F31dacc94b6fd47818de129c01d9a87ba%2Fintermediate_file/full/full/0/default.jpg">Princeton 2 · f.58v</a><a href="https://iiif-cloud.princeton.edu/iiif/2/79%2F04%2Fa1%2F7904a1336c8a47d984cbab56481134d4%2Fintermediate_file/full/full/0/default.jpg">Princeton 3 · f.42v</a><a href="https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj436.jpg">Printed p. 433</a></nav>
+</footer>
+</main>
+<script type="application/json" id="source">[[["وحيد",[6,8,10,4],28,28],["محبوب",[40,8,2,6,2],58,58],["بيدوي",[2,10,4,6,10],32,33],["جزل",[3,7,30],40,40],["اله",[1,30,5],36,36],["ليوب",[30,10,6,2],48,48],["دويم",[4,6,10,40],60,60],["بساط",[2,60,1,9],72,72],["عزز",[70,7,7],84,84],["ملوك",[40,30,6,20],96,96],["حق",[8,100],108,108]],[["هالك",[5,1,30,20],56,56],["قوي",[100,6,10],116,116],["دين",[4,10,50],64,64],["حسيب",[8,60,10,2],80,80],["باسط",[2,1,60,9],72,72],["وفي",[6,80,10],96,96],["مسك",[40,60,20],130,130],["صميد",[90,40,10,4],144,144],["حفف",[8,80,80],168,168],["نافس",[50,1,80,60],192,192],["طرز",[9,200,7],216,216]],[["مديل",[40,4,10,30],84,84],["عفد",[70,80,4],174,174],["وفي",[6,80,10],96,96],["مكين",[40,20,10,50],130,130],["عدل",[70,4,30],104,104],["مدق",[40,4,100],144,144],["منيف",[40,50,10,80],180,180],["حارز",[8,1,200,7],216,216],["مبير",[40,2,10,200],252,252],["فرح",[80,200,8],288,288],["شيدود",[300,10,4,6,4],324,324]],[["بقي",[2,100,10],113,113],["كبير",[20,2,10,200],232,232],["نازع",[50,1,7,70],128,128],["نعم",[50,70,40],160,160],["قدم",[100,4,40],144,144],["قصب",[100,90,2],192,192],["قصيم",[100,90,10,40],240,240],["فرح",[80,200,8],288,288],["مصور",[40,90,6,200],336,336],["فارق",[80,1,200,100],381,381],["كتيب",[20,400,10,2],432,432]],[["علم",[70,30,40],140,140],["فرود",[80,200,6,4],290,290],["قيدوم",[100,10,4,6,40],160,160],["منعم",[40,50,70,40],200,200],["صفر",[90,80,200],180,180],["قصيم",[100,90,10,40],240,240],["منير",[40,50,10,200],300,300],["رفيع",[200,80,10,70],360,360],["مفرق",[40,80,200,100],420,420],["تمم",[400,40,40],480,480],["مقت",[40,100,400],540,540]],[["قبوس",[100,2,6,60],168,168],["مرازق",[40,200,1,7,100],348,348],["قصب",[100,90,2],192,192],["قصيم",[100,90,10,40],240,240],["رائي",[200,1,10,10],212,212],["فرح",[80,200,8],288,288],["رفيع",[200,80,10,70],360,360],["كتيب",[20,400,10,2],442,442],["رشد",[200,300,4],504,504],["شروع",[300,200,6,70],576,576],["مرتح",[40,200,400,8],648,648]],[["صادق",[90,1,4,100],196,196],["كشوف",[20,300,6,80],406,406],["كرد",[20,200,4],224,224],["قصص",[100,90,90],280,280],["مرهب",[40,200,5,2],248,248],["مصور",[40,90,6,200],336,336],["مكشف",[40,20,300,80],440,440],["رشد",[200,300,4],504,504],["بيعوث",[2,10,70,6,500],588,588],["زكان",[7,20,1,50],671,671],["جذبان",[3,700,2,1,50],756,756]],[["ريدود",[200,10,4,6,4],224,224],["موتحر",[40,6,400,8,200],464,464],["نور",[50,6,200],256,256],["مرعي",[40,200,70,10],320,320],["فاجر",[80,1,3,200],284,284],["فروق",[80,200,6,100],384,500],["متين",[40,400,10,50],500,500],["عتوق",[70,400,6,100],576,576],["ساخط",[60,1,600,9],670,670],["ينبوز",[10,50,2,6,7],768,768],["ساخر",[60,1,600,200],861,861]],[["مبير",[40,2,10,200],252,252],["شيهولا",[300,10,5,6,30,1],521,521],["فرح",[80,200,8],288,288],["رفيع",[200,80,10,70],360,360],["قيدور",[100,10,4,6,200],320,320],["كتيب",[20,400,10,2],432,342],["ثني",[500,50,10],560,560],["مرتح",[40,200,400,8],648,648],["ذهبان",[700,5,2,1,50],756,756],["متكاتب",[40,400,20,1,400,2],863,863],["وعظ",[6,70,900],976,976]],[["قصمان",[100,90,40,1,50],281,281],["شرف",[300,200,80],580,580],["قيدور",[100,10,4,6,200],320,320],["كشف",[20,300,80],400,400],["ناشد",[50,1,300,4],355,355],["",[],null,480],["",[],null,620],["",[],null,720],["",[],null,842],["",[],null,960],["",[],null,1080]],[["رازق",[200,1,7,100],308,308],["خازل",[600,1,7,30],638,638],["مبطش",[40,2,9,300],351,351],["مكشف",[40,20,300,80],440,440],["شافي",[300,1,80,10],391,391],["مفتح",[40,80,400,8],528,528],["ترف",[400,200,80],680,680],["مستبصر",[40,60,400,2,90,200],792,792],["ذاكر",[700,1,20,200],921,921],["رضوان",[200,800,6,1,50],1057,1057],["منظر",[40,50,900,200],1190,1190]],[["مصور",[40,90,6,200],336,336],["خفوي",[600,80,6,10],696,696],["فارق",[80,1,200,100],384,384],["متم",[40,400,40],480,480],["كتوب",[20,400,6,2],428,428],["عتوق",[70,400,6,100],576,576],["خليق",[600,30,10,100],740,740],["متكاتب",[40,400,20,1,400,2],864,864],["ضروب",[800,200,6,2],1008,1008],["ناظر",[50,1,900,200],1152,1152],["غيفور",[1000,10,80,6,200],1296,1296]],[["يفوع",[10,80,6,70],3641,364],["نابذ",[50,1,2,700],754,754],["كيشوف",[20,10,300,6,80],316,316],["شكر",[300,20,200],520,520],["مكاتب",[40,20,1,400,2],463,463],["تبوح",[400,2,6,8],424,424],["سنفر",[60,50,80,200],800,800],["مصروخ",[40,90,200,6,600],936,936],["ختمان",[600,400,40,1,50],1091,1091],["مرغوب",[40,200,1000,6,2],1348,1348],["مستذرء",[40,60,400,700,200,1],1404,1404]],[["نصران",[50,90,200,1,50],392,392],["خبير",[600,2,10,200],812,812],["حتم",[8,400,40],448,448],["ثني",[500,50,10],560,560],["متين",[40,400,10,50],500,500],["متبلر",[40,400,2,30,200],673,673],["سخر",[60,600,200],860,860],["ضروب",[800,200,6,2],1008,1008],["منظر",[40,50,900,200],1190,1190],["خذيل",[600,700,10,30],1340,1340],["ذخير",[700,600,10,200],1510,1510]],[["كتب",[20,400,2],720,420],["خرع",[600,200,70],930,930],["تمم",[400,40,40],480,480],["متمتع",[40,400,40,400,70],600,600],["شيكور",[300,10,20,6,200],540,540],["مستكر",[40,60,400,20,200],720,720],["ذكر",[700,20,200],930,930],["فرنس",[80,200,50,60],1080,1080],["غريس",[1000,200,10,60],1370,1370],["مستشمخ",[40,60,400,300,40,600],1440,1440],["مستظهر",[40,60,400,900,5,200],1620,1620]],[["حتم",[8,400,40],448,448],["ذكور",[700,20,6,200],926,926],["شريب",[300,200,10,2],512,512],["مشرق",[40,300,200,100],640,640],["بعث",[2,70,500],572,572],["حينئذ",[8,10,50,10,700],768,768],["مشمخ",[40,300,40,600],980,980],["ناظر",[50,1,900,200],1151,1151],["بذخان",[2,700,600,1,50],1353,1353],["مستبلغ",[40,60,400,2,30,1000],1532,1532],["متغفر",[40,400,1000,80,200],1728,1728]],[["سيرور",[60,10,200,6,200],476,476],["وعيظ",[6,70,10,900],986,986],["مرشد",[40,200,300,4],544,544],["ترف",[400,200,80],680,680],["رتح",[200,400,8],608,608],["منبذ",[40,50,2,700],792,792],["ضمر",[800,40,200],1040,1040],["ريغوب",[200,10,1000,6,2],1218,1218],["مستشمخ",[40,60,400,300,40,600],1440,1440],["مستظهر",[40,60,400,900,5,200],1605,1605],["مستبذخ",[40,60,400,2,700,600],1802,1802]],[["رشد",[200,300,4],504,504],["مضرب",[40,800,200,2],1042,1042],["عتوق",[70,400,6,100],576,576],["خليف",[600,30,10,80],720,720],["دخيل",[4,600,10,30],644,644],["مخير",[40,600,10,200],850,850],["مغني",[40,1000,50,10],1100,1100],["تيروع",[400,10,200,6,70],1296,1296],["ذيخور",[700,10,600,6,200],1516,1516],["مسترغب",[40,60,400,200,1000,2],1702,1702],["متذخر",[40,400,700,600,200],1940,1940]],[["قاتل",[100,1,400,30],531,531],["مسترت",[40,60,400,200,400],1102,1102],["رتح",[200,400,8],608,608],["مخلص",[40,600,30,90],760,760],["ترف",[400,200,80],680,680],["ضامن",[800,1,40,50],891,891],["نظير",[50,900,10,200],1160,1160],["بذخان",[2,700,600,1,50],1353,1353],["مستظهر",[40,60,400,900,5,200],1605,1605],["مستبذخ",[40,60,400,2,700,600],1802,1802],["هوالمستغيث",[5,6,1,30,40,60,400,1000,10,500],2052,2052]]]</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), src=JSON.parse($("source").textContent);
+const sum=a=>a.reduce((x,y)=>x+y,0), bases=src[0].map(x=>sum(x[1]));
+const signed=n=>n<0?"−"+(-n):n>0?"+"+n:"0";
+const actions={printed:"The 209 numerals in the Ocean of Lights edition. Its first row prints 33 on line 3. The letters there total 32.",words:"Eastern abjad totals of 203 available names in the Partial Inventory. Six cells in row 10 have no word in that transcription.",plain:"Multiply each row number by the eleven base values. Line 3 uses 32 from the first name and Bahá’u’lláh’s account.",model:"In the product table, vary one line by up to one step in either direction. These are hypothetical values."};
+let mode="printed",chosen=[9,5], matrix=[],runs=[],hot=[];
+const make=(tag,label,attrs={})=>{let el=document.createElement(tag);if(label!==null)el.textContent=label;for (const [k,v] of Object.entries(attrs))el.setAttribute(k,v);return el};
+const display=(r,c)=>matrix[r-1][c-1]??"—";
+const adjust=(r,c)=>mode==="model"?(r>=6&&c===5?Number($("delta").value):r>=7&&c===7&&$("also").checked?20:0):0;
+const readings={"3.3":["وازع",[6,1,7,70]],"4.5":["علم",[70,30,40]]};
+const experiment=()=>mode==="words"&&$("variant").checked;
+function entry(r,c){
+ let s=src[r-1][c-1],a=readings[r+"."+c];
+ return experiment()&&a?[...a,...s.slice(2)]:s;
+}
+const get=(r,c)=>{let [word,vals,pi,written]=entry(r,c);
+ if(mode==="printed")return written;
+ if(mode==="words")return word?sum(vals):null;
+ return r*bases[c-1]+adjust(r,c)};
+function matches(numbers){
+ const groups=[];
+ for(let r=0;r<numbers.length-2;r++){
+  for (let n of [...new Set(numbers[r])].sort((a,b)=>a-b)){
+   if(n===null||!numbers[r+1].includes(n)||!numbers[r+2].includes(n))continue;
+   const cells=[];
+   for(let k=r;k<r+3;k++)numbers[k].forEach((v,i)=>{if(n===v)cells.push([k+1,i+1])});
+   groups.push({n,start:r+1,cells});
+  }
+ }
+ return groups;
+}
+function pick(r,c,scroll=false){
+ chosen=[r,c];paintChoice();
+ if(scroll&&window.matchMedia("(max-width:820px)").matches)$("address").scrollIntoView({block:"center"});
+}
+function paintChoice(){
+ let [r,c]=chosen, [word,vals,pi,written]=entry(r,c),current=display(r,c);
+ let idx=runs.findIndex(({cells})=>cells.some(([a,b])=>a===r&&b===c));
+ const isExample=idx===-1&&((r===9&&c===5)||(r===8&&c===4)||(r===10&&c===3));
+ const active=idx<0?(isExample?[[8,4],[9,5],[10,3]]:[]):runs[idx].cells;
+ for(let obj of hot){
+  let b=obj.el,here=obj.r===r&&obj.c===c;
+  b.classList.toggle("selected",active.some(([x,y])=>x===obj.r&&y===obj.c));
+  b.classList.toggle("choice",here);
+  b.setAttribute("aria-pressed",here);b.tabIndex=here?0:-1;
+ }
+ [...$("runs").children].forEach((el,i)=>el.setAttribute("aria-current",i===idx));
+ $("address").textContent="Row "+r+"   ·   Line "+c+"   ·   "+current;
+ $("detail").replaceChildren();
+ if(word){$("detail").append(make("bdi",word,{dir:"rtl",lang:"ar"}),make("span",vals.join(" + ")+" = "+sum(vals),{id:"letterMath"}))}
+ else $("detail").textContent="No PI word here.";
+ const d=adjust(r,c), base=bases[c-1];
+ $("formula").textContent=r+" × "+base+(d?" "+(d>0?"+ ":"− ")+Math.abs(d):"")+" = "+(r*base+d)+(d?"   · model":"   · product");
+ $("comparison").textContent="Ocean of Lights "+written+"   ·   Inventory numeral "+(pi??"missing");
+ if(experiment()&&readings[r+"."+c])$("comparison").textContent+=" · PI word "+src[r-1][c-1][0];
+ $("places").replaceChildren();
+ let list=active.length?active:[[r,c]];
+ for(let [a,b] of list){
+  let q=entry(a,b)[0]||"—";
+  let el=make("button",null,{"aria-current":a===r&&b===c});
+  el.append(make("span","Row "+a+"  ·  Line "+b),make("bdi",q,{dir:"rtl",lang:"ar"}),make("strong",display(a,b)));
+  el.onclick=()=>{let kb=el.matches(":focus-visible");pick(a,b);if(kb)$("places").querySelector('[aria-current=true]').focus()};
+  $("places").append(el)
+ }
+ const n=matrix[8][4];
+ $("info").textContent=experiment()?"The sums of the two underlined words are 84 and 140. The starts at 1 and 2 disappear. The other two runs remain in this comparison. The earlier manuscript readings are less secure than those at 320.":mode==="printed"||mode==="words"?
+ "Follow 320 across rows 8, 9 and 10. The outer two positions follow multiplication. In the middle, قيدور totals 320. Nine times 36 gives 324.":
+ n===320?"Line 5 now gives 320 in row 9. All three positions match again. Only −4 in this range produces the start at row 8.":"The outer two positions each give 320. The middle position gives "+n+", so this run is broken. The earlier three still follow multiplication.";
+ $("switch").textContent=(mode==="plain"||mode==="model"&&n!==320)?"Try the −4 adjustment":mode==="model"?"See the written numbers":"Compare ordinary products";
+}
+function redraw(){
+ document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===mode));
+ $("readings").hidden=mode!=="words";
+ $("changes").hidden=mode!=="model";$("amount").textContent=signed(Number($("delta").value));
+ $("sourceNote").textContent=actions[mode];
+ matrix=src.map((row,i)=>row.map((v,j)=>get(i+1,j+1)));
+ runs=matches(matrix);
+ $("count").textContent=runs.length+" three-row runs";
+ $("headline").textContent="Starts at "+[...new Set(runs.map(x=>x.start))].join(" · ");
+ $("runs").replaceChildren();$("board").replaceChildren();hot=[];
+ let marks=new Map();
+ runs.forEach(({start,n,cells},i)=>{
+  const b=make("button",String(n),{"data-mark":i,"aria-label":n+" in rows "+start+" through "+(start+2)});
+  b.append(make("small",start+"–"+(start+2)));
+  b.onclick=()=>pick(...cells.find(([r])=>r===start+1));$("runs").append(b);
+  cells.forEach(pair=>marks.set(pair.join("."),i));
+ });
+ for(let r=1;r<=19;r++){
+  let tr=make("tr",null);if(r%2===0)tr.className="band";
+  tr.append(make("th",r,{scope:"row"}));
+  for(let c=1;c<=11;c++){
+   const v=display(r,c), mark=marks.get(r+"."+c);
+   let cell=make("td",null), b=make("button",v,{dir:"ltr","aria-label":"Row "+r+", line "+c+", "+(v==="—"?"unavailable":v)+(mark==null?"":", part of a three-row run")});
+   b.onclick=e=>pick(r,c,e.detail!==0);
+   if(mark!=null)b.dataset.mark=mark;
+   if(experiment()&&readings[r+"."+c])b.classList.add("estimate");
+   if(v==="—")b.classList.add("empty");
+   b.onkeydown=e=>{
+    const step={ArrowLeft:[0,1],ArrowRight:[0,-1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+    if(!step)return;e.preventDefault();
+    let item=hot.find(x=>x.r===r+step[0]&&x.c===c+step[1]);if(item){pick(item.r,item.c);item.el.focus()}
+   };
+   hot.push({el:b,r,c});cell.append(b);tr.append(cell)
+  }
+  $("board").append(tr);
+ }
+ paintChoice();
+}
+const head=make("tr",null);head.append(make("th","↓",{"aria-label":"Row"}));
+bases.forEach((base,j)=>{const th=make("th",String(j+1),{scope:"col"});th.append(make("small",base));head.append(th)});
+$("heading").append(head);
+function selectMode(next){if(next==="words")$("variant").checked=false;mode=next;chosen=[9,5];redraw()}
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>selectMode(b.dataset.mode));
+$("variant").onchange=()=>{chosen=$("variant").checked?[3,3]:[9,5];redraw()};
+function change(n){$("delta").value=n;chosen=[9,5];redraw()}
+$("delta").oninput=e=>change(e.target.value);
+$("zero").onclick=()=>change(0);$("restore").onclick=()=>change(-4);$("also").onchange=redraw;
+$("switch").onclick=()=>{const next=(mode==="plain"||mode==="model"&&matrix[8][4]!==320)?"model":mode==="model"?"printed":"plain";if(next==="model")$("delta").value=-4;selectMode(next);document.querySelector('[data-mode="'+next+'"]').scrollIntoView({block:"start"})};
+redraw();
+</script>
+</body>
+</html>

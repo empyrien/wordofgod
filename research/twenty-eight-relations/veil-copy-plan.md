@@ -1,0 +1,3 @@
+# A third copy of chapters 79 and 88
+
+The [first four checks](veil-plan.md) corresponded to the two expected readings at both places. Chapter 88 appears to skip between الاكبر after الخط and after الكلمة. The longer stretch has 31 normalized words after and including only the second of these endpoints (PI tokens 16 through 46). In 101 the Bayanic scan agrees with Princeton in two contested readings. Predict that it also has **الستر** with ت in 79 and the **longer** reading between two instances of الاكبر in 88. Report splits, corrections and illegibility. Even agreement would leave open which form is earlier and whether the two copies are related.

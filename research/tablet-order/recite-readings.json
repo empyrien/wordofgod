@@ -1,0 +1,2074 @@
+{
+  "results": {
+    "prose1": {
+      "total": 2,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 1,
+      "minimum_2_each_side": 2
+    },
+    "prose2": {
+      "total": 2,
+      "full1": 2,
+      "full2": 2,
+      "full_both": 2,
+      "one_short_both": 0,
+      "minimum_2_each_side": 2
+    },
+    "shuffled": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "ordered": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match4": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match5": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match1": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match3": {
+      "total": 2,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "neighbor": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match6": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "match2": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "859544": {
+      "batch": "recite",
+      "case": "after",
+      "role": "prose1",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          67,
+          67,
+          67,
+          "اله"
+        ],
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-925141755",
+          3,
+          70,
+          70,
+          70,
+          "المتعالي"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-925141755",
+          3,
+          72,
+          72,
+          72,
+          "المتسخر"
+        ],
+        [
+          "DA-925141755",
+          3,
+          73,
+          73,
+          73,
+          "العزيز"
+        ],
+        [
+          "DA-925141755",
+          3,
+          74,
+          74,
+          74,
+          "الجبار"
+        ]
+      ],
+      "text": "اله الا انت المتعالي المتعظم المتسخر العزيز الجبار",
+      "judgments": [
+        [
+          2,
+          1,
+          8,
+          "Deity except You, the Exalted, the Magnified, the Subjugated, the Mighty, the Compeller. The conventional declaration is clipped before its negation. The last two epithets further identify You. The passive sense of the sixth word is unusual here."
+        ],
+        [
+          2,
+          1,
+          8,
+          "[Edge-clipped] god except You, the Most Exalted, the Supremely Great, the one made subject, the Mighty, the Compeller. The conventional profession begins mid-formula and lacks its overt negation. The final pair adds two coordinated-in-sense titles in apposition to “You.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "CF6E98": {
+      "batch": "recite",
+      "case": "after",
+      "role": "prose2",
+      "loci": [
+        [
+          "DA-952614586",
+          2,
+          1,
+          1,
+          1,
+          "فيا"
+        ],
+        [
+          "DA-952614586",
+          2,
+          2,
+          2,
+          2,
+          "الهي"
+        ],
+        [
+          "DA-952614586",
+          2,
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "DA-952614586",
+          2,
+          4,
+          4,
+          4,
+          "الحين"
+        ],
+        [
+          "DA-952614586",
+          2,
+          5,
+          5,
+          5,
+          "اناديك"
+        ],
+        [
+          "DA-952614586",
+          2,
+          6,
+          6,
+          6,
+          "باسرار"
+        ],
+        [
+          "DA-952614586",
+          2,
+          7,
+          7,
+          7,
+          "عز"
+        ],
+        [
+          "DA-952614586",
+          2,
+          8,
+          8,
+          8,
+          "ربوبيتك"
+        ]
+      ],
+      "text": "فيا الهي في الحين اناديك باسرار عز ربوبيتك",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "So, O my God, at this time I call upon You by the mysteries of the might of Your Lordship. The last two words complete the nested genitive after mysteries."
+        ],
+        [
+          3,
+          1,
+          8,
+          "So, O my God, at this time I call to You by the mysteries of the might of Your lordship. A conventional devotional address introduces the clause. The last two nouns extend the genitive construction governed by “mysteries.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "B971EE": {
+      "batch": "recite",
+      "case": "before",
+      "role": "shuffled",
+      "loci": [
+        [
+          "DA-749970396",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-952614586",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-212503503",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-991743486",
+          1,
+          80,
+          80,
+          80,
+          "ربك"
+        ],
+        [
+          "DA-904792185",
+          2,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "الله انت ربنا الله الله ربنا ربك هو",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "You are our Lord, God. Allāh can stand in apposition to our Lord. The final your Lord, he could start a separate predication but is not attached to this clause."
+        ],
+        [
+          3,
+          5,
+          7,
+          "God is our Lord, your Lord. Two predicates are possible after “God,” or “your Lord” restates “our Lord.” “Your Lord” carries the clause across the sixth word. The final “He” is awkward there unless taken as delayed emphasis."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "7CA9ED": {
+      "batch": "recite",
+      "case": "after",
+      "role": "shuffled",
+      "loci": [
+        [
+          "DA-749970396",
+          2,
+          4,
+          4,
+          4,
+          "المقتدر"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-021125915",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-952614586",
+          1,
+          4,
+          4,
+          4,
+          "الحي"
+        ],
+        [
+          "DA-212503503",
+          2,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "DA-719902134",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-991743486",
+          1,
+          82,
+          82,
+          82,
+          "العزيز"
+        ],
+        [
+          "DA-904792185",
+          2,
+          3,
+          3,
+          3,
+          "وباسم"
+        ]
+      ],
+      "text": "المقتدر المتعظم الاعلي الحي العلي الاعلي العزيز وباسم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "A series of divine epithets. The penultimate the Mighty can join that list. The final and in the name opens a conventional formula whose possessor is absent."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A list of devotional titles ending “the Mighty, and in the name of.” The penultimate word continues the list. The final prepositional formula begins after it and lacks its expected complement."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0ACEAE": {
+      "batch": "recite",
+      "case": "before",
+      "role": "ordered",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-952614586",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-749970396",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-212503503",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-904792185",
+          2,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-991743486",
+          1,
+          80,
+          80,
+          80,
+          "ربك"
+        ]
+      ],
+      "text": "انت الله الله ربنا ربنا الله هو ربك",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "Our Lord, God, is your Lord. The final huwa can separate the subject and apposition from the definite predicate your Lord. The opening You are God is a separate conventional declaration."
+        ],
+        [
+          3,
+          4,
+          8,
+          "Our Lord, our Lord, God, is your Lord. The first “our Lord” can be emphatic repetition, God specifies the subject, and “He [is] your Lord” provides its predicate. The opening “You are God” is a separate devotional declaration."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "536D15": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match4",
+      "loci": [
+        [
+          "DA-965822665",
+          3,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-306466441",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-553578949",
+          3,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-602630881",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-145356442",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-336889506",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-926775251",
+          3,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-429189676",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ]
+      ],
+      "text": "الله هو بسمي هو هو هو الله ربنا",
+      "judgments": [
+        [
+          3,
+          6,
+          8,
+          "He is God our Lord, with our Lord in apposition to God. An adjacent preceding huwa could introduce emphatic repetition, but the repeated pronouns and opening in my name have no secure connection to the last declaration."
+        ],
+        [
+          3,
+          4,
+          8,
+          "He, He, He is God, our Lord. Emphatic repetition is possible before the conventional “He is God.” God completes that predication and “our Lord” is in apposition. The earlier “in my name” is unanchored."
+        ]
+      ],
+      "overlap": [
+        6,
+        8
+      ]
+    },
+    "D40B2D": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match5",
+      "loci": [
+        [
+          "DA-864068550",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-305002825",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-313999526",
+          3,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-698849001",
+          1,
+          1,
+          1,
+          1,
+          "بسمه"
+        ],
+        [
+          "DA-676066185",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-416857367",
+          2,
+          4,
+          4,
+          4,
+          "اهل"
+        ],
+        [
+          "DA-602084848",
+          2,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-576933972",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ]
+      ],
+      "text": "هو الله بسمي بسمه هو اهل بسمي ربنا",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "He is worthy or fit, with the complement unstated. Bi-smī could be an adjunct, in my name, but is an unusual qualification of worthiness. Rabbanā would be an address. The opening He is God is conventional."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Conventional “He is God” and the invocations “in my name” and “in His name.” The apparent “he is worthy” has no natural complement in “in my name, our Lord.” The last two do not complete a clear continuous reading of the first six."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0591A6": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match1",
+      "loci": [
+        [
+          "DA-397782331",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-182582269",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-991743483",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-621697778",
+          1,
+          59,
+          59,
+          59,
+          "ملا"
+        ],
+        [
+          "DA-146510487",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-674376391",
+          2,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "DA-664286261",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-542002050",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ]
+      ],
+      "text": "هو هو الله ملا هو بسم هو الله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated conventional He is God and an incomplete in the name opening. The final He is God is a renewed declaration. The preceding bism cannot govern nominative huwa as its possessor."
+        ],
+        [
+          3,
+          1,
+          3,
+          "He, He is God. The doubled pronoun can be emphatic in the conventional declaration. The final “He is God” repeats the declaration independently. The intervening mālā or mullā and bare “in the name of” leave no clear bridge."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "5FB6D7": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match3",
+      "loci": [
+        [
+          "DA-353977995",
+          4,
+          12,
+          12,
+          12,
+          "نداء"
+        ],
+        [
+          "DA-886765183",
+          1,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-987448463",
+          3,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-271306135",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-726578851",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-382180321",
+          2,
+          1,
+          1,
+          1,
+          "بسمه"
+        ],
+        [
+          "DA-416857361",
+          2,
+          3,
+          3,
+          3,
+          "الفردوس"
+        ],
+        [
+          "DA-419866984",
+          1,
+          5,
+          5,
+          5,
+          "الفضل"
+        ]
+      ],
+      "text": "نداء بسمي بسمي هو هو بسمه الفردوس الفضل",
+      "judgments": [
+        [
+          3,
+          7,
+          8,
+          "Paradise is bounty, taking the second definite noun as a predicate. The metaphor is possible but uncertain. No secure dependency connects these nouns to the preceding by His name formula."
+        ],
+        [
+          2,
+          1,
+          3,
+          "A calling in my name, in my name. The repeated adjunct could be emphatic. The final pair permits its own nominal reading, “Paradise is the bounty,” but the intervening conventional pronouns and “in His name” supply no clear relation between it and the calling."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "86F71D": {
+      "batch": "recite",
+      "case": "before",
+      "role": "neighbor",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-952614586",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-749970396",
+          2,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "DA-719902134",
+          1,
+          1,
+          1,
+          1,
+          "باسم"
+        ],
+        [
+          "DA-021125915",
+          1,
+          1,
+          1,
+          1,
+          "باسم"
+        ],
+        [
+          "DA-212503503",
+          2,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "DA-904792185",
+          2,
+          3,
+          3,
+          3,
+          "وباسم"
+        ],
+        [
+          "DA-991743486",
+          1,
+          79,
+          79,
+          79,
+          "لتعرف"
+        ]
+      ],
+      "text": "الا هو بسم باسم باسم بسم وباسم لتعرف",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Except Him, followed by repeated conventional in the name openings. The final and in the name has no supplied possessor and so that you may know has no connected governing act."
+        ],
+        [
+          2,
+          7,
+          8,
+          "And with a name, so that you may know. Reading ismin as indefinite permits a clipped instrumental and a purpose clause sharing an unexpressed action. On the conventional reading “and in the name of,” its complement is missing. The pair has no clear link to the repeated invocatory fragments."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "BC5025": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match6",
+      "loci": [
+        [
+          "DA-820091945",
+          2,
+          130,
+          130,
+          130,
+          "علي"
+        ],
+        [
+          "DA-371649689",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "DA-469374965",
+          3,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "DA-542002050",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-897899041",
+          1,
+          3,
+          3,
+          3,
+          "العزيز"
+        ],
+        [
+          "DA-603529147",
+          2,
+          9,
+          9,
+          9,
+          "القيوم"
+        ],
+        [
+          "DA-876934950",
+          2,
+          14,
+          14,
+          14,
+          "هذا"
+        ],
+        [
+          "DA-677574147",
+          1,
+          154,
+          154,
+          154,
+          "عارف"
+        ]
+      ],
+      "text": "علي علي علي الاعلي العزيز القيوم هذا عارف",
+      "judgments": [
+        [
+          3,
+          7,
+          8,
+          "This one is a knower, a subject and indefinite active-participle predicate. The preceding the Mighty, the Self-Subsisting are epithets without a clear relation to the demonstrative."
+        ],
+        [
+          3,
+          3,
+          8,
+          "This ʿAlī, the Most High, the Mighty, the Sustainer, is a knower. The postposed demonstrative can pick out the modified name and ʿārif is its predicate. Without that attachment, the last two alone make “this one is a knower.” The first two names stand outside that reading."
+        ]
+      ],
+      "overlap": [
+        7,
+        8
+      ]
+    },
+    "58B3B2": {
+      "batch": "recite",
+      "case": "after",
+      "role": "ordered",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-952614586",
+          1,
+          4,
+          4,
+          4,
+          "الحي"
+        ],
+        [
+          "DA-749970396",
+          2,
+          4,
+          4,
+          4,
+          "المقتدر"
+        ],
+        [
+          "DA-719902134",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-021125915",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-212503503",
+          2,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "DA-904792185",
+          2,
+          3,
+          3,
+          3,
+          "وباسم"
+        ],
+        [
+          "DA-991743486",
+          1,
+          82,
+          82,
+          82,
+          "العزيز"
+        ]
+      ],
+      "text": "المتعظم الحي المقتدر الاعلي الاعلي العلي وباسم العزيز",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Divine epithets followed by the conventional and in the name of the Mighty. The final epithet is governed by name. The phrase does not attach to the opening list without a shared construction."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Devotional epithets followed by the conventional clipped invocation “and in the name of the Mighty.” The Mighty is the genitive complement of “name.” The pair begins its own invocation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "11B2EC": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match2",
+      "loci": [
+        [
+          "DA-780720931",
+          3,
+          89,
+          89,
+          89,
+          "لتكون"
+        ],
+        [
+          "DA-919167511",
+          1,
+          50,
+          50,
+          50,
+          "وناطقا"
+        ],
+        [
+          "DA-953211805",
+          2,
+          3,
+          3,
+          3,
+          "الاعلي"
+        ],
+        [
+          "DA-903265366",
+          1,
+          3,
+          3,
+          3,
+          "بين"
+        ],
+        [
+          "DA-361802998",
+          1,
+          139,
+          139,
+          139,
+          "في"
+        ],
+        [
+          "DA-540097901",
+          2,
+          3,
+          3,
+          3,
+          "المتعالي"
+        ],
+        [
+          "DA-403411386",
+          2,
+          3,
+          3,
+          3,
+          "الكريم"
+        ],
+        [
+          "DA-886765183",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ]
+      ],
+      "text": "لتكون وناطقا الاعلي بين في المتعالي الكريم علي",
+      "judgments": [
+        [
+          2,
+          5,
+          7,
+          "Concerning the Exalted, the Generous. The preposition governs the first epithet and the second can modify it. Final ʿalā can open a new prepositional phrase, or ʿAlī could name the referent, but the latter identification is uncertain."
+        ],
+        [
+          2,
+          6,
+          8,
+          "Concerning the Most Exalted, the Noble, ʿAlī. On this reading the proper name specifies the referent of the titles. The final pair continues the prepositional phrase begun by word six, while “so that you may be and speaking” and the two preceding locative words supply no clear governing clause."
+        ]
+      ],
+      "overlap": [
+        6,
+        7
+      ]
+    },
+    "8FD14A": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match6",
+      "loci": [
+        [
+          "DA-864068550",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-276340585",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-403411382",
+          2,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-698849001",
+          1,
+          1,
+          1,
+          1,
+          "بسمه"
+        ],
+        [
+          "DA-575568871",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-353977999",
+          2,
+          1,
+          1,
+          1,
+          "بسمه"
+        ],
+        [
+          "DA-383564642",
+          2,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-929638776",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "هو ربنا هو بسمه هو بسمه هو هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Conventional He is our Lord and repeated He, in His name headings. The final He He could be an emphatic repetition but has no secure dependency on the prior heading."
+        ],
+        [
+          3,
+          1,
+          3,
+          "He is our Lord, He himself. The third word can be a postposed emphasis, though it could start another fragment. The final “He, He” is a conventional devotional repetition and supplies no clear complement to the earlier “in His name.”"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "35BA5F": {
+      "batch": "recite",
+      "case": "before",
+      "role": "match2",
+      "loci": [
+        [
+          "DA-876934950",
+          2,
+          12,
+          12,
+          12,
+          "ربي"
+        ],
+        [
+          "DA-150454611",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-218644706",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-599730971",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-390256774",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-496068895",
+          3,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "DA-403425011",
+          3,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-189806013",
+          1,
+          7,
+          7,
+          7,
+          "الله"
+        ]
+      ],
+      "text": "ربي ربنا هو الله هو بسمي هو الله",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "My Lord, our Lord, is God. Our Lord can restate the subject, and huwa can separate it from the definite predicate. The final huwa Allāh is a renewed conventional declaration with no dependency back across bi-smī."
+        ],
+        [
+          3,
+          1,
+          4,
+          "My Lord, our Lord, He is God. “Our Lord” can specify “my Lord” and the resumed pronoun introduces the conventional declaration. The tail repeats “He is God” independently after an unanchored “in my name.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "A49CD0": {
+      "batch": "recite",
+      "case": "after",
+      "role": "neighbor",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          72,
+          72,
+          72,
+          "المتسخر"
+        ],
+        [
+          "DA-952614586",
+          1,
+          5,
+          5,
+          5,
+          "الجبار"
+        ],
+        [
+          "DA-749970396",
+          2,
+          5,
+          5,
+          5,
+          "الجبار"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-212503503",
+          2,
+          5,
+          5,
+          5,
+          "الاعلي"
+        ],
+        [
+          "DA-904792185",
+          2,
+          4,
+          4,
+          4,
+          "ربي"
+        ],
+        [
+          "DA-991743486",
+          1,
+          83,
+          83,
+          83,
+          "الرحمن"
+        ]
+      ],
+      "text": "المتسخر الجبار الجبار ربنا ربنا الاعلي ربي الرحمن",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "Our Lord, the Most High, is my Lord, the Merciful. The last two words can be the predicate with its epithet. A pair of independent devotional addresses is also natural."
+        ],
+        [
+          3,
+          4,
+          8,
+          "Our Lord, our Lord, the Most High, is my Lord, the Merciful. The repeated “our Lord” can be emphatic. The final pair gives the predicate and its title. The preceding epithets make a separate devotional list."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "74BD05": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match4",
+      "loci": [
+        [
+          "DA-256700531",
+          2,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "DA-562871511",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "DA-600323542",
+          2,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "DA-189585111",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "DA-601850822",
+          1,
+          4,
+          4,
+          4,
+          "الاقدس"
+        ],
+        [
+          "DA-390004829",
+          2,
+          3,
+          3,
+          3,
+          "الخبير"
+        ],
+        [
+          "DA-212503506",
+          2,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-749970395",
+          1,
+          36,
+          36,
+          36,
+          "المقتدر"
+        ]
+      ],
+      "text": "الاعظم الاعظم الاعظم الاعظم الاقدس الخبير الاعلي المقتدر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated superlative followed by further divine epithets. The final the Most High and the Powerful extend the list without adding a clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A list of devotional titles, “the Most Great” four times, then “the Most Holy, the All-Aware, the Most High, the Powerful.” The tail adds titles without a clear predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C9456A": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match3",
+      "loci": [
+        [
+          "DA-876934950",
+          2,
+          14,
+          14,
+          14,
+          "هذا"
+        ],
+        [
+          "DA-903265366",
+          1,
+          3,
+          3,
+          3,
+          "بين"
+        ],
+        [
+          "DA-406637389",
+          2,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "DA-837928395",
+          1,
+          4,
+          4,
+          4,
+          "القيوم"
+        ],
+        [
+          "DA-847946393",
+          1,
+          3,
+          3,
+          3,
+          "الخبير"
+        ],
+        [
+          "DA-395682331",
+          3,
+          2,
+          2,
+          2,
+          "الاقدس"
+        ],
+        [
+          "DA-960040845",
+          2,
+          3,
+          3,
+          3,
+          "الاعلي"
+        ],
+        [
+          "DA-746950099",
+          1,
+          3,
+          3,
+          3,
+          "العظيم"
+        ]
+      ],
+      "text": "هذا بين الابهي القيوم الخبير الاقدس الاعلي العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "This the All-Glorious, the Self-Subsisting, the All-Aware, the Most Holy, the Most High, the Great made clear. Read bayyana as a verb, the demonstrative as its fronted object, and the epithets as its postposed subject. The last two words continue that subject. Bayna, meaning between, would lack distinct relata."
+        ],
+        [
+          3,
+          1,
+          8,
+          "This made clear the Most Glorious, the Sustainer, the All-Aware, the Most Holy, the Most High, the Great. Requires vocalizing bayyana as a verb. The final pair is part of the series modifying its object. Reading bayna “between” leaves no clear second referent."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "E7B2A9": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match5",
+      "loci": [
+        [
+          "DA-402590886",
+          2,
+          3,
+          3,
+          3,
+          "الاعلي"
+        ],
+        [
+          "DA-976966159",
+          1,
+          5,
+          5,
+          5,
+          "القيوم"
+        ],
+        [
+          "DA-321061656",
+          2,
+          3,
+          3,
+          3,
+          "من"
+        ],
+        [
+          "DA-306466441",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "DA-976504271",
+          1,
+          18,
+          18,
+          18,
+          "مشهودا"
+        ],
+        [
+          "DA-953211805",
+          2,
+          3,
+          3,
+          3,
+          "الاعلي"
+        ],
+        [
+          "DA-848614873",
+          2,
+          3,
+          3,
+          3,
+          "العلي"
+        ],
+        [
+          "DA-677574147",
+          1,
+          154,
+          154,
+          154,
+          "عارف"
+        ]
+      ],
+      "text": "الاعلي القيوم من علي مشهودا الاعلي العلي عارف",
+      "judgments": [
+        [
+          3,
+          6,
+          8,
+          "The Most High, the Exalted, is knowing. The final two words are an epithet and indefinite predicate. The preceding attested is accusative and has no clear attachment to this subject."
+        ],
+        [
+          3,
+          6,
+          8,
+          "The Most High, the Exalted, is a knower. The last two give the second title and the predicate of the final clause. The preceding “from ʿAlī” and accusative “witnessed” lack a clear construction joining it."
+        ]
+      ],
+      "overlap": [
+        6,
+        8
+      ]
+    },
+    "CD7B4D": {
+      "batch": "recite",
+      "case": "before",
+      "role": "prose2",
+      "loci": [
+        [
+          "DA-952614586",
+          2,
+          1,
+          1,
+          1,
+          "فيا"
+        ],
+        [
+          "DA-952614586",
+          2,
+          2,
+          2,
+          2,
+          "الهي"
+        ],
+        [
+          "DA-952614586",
+          2,
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "DA-952614586",
+          2,
+          4,
+          4,
+          4,
+          "الحين"
+        ],
+        [
+          "DA-952614586",
+          2,
+          5,
+          5,
+          5,
+          "اناديك"
+        ],
+        [
+          "DA-952614586",
+          2,
+          6,
+          6,
+          6,
+          "باسرار"
+        ],
+        [
+          "DA-952614586",
+          2,
+          7,
+          7,
+          7,
+          "عز"
+        ],
+        [
+          "DA-952614586",
+          2,
+          8,
+          8,
+          8,
+          "ربوبيتك"
+        ]
+      ],
+      "text": "فيا الهي في الحين اناديك باسرار عز ربوبيتك",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "So, O my God, at this time I call upon You by the mysteries of the might of Your Lordship. The last two words complete the nested genitive after mysteries."
+        ],
+        [
+          3,
+          1,
+          8,
+          "So, O my God, at this time I call to You by the mysteries of the might of Your lordship. A conventional devotional address introduces the clause. The last two nouns extend the genitive construction governed by “mysteries.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "5C8A8A": {
+      "batch": "recite",
+      "case": "after",
+      "role": "match1",
+      "loci": [
+        [
+          "DA-329898638",
+          4,
+          48,
+          48,
+          48,
+          "امام"
+        ],
+        [
+          "DA-988142582",
+          1,
+          12,
+          12,
+          12,
+          "واليقين"
+        ],
+        [
+          "DA-578303200",
+          2,
+          3,
+          3,
+          3,
+          "العالم"
+        ],
+        [
+          "DA-911757441",
+          1,
+          188,
+          188,
+          188,
+          "القيوم"
+        ],
+        [
+          "DA-901134113",
+          1,
+          3,
+          3,
+          3,
+          "العليم"
+        ],
+        [
+          "DA-416857363",
+          2,
+          23,
+          23,
+          23,
+          "عليكم"
+        ],
+        [
+          "DA-371649681",
+          2,
+          3,
+          3,
+          3,
+          "من"
+        ],
+        [
+          "DA-271306135",
+          1,
+          3,
+          3,
+          3,
+          "العالي"
+        ]
+      ],
+      "text": "امام واليقين العالم القيوم العليم عليكم من العالي",
+      "judgments": [
+        [
+          2,
+          6,
+          8,
+          "Upon you from the Exalted, two prepositional phrases consistent with a clipped benediction. From the Exalted specifies the source; the blessing or other thing conveyed is unstated. The preceding epithets have no secure dependency on it."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Leader” or “before,” “and certainty” or “by certainty,” then devotional titles. “Upon you, from the High” resembles the end of a blessing with its subject missing. The last two supply a source without a clear link to the terms before “upon you.”"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2406C6": {
+      "batch": "recite",
+      "case": "before",
+      "role": "prose1",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          65,
+          65,
+          65,
+          "تريد"
+        ],
+        [
+          "DA-925141755",
+          3,
+          66,
+          66,
+          66,
+          "لا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          67,
+          67,
+          67,
+          "اله"
+        ],
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-925141755",
+          3,
+          70,
+          70,
+          70,
+          "المتعالي"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-925141755",
+          3,
+          72,
+          72,
+          72,
+          "المتسخر"
+        ]
+      ],
+      "text": "تريد لا اله الا انت المتعالي المتعظم المتسخر",
+      "judgments": [
+        [
+          3,
+          2,
+          8,
+          "There is no deity except You, the Exalted, the Magnified, the Subjugated. The last two epithets can stand in apposition to You. The conventional declaration does not furnish a natural object for the initial You wish without a quotation reading."
+        ],
+        [
+          3,
+          2,
+          8,
+          "There is no god except You, the Most Exalted, the Supremely Great, the one made subject. The final two continue the titles of the addressee in the conventional profession. The sense of al-mutasakhkhar is awkward as a divine epithet. “You wish” stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        8
+      ]
+    }
+  }
+}

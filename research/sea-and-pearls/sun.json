@@ -1,0 +1,585 @@
+{
+  "exclusions": {
+    "earlier": 352,
+    "wisdom": 559,
+    "transfer": 124,
+    "BH00948": 0,
+    "total": 1035
+  },
+  "counts": {
+    "BRL": 14,
+    "BB": 651,
+    "BH": 11661,
+    "AB": 10902
+  },
+  "surveys": {
+    "BH_separate_5": {
+      "positions": 2290,
+      "same": 6,
+      "unmapped": 960,
+      "matched": 4,
+      "types": 1581,
+      "assessed": 981,
+      "agreements": 2,
+      "front_letter": 15,
+      "front_matches": 2,
+      "mirrored": 2,
+      "both_assessed": 2,
+      "both_matched": 1,
+      "both_front": 1,
+      "both_front_matched": 1
+    },
+    "BH_separate_7": {
+      "positions": 2200,
+      "same": 6,
+      "unmapped": 885,
+      "matched": 4,
+      "types": 1857,
+      "assessed": 1115,
+      "agreements": 3,
+      "front_letter": 19,
+      "front_matches": 3,
+      "mirrored": 1,
+      "both_assessed": 1,
+      "both_matched": 1,
+      "both_front": 1,
+      "both_front_matched": 1
+    },
+    "BH_wide_5": {
+      "positions": 2431,
+      "same": 6,
+      "unmapped": 1013,
+      "matched": 4,
+      "types": 1687,
+      "assessed": 1043,
+      "agreements": 2,
+      "front_letter": 16,
+      "front_matches": 2,
+      "mirrored": 2,
+      "both_assessed": 2,
+      "both_matched": 1,
+      "both_front": 1,
+      "both_front_matched": 1
+    },
+    "BH_wide_7": {
+      "positions": 2337,
+      "same": 6,
+      "unmapped": 937,
+      "matched": 4,
+      "types": 1980,
+      "assessed": 1188,
+      "agreements": 3,
+      "front_letter": 21,
+      "front_matches": 3,
+      "mirrored": 1,
+      "both_assessed": 1,
+      "both_matched": 1,
+      "both_front": 1,
+      "both_front_matched": 1
+    },
+    "BB_separate_5": {
+      "positions": 477,
+      "same": 4,
+      "unmapped": 177,
+      "matched": 0,
+      "types": 449,
+      "assessed": 279,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BB_separate_7": {
+      "positions": 471,
+      "same": 4,
+      "unmapped": 175,
+      "matched": 0,
+      "types": 446,
+      "assessed": 276,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BB_wide_5": {
+      "positions": 867,
+      "same": 4,
+      "unmapped": 330,
+      "matched": 0,
+      "types": 817,
+      "assessed": 496,
+      "agreements": 0,
+      "front_letter": 2,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BB_wide_7": {
+      "positions": 854,
+      "same": 4,
+      "unmapped": 326,
+      "matched": 0,
+      "types": 819,
+      "assessed": 499,
+      "agreements": 0,
+      "front_letter": 2,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "AB_separate_5": {
+      "positions": 630,
+      "same": 4,
+      "unmapped": 346,
+      "matched": 2,
+      "types": 608,
+      "assessed": 274,
+      "agreements": 2,
+      "front_letter": 0,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "AB_separate_7": {
+      "positions": 629,
+      "same": 4,
+      "unmapped": 345,
+      "matched": 2,
+      "types": 619,
+      "assessed": 279,
+      "agreements": 2,
+      "front_letter": 0,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "AB_wide_5": {
+      "positions": 663,
+      "same": 4,
+      "unmapped": 363,
+      "matched": 2,
+      "types": 640,
+      "assessed": 289,
+      "agreements": 2,
+      "front_letter": 0,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "AB_wide_7": {
+      "positions": 662,
+      "same": 4,
+      "unmapped": 362,
+      "matched": 2,
+      "types": 651,
+      "assessed": 294,
+      "agreements": 2,
+      "front_letter": 0,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BRL_separate_5": {
+      "positions": 599,
+      "same": 1,
+      "unmapped": 247,
+      "matched": 0,
+      "types": 449,
+      "assessed": 281,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BRL_separate_7": {
+      "positions": 593,
+      "same": 1,
+      "unmapped": 242,
+      "matched": 0,
+      "types": 496,
+      "assessed": 300,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BRL_wide_5": {
+      "positions": 608,
+      "same": 1,
+      "unmapped": 249,
+      "matched": 0,
+      "types": 458,
+      "assessed": 288,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    },
+    "BRL_wide_7": {
+      "positions": 600,
+      "same": 1,
+      "unmapped": 243,
+      "matched": 0,
+      "types": 503,
+      "assessed": 306,
+      "agreements": 0,
+      "front_letter": 1,
+      "front_matches": 0,
+      "mirrored": 0,
+      "both_assessed": 0,
+      "both_matched": 0,
+      "both_front": 0,
+      "both_front_matched": 0
+    }
+  },
+  "predictions": {
+    "BH": {
+      "all_wide": {
+        "sites": {
+          "n": 78,
+          "letter": 4,
+          "ordinary": 7,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 77,
+          "letter": 4,
+          "ordinary": 7,
+          "novel_pairs": 0
+        }
+      },
+      "all_attested": {
+        "sites": {
+          "n": 6,
+          "letter": 4,
+          "ordinary": 1,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 6,
+          "letter": 4,
+          "ordinary": 1,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_wide": {
+        "sites": {
+          "n": 52,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 51,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_attested": {
+        "sites": {
+          "n": 0,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 0,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      }
+    },
+    "BB": {
+      "all_wide": {
+        "sites": {
+          "n": 38,
+          "letter": 0,
+          "ordinary": 3,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 23,
+          "letter": 0,
+          "ordinary": 3,
+          "novel_pairs": 0
+        }
+      },
+      "all_attested": {
+        "sites": {
+          "n": 2,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 2,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_wide": {
+        "sites": {
+          "n": 38,
+          "letter": 0,
+          "ordinary": 3,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 23,
+          "letter": 0,
+          "ordinary": 3,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_attested": {
+        "sites": {
+          "n": 2,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 2,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      }
+    },
+    "AB": {
+      "all_wide": {
+        "sites": {
+          "n": 19,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 19,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        }
+      },
+      "all_attested": {
+        "sites": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 1,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 1,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_wide": {
+        "sites": {
+          "n": 19,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 19,
+          "letter": 0,
+          "ordinary": 5,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_attested": {
+        "sites": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 1,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 1,
+          "novel_pairs": 0
+        }
+      }
+    },
+    "BRL": {
+      "all_wide": {
+        "sites": {
+          "n": 25,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 4,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      },
+      "all_attested": {
+        "sites": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_wide": {
+        "sites": {
+          "n": 25,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 4,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      },
+      "remaining_attested": {
+        "sites": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        },
+        "first": {
+          "n": 1,
+          "letter": 0,
+          "ordinary": 0,
+          "novel_pairs": 0
+        }
+      }
+    }
+  },
+  "images": {
+    "BH": {
+      "pair": 27,
+      "with_sun": 4,
+      "joined": 1,
+      "sun": {
+        "n": 13,
+        "same_pair": 4,
+        "same_pair_wisdom": 3,
+        "either_starts": 4,
+        "wisdom": 5
+      },
+      "sun_wisdom": {
+        "n": 5,
+        "same_pair": 3,
+        "same_pair_wisdom": 3,
+        "either_starts": 3,
+        "wisdom": 5
+      }
+    },
+    "BB": {
+      "pair": 0,
+      "with_sun": 0,
+      "joined": 0,
+      "sun": {
+        "n": 0,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 0
+      },
+      "sun_wisdom": {
+        "n": 0,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 0
+      }
+    },
+    "AB": {
+      "pair": 2,
+      "with_sun": 0,
+      "joined": 0,
+      "sun": {
+        "n": 0,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 0
+      },
+      "sun_wisdom": {
+        "n": 0,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 0
+      }
+    },
+    "BRL": {
+      "pair": 2,
+      "with_sun": 0,
+      "joined": 0,
+      "sun": {
+        "n": 2,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 1
+      },
+      "sun_wisdom": {
+        "n": 1,
+        "same_pair": 0,
+        "same_pair_wisdom": 0,
+        "either_starts": 0,
+        "wisdom": 1
+      }
+    }
+  }
+}

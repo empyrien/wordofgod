@@ -1,0 +1,1034 @@
+{
+  "control": {
+    "BB/expanded": {
+      "angels_first": 2,
+      "jinn_first": 7
+    },
+    "BB/standard": {
+      "angels_first": 1,
+      "jinn_first": 5
+    },
+    "SA/expanded": {
+      "angels_first": 13,
+      "jinn_first": 8
+    },
+    "SA/standard": {
+      "angels_first": 7,
+      "jinn_first": 1
+    },
+    "SK/expanded": {
+      "angels_first": 21,
+      "jinn_first": 14
+    },
+    "SK/standard": {
+      "angels_first": 12,
+      "jinn_first": 9
+    }
+  },
+  "corpus": {
+    "AB": {
+      "records": 10908,
+      "tokens": 2104844
+    },
+    "BB": {
+      "records": 617,
+      "tokens": 1611548
+    },
+    "BH": {
+      "records": 11417,
+      "tokens": 4275829
+    },
+    "SA": {
+      "records": 150,
+      "tokens": 1953272
+    },
+    "SK": {
+      "records": 149,
+      "tokens": 2431170
+    }
+  },
+  "full": {
+    "AB/expanded/action/128": {
+      "records": 0
+    },
+    "AB/expanded/action/512": {
+      "records": 0
+    },
+    "AB/expanded/existence/128": {
+      "records": 0
+    },
+    "AB/expanded/existence/512": {
+      "records": 0
+    },
+    "AB/expanded/recognition/128": {
+      "records": 0
+    },
+    "AB/expanded/recognition/512": {
+      "records": 0
+    },
+    "AB/expanded/recognition_bayan/128": {
+      "records": 0
+    },
+    "AB/expanded/recognition_bayan/512": {
+      "records": 0
+    },
+    "AB/standard/action/128": {
+      "records": 0
+    },
+    "AB/standard/action/512": {
+      "records": 0
+    },
+    "AB/standard/existence/128": {
+      "records": 0
+    },
+    "AB/standard/existence/512": {
+      "records": 0
+    },
+    "AB/standard/recognition/128": {
+      "records": 0
+    },
+    "AB/standard/recognition/512": {
+      "records": 0
+    },
+    "AB/standard/recognition_bayan/128": {
+      "records": 0
+    },
+    "AB/standard/recognition_bayan/512": {
+      "records": 0
+    },
+    "BB/expanded/action/128": {
+      "clusters": 39,
+      "interval_both_pairs_swapped": 1,
+      "interval_determination_decree_swapped": 1,
+      "interval_forward": 32,
+      "interval_other": 55,
+      "intervals": 89,
+      "records": 29,
+      "rep_both_pairs_swapped": 1,
+      "rep_determination_decree_swapped": 1,
+      "rep_forward": 29,
+      "rep_other": 8
+    },
+    "BB/expanded/action/512": {
+      "clusters": 51,
+      "interval_both_pairs_swapped": 1,
+      "interval_determination_decree_swapped": 1,
+      "interval_forward": 36,
+      "interval_other": 101,
+      "intervals": 139,
+      "records": 34,
+      "rep_both_pairs_swapped": 1,
+      "rep_determination_decree_swapped": 1,
+      "rep_forward": 30,
+      "rep_other": 19
+    },
+    "BB/expanded/existence/128": {
+      "clusters": 4,
+      "interval_angels_first": 1,
+      "interval_jinn_first": 2,
+      "interval_other": 1,
+      "interval_pair_angels_first": 1,
+      "interval_pair_jinn_first": 3,
+      "intervals": 4,
+      "records": 4,
+      "rep_angels_first": 1,
+      "rep_jinn_first": 2,
+      "rep_other": 1,
+      "rep_pair_angels_first": 1,
+      "rep_pair_jinn_first": 3
+    },
+    "BB/expanded/existence/512": {
+      "clusters": 5,
+      "interval_angels_first": 1,
+      "interval_jinn_first": 2,
+      "interval_other": 3,
+      "interval_pair_angels_first": 2,
+      "interval_pair_jinn_first": 4,
+      "intervals": 6,
+      "records": 5,
+      "rep_angels_first": 1,
+      "rep_jinn_first": 2,
+      "rep_other": 2,
+      "rep_pair_angels_first": 1,
+      "rep_pair_jinn_first": 4
+    },
+    "BB/expanded/recognition/128": {
+      "clusters": 7,
+      "interval_forward": 6,
+      "interval_other": 7,
+      "intervals": 13,
+      "records": 7,
+      "rep_forward": 6,
+      "rep_other": 1
+    },
+    "BB/expanded/recognition/512": {
+      "clusters": 10,
+      "interval_forward": 8,
+      "interval_other": 14,
+      "intervals": 22,
+      "records": 9,
+      "rep_forward": 8,
+      "rep_other": 2
+    },
+    "BB/expanded/recognition_bayan/128": {
+      "clusters": 6,
+      "interval_forward": 5,
+      "interval_other": 5,
+      "intervals": 10,
+      "records": 6,
+      "rep_forward": 4,
+      "rep_other": 2
+    },
+    "BB/expanded/recognition_bayan/512": {
+      "clusters": 12,
+      "interval_forward": 10,
+      "interval_other": 23,
+      "intervals": 33,
+      "records": 11,
+      "rep_forward": 6,
+      "rep_other": 6
+    },
+    "BB/standard/action/128": {
+      "clusters": 33,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 28,
+      "interval_other": 45,
+      "intervals": 74,
+      "records": 23,
+      "rep_both_pairs_swapped": 1,
+      "rep_forward": 26,
+      "rep_other": 6
+    },
+    "BB/standard/action/512": {
+      "clusters": 43,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 32,
+      "interval_other": 85,
+      "intervals": 118,
+      "records": 28,
+      "rep_both_pairs_swapped": 1,
+      "rep_forward": 27,
+      "rep_other": 15
+    },
+    "BB/standard/existence/128": {
+      "clusters": 2,
+      "interval_jinn_first": 1,
+      "interval_other": 1,
+      "interval_pair_jinn_first": 2,
+      "intervals": 2,
+      "records": 2,
+      "rep_jinn_first": 1,
+      "rep_other": 1,
+      "rep_pair_jinn_first": 2
+    },
+    "BB/standard/existence/512": {
+      "clusters": 2,
+      "interval_jinn_first": 1,
+      "interval_other": 1,
+      "interval_pair_jinn_first": 2,
+      "intervals": 2,
+      "records": 2,
+      "rep_jinn_first": 1,
+      "rep_other": 1,
+      "rep_pair_jinn_first": 2
+    },
+    "BB/standard/recognition/128": {
+      "clusters": 6,
+      "interval_forward": 6,
+      "interval_other": 6,
+      "intervals": 12,
+      "records": 6,
+      "rep_forward": 6
+    },
+    "BB/standard/recognition/512": {
+      "clusters": 9,
+      "interval_forward": 6,
+      "interval_other": 14,
+      "intervals": 20,
+      "records": 8,
+      "rep_forward": 6,
+      "rep_other": 3
+    },
+    "BB/standard/recognition_bayan/128": {
+      "clusters": 1,
+      "interval_other": 3,
+      "intervals": 3,
+      "records": 1,
+      "rep_other": 1
+    },
+    "BB/standard/recognition_bayan/512": {
+      "clusters": 8,
+      "interval_forward": 1,
+      "interval_other": 17,
+      "intervals": 18,
+      "records": 7,
+      "rep_other": 8
+    },
+    "BH/expanded/action/128": {
+      "clusters": 2,
+      "interval_forward": 3,
+      "interval_other": 4,
+      "intervals": 7,
+      "records": 1,
+      "rep_forward": 2
+    },
+    "BH/expanded/action/512": {
+      "clusters": 2,
+      "interval_forward": 3,
+      "interval_other": 7,
+      "intervals": 10,
+      "records": 1,
+      "rep_forward": 2
+    },
+    "BH/expanded/existence/128": {
+      "records": 0
+    },
+    "BH/expanded/existence/512": {
+      "records": 0
+    },
+    "BH/expanded/recognition/128": {
+      "records": 0
+    },
+    "BH/expanded/recognition/512": {
+      "records": 0
+    },
+    "BH/expanded/recognition_bayan/128": {
+      "records": 0
+    },
+    "BH/expanded/recognition_bayan/512": {
+      "records": 0
+    },
+    "BH/standard/action/128": {
+      "clusters": 1,
+      "interval_forward": 1,
+      "intervals": 1,
+      "records": 1,
+      "rep_forward": 1
+    },
+    "BH/standard/action/512": {
+      "clusters": 1,
+      "interval_forward": 1,
+      "interval_other": 1,
+      "intervals": 2,
+      "records": 1,
+      "rep_forward": 1
+    },
+    "BH/standard/existence/128": {
+      "records": 0
+    },
+    "BH/standard/existence/512": {
+      "records": 0
+    },
+    "BH/standard/recognition/128": {
+      "records": 0
+    },
+    "BH/standard/recognition/512": {
+      "records": 0
+    },
+    "BH/standard/recognition_bayan/128": {
+      "records": 0
+    },
+    "BH/standard/recognition_bayan/512": {
+      "records": 0
+    },
+    "SA/expanded/action/128": {
+      "clusters": 17,
+      "interval_book_term_swapped": 1,
+      "interval_forward": 15,
+      "interval_other": 16,
+      "intervals": 32,
+      "records": 14,
+      "rep_book_term_swapped": 1,
+      "rep_forward": 14,
+      "rep_other": 2
+    },
+    "SA/expanded/action/512": {
+      "clusters": 20,
+      "interval_book_term_swapped": 1,
+      "interval_forward": 15,
+      "interval_other": 25,
+      "intervals": 41,
+      "records": 14,
+      "rep_book_term_swapped": 1,
+      "rep_forward": 14,
+      "rep_other": 5
+    },
+    "SA/expanded/existence/128": {
+      "clusters": 4,
+      "interval_jinn_first": 2,
+      "interval_other": 3,
+      "interval_pair_angels_first": 2,
+      "interval_pair_jinn_first": 3,
+      "intervals": 5,
+      "records": 3,
+      "rep_jinn_first": 2,
+      "rep_other": 2,
+      "rep_pair_angels_first": 2,
+      "rep_pair_jinn_first": 2
+    },
+    "SA/expanded/existence/512": {
+      "clusters": 8,
+      "interval_jinn_first": 3,
+      "interval_other": 7,
+      "interval_pair_angels_first": 5,
+      "interval_pair_jinn_first": 5,
+      "intervals": 10,
+      "records": 5,
+      "rep_jinn_first": 3,
+      "rep_other": 5,
+      "rep_pair_angels_first": 4,
+      "rep_pair_jinn_first": 4
+    },
+    "SA/expanded/recognition/128": {
+      "clusters": 3,
+      "interval_forward": 3,
+      "interval_other": 4,
+      "intervals": 7,
+      "records": 3,
+      "rep_forward": 3
+    },
+    "SA/expanded/recognition/512": {
+      "clusters": 3,
+      "interval_forward": 3,
+      "interval_other": 4,
+      "intervals": 7,
+      "records": 3,
+      "rep_forward": 3
+    },
+    "SA/expanded/recognition_bayan/128": {
+      "clusters": 1,
+      "interval_other": 1,
+      "intervals": 1,
+      "records": 1,
+      "rep_other": 1
+    },
+    "SA/expanded/recognition_bayan/512": {
+      "clusters": 1,
+      "interval_other": 2,
+      "intervals": 2,
+      "records": 1,
+      "rep_other": 1
+    },
+    "SA/standard/action/128": {
+      "clusters": 16,
+      "interval_book_term_swapped": 1,
+      "interval_forward": 15,
+      "interval_other": 15,
+      "intervals": 31,
+      "records": 13,
+      "rep_book_term_swapped": 1,
+      "rep_forward": 14,
+      "rep_other": 1
+    },
+    "SA/standard/action/512": {
+      "clusters": 19,
+      "interval_book_term_swapped": 1,
+      "interval_forward": 15,
+      "interval_other": 23,
+      "intervals": 39,
+      "records": 13,
+      "rep_book_term_swapped": 1,
+      "rep_forward": 14,
+      "rep_other": 4
+    },
+    "SA/standard/existence/128": {
+      "records": 0
+    },
+    "SA/standard/existence/512": {
+      "records": 0
+    },
+    "SA/standard/recognition/128": {
+      "clusters": 3,
+      "interval_forward": 3,
+      "interval_other": 4,
+      "intervals": 7,
+      "records": 3,
+      "rep_forward": 3
+    },
+    "SA/standard/recognition/512": {
+      "clusters": 3,
+      "interval_forward": 3,
+      "interval_other": 4,
+      "intervals": 7,
+      "records": 3,
+      "rep_forward": 3
+    },
+    "SA/standard/recognition_bayan/128": {
+      "clusters": 1,
+      "interval_other": 1,
+      "intervals": 1,
+      "records": 1,
+      "rep_other": 1
+    },
+    "SA/standard/recognition_bayan/512": {
+      "clusters": 1,
+      "interval_other": 2,
+      "intervals": 2,
+      "records": 1,
+      "rep_other": 1
+    },
+    "SK/expanded/action/128": {
+      "clusters": 30,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 29,
+      "interval_other": 39,
+      "intervals": 69,
+      "records": 21,
+      "rep_forward": 29,
+      "rep_other": 1
+    },
+    "SK/expanded/action/512": {
+      "clusters": 32,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 29,
+      "interval_other": 66,
+      "intervals": 96,
+      "records": 22,
+      "rep_forward": 29,
+      "rep_other": 3
+    },
+    "SK/expanded/existence/128": {
+      "clusters": 15,
+      "interval_angels_first": 1,
+      "interval_jinn_first": 4,
+      "interval_other": 14,
+      "interval_pair_angels_first": 10,
+      "interval_pair_jinn_first": 9,
+      "intervals": 19,
+      "records": 12,
+      "rep_angels_first": 1,
+      "rep_jinn_first": 4,
+      "rep_other": 10,
+      "rep_pair_angels_first": 9,
+      "rep_pair_jinn_first": 6
+    },
+    "SK/expanded/existence/512": {
+      "clusters": 29,
+      "interval_angels_first": 1,
+      "interval_jinn_first": 5,
+      "interval_other": 42,
+      "interval_pair_angels_first": 25,
+      "interval_pair_jinn_first": 23,
+      "intervals": 48,
+      "records": 16,
+      "rep_angels_first": 1,
+      "rep_jinn_first": 5,
+      "rep_other": 23,
+      "rep_pair_angels_first": 15,
+      "rep_pair_jinn_first": 14
+    },
+    "SK/expanded/recognition/128": {
+      "clusters": 11,
+      "interval_forward": 10,
+      "interval_other": 10,
+      "intervals": 20,
+      "records": 8,
+      "rep_forward": 10,
+      "rep_other": 1
+    },
+    "SK/expanded/recognition/512": {
+      "clusters": 11,
+      "interval_forward": 12,
+      "interval_other": 23,
+      "intervals": 35,
+      "records": 8,
+      "rep_forward": 10,
+      "rep_other": 1
+    },
+    "SK/expanded/recognition_bayan/128": {
+      "clusters": 4,
+      "interval_forward": 1,
+      "interval_other": 3,
+      "intervals": 4,
+      "records": 3,
+      "rep_forward": 1,
+      "rep_other": 3
+    },
+    "SK/expanded/recognition_bayan/512": {
+      "clusters": 8,
+      "interval_forward": 3,
+      "interval_other": 10,
+      "intervals": 13,
+      "records": 5,
+      "rep_forward": 2,
+      "rep_other": 6
+    },
+    "SK/standard/action/128": {
+      "clusters": 29,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 28,
+      "interval_other": 35,
+      "intervals": 64,
+      "records": 21,
+      "rep_both_pairs_swapped": 1,
+      "rep_forward": 28
+    },
+    "SK/standard/action/512": {
+      "clusters": 31,
+      "interval_both_pairs_swapped": 1,
+      "interval_forward": 29,
+      "interval_other": 57,
+      "intervals": 87,
+      "records": 21,
+      "rep_both_pairs_swapped": 1,
+      "rep_forward": 29,
+      "rep_other": 1
+    },
+    "SK/standard/existence/128": {
+      "clusters": 1,
+      "interval_other": 2,
+      "interval_pair_angels_first": 2,
+      "intervals": 2,
+      "records": 1,
+      "rep_other": 1,
+      "rep_pair_angels_first": 1
+    },
+    "SK/standard/existence/512": {
+      "clusters": 5,
+      "interval_other": 6,
+      "interval_pair_angels_first": 4,
+      "interval_pair_jinn_first": 2,
+      "intervals": 6,
+      "records": 5,
+      "rep_other": 5,
+      "rep_pair_angels_first": 3,
+      "rep_pair_jinn_first": 2
+    },
+    "SK/standard/recognition/128": {
+      "clusters": 10,
+      "interval_forward": 9,
+      "interval_other": 10,
+      "intervals": 19,
+      "records": 7,
+      "rep_forward": 9,
+      "rep_other": 1
+    },
+    "SK/standard/recognition/512": {
+      "clusters": 11,
+      "interval_forward": 11,
+      "interval_other": 24,
+      "intervals": 35,
+      "records": 8,
+      "rep_forward": 9,
+      "rep_other": 2
+    },
+    "SK/standard/recognition_bayan/128": {
+      "clusters": 4,
+      "interval_forward": 1,
+      "interval_other": 3,
+      "intervals": 4,
+      "records": 3,
+      "rep_forward": 1,
+      "rep_other": 3
+    },
+    "SK/standard/recognition_bayan/512": {
+      "clusters": 8,
+      "interval_forward": 3,
+      "interval_other": 10,
+      "intervals": 13,
+      "records": 5,
+      "rep_forward": 2,
+      "rep_other": 6
+    }
+  },
+  "overlaps": {
+    "BB/expanded/action/existence/128": {
+      "pairs": 1,
+      "records": 1
+    },
+    "BB/expanded/action/existence/512": {
+      "pairs": 1,
+      "records": 1
+    },
+    "BB/expanded/action/recognition/128": {
+      "pairs": 4,
+      "records": 2
+    },
+    "BB/expanded/action/recognition/512": {
+      "pairs": 11,
+      "records": 2
+    },
+    "BB/expanded/action/recognition_bayan/512": {
+      "pairs": 7,
+      "records": 2
+    },
+    "BB/expanded/recognition/existence/512": {
+      "pairs": 4,
+      "records": 1
+    },
+    "BB/expanded/recognition_bayan/existence/512": {
+      "pairs": 5,
+      "records": 1
+    },
+    "BB/standard/action/existence/128": {
+      "pairs": 1,
+      "records": 1
+    },
+    "BB/standard/action/existence/512": {
+      "pairs": 1,
+      "records": 1
+    },
+    "BB/standard/action/recognition/128": {
+      "pairs": 4,
+      "records": 2
+    },
+    "BB/standard/action/recognition/512": {
+      "pairs": 10,
+      "records": 2
+    },
+    "BB/standard/action/recognition_bayan/512": {
+      "pairs": 6,
+      "records": 2
+    },
+    "SK/expanded/action/existence/128": {
+      "pairs": 1,
+      "records": 1
+    },
+    "SK/expanded/action/existence/512": {
+      "pairs": 1,
+      "records": 1
+    }
+  },
+  "partial": {
+    "AB/expanded/action": {
+      "0": 9221,
+      "1": 1525,
+      "2": 146,
+      "3": 16
+    },
+    "AB/expanded/existence": {
+      "0": 9095,
+      "1": 1572,
+      "2": 168,
+      "3": 37,
+      "4": 31,
+      "5": 5
+    },
+    "AB/expanded/recognition": {
+      "0": 9109,
+      "1": 1596,
+      "2": 187,
+      "3": 16
+    },
+    "AB/expanded/recognition_bayan": {
+      "0": 8933,
+      "1": 1713,
+      "2": 233,
+      "3": 28,
+      "4": 1
+    },
+    "AB/standard/action": {
+      "0": 9257,
+      "1": 1505,
+      "2": 133,
+      "3": 13
+    },
+    "AB/standard/existence": {
+      "0": 10163,
+      "1": 659,
+      "2": 47,
+      "3": 34,
+      "4": 5
+    },
+    "AB/standard/recognition": {
+      "0": 9140,
+      "1": 1578,
+      "2": 176,
+      "3": 14
+    },
+    "AB/standard/recognition_bayan": {
+      "0": 8963,
+      "1": 1690,
+      "2": 231,
+      "3": 23,
+      "4": 1
+    },
+    "BB/expanded/action": {
+      "0": 164,
+      "1": 201,
+      "2": 143,
+      "3": 49,
+      "4": 13,
+      "5": 8,
+      "6": 10,
+      "7": 29
+    },
+    "BB/expanded/existence": {
+      "0": 223,
+      "1": 296,
+      "2": 70,
+      "3": 17,
+      "4": 3,
+      "5": 1,
+      "6": 3,
+      "7": 4
+    },
+    "BB/expanded/recognition": {
+      "0": 358,
+      "1": 158,
+      "2": 70,
+      "3": 14,
+      "4": 5,
+      "5": 2,
+      "6": 3,
+      "7": 7
+    },
+    "BB/expanded/recognition_bayan": {
+      "0": 265,
+      "1": 237,
+      "2": 79,
+      "3": 16,
+      "4": 7,
+      "5": 1,
+      "6": 6,
+      "7": 6
+    },
+    "BB/standard/action": {
+      "0": 165,
+      "1": 206,
+      "2": 141,
+      "3": 47,
+      "4": 13,
+      "5": 11,
+      "6": 11,
+      "7": 23
+    },
+    "BB/standard/existence": {
+      "0": 274,
+      "1": 288,
+      "2": 42,
+      "3": 6,
+      "4": 2,
+      "5": 1,
+      "6": 2,
+      "7": 2
+    },
+    "BB/standard/recognition": {
+      "0": 373,
+      "1": 170,
+      "2": 52,
+      "3": 8,
+      "4": 3,
+      "5": 3,
+      "6": 2,
+      "7": 6
+    },
+    "BB/standard/recognition_bayan": {
+      "0": 276,
+      "1": 253,
+      "2": 64,
+      "3": 8,
+      "4": 4,
+      "5": 1,
+      "6": 10,
+      "7": 1
+    },
+    "BH/expanded/action": {
+      "0": 5004,
+      "1": 4397,
+      "2": 1644,
+      "3": 343,
+      "4": 28,
+      "7": 1
+    },
+    "BH/expanded/existence": {
+      "0": 7568,
+      "1": 3172,
+      "2": 639,
+      "3": 37,
+      "4": 1
+    },
+    "BH/expanded/recognition": {
+      "0": 8435,
+      "1": 2505,
+      "2": 436,
+      "3": 38,
+      "4": 3
+    },
+    "BH/expanded/recognition_bayan": {
+      "0": 6304,
+      "1": 3656,
+      "2": 1275,
+      "3": 171,
+      "4": 10,
+      "5": 1
+    },
+    "BH/standard/action": {
+      "0": 5399,
+      "1": 4381,
+      "2": 1446,
+      "3": 178,
+      "4": 12,
+      "7": 1
+    },
+    "BH/standard/existence": {
+      "0": 8323,
+      "1": 2827,
+      "2": 258,
+      "3": 9
+    },
+    "BH/standard/recognition": {
+      "0": 8454,
+      "1": 2500,
+      "2": 423,
+      "3": 38,
+      "4": 2
+    },
+    "BH/standard/recognition_bayan": {
+      "0": 6317,
+      "1": 3657,
+      "2": 1265,
+      "3": 167,
+      "4": 10,
+      "5": 1
+    },
+    "SA/expanded/action": {
+      "0": 12,
+      "1": 50,
+      "2": 48,
+      "3": 17,
+      "4": 4,
+      "5": 3,
+      "6": 2,
+      "7": 14
+    },
+    "SA/expanded/existence": {
+      "0": 17,
+      "1": 46,
+      "2": 33,
+      "3": 22,
+      "4": 10,
+      "5": 11,
+      "6": 8,
+      "7": 3
+    },
+    "SA/expanded/recognition": {
+      "0": 23,
+      "1": 68,
+      "2": 39,
+      "3": 12,
+      "4": 4,
+      "5": 1,
+      "7": 3
+    },
+    "SA/expanded/recognition_bayan": {
+      "0": 20,
+      "1": 52,
+      "2": 51,
+      "3": 19,
+      "4": 5,
+      "6": 2,
+      "7": 1
+    },
+    "SA/standard/action": {
+      "0": 12,
+      "1": 52,
+      "2": 46,
+      "3": 18,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 13
+    },
+    "SA/standard/existence": {
+      "0": 43,
+      "1": 48,
+      "2": 27,
+      "3": 19,
+      "4": 6,
+      "5": 7
+    },
+    "SA/standard/recognition": {
+      "0": 29,
+      "1": 76,
+      "2": 27,
+      "3": 12,
+      "4": 2,
+      "5": 1,
+      "7": 3
+    },
+    "SA/standard/recognition_bayan": {
+      "0": 22,
+      "1": 66,
+      "2": 42,
+      "3": 14,
+      "4": 3,
+      "6": 2,
+      "7": 1
+    },
+    "SK/expanded/action": {
+      "0": 8,
+      "1": 18,
+      "2": 63,
+      "3": 30,
+      "4": 6,
+      "5": 3,
+      "7": 21
+    },
+    "SK/expanded/existence": {
+      "0": 5,
+      "1": 26,
+      "2": 37,
+      "3": 33,
+      "4": 9,
+      "5": 15,
+      "6": 12,
+      "7": 12
+    },
+    "SK/expanded/recognition": {
+      "0": 3,
+      "1": 46,
+      "2": 55,
+      "3": 27,
+      "4": 10,
+      "7": 8
+    },
+    "SK/expanded/recognition_bayan": {
+      "0": 1,
+      "1": 34,
+      "2": 58,
+      "3": 36,
+      "4": 12,
+      "6": 5,
+      "7": 3
+    },
+    "SK/standard/action": {
+      "0": 8,
+      "1": 18,
+      "2": 66,
+      "3": 27,
+      "4": 8,
+      "5": 1,
+      "7": 21
+    },
+    "SK/standard/existence": {
+      "0": 12,
+      "1": 47,
+      "2": 41,
+      "3": 21,
+      "4": 13,
+      "5": 6,
+      "6": 8,
+      "7": 1
+    },
+    "SK/standard/recognition": {
+      "0": 5,
+      "1": 51,
+      "2": 57,
+      "3": 22,
+      "4": 6,
+      "6": 1,
+      "7": 7
+    },
+    "SK/standard/recognition_bayan": {
+      "0": 2,
+      "1": 41,
+      "2": 63,
+      "3": 29,
+      "4": 6,
+      "5": 1,
+      "6": 4,
+      "7": 3
+    }
+  }
+}

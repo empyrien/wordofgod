@@ -1,0 +1,1134 @@
+{
+  "exemplars": [
+    "BH09398",
+    "BH09961"
+  ],
+  "shared": {
+    "explore/completed": {
+      "count": {
+        "total": 37,
+        "share": 1
+      },
+      "examples": []
+    },
+    "reserve/completed": {
+      "count": {
+        "total": 36,
+        "share": 2
+      },
+      "examples": [
+        [
+          "BH09961",
+          "BH09398",
+          1,
+          0,
+          "NFR",
+          "210",
+          "209"
+        ]
+      ]
+    },
+    "pmp/completed": {
+      "count": {
+        "total": 10,
+        "share": 10
+      },
+      "examples": []
+    },
+    "all/completed": {
+      "count": {
+        "total": 111,
+        "share": 5
+      },
+      "examples": []
+    }
+  },
+  "pool": 11115,
+  "fixed": {
+    "seed": [
+      [
+        [
+          "الاقدم",
+          "الاعظم"
+        ],
+        [
+          "العليم",
+          "الحكيم"
+        ]
+      ],
+      [
+        [
+          "الاعظم",
+          "الاقدم"
+        ],
+        [
+          "المهيمن",
+          "القيوم"
+        ]
+      ]
+    ],
+    "routes": {
+      "all": {
+        "mirror": {
+          "edges": 3210,
+          "origins": 404,
+          "successors": {
+            "1": 98,
+            "4": 171,
+            "20": 22,
+            "22": 23,
+            "39": 8,
+            "2": 9,
+            "5": 3,
+            "8": 39,
+            "3": 24,
+            "170": 4,
+            "24": 1,
+            "6": 1,
+            "43": 1
+          },
+          "predecessors": {
+            "1": 98,
+            "43": 1,
+            "170": 4,
+            "22": 23,
+            "20": 22,
+            "8": 39,
+            "24": 1,
+            "5": 3,
+            "4": 171,
+            "2": 9,
+            "39": 8,
+            "6": 1,
+            "3": 24
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      },
+      "language": {
+        "mirror": {
+          "edges": 2384,
+          "origins": 322,
+          "successors": {
+            "1": 73,
+            "4": 129,
+            "18": 21,
+            "2": 4,
+            "21": 21,
+            "33": 5,
+            "5": 34,
+            "3": 28,
+            "125": 4,
+            "15": 1,
+            "6": 1,
+            "28": 1
+          },
+          "predecessors": {
+            "1": 73,
+            "28": 1,
+            "125": 4,
+            "21": 21,
+            "18": 21,
+            "2": 4,
+            "3": 28,
+            "5": 34,
+            "15": 1,
+            "4": 129,
+            "33": 5,
+            "6": 1
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      },
+      "bin": {
+        "mirror": {
+          "edges": 88,
+          "origins": 61,
+          "successors": {
+            "1": 51,
+            "2": 7,
+            "3": 1,
+            "14": 1,
+            "6": 1
+          },
+          "predecessors": {
+            "2": 7,
+            "6": 1,
+            "3": 1,
+            "14": 1,
+            "1": 51
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      }
+    },
+    "internal": {
+      "headings": 3524,
+      "complete": 1310,
+      "exact": 20,
+      "numerical": {
+        "observed": 0,
+        "mean": 1.7012701270127013,
+        "p": 1.0,
+        "ties": 6193,
+        "max": 140
+      },
+      "moves": {
+        "observed": 0,
+        "mean": 0.4592459245924592,
+        "p": 1.0,
+        "ties": 6087,
+        "max": 4
+      },
+      "examples": []
+    },
+    "disjoint/reference": {
+      "books": {
+        "ADM1": {
+          "count": {
+            "works": 36,
+            "headings": 17,
+            "pairs": 4,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM2": {
+          "count": {
+            "works": 42,
+            "headings": 13,
+            "pairs": 1,
+            "with_close": 1
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM3": {
+          "count": {
+            "works": 59,
+            "headings": 51,
+            "pairs": 37,
+            "with_close": 25
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.014201420142014202
+          ]
+        },
+        "PMP": {
+          "count": {
+            "works": 124,
+            "headings": 15,
+            "pairs": 2,
+            "with_close": 2
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.014201420142014202,
+          "p": 1.0,
+          "ties": 9857,
+          "max": 1
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        }
+      }
+    },
+    "disjoint/rest": {
+      "books": {
+        "NFR": {
+          "count": {
+            "works": 138,
+            "headings": 39,
+            "pairs": 6,
+            "with_close": 6
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.007700770077007701,
+            0.0,
+            0.032603260326032606
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.007700770077007701,
+          "p": 1.0,
+          "ties": 9922,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.032603260326032606,
+          "p": 1.0,
+          "ties": 9678,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0016001600160016002,
+          "p": 1.0,
+          "ties": 9983,
+          "max": 1
+        }
+      }
+    },
+    "inclusive/reference": {
+      "books": {
+        "ADM1": {
+          "count": {
+            "works": 41,
+            "headings": 18,
+            "pairs": 4,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM2": {
+          "count": {
+            "works": 46,
+            "headings": 13,
+            "pairs": 1,
+            "with_close": 1
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM3": {
+          "count": {
+            "works": 61,
+            "headings": 53,
+            "pairs": 38,
+            "with_close": 25
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.028102810281028102
+          ]
+        },
+        "PMP": {
+          "count": {
+            "works": 155,
+            "headings": 20,
+            "pairs": 3,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.015601560156015602,
+            0.0,
+            0.030103010301030103
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.015601560156015602,
+          "p": 1.0,
+          "ties": 9843,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.058205820582058206,
+          "p": 1.0,
+          "ties": 9429,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0007000700070007,
+          "p": 1.0,
+          "ties": 9992,
+          "max": 1
+        }
+      }
+    },
+    "inclusive/rest": {
+      "books": {
+        "NFR": {
+          "count": {
+            "works": 139,
+            "headings": 39,
+            "pairs": 6,
+            "with_close": 6
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0072007200720072,
+            0.0,
+            0.0375037503750375
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.0072007200720072,
+          "p": 1.0,
+          "ties": 9927,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0375037503750375,
+          "p": 1.0,
+          "ties": 9629,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0016001600160016002,
+          "p": 1.0,
+          "ties": 9983,
+          "max": 1
+        }
+      }
+    }
+  },
+  "broad": {
+    "seed": [
+      [
+        [
+          "الاقدم",
+          "الاعظم"
+        ],
+        [
+          "العليم",
+          "الحكيم"
+        ]
+      ],
+      [
+        [
+          "الاعظم",
+          "الاقدم"
+        ],
+        [
+          "المهيمن",
+          "القيوم"
+        ]
+      ]
+    ],
+    "routes": {
+      "all": {
+        "mirror": {
+          "edges": 3262,
+          "origins": 431,
+          "successors": {
+            "1": 118,
+            "2": 13,
+            "4": 173,
+            "20": 22,
+            "22": 23,
+            "39": 8,
+            "16": 1,
+            "5": 3,
+            "8": 39,
+            "3": 24,
+            "170": 4,
+            "24": 1,
+            "6": 1,
+            "43": 1
+          },
+          "predecessors": {
+            "1": 118,
+            "43": 1,
+            "4": 173,
+            "170": 4,
+            "22": 23,
+            "20": 22,
+            "8": 39,
+            "16": 1,
+            "24": 1,
+            "5": 3,
+            "2": 13,
+            "39": 8,
+            "6": 1,
+            "3": 24
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      },
+      "language": {
+        "mirror": {
+          "edges": 2428,
+          "origins": 344,
+          "successors": {
+            "1": 88,
+            "2": 8,
+            "4": 131,
+            "18": 21,
+            "21": 21,
+            "33": 5,
+            "13": 1,
+            "5": 34,
+            "3": 28,
+            "125": 4,
+            "15": 1,
+            "6": 1,
+            "28": 1
+          },
+          "predecessors": {
+            "1": 88,
+            "28": 1,
+            "4": 131,
+            "125": 4,
+            "21": 21,
+            "18": 21,
+            "2": 8,
+            "3": 28,
+            "5": 34,
+            "13": 1,
+            "15": 1,
+            "33": 5,
+            "6": 1
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      },
+      "bin": {
+        "mirror": {
+          "edges": 88,
+          "origins": 61,
+          "successors": {
+            "1": 51,
+            "2": 7,
+            "3": 1,
+            "14": 1,
+            "6": 1
+          },
+          "predecessors": {
+            "2": 7,
+            "6": 1,
+            "3": 1,
+            "14": 1,
+            "1": 51
+          },
+          "longest": 2,
+          "six": 0
+        },
+        "plus": {
+          "edges": 0,
+          "origins": 0,
+          "successors": {},
+          "predecessors": {},
+          "longest": 0,
+          "six": 0
+        },
+        "evidence": []
+      }
+    },
+    "internal": {
+      "headings": 3771,
+      "complete": 1671,
+      "exact": 22,
+      "numerical": {
+        "observed": 1,
+        "mean": 2.198919891989199,
+        "p": 0.5805,
+        "ties": 2915,
+        "max": 143
+      },
+      "moves": {
+        "observed": 1,
+        "mean": 1.0466046604660466,
+        "p": 0.7217,
+        "ties": 4565,
+        "max": 6
+      },
+      "examples": [
+        [
+          "BH00296",
+          [
+            [
+              "الاحلي",
+              "الابهي"
+            ],
+            [
+              "الحي",
+              "الرؤف"
+            ]
+          ],
+          49
+        ]
+      ]
+    },
+    "disjoint/reference": {
+      "books": {
+        "ADM1": {
+          "count": {
+            "works": 36,
+            "headings": 20,
+            "pairs": 4,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM2": {
+          "count": {
+            "works": 42,
+            "headings": 18,
+            "pairs": 3,
+            "with_close": 2
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM3": {
+          "count": {
+            "works": 59,
+            "headings": 51,
+            "pairs": 37,
+            "with_close": 26
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.014701470147014702
+          ]
+        },
+        "PMP": {
+          "count": {
+            "works": 124,
+            "headings": 22,
+            "pairs": 3,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.014701470147014702,
+          "p": 1.0,
+          "ties": 9852,
+          "max": 1
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        }
+      }
+    },
+    "disjoint/rest": {
+      "books": {
+        "NFR": {
+          "count": {
+            "works": 138,
+            "headings": 41,
+            "pairs": 9,
+            "with_close": 9
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.009900990099009901,
+            0.0,
+            0.048504850485048503
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.009900990099009901,
+          "p": 1.0,
+          "ties": 9900,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.048504850485048503,
+          "p": 1.0,
+          "ties": 9520,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.004800480048004801,
+          "p": 1.0,
+          "ties": 9951,
+          "max": 1
+        }
+      }
+    },
+    "inclusive/reference": {
+      "books": {
+        "ADM1": {
+          "count": {
+            "works": 41,
+            "headings": 21,
+            "pairs": 4,
+            "with_close": 3
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM2": {
+          "count": {
+            "works": 46,
+            "headings": 19,
+            "pairs": 3,
+            "with_close": 2
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "ADM3": {
+          "count": {
+            "works": 61,
+            "headings": 53,
+            "pairs": 38,
+            "with_close": 26
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.0,
+            0.0,
+            0.028102810281028102
+          ]
+        },
+        "PMP": {
+          "count": {
+            "works": 155,
+            "headings": 28,
+            "pairs": 5,
+            "with_close": 4
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.014601460146014602,
+            0.0,
+            0.026202620262026202
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.014601460146014602,
+          "p": 1.0,
+          "ties": 9853,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.054305430543054305,
+          "p": 1.0,
+          "ties": 9464,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.0007000700070007,
+          "p": 1.0,
+          "ties": 9992,
+          "max": 1
+        }
+      }
+    },
+    "inclusive/rest": {
+      "books": {
+        "NFR": {
+          "count": {
+            "works": 139,
+            "headings": 41,
+            "pairs": 9,
+            "with_close": 9
+          },
+          "examples": [],
+          "observed": [
+            0,
+            0,
+            0
+          ],
+          "average": [
+            0.010001000100010001,
+            0.0,
+            0.04950495049504951
+          ]
+        }
+      },
+      "permuted": {
+        "mirror": {
+          "observed": 0,
+          "mean": 0.010001000100010001,
+          "p": 1.0,
+          "ties": 9899,
+          "max": 1
+        },
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.04950495049504951,
+          "p": 1.0,
+          "ties": 9509,
+          "max": 2
+        }
+      },
+      "numbers": {
+        "both": {
+          "observed": 0,
+          "mean": 0.0,
+          "p": 1.0,
+          "ties": 9999,
+          "max": 0
+        },
+        "number": {
+          "observed": 0,
+          "mean": 0.004800480048004801,
+          "p": 1.0,
+          "ties": 9951,
+          "max": 1
+        }
+      }
+    }
+  },
+  "holm": {
+    "both": 1,
+    "internal": 1,
+    "mirror": 1,
+    "number": 1
+  }
+}

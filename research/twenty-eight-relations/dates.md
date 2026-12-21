@@ -1,0 +1,46 @@
+# Three dates, and the first one named last
+
+[Initial question about nine](year-plan.md) · [Forecast after finding two examples](https://github.com/empyrien/wordofgod/blob/94dbde0/research/twenty-eight-relations/return-dates-plan.md) · [Paragraph test](return-dates.json) · [Control for paragraph breaks](date-boundaries-plan.md) · [Results](date-boundaries.json)
+
+**The same three dates appear in two orders. In the third text found, language about the first and last comes between the second and third numbers.** This is a rhetorical comparison. The years and their religious significance are known. The exact forecast for when to change direction did not succeed.
+
+## What each passage actually says
+
+| Writing | In reading order | How the passage connects the numbers |
+|---|---|---|
+| [Riḍvánu’l-Iqrár, BH00227 ¶7](https://oceanoflights.org/bahaullah-st-095-ar/) | **60 · 9 · 80** | The name ‘Alí in year sixty, then “this name” in year nine, then the disclosure of the Beauty when the days reach eighty. |
+| [A Persian Tablet, paragraph beginning باری واقع شد](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/593376372/1#982054472) | **9 · 80 · 60** | Eleven years. A reference to year nine. When the period of concealment ends, year eighty dawns. The paragraph looks back to creation “the first time” in year sixty. |
+| [Tablet to a Letter of the Living, BH02033 ¶¶3–5](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668446/1#991743485) | **9 · 80 · 60** | The decree of Nine, the Beauty of Eighty, an appeal to comprehend first and last, then an identification with the One who appeared in Sixty. |
+
+The last two orders move the first number to the end and keep the others together. A literal backwards reading of the first would give **80 · 9 · 60**. All three date names are conventional. [Shoghi Effendi lists the three years in the first order](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/promised-day-come/5) and [quotes the Sixty clause of the third passage](https://www.bahai.org/r/449960539), identifying the year as 1260 AH. [On the meaning of year nine](https://reference.bahai.org/en/t/se/DG/dg-220.html), it abbreviates 1269 AH. The Persian paragraph’s eleven-year interval fits 1269 to 1280. Compare the report at [BH00169 ¶47](https://portlandiator.github.io/PI_browser/?id=BH00169&paragraph=47&lang=original), یازده سنه از تسع الی ثمانین. The record has a correspondent’s voice and should be cited as such.
+
+### What turned up on the third try?
+
+Before searching the full paragraphs for these three numbers we specified a test for the words **اول مرة** within five words before the last date. A third example with fully expressed year labels would be especially useful. The third passage **lacks those labels and that phrase**. In the broader screen the rule predicts the ordinary order and is wrong.
+
+What it actually says in the intervening clause is **ما ادرکت اوّلها فاجهد فی نفسک لعلّ تدرک آخرها**. A working reading is “You did not grasp its beginning. Strive within yourself that you may grasp its end.” This invites comparison with the later words جمال الأولى في نقطة الأخرى, the beauty of the former in the point of the latter. The pairing is in the Arabic. Assigning an antecedent to each pronoun or reading it as a numerical instruction would be a further interpretation.
+
+* [INBA 19 pp. 181–182](https://www.datocms-assets.com/74307/1663709923-inba_v019.pdf#page=94) has the Nine and Eighty clause at the foot of the left page, with the Sixty clause on [the following right page](https://www.datocms-assets.com/74307/1663709923-inba_v019.pdf#page=95) and the phrase about the point near the top of the left page. [INBA 32 p. 165](https://www.datocms-assets.com/74307/1659043575-inba_v032.pdf#page=85) also gives the beginning. Compare [PI ¶3](https://portlandiator.github.io/PI_browser/?id=BH02033&paragraph=3&lang=original), [¶5](https://portlandiator.github.io/PI_browser/?id=BH02033&paragraph=5&lang=original) and [¶9](https://portlandiator.github.io/PI_browser/?id=BH02033&paragraph=9&lang=original).
+* A separate passage, [BH01426 ¶3](https://portlandiator.github.io/PI_browser/?id=BH01426&paragraph=3&lang=original), gives **جمال التسع**, the Beauty of Nine, and then the promise in Eighty. See [INBA 18 p. 265, right page, lines 2–3](https://www.datocms-assets.com/74307/1659043719-inba_v018.pdf#page=134). The attribution of “Beauty” to a particular number varies. This matters for any attempt to establish a one-to-one vocabulary from these titles.
+* The [Báb’s commentary on wāw ¶¶44–46](https://portlandiator.github.io/PI_browser/?id=BB00047&paragraph=45&lang=original) also yields numbers that pass the mechanical screen. The sixty is part of a much larger number. Eight becoming eighty and nine attaining ninety are discussed in terms of rank. The passage is not a fourth account of those historical years.
+
+## An ambiguous letter was the starting point
+
+The [working inventory text](https://portlandiator.github.io/PI_browser/?id=BH00227&paragraph=7&lang=original) has سنة التسع على سرّ السطر. Ignoring the article and counting written letters once, سر (secret) has value 260 and سطر (line) has value 269. Adding ط, nine, to the first makes the second. The preceding 60 and 9 fit س and ط, but the following 80 does **not** fit ر, 200. A count that doubles the final consonant of sirr changes the comparison.
+
+| Image of the same phrase | What can be checked |
+|---|---|
+| [INBA 37 p. 58, line 9](https://www.datocms-assets.com/74307/1659043539-inba_v037.pdf#page=65) | I read على سر السطر after the year nine. |
+| [INBA 83 p. 93, line 9](https://www.datocms-assets.com/74307/1659547939-inba_v083.pdf#page=95) | The taller ط is visible in السطر. The adjoining words are closely joined. |
+| [INBA 47 p. 53, lines 3 and 6](https://www.datocms-assets.com/74307/1659043254-inba_v047.pdf#page=55) | I read **الستر** in both حجاب الستر and سر الستر. The latter means veil or concealment, and the inserted ت adds 400. |
+
+These are visual readings, subject to collation. All the copies give the sequence of dates. An earlier occurrence of “veil” in the same sentence could influence a copyist. Neither the direction of any change nor its cause is settled. The Persian Tablet has سطر as a verb near “secret” and later pairs سرّ و ستر before Eighty. It does not say to insert ṭāʾ. The parallel in the dates is more robust than the one-letter arithmetic.
+
+## Attempts to repeat it
+
+1. **Secret and line.** Within paragraphs there are 110 BB and 22 BH surface pairs up to 11 positions apart in the [recorded search](pair-numbers.csv). Within three positions the counts are **46 and 18**. Only BH00227 has nine in the paragraph or within 40 positions. The two Reference Library matches in the extended search come from the same Persian paragraph and are seven and eight positions apart. The verb سطر accounts for both. The [punctuation check](raw-numbers.csv) often has no internal clause boundary to use. In 31 other [letter insertions](insertion-numbers.csv), a mention of nine in BH00060 ¶32 accompanies an inserted bāʾ, value two. Of 17 [immediately preceding numeric candidates](neighbor-numbers.csv) four match and all four involve alif, including an ambiguous Persian form. A further match at distance two also involves alif. [Script](dates.py)
+2. **Dates in a paragraph.** In the BB, BH and AB records plus 14 [Reference Library volumes](../alignments/volumes.json), three paragraphs contain all three number words. Only the Persian one names the year explicitly at every position. BH00227 labels two and the Letter of the Living labels none. The strict prediction had no fresh trial. All seven [specified eight-word strings](return-dates.json) occurred only in their starting paragraphs. [Script](return_dates.py)
+3. **Dates in a work.** PI divides the 421 words at Reference Library paragraph 2337 into BH02033 ¶¶2–10. Five continuous runs of at least eight identical words cover 417 positions. This is a duplicate, not an independent recurrence. No such run in PI was found for the Persian paragraph 6491. Changing the unit to a record for PI and allowing 300 positions gives eight windows. BH00097 ¶¶29–32, signed by Áqá Ján at ¶40, passes from 60 to 80, then explains 9 followed again by 80. AB00324 is a false match from Persian negation and parts of larger numbers. The other windows are the three examples, a duplicate, and two overlaps in BB00047. [Script](date_boundaries.py)
+4. **An expanded cue for a beginning.** Of 27 ordered pairs at most 150 positions apart, 14 start with nine then eighty, 13 the other way. After removing the three rows from the two known return examples, only one of eleven forward pairs has a beginning cue, BH01426. It has no subsequent sixty within the limit. One of ten uncued forward pairs returns sixty, the false hit in AB00324. The three cued instances in the opposite direction do not return sixty either. The distribution is in [date-boundaries.json](date-boundaries.json). The promising wording was confined to the starting examples.
+
+These accounts give a reason to read the earliest event last when a passage returns to it. They have not supplied an advance signal that can be applied reliably to new prose.

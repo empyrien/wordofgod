@@ -1,0 +1,741 @@
+{
+  "bab_raw_400": [
+    [
+      "BB00005",
+      1431,
+      45
+    ],
+    [
+      "BB00005",
+      1518,
+      44
+    ],
+    [
+      "BB00289",
+      11,
+      289
+    ]
+  ],
+  "comparison": {
+    "15": {
+      "delta-400": 17,
+      "delta400": 10,
+      "lib_add": 7,
+      "lib_drop": 17,
+      "noun.lib_drop": 2,
+      "noun.same": 756,
+      "other": 3010,
+      "same": 536100,
+      "sites": 539134
+    },
+    "5": {
+      "delta-400": 27,
+      "delta400": 18,
+      "lib_add": 15,
+      "lib_drop": 26,
+      "noun.lib_drop": 2,
+      "noun.same": 1080,
+      "other": 5477,
+      "same": 794581,
+      "sites": 800099
+    }
+  },
+  "distinct_windows": 1043716,
+  "library_windows": {
+    "additional-tablets-bahaullah": 833060,
+    "call-divine-beloved": 9319,
+    "days-remembrance": 24642,
+    "epistle-son-wolf": 25237,
+    "gems-divine-mysteries": 9057,
+    "gleanings-writings-bahaullah": 40686,
+    "hidden-words": 3536,
+    "kitab-i-aqdas": 36448,
+    "kitab-i-iqan": 32805,
+    "prayers-meditations": 31126,
+    "summons-lord-hosts": 30710,
+    "tabernacle-unity": 8319,
+    "tablets-bahaullah": 30583
+  },
+  "nonunique_inventory": 23254,
+  "nonunique_reference": 66073,
+  "recipient_diagnostic": {
+    "all": {
+      "counts": {
+        "both": 135,
+        "words": 4523144,
+        "works": 11679,
+        "works.البيان": 2998,
+        "works.التبيان": 148,
+        "البيان": 6158,
+        "التبيان": 164
+      },
+      "examples": []
+    },
+    "including_others": {
+      "counts": {
+        "both": 2,
+        "words": 36500,
+        "works": 27,
+        "works.البيان": 15,
+        "works.التبيان": 2,
+        "البيان": 83,
+        "التبيان": 2
+      },
+      "examples": [
+        "BH00425",
+        "BH01847"
+      ]
+    },
+    "individual": {
+      "counts": {
+        "both": 2,
+        "words": 23552,
+        "works": 24,
+        "works.البيان": 12,
+        "works.التبيان": 2,
+        "البيان": 44,
+        "التبيان": 2
+      },
+      "examples": [
+        "BH00425",
+        "BH01847"
+      ]
+    }
+  },
+  "releases": {
+    "BH00094": {
+      "new": {
+        "paragraphs": "fc81e55b0d340646dc4645a59ad2d17235fb9226b6197c3c4637b1a224a8c5c2",
+        "tokens": 4522,
+        "words": "518555321faf6f461688fe6e5370f79a336e7231a61ff506415eb98425c1bbe1"
+      },
+      "old": {
+        "paragraphs": "fc81e55b0d340646dc4645a59ad2d17235fb9226b6197c3c4637b1a224a8c5c2",
+        "tokens": 4522,
+        "words": "518555321faf6f461688fe6e5370f79a336e7231a61ff506415eb98425c1bbe1"
+      }
+    },
+    "BH00133": {
+      "new": {
+        "paragraphs": "40526446bc65870c2c5f6dda18f101f28d7bdd3d43a096054a9360f8ac861826",
+        "tokens": 3702,
+        "words": "d1820641e90e313eb5777eddcb7f77eb6c427adc251fb0cea1530042e45b2046"
+      },
+      "old": {
+        "paragraphs": "40526446bc65870c2c5f6dda18f101f28d7bdd3d43a096054a9360f8ac861826",
+        "tokens": 3702,
+        "words": "d1820641e90e313eb5777eddcb7f77eb6c427adc251fb0cea1530042e45b2046"
+      }
+    },
+    "BH00263": {
+      "new": {
+        "paragraphs": "be9c2b84dd54f386ea8093c90e28dd1dd2e0e500875ff29f58ca2b6ff61152f0",
+        "tokens": 2379,
+        "words": "8be10248071a68d14b1cc81216e242dc307e9f7186bf8708f4e6435e33ca6b72"
+      },
+      "old": {
+        "paragraphs": "be9c2b84dd54f386ea8093c90e28dd1dd2e0e500875ff29f58ca2b6ff61152f0",
+        "tokens": 2379,
+        "words": "8be10248071a68d14b1cc81216e242dc307e9f7186bf8708f4e6435e33ca6b72"
+      }
+    },
+    "BH00425": {
+      "new": {
+        "paragraphs": "13b3865dbc82543c9380fedbfc53ff0afd58ac4900bd0bc60e786f1729b65ae4",
+        "tokens": 1645,
+        "words": "cddc7d59110e315f91dd12cf4aa2175fa27affb5bab72b52c7ed8a97a710883f"
+      },
+      "old": {
+        "paragraphs": "13b3865dbc82543c9380fedbfc53ff0afd58ac4900bd0bc60e786f1729b65ae4",
+        "tokens": 1645,
+        "words": "cddc7d59110e315f91dd12cf4aa2175fa27affb5bab72b52c7ed8a97a710883f"
+      }
+    },
+    "BH00507": {
+      "new": {
+        "paragraphs": "51f3099fb95d273963d74cc15b4d4cc048dc5419f0308cabd07ae2f637cf0289",
+        "tokens": 1411,
+        "words": "8e4a527ff72c471d8a2a0def111e31321e9008032c6ebb76b961d1fe91e2992f"
+      },
+      "old": {
+        "paragraphs": "51f3099fb95d273963d74cc15b4d4cc048dc5419f0308cabd07ae2f637cf0289",
+        "tokens": 1411,
+        "words": "8e4a527ff72c471d8a2a0def111e31321e9008032c6ebb76b961d1fe91e2992f"
+      }
+    },
+    "BH00540": {
+      "new": {
+        "paragraphs": "ba7ecd271a4abf0da01794995288036597150bf58182d1dee120a253653c3640",
+        "tokens": 1332,
+        "words": "7bd7704d7503665474e5f4342a4cc8b46ef0511bf66e3ac660f3c8b0d9340356"
+      },
+      "old": {
+        "paragraphs": "ba7ecd271a4abf0da01794995288036597150bf58182d1dee120a253653c3640",
+        "tokens": 1332,
+        "words": "7bd7704d7503665474e5f4342a4cc8b46ef0511bf66e3ac660f3c8b0d9340356"
+      }
+    },
+    "BH00580": {
+      "new": {
+        "paragraphs": "8f551d69888cc59fe74304bce168cfbce53f761dc23fb36f96e9c3fd0f1b3df8",
+        "tokens": 1375,
+        "words": "374e1e2c8d2e695f9082739028584321037ba49fccbec6f4b6b609c8e0e39d30"
+      }
+    },
+    "BH00600": {
+      "new": {
+        "paragraphs": "db50cb58d03521df51ba1b22d22b7c5e0a6e82f8a4e528002d7882a6ae6b1386",
+        "tokens": 1242,
+        "words": "3d71119ab8ba00bd966326518fe51e02af0da46ff7599d0d4f82843db1e194aa"
+      },
+      "old": {
+        "paragraphs": "db50cb58d03521df51ba1b22d22b7c5e0a6e82f8a4e528002d7882a6ae6b1386",
+        "tokens": 1242,
+        "words": "3d71119ab8ba00bd966326518fe51e02af0da46ff7599d0d4f82843db1e194aa"
+      }
+    },
+    "BH00798": {
+      "new": {
+        "paragraphs": "8a3e2450521b5b8d45f434314904a05e887d3801b6d534182d2f2ff3b743294d",
+        "tokens": 1188,
+        "words": "65784a84e71c788aa2d9a6c344d29ab64d22d905cd8a1f127651f9b798c06277"
+      },
+      "old": {
+        "paragraphs": "8a3e2450521b5b8d45f434314904a05e887d3801b6d534182d2f2ff3b743294d",
+        "tokens": 1188,
+        "words": "65784a84e71c788aa2d9a6c344d29ab64d22d905cd8a1f127651f9b798c06277"
+      }
+    },
+    "BH00810": {
+      "new": {
+        "paragraphs": "17b84a7fb2b1c0f0a5e5c6d638f30bdcad2ab11dbac202da8051be2c5a6e54cf",
+        "tokens": 847,
+        "words": "2e66f7e4b85eee64fdcf9de30a18877e2fb0be45e49b7065f4201201f421beb0"
+      },
+      "old": {
+        "paragraphs": "17b84a7fb2b1c0f0a5e5c6d638f30bdcad2ab11dbac202da8051be2c5a6e54cf",
+        "tokens": 847,
+        "words": "2e66f7e4b85eee64fdcf9de30a18877e2fb0be45e49b7065f4201201f421beb0"
+      }
+    },
+    "BH00948": {
+      "new": {
+        "paragraphs": "2ba68ab7c6b6300516dfbebc304d06e66a1f56c26669f99de322e9dcd09f8d94",
+        "tokens": 843,
+        "words": "5253e9041080d77bdf773f8ac3918b56ba257d8bbeb02a8d0cc3401096b23fa6"
+      },
+      "old": {
+        "paragraphs": "2ba68ab7c6b6300516dfbebc304d06e66a1f56c26669f99de322e9dcd09f8d94",
+        "tokens": 843,
+        "words": "5253e9041080d77bdf773f8ac3918b56ba257d8bbeb02a8d0cc3401096b23fa6"
+      }
+    },
+    "BH01196": {
+      "new": {
+        "paragraphs": "428cad3051517177144bf4f3f4f0a56ab52ba45591d1ef05afac2ee19a9e175f",
+        "tokens": 691,
+        "words": "744f1103b5e73d9d356aa9cde9625cf9b3eec074178eaea9c1532ce2f93116a3"
+      },
+      "old": {
+        "paragraphs": "428cad3051517177144bf4f3f4f0a56ab52ba45591d1ef05afac2ee19a9e175f",
+        "tokens": 691,
+        "words": "744f1103b5e73d9d356aa9cde9625cf9b3eec074178eaea9c1532ce2f93116a3"
+      }
+    },
+    "BH01241": {
+      "new": {
+        "paragraphs": "ad17216549810b9bdba04472fa9d5031311f264977b9935920d9b806a4c7bdd0",
+        "tokens": 663,
+        "words": "45b665676675cd0d532c6eb6d4a6942f6e0b345e5b81a870ee61e7198c9d0035"
+      }
+    },
+    "BH01479": {
+      "new": {
+        "paragraphs": "00f4907071a76d723182bafb4688ceee698c5dc55092ba91397ddd0ff11db228",
+        "tokens": 574,
+        "words": "d154a750cd1894be48633f1ff3e0479e6cc2360b868af4866fe163f3139a06ba"
+      },
+      "old": {
+        "paragraphs": "00f4907071a76d723182bafb4688ceee698c5dc55092ba91397ddd0ff11db228",
+        "tokens": 574,
+        "words": "d154a750cd1894be48633f1ff3e0479e6cc2360b868af4866fe163f3139a06ba"
+      }
+    },
+    "BH01765": {
+      "new": {
+        "paragraphs": "5b8e3abfb38c2a018a4bb733dcff21da8ea3cbd9b620e11f807fdf0647bbb5b5",
+        "tokens": 485,
+        "words": "5b1364a584127ba0e569e52e03565e405afaf8895fcd84770e1f838e35ba2f5e"
+      },
+      "old": {
+        "paragraphs": "5b8e3abfb38c2a018a4bb733dcff21da8ea3cbd9b620e11f807fdf0647bbb5b5",
+        "tokens": 485,
+        "words": "5b1364a584127ba0e569e52e03565e405afaf8895fcd84770e1f838e35ba2f5e"
+      }
+    },
+    "BH01847": {
+      "new": {
+        "paragraphs": "55345320931f49a2d24979fd131cf54bc5948ca70b900fdc04d6ae5f7535f55e",
+        "tokens": 475,
+        "words": "9fb10da3416e3daf9022445ee697d8c360f6da451e29408d378c137ab129e6ae"
+      },
+      "old": {
+        "paragraphs": "55345320931f49a2d24979fd131cf54bc5948ca70b900fdc04d6ae5f7535f55e",
+        "tokens": 475,
+        "words": "9fb10da3416e3daf9022445ee697d8c360f6da451e29408d378c137ab129e6ae"
+      }
+    },
+    "BH01982": {
+      "new": {
+        "paragraphs": "8f616f4e8e2ab14f0af6f4f1dd5a7133ed63af1d9f13be9875f10128a6d58939",
+        "tokens": 523,
+        "words": "d7c12954f3a03ac6e27d2b9df25f0eabb2221ca1bad5d69bad58d631c708b9ad"
+      }
+    },
+    "BH01984": {
+      "new": {
+        "paragraphs": "240ab858fbe5f7dafec777b282549058743fbd76f9ada65fa5a297480715c37f",
+        "tokens": 571,
+        "words": "1673ff485369f25384f9a8cb693476450b7265f21a56abc2948e691908bf7cc5"
+      }
+    },
+    "BH02103": {
+      "new": {
+        "paragraphs": "67c18b546ce3340782a66a0090fcf47b7a3494fd16e19b9e0cc36d7e31a1412c",
+        "tokens": 417,
+        "words": "09e1a6561bf49f63b7e657e1d5ee46225c960d33f49a7081ec38702915ea1882"
+      },
+      "old": {
+        "paragraphs": "67c18b546ce3340782a66a0090fcf47b7a3494fd16e19b9e0cc36d7e31a1412c",
+        "tokens": 417,
+        "words": "09e1a6561bf49f63b7e657e1d5ee46225c960d33f49a7081ec38702915ea1882"
+      }
+    },
+    "BH02141": {
+      "new": {
+        "paragraphs": "7b0ee8eaed17e653c3e57a7283d2d7c48ab95edcec4f400f00cae46988eb6cc6",
+        "tokens": 391,
+        "words": "4bc8987b5e8ca3824664be0c0490cd7077308b6e2efef7c78a0d35aecc492558"
+      }
+    },
+    "BH02240": {
+      "new": {
+        "paragraphs": "6025400c576fad9cc6584b9009c924c5a4d02c6b9a08cfd7425bf698fa43bd97",
+        "tokens": 389,
+        "words": "cdd4f356a2c0a3046ae1bcd8d88bee8cf02f2c3e54e13c0ddbb920d40b6b0a29"
+      }
+    },
+    "BH02480": {
+      "new": {
+        "paragraphs": "19c87bac022ba6d12a2bdfca48c1955fcc00521a07dc66c649aae20cc34c036a",
+        "tokens": 335,
+        "words": "f3817810b8b120bead9a7442a9c5f3469458de57db9ce8f8c6151a32e4a5da7a"
+      }
+    },
+    "BH03023": {
+      "new": {
+        "paragraphs": "96107ca89d3805eafdc8fe8b70d60b8c195a92a185c9cd4933566933b4b750bd",
+        "tokens": 250,
+        "words": "9592ba0c9b89d8cd3cfc14c1340e3455f18b1910000af460320f6eb341de60df"
+      }
+    },
+    "BH03037": {
+      "new": {
+        "paragraphs": "17b6ef7a37dda2cc5d52c4dedf6d13115456ced352fb55c7655eff421888e714",
+        "tokens": 382,
+        "words": "9ebebb46d02d18273cfeed4e05371736e4905049c3084c71204e5d5f5e70f5ab"
+      }
+    },
+    "BH03598": {
+      "new": {
+        "paragraphs": "219d1a7f872d342044232b3243fd4d1d9294ade950f35ae0da72320ffbb8c5fe",
+        "tokens": 248,
+        "words": "3e8406b797ef4f848291452040b5f7f740cd48bce22ba5aa52ebc23f671aa3e6"
+      },
+      "old": {
+        "paragraphs": "219d1a7f872d342044232b3243fd4d1d9294ade950f35ae0da72320ffbb8c5fe",
+        "tokens": 248,
+        "words": "3e8406b797ef4f848291452040b5f7f740cd48bce22ba5aa52ebc23f671aa3e6"
+      }
+    },
+    "BH03641": {
+      "new": {
+        "paragraphs": "ada4ab6ec0498565c8acba98bec82afe4a22eaf48e1b9b96199dbdb38d877316",
+        "tokens": 236,
+        "words": "8a55fc996500bf96b0142d294851962ffe22dec15b71e44ed7be020f38268c2d"
+      }
+    },
+    "BH03642": {
+      "new": {
+        "paragraphs": "b0f42f919f84bfc895bbddb0385b43e52f525a9836bea1177e939dec406a33f3",
+        "tokens": 283,
+        "words": "cd0ae0de5183b13d5b52b4e88bdf6ed11f810b392d547c9de2b6e9557b6d7a91"
+      },
+      "old": {
+        "paragraphs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tokens": 0,
+        "words": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "BH03757": {
+      "new": {
+        "paragraphs": "f68e1408a04115157b2c3758f11ad49a209ed3fa72e273ea188f77920dea1822",
+        "tokens": 242,
+        "words": "59b852cc7562eea093bee60899a129506a9249af50eff21f30051b2392c0cdda"
+      },
+      "old": {
+        "paragraphs": "f68e1408a04115157b2c3758f11ad49a209ed3fa72e273ea188f77920dea1822",
+        "tokens": 242,
+        "words": "59b852cc7562eea093bee60899a129506a9249af50eff21f30051b2392c0cdda"
+      }
+    },
+    "BH03838": {
+      "new": {
+        "paragraphs": "3bb3232b061da4282cd103f3c41c900c710a7c2a0e440fe3c82993addba216b6",
+        "tokens": 232,
+        "words": "f58273c17bc73879b355406205bad07ecf5c1f684aefb679b25488daad61ce49"
+      },
+      "old": {
+        "paragraphs": "3bb3232b061da4282cd103f3c41c900c710a7c2a0e440fe3c82993addba216b6",
+        "tokens": 232,
+        "words": "f58273c17bc73879b355406205bad07ecf5c1f684aefb679b25488daad61ce49"
+      }
+    },
+    "BH03891": {
+      "new": {
+        "paragraphs": "6ed68e9bccc3515157e72acb147ed71f23d2c250b64a08eaf5008ff68dfdc349",
+        "tokens": 247,
+        "words": "c4bf89ccd8cad01dc9aeffcb2dcd5fe4e5d6431801eaf31c3e3b58de39fe511c"
+      }
+    },
+    "BH03914": {
+      "new": {
+        "paragraphs": "2e9e3b17839fae5c8c151c134cb6b11f5a87a11dad0a2766c275b41791c5acff",
+        "tokens": 239,
+        "words": "5cd24df04854ecbc74bc06fb66a667df0923e6a017b01fb07984e21d239c7529"
+      },
+      "old": {
+        "paragraphs": "2e9e3b17839fae5c8c151c134cb6b11f5a87a11dad0a2766c275b41791c5acff",
+        "tokens": 239,
+        "words": "5cd24df04854ecbc74bc06fb66a667df0923e6a017b01fb07984e21d239c7529"
+      }
+    },
+    "BH03972": {
+      "new": {
+        "paragraphs": "921640fc8d919cbe221a7e06de6c9153b40ff835f4a5c94e297bdaf64b5b5b07",
+        "tokens": 218,
+        "words": "960efa1d2566d0b0c76daf17fc39cb9bc3cf4f0c218094c54ac0ac6cb5fce9cc"
+      }
+    },
+    "BH04038": {
+      "new": {
+        "paragraphs": "6b767f738f3e073438f65029b3a7fcc03651612f459344258d3251a50a5e270a",
+        "tokens": 219,
+        "words": "dc8d7ef2643f881cf5171844b512ee274c2e941418d11bdd146139923ae38574"
+      }
+    },
+    "BH04053": {
+      "new": {
+        "paragraphs": "c2c4e0fb79e624f444ecf4f85c545999a9cc0e9c1af34a02f9ef40b7ae50d12c",
+        "tokens": 228,
+        "words": "fdc2b1dc262f6fa8b167cccd5fbae9b2fa339823ba2c8d81c7e8f46c47582254"
+      },
+      "old": {
+        "paragraphs": "c2c4e0fb79e624f444ecf4f85c545999a9cc0e9c1af34a02f9ef40b7ae50d12c",
+        "tokens": 228,
+        "words": "fdc2b1dc262f6fa8b167cccd5fbae9b2fa339823ba2c8d81c7e8f46c47582254"
+      }
+    },
+    "BH04280": {
+      "new": {
+        "paragraphs": "bafcd88f668bd61562dc62daabe616397119e93bf7508e90bae3573e7db26198",
+        "tokens": 212,
+        "words": "94363317d1d2061389091a8612a838c10d44b01078621346612369373181a8c0"
+      },
+      "old": {
+        "paragraphs": "bafcd88f668bd61562dc62daabe616397119e93bf7508e90bae3573e7db26198",
+        "tokens": 212,
+        "words": "94363317d1d2061389091a8612a838c10d44b01078621346612369373181a8c0"
+      }
+    },
+    "BH04451": {
+      "new": {
+        "paragraphs": "012a4df0cebd8e7db26f6f0378c42bded8b01ce1bda365af44be47ec97b6f2ea",
+        "tokens": 194,
+        "words": "95409fb37faaf283ff6e9e98354ecdeb0b10b8da9c0d12128b4e5216102d4f8c"
+      }
+    },
+    "BH04842": {
+      "new": {
+        "paragraphs": "b6e77e7263bf62881688f83bde540fbecfff7d8cd889f4abf35f74f9b1a396c4",
+        "tokens": 195,
+        "words": "ba6e01aff0071077fbdebe950906acbc4b7d36b5f9bfe08e2897306fa45ccf6c"
+      },
+      "old": {
+        "paragraphs": "b6e77e7263bf62881688f83bde540fbecfff7d8cd889f4abf35f74f9b1a396c4",
+        "tokens": 195,
+        "words": "ba6e01aff0071077fbdebe950906acbc4b7d36b5f9bfe08e2897306fa45ccf6c"
+      }
+    },
+    "BH04856": {
+      "new": {
+        "paragraphs": "f72d8a67749c80849a5670ebbfb44a829e1f5ae9850a6c105e0ee8f66f80f249",
+        "tokens": 195,
+        "words": "b8be455309d785330db94a2eea3d23cc2f224ca66e27dd5b0074a7481ea1a50e"
+      },
+      "old": {
+        "paragraphs": "f72d8a67749c80849a5670ebbfb44a829e1f5ae9850a6c105e0ee8f66f80f249",
+        "tokens": 195,
+        "words": "b8be455309d785330db94a2eea3d23cc2f224ca66e27dd5b0074a7481ea1a50e"
+      }
+    },
+    "BH05033": {
+      "new": {
+        "paragraphs": "805df97be78ac32da5b71487bc06c92eb29f82e17d42d8ced112210f50d75774",
+        "tokens": 175,
+        "words": "7144ab69f71cc3d127c963f3bb1e5d1f93a6db7e160a2a946364f7970ec3f11b"
+      },
+      "old": {
+        "paragraphs": "805df97be78ac32da5b71487bc06c92eb29f82e17d42d8ced112210f50d75774",
+        "tokens": 175,
+        "words": "7144ab69f71cc3d127c963f3bb1e5d1f93a6db7e160a2a946364f7970ec3f11b"
+      }
+    },
+    "BH05279": {
+      "new": {
+        "paragraphs": "8500a34ec68280cb1481e4851282a9720d24c49d24bc22e2db63f41531555c38",
+        "tokens": 170,
+        "words": "105c4bd14992a550ffd39cc617e243d13fe147d33b889a1a571e696410e71a0b"
+      }
+    },
+    "BH05884": {
+      "new": {
+        "paragraphs": "c711de9c45f262c191c8b0f4409b6adac49417a7bda3dd3273bde1856616c09f",
+        "tokens": 159,
+        "words": "decbe18cf83a8656efc881e7138e513c9283193748bca911c9d50a44d9128598"
+      },
+      "old": {
+        "paragraphs": "c711de9c45f262c191c8b0f4409b6adac49417a7bda3dd3273bde1856616c09f",
+        "tokens": 159,
+        "words": "decbe18cf83a8656efc881e7138e513c9283193748bca911c9d50a44d9128598"
+      }
+    },
+    "BH06093": {
+      "new": {
+        "paragraphs": "3c99a13f45d748b588bf742cecc58c69e1a349a52de54b553a84ddef25c0133f",
+        "tokens": 156,
+        "words": "89fdf6271ef61b473cb1d77552bedf6ecf7a7bef27c12f9f99481f3800c88cf2"
+      }
+    },
+    "BH06811": {
+      "new": {
+        "paragraphs": "7c21155f92fd905ca6c33eb185118bee7a4867ff7860f572ff0546af2020b619",
+        "tokens": 143,
+        "words": "562a020395e0346ac000fbb0c2a01be30eb19cc10486a173facd357248ae3839"
+      }
+    },
+    "BH07246": {
+      "new": {
+        "paragraphs": "1a0e36efb833ca55b7c17a2134b61b42c5f9e19da32003deae9a1ecc5d849116",
+        "tokens": 131,
+        "words": "007ed4b7481127219f37b3eb6d6f784269ffea90ce20a53321a1ba5fac42699c"
+      },
+      "old": {
+        "paragraphs": "1a0e36efb833ca55b7c17a2134b61b42c5f9e19da32003deae9a1ecc5d849116",
+        "tokens": 131,
+        "words": "007ed4b7481127219f37b3eb6d6f784269ffea90ce20a53321a1ba5fac42699c"
+      }
+    },
+    "BH08352": {
+      "new": {
+        "paragraphs": "dcb4d12bd09f29a0b706257f1689b40af3de835509e2d3f622655afa013926d2",
+        "tokens": 120,
+        "words": "a9b517bab0d573775d233b395ea3c2d783f72228bf6f31bf3cfb7a379c00c903"
+      },
+      "old": {
+        "paragraphs": "dcb4d12bd09f29a0b706257f1689b40af3de835509e2d3f622655afa013926d2",
+        "tokens": 120,
+        "words": "a9b517bab0d573775d233b395ea3c2d783f72228bf6f31bf3cfb7a379c00c903"
+      }
+    },
+    "BH08753": {
+      "new": {
+        "paragraphs": "9ca4e517d4d0f5364175fc549a3fbdcdd0284bbee6dd6d5878f4fd907c2b4d08",
+        "tokens": 92,
+        "words": "c655bc321b10f01de028dfefd04b095030d5bb268c1368220d894a496ed1d2f9"
+      }
+    },
+    "BH09187": {
+      "new": {
+        "paragraphs": "e5fbe0e788872e35f1e5daa5e029e197b5b7a77e0ea2e9ee57fc515e936f05f9",
+        "tokens": 93,
+        "words": "8ae5272a067b6d586278a427ec9518ba886922d558fa937447902cb86c301fcb"
+      },
+      "old": {
+        "paragraphs": "e5fbe0e788872e35f1e5daa5e029e197b5b7a77e0ea2e9ee57fc515e936f05f9",
+        "tokens": 93,
+        "words": "8ae5272a067b6d586278a427ec9518ba886922d558fa937447902cb86c301fcb"
+      }
+    },
+    "BH09507": {
+      "new": {
+        "paragraphs": "51ea6442d890e8d67ca6568e4f3113be510196f3357fd720c2bba42ce89d80d2",
+        "tokens": 91,
+        "words": "672ec50778ebe209cf40019ad47f5bbbedc1379fbe511445c1e298fc61b59189"
+      },
+      "old": {
+        "paragraphs": "51ea6442d890e8d67ca6568e4f3113be510196f3357fd720c2bba42ce89d80d2",
+        "tokens": 91,
+        "words": "672ec50778ebe209cf40019ad47f5bbbedc1379fbe511445c1e298fc61b59189"
+      }
+    },
+    "BH10312": {
+      "new": {
+        "paragraphs": "215dc41cea404f5e88e37b495a557c511cd7babd0218404abedc73c1a2c6e6c9",
+        "tokens": 78,
+        "words": "2e83b7ac034033c135a96225c5d7453b19577db9985510ca281bc7cf6828d5f2"
+      },
+      "old": {
+        "paragraphs": "215dc41cea404f5e88e37b495a557c511cd7babd0218404abedc73c1a2c6e6c9",
+        "tokens": 78,
+        "words": "2e83b7ac034033c135a96225c5d7453b19577db9985510ca281bc7cf6828d5f2"
+      }
+    }
+  },
+  "selected": {
+    "alternate": {
+      "edits": [],
+      "library_words": 115,
+      "matched": 115,
+      "record_words": 115
+    },
+    "five": {
+      "edits": [
+        {
+          "from_inventory": "التبيان",
+          "from_library": "البيان",
+          "inventory": [
+            "3.8"
+          ],
+          "library": "55-55",
+          "operation": "replace"
+        }
+      ],
+      "library_words": 101,
+      "matched": 100,
+      "record_words": 117
+    },
+    "prayer": {
+      "edits": [
+        {
+          "from_inventory": "كلشيء",
+          "from_library": "كل شيء",
+          "inventory": [
+            "2.28"
+          ],
+          "library": "27-28",
+          "operation": "replace"
+        },
+        {
+          "from_inventory": "حقائق",
+          "from_library": "حقايق",
+          "inventory": [
+            "2.39"
+          ],
+          "library": "39-39",
+          "operation": "replace"
+        },
+        {
+          "from_inventory": "يعرج",
+          "from_library": "يتعارج",
+          "inventory": [
+            "2.48"
+          ],
+          "library": "48-48",
+          "operation": "replace"
+        },
+        {
+          "from_inventory": "البيان ينسبان",
+          "from_library": "التبيان ينسب",
+          "inventory": [
+            "2.69",
+            "2.70"
+          ],
+          "library": "69-70",
+          "operation": "replace"
+        },
+        {
+          "from_inventory": "يليقان",
+          "from_library": "يليق",
+          "inventory": [
+            "2.74"
+          ],
+          "library": "74-74",
+          "operation": "replace"
+        }
+      ],
+      "library_words": 76,
+      "matched": 69,
+      "record_words": 76
+    },
+    "spacing": {
+      "1.attached": {
+        "lengths": [
+          14,
+          12,
+          10,
+          14,
+          14,
+          14
+        ],
+        "noun_slots": [
+          43,
+          53
+        ]
+      },
+      "1.separate": {
+        "lengths": [
+          15,
+          13,
+          12,
+          15,
+          15,
+          15
+        ],
+        "noun_slots": [
+          47,
+          58
+        ]
+      },
+      "2.attached": {
+        "lengths": [
+          14,
+          12,
+          10,
+          14,
+          14,
+          14
+        ],
+        "noun_slots": [
+          40,
+          50
+        ]
+      },
+      "2.separate": {
+        "lengths": [
+          15,
+          13,
+          12,
+          15,
+          15,
+          15
+        ],
+        "noun_slots": [
+          44,
+          55
+        ]
+      }
+    }
+  },
+  "works": 11679
+}

@@ -1,0 +1,703 @@
+{
+  "options": {
+    "34": {
+      "n": 182,
+      "n202": [
+        "علي محمد",
+        "علي نبيل"
+      ],
+      "exact_reverse": [
+        "علي محمد"
+      ]
+    },
+    "43": {
+      "n": 182,
+      "n202": [
+        "محمد علي",
+        "نبيل علي"
+      ],
+      "exact_reverse": [
+        "محمد علي"
+      ]
+    },
+    "coupled": [
+      [
+        "علي محمد",
+        "حسين علي"
+      ]
+    ]
+  },
+  "counts": {
+    "BB_close": 18,
+    "BH_explicit": 1,
+    "BH_close": 6,
+    "BH_far": 3,
+    "BB_far": 7,
+    "BB_explicit": 7
+  },
+  "paragraphs": 35,
+  "pairs": [
+    {
+      "pin": "BB00019",
+      "paragraph": 35,
+      "slot1": 12,
+      "slot2": 14,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 1,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "question"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00019",
+      "paragraph": 38,
+      "slot1": 15,
+      "slot2": 18,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00019",
+      "paragraph": 54,
+      "slot1": 5,
+      "slot2": 12,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 6,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form",
+        "question"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH09581",
+      "paragraph": 2,
+      "slot1": 35,
+      "slot2": 37,
+      "word1": "تثليث",
+      "word2": "تربيع",
+      "gap": 1,
+      "direction": [
+        "قبل"
+      ],
+      "kind": "explicit",
+      "cues": [],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00226",
+      "paragraph": 10,
+      "slot1": 70,
+      "slot2": 73,
+      "word1": "تثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00318",
+      "paragraph": 6,
+      "slot1": 19,
+      "slot2": 22,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form",
+        "day"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00002",
+      "paragraph": 747,
+      "slot1": 10,
+      "slot2": 14,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 3,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00002",
+      "paragraph": 870,
+      "slot1": 30,
+      "slot2": 36,
+      "word1": "المربع",
+      "word2": "المثلث",
+      "gap": 5,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BB00002",
+      "paragraph": 2244,
+      "slot1": 20,
+      "slot2": 28,
+      "word1": "المربع",
+      "word2": "المثلث",
+      "gap": 7,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form",
+        "day"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BB00002",
+      "paragraph": 2255,
+      "slot1": 5,
+      "slot2": 9,
+      "word1": "المثلث",
+      "word2": "مربعا",
+      "gap": 3,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name",
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00007",
+      "paragraph": 99,
+      "slot1": 107,
+      "slot2": 114,
+      "word1": "مثلثه",
+      "word2": "مربعه",
+      "gap": 6,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00007",
+      "paragraph": 163,
+      "slot1": 6,
+      "slot2": 9,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH00076",
+      "paragraph": 31,
+      "slot1": 90,
+      "slot2": 93,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BH00784",
+      "paragraph": 3,
+      "slot1": 25,
+      "slot2": 28,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH01201",
+      "paragraph": 2,
+      "slot1": 51,
+      "slot2": 63,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 11,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BH01201",
+      "paragraph": 2,
+      "slot1": 51,
+      "slot2": 77,
+      "word1": "التثليث",
+      "word2": "لمربع",
+      "gap": 25,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00008",
+      "paragraph": 288,
+      "slot1": 21,
+      "slot2": 24,
+      "word1": "بتثليثه",
+      "word2": "وتربيعه",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00008",
+      "paragraph": 627,
+      "slot1": 12,
+      "slot2": 32,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 19,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00008",
+      "paragraph": 627,
+      "slot1": 12,
+      "slot2": 38,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 25,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00008",
+      "paragraph": 627,
+      "slot1": 21,
+      "slot2": 32,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 10,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00008",
+      "paragraph": 627,
+      "slot1": 21,
+      "slot2": 38,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 16,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00032",
+      "paragraph": 7,
+      "slot1": 107,
+      "slot2": 113,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 5,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name",
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00032",
+      "paragraph": 8,
+      "slot1": 89,
+      "slot2": 92,
+      "word1": "التربيع",
+      "word2": "المثلث",
+      "gap": 2,
+      "direction": [
+        "قبل"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "name",
+        "letter",
+        "form",
+        "question"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BH00084",
+      "paragraph": 19,
+      "slot1": 39,
+      "slot2": 42,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH00335",
+      "paragraph": 11,
+      "slot1": 11,
+      "slot2": 14,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "letter",
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00084",
+      "paragraph": 5,
+      "slot1": 8,
+      "slot2": 14,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 5,
+      "direction": [
+        "بعد"
+      ],
+      "kind": "explicit",
+      "cues": [],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00022",
+      "paragraph": 37,
+      "slot1": 32,
+      "slot2": 35,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00003",
+      "paragraph": 1764,
+      "slot1": 67,
+      "slot2": 70,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 2,
+      "direction": [
+        "قبل"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "letter",
+        "day"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00003",
+      "paragraph": 1765,
+      "slot1": 7,
+      "slot2": 9,
+      "word1": "التثليت",
+      "word2": "التربيع",
+      "gap": 1,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "letter",
+        "form",
+        "day"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00003",
+      "paragraph": 3096,
+      "slot1": 56,
+      "slot2": 58,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 1,
+      "direction": [
+        "قبل"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "letter"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00003",
+      "paragraph": 4219,
+      "slot1": 35,
+      "slot2": 37,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 1,
+      "direction": [
+        "قبل"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "letter"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00023",
+      "paragraph": 27,
+      "slot1": 18,
+      "slot2": 21,
+      "word1": "المثلث",
+      "word2": "المربع",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name",
+        "letter",
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00416",
+      "paragraph": 4,
+      "slot1": 54,
+      "slot2": 57,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 2,
+      "direction": [
+        "بعد"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH01363",
+      "paragraph": 6,
+      "slot1": 18,
+      "slot2": 21,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 2,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BB00014",
+      "paragraph": 82,
+      "slot1": 16,
+      "slot2": 18,
+      "word1": "المثلث",
+      "word2": "التربيع",
+      "gap": 1,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form",
+        "seven"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00014",
+      "paragraph": 84,
+      "slot1": 39,
+      "slot2": 68,
+      "word1": "المثلث",
+      "word2": "التربيع",
+      "gap": 28,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form",
+        "day"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00014",
+      "paragraph": 84,
+      "slot1": 47,
+      "slot2": 68,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 20,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "form",
+        "day"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00014",
+      "paragraph": 120,
+      "slot1": 4,
+      "slot2": 11,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 6,
+      "direction": [
+        "بعد"
+      ],
+      "kind": "explicit",
+      "cues": [
+        "name",
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BB00014",
+      "paragraph": 120,
+      "slot1": 4,
+      "slot2": 33,
+      "word1": "التربيع",
+      "word2": "المثلث",
+      "gap": 28,
+      "direction": [
+        "بعد"
+      ],
+      "kind": "far",
+      "cues": [
+        "name",
+        "letter",
+        "form"
+      ],
+      "prediction": null
+    },
+    {
+      "pin": "BB00074",
+      "paragraph": 27,
+      "slot1": 69,
+      "slot2": 71,
+      "word1": "التثليث",
+      "word2": "التربيع",
+      "gap": 1,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "form"
+      ],
+      "prediction": "علي محمد"
+    },
+    {
+      "pin": "BH00132",
+      "paragraph": 10,
+      "slot1": 178,
+      "slot2": 180,
+      "word1": "التربيع",
+      "word2": "التثليث",
+      "gap": 1,
+      "direction": [],
+      "kind": "close",
+      "cues": [
+        "name"
+      ],
+      "prediction": "محمد علي"
+    },
+    {
+      "pin": "BH00132",
+      "paragraph": 10,
+      "slot1": 178,
+      "slot2": 194,
+      "word1": "التربيع",
+      "word2": "المثلث",
+      "gap": 15,
+      "direction": [],
+      "kind": "far",
+      "cues": [
+        "name"
+      ],
+      "prediction": null
+    }
+  ]
+}

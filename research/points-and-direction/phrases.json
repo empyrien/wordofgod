@@ -1,0 +1,227 @@
+{
+  "observed": {
+    "near": {
+      "equal": 4343,
+      "opposite": 21278,
+      "same": 26772,
+      "types": 3705,
+      "y": 80
+    },
+    "senses_short_1": {
+      "eligible": 7,
+      "hits": 0
+    },
+    "senses_short_2": {
+      "eligible": 38,
+      "hits": 1
+    },
+    "senses_short_3": {
+      "eligible": 22,
+      "hits": 0
+    },
+    "senses_short_N": {
+      "eligible": 8,
+      "hits": 0
+    },
+    "senses_short_all": {
+      "eligible": 121,
+      "hits": 1
+    },
+    "senses_short_inflected": {
+      "eligible": 16,
+      "hits": 0
+    },
+    "senses_short_persian": {
+      "eligible": 30,
+      "hits": 0
+    },
+    "senses_strict_1": {
+      "eligible": 1,
+      "hits": 0
+    },
+    "senses_strict_2": {
+      "eligible": 11,
+      "hits": 1
+    },
+    "senses_strict_3": {
+      "eligible": 4,
+      "hits": 0
+    },
+    "senses_strict_N": {
+      "eligible": 1,
+      "hits": 0
+    },
+    "senses_strict_all": {
+      "eligible": 28,
+      "hits": 1
+    },
+    "senses_strict_inflected": {
+      "eligible": 7,
+      "hits": 0
+    },
+    "senses_strict_persian": {
+      "eligible": 4,
+      "hits": 0
+    },
+    "short": {
+      "hits": 4,
+      "hits_poss": 1,
+      "poss": 107,
+      "total": 5266
+    },
+    "strict": {
+      "hits": 1,
+      "hits_poss": 1,
+      "poss": 60,
+      "total": 1574
+    }
+  },
+  "shuffle": {
+    "all": {
+      "comparison": {
+        "length_final": {
+          "at_least": 7534,
+          "distribution": {
+            "0": 2465,
+            "1": 3455,
+            "2": 2397,
+            "3": 1117,
+            "4": 401,
+            "5": 128,
+            "6": 31,
+            "7": 5
+          },
+          "mean": 1.406641,
+          "movable": 6268
+        },
+        "phrase": {
+          "at_least": 7325,
+          "distribution": {
+            "0": 2674,
+            "1": 3602,
+            "2": 2281,
+            "3": 1032,
+            "4": 305,
+            "5": 93,
+            "6": 12
+          },
+          "mean": 1.30183,
+          "movable": 1574
+        },
+        "within": {
+          "at_least": 9999,
+          "distribution": {
+            "1": 5053,
+            "2": 4946
+          },
+          "mean": 1.494649,
+          "movable": 654
+        }
+      },
+      "draws": 9999,
+      "eligible": 1574,
+      "hits": 1
+    },
+    "poss": {
+      "comparison": {
+        "length_final": {
+          "at_least": 436,
+          "distribution": {
+            "0": 9563,
+            "1": 429,
+            "2": 7
+          },
+          "mean": 0.044304,
+          "movable": 216
+        },
+        "phrase": {
+          "at_least": 654,
+          "distribution": {
+            "0": 9345,
+            "1": 638,
+            "2": 16
+          },
+          "mean": 0.067007,
+          "movable": 60
+        },
+        "within": {
+          "at_least": 9999,
+          "distribution": {
+            "1": 9999
+          },
+          "mean": 1.0,
+          "movable": 10
+        }
+      },
+      "draws": 9999,
+      "eligible": 60,
+      "hits": 1
+    },
+    "senses_2": {
+      "comparison": {
+        "length_final": {
+          "at_least": 3032,
+          "distribution": {
+            "0": 6967,
+            "1": 3032
+          },
+          "mean": 0.30323,
+          "movable": 20
+        },
+        "phrase": {
+          "at_least": 942,
+          "distribution": {
+            "0": 9057,
+            "1": 942
+          },
+          "mean": 0.094209,
+          "movable": 11
+        },
+        "within": {
+          "at_least": 9999,
+          "distribution": {
+            "1": 9999
+          },
+          "mean": 1.0,
+          "movable": 0
+        }
+      },
+      "draws": 9999,
+      "eligible": 11,
+      "hits": 1
+    },
+    "senses_all": {
+      "comparison": {
+        "length_final": {
+          "at_least": 251,
+          "distribution": {
+            "0": 9748,
+            "1": 251
+          },
+          "mean": 0.025103,
+          "movable": 71
+        },
+        "phrase": {
+          "at_least": 382,
+          "distribution": {
+            "0": 9617,
+            "1": 382
+          },
+          "mean": 0.038204,
+          "movable": 28
+        },
+        "within": {
+          "at_least": 9999,
+          "distribution": {
+            "1": 9999
+          },
+          "mean": 1.0,
+          "movable": 0
+        }
+      },
+      "draws": 9999,
+      "eligible": 28,
+      "hits": 1
+    }
+  }
+}

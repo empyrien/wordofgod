@@ -1,0 +1,175 @@
+{
+  "counts": {
+    "all_onsets": {
+      "any_new_start": 222,
+      "at_16": 2,
+      "at_8": 45,
+      "exact_five": 0,
+      "exact_four": 38,
+      "extra_value_or_start": 294,
+      "include_five": 0,
+      "include_four": 38,
+      "trials": 23832
+    },
+    "joint": {
+      "any_new_start": 503,
+      "at_16": 0,
+      "at_8": 121,
+      "exact_five": 0,
+      "exact_four": 119,
+      "extra_value_or_start": 503,
+      "include_five": 0,
+      "include_four": 121,
+      "trials": 8833
+    },
+    "known_column_five": {
+      "any_new_start": 3,
+      "at_16": 0,
+      "at_8": 1,
+      "exact_five": 0,
+      "exact_four": 1,
+      "extra_value_or_start": 3,
+      "include_five": 0,
+      "include_four": 1,
+      "trials": 73
+    },
+    "known_column_seven": {
+      "any_new_start": 2,
+      "at_16": 0,
+      "at_8": 0,
+      "exact_five": 0,
+      "exact_four": 0,
+      "extra_value_or_start": 2,
+      "include_five": 0,
+      "include_four": 0,
+      "trials": 121
+    },
+    "row_six": {
+      "any_new_start": 23,
+      "at_16": 0,
+      "at_8": 5,
+      "exact_five": 0,
+      "exact_four": 5,
+      "extra_value_or_start": 25,
+      "include_five": 0,
+      "include_four": 5,
+      "trials": 1324
+    }
+  },
+  "grids": {
+    "ideal_first_words": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ]
+    },
+    "ideal_pi": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ]
+    },
+    "ideal_printed": {
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ]
+    },
+    "interleaved": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    },
+    "interleaved_words_only": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    },
+    "pi_direct": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    },
+    "pi_mixed": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    },
+    "pi_reverse": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    },
+    "pi_reverse_words_only": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "4": [
+        240
+      ],
+      "8": [
+        320
+      ]
+    }
+  }
+}

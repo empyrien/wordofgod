@@ -1,0 +1,3207 @@
+{
+  "note": "Different halves only except where marked. Bag is identical letters in any order. Prefix requires same three initial letters. Window controls by half length 5, 6 and 7. First bin uses whole words. Second bin adds only the extra outer endpoints available by splitting after first waw. Paragraph bounded, no boundary constraint at midpoint. Each example has work, paragraph, first normalized letter (1 based), hash. Only first representatives of up to 200 distinct strings per label. Type counts are positions, distinct strings, maximum frequency. A waw may belong to the spelling of a word.",
+  "inside": {
+    "1": [
+      [
+        1,
+        "ل",
+        30
+      ],
+      [
+        2,
+        "م",
+        40
+      ],
+      [
+        3,
+        "ي",
+        10
+      ],
+      [
+        4,
+        "ل",
+        30
+      ],
+      [
+        5,
+        "د",
+        4
+      ],
+      [
+        6,
+        "و",
+        6
+      ],
+      [
+        7,
+        "ل",
+        30
+      ],
+      [
+        8,
+        "م",
+        40
+      ],
+      [
+        9,
+        "ي",
+        10
+      ],
+      [
+        10,
+        "و",
+        6
+      ],
+      [
+        11,
+        "ل",
+        30
+      ],
+      [
+        12,
+        "د",
+        4
+      ]
+    ],
+    "2": [
+      [
+        1,
+        "لم",
+        70
+      ],
+      [
+        2,
+        "مي",
+        50
+      ],
+      [
+        3,
+        "يل",
+        40
+      ],
+      [
+        4,
+        "لد",
+        34
+      ],
+      [
+        5,
+        "دو",
+        10
+      ],
+      [
+        6,
+        "ول",
+        36
+      ],
+      [
+        7,
+        "لم",
+        70
+      ],
+      [
+        8,
+        "مي",
+        50
+      ],
+      [
+        9,
+        "يو",
+        16
+      ],
+      [
+        10,
+        "ول",
+        36
+      ],
+      [
+        11,
+        "لد",
+        34
+      ]
+    ],
+    "3": [
+      [
+        1,
+        "لمي",
+        80
+      ],
+      [
+        2,
+        "ميل",
+        80
+      ],
+      [
+        3,
+        "يلد",
+        44
+      ],
+      [
+        4,
+        "لدو",
+        40
+      ],
+      [
+        5,
+        "دول",
+        40
+      ],
+      [
+        6,
+        "ولم",
+        76
+      ],
+      [
+        7,
+        "لمي",
+        80
+      ],
+      [
+        8,
+        "ميو",
+        56
+      ],
+      [
+        9,
+        "يول",
+        46
+      ],
+      [
+        10,
+        "ولد",
+        40
+      ]
+    ],
+    "4": [
+      [
+        1,
+        "لميل",
+        110
+      ],
+      [
+        2,
+        "ميلد",
+        84
+      ],
+      [
+        3,
+        "يلدو",
+        50
+      ],
+      [
+        4,
+        "لدول",
+        70
+      ],
+      [
+        5,
+        "دولم",
+        80
+      ],
+      [
+        6,
+        "ولمي",
+        86
+      ],
+      [
+        7,
+        "لميو",
+        86
+      ],
+      [
+        8,
+        "ميول",
+        86
+      ],
+      [
+        9,
+        "يولد",
+        50
+      ]
+    ],
+    "5": [
+      [
+        1,
+        "لميلد",
+        114
+      ],
+      [
+        2,
+        "ميلدو",
+        90
+      ],
+      [
+        3,
+        "يلدول",
+        80
+      ],
+      [
+        4,
+        "لدولم",
+        110
+      ],
+      [
+        5,
+        "دولمي",
+        90
+      ],
+      [
+        6,
+        "ولميو",
+        92
+      ],
+      [
+        7,
+        "لميول",
+        116
+      ],
+      [
+        8,
+        "ميولد",
+        90
+      ]
+    ],
+    "6": [
+      [
+        1,
+        "لميلدو",
+        120
+      ],
+      [
+        2,
+        "ميلدول",
+        120
+      ],
+      [
+        3,
+        "يلدولم",
+        120
+      ],
+      [
+        4,
+        "لدولمي",
+        120
+      ],
+      [
+        5,
+        "دولميو",
+        96
+      ],
+      [
+        6,
+        "ولميول",
+        122
+      ],
+      [
+        7,
+        "لميولد",
+        120
+      ]
+    ],
+    "7": [
+      [
+        1,
+        "لميلدول",
+        150
+      ],
+      [
+        2,
+        "ميلدولم",
+        160
+      ],
+      [
+        3,
+        "يلدولمي",
+        130
+      ],
+      [
+        4,
+        "لدولميو",
+        126
+      ],
+      [
+        5,
+        "دولميول",
+        126
+      ],
+      [
+        6,
+        "ولميولد",
+        126
+      ]
+    ],
+    "8": [
+      [
+        1,
+        "لميلدولم",
+        190
+      ],
+      [
+        2,
+        "ميلدولمي",
+        170
+      ],
+      [
+        3,
+        "يلدولميو",
+        136
+      ],
+      [
+        4,
+        "لدولميول",
+        156
+      ],
+      [
+        5,
+        "دولميولد",
+        130
+      ]
+    ],
+    "9": [
+      [
+        1,
+        "لميلدولمي",
+        200
+      ],
+      [
+        2,
+        "ميلدولميو",
+        176
+      ],
+      [
+        3,
+        "يلدولميول",
+        166
+      ],
+      [
+        4,
+        "لدولميولد",
+        160
+      ]
+    ],
+    "10": [
+      [
+        1,
+        "لميلدولميو",
+        206
+      ],
+      [
+        2,
+        "ميلدولميول",
+        206
+      ],
+      [
+        3,
+        "يلدولميولد",
+        170
+      ]
+    ],
+    "11": [
+      [
+        1,
+        "لميلدولميول",
+        236
+      ],
+      [
+        2,
+        "ميلدولميولد",
+        210
+      ]
+    ],
+    "12": [
+      [
+        1,
+        "لميلدولميولد",
+        240
+      ]
+    ]
+  },
+  "simple": {
+    "individual": {
+      "counts": {
+        "all": {
+          "eligible": 6236,
+          "even": 3075,
+          "different": 3075,
+          "prefix": 9,
+          "sum_near5": 28,
+          "sum": 6,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        },
+        "length_at_least12": {
+          "eligible": 6046,
+          "even": 2977,
+          "different": 2977,
+          "prefix": 9,
+          "sum_near5": 25,
+          "sum": 6,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        },
+        "length12": {
+          "eligible": 79,
+          "even": 79,
+          "different": 79,
+          "prefix": 4,
+          "sum_near5": 1,
+          "sum": 1,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        }
+      },
+      "hits": {
+        "sum": [
+          [
+            "15.58",
+            26
+          ],
+          [
+            "16.107",
+            62
+          ],
+          [
+            "30.10",
+            60
+          ],
+          [
+            "31.3",
+            16
+          ],
+          [
+            "51.32",
+            26
+          ],
+          [
+            "112.3",
+            12
+          ]
+        ],
+        "bag": [
+          [
+            "112.3",
+            12
+          ]
+        ]
+      }
+    },
+    "pairs_within": {
+      "counts": {
+        "all": {
+          "eligible": 6122,
+          "even": 3094,
+          "different": 3094,
+          "prefix": 45,
+          "sum_near5": 10
+        },
+        "length_at_least12": {
+          "eligible": 6121,
+          "even": 3094,
+          "different": 3094,
+          "prefix": 45,
+          "sum_near5": 10
+        },
+        "length12": {
+          "eligible": 1,
+          "even": 1,
+          "different": 1
+        }
+      },
+      "hits": {}
+    },
+    "pairs_across": {
+      "counts": {
+        "all": {
+          "eligible": 113,
+          "even": 55,
+          "different": 55,
+          "sum_near5": 1
+        },
+        "length_at_least12": {
+          "eligible": 113,
+          "even": 55,
+          "different": 55,
+          "sum_near5": 1
+        }
+      },
+      "hits": {}
+    },
+    "six": {
+      "counts": {
+        "word": {
+          "six": 19697,
+          "sum": 21,
+          "same": 1
+        },
+        "waw": {
+          "six": 24707,
+          "sum": 26,
+          "same": 3
+        },
+        "letter": {
+          "six": 299575,
+          "sum": 555,
+          "same": 10
+        }
+      },
+      "locations": {
+        "letter": [
+          [
+            "3.47",
+            17
+          ],
+          [
+            "12.54",
+            45
+          ],
+          [
+            "14.41",
+            16
+          ],
+          [
+            "50.29",
+            11
+          ],
+          [
+            "71.28",
+            13
+          ],
+          [
+            "112.3",
+            1
+          ],
+          [
+            "112.3",
+            2
+          ],
+          [
+            "112.3",
+            3
+          ],
+          [
+            "112.3",
+            4
+          ],
+          [
+            "112.3",
+            7
+          ]
+        ],
+        "word": [
+          [
+            "112.3",
+            3
+          ]
+        ],
+        "waw": [
+          [
+            "112.3",
+            1
+          ],
+          [
+            "112.3",
+            3
+          ],
+          [
+            "112.3",
+            7
+          ]
+        ]
+      }
+    },
+    "halves": {
+      "1": {
+        "same": false,
+        "left": 30,
+        "right": 210
+      },
+      "2": {
+        "same": false,
+        "left": 70,
+        "right": 170
+      },
+      "3": {
+        "same": false,
+        "left": 80,
+        "right": 160
+      },
+      "4": {
+        "same": false,
+        "left": 110,
+        "right": 130
+      },
+      "5": {
+        "same": false,
+        "left": 114,
+        "right": 126
+      },
+      "6": {
+        "same": true,
+        "left": 120,
+        "right": 120
+      },
+      "7": {
+        "same": false,
+        "left": 150,
+        "right": 90
+      },
+      "8": {
+        "same": false,
+        "left": 190,
+        "right": 50
+      },
+      "9": {
+        "same": false,
+        "left": 200,
+        "right": 40
+      },
+      "10": {
+        "same": false,
+        "left": 206,
+        "right": 34
+      },
+      "11": {
+        "same": false,
+        "left": 236,
+        "right": 4
+      }
+    },
+    "moves": [
+      [
+        6,
+        4,
+        "و"
+      ]
+    ],
+    "windows": {
+      "5": [
+        {
+          "counts": {
+            "windows": 16875,
+            "near5": 365,
+            "sum_including_identity": 42,
+            "sum": 38,
+            "near120": 21,
+            "different_bag": 4,
+            "identical": 4
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        },
+        {
+          "counts": {
+            "windows": 4170,
+            "near5": 78,
+            "sum_including_identity": 9,
+            "sum": 9,
+            "near120": 3,
+            "different_bag": 1,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "si27.50",
+                1,
+                2,
+                "5e9c7b661e282dc"
+              ]
+            ],
+            "waw_other": [
+              [
+                "si27.50",
+                1,
+                2,
+                "5e9c7b661e282dc"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 19697,
+            "windows": 15591,
+            "near5": 200,
+            "sum_including_identity": 26,
+            "sum": 25,
+            "half120": 21,
+            "near120": 14,
+            "identical": 1,
+            "different_bag": 2,
+            "both120": 1,
+            "different_bag120": 1,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "verbatim": 1,
+            "waw_prefix": 1,
+            "halfbag": 1
+          },
+          "cases": {
+            "twice120": [
+              [
+                "si112.3",
+                1,
+                1,
+                "4451d1e77083114"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "si112.3",
+                1,
+                1,
+                "4451d1e77083114"
+              ]
+            ],
+            "halfbag": [
+              [
+                "si112.3",
+                1,
+                3,
+                "2f3db857fdd5e7d"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              1,
+              1,
+              1
+            ],
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "halfbag": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "half": 5010,
+            "windows": 4172,
+            "near5": 72,
+            "sum_including_identity": 6,
+            "sum": 6,
+            "half120": 5,
+            "near120": 7,
+            "halfbag": 2
+          },
+          "cases": {
+            "halfbag": [
+              [
+                "si112.3",
+                1,
+                1,
+                "02638ff2fcd8472"
+              ],
+              [
+                "si112.3",
+                1,
+                7,
+                "b33285a6cd1598c"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "halfbag": [
+              2,
+              2,
+              1
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 14880,
+            "near5": 190,
+            "sum_including_identity": 18,
+            "sum": 18,
+            "near120": 8
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        },
+        {
+          "counts": {
+            "windows": 4002,
+            "near5": 78,
+            "sum_including_identity": 3,
+            "sum": 3,
+            "different_bag": 1,
+            "near120": 2,
+            "both120": 1
+          },
+          "cases": {
+            "twice120": [
+              [
+                "si17.6",
+                1,
+                22,
+                "9c38464321d941e"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "uthmani": {
+    "individual": {
+      "counts": {
+        "all": {
+          "eligible": 6236,
+          "even": 3160,
+          "different": 3160,
+          "prefix": 9,
+          "sum_near5": 24,
+          "sum": 4,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        },
+        "length_at_least12": {
+          "eligible": 6016,
+          "even": 3055,
+          "different": 3055,
+          "prefix": 9,
+          "sum_near5": 21,
+          "sum": 4,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        },
+        "length12": {
+          "eligible": 78,
+          "even": 78,
+          "different": 78,
+          "prefix": 3,
+          "sum": 1,
+          "bag": 1,
+          "move": 1,
+          "bag_prefix": 1,
+          "move_prefix": 1,
+          "waw_prefix": 1
+        }
+      },
+      "hits": {
+        "sum": [
+          [
+            "15.58",
+            26
+          ],
+          [
+            "31.3",
+            16
+          ],
+          [
+            "51.32",
+            26
+          ],
+          [
+            "112.3",
+            12
+          ]
+        ],
+        "bag": [
+          [
+            "112.3",
+            12
+          ]
+        ]
+      }
+    },
+    "pairs_within": {
+      "counts": {
+        "all": {
+          "eligible": 6122,
+          "even": 3037,
+          "different": 3037,
+          "sum_near5": 12,
+          "sum": 4,
+          "prefix": 26
+        },
+        "length_at_least12": {
+          "eligible": 6121,
+          "even": 3037,
+          "different": 3037,
+          "sum_near5": 12,
+          "sum": 4,
+          "prefix": 26
+        },
+        "length12": {
+          "eligible": 1,
+          "even": 1,
+          "different": 1
+        }
+      },
+      "hits": {
+        "sum": [
+          [
+            [
+              "8.51",
+              "8.52"
+            ],
+            110
+          ],
+          [
+            [
+              "39.63",
+              "39.64"
+            ],
+            86
+          ],
+          [
+            [
+              "43.28",
+              "43.29"
+            ],
+            72
+          ],
+          [
+            [
+              "85.17",
+              "85.18"
+            ],
+            26
+          ]
+        ]
+      }
+    },
+    "pairs_across": {
+      "counts": {
+        "all": {
+          "eligible": 113,
+          "even": 56,
+          "different": 56,
+          "sum_near5": 1
+        },
+        "length_at_least12": {
+          "eligible": 113,
+          "even": 56,
+          "different": 56,
+          "sum_near5": 1
+        }
+      },
+      "hits": {}
+    },
+    "six": {
+      "counts": {
+        "word": {
+          "six": 20436,
+          "sum": 19,
+          "same": 1
+        },
+        "waw": {
+          "six": 25593,
+          "sum": 25,
+          "same": 3
+        },
+        "letter": {
+          "six": 294252,
+          "sum": 508,
+          "same": 10
+        }
+      },
+      "locations": {
+        "letter": [
+          [
+            "3.47",
+            17
+          ],
+          [
+            "12.54",
+            45
+          ],
+          [
+            "14.41",
+            15
+          ],
+          [
+            "50.29",
+            11
+          ],
+          [
+            "71.28",
+            12
+          ],
+          [
+            "112.3",
+            1
+          ],
+          [
+            "112.3",
+            2
+          ],
+          [
+            "112.3",
+            3
+          ],
+          [
+            "112.3",
+            4
+          ],
+          [
+            "112.3",
+            7
+          ]
+        ],
+        "word": [
+          [
+            "112.3",
+            3
+          ]
+        ],
+        "waw": [
+          [
+            "112.3",
+            1
+          ],
+          [
+            "112.3",
+            3
+          ],
+          [
+            "112.3",
+            7
+          ]
+        ]
+      }
+    },
+    "halves": {
+      "1": {
+        "same": false,
+        "left": 30,
+        "right": 210
+      },
+      "2": {
+        "same": false,
+        "left": 70,
+        "right": 170
+      },
+      "3": {
+        "same": false,
+        "left": 80,
+        "right": 160
+      },
+      "4": {
+        "same": false,
+        "left": 110,
+        "right": 130
+      },
+      "5": {
+        "same": false,
+        "left": 114,
+        "right": 126
+      },
+      "6": {
+        "same": true,
+        "left": 120,
+        "right": 120
+      },
+      "7": {
+        "same": false,
+        "left": 150,
+        "right": 90
+      },
+      "8": {
+        "same": false,
+        "left": 190,
+        "right": 50
+      },
+      "9": {
+        "same": false,
+        "left": 200,
+        "right": 40
+      },
+      "10": {
+        "same": false,
+        "left": 206,
+        "right": 34
+      },
+      "11": {
+        "same": false,
+        "left": 236,
+        "right": 4
+      }
+    },
+    "moves": [
+      [
+        6,
+        4,
+        "و"
+      ]
+    ],
+    "windows": {
+      "5": [
+        {
+          "counts": {
+            "windows": 16592,
+            "near5": 353,
+            "sum_including_identity": 39,
+            "sum": 37,
+            "near120": 20,
+            "different_bag": 5,
+            "identical": 2
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        },
+        {
+          "counts": {
+            "windows": 4184,
+            "near5": 78,
+            "sum_including_identity": 10,
+            "sum": 10,
+            "near120": 3,
+            "different_bag": 1,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "ut27.50",
+                1,
+                2,
+                "5e9c7b661e282dc"
+              ]
+            ],
+            "waw_other": [
+              [
+                "ut27.50",
+                1,
+                2,
+                "5e9c7b661e282dc"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 20436,
+            "windows": 16002,
+            "near5": 211,
+            "near120": 13,
+            "sum_including_identity": 26,
+            "sum": 23,
+            "half120": 19,
+            "identical": 3,
+            "both120": 1,
+            "different_bag": 1,
+            "different_bag120": 1,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "verbatim": 1,
+            "waw_prefix": 1,
+            "halfbag": 1
+          },
+          "cases": {
+            "twice120": [
+              [
+                "ut112.3",
+                1,
+                1,
+                "4451d1e77083114"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "ut112.3",
+                1,
+                1,
+                "4451d1e77083114"
+              ]
+            ],
+            "halfbag": [
+              [
+                "ut112.3",
+                1,
+                3,
+                "2f3db857fdd5e7d"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              1,
+              1,
+              1
+            ],
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "halfbag": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "half": 5157,
+            "windows": 4278,
+            "near5": 71,
+            "sum_including_identity": 10,
+            "sum": 10,
+            "half120": 6,
+            "near120": 8,
+            "halfbag": 2
+          },
+          "cases": {
+            "halfbag": [
+              [
+                "ut112.3",
+                1,
+                1,
+                "02638ff2fcd8472"
+              ],
+              [
+                "ut112.3",
+                1,
+                7,
+                "b33285a6cd1598c"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "halfbag": [
+              2,
+              2,
+              1
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 15100,
+            "sum_including_identity": 16,
+            "sum": 16,
+            "near5": 189,
+            "near120": 10
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        },
+        {
+          "counts": {
+            "windows": 4065,
+            "near5": 73,
+            "sum_including_identity": 5,
+            "sum": 4,
+            "different_bag": 1,
+            "near120": 2,
+            "identical": 1
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        }
+      ]
+    }
+  },
+  "inventory": {
+    "BB": {
+      "5": [
+        {
+          "counts": {
+            "windows": 371111,
+            "near5": 6214,
+            "sum_including_identity": 2572,
+            "sum": 2057,
+            "different_bag": 1051,
+            "near120": 443,
+            "identical": 515,
+            "bag_prefix": 2,
+            "move_prefix": 2,
+            "unvalued": 163,
+            "both120": 2,
+            "different_bag120": 2
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BB00005",
+                1478,
+                75,
+                "fbdeef92426e3d4"
+              ],
+              [
+                "BB00022",
+                112,
+                213,
+                "a91d225633cead3"
+              ]
+            ],
+            "twice120": [
+              [
+                "BB00016",
+                113,
+                98,
+                "b9d2982124f133a"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "move_prefix": [
+              2,
+              2,
+              1
+            ],
+            "twice120": [
+              2,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 90569,
+            "near5": 1531,
+            "near120": 127,
+            "sum_including_identity": 262,
+            "sum": 211,
+            "identical": 51,
+            "different_bag": 56,
+            "bag_prefix": 2,
+            "move_prefix": 2,
+            "unvalued": 29,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BB00005",
+                1478,
+                145,
+                "4081c9c29127afc"
+              ],
+              [
+                "BB00026",
+                71,
+                149,
+                "5e9c7b661e282dc"
+              ]
+            ],
+            "waw_other": [
+              [
+                "BB00026",
+                71,
+                149,
+                "5e9c7b661e282dc"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              2,
+              2,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 412815,
+            "windows": 371063,
+            "near5": 5779,
+            "sum_including_identity": 1930,
+            "sum": 699,
+            "half120": 329,
+            "near120": 288,
+            "identical": 1231,
+            "different_bag": 114,
+            "bag_prefix": 72,
+            "move_prefix": 72,
+            "waw_prefix": 32,
+            "both120": 20,
+            "different_bag120": 19,
+            "verbatim": 18,
+            "halfbag": 23,
+            "unvalued": 178
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BB00005",
+                624,
+                48,
+                "8dd490f476184f2"
+              ],
+              [
+                "BB00005",
+                663,
+                32,
+                "4451d1e77083114"
+              ],
+              [
+                "BB00005",
+                871,
+                53,
+                "0134186b76a0105"
+              ],
+              [
+                "BB00005",
+                871,
+                71,
+                "e44707850dc415b"
+              ],
+              [
+                "BB00005",
+                871,
+                89,
+                "978ae5b7ddf24e8"
+              ],
+              [
+                "BB00005",
+                871,
+                106,
+                "ddce193184d2fc8"
+              ],
+              [
+                "BB00005",
+                871,
+                124,
+                "47502245f31643c"
+              ],
+              [
+                "BB00005",
+                969,
+                214,
+                "baefd9a317b87d8"
+              ],
+              [
+                "BB00005",
+                1089,
+                65,
+                "c165f24a83f500f"
+              ],
+              [
+                "BB00005",
+                1195,
+                61,
+                "5419a40f135928c"
+              ],
+              [
+                "BB00034",
+                2,
+                98,
+                "6d0c32b1064b0e7"
+              ],
+              [
+                "BB00104",
+                15,
+                62,
+                "32c51cb7100d7ec"
+              ],
+              [
+                "BB00186",
+                9,
+                307,
+                "330f092cc8b26a1"
+              ],
+              [
+                "BB00667",
+                4,
+                344,
+                "c3302579de616c3"
+              ],
+              [
+                "BB00294",
+                6,
+                42,
+                "858dac98d1771d4"
+              ],
+              [
+                "BB00294",
+                6,
+                48,
+                "66e1553c9055631"
+              ],
+              [
+                "BB00260",
+                10,
+                164,
+                "c9a295c2865e2dc"
+              ],
+              [
+                "BB00059",
+                40,
+                324,
+                "e0ae77a76155aab"
+              ],
+              [
+                "BB00003",
+                1359,
+                238,
+                "44b923175ec9d5b"
+              ],
+              [
+                "BB00003",
+                2072,
+                15,
+                "3ef775b22fe17c4"
+              ],
+              [
+                "BB00003",
+                3911,
+                232,
+                "e70a818ac7683fe"
+              ],
+              [
+                "BB00040",
+                37,
+                114,
+                "175a4b41f2f2020"
+              ],
+              [
+                "BB00040",
+                49,
+                188,
+                "9da19873288f8f3"
+              ]
+            ],
+            "waw_other": [
+              [
+                "BB00005",
+                624,
+                48,
+                "8dd490f476184f2"
+              ],
+              [
+                "BB00005",
+                969,
+                214,
+                "baefd9a317b87d8"
+              ],
+              [
+                "BB00104",
+                15,
+                62,
+                "32c51cb7100d7ec"
+              ]
+            ],
+            "twice120": [
+              [
+                "BB00005",
+                663,
+                32,
+                "4451d1e77083114"
+              ],
+              [
+                "BB00005",
+                871,
+                71,
+                "e44707850dc415b"
+              ],
+              [
+                "BB00002",
+                1518,
+                3,
+                "4aa98d58a0a1033"
+              ]
+            ],
+            "halfbag": [
+              [
+                "BB00005",
+                663,
+                34,
+                "2f3db857fdd5e7d"
+              ],
+              [
+                "BB00001",
+                1360,
+                164,
+                "02638ff2fcd8472"
+              ],
+              [
+                "BB00001",
+                1360,
+                170,
+                "b33285a6cd1598c"
+              ],
+              [
+                "BB00202",
+                3,
+                42,
+                "4cd463185f8bf6e"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 3,
+            "waw_is_last": 11,
+            "reverse_quote": 0,
+            "other": 14
+          },
+          "type_counts": {
+            "move_prefix": [
+              72,
+              23,
+              18
+            ],
+            "waw_other": [
+              14,
+              3,
+              10
+            ],
+            "twice120": [
+              20,
+              3,
+              18
+            ],
+            "halfbag": [
+              23,
+              4,
+              18
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 92220,
+            "half": 101470,
+            "near5": 1515,
+            "sum_including_identity": 254,
+            "sum": 188,
+            "different_bag": 62,
+            "identical": 66,
+            "half120": 154,
+            "near120": 93,
+            "halfbag": 43,
+            "bag_prefix": 11,
+            "move_prefix": 11,
+            "unvalued": 42
+          },
+          "cases": {
+            "halfbag": [
+              [
+                "BB00005",
+                663,
+                32,
+                "02638ff2fcd8472"
+              ],
+              [
+                "BB00005",
+                663,
+                38,
+                "b33285a6cd1598c"
+              ],
+              [
+                "BB00012",
+                107,
+                514,
+                "f521913ab3e93a5"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "BB00005",
+                1478,
+                108,
+                "90e313fc1300a07"
+              ],
+              [
+                "BB00667",
+                4,
+                357,
+                "b55bd3b1b117b2e"
+              ],
+              [
+                "BB00667",
+                4,
+                370,
+                "7aeb25448a2c5a5"
+              ],
+              [
+                "BB00667",
+                4,
+                383,
+                "6428c848b44c34b"
+              ],
+              [
+                "BB00667",
+                4,
+                396,
+                "a6c889c8468b613"
+              ],
+              [
+                "BB00220",
+                7,
+                145,
+                "9d983c06cf24621"
+              ],
+              [
+                "BB00026",
+                34,
+                38,
+                "7920e0b94aa2bf1"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "halfbag": [
+              43,
+              3,
+              20
+            ],
+            "move_prefix": [
+              11,
+              7,
+              2
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 362561,
+            "near5": 4913,
+            "sum_including_identity": 699,
+            "sum": 521,
+            "near120": 123,
+            "identical": 178,
+            "different_bag": 35,
+            "bag_prefix": 6,
+            "move_prefix": 6,
+            "unvalued": 213
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BB00005",
+                838,
+                582,
+                "f7c4d595f702254"
+              ],
+              [
+                "BB00005",
+                1093,
+                277,
+                "93588d6e8b55df8"
+              ],
+              [
+                "BB00002",
+                949,
+                204,
+                "f798a78f5ff0662"
+              ],
+              [
+                "BB00294",
+                6,
+                117,
+                "109c8a13ae069e7"
+              ],
+              [
+                "BB00003",
+                2448,
+                54,
+                "99983dbd488095c"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "move_prefix": [
+              6,
+              5,
+              2
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 95692,
+            "sum_including_identity": 333,
+            "sum": 322,
+            "near5": 1296,
+            "near120": 25,
+            "different_bag": 181,
+            "identical": 11,
+            "unvalued": 51,
+            "both120": 3
+          },
+          "cases": {
+            "twice120": [
+              [
+                "BB00218",
+                7,
+                64,
+                "99bad2baaf9e592"
+              ],
+              [
+                "BB00007",
+                242,
+                170,
+                "9c38464321d941e"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              3,
+              2,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "BH": {
+      "5": [
+        {
+          "counts": {
+            "windows": 958602,
+            "sum_including_identity": 2605,
+            "sum": 2227,
+            "unvalued": 9769,
+            "near5": 14782,
+            "near120": 1046,
+            "different_bag": 213,
+            "identical": 378,
+            "bag_prefix": 4,
+            "move_prefix": 4,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BH03033",
+                21,
+                226,
+                "c966f2845087b4e"
+              ],
+              [
+                "BH00168",
+                18,
+                126,
+                "694adade24fa2e6"
+              ],
+              [
+                "BH01822",
+                6,
+                21,
+                "9311d464e26ee6f"
+              ],
+              [
+                "BH01915",
+                2,
+                78,
+                "2caf593fad31ee1"
+              ]
+            ],
+            "waw_other": [
+              [
+                "BH03033",
+                21,
+                226,
+                "c966f2845087b4e"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 0,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              4,
+              4,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 232855,
+            "near5": 3494,
+            "unvalued": 1727,
+            "near120": 487,
+            "sum_including_identity": 429,
+            "sum": 385,
+            "different_bag": 28,
+            "identical": 44
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 1075860,
+            "windows": 969726,
+            "unvalued": 12642,
+            "near120": 1389,
+            "near5": 13636,
+            "half120": 1220,
+            "sum_including_identity": 1585,
+            "identical": 394,
+            "sum": 1191,
+            "different_bag": 108,
+            "bag_prefix": 16,
+            "move_prefix": 16,
+            "halfbag": 15,
+            "both120": 15,
+            "different_bag120": 14,
+            "verbatim": 14,
+            "waw_prefix": 14
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BH01624",
+                16,
+                123,
+                "e70a818ac7683fe"
+              ],
+              [
+                "BH00004",
+                660,
+                99,
+                "4451d1e77083114"
+              ],
+              [
+                "BH10596",
+                2,
+                63,
+                "f9a1d99ca1d709d"
+              ]
+            ],
+            "halfbag": [
+              [
+                "BH02278",
+                5,
+                214,
+                "b33285a6cd1598c"
+              ],
+              [
+                "BH00004",
+                660,
+                101,
+                "2f3db857fdd5e7d"
+              ],
+              [
+                "BH07603",
+                2,
+                6,
+                "e9e87903fe32fd9"
+              ]
+            ],
+            "twice120": [
+              [
+                "BH00004",
+                660,
+                99,
+                "4451d1e77083114"
+              ],
+              [
+                "BH00155",
+                28,
+                66,
+                "855458ad6d34d8a"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "move_prefix": [
+              16,
+              3,
+              14
+            ],
+            "halfbag": [
+              15,
+              3,
+              12
+            ],
+            "twice120": [
+              15,
+              2,
+              14
+            ]
+          }
+        },
+        {
+          "counts": {
+            "half": 263815,
+            "windows": 232567,
+            "near5": 3073,
+            "unvalued": 2546,
+            "sum_including_identity": 460,
+            "sum": 446,
+            "different_bag": 41,
+            "half120": 270,
+            "near120": 141,
+            "identical": 14,
+            "both120": 8,
+            "halfbag": 29,
+            "bag_prefix": 2,
+            "move_prefix": 2,
+            "waw_prefix": 2
+          },
+          "cases": {
+            "twice120": [
+              [
+                "BH03112",
+                3,
+                88,
+                "098f3bd8cc96488"
+              ]
+            ],
+            "halfbag": [
+              [
+                "BH00004",
+                660,
+                99,
+                "02638ff2fcd8472"
+              ],
+              [
+                "BH00004",
+                660,
+                105,
+                "b33285a6cd1598c"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "BH00202",
+                5,
+                114,
+                "54c4ffda54d3bb4"
+              ]
+            ],
+            "waw_other": [
+              [
+                "BH00202",
+                5,
+                114,
+                "54c4ffda54d3bb4"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 2,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 2
+          },
+          "type_counts": {
+            "twice120": [
+              8,
+              1,
+              8
+            ],
+            "halfbag": [
+              29,
+              2,
+              15
+            ],
+            "move_prefix": [
+              2,
+              1,
+              2
+            ],
+            "waw_other": [
+              2,
+              1,
+              2
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 938715,
+            "unvalued": 13814,
+            "sum_including_identity": 1692,
+            "sum": 1645,
+            "near5": 10223,
+            "near120": 421,
+            "identical": 47,
+            "different_bag": 19,
+            "bag_prefix": 3,
+            "move_prefix": 2,
+            "both120": 2
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BH00020",
+                65,
+                31,
+                "55ce5b4c773d726"
+              ],
+              [
+                "BH00002",
+                115,
+                82,
+                "4160fc07c04e040"
+              ]
+            ],
+            "twice120": [
+              [
+                "BH02390",
+                2,
+                33,
+                "5c546dad6f8afa7"
+              ],
+              [
+                "BH00549",
+                12,
+                8,
+                "5aded603c911c08"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "move_prefix": [
+              2,
+              2,
+              1
+            ],
+            "twice120": [
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 231865,
+            "unvalued": 2332,
+            "sum_including_identity": 614,
+            "sum": 611,
+            "near5": 2333,
+            "near120": 99,
+            "different_bag": 58,
+            "bag_prefix": 3,
+            "move_prefix": 3,
+            "waw_prefix": 3,
+            "identical": 3
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "BH01383",
+                4,
+                222,
+                "25c08868d4af4c0"
+              ],
+              [
+                "BH02186",
+                21,
+                57,
+                "a2604f4971badbd"
+              ],
+              [
+                "BH02186",
+                21,
+                79,
+                "88b1e1c217dc7b1"
+              ]
+            ],
+            "waw_other": [
+              [
+                "BH01383",
+                4,
+                222,
+                "25c08868d4af4c0"
+              ],
+              [
+                "BH02186",
+                21,
+                57,
+                "a2604f4971badbd"
+              ],
+              [
+                "BH02186",
+                21,
+                79,
+                "88b1e1c217dc7b1"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 2,
+            "waw_is_last": 1,
+            "reverse_quote": 0,
+            "other": 3
+          },
+          "type_counts": {
+            "move_prefix": [
+              3,
+              3,
+              1
+            ],
+            "waw_other": [
+              3,
+              3,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "AB": {
+      "5": [
+        {
+          "counts": {
+            "windows": 418528,
+            "unvalued": 11398,
+            "sum_including_identity": 1120,
+            "sum": 827,
+            "near5": 6119,
+            "near120": 222,
+            "different_bag": 91,
+            "identical": 293,
+            "bag_prefix": 3,
+            "move_prefix": 3,
+            "waw_prefix": 2
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "AB00009",
+                15,
+                165,
+                "2caf593fad31ee1"
+              ],
+              [
+                "AB08879",
+                1,
+                3,
+                "1f847ddea3ea61e"
+              ],
+              [
+                "AB05191",
+                3,
+                110,
+                "0e5a54f61c55ed4"
+              ]
+            ],
+            "waw_other": [
+              [
+                "AB08879",
+                1,
+                3,
+                "1f847ddea3ea61e"
+              ],
+              [
+                "AB05191",
+                3,
+                110,
+                "0e5a54f61c55ed4"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 0,
+            "waw_is_last": 2,
+            "reverse_quote": 0,
+            "other": 2
+          },
+          "type_counts": {
+            "move_prefix": [
+              3,
+              3,
+              1
+            ],
+            "waw_other": [
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 129965,
+            "unvalued": 2405,
+            "near5": 1867,
+            "sum_including_identity": 227,
+            "identical": 25,
+            "near120": 89,
+            "sum": 202,
+            "different_bag": 41,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "AB00353",
+                5,
+                364,
+                "0818206a4ebdeb1"
+              ]
+            ],
+            "waw_other": [
+              [
+                "AB00353",
+                5,
+                364,
+                "0818206a4ebdeb1"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 0,
+            "waw_is_last": 1,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 444298,
+            "windows": 420210,
+            "unvalued": 13328,
+            "near5": 5047,
+            "half120": 512,
+            "sum_including_identity": 578,
+            "sum": 448,
+            "near120": 207,
+            "identical": 130,
+            "different_bag": 37,
+            "both120": 3
+          },
+          "cases": {
+            "twice120": [
+              [
+                "AB03551",
+                19,
+                445,
+                "855458ad6d34d8a"
+              ],
+              [
+                "AB01013",
+                4,
+                151,
+                "a029c63ecf18beb"
+              ],
+              [
+                "AB11878",
+                2,
+                152,
+                "31cdecc297d3b78"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              3,
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 127856,
+            "half": 137618,
+            "unvalued": 2796,
+            "near5": 1464,
+            "half120": 186,
+            "sum_including_identity": 159,
+            "sum": 152,
+            "identical": 7,
+            "different_bag": 22,
+            "near120": 55,
+            "both120": 1,
+            "bag_prefix": 1,
+            "move_prefix": 1
+          },
+          "cases": {
+            "twice120": [
+              [
+                "AB06009",
+                2,
+                44,
+                "098f3bd8cc96488"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "AB01440",
+                3,
+                82,
+                "9c7054879f3c3ab"
+              ]
+            ]
+          },
+          "flags": {},
+          "type_counts": {
+            "twice120": [
+              1,
+              1,
+              1
+            ],
+            "move_prefix": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 409210,
+            "unvalued": 14928,
+            "near5": 4065,
+            "near120": 123,
+            "sum_including_identity": 550,
+            "sum": 453,
+            "identical": 97,
+            "different_bag": 21,
+            "both120": 6,
+            "different_bag120": 1,
+            "bag_prefix": 2,
+            "move_prefix": 2,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "twice120": [
+              [
+                "AB06020",
+                1,
+                180,
+                "b0827bc63b4052b"
+              ],
+              [
+                "AB12291",
+                2,
+                109,
+                "33ecf5e4377575e"
+              ],
+              [
+                "AB01334",
+                1,
+                124,
+                "7e676cdc7789af4"
+              ],
+              [
+                "AB08886",
+                2,
+                299,
+                "c966ace30624970"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "AB02752",
+                1,
+                3,
+                "bf8d0080027b249"
+              ],
+              [
+                "AB00672",
+                4,
+                142,
+                "bf7ee7973ed3de5"
+              ]
+            ],
+            "waw_other": [
+              [
+                "AB02752",
+                1,
+                3,
+                "bf8d0080027b249"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 0,
+            "waw_is_last": 1,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "twice120": [
+              6,
+              4,
+              3
+            ],
+            "move_prefix": [
+              2,
+              2,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 123559,
+            "unvalued": 3275,
+            "near5": 1223,
+            "sum_including_identity": 146,
+            "sum": 135,
+            "different_bag": 6,
+            "near120": 51,
+            "identical": 11
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        }
+      ]
+    },
+    "IT": {
+      "5": [
+        {
+          "counts": {
+            "windows": 274230,
+            "sum_including_identity": 1999,
+            "sum": 1724,
+            "different_bag": 1174,
+            "near5": 5253,
+            "near120": 590,
+            "identical": 275
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        },
+        {
+          "counts": {
+            "windows": 78018,
+            "near5": 1646,
+            "near120": 165,
+            "sum_including_identity": 282,
+            "sum": 206,
+            "different_bag": 12,
+            "identical": 76,
+            "bag_prefix": 1,
+            "move_prefix": 1,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "IT06",
+                5489,
+                156,
+                "cc7c61f8f5a4f8e"
+              ]
+            ],
+            "waw_other": [
+              [
+                "IT06",
+                5489,
+                156,
+                "cc7c61f8f5a4f8e"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 0,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              1,
+              1,
+              1
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "6": [
+        {
+          "counts": {
+            "half": 321174,
+            "windows": 288275,
+            "sum_including_identity": 2081,
+            "identical": 1470,
+            "near5": 4447,
+            "half120": 482,
+            "sum": 611,
+            "near120": 238,
+            "different_bag": 246,
+            "both120": 92,
+            "different_bag120": 78,
+            "bag_prefix": 200,
+            "move_prefix": 199,
+            "verbatim": 78,
+            "waw_prefix": 95,
+            "halfbag": 90
+          },
+          "cases": {
+            "twice120": [
+              [
+                "IT01",
+                1740,
+                130,
+                "4451d1e77083114"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "IT01",
+                1740,
+                130,
+                "4451d1e77083114"
+              ],
+              [
+                "IT02",
+                324,
+                402,
+                "8dd490f476184f2"
+              ],
+              [
+                "IT03",
+                2,
+                35,
+                "742aeaa5624b965"
+              ],
+              [
+                "IT03",
+                853,
+                58,
+                "1e36be426255f2c"
+              ],
+              [
+                "IT04",
+                70,
+                16,
+                "2bb60293760ecfb"
+              ],
+              [
+                "IT05",
+                320,
+                227,
+                "fcd96d3434838ba"
+              ],
+              [
+                "IT05",
+                324,
+                50,
+                "b55bd3b1b117b2e"
+              ],
+              [
+                "IT05",
+                850,
+                186,
+                "14ea636d2a2f52f"
+              ],
+              [
+                "IT06",
+                4776,
+                116,
+                "3201abf19c44c75"
+              ],
+              [
+                "IT07",
+                283,
+                1015,
+                "bd712502e06829f"
+              ],
+              [
+                "IT07",
+                284,
+                155,
+                "9249543f6e7b201"
+              ],
+              [
+                "IT07",
+                316,
+                264,
+                "0090ff650d5b839"
+              ],
+              [
+                "IT07",
+                353,
+                561,
+                "c9a4953b73bf072"
+              ],
+              [
+                "IT07",
+                354,
+                828,
+                "c71798fd7cfec90"
+              ],
+              [
+                "IT07",
+                355,
+                659,
+                "bef452be6e296a7"
+              ],
+              [
+                "IT07",
+                355,
+                1114,
+                "ff89dc035ab960b"
+              ],
+              [
+                "IT07",
+                356,
+                1,
+                "fd90e6f48daae59"
+              ],
+              [
+                "IT07",
+                357,
+                323,
+                "fcf304a8b22f66d"
+              ],
+              [
+                "IT07",
+                357,
+                943,
+                "5f9e5843f1a1f1b"
+              ],
+              [
+                "IT07",
+                358,
+                227,
+                "e0ae77a76155aab"
+              ],
+              [
+                "IT07",
+                359,
+                747,
+                "8c69c0b49317097"
+              ],
+              [
+                "IT07",
+                360,
+                450,
+                "4bc7f466e5d34e9"
+              ],
+              [
+                "IT07",
+                360,
+                486,
+                "33e07183df541bc"
+              ],
+              [
+                "IT07",
+                363,
+                1079,
+                "dbf53205433ee46"
+              ],
+              [
+                "IT07",
+                364,
+                218,
+                "5ab24aac2900a08"
+              ],
+              [
+                "IT07",
+                462,
+                701,
+                "3b133d359aa9cfe"
+              ],
+              [
+                "IT07",
+                720,
+                211,
+                "ddf2a8462a715e3"
+              ]
+            ],
+            "halfbag": [
+              [
+                "IT01",
+                1740,
+                132,
+                "2f3db857fdd5e7d"
+              ],
+              [
+                "IT01",
+                3843,
+                10,
+                "b33285a6cd1598c"
+              ],
+              [
+                "IT05",
+                332,
+                90,
+                "2580d353efe2f3c"
+              ]
+            ],
+            "waw_other": [
+              [
+                "IT02",
+                324,
+                402,
+                "8dd490f476184f2"
+              ],
+              [
+                "IT07",
+                462,
+                701,
+                "3b133d359aa9cfe"
+              ],
+              [
+                "IT07",
+                720,
+                211,
+                "ddf2a8462a715e3"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 16,
+            "reverse_quote": 0,
+            "other": 17
+          },
+          "type_counts": {
+            "twice120": [
+              78,
+              1,
+              78
+            ],
+            "move_prefix": [
+              199,
+              27,
+              79
+            ],
+            "halfbag": [
+              90,
+              3,
+              84
+            ],
+            "waw_other": [
+              17,
+              3,
+              15
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 88484,
+            "half": 92611,
+            "near5": 1333,
+            "half120": 266,
+            "near120": 100,
+            "sum_including_identity": 206,
+            "sum": 190,
+            "halfbag": 166,
+            "identical": 16,
+            "different_bag": 16,
+            "bag_prefix": 6,
+            "move_prefix": 6,
+            "waw_prefix": 6,
+            "both120": 3,
+            "different_bag120": 3,
+            "verbatim": 3
+          },
+          "cases": {
+            "halfbag": [
+              [
+                "IT01",
+                1740,
+                130,
+                "02638ff2fcd8472"
+              ],
+              [
+                "IT01",
+                1740,
+                136,
+                "b33285a6cd1598c"
+              ]
+            ],
+            "move_prefix": [
+              [
+                "IT02",
+                2392,
+                196,
+                "0d83fe29c8718ed"
+              ],
+              [
+                "IT05",
+                332,
+                91,
+                "4451d1e77083114"
+              ],
+              [
+                "IT06",
+                4904,
+                304,
+                "8dd490f476184f2"
+              ]
+            ],
+            "waw_other": [
+              [
+                "IT02",
+                2392,
+                196,
+                "0d83fe29c8718ed"
+              ],
+              [
+                "IT06",
+                4904,
+                304,
+                "8dd490f476184f2"
+              ]
+            ],
+            "twice120": [
+              [
+                "IT05",
+                332,
+                91,
+                "4451d1e77083114"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 0,
+            "waw_is_last": 3,
+            "reverse_quote": 0,
+            "other": 3
+          },
+          "type_counts": {
+            "halfbag": [
+              166,
+              2,
+              84
+            ],
+            "move_prefix": [
+              6,
+              3,
+              3
+            ],
+            "waw_other": [
+              3,
+              2,
+              2
+            ],
+            "twice120": [
+              3,
+              1,
+              3
+            ]
+          }
+        }
+      ],
+      "7": [
+        {
+          "counts": {
+            "windows": 274748,
+            "near5": 3556,
+            "near120": 83,
+            "sum_including_identity": 537,
+            "sum": 392,
+            "identical": 145,
+            "different_bag": 107,
+            "bag_prefix": 51,
+            "move_prefix": 50,
+            "waw_prefix": 1
+          },
+          "cases": {
+            "move_prefix": [
+              [
+                "IT01",
+                5044,
+                36,
+                "e4265e2cb4e6d5f"
+              ],
+              [
+                "IT02",
+                241,
+                331,
+                "5d770a2e3292c19"
+              ],
+              [
+                "IT02",
+                1006,
+                52,
+                "02ae09cec73ad31"
+              ],
+              [
+                "IT04",
+                981,
+                186,
+                "84f239349ec3043"
+              ]
+            ],
+            "waw_other": [
+              [
+                "IT04",
+                981,
+                186,
+                "84f239349ec3043"
+              ]
+            ]
+          },
+          "flags": {
+            "boundary_after_first": 1,
+            "waw_is_last": 1,
+            "reverse_quote": 0,
+            "other": 1
+          },
+          "type_counts": {
+            "move_prefix": [
+              50,
+              4,
+              46
+            ],
+            "waw_other": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "counts": {
+            "windows": 80410,
+            "near5": 1169,
+            "near120": 50,
+            "sum_including_identity": 163,
+            "sum": 152,
+            "different_bag": 16,
+            "identical": 11
+          },
+          "cases": {},
+          "flags": {},
+          "type_counts": {}
+        }
+      ]
+    }
+  }
+}

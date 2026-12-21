@@ -1,0 +1,7598 @@
+{
+  "results": {
+    "prose": {
+      "total": 21,
+      "full1": 6,
+      "full2": 7,
+      "full_both": 6,
+      "one_short_both": 8,
+      "minimum_2_each_side": 18
+    },
+    "ordered": {
+      "total": 21,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "other": {
+      "total": 21,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffled": {
+      "total": 21,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 2,
+      "minimum_2_each_side": 3
+    }
+  },
+  "items": {
+    "5C7879": {
+      "batch": "joins",
+      "case": "reserve/Ara/17/BH07214/BH06415",
+      "role": "prose",
+      "loci": [
+        [
+          "BH07214",
+          2,
+          18,
+          22,
+          22,
+          "وحيك"
+        ],
+        [
+          "BH07214",
+          2,
+          19,
+          23,
+          24,
+          "ومطلع"
+        ],
+        [
+          "BH07214",
+          2,
+          20,
+          25,
+          25,
+          "اياتك"
+        ],
+        [
+          "BH07214",
+          2,
+          21,
+          26,
+          27,
+          "ومظهر"
+        ],
+        [
+          "BH07214",
+          2,
+          22,
+          28,
+          28,
+          "نفسك"
+        ],
+        [
+          "BH07214",
+          2,
+          23,
+          29,
+          30,
+          "واظهرت"
+        ],
+        [
+          "BH07214",
+          2,
+          24,
+          31,
+          31,
+          "لعبادك"
+        ],
+        [
+          "BH07214",
+          2,
+          25,
+          32,
+          32,
+          "ما"
+        ]
+      ],
+      "text": "وحيك ومطلع اياتك ومظهر نفسك واظهرت لعبادك ما",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "\"And You made known to Your servants what…\" 4 \"Your Self\" belongs to the preceding phrase \"and the Manifestation of Your Self\"; 5 starts a new clause."
+        ],
+        [
+          2,
+          1,
+          5,
+          "Your revelation, and the dawning-place of Your signs, and the manifestation of Your Self. Word 5 is the genitive dependent of 4. Word 6 starts and You showed Your servants what..."
+        ]
+      ],
+      "overlap": [
+        5,
+        5
+      ]
+    },
+    "3A9695": {
+      "batch": "joins",
+      "case": "reserve/Ara/17/BH07214/BH06415",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH07214",
+          4,
+          31,
+          32,
+          32,
+          "الا"
+        ],
+        [
+          "BH07214",
+          4,
+          32,
+          33,
+          33,
+          "انت"
+        ],
+        [
+          "BH07214",
+          4,
+          33,
+          34,
+          34,
+          "الفضال"
+        ],
+        [
+          "BH07214",
+          4,
+          34,
+          35,
+          35,
+          "الكريم"
+        ],
+        [
+          "BH06415",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH06415",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH06415",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH06415",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "الا انت الفضال الكريم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Bountiful, the Generous.\" 4 ends the exception and 5 begins a name formula."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Except You, the Abundantly Bountiful, the Generous. Word 4 ends the exception formula and 5 starts In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "6A6A34": {
+      "batch": "joins",
+      "case": "reserve/Ara/18/BH06429/BH06683",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06429",
+          4,
+          7,
+          8,
+          9,
+          "وانك"
+        ],
+        [
+          "BH06429",
+          4,
+          8,
+          10,
+          10,
+          "انت"
+        ],
+        [
+          "BH06429",
+          4,
+          9,
+          11,
+          11,
+          "العليم"
+        ],
+        [
+          "BH06429",
+          4,
+          10,
+          12,
+          12,
+          "الحكيم"
+        ],
+        [
+          "BH06683",
+          1,
+          1,
+          1,
+          1,
+          "قل"
+        ],
+        [
+          "BH06683",
+          1,
+          2,
+          2,
+          2,
+          "الهي"
+        ],
+        [
+          "BH06683",
+          1,
+          3,
+          3,
+          3,
+          "انا"
+        ],
+        [
+          "BH06683",
+          1,
+          4,
+          4,
+          4,
+          "عبدك"
+        ]
+      ],
+      "text": "وانك انت العليم الحكيم قل الهي انا عبدك",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "\"And indeed You are the Knowing, the Wise.\" 4 and 5 are parallel epithets. 6 starts \"Say: my God, I am Your servant.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "And truly You are the Knowing, the Wise. Word 4 ends the invocation and 5 starts Say, my God, I am Your servant."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "2C879E": {
+      "batch": "joins",
+      "case": "reserve/Ara/17/BH07214/BH06415",
+      "role": "other",
+      "loci": [
+        [
+          "BH07119",
+          3,
+          30,
+          32,
+          33,
+          "وانك"
+        ],
+        [
+          "BH07119",
+          3,
+          31,
+          34,
+          34,
+          "انت"
+        ],
+        [
+          "BH07119",
+          3,
+          32,
+          35,
+          35,
+          "العزيز"
+        ],
+        [
+          "BH07119",
+          3,
+          33,
+          36,
+          36,
+          "الحميد"
+        ],
+        [
+          "BH06415",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH06415",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH06415",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH06415",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "وانك انت العزيز الحميد بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "\"And indeed You are the Mighty, the Praiseworthy.\" 4 and 5 are parallel predicates or epithets. 6 starts a name formula."
+        ],
+        [
+          3,
+          1,
+          4,
+          "And truly You are the Mighty, the Praiseworthy. Word 4 ends the clause and 5 begins In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "48A247": {
+      "batch": "joins",
+      "case": "reserve/Ara/18/BH06429/BH06683",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06429",
+          1,
+          22,
+          22,
+          22,
+          "افئدة"
+        ],
+        [
+          "BH06429",
+          1,
+          23,
+          23,
+          23,
+          "الموحدين"
+        ],
+        [
+          "BH06429",
+          1,
+          24,
+          24,
+          25,
+          "وبانوار"
+        ],
+        [
+          "BH06429",
+          1,
+          25,
+          26,
+          26,
+          "وجهك"
+        ],
+        [
+          "BH06429",
+          1,
+          26,
+          27,
+          27,
+          "استضائت"
+        ],
+        [
+          "BH06429",
+          1,
+          27,
+          28,
+          28,
+          "وجوه"
+        ],
+        [
+          "BH06429",
+          1,
+          28,
+          29,
+          29,
+          "المقربين"
+        ],
+        [
+          "BH06429",
+          1,
+          29,
+          30,
+          30,
+          "فما"
+        ]
+      ],
+      "text": "افئدة الموحدين وبانوار وجهك استضائت وجوه المقربين فما",
+      "judgments": [
+        [
+          3,
+          3,
+          7,
+          "\"And by the lights of Your face the faces of those brought near were illumined.\" 4 \"Your face\" completes the prepositional phrase modifying 5 \"were illumined.\" 1–2 is an earlier phrase and 8 starts a new clause."
+        ],
+        [
+          3,
+          3,
+          7,
+          "And by the lights of Your face the faces of those brought near were illuminated. Word 4 closes the instrumental phrase and 5 is its verb."
+        ]
+      ],
+      "overlap": [
+        3,
+        7
+      ]
+    },
+    "DA7E24": {
+      "batch": "joins",
+      "case": "explore/Ara/16/BH07355/BH07122",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH07355",
+          5,
+          21,
+          23,
+          23,
+          "المعطي"
+        ],
+        [
+          "BH07355",
+          5,
+          22,
+          24,
+          24,
+          "المقتدر"
+        ],
+        [
+          "BH07355",
+          5,
+          23,
+          25,
+          25,
+          "العليم"
+        ],
+        [
+          "BH07355",
+          5,
+          24,
+          26,
+          26,
+          "الحكيم"
+        ],
+        [
+          "BH07122",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH07122",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH07122",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07122",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "المعطي المقتدر العليم الحكيم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "\"In the name of our Lord, the Most Holy, the Most Great.\" 4 ends the preceding epithet string and 5 starts the name formula."
+        ],
+        [
+          2,
+          5,
+          8,
+          "In the name of our Lord, the Most Holy, the Most Great. Word 4 ends a series of titles and 5 begins the name formula."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "33DB1E": {
+      "batch": "joins",
+      "case": "explore/Ara/14/BH08247/BH07123",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH08247",
+          2,
+          98,
+          111,
+          111,
+          "المقتدر"
+        ],
+        [
+          "BH08247",
+          2,
+          99,
+          112,
+          112,
+          "المتعالي"
+        ],
+        [
+          "BH08247",
+          2,
+          100,
+          113,
+          113,
+          "العزيز"
+        ],
+        [
+          "BH08247",
+          2,
+          101,
+          114,
+          114,
+          "الحكيم"
+        ],
+        [
+          "BH07123",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH07123",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH07123",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07123",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "المقتدر المتعالي العزيز الحكيم بسم الله الاقدس الابهي",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "\"In the name of God, the Most Holy, the Most Glorious.\" 4 ends the preceding epithet string and 5 opens the name formula."
+        ],
+        [
+          2,
+          5,
+          8,
+          "In the name of God, the Most Holy, the Most Glorious. Word 4 ends a series of titles and 5 starts the name formula."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "2CD7C1": {
+      "batch": "joins",
+      "case": "explore/Ara/10/BH10370/BH09946",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10370",
+          2,
+          63,
+          71,
+          71,
+          "انك"
+        ],
+        [
+          "BH09946",
+          1,
+          2,
+          2,
+          2,
+          "الاعظم"
+        ],
+        [
+          "BH10370",
+          2,
+          66,
+          74,
+          74,
+          "الكريم"
+        ],
+        [
+          "BH09946",
+          1,
+          4,
+          4,
+          4,
+          "الاكرم"
+        ],
+        [
+          "BH10370",
+          2,
+          64,
+          72,
+          72,
+          "انت"
+        ],
+        [
+          "BH09946",
+          1,
+          3,
+          3,
+          3,
+          "الاقدم"
+        ],
+        [
+          "BH10370",
+          2,
+          65,
+          73,
+          73,
+          "الغفور"
+        ],
+        [
+          "BH09946",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ]
+      ],
+      "text": "انك الاعظم الكريم الاكرم انت الاقدم الغفور هوالله",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"Indeed You are the Most Great, the Generous, the Most Munificent.\" 4 ends this clause and 5 introduces a renewed \"You are…\" clause."
+        ],
+        [
+          3,
+          1,
+          4,
+          "Truly You are the Most Great, the Generous, the Most Generous. Word 4 is a title in this clause and 5 starts a separate You-are clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "3D896E": {
+      "batch": "joins",
+      "case": "explore/Ara/10/BH10370/BH09946",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10370",
+          2,
+          30,
+          36,
+          36,
+          "تحفظني"
+        ],
+        [
+          "BH10370",
+          2,
+          31,
+          37,
+          37,
+          "بقدرتك"
+        ],
+        [
+          "BH10370",
+          2,
+          32,
+          38,
+          39,
+          "وسلطانك"
+        ],
+        [
+          "BH10370",
+          2,
+          33,
+          40,
+          40,
+          "لئلا"
+        ],
+        [
+          "BH10370",
+          2,
+          34,
+          41,
+          41,
+          "تسقطني"
+        ],
+        [
+          "BH10370",
+          2,
+          35,
+          42,
+          42,
+          "عاصفات"
+        ],
+        [
+          "BH10370",
+          2,
+          36,
+          43,
+          43,
+          "الامتحان"
+        ],
+        [
+          "BH10370",
+          2,
+          37,
+          44,
+          44,
+          "في"
+        ]
+      ],
+      "text": "تحفظني بقدرتك وسلطانك لئلا تسقطني عاصفات الامتحان في",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "\"Protect me by Your power and sovereignty, lest the storm winds of trial cast me into…\" 4 \"lest\" subordinates the clause headed by 5 \"cast me.\" Last preposition is cut off."
+        ],
+        [
+          2,
+          1,
+          8,
+          "Protect me by Your power and authority lest the storms of trial cause me to fall in [cut edge]. Word 4 introduces the prevention clause and directly governs 5."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "88D9C7": {
+      "batch": "joins",
+      "case": "explore/Ara/16/BH07355/BH07122",
+      "role": "prose",
+      "loci": [
+        [
+          "BH07355",
+          2,
+          15,
+          17,
+          17,
+          "ملكوت"
+        ],
+        [
+          "BH07355",
+          2,
+          16,
+          18,
+          18,
+          "الامر"
+        ],
+        [
+          "BH07355",
+          2,
+          17,
+          19,
+          20,
+          "والخلق"
+        ],
+        [
+          "BH07355",
+          2,
+          18,
+          21,
+          21,
+          "اشهد"
+        ],
+        [
+          "BH07355",
+          2,
+          19,
+          22,
+          22,
+          "ان"
+        ],
+        [
+          "BH07355",
+          2,
+          20,
+          23,
+          23,
+          "كل"
+        ],
+        [
+          "BH07355",
+          2,
+          21,
+          24,
+          24,
+          "عادل"
+        ],
+        [
+          "BH07355",
+          2,
+          22,
+          25,
+          25,
+          "اعترف"
+        ]
+      ],
+      "text": "ملكوت الامر والخلق اشهد ان كل عادل اعترف",
+      "judgments": [
+        [
+          2,
+          4,
+          8,
+          "\"I bear witness that every just person acknowledged…\" 4 is the testimony verb and 5 introduces its content. 1–3 is an earlier noun phrase, \"the kingdom of command and creation.\""
+        ],
+        [
+          3,
+          4,
+          8,
+          "I testify that every just one has acknowledged [it]. Word 5 introduces the content of the testimony at 4."
+        ]
+      ],
+      "overlap": [
+        4,
+        8
+      ]
+    },
+    "578C26": {
+      "batch": "joins",
+      "case": "explore/Ara/10/BH10370/BH09946",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10370",
+          2,
+          63,
+          71,
+          71,
+          "انك"
+        ],
+        [
+          "BH10370",
+          2,
+          64,
+          72,
+          72,
+          "انت"
+        ],
+        [
+          "BH10370",
+          2,
+          65,
+          73,
+          73,
+          "الغفور"
+        ],
+        [
+          "BH10370",
+          2,
+          66,
+          74,
+          74,
+          "الكريم"
+        ],
+        [
+          "BH09946",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ],
+        [
+          "BH09946",
+          1,
+          2,
+          2,
+          2,
+          "الاعظم"
+        ],
+        [
+          "BH09946",
+          1,
+          3,
+          3,
+          3,
+          "الاقدم"
+        ],
+        [
+          "BH09946",
+          1,
+          4,
+          4,
+          4,
+          "الاكرم"
+        ]
+      ],
+      "text": "انك انت الغفور الكريم هوالله الاعظم الاقدم الاكرم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"Indeed You are the Forgiving, the Generous.\" 4 ends this address and 5 starts \"He is God.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "Truly You are the Forgiving, the Generous. Word 4 ends a You-are formula, and 5 opens He is God."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "810E0F": {
+      "batch": "joins",
+      "case": "reserve/Ara/9/BH10358/BH10362",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10358",
+          2,
+          57,
+          65,
+          65,
+          "المتعالي"
+        ],
+        [
+          "BH10362",
+          1,
+          2,
+          2,
+          2,
+          "المقدس"
+        ],
+        [
+          "BH10358",
+          2,
+          60,
+          68,
+          68,
+          "الحكيم"
+        ],
+        [
+          "BH10362",
+          1,
+          4,
+          4,
+          4,
+          "الاذكار"
+        ],
+        [
+          "BH10358",
+          2,
+          58,
+          66,
+          66,
+          "القوي"
+        ],
+        [
+          "BH10362",
+          1,
+          3,
+          3,
+          3,
+          "عن"
+        ],
+        [
+          "BH10358",
+          2,
+          59,
+          67,
+          67,
+          "العليم"
+        ],
+        [
+          "BH10362",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "المتعالي المقدس الحكيم الاذكار القوي عن العليم هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"The exalted, sanctified, wise, remembrances, strong, from, knowing, He.\" Epithets are scattered. 4 \"remembrances\" does not qualify or govern 5 \"strong.\""
+        ],
+        [
+          1,
+          0,
+          0,
+          "A list of titles with disrupted syntax. Word 4 means mentions or remembrances and 5 means the Strong, with no clear dependency."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "BB6503": {
+      "batch": "joins",
+      "case": "reserve/Ara/9/BH10358/BH10362",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10358",
+          2,
+          57,
+          65,
+          65,
+          "المتعالي"
+        ],
+        [
+          "BH10358",
+          2,
+          58,
+          66,
+          66,
+          "القوي"
+        ],
+        [
+          "BH10358",
+          2,
+          59,
+          67,
+          67,
+          "العليم"
+        ],
+        [
+          "BH10358",
+          2,
+          60,
+          68,
+          68,
+          "الحكيم"
+        ],
+        [
+          "BH10362",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10362",
+          1,
+          2,
+          2,
+          2,
+          "المقدس"
+        ],
+        [
+          "BH10362",
+          1,
+          3,
+          3,
+          3,
+          "عن"
+        ],
+        [
+          "BH10362",
+          1,
+          4,
+          4,
+          4,
+          "الاذكار"
+        ]
+      ],
+      "text": "المتعالي القوي العليم الحكيم هو المقدس عن الاذكار",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is sanctified beyond remembrances.\" 4 ends an epithet string and 5 starts the declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is sanctified above mentions. Word 4 is the last of a series of titles, and 5 begins a He-is clause."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "0A865B": {
+      "batch": "joins",
+      "case": "explore/Ara/13/BH08829/BH08959",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08829",
+          2,
+          86,
+          101,
+          101,
+          "انت"
+        ],
+        [
+          "BH08959",
+          1,
+          2,
+          2,
+          2,
+          "المهيمن"
+        ],
+        [
+          "BH08829",
+          2,
+          89,
+          104,
+          104,
+          "الكريم"
+        ],
+        [
+          "BH08959",
+          1,
+          4,
+          4,
+          4,
+          "من"
+        ],
+        [
+          "BH08829",
+          2,
+          87,
+          102,
+          102,
+          "العزيز"
+        ],
+        [
+          "BH08959",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "BH08829",
+          2,
+          88,
+          103,
+          103,
+          "الغفور"
+        ],
+        [
+          "BH08959",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "انت المهيمن الكريم من العزيز علي الغفور هو",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "\"You are the Guardian, the Generous.\" 4–5 can read \"from the Mighty\" but has no evident attachment to the epithet before it."
+        ],
+        [
+          3,
+          1,
+          3,
+          "You are the Guardian, the Generous. Word 4 may be read from governing the Mighty at 5, but the resulting from-the-Mighty phrase has no clear attachment here."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "EF00DB": {
+      "batch": "joins",
+      "case": "explore/Ara/14/BH08247/BH07123",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08247",
+          2,
+          98,
+          111,
+          111,
+          "المقتدر"
+        ],
+        [
+          "BH07123",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH08247",
+          2,
+          101,
+          114,
+          114,
+          "الحكيم"
+        ],
+        [
+          "BH07123",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH08247",
+          2,
+          99,
+          112,
+          112,
+          "المتعالي"
+        ],
+        [
+          "BH07123",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH08247",
+          2,
+          100,
+          113,
+          113,
+          "العزيز"
+        ],
+        [
+          "BH07123",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "المقتدر الله الحكيم الابهي المتعالي الاقدس العزيز بسم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"The Powerful One is God, the Wise, the Most Glorious, the Exalted, the Most Holy, the Mighty.\" On this uncertain predicative reading, 4 and 5 are parallel epithets. 8 starts a name formula."
+        ],
+        [
+          1,
+          0,
+          0,
+          "God the Wise is a possible pair at 2–3. Words 4 and 5 are divine titles, with no secure syntactic reading of the surrounding order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8FB247": {
+      "batch": "joins",
+      "case": "explore/Ara/16/BH07355/BH07122",
+      "role": "other",
+      "loci": [
+        [
+          "BH07470",
+          5,
+          15,
+          17,
+          17,
+          "الا"
+        ],
+        [
+          "BH07470",
+          5,
+          16,
+          18,
+          18,
+          "انت"
+        ],
+        [
+          "BH07470",
+          5,
+          17,
+          19,
+          19,
+          "العلي"
+        ],
+        [
+          "BH07470",
+          5,
+          18,
+          20,
+          20,
+          "الاعلي"
+        ],
+        [
+          "BH07122",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH07122",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH07122",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07122",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "الا انت العلي الاعلي بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the High, the Most High.\" 4 ends the exception and 5 begins a name formula."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Except You, the High, the Most High. Word 4 ends the exception formula and 5 starts In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "5E0220": {
+      "batch": "joins",
+      "case": "explore/Ara/13/BH08829/BH08959",
+      "role": "other",
+      "loci": [
+        [
+          "BH08835",
+          2,
+          84,
+          95,
+          95,
+          "الا"
+        ],
+        [
+          "BH08835",
+          2,
+          85,
+          96,
+          96,
+          "انت"
+        ],
+        [
+          "BH08835",
+          2,
+          86,
+          97,
+          97,
+          "العليم"
+        ],
+        [
+          "BH08835",
+          2,
+          87,
+          98,
+          98,
+          "الخبير"
+        ],
+        [
+          "BH08959",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH08959",
+          1,
+          2,
+          2,
+          2,
+          "المهيمن"
+        ],
+        [
+          "BH08959",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "BH08959",
+          1,
+          4,
+          4,
+          4,
+          "من"
+        ]
+      ],
+      "text": "الا انت العليم الخبير هو المهيمن علي من",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Knowing, the Aware.\" 4 closes the exception and 5 starts \"He is the Guardian over whoever…\""
+        ],
+        [
+          2,
+          5,
+          8,
+          "He is the Guardian over whoever [cut edge]. Word 4 ends the exception formula and 5 opens a separate invocation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "99B4B9": {
+      "batch": "joins",
+      "case": "reserve/Ara/18/BH06429/BH06683",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH06429",
+          4,
+          7,
+          8,
+          9,
+          "وانك"
+        ],
+        [
+          "BH06683",
+          1,
+          2,
+          2,
+          2,
+          "الهي"
+        ],
+        [
+          "BH06429",
+          4,
+          10,
+          12,
+          12,
+          "الحكيم"
+        ],
+        [
+          "BH06683",
+          1,
+          4,
+          4,
+          4,
+          "عبدك"
+        ],
+        [
+          "BH06429",
+          4,
+          8,
+          10,
+          10,
+          "انت"
+        ],
+        [
+          "BH06683",
+          1,
+          3,
+          3,
+          3,
+          "انا"
+        ],
+        [
+          "BH06429",
+          4,
+          9,
+          11,
+          11,
+          "العليم"
+        ],
+        [
+          "BH06683",
+          1,
+          1,
+          1,
+          1,
+          "قل"
+        ]
+      ],
+      "text": "وانك الهي الحكيم عبدك انت انا العليم قل",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"And indeed You, my God, are the Wise.\" 4 is the predicate and 5 \"Your servant\" appears to begin a separate address or statement; following pronouns are uncertain."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And truly You are, my God, the Wise. Word 4 means Your servant and 5 means You. They do not form a defensible predicate pair in the surrounding order."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "E1456A": {
+      "batch": "joins",
+      "case": "explore/Ara/13/BH08829/BH08959",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08829",
+          2,
+          41,
+          50,
+          50,
+          "نفسك"
+        ],
+        [
+          "BH08829",
+          2,
+          42,
+          51,
+          51,
+          "الذي"
+        ],
+        [
+          "BH08829",
+          2,
+          43,
+          52,
+          52,
+          "اتي"
+        ],
+        [
+          "BH08829",
+          2,
+          44,
+          53,
+          53,
+          "من"
+        ],
+        [
+          "BH08829",
+          2,
+          45,
+          54,
+          54,
+          "سماء"
+        ],
+        [
+          "BH08829",
+          2,
+          46,
+          55,
+          55,
+          "المعاني"
+        ],
+        [
+          "BH08829",
+          2,
+          47,
+          56,
+          56,
+          "بوحيك"
+        ],
+        [
+          "BH08829",
+          2,
+          48,
+          57,
+          58,
+          "والهامك"
+        ]
+      ],
+      "text": "نفسك الذي اتي من سماء المعاني بوحيك والهامك",
+      "judgments": [
+        [
+          2,
+          1,
+          8,
+          "\"Your Self, who came from the heaven of meanings with Your revelation and inspiration.\" 4 begins the source phrase and 5 is its head noun."
+        ],
+        [
+          2,
+          1,
+          8,
+          "Your Self, who came from the heaven of meanings with Your revelation and inspiration. Word 4 introduces the source phrase headed by 5."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "BF268D": {
+      "batch": "joins",
+      "case": "reserve/Ara/9/BH10358/BH10362",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10358",
+          2,
+          27,
+          31,
+          32,
+          "وتقربني"
+        ],
+        [
+          "BH10358",
+          2,
+          28,
+          33,
+          33,
+          "اليك"
+        ],
+        [
+          "BH10358",
+          2,
+          29,
+          34,
+          34,
+          "في"
+        ],
+        [
+          "BH10358",
+          2,
+          30,
+          35,
+          35,
+          "كل"
+        ],
+        [
+          "BH10358",
+          2,
+          31,
+          36,
+          36,
+          "الاحيان"
+        ],
+        [
+          "BH10358",
+          2,
+          32,
+          37,
+          37,
+          "بسلطنتك"
+        ],
+        [
+          "BH10358",
+          2,
+          33,
+          38,
+          39,
+          "واقتدارك"
+        ],
+        [
+          "BH10358",
+          2,
+          34,
+          40,
+          40,
+          "ثم"
+        ]
+      ],
+      "text": "وتقربني اليك في كل الاحيان بسلطنتك واقتدارك ثم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"And bring me near to You at all times through Your sovereignty and power.\" 4 \"all\" governs 5 \"times.\" 8 \"then\" trails."
+        ],
+        [
+          2,
+          1,
+          7,
+          "And draw me near to You at all times through Your sovereignty and power. Word 4 quantifies 5 in the expression at all times."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "81EC1D": {
+      "batch": "joins",
+      "case": "explore/Ara/14/BH08247/BH07123",
+      "role": "other",
+      "loci": [
+        [
+          "BH08604",
+          3,
+          3,
+          4,
+          4,
+          "المقتدر"
+        ],
+        [
+          "BH08604",
+          3,
+          4,
+          5,
+          5,
+          "المهيمن"
+        ],
+        [
+          "BH08604",
+          3,
+          5,
+          6,
+          6,
+          "العزيز"
+        ],
+        [
+          "BH08604",
+          3,
+          6,
+          7,
+          7,
+          "القدير"
+        ],
+        [
+          "BH07123",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH07123",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH07123",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07123",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "المقتدر المهيمن العزيز القدير بسم الله الاقدس الابهي",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "\"In the name of God, the Most Holy, the Most Glorious.\" 4 ends an epithet string and 5 begins the name formula."
+        ],
+        [
+          2,
+          5,
+          8,
+          "In the name of God, the Most Holy, the Most Glorious. Word 4 is the last of an earlier series of titles, and 5 starts the naming formula."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "D3EC36": {
+      "batch": "joins",
+      "case": "explore/Ara/13/BH08829/BH08959",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH08829",
+          2,
+          86,
+          101,
+          101,
+          "انت"
+        ],
+        [
+          "BH08829",
+          2,
+          87,
+          102,
+          102,
+          "العزيز"
+        ],
+        [
+          "BH08829",
+          2,
+          88,
+          103,
+          103,
+          "الغفور"
+        ],
+        [
+          "BH08829",
+          2,
+          89,
+          104,
+          104,
+          "الكريم"
+        ],
+        [
+          "BH08959",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH08959",
+          1,
+          2,
+          2,
+          2,
+          "المهيمن"
+        ],
+        [
+          "BH08959",
+          1,
+          3,
+          3,
+          3,
+          "علي"
+        ],
+        [
+          "BH08959",
+          1,
+          4,
+          4,
+          4,
+          "من"
+        ]
+      ],
+      "text": "انت العزيز الغفور الكريم هو المهيمن علي من",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Mighty, the Forgiving, the Generous.\" 4 closes the address and 5 starts \"He is the Guardian over whoever…\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Mighty, the Forgiving, the Generous. Word 4 ends the You-are invocation and 5 opens a separate He-is clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "80FF6C": {
+      "batch": "joins",
+      "case": "reserve/Ara/9/BH10358/BH10362",
+      "role": "other",
+      "loci": [
+        [
+          "BH10425",
+          2,
+          59,
+          67,
+          67,
+          "الا"
+        ],
+        [
+          "BH10425",
+          2,
+          60,
+          68,
+          68,
+          "انت"
+        ],
+        [
+          "BH10425",
+          2,
+          61,
+          69,
+          69,
+          "العليم"
+        ],
+        [
+          "BH10425",
+          2,
+          62,
+          70,
+          70,
+          "الخبير"
+        ],
+        [
+          "BH10362",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10362",
+          1,
+          2,
+          2,
+          2,
+          "المقدس"
+        ],
+        [
+          "BH10362",
+          1,
+          3,
+          3,
+          3,
+          "عن"
+        ],
+        [
+          "BH10362",
+          1,
+          4,
+          4,
+          4,
+          "الاذكار"
+        ]
+      ],
+      "text": "الا انت العليم الخبير هو المقدس عن الاذكار",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Knowing, the Aware.\" 4 ends the exception and 5 starts \"He is sanctified beyond remembrances.\""
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is sanctified above mentions. Word 4 ends the exception formula, and 5 opens a He-is clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "378711": {
+      "batch": "joins",
+      "case": "explore/Ara/16/BH07355/BH07122",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH07355",
+          5,
+          21,
+          23,
+          23,
+          "المعطي"
+        ],
+        [
+          "BH07122",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH07355",
+          5,
+          24,
+          26,
+          26,
+          "الحكيم"
+        ],
+        [
+          "BH07122",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "BH07355",
+          5,
+          22,
+          24,
+          24,
+          "المقتدر"
+        ],
+        [
+          "BH07122",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07355",
+          5,
+          23,
+          25,
+          25,
+          "العليم"
+        ],
+        [
+          "BH07122",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "المعطي ربنا الحكيم الاعظم المقتدر الاقدس العليم بسم",
+      "judgments": [
+        [
+          2,
+          2,
+          7,
+          "\"Our Lord, the Wise, the Most Great, the Powerful, the Most Holy, the Knowing.\" 4 and 5 are parallel epithets of \"our Lord.\" 8 starts a name formula."
+        ],
+        [
+          3,
+          1,
+          7,
+          "The Giver is our Lord, the Wise, the Most Great, the Powerful, the Most Holy, the Knowing. Words 4 and 5 are parallel titles. Word 8 starts the naming formula."
+        ]
+      ],
+      "overlap": [
+        2,
+        7
+      ]
+    },
+    "18FD9C": {
+      "batch": "joins",
+      "case": "reserve/Ara/17/BH07214/BH06415",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH07214",
+          4,
+          31,
+          32,
+          32,
+          "الا"
+        ],
+        [
+          "BH06415",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH07214",
+          4,
+          34,
+          35,
+          35,
+          "الكريم"
+        ],
+        [
+          "BH06415",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "BH07214",
+          4,
+          32,
+          33,
+          33,
+          "انت"
+        ],
+        [
+          "BH06415",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH07214",
+          4,
+          33,
+          34,
+          34,
+          "الفضال"
+        ],
+        [
+          "BH06415",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "الا ربنا الكريم الاعظم انت الاقدس الفضال بسم",
+      "judgments": [
+        [
+          3,
+          5,
+          7,
+          "\"You are the Most Holy, the Bountiful.\" 4 ends \"[except/O] our Lord, the Generous, the Most Great\"; 5 opens the distinct clause."
+        ],
+        [
+          3,
+          5,
+          7,
+          "You are the Most Holy, the Abundantly Bountiful. Word 4 closes a possible except-our-Lord phrase, and 5 opens a new clause."
+        ]
+      ],
+      "overlap": [
+        5,
+        7
+      ]
+    },
+    "490957": {
+      "batch": "joins",
+      "case": "reserve/Ara/7/BH10622/BH10274",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10622",
+          2,
+          14,
+          16,
+          16,
+          "ما"
+        ],
+        [
+          "BH10622",
+          2,
+          15,
+          17,
+          17,
+          "لا"
+        ],
+        [
+          "BH10622",
+          2,
+          16,
+          18,
+          18,
+          "وردته"
+        ],
+        [
+          "BH10622",
+          2,
+          17,
+          19,
+          19,
+          "علي"
+        ],
+        [
+          "BH10622",
+          2,
+          18,
+          20,
+          20,
+          "احد"
+        ],
+        [
+          "BH10622",
+          2,
+          19,
+          21,
+          21,
+          "من"
+        ],
+        [
+          "BH10622",
+          2,
+          20,
+          22,
+          22,
+          "خلقك"
+        ],
+        [
+          "BH10622",
+          2,
+          21,
+          23,
+          23,
+          "بحيث"
+        ]
+      ],
+      "text": "ما لا وردته علي احد من خلقك بحيث",
+      "judgments": [
+        [
+          2,
+          1,
+          7,
+          "\"What You did not make reach anyone of Your creation.\" 4–5 means \"upon anyone.\" This reading takes 3 as an unvowelled causative and 2 as unusual negation of the past; 8 begins a trailing clause."
+        ],
+        [
+          2,
+          1,
+          8,
+          "What You did not bring upon anyone among Your creation, such that [cut edge]. Word 4 takes anyone at 5 as the object of the preposition."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "E173EE": {
+      "batch": "joins",
+      "case": "reserve/Ara/7/BH10622/BH10274",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10622",
+          3,
+          15,
+          17,
+          17,
+          "علي"
+        ],
+        [
+          "BH10622",
+          3,
+          16,
+          18,
+          18,
+          "كل"
+        ],
+        [
+          "BH10622",
+          3,
+          17,
+          19,
+          19,
+          "شيء"
+        ],
+        [
+          "BH10622",
+          3,
+          18,
+          20,
+          20,
+          "قدير"
+        ],
+        [
+          "BH10274",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10274",
+          1,
+          2,
+          2,
+          2,
+          "البهي"
+        ],
+        [
+          "BH10274",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH10274",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ]
+      ],
+      "text": "علي كل شيء قدير هو البهي الابهي سبحانك",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Over everything, powerful.\" 4 is the predicate modified by 1–3 and 5 begins a separate He-formula."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Powerful over everything. Word 4 is the predicate powerful, and 5 begins a fresh invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "C1FA7B": {
+      "batch": "joins",
+      "case": "explore/Ara/10/BH10370/BH09946",
+      "role": "other",
+      "loci": [
+        [
+          "BH10150",
+          2,
+          62,
+          70,
+          70,
+          "انت"
+        ],
+        [
+          "BH10150",
+          2,
+          63,
+          71,
+          71,
+          "المقتدر"
+        ],
+        [
+          "BH10150",
+          2,
+          64,
+          72,
+          72,
+          "العليم"
+        ],
+        [
+          "BH10150",
+          2,
+          65,
+          73,
+          73,
+          "الخبير"
+        ],
+        [
+          "BH09946",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ],
+        [
+          "BH09946",
+          1,
+          2,
+          2,
+          2,
+          "الاعظم"
+        ],
+        [
+          "BH09946",
+          1,
+          3,
+          3,
+          3,
+          "الاقدم"
+        ],
+        [
+          "BH09946",
+          1,
+          4,
+          4,
+          4,
+          "الاكرم"
+        ]
+      ],
+      "text": "انت المقتدر العليم الخبير هوالله الاعظم الاقدم الاكرم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Powerful, the Knowing, the Aware.\" 4 ends the address and 5 starts \"He is God.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Powerful, the Knowing, the All-Aware. Word 4 ends a You-are invocation and 5 begins He is God."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "0FEE0B": {
+      "batch": "joins",
+      "case": "reserve/Ara/7/BH10622/BH10274",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10622",
+          3,
+          15,
+          17,
+          17,
+          "علي"
+        ],
+        [
+          "BH10274",
+          1,
+          2,
+          2,
+          2,
+          "البهي"
+        ],
+        [
+          "BH10622",
+          3,
+          18,
+          20,
+          20,
+          "قدير"
+        ],
+        [
+          "BH10274",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ],
+        [
+          "BH10622",
+          3,
+          16,
+          18,
+          18,
+          "كل"
+        ],
+        [
+          "BH10274",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH10622",
+          3,
+          17,
+          19,
+          19,
+          "شيء"
+        ],
+        [
+          "BH10274",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "علي البهي قدير سبحانك كل الابهي شيء هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"Upon the Splendid, powerful, glory to You, every, the Most Glorious, thing, He.\" 4 is an invocation and 5 begins an unresolved construct sequence."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Scattered divine titles and the formula Glory be to You at 4. Word 5 means all or every and has no clear link to 4."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1141C2": {
+      "batch": "joins",
+      "case": "reserve/Ara/18/BH06429/BH06683",
+      "role": "other",
+      "loci": [
+        [
+          "BH07116",
+          3,
+          50,
+          56,
+          56,
+          "المهيمن"
+        ],
+        [
+          "BH07116",
+          3,
+          51,
+          57,
+          57,
+          "العزيز"
+        ],
+        [
+          "BH07116",
+          3,
+          52,
+          58,
+          58,
+          "المتكبر"
+        ],
+        [
+          "BH07116",
+          3,
+          53,
+          59,
+          59,
+          "المختار"
+        ],
+        [
+          "BH06683",
+          1,
+          1,
+          1,
+          1,
+          "قل"
+        ],
+        [
+          "BH06683",
+          1,
+          2,
+          2,
+          2,
+          "الهي"
+        ],
+        [
+          "BH06683",
+          1,
+          3,
+          3,
+          3,
+          "انا"
+        ],
+        [
+          "BH06683",
+          1,
+          4,
+          4,
+          4,
+          "عبدك"
+        ]
+      ],
+      "text": "المهيمن العزيز المتكبر المختار قل الهي انا عبدك",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"Say: My God, I am Your servant.\" 4 ends an epithet string and 5 starts a command introducing quoted speech."
+        ],
+        [
+          3,
+          5,
+          8,
+          "Say, my God, I am Your servant. Word 4 closes a title list, and 5 introduces what to say."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "9E853A": {
+      "batch": "joins",
+      "case": "explore/Ara/14/BH08247/BH07123",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08247",
+          2,
+          47,
+          53,
+          53,
+          "ينزل"
+        ],
+        [
+          "BH08247",
+          2,
+          48,
+          54,
+          54,
+          "من"
+        ],
+        [
+          "BH08247",
+          2,
+          49,
+          55,
+          55,
+          "عندك"
+        ],
+        [
+          "BH08247",
+          2,
+          50,
+          56,
+          57,
+          "ويستشرق"
+        ],
+        [
+          "BH08247",
+          2,
+          51,
+          58,
+          58,
+          "من"
+        ],
+        [
+          "BH08247",
+          2,
+          52,
+          59,
+          59,
+          "افق"
+        ],
+        [
+          "BH08247",
+          2,
+          53,
+          60,
+          60,
+          "امرك"
+        ],
+        [
+          "BH08247",
+          2,
+          54,
+          61,
+          62,
+          "وارادتك"
+        ]
+      ],
+      "text": "ينزل من عندك ويستشرق من افق امرك وارادتك",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "\"It descends from You and shines from the horizon of Your command and will.\" 4 is the coordinated verb and 5 introduces its source."
+        ],
+        [
+          3,
+          1,
+          8,
+          "It descends from You and shines from the horizon of Your cause and Your will. Word 4 is the second verb, and 5 introduces its source phrase."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "56BC3D": {
+      "batch": "joins",
+      "case": "reserve/Ara/7/BH10622/BH10274",
+      "role": "other",
+      "loci": [
+        [
+          "BH10904",
+          3,
+          20,
+          20,
+          20,
+          "انك"
+        ],
+        [
+          "BH10904",
+          3,
+          21,
+          21,
+          21,
+          "انت"
+        ],
+        [
+          "BH10904",
+          3,
+          22,
+          22,
+          22,
+          "المقتدر"
+        ],
+        [
+          "BH10904",
+          3,
+          23,
+          23,
+          23,
+          "القدير"
+        ],
+        [
+          "BH10274",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10274",
+          1,
+          2,
+          2,
+          2,
+          "البهي"
+        ],
+        [
+          "BH10274",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH10274",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ]
+      ],
+      "text": "انك انت المقتدر القدير هو البهي الابهي سبحانك",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"Indeed You are the Powerful, the Able.\" 4 ends this clause and 5 starts a new declaration."
+        ],
+        [
+          3,
+          1,
+          4,
+          "Truly You are the Powerful, the Able. Word 4 ends a You-are formula and 5 starts a separate He-is clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "4ADF92": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09917/BH10355",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09917",
+          4,
+          6,
+          6,
+          7,
+          "وانك"
+        ],
+        [
+          "BH09917",
+          4,
+          7,
+          8,
+          8,
+          "انت"
+        ],
+        [
+          "BH09917",
+          4,
+          8,
+          9,
+          9,
+          "العزيز"
+        ],
+        [
+          "BH09917",
+          4,
+          9,
+          10,
+          10,
+          "المحبوب"
+        ],
+        [
+          "BH10355",
+          1,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "BH10355",
+          1,
+          2,
+          2,
+          2,
+          "الامنع"
+        ],
+        [
+          "BH10355",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH10355",
+          2,
+          1,
+          1,
+          1,
+          "قل"
+        ]
+      ],
+      "text": "وانك انت العزيز المحبوب بسمي الامنع الابهي قل",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "\"And indeed You are the Mighty, the Beloved.\" 4 and 5 are parallel predicates or epithets. 6 starts a new name formula."
+        ],
+        [
+          3,
+          1,
+          4,
+          "And truly You are the Mighty, the Beloved. Word 4 closes the invocation, and 5 begins In My Name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "A93DB4": {
+      "batch": "extra",
+      "case": "unequal/all/Ara/9/BH10242/BH10518",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10242",
+          2,
+          63,
+          65,
+          65,
+          "الاعلي"
+        ],
+        [
+          "BH10242",
+          2,
+          64,
+          66,
+          67,
+          "ورب"
+        ],
+        [
+          "BH10242",
+          2,
+          65,
+          68,
+          68,
+          "الاخرة"
+        ],
+        [
+          "BH10242",
+          2,
+          66,
+          69,
+          70,
+          "والاولي"
+        ],
+        [
+          "BH10518",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10518",
+          1,
+          2,
+          2,
+          2,
+          "الهادي"
+        ],
+        [
+          "BH10518",
+          1,
+          3,
+          3,
+          3,
+          "الكافي"
+        ],
+        [
+          "BH10518",
+          1,
+          4,
+          4,
+          4,
+          "المعين"
+        ]
+      ],
+      "text": "الاعلي ورب الاخرة والاولي هو الهادي الكافي المعين",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is the Guide, the Sufficient, the Helper.\" 4 ends \"and Lord of the hereafter and the former [life]\"; 5 opens the declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Guide, the Sufficing, the Helper. Word 4 ends Lord of the Hereafter and the first [life], and 5 begins a separate invocation."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "A78566": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/18/BH06257/BH06072",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06257",
+          3,
+          22,
+          25,
+          25,
+          "ورقتك"
+        ],
+        [
+          "BH06257",
+          3,
+          23,
+          26,
+          27,
+          "وامتك"
+        ],
+        [
+          "BH06257",
+          3,
+          24,
+          28,
+          28,
+          "اسالك"
+        ],
+        [
+          "BH06257",
+          3,
+          25,
+          29,
+          29,
+          "يا"
+        ],
+        [
+          "BH06257",
+          3,
+          26,
+          30,
+          30,
+          "منور"
+        ],
+        [
+          "BH06257",
+          3,
+          27,
+          31,
+          31,
+          "العالم"
+        ],
+        [
+          "BH06257",
+          3,
+          28,
+          32,
+          33,
+          "والظاهر"
+        ],
+        [
+          "BH06257",
+          3,
+          29,
+          34,
+          34,
+          "بالاسم"
+        ]
+      ],
+      "text": "ورقتك وامتك اسالك يا منور العالم والظاهر بالاسم",
+      "judgments": [
+        [
+          3,
+          3,
+          8,
+          "\"I ask You, O Illuminator of the world and Manifest in the name…\" 4 and 5 form a vocative. 1–2 \"and Your leaf, and Your handmaid\" may supply cut-off earlier wording."
+        ],
+        [
+          2,
+          3,
+          8,
+          "I ask You, O Illuminator of the world and the One manifest in the Name. Word 4 marks the invocation of 5. The final Name may continue beyond the edge."
+        ]
+      ],
+      "overlap": [
+        3,
+        8
+      ]
+    },
+    "E42192": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/13/BH08386/BH08165",
+      "role": "other",
+      "loci": [
+        [
+          "BH08642",
+          4,
+          25,
+          29,
+          29,
+          "المعطي"
+        ],
+        [
+          "BH08642",
+          4,
+          26,
+          30,
+          30,
+          "المتعالي"
+        ],
+        [
+          "BH08642",
+          4,
+          27,
+          31,
+          31,
+          "العزيز"
+        ],
+        [
+          "BH08642",
+          4,
+          28,
+          32,
+          32,
+          "الكريم"
+        ],
+        [
+          "BH08165",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH08165",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH08165",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH08165",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "المعطي المتعالي العزيز الكريم هو الاقدم الاعظم الابهي",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is the Most Ancient, the Most Great, the Most Glorious.\" 4 ends an epithet string and 5 starts the declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Ancient, the Most Great, the Most Glorious. Word 4 is a title in an earlier list and 5 begins a He-is formula."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "4F36C7": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09917/BH10355",
+      "role": "other",
+      "loci": [
+        [
+          "BH09728",
+          2,
+          70,
+          76,
+          76,
+          "الا"
+        ],
+        [
+          "BH09728",
+          2,
+          71,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH09728",
+          2,
+          72,
+          78,
+          78,
+          "الغفور"
+        ],
+        [
+          "BH09728",
+          2,
+          73,
+          79,
+          79,
+          "الكريم"
+        ],
+        [
+          "BH10355",
+          1,
+          1,
+          1,
+          1,
+          "بسمي"
+        ],
+        [
+          "BH10355",
+          1,
+          2,
+          2,
+          2,
+          "الامنع"
+        ],
+        [
+          "BH10355",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH10355",
+          2,
+          1,
+          1,
+          1,
+          "قل"
+        ]
+      ],
+      "text": "الا انت الغفور الكريم بسمي الامنع الابهي قل",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Forgiving, the Generous.\" 4 closes that phrase and 5 begins \"in My most inaccessible, most glorious name,\" followed by \"say.\""
+        ],
+        [
+          2,
+          1,
+          4,
+          "Except You, the Forgiving, the Generous. Word 4 ends the exception formula and 5 starts In My Name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "F11C2C": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09916/BH09917",
+      "role": "other",
+      "loci": [
+        [
+          "BH09728",
+          2,
+          70,
+          76,
+          76,
+          "الا"
+        ],
+        [
+          "BH09728",
+          2,
+          71,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH09728",
+          2,
+          72,
+          78,
+          78,
+          "الغفور"
+        ],
+        [
+          "BH09728",
+          2,
+          73,
+          79,
+          79,
+          "الكريم"
+        ],
+        [
+          "BH09917",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09917",
+          1,
+          2,
+          2,
+          2,
+          "العزيز"
+        ],
+        [
+          "BH09917",
+          1,
+          3,
+          3,
+          3,
+          "فسبحانك"
+        ],
+        [
+          "BH09917",
+          1,
+          4,
+          4,
+          4,
+          "اللهم"
+        ]
+      ],
+      "text": "الا انت الغفور الكريم هو العزيز فسبحانك اللهم",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Forgiving, the Generous.\" 4 ends the exception and 5 starts \"He is the Mighty.\""
+        ],
+        [
+          3,
+          5,
+          6,
+          "He is the Mighty. Word 4 closes the preceding except-You formula, and 5 starts a new clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "68B1F3": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09916/BH09917",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09916",
+          1,
+          75,
+          83,
+          84,
+          "وانك"
+        ],
+        [
+          "BH09916",
+          1,
+          76,
+          85,
+          85,
+          "انت"
+        ],
+        [
+          "BH09916",
+          1,
+          77,
+          86,
+          86,
+          "المهيمن"
+        ],
+        [
+          "BH09916",
+          1,
+          78,
+          87,
+          87,
+          "القيوم"
+        ],
+        [
+          "BH09917",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09917",
+          1,
+          2,
+          2,
+          2,
+          "العزيز"
+        ],
+        [
+          "BH09917",
+          1,
+          3,
+          3,
+          3,
+          "فسبحانك"
+        ],
+        [
+          "BH09917",
+          1,
+          4,
+          4,
+          4,
+          "اللهم"
+        ]
+      ],
+      "text": "وانك انت المهيمن القيوم هو العزيز فسبحانك اللهم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"And indeed You are the Guardian, the Self-Subsisting.\" 4 closes the clause and 5 begins \"He is the Mighty.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "And truly You are the Guardian, the Self-Subsisting. Word 4 ends a You-are invocation and 5 opens a He-is invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "E35546": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09843/BH10153",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09843",
+          2,
+          33,
+          37,
+          37,
+          "كما"
+        ],
+        [
+          "BH09843",
+          2,
+          34,
+          38,
+          38,
+          "سميته"
+        ],
+        [
+          "BH09843",
+          2,
+          35,
+          39,
+          39,
+          "بالجمال"
+        ],
+        [
+          "BH09843",
+          2,
+          36,
+          40,
+          40,
+          "فاجعله"
+        ],
+        [
+          "BH09843",
+          2,
+          37,
+          41,
+          41,
+          "جميلا"
+        ],
+        [
+          "BH09843",
+          2,
+          38,
+          42,
+          42,
+          "في"
+        ],
+        [
+          "BH09843",
+          2,
+          39,
+          43,
+          43,
+          "الاحوال"
+        ],
+        [
+          "BH09843",
+          2,
+          40,
+          44,
+          44,
+          "ثم"
+        ]
+      ],
+      "text": "كما سميته بالجمال فاجعله جميلا في الاحوال ثم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"As You named him Jamál [beauty], make him beautiful in [his] circumstances.\" 4 and 5 are the imperative and its predicate complement. 8 \"then\" trails."
+        ],
+        [
+          3,
+          1,
+          7,
+          "As You named him Beauty, make him beautiful in [his] states. Word 4 introduces the result with so, and 5 is the predicate of make him."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "494A0D": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09206/BH09776",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09206",
+          2,
+          27,
+          30,
+          30,
+          "الوجود"
+        ],
+        [
+          "BH09206",
+          2,
+          28,
+          31,
+          32,
+          "ومربي"
+        ],
+        [
+          "BH09206",
+          2,
+          29,
+          33,
+          33,
+          "الغيب"
+        ],
+        [
+          "BH09206",
+          2,
+          30,
+          34,
+          35,
+          "والشهود"
+        ],
+        [
+          "BH09206",
+          2,
+          31,
+          36,
+          36,
+          "بالكلمة"
+        ],
+        [
+          "BH09206",
+          2,
+          32,
+          37,
+          37,
+          "التي"
+        ],
+        [
+          "BH09206",
+          2,
+          33,
+          38,
+          38,
+          "بها"
+        ],
+        [
+          "BH09206",
+          2,
+          34,
+          39,
+          39,
+          "احييت"
+        ]
+      ],
+      "text": "الوجود ومربي الغيب والشهود بالكلمة التي بها احييت",
+      "judgments": [
+        [
+          2,
+          2,
+          8,
+          "\"And Nurturer of the unseen and the seen, by the word through which You brought to life…\" 4 \"and the seen\" ends a coordinated object and 5 starts an instrument phrase whose attachment to the Nurturer is uncertain."
+        ],
+        [
+          2,
+          2,
+          8,
+          "And nurturer of the invisible and the witnessed through the word by which You brought to life. Word 4 is coordinated with the invisible and 5 gives the means of nurture."
+        ]
+      ],
+      "overlap": [
+        2,
+        8
+      ]
+    },
+    "B87994": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/18/BH06257/BH06072",
+      "role": "other",
+      "loci": [
+        [
+          "BH05949",
+          3,
+          94,
+          102,
+          102,
+          "من"
+        ],
+        [
+          "BH05949",
+          3,
+          95,
+          103,
+          103,
+          "في"
+        ],
+        [
+          "BH05949",
+          3,
+          96,
+          104,
+          104,
+          "السموات"
+        ],
+        [
+          "BH05949",
+          3,
+          97,
+          105,
+          106,
+          "والارضين"
+        ],
+        [
+          "BH06072",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH06072",
+          1,
+          2,
+          2,
+          2,
+          "الاقدس"
+        ],
+        [
+          "BH06072",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH06072",
+          1,
+          4,
+          4,
+          4,
+          "العليم"
+        ]
+      ],
+      "text": "من في السموات والارضين هو الاقدس الاعظم العليم",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is the Most Holy, the Most Great, the Knowing.\" 4 ends \"whoever is in the heavens and earths\"; 5 starts the new declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Holy, the Most Great, the Knowing. Word 4 closes those in the heavens and the earths, and 5 begins an invocation."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "FC0E5C": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09917/BH10355",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09917",
+          4,
+          6,
+          6,
+          7,
+          "وانك"
+        ],
+        [
+          "BH10355",
+          1,
+          2,
+          2,
+          2,
+          "الامنع"
+        ],
+        [
+          "BH09917",
+          4,
+          9,
+          10,
+          10,
+          "المحبوب"
+        ],
+        [
+          "BH10355",
+          2,
+          1,
+          1,
+          1,
+          "قل"
+        ],
+        [
+          "BH09917",
+          4,
+          7,
+          8,
+          8,
+          "انت"
+        ],
+        [
+          "BH10355",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH09917",
+          4,
+          8,
+          9,
+          9,
+          "العزيز"
+        ],
+        [
+          "BH10355",
+          1,
+          1,
+          1,
+          1,
+          "بسمي"
+        ]
+      ],
+      "text": "وانك الامنع المحبوب قل انت الابهي العزيز بسمي",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "\"And indeed You are the Most Inaccessible, the Beloved.\" 4 \"say\" can introduce 5 \"You\" as part of a quotation \"You are the Most Glorious, the Mighty,\" but this is a separate utterance; 8 is cut off."
+        ],
+        [
+          3,
+          4,
+          7,
+          "Say, You are the Most Glorious, the Mighty. Word 4 introduces what is said and 5 begins the quoted clause. In My Name at 8 may begin a separate formula."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B2DC72": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09848/BH08949",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09848",
+          1,
+          17,
+          19,
+          20,
+          "وعلي"
+        ],
+        [
+          "BH09848",
+          1,
+          18,
+          21,
+          21,
+          "من"
+        ],
+        [
+          "BH09848",
+          1,
+          19,
+          22,
+          22,
+          "اراد"
+        ],
+        [
+          "BH09848",
+          1,
+          20,
+          23,
+          23,
+          "وجهك"
+        ],
+        [
+          "BH09848",
+          1,
+          21,
+          24,
+          24,
+          "ما"
+        ],
+        [
+          "BH09848",
+          1,
+          22,
+          25,
+          25,
+          "ينبغي"
+        ],
+        [
+          "BH09848",
+          1,
+          23,
+          26,
+          26,
+          "لكرمك"
+        ],
+        [
+          "BH09848",
+          1,
+          24,
+          27,
+          28,
+          "واحسانك"
+        ]
+      ],
+      "text": "وعلي من اراد وجهك ما ينبغي لكرمك واحسانك",
+      "judgments": [
+        [
+          2,
+          1,
+          8,
+          "\"And upon whoever sought Your face, what befits Your generosity and beneficence.\" 4 \"Your face\" ends the embedded relative clause; 5 \"what\" starts the main nominal constituent within the same fragment."
+        ],
+        [
+          2,
+          1,
+          8,
+          "And upon whoever seeks Your face, what befits Your generosity and kindness. Word 4 is the object of seeks, within the recipient phrase, and 5 introduces what is to be bestowed."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "447EE5": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09206/BH09776",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09206",
+          4,
+          20,
+          20,
+          20,
+          "خادم"
+        ],
+        [
+          "BH09206",
+          4,
+          21,
+          21,
+          21,
+          "رسيد"
+        ],
+        [
+          "BH09206",
+          4,
+          22,
+          22,
+          22,
+          "في"
+        ],
+        [
+          "BH09206",
+          4,
+          23,
+          23,
+          23,
+          "سنة"
+        ],
+        [
+          "BH09776",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09776",
+          1,
+          2,
+          2,
+          2,
+          "المنادي"
+        ],
+        [
+          "BH09776",
+          1,
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH09776",
+          1,
+          4,
+          4,
+          4,
+          "قطب"
+        ]
+      ],
+      "text": "خادم رسيد في سنة هو المنادي في قطب",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is the Herald in Qutb.\" 4 is \"year\" in the preceding mixed-language \"servant arrived in [the] year,\" and 5 starts an independent declaration."
+        ],
+        [
+          2,
+          1,
+          4,
+          "The servant arrived in the year [cut edge], with Persian verb and Arabic dating phrase. Word 4 belongs to the dating phrase, and 5 starts a possible He is the Caller formula."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "240C51": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH10153/BH09916",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10153",
+          2,
+          29,
+          31,
+          31,
+          "ثم"
+        ],
+        [
+          "BH10153",
+          2,
+          30,
+          32,
+          32,
+          "زينهم"
+        ],
+        [
+          "BH10153",
+          2,
+          31,
+          33,
+          33,
+          "يا"
+        ],
+        [
+          "BH10153",
+          2,
+          32,
+          34,
+          34,
+          "الهي"
+        ],
+        [
+          "BH10153",
+          2,
+          33,
+          35,
+          35,
+          "بطراز"
+        ],
+        [
+          "BH10153",
+          2,
+          34,
+          36,
+          36,
+          "العزة"
+        ],
+        [
+          "BH10153",
+          2,
+          35,
+          37,
+          38,
+          "والاقتدار"
+        ],
+        [
+          "BH10153",
+          2,
+          36,
+          39,
+          39,
+          "انك"
+        ]
+      ],
+      "text": "ثم زينهم يا الهي بطراز العزة والاقتدار انك",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"Then adorn them, O my God, with the ornament of might and power.\" 4 is part of the vocative inserted before 5, the prepositional complement of \"adorn.\" 8 starts a new clause."
+        ],
+        [
+          3,
+          1,
+          7,
+          "Then adorn them, my God, with the ornament of might and power. Word 4 completes the address and 5 introduces the means of adorning."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "F9818E": {
+      "batch": "extra",
+      "case": "unequal/all/Ara/9/BH10242/BH10518",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10242",
+          2,
+          30,
+          30,
+          30,
+          "لا"
+        ],
+        [
+          "BH10242",
+          2,
+          31,
+          31,
+          31,
+          "ورد"
+        ],
+        [
+          "BH10242",
+          2,
+          32,
+          32,
+          32,
+          "علي"
+        ],
+        [
+          "BH10242",
+          2,
+          33,
+          33,
+          33,
+          "احد"
+        ],
+        [
+          "BH10242",
+          2,
+          34,
+          34,
+          34,
+          "في"
+        ],
+        [
+          "BH10242",
+          2,
+          35,
+          35,
+          35,
+          "مملكتك"
+        ],
+        [
+          "BH10242",
+          2,
+          36,
+          36,
+          36,
+          "بان"
+        ],
+        [
+          "BH10242",
+          2,
+          37,
+          37,
+          37,
+          "تحفظ"
+        ]
+      ],
+      "text": "لا ورد علي احد في مملكتك بان تحفظ",
+      "judgments": [
+        [
+          2,
+          2,
+          6,
+          "\"Came upon anyone in Your kingdom.\" 4 \"anyone\" can be modified by 5 \"in\" and its object. Initial la with this past verb is uncertain; 7–8 \"that You protect…\" is dangling."
+        ],
+        [
+          2,
+          1,
+          6,
+          "[Which] was not brought upon anyone in Your kingdom, reading 1 as negation and 2 as a past verb with uncertain voice or tense usage. Word 4 is the object of upon and is qualified by the location at 5–6."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "9A1DAA": {
+      "batch": "extra",
+      "case": "unequal/all/Ara/9/BH10242/BH10518",
+      "role": "other",
+      "loci": [
+        [
+          "BH10631",
+          2,
+          58,
+          65,
+          65,
+          "الا"
+        ],
+        [
+          "BH10631",
+          2,
+          59,
+          66,
+          66,
+          "انت"
+        ],
+        [
+          "BH10631",
+          2,
+          60,
+          67,
+          67,
+          "العزيز"
+        ],
+        [
+          "BH10631",
+          2,
+          61,
+          68,
+          68,
+          "الحكيم"
+        ],
+        [
+          "BH10518",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10518",
+          1,
+          2,
+          2,
+          2,
+          "الهادي"
+        ],
+        [
+          "BH10518",
+          1,
+          3,
+          3,
+          3,
+          "الكافي"
+        ],
+        [
+          "BH10518",
+          1,
+          4,
+          4,
+          4,
+          "المعين"
+        ]
+      ],
+      "text": "الا انت العزيز الحكيم هو الهادي الكافي المعين",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Mighty, the Wise.\" 4 ends the exception and 5 starts \"He is the Guide…\""
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Guide, the Sufficing, the Helper. Word 4 ends the exception formula and 5 opens a He-is clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "4A84A4": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09916/BH09917",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09916",
+          1,
+          75,
+          83,
+          84,
+          "وانك"
+        ],
+        [
+          "BH09917",
+          1,
+          2,
+          2,
+          2,
+          "العزيز"
+        ],
+        [
+          "BH09916",
+          1,
+          78,
+          87,
+          87,
+          "القيوم"
+        ],
+        [
+          "BH09917",
+          1,
+          4,
+          4,
+          4,
+          "اللهم"
+        ],
+        [
+          "BH09916",
+          1,
+          76,
+          85,
+          85,
+          "انت"
+        ],
+        [
+          "BH09917",
+          1,
+          3,
+          3,
+          3,
+          "فسبحانك"
+        ],
+        [
+          "BH09916",
+          1,
+          77,
+          86,
+          86,
+          "المهيمن"
+        ],
+        [
+          "BH09917",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "وانك العزيز القيوم اللهم انت فسبحانك المهيمن هو",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "\"And indeed You are the Mighty, the Self-Subsisting, O God.\" 4 is the final epithet and 5 is a vocative to the same referent; it does not govern 4. The remaining pronouns and glorification are uncertain."
+        ],
+        [
+          2,
+          1,
+          3,
+          "And truly You are the Mighty, the Self-Subsisting. Word 4 is O God, which could precede 5 You as an address, but the following order does not yield a clear predication."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "2FE77B": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09843/BH10153",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09843",
+          2,
+          69,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH10153",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH09843",
+          2,
+          72,
+          80,
+          80,
+          "المختار"
+        ],
+        [
+          "BH10153",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "BH09843",
+          2,
+          70,
+          78,
+          78,
+          "المقتدر"
+        ],
+        [
+          "BH10153",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH09843",
+          2,
+          71,
+          79,
+          79,
+          "العزيز"
+        ],
+        [
+          "BH10153",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "انت ربنا المختار الاعظم المقتدر الاقدس العزيز بسم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"You are our Lord, the Choosing, the Most Great, the Powerful, the Most Holy, the Mighty.\" 4 and 5 are parallel epithets. 8 begins a name formula."
+        ],
+        [
+          3,
+          1,
+          7,
+          "You are our Lord, the Chosen, the Most Great, the Powerful, the Most Holy, the Mighty. Words 4 and 5 are parallel titles."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "118D0A": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/9/BH10576/BH10586",
+      "role": "other",
+      "loci": [
+        [
+          "BH10425",
+          2,
+          59,
+          67,
+          67,
+          "الا"
+        ],
+        [
+          "BH10425",
+          2,
+          60,
+          68,
+          68,
+          "انت"
+        ],
+        [
+          "BH10425",
+          2,
+          61,
+          69,
+          69,
+          "العليم"
+        ],
+        [
+          "BH10425",
+          2,
+          62,
+          70,
+          70,
+          "الخبير"
+        ],
+        [
+          "BH10586",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10586",
+          1,
+          2,
+          2,
+          2,
+          "الاظهر"
+        ],
+        [
+          "BH10586",
+          1,
+          3,
+          3,
+          3,
+          "الاطهر"
+        ],
+        [
+          "BH10586",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "الا انت العليم الخبير هو الاظهر الاطهر الابهي",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Knowing, the Aware.\" 4 ends the exception and 5 opens a distinct \"He is…\" declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Manifest, the Most Pure, the Most Glorious. Word 4 ends the exception formula and 5 opens a He-is clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "739594": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/13/BH08386/BH08165",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH08386",
+          2,
+          94,
+          105,
+          105,
+          "عند"
+        ],
+        [
+          "BH08386",
+          2,
+          95,
+          106,
+          106,
+          "الله"
+        ],
+        [
+          "BH08386",
+          2,
+          96,
+          107,
+          107,
+          "مالك"
+        ],
+        [
+          "BH08386",
+          2,
+          97,
+          108,
+          108,
+          "الرقاب"
+        ],
+        [
+          "BH08165",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH08165",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH08165",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH08165",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "عند الله مالك الرقاب هو الاقدم الاعظم الابهي",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "\"He is the Most Ancient, the Most Great, the Most Glorious.\" 4 completes \"with God, owner of necks\"; 5 begins a distinct declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Ancient, the Most Great, the Most Glorious. Word 4 completes Owner of necks, and 5 begins a separate invocation."
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "BF9F51": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09206/BH09776",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09206",
+          4,
+          20,
+          20,
+          20,
+          "خادم"
+        ],
+        [
+          "BH09776",
+          1,
+          2,
+          2,
+          2,
+          "المنادي"
+        ],
+        [
+          "BH09206",
+          4,
+          23,
+          23,
+          23,
+          "سنة"
+        ],
+        [
+          "BH09776",
+          1,
+          4,
+          4,
+          4,
+          "قطب"
+        ],
+        [
+          "BH09206",
+          4,
+          21,
+          21,
+          21,
+          "رسيد"
+        ],
+        [
+          "BH09776",
+          1,
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH09206",
+          4,
+          22,
+          22,
+          22,
+          "في"
+        ],
+        [
+          "BH09776",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "خادم المنادي سنة قطب رسيد في في هو",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "\"The herald's servant arrived [in] the year of Qutb.\" Mixed Persian and Arabic reading, with 4 possibly a year label and 5 the Persian verb \"arrived.\" Repeated \"in\" and final pronoun do not attach."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Possibly servant of the caller, and Persian arrived at 5. Word 4 may mean pole or pivot, with no clear connection to 5."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "CD7D9A": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09843/BH10153",
+      "role": "other",
+      "loci": [
+        [
+          "BH09728",
+          2,
+          70,
+          76,
+          76,
+          "الا"
+        ],
+        [
+          "BH09728",
+          2,
+          71,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH09728",
+          2,
+          72,
+          78,
+          78,
+          "الغفور"
+        ],
+        [
+          "BH09728",
+          2,
+          73,
+          79,
+          79,
+          "الكريم"
+        ],
+        [
+          "BH10153",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH10153",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH10153",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH10153",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "الا انت الغفور الكريم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Forgiving, the Generous.\" 4 closes the exception and 5 begins a separate name formula."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Except You, the Forgiving, the Generous. Word 4 ends the exception formula and 5 begins In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "7D4D73": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH08949/BH09206",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH08949",
+          3,
+          41,
+          46,
+          46,
+          "الا"
+        ],
+        [
+          "BH08949",
+          3,
+          42,
+          47,
+          47,
+          "انت"
+        ],
+        [
+          "BH08949",
+          3,
+          43,
+          48,
+          48,
+          "الغفور"
+        ],
+        [
+          "BH08949",
+          3,
+          44,
+          49,
+          49,
+          "الكريم"
+        ],
+        [
+          "BH09206",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH09206",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH09206",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH09206",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "الا انت الغفور الكريم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Forgiving, the Generous.\" 4 ends the exception and 5 begins the separate name formula."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Except You, the Forgiving, the Generous. Word 4 ends the exception formula and 5 begins In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "0C7DDB": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09845/BH09848",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09845",
+          2,
+          71,
+          81,
+          81,
+          "المتعالي"
+        ],
+        [
+          "BH09848",
+          1,
+          2,
+          2,
+          2,
+          "سبحانك"
+        ],
+        [
+          "BH09845",
+          2,
+          74,
+          84,
+          84,
+          "المختار"
+        ],
+        [
+          "BH09848",
+          1,
+          4,
+          4,
+          4,
+          "يا"
+        ],
+        [
+          "BH09845",
+          2,
+          72,
+          82,
+          82,
+          "العزيز"
+        ],
+        [
+          "BH09848",
+          1,
+          3,
+          3,
+          3,
+          "اللهم"
+        ],
+        [
+          "BH09845",
+          2,
+          73,
+          83,
+          83,
+          "المهيمن"
+        ],
+        [
+          "BH09848",
+          1,
+          1,
+          1,
+          1,
+          "الاقدر"
+        ]
+      ],
+      "text": "المتعالي سبحانك المختار يا العزيز اللهم المهيمن الاقدر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"The Exalted, glory to You, the Choosing, O, the Mighty, O God, the Guardian, the Most Powerful.\" 4–5 suggests \"O Mighty One,\" with article directly after ya making the vocative irregular here."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Glory be to You at 2 and O Mighty One at 4–5 are recognizable, with 4 the vocative marker of 5. No clear continuous reading across the rest."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1B641C": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH10153/BH09916",
+      "role": "other",
+      "loci": [
+        [
+          "BH09728",
+          2,
+          70,
+          76,
+          76,
+          "الا"
+        ],
+        [
+          "BH09728",
+          2,
+          71,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH09728",
+          2,
+          72,
+          78,
+          78,
+          "الغفور"
+        ],
+        [
+          "BH09728",
+          2,
+          73,
+          79,
+          79,
+          "الكريم"
+        ],
+        [
+          "BH09916",
+          1,
+          1,
+          1,
+          1,
+          "فسبحانك"
+        ],
+        [
+          "BH09916",
+          1,
+          2,
+          2,
+          2,
+          "اللهم"
+        ],
+        [
+          "BH09916",
+          1,
+          3,
+          3,
+          3,
+          "يا"
+        ],
+        [
+          "BH09916",
+          1,
+          4,
+          4,
+          4,
+          "الهي"
+        ]
+      ],
+      "text": "الا انت الغفور الكريم فسبحانك اللهم يا الهي",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Forgiving, the Generous.\" 4 ends the exception and 5 starts a separate \"so glory be to You\" formula with vocatives."
+        ],
+        [
+          2,
+          5,
+          8,
+          "So glory be to You, O God, my God. Word 4 closes the exception formula and 5 opens an independent acclaim with a sequential conjunction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "858294": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09845/BH09848",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09845",
+          2,
+          34,
+          37,
+          37,
+          "عن"
+        ],
+        [
+          "BH09845",
+          2,
+          35,
+          38,
+          38,
+          "كلمة"
+        ],
+        [
+          "BH09845",
+          2,
+          36,
+          39,
+          39,
+          "الاعظم"
+        ],
+        [
+          "BH09845",
+          2,
+          37,
+          40,
+          40,
+          "عن"
+        ],
+        [
+          "BH09845",
+          2,
+          38,
+          41,
+          41,
+          "الذي"
+        ],
+        [
+          "BH09845",
+          2,
+          39,
+          42,
+          42,
+          "خلقها"
+        ],
+        [
+          "BH09845",
+          2,
+          40,
+          43,
+          44,
+          "وتكلم"
+        ],
+        [
+          "BH09845",
+          2,
+          41,
+          45,
+          45,
+          "بها"
+        ]
+      ],
+      "text": "عن كلمة الاعظم عن الذي خلقها وتكلم بها",
+      "judgments": [
+        [
+          2,
+          4,
+          8,
+          "\"From him who created it and spoke it.\" 4 is the preposition governing 5, the relative pronoun. 1–3 \"from the word of the Most Great\" is earlier wording, possibly in apposition."
+        ],
+        [
+          2,
+          4,
+          8,
+          "Concerning Him who created it and uttered it. Word 4 governs the relative pronoun at 5. Words 1–3 give a separate prepositional phrase, with an uncertain construct reading."
+        ]
+      ],
+      "overlap": [
+        4,
+        8
+      ]
+    },
+    "8C7246": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH08949/BH09206",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08949",
+          3,
+          41,
+          46,
+          46,
+          "الا"
+        ],
+        [
+          "BH09206",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH08949",
+          3,
+          44,
+          49,
+          49,
+          "الكريم"
+        ],
+        [
+          "BH09206",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "BH08949",
+          3,
+          42,
+          47,
+          47,
+          "انت"
+        ],
+        [
+          "BH09206",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH08949",
+          3,
+          43,
+          48,
+          48,
+          "الغفور"
+        ],
+        [
+          "BH09206",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "الا ربنا الكريم الاعظم انت الاقدس الغفور بسم",
+      "judgments": [
+        [
+          3,
+          5,
+          7,
+          "\"You are the Most Holy, the Forgiving.\" 4 ends \"[except/O] our Lord, the Generous, the Most Great\"; 5 begins the new clause."
+        ],
+        [
+          3,
+          5,
+          7,
+          "You are the Most Holy, the Forgiving. Word 4 ends a possible except-our-Lord phrase and 5 opens its own clause."
+        ]
+      ],
+      "overlap": [
+        5,
+        7
+      ]
+    },
+    "2E6579": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/18/BH06257/BH06072",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH06257",
+          4,
+          33,
+          38,
+          38,
+          "انت"
+        ],
+        [
+          "BH06072",
+          1,
+          2,
+          2,
+          2,
+          "الاقدس"
+        ],
+        [
+          "BH06257",
+          4,
+          36,
+          41,
+          41,
+          "الغفور"
+        ],
+        [
+          "BH06072",
+          1,
+          4,
+          4,
+          4,
+          "العليم"
+        ],
+        [
+          "BH06257",
+          4,
+          34,
+          39,
+          39,
+          "المقتدر"
+        ],
+        [
+          "BH06072",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH06257",
+          4,
+          35,
+          40,
+          40,
+          "العطوف"
+        ],
+        [
+          "BH06072",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "انت الاقدس الغفور العليم المقتدر الاعظم العطوف هو",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"You are the Most Holy, the Forgiving, the Knowing, the Powerful, the Most Great, the Compassionate.\" 4 and 5 are parallel predicates or epithets. 8 starts a new pronoun formula."
+        ],
+        [
+          3,
+          1,
+          7,
+          "You are the Most Holy, the Forgiving, the Knowing, the Powerful, the Most Great, the Compassionate. Words 4 and 5 are parallel titles. Word 8 may open another invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "97BF7E": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/11/BH09961/BH09398",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09961",
+          2,
+          33,
+          38,
+          38,
+          "من"
+        ],
+        [
+          "BH09961",
+          2,
+          34,
+          39,
+          39,
+          "الذين"
+        ],
+        [
+          "BH09961",
+          2,
+          35,
+          40,
+          40,
+          "نصروا"
+        ],
+        [
+          "BH09961",
+          2,
+          36,
+          41,
+          41,
+          "امرك"
+        ],
+        [
+          "BH09961",
+          2,
+          37,
+          42,
+          43,
+          "وقاموا"
+        ],
+        [
+          "BH09961",
+          2,
+          38,
+          44,
+          44,
+          "علي"
+        ],
+        [
+          "BH09961",
+          2,
+          39,
+          45,
+          45,
+          "خدمتك"
+        ],
+        [
+          "BH09961",
+          2,
+          40,
+          46,
+          46,
+          "ثم"
+        ]
+      ],
+      "text": "من الذين نصروا امرك وقاموا علي خدمتك ثم",
+      "judgments": [
+        [
+          2,
+          1,
+          7,
+          "\"From those who supported Your cause and rose to serve You.\" 4 \"Your cause\" is the object of the verb coordinated by 5 \"and rose.\" 8 \"then\" trails."
+        ],
+        [
+          2,
+          1,
+          7,
+          "From those who aided Your cause and rose to serve You. Word 5 coordinates a second verb after the object of the first at 4."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "5039D8": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/11/BH09961/BH09398",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09961",
+          2,
+          70,
+          79,
+          80,
+          "وانك"
+        ],
+        [
+          "BH09398",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH09961",
+          2,
+          73,
+          83,
+          83,
+          "القيوم"
+        ],
+        [
+          "BH09398",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ],
+        [
+          "BH09961",
+          2,
+          71,
+          81,
+          81,
+          "انت"
+        ],
+        [
+          "BH09398",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH09961",
+          2,
+          72,
+          82,
+          82,
+          "المهيمن"
+        ],
+        [
+          "BH09398",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "وانك الاقدم القيوم سبحانك انت الاعظم المهيمن هو",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "\"And indeed You are the Most Ancient, the Self-Subsisting.\" 4–5 begins separate formula \"Glory be to You, You…,\" with 5 a renewed address."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And truly You are the Most Ancient, the Self-Subsisting. Word 4 is the separate formula Glory be to You, and 5 begins You are the Most Great, the Guardian."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "06BD65": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09916/BH09917",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09916",
+          1,
+          36,
+          40,
+          40,
+          "نزه"
+        ],
+        [
+          "BH09916",
+          1,
+          37,
+          41,
+          41,
+          "صدره"
+        ],
+        [
+          "BH09916",
+          1,
+          38,
+          42,
+          42,
+          "عن"
+        ],
+        [
+          "BH09916",
+          1,
+          39,
+          43,
+          43,
+          "الظنون"
+        ],
+        [
+          "BH09916",
+          1,
+          40,
+          44,
+          45,
+          "والاوهام"
+        ],
+        [
+          "BH09916",
+          1,
+          41,
+          46,
+          46,
+          "ليستطيع"
+        ],
+        [
+          "BH09916",
+          1,
+          42,
+          47,
+          47,
+          "ان"
+        ],
+        [
+          "BH09916",
+          1,
+          43,
+          48,
+          48,
+          "يدخل"
+        ]
+      ],
+      "text": "نزه صدره عن الظنون والاوهام ليستطيع ان يدخل",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "\"Purify his breast from suspicions and delusions so he can enter.\" 4 and 5 are coordinated complements of \"from.\""
+        ],
+        [
+          3,
+          1,
+          8,
+          "Purify his breast of suppositions and illusions so that he may be able to enter. Word 5 is coordinated with 4. Entering may be further specified beyond the edge."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "60290F": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/9/BH10576/BH10586",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10576",
+          2,
+          26,
+          27,
+          27,
+          "توفق"
+        ],
+        [
+          "BH10576",
+          2,
+          27,
+          28,
+          28,
+          "عبدك"
+        ],
+        [
+          "BH10576",
+          2,
+          28,
+          29,
+          29,
+          "الرضا"
+        ],
+        [
+          "BH10576",
+          2,
+          29,
+          30,
+          30,
+          "علي"
+        ],
+        [
+          "BH10576",
+          2,
+          30,
+          31,
+          31,
+          "ما"
+        ],
+        [
+          "BH10576",
+          2,
+          31,
+          32,
+          32,
+          "تحب"
+        ],
+        [
+          "BH10576",
+          2,
+          32,
+          33,
+          34,
+          "وترضي"
+        ],
+        [
+          "BH10576",
+          2,
+          33,
+          35,
+          35,
+          "هو"
+        ]
+      ],
+      "text": "توفق عبدك الرضا علي ما تحب وترضي هو",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"Enable Your servant, Riḍā, to do what You love and approve.\" 4 introduces the complement \"to\" and 5 is its object, \"what.\" 8 starts a separate pronoun formula."
+        ],
+        [
+          3,
+          1,
+          7,
+          "May You grant Your servant al-Riḍā success in what You love and approve. Word 4 governs 5 in the phrase in what You love. Word 8 is a possible new invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "53D3BD": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/18/BH06257/BH06072",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06257",
+          4,
+          33,
+          38,
+          38,
+          "انت"
+        ],
+        [
+          "BH06257",
+          4,
+          34,
+          39,
+          39,
+          "المقتدر"
+        ],
+        [
+          "BH06257",
+          4,
+          35,
+          40,
+          40,
+          "العطوف"
+        ],
+        [
+          "BH06257",
+          4,
+          36,
+          41,
+          41,
+          "الغفور"
+        ],
+        [
+          "BH06072",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH06072",
+          1,
+          2,
+          2,
+          2,
+          "الاقدس"
+        ],
+        [
+          "BH06072",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH06072",
+          1,
+          4,
+          4,
+          4,
+          "العليم"
+        ]
+      ],
+      "text": "انت المقتدر العطوف الغفور هو الاقدس الاعظم العليم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Powerful, the Compassionate, the Forgiving.\" 4 ends the address and 5 starts a new declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Holy, the Most Great, the Knowing. Word 4 closes a You-are invocation, and 5 begins a He-is invocation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F84BEE": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09206/BH09776",
+      "role": "other",
+      "loci": [
+        [
+          "BH09372",
+          2,
+          80,
+          88,
+          88,
+          "انت"
+        ],
+        [
+          "BH09372",
+          2,
+          81,
+          89,
+          89,
+          "المقدر"
+        ],
+        [
+          "BH09372",
+          2,
+          82,
+          90,
+          90,
+          "العليم"
+        ],
+        [
+          "BH09372",
+          2,
+          83,
+          91,
+          91,
+          "الخبير"
+        ],
+        [
+          "BH09776",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09776",
+          1,
+          2,
+          2,
+          2,
+          "المنادي"
+        ],
+        [
+          "BH09776",
+          1,
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH09776",
+          1,
+          4,
+          4,
+          4,
+          "قطب"
+        ]
+      ],
+      "text": "انت المقدر العليم الخبير هو المنادي في قطب",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Ordainer, the Knowing, the Aware.\" 4 closes the address and 5 begins \"He is the Herald in Qutb.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Determiner, the Knowing, the All-Aware. Word 4 ends the invocation, and 5 opens He is the Caller."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "D0EC4A": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH08949/BH09206",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08949",
+          3,
+          19,
+          20,
+          21,
+          "وسمو"
+        ],
+        [
+          "BH08949",
+          3,
+          20,
+          22,
+          22,
+          "اقتدارك"
+        ],
+        [
+          "BH08949",
+          3,
+          21,
+          23,
+          23,
+          "ثم"
+        ],
+        [
+          "BH08949",
+          3,
+          22,
+          24,
+          24,
+          "احفظني"
+        ],
+        [
+          "BH08949",
+          3,
+          23,
+          25,
+          25,
+          "عن"
+        ],
+        [
+          "BH08949",
+          3,
+          24,
+          26,
+          26,
+          "مكر"
+        ],
+        [
+          "BH08949",
+          3,
+          25,
+          27,
+          27,
+          "الذين"
+        ],
+        [
+          "BH08949",
+          3,
+          26,
+          28,
+          28,
+          "كفروا"
+        ]
+      ],
+      "text": "وسمو اقتدارك ثم احفظني عن مكر الذين كفروا",
+      "judgments": [
+        [
+          3,
+          3,
+          8,
+          "\"Then protect me from the scheming of those who disbelieved.\" 4 and 5 are the imperative \"protect me\" and the preposition introducing its complement. 1–2 ends an earlier phrase about the sublimity of Your power."
+        ],
+        [
+          3,
+          3,
+          8,
+          "Then preserve me from the scheming of those who disbelieved. Word 4 takes the preposition at 5 in preserve me from."
+        ]
+      ],
+      "overlap": [
+        3,
+        8
+      ]
+    },
+    "A1A2A6": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/13/BH08386/BH08165",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08386",
+          2,
+          45,
+          49,
+          49,
+          "را"
+        ],
+        [
+          "BH08386",
+          2,
+          46,
+          50,
+          50,
+          "بافق"
+        ],
+        [
+          "BH08386",
+          2,
+          47,
+          51,
+          51,
+          "اعلي"
+        ],
+        [
+          "BH08386",
+          2,
+          48,
+          52,
+          52,
+          "راه"
+        ],
+        [
+          "BH08386",
+          2,
+          49,
+          53,
+          53,
+          "نمايد"
+        ],
+        [
+          "BH08386",
+          2,
+          50,
+          54,
+          55,
+          "وهدايت"
+        ],
+        [
+          "BH08386",
+          2,
+          51,
+          56,
+          56,
+          "فرمايد"
+        ],
+        [
+          "BH08386",
+          2,
+          52,
+          57,
+          57,
+          "طوبي"
+        ]
+      ],
+      "text": "را بافق اعلي راه نمايد وهدايت فرمايد طوبي",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "\"May [He] show [someone] the way to the highest horizon and grant guidance.\" 4–5 forms a Persian compound predicate \"show the way.\" 8 begins a separate beatitude."
+        ],
+        [
+          2,
+          1,
+          7,
+          "[Someone or something marked as object] he shows the way to the Most High Horizon and guides. Words 4 and 5 together mean shows the way. Word 8 begins a blessing."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "5CD67A": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/9/BH10576/BH10586",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10576",
+          2,
+          56,
+          59,
+          59,
+          "انك"
+        ],
+        [
+          "BH10586",
+          1,
+          2,
+          2,
+          2,
+          "الاظهر"
+        ],
+        [
+          "BH10576",
+          2,
+          59,
+          62,
+          62,
+          "الراحمين"
+        ],
+        [
+          "BH10586",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH10576",
+          2,
+          57,
+          60,
+          60,
+          "انت"
+        ],
+        [
+          "BH10586",
+          1,
+          3,
+          3,
+          3,
+          "الاطهر"
+        ],
+        [
+          "BH10576",
+          2,
+          58,
+          61,
+          61,
+          "ارحم"
+        ],
+        [
+          "BH10586",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "انك الاظهر الراحمين الابهي انت الاطهر ارحم هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"Indeed You, the Most Manifest, the merciful, the Most Glorious, You, the Most Pure, most merciful, He.\" 4 could end an epithet list and 5 could start a separate \"You [are]…\" phrase, but the latter is interrupted."
+        ],
+        [
+          3,
+          5,
+          6,
+          "You are the Most Pure. Word 4 the Most Glorious could be read as a fronted predicate of You at 5, but that alternative leaves the titles on either side loose."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "09936D": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09845/BH09848",
+      "role": "other",
+      "loci": [
+        [
+          "BH09372",
+          2,
+          80,
+          88,
+          88,
+          "انت"
+        ],
+        [
+          "BH09372",
+          2,
+          81,
+          89,
+          89,
+          "المقدر"
+        ],
+        [
+          "BH09372",
+          2,
+          82,
+          90,
+          90,
+          "العليم"
+        ],
+        [
+          "BH09372",
+          2,
+          83,
+          91,
+          91,
+          "الخبير"
+        ],
+        [
+          "BH09848",
+          1,
+          1,
+          1,
+          1,
+          "الاقدر"
+        ],
+        [
+          "BH09848",
+          1,
+          2,
+          2,
+          2,
+          "سبحانك"
+        ],
+        [
+          "BH09848",
+          1,
+          3,
+          3,
+          3,
+          "اللهم"
+        ],
+        [
+          "BH09848",
+          1,
+          4,
+          4,
+          4,
+          "يا"
+        ]
+      ],
+      "text": "انت المقدر العليم الخبير الاقدر سبحانك اللهم يا",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "\"You are the Ordainer, the Knowing, the Aware, the Most Powerful.\" 4 and 5 are parallel epithets on this reading. 6 starts a formula of glorification."
+        ],
+        [
+          3,
+          1,
+          5,
+          "You are the Determiner, the Knowing, the All-Aware, the Most Powerful. Words 4 and 5 are parallel titles. Word 6 begins a glory formula."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "2C9374": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09848/BH08949",
+      "role": "other",
+      "loci": [
+        [
+          "BH09372",
+          2,
+          80,
+          88,
+          88,
+          "انت"
+        ],
+        [
+          "BH09372",
+          2,
+          81,
+          89,
+          89,
+          "المقدر"
+        ],
+        [
+          "BH09372",
+          2,
+          82,
+          90,
+          90,
+          "العليم"
+        ],
+        [
+          "BH09372",
+          2,
+          83,
+          91,
+          91,
+          "الخبير"
+        ],
+        [
+          "BH08949",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ],
+        [
+          "BH08949",
+          1,
+          2,
+          2,
+          2,
+          "بسمه"
+        ],
+        [
+          "BH08949",
+          1,
+          3,
+          3,
+          3,
+          "المقتدر"
+        ],
+        [
+          "BH08949",
+          1,
+          4,
+          4,
+          4,
+          "علي"
+        ]
+      ],
+      "text": "انت المقدر العليم الخبير هوالله بسمه المقتدر علي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Ordainer, the Knowing, the Aware.\" 4 closes this address and 5 is a new \"He is God\" formula."
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Determiner, the Knowing, the All-Aware. Word 4 closes the clause and 5 opens He is God."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "946FF8": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/11/BH09961/BH09398",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09961",
+          2,
+          70,
+          79,
+          80,
+          "وانك"
+        ],
+        [
+          "BH09961",
+          2,
+          71,
+          81,
+          81,
+          "انت"
+        ],
+        [
+          "BH09961",
+          2,
+          72,
+          82,
+          82,
+          "المهيمن"
+        ],
+        [
+          "BH09961",
+          2,
+          73,
+          83,
+          83,
+          "القيوم"
+        ],
+        [
+          "BH09398",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09398",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH09398",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH09398",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ]
+      ],
+      "text": "وانك انت المهيمن القيوم هو الاقدم الاعظم سبحانك",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"And indeed You are the Guardian, the Self-Subsisting.\" 4 closes that address and 5 begins a new declaration."
+        ],
+        [
+          3,
+          1,
+          4,
+          "And truly You are the Guardian, the Self-Subsisting. Word 4 closes the clause and 5 opens a separate He-is formula."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "7966D4": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09917/BH10355",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09917",
+          2,
+          13,
+          13,
+          13,
+          "بهجرك"
+        ],
+        [
+          "BH09917",
+          2,
+          14,
+          14,
+          15,
+          "وفراقك"
+        ],
+        [
+          "BH09917",
+          2,
+          15,
+          16,
+          16,
+          "الذي"
+        ],
+        [
+          "BH09917",
+          2,
+          16,
+          17,
+          17,
+          "به"
+        ],
+        [
+          "BH09917",
+          2,
+          17,
+          18,
+          18,
+          "ذهب"
+        ],
+        [
+          "BH09917",
+          2,
+          18,
+          19,
+          19,
+          "الصبر"
+        ],
+        [
+          "BH09917",
+          2,
+          19,
+          20,
+          20,
+          "عن"
+        ],
+        [
+          "BH09917",
+          2,
+          20,
+          21,
+          21,
+          "كل"
+        ]
+      ],
+      "text": "بهجرك وفراقك الذي به ذهب الصبر عن كل",
+      "judgments": [
+        [
+          2,
+          1,
+          8,
+          "\"By Your abandonment and separation, through which patience departed from every…\" 4–5 continues the relative clause, \"through which departed.\""
+        ],
+        [
+          2,
+          1,
+          8,
+          "Because of Your forsaking and Your separation, through which patience departed from every [one or thing]. Word 4 begins the relative clause and 5 resumes its antecedent."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "43B88A": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH10153/BH09916",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10153",
+          2,
+          62,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "BH09916",
+          1,
+          2,
+          2,
+          2,
+          "اللهم"
+        ],
+        [
+          "BH10153",
+          2,
+          65,
+          71,
+          71,
+          "القيوم"
+        ],
+        [
+          "BH09916",
+          1,
+          4,
+          4,
+          4,
+          "الهي"
+        ],
+        [
+          "BH10153",
+          2,
+          63,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "BH09916",
+          1,
+          3,
+          3,
+          3,
+          "يا"
+        ],
+        [
+          "BH10153",
+          2,
+          64,
+          70,
+          70,
+          "المهيمن"
+        ],
+        [
+          "BH09916",
+          1,
+          1,
+          1,
+          1,
+          "فسبحانك"
+        ]
+      ],
+      "text": "الا اللهم القيوم الهي انت يا المهيمن فسبحانك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"Except/O, O God, Self-Subsisting, my God, You, O, the Guardian, so glory to You.\" 4 \"my God\" is potentially a vocative and 5 begins the interrupted \"You…\" address. The scattered vocative formula is uncertain."
+        ],
+        [
+          1,
+          0,
+          0,
+          "My God at 4 and You at 5 might belong to address and predication, respectively. The surrounding order supplies no clear predicate for You."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "9A6F0B": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH10153/BH09916",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10153",
+          2,
+          62,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "BH10153",
+          2,
+          63,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "BH10153",
+          2,
+          64,
+          70,
+          70,
+          "المهيمن"
+        ],
+        [
+          "BH10153",
+          2,
+          65,
+          71,
+          71,
+          "القيوم"
+        ],
+        [
+          "BH09916",
+          1,
+          1,
+          1,
+          1,
+          "فسبحانك"
+        ],
+        [
+          "BH09916",
+          1,
+          2,
+          2,
+          2,
+          "اللهم"
+        ],
+        [
+          "BH09916",
+          1,
+          3,
+          3,
+          3,
+          "يا"
+        ],
+        [
+          "BH09916",
+          1,
+          4,
+          4,
+          4,
+          "الهي"
+        ]
+      ],
+      "text": "الا انت المهيمن القيوم فسبحانك اللهم يا الهي",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "\"Except You, the Guardian, the Self-Subsisting.\" 4 ends the exception and 5 starts a formula of glorification, followed by vocatives."
+        ],
+        [
+          2,
+          5,
+          8,
+          "So glory be to You, O God, my God. Word 4 ends the exception formula, and 5 starts a new acclaim, with a resulting or sequential conjunction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "720BC5": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09845/BH09848",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09845",
+          2,
+          71,
+          81,
+          81,
+          "المتعالي"
+        ],
+        [
+          "BH09845",
+          2,
+          72,
+          82,
+          82,
+          "العزيز"
+        ],
+        [
+          "BH09845",
+          2,
+          73,
+          83,
+          83,
+          "المهيمن"
+        ],
+        [
+          "BH09845",
+          2,
+          74,
+          84,
+          84,
+          "المختار"
+        ],
+        [
+          "BH09848",
+          1,
+          1,
+          1,
+          1,
+          "الاقدر"
+        ],
+        [
+          "BH09848",
+          1,
+          2,
+          2,
+          2,
+          "سبحانك"
+        ],
+        [
+          "BH09848",
+          1,
+          3,
+          3,
+          3,
+          "اللهم"
+        ],
+        [
+          "BH09848",
+          1,
+          4,
+          4,
+          4,
+          "يا"
+        ]
+      ],
+      "text": "المتعالي العزيز المهيمن المختار الاقدر سبحانك اللهم يا",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"The Exalted, the Mighty, the Guardian, the Choosing, the Most Powerful; glory to You, O God, O…\" 4 and 5 can be epithets in a list with no expressed syntactic head; 6 begins the formula."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A title list through 5, ending with the Chosen and the Most Powerful at 4 and 5. Word 6 begins a glory formula."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2D7E83": {
+      "batch": "extra",
+      "case": "unequal/all/mixed/13/BH08386/BH08165",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08386",
+          2,
+          94,
+          105,
+          105,
+          "عند"
+        ],
+        [
+          "BH08165",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH08386",
+          2,
+          97,
+          108,
+          108,
+          "الرقاب"
+        ],
+        [
+          "BH08165",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH08386",
+          2,
+          95,
+          106,
+          106,
+          "الله"
+        ],
+        [
+          "BH08165",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH08386",
+          2,
+          96,
+          107,
+          107,
+          "مالك"
+        ],
+        [
+          "BH08165",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "عند الاقدم الرقاب الابهي الله الاعظم مالك هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"With, the Most Ancient, the necks, the Most Glorious, God, the Most Great, owner, He.\" 4 and 5 might be epithet and name in a list of titles but show no clear construction."
+        ],
+        [
+          1,
+          0,
+          0,
+          "At or with the Most Ancient is possible at 1–2. Word 4 the Most Glorious has no clear dependency with God at 5 in this order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C3141C": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09848/BH08949",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09848",
+          2,
+          32,
+          39,
+          39,
+          "المهيمن"
+        ],
+        [
+          "BH09848",
+          2,
+          33,
+          40,
+          40,
+          "المتعالي"
+        ],
+        [
+          "BH09848",
+          2,
+          34,
+          41,
+          41,
+          "العزيز"
+        ],
+        [
+          "BH09848",
+          2,
+          35,
+          42,
+          42,
+          "الكريم"
+        ],
+        [
+          "BH08949",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ],
+        [
+          "BH08949",
+          1,
+          2,
+          2,
+          2,
+          "بسمه"
+        ],
+        [
+          "BH08949",
+          1,
+          3,
+          3,
+          3,
+          "المقتدر"
+        ],
+        [
+          "BH08949",
+          1,
+          4,
+          4,
+          4,
+          "علي"
+        ]
+      ],
+      "text": "المهيمن المتعالي العزيز الكريم هوالله بسمه المقتدر علي",
+      "judgments": [
+        [
+          2,
+          6,
+          8,
+          "\"In His name, the Powerful over…\" 4 closes the epithet string and 5 is the separate \"He is God\" invocation. 8 is a dangling preposition."
+        ],
+        [
+          2,
+          6,
+          8,
+          "In His name, the Powerful over [cut edge], a naming formula with an incomplete title. Word 4 closes a list of titles and 5 opens He is God."
+        ]
+      ],
+      "overlap": [
+        6,
+        8
+      ]
+    },
+    "858567": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH09848/BH08949",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09848",
+          2,
+          32,
+          39,
+          39,
+          "المهيمن"
+        ],
+        [
+          "BH08949",
+          1,
+          2,
+          2,
+          2,
+          "بسمه"
+        ],
+        [
+          "BH09848",
+          2,
+          35,
+          42,
+          42,
+          "الكريم"
+        ],
+        [
+          "BH08949",
+          1,
+          4,
+          4,
+          4,
+          "علي"
+        ],
+        [
+          "BH09848",
+          2,
+          33,
+          40,
+          40,
+          "المتعالي"
+        ],
+        [
+          "BH08949",
+          1,
+          3,
+          3,
+          3,
+          "المقتدر"
+        ],
+        [
+          "BH09848",
+          2,
+          34,
+          41,
+          41,
+          "العزيز"
+        ],
+        [
+          "BH08949",
+          1,
+          1,
+          1,
+          1,
+          "هوالله"
+        ]
+      ],
+      "text": "المهيمن بسمه الكريم علي المتعالي المقتدر العزيز هوالله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"The Guardian, in His name, the Generous, on, the Exalted, the Powerful, the Mighty, He is God.\" 4–5 could literally be \"on the Exalted\" or \"Ali, the Exalted\"; neither clearly follows from the name formula."
+        ],
+        [
+          1,
+          0,
+          0,
+          "In His generous name is clear at 2–3. Word 4 may be upon or the name ʿAlī, with no clear connection to the Exalted at 5 here."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6D8178": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/11/BH09961/BH09398",
+      "role": "other",
+      "loci": [
+        [
+          "BH09846",
+          2,
+          70,
+          78,
+          78,
+          "انت"
+        ],
+        [
+          "BH09846",
+          2,
+          71,
+          79,
+          79,
+          "المقتدر"
+        ],
+        [
+          "BH09846",
+          2,
+          72,
+          80,
+          80,
+          "العزيز"
+        ],
+        [
+          "BH09846",
+          2,
+          73,
+          81,
+          81,
+          "المنان"
+        ],
+        [
+          "BH09398",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09398",
+          1,
+          2,
+          2,
+          2,
+          "الاقدم"
+        ],
+        [
+          "BH09398",
+          1,
+          3,
+          3,
+          3,
+          "الاعظم"
+        ],
+        [
+          "BH09398",
+          2,
+          1,
+          1,
+          1,
+          "سبحانك"
+        ]
+      ],
+      "text": "انت المقتدر العزيز المنان هو الاقدم الاعظم سبحانك",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Powerful, the Mighty, the Bestower.\" 4 ends this clause and 5 begins \"He is the Most Ancient, the Most Great.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Powerful, the Mighty, the Benefactor. Word 4 ends a You-are invocation and 5 opens a He-is invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "49925D": {
+      "batch": "extra",
+      "case": "unequal/reserve/Ara/9/BH10576/BH10586",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10576",
+          2,
+          56,
+          59,
+          59,
+          "انك"
+        ],
+        [
+          "BH10576",
+          2,
+          57,
+          60,
+          60,
+          "انت"
+        ],
+        [
+          "BH10576",
+          2,
+          58,
+          61,
+          61,
+          "ارحم"
+        ],
+        [
+          "BH10576",
+          2,
+          59,
+          62,
+          62,
+          "الراحمين"
+        ],
+        [
+          "BH10586",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH10586",
+          1,
+          2,
+          2,
+          2,
+          "الاظهر"
+        ],
+        [
+          "BH10586",
+          1,
+          3,
+          3,
+          3,
+          "الاطهر"
+        ],
+        [
+          "BH10586",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "انك انت ارحم الراحمين هو الاظهر الاطهر الابهي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"Indeed You are the most merciful of the merciful.\" 4 closes its superlative construction and 5 opens a separate declaration."
+        ],
+        [
+          3,
+          5,
+          8,
+          "He is the Most Manifest, the Most Pure, the Most Glorious. Word 4 completes Most Merciful of the merciful, and 5 opens a separate invocation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "AC7A4F": {
+      "batch": "extra",
+      "case": "five/Ara/10/BH09843/BH10153",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09843",
+          2,
+          69,
+          77,
+          77,
+          "انت"
+        ],
+        [
+          "BH09843",
+          2,
+          70,
+          78,
+          78,
+          "المقتدر"
+        ],
+        [
+          "BH09843",
+          2,
+          71,
+          79,
+          79,
+          "العزيز"
+        ],
+        [
+          "BH09843",
+          2,
+          72,
+          80,
+          80,
+          "المختار"
+        ],
+        [
+          "BH10153",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH10153",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH10153",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH10153",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "انت المقتدر العزيز المختار بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Powerful, the Mighty, the Choosing.\" 4 closes the address and 5 begins \"in the name of our Lord.\""
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Powerful, the Mighty, the Chosen. Word 4 closes the clause and 5 starts In the name."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "899157": {
+      "batch": "extra",
+      "case": "five/Ara/12/BH08949/BH09206",
+      "role": "other",
+      "loci": [
+        [
+          "BH09372",
+          2,
+          80,
+          88,
+          88,
+          "انت"
+        ],
+        [
+          "BH09372",
+          2,
+          81,
+          89,
+          89,
+          "المقدر"
+        ],
+        [
+          "BH09372",
+          2,
+          82,
+          90,
+          90,
+          "العليم"
+        ],
+        [
+          "BH09372",
+          2,
+          83,
+          91,
+          91,
+          "الخبير"
+        ],
+        [
+          "BH09206",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH09206",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH09206",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH09206",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "انت المقدر العليم الخبير بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "\"You are the Ordainer, the Knowing, the Aware.\" 4 closes the address and 5 starts a name formula."
+        ],
+        [
+          3,
+          1,
+          4,
+          "You are the Determiner, the Knowing, the All-Aware. Word 4 is the last title and 5 begins an In-the-name formula."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "7AF729": {
+      "batch": "extra",
+      "case": "unequal/all/Ara/9/BH10242/BH10518",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH10242",
+          2,
+          63,
+          65,
+          65,
+          "الاعلي"
+        ],
+        [
+          "BH10518",
+          1,
+          2,
+          2,
+          2,
+          "الهادي"
+        ],
+        [
+          "BH10242",
+          2,
+          66,
+          69,
+          70,
+          "والاولي"
+        ],
+        [
+          "BH10518",
+          1,
+          4,
+          4,
+          4,
+          "المعين"
+        ],
+        [
+          "BH10242",
+          2,
+          64,
+          66,
+          67,
+          "ورب"
+        ],
+        [
+          "BH10518",
+          1,
+          3,
+          3,
+          3,
+          "الكافي"
+        ],
+        [
+          "BH10242",
+          2,
+          65,
+          68,
+          68,
+          "الاخرة"
+        ],
+        [
+          "BH10518",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "الاعلي الهادي والاولي المعين ورب الكافي الاخرة هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "\"The Most High, the Guide, and the first, the Sufficient Helper, and Lord, the Sufficient, the hereafter, He.\" 4 is an epithet and 5 starts \"and Lord,\" whose expected complement is displaced."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Scattered titles. Word 4 the Helper and 5 and Lord of may be successive titles, but the following words do not supply the expected sense in this order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

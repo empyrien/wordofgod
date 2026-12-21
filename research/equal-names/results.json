@@ -1,0 +1,225 @@
+{
+  "dictionary": {
+    "اقوام": "فسح",
+    "اجلال": "نهي",
+    "كمال": "كلام",
+    "حكم": "سواء",
+    "قدرة": "شدة",
+    "صمد": "اقبال",
+    "مناعة": "وسق",
+    "عدل": "بقاء",
+    "رقيب": "اعمار",
+    "بطش": "اشهاد",
+    "سمع": "احفاف",
+    "ابداع": "حلم",
+    "ابد": "بدء",
+    "حق": "ادباق",
+    "ولاية": "كلاء",
+    "خلق": "نفخ",
+    "حسن": "زلاف",
+    "يسر": "اسراح",
+    "ابراه": "ادراج",
+    "عون": "وصل",
+    "قضاء": "قبض",
+    "شفاء": "ارفاق",
+    "كفالة": "سكون",
+    "وكل": "هلاك",
+    "طراز": "اطوار",
+    "نبل": "كساء",
+    "صراخ": "ضمان",
+    "امان": "اليان",
+    "ثناء": "اتقان",
+    "صدق": "قصد",
+    "خفاء": "اتراف",
+    "عود": "وعد",
+    "قوة": "اطماس",
+    "بسط": "حساب",
+    "طهر": "ابيار",
+    "عمد": "ازهاق",
+    "انذار": "انقاض",
+    "شكر": "نعت",
+    "شرف": "فتق",
+    "رعاء": "اسيار",
+    "احاطة": "وحي",
+    "ابناء": "انباء",
+    "جدد": "ابواء",
+    "حركة": "بلار",
+    "بلاء": "اجل",
+    "نتق": "نشر",
+    "اخلاف": "انساخ",
+    "نساء": "اسلاك",
+    "انماء": "افياء"
+  },
+  "prediction": {
+    "BB-train": {
+      "forward": {
+        "opportunities": 1909,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 558,
+        "locations": []
+      },
+      "reverse": {
+        "opportunities": 302,
+        "exact": 1,
+        "types": 1,
+        "mode_hits": 93,
+        "locations": [
+          [
+            "سواء",
+            "حكم",
+            "BB00081",
+            7,
+            40
+          ]
+        ]
+      }
+    },
+    "BB-reserve": {
+      "forward": {
+        "opportunities": 418,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 123,
+        "locations": []
+      },
+      "reverse": {
+        "opportunities": 70,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 15,
+        "locations": []
+      }
+    },
+    "BH-train": {
+      "forward": {
+        "opportunities": 2366,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 614,
+        "locations": []
+      },
+      "reverse": {
+        "opportunities": 963,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 208,
+        "locations": []
+      }
+    },
+    "BH-reserve": {
+      "forward": {
+        "opportunities": 568,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 138,
+        "locations": []
+      },
+      "reverse": {
+        "opportunities": 232,
+        "exact": 0,
+        "types": 0,
+        "mode_hits": 27,
+        "locations": []
+      }
+    }
+  },
+  "test": {
+    "BB-train": {
+      "unconditional_equalities_removed": 14,
+      "all": {
+        "types": 42925,
+        "real": 92,
+        "median": 64.0,
+        "q99": 90.0,
+        "p": 0.0076
+      },
+      "article": {
+        "types": 3937,
+        "real": 19,
+        "median": 6.0,
+        "q99": 13.0,
+        "p": 0.0003
+      },
+      "separate": {
+        "types": 30754,
+        "real": 68,
+        "median": 46.0,
+        "q99": 67.0,
+        "p": 0.0099
+      }
+    },
+    "BB-reserve": {
+      "unconditional_equalities_removed": 1,
+      "all": {
+        "types": 8604,
+        "real": 13,
+        "median": 12.0,
+        "q99": 21.0,
+        "p": 0.4448
+      },
+      "article": {
+        "types": 758,
+        "real": 2,
+        "median": 1.0,
+        "q99": 4.0,
+        "p": 0.3077
+      },
+      "separate": {
+        "types": 4387,
+        "real": 6,
+        "median": 6.0,
+        "q99": 12.0,
+        "p": 0.5098
+      }
+    },
+    "BH-train": {
+      "unconditional_equalities_removed": 19,
+      "all": {
+        "types": 82954,
+        "real": 139,
+        "median": 105.0,
+        "q99": 149.0,
+        "p": 0.0356
+      },
+      "article": {
+        "types": 3818,
+        "real": 11,
+        "median": 6.0,
+        "q99": 13.0,
+        "p": 0.0634
+      },
+      "separate": {
+        "types": 75922,
+        "real": 129,
+        "median": 93.0,
+        "q99": 134.0,
+        "p": 0.0198
+      }
+    },
+    "BH-reserve": {
+      "unconditional_equalities_removed": 3,
+      "all": {
+        "types": 15876,
+        "real": 28,
+        "median": 20.0,
+        "q99": 33.0,
+        "p": 0.0752
+      },
+      "article": {
+        "types": 602,
+        "real": 1,
+        "median": 1.0,
+        "q99": 4.0,
+        "p": 0.5958
+      },
+      "separate": {
+        "types": 14449,
+        "real": 26,
+        "median": 18.0,
+        "q99": 30.0,
+        "p": 0.0619
+      }
+    }
+  }
+}

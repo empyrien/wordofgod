@@ -1,0 +1,1478 @@
+{
+  "readers": "Two separate gpt-6.2-sol sessions with different row orders, without joins or score labels.",
+  "counts": {
+    "reading": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 7,
+      "any3": 2,
+      "shared1": 3,
+      "shared3": 0,
+      "shared3_new": 0
+    },
+    "alternative": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 7,
+      "any3": 2,
+      "shared1": 4,
+      "shared3": 1,
+      "shared3_new": 1
+    },
+    "next": {
+      "n": 11,
+      "complete_six": 9,
+      "ge2": 7,
+      "any3": 1,
+      "shared1": 4,
+      "shared3": 0
+    },
+    "positive": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 12,
+      "any3": 11,
+      "shared1": 12,
+      "shared3": 10
+    },
+    "permuted": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 9,
+      "any3": 3,
+      "shared1": 8,
+      "shared3": 0
+    }
+  },
+  "details": [
+    {
+      "uid": "9CAC0290F",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "0F6C1D1D4",
+      "raw": [
+        1,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "4F871B329",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "252CEBFB9",
+      "raw": [
+        0,
+        1
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "DBCE51179",
+      "raw": [
+        2,
+        4
+      ],
+      "overlap": [
+        5,
+        7
+      ],
+      "longest_new": 2
+    },
+    {
+      "uid": "DD0CB2E7B",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        12
+      ]
+    },
+    {
+      "uid": "1C37067E0",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        14
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "C030FAB3A",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        8
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "40A968364",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "49EBFF3EE",
+      "raw": [
+        2,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "CAD582E1F",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "9FC68DD90",
+      "raw": [
+        3,
+        2
+      ],
+      "overlap": [
+        10,
+        11
+      ]
+    },
+    {
+      "uid": "4D7CF91EC",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "115010070",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "1BFCF4897",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "EFC3DF2F3",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "F3BB71434",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "EA74B3AEA",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "18C95BD63",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "B50990C68",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "B6987F1EF",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        6
+      ]
+    },
+    {
+      "uid": "E02E933BB",
+      "raw": [
+        3,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "E7758B4E6",
+      "raw": [
+        2,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "9184F3417",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        2
+      ]
+    },
+    {
+      "uid": "E2D7B759F",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "6FE694BE8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "6C8A5F799",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "98D1BBBFE",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "094A3AD61",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "7129AFAF2",
+      "raw": [
+        0,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4EA6F3247",
+      "raw": [
+        3,
+        1
+      ],
+      "overlap": [
+        13
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "E49C621EC",
+      "raw": [
+        2,
+        2
+      ],
+      "overlap": [
+        12,
+        13
+      ],
+      "longest_new": 2
+    },
+    {
+      "uid": "CD6AEB8A4",
+      "raw": [
+        0,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4B11D4C31",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        1
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "0F3E37BDA",
+      "raw": [
+        3,
+        4
+      ],
+      "overlap": [
+        2,
+        8,
+        12
+      ],
+      "longest_new": 3
+    },
+    {
+      "uid": "CAAFDDD0F",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "CB275747D",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        12
+      ]
+    },
+    {
+      "uid": "733B928AA",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "20D3AC9C8",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "041585A74",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "49B007594",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        6
+      ]
+    },
+    {
+      "uid": "66BE694D4",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "278A7E3AD",
+      "raw": [
+        3,
+        2
+      ],
+      "overlap": [
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "D84BE1047",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        12
+      ]
+    },
+    {
+      "uid": "48236B11E",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "FA698FC63",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "229D63081",
+      "raw": [
+        1,
+        2
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "CAF4AE3DF",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "0D3D7026E",
+      "raw": [
+        5,
+        2
+      ],
+      "overlap": [
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "F05EFA7A0",
+      "raw": [
+        4,
+        4
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "uid": "8FF5D5C4D",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "67C60BA0C",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "uid": "ED7E6E575",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "81D588859",
+      "raw": [
+        1,
+        5
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "1AE7CDD69",
+      "raw": [
+        3,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "53D4E4ECA",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "uid": "60C97F83E",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "3CEFC2CB7",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "uid": "B3A7362B4",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        3
+      ]
+    }
+  ],
+  "votes": {
+    "a": {
+      "9FC68DD90": {
+        "q": 2,
+        "first": 6,
+        "last": 14,
+        "gloss": "And mention of before, and what descended, even Tablets do not suffice.",
+        "issue": "Persian predicate with concessive Arabic material possible, construction rough. Ends before Jews."
+      },
+      "9184F3417": {
+        "q": 2,
+        "first": 2,
+        "last": 6,
+        "gloss": "When he created certainty in a heart.",
+        "issue": "Verb, object and location, edge before the genitive complement. Later steady and followers of the Living do not link securely."
+      },
+      "CD6AEB8A4": {
+        "q": 2,
+        "first": 1,
+        "last": 5,
+        "gloss": "Nothing at all is seen except beauty.",
+        "issue": "Gulf between beauty and plural are of Truth / stand by Truth. Second half has concealed, heavens and earth, but blind without stable syntax."
+      },
+      "4D7CF91EC": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "This is what the Tongue of Grandeur uttered.",
+        "issue": "Recognizable Arabic citation introduction, then unlinked Persian highest degrees and this paragraph."
+      },
+      "094A3AD61": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Seeing lights, in every Say, among wonders of the Desired One's Dove's melodies, and this known.",
+        "issue": "Possible nominal chains only, second half does not supply a clear proposition."
+      },
+      "ED7E6E575": {
+        "q": 2,
+        "first": 12,
+        "last": 18,
+        "gloss": "Than going on a firm stone is easier.",
+        "issue": "Comparative with its subject outside the span. Earlier let them begin the same place is a separate island, interrupted by talk and object marker."
+      },
+      "F05EFA7A0": {
+        "q": 3,
+        "first": 1,
+        "last": 13,
+        "gloss": "Dry wood becomes light from within and wind casts it in the way of a passerby.",
+        "issue": "Wind clause picks up wood as direct object in second half. Gardener clause begins at edge."
+      },
+      "278A7E3AD": {
+        "q": 2,
+        "first": 8,
+        "last": 17,
+        "gloss": "Say, indeed he came to you with God's proof, demonstration, evidence, signs, greatness, and sovereignty.",
+        "issue": "Reporting imperative and governed list. Opening warning and youth words interrupted, last prohibition clipped."
+      },
+      "67C60BA0C": {
+        "q": 3,
+        "first": 2,
+        "last": 12,
+        "gloss": "Let them write, then let them start the conversation from the same place as before.",
+        "issue": "Commands linked by then. Tokens 13–18 continue with a standalone comparison whose subject is outside it."
+      },
+      "7129AFAF2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "People of a book, hundred, showed, straight path, name and mark, divine insight eye.",
+        "issue": "Recognizable vocabulary and straight path phrase. No defensible linkage through displaced prepositions."
+      },
+      "98D1BBBFE": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Seeing lights from the wonders of the Desired One's Dove's melodies in every Say, and this known.",
+        "issue": "Nominal fragment and clipped assertion. No secure governing predicate for first stretch."
+      },
+      "66BE694D4": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "Do not be among the hesitant. Say, indeed this youth has come to you with God's proof, demonstration, evidence, signs, greatness, and sovereignty.",
+        "issue": "Warning followed by proclamation and supporting list. Final prohibition clipped."
+      },
+      "B50990C68": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Not bodily death but death of God's fire, from that dead one, and four cities.",
+        "issue": "Nominal contrast with object marker and no governing verb, broken tail."
+      },
+      "48236B11E": {
+        "q": 2,
+        "first": 14,
+        "last": 18,
+        "gloss": "We have manifested a cause from Our presence.",
+        "issue": "Tokens 5–11 also pair testimony and revelation of verses. Mother Book at 12–13 is stranded as written, so spans cannot safely be joined."
+      },
+      "1BFCF4897": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "And his providence, exalted, this evanescent servant, exalted, who.",
+        "issue": "Object marker with no governing verb. Title words repeat."
+      },
+      "1AE7CDD69": {
+        "q": 2,
+        "first": 2,
+        "last": 10,
+        "gloss": "The lines they had requested, in the presence of His Eminence the Most Great, Most Pure Branch of God.",
+        "issue": "Requested modifies lines, recipient honorific follows. Sacrifice formula interleaved with submission verb, then speech starts at edge."
+      },
+      "6C8A5F799": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "All will remember You, followed by greatest grandeur, might, mercy, names, will.",
+        "issue": "Reiterated superlative formula, stray right of what near start, clipped end."
+      },
+      "E7758B4E6": {
+        "q": 2,
+        "first": 1,
+        "last": 8,
+        "gloss": "Someone entered Your religion before, from Your elevated decrees.",
+        "issue": "Attachment to before or entered is uncertain. Praise formula follows, remainder disconnected."
+      },
+      "FA698FC63": {
+        "q": 2,
+        "first": 7,
+        "last": 18,
+        "gloss": "By my life, if you knew me in less than a blink of the eye and asked me of some knowledge.",
+        "issue": "Two conditional actions linked, result outside excerpt. Opening shining among them like the visible radiant sun is independent."
+      },
+      "B3A7362B4": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "He himself has been manifest and is.",
+        "issue": "Verb pair coherent. Proving, need, equal, books and heaven of his will fail to connect reliably."
+      },
+      "C030FAB3A": {
+        "q": 3,
+        "first": 3,
+        "last": 16,
+        "gloss": "I am the true King. I was stern in command in the Mother Book over the encompassing Alif.",
+        "issue": "Arabic assertions link by speaker. Second occurrence of I was carries into latter half, but its predicate is clipped and Book split."
+      },
+      "041585A74": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "He saw the trace of his error when closing the cover and learned from his hand what might escape him in a long explanation.",
+        "issue": "Linked acts of discovery with relative clause in second half. Opening nail position is an edge."
+      },
+      "60C97F83E": {
+        "q": 2,
+        "first": 10,
+        "last": 12,
+        "gloss": "They have not considered [the marked object].",
+        "issue": "Opening friends became wisdom and became a cause can be read literally but attachment and sense break at the object marker. Closing clamor raised is clipped."
+      },
+      "0F6C1D1D4": {
+        "q": 2,
+        "first": 4,
+        "last": 10,
+        "gloss": "God blesses an amount of goodness the size of a mustard seed.",
+        "issue": "Finite verb with governed amount, unusual semantics. Invocation before it and scattered prepositions after."
+      },
+      "1C37067E0": {
+        "q": 3,
+        "first": 3,
+        "last": 19,
+        "gloss": "I am the true King. I was upon the encompassing Alif. Truly I was stern in command in the Mother Book.",
+        "issue": "Same speaker carries across assertions, idiom of the Alif opaque. Repeated Book at end split and followed by clipped phrase."
+      },
+      "B6987F1EF": {
+        "q": 2,
+        "first": 2,
+        "last": 9,
+        "gloss": "It is the water of unity, flowing over the souls of a thing.",
+        "issue": "Predicate and flow linked. First token and final air phrase do not attach."
+      },
+      "733B928AA": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "The error affected a man's name, so let him name him in the correction, so the newspaper reader knows which report to put out of his memory.",
+        "issue": "Error, instruction, and purpose connected into second half. End clipped."
+      },
+      "DBCE51179": {
+        "q": 2,
+        "first": 2,
+        "last": 10,
+        "gloss": "That sign which, by his own claim, he performed for God in the creation of Jesus.",
+        "issue": "Relative modifies sign, with setting and attribution. Following same sign from him, concealed/glued words and concealment obscure the assertion."
+      },
+      "8FF5D5C4D": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Dry wood, cast, better, over the passerby, wind, it, inside, become light, gardener.",
+        "issue": "Verb and argument fragments interleaved. No stable substantive assertion."
+      },
+      "EA74B3AEA": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The noble, bountiful, luminous, very knowing, overflowing.",
+        "issue": "Epithets only."
+      },
+      "CB275747D": {
+        "q": 2,
+        "first": 11,
+        "last": 15,
+        "gloss": "And it weakens when those taking from it multiply.",
+        "issue": "Temporal subordinate clause in latter half. Opening water strengthens and closing shade comparison do not link through displaced justice words."
+      },
+      "6FE694BE8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "All will sanctify You, affirm Your unity, magnify, exalt, worship, and thank You.",
+        "issue": "Repeated praise formula with fragments of as far as possible out of place. No development across second half."
+      },
+      "0D3D7026E": {
+        "q": 3,
+        "first": 1,
+        "last": 16,
+        "gloss": "Then distribute the remainder at the door of the households' storehouse and write the distribution date according to the number of people.",
+        "issue": "Parallel distribution and recording commands carry into second half. Unusual modifier choices are grammatical. Last words clipped."
+      },
+      "F3BB71434": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "God of the world and object of worship, this passage, with, and exalted shin, in proclaiming his cause, O goal of those brought near.",
+        "issue": "Title, invocation and nominal phrases. No clear main verb or continuity."
+      },
+      "115010070": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "This is what the Tongue of Grandeur uttered.",
+        "issue": "Recognizable Arabic quotation introduction. Persian remnants do not attach."
+      },
+      "EFC3DF2F3": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "God of the world and object of worship, with, and exalted shin, in proclaiming his cause, this passage, O goal of those brought near.",
+        "issue": "Nominal material and invocation with no secure governing predicate."
+      },
+      "E02E933BB": {
+        "q": 2,
+        "first": 6,
+        "last": 15,
+        "gloss": "And not from Your creation, rather before Your elevated decrees. So glory be to You, glory be to You.",
+        "issue": "Comparison of anteriority and consequential praise. First entry phrase and final before he grieves have unclear attachments."
+      },
+      "40A968364": {
+        "q": 2,
+        "first": 7,
+        "last": 9,
+        "gloss": "He turned away from his command.",
+        "issue": "Verb and its governed complement. Preceding he followed me lacks a clear relation. Surrounding restriction and emphatic particles broken."
+      },
+      "DD0CB2E7B": {
+        "q": 2,
+        "first": 7,
+        "last": 17,
+        "gloss": "And no thing suffices in his stead, and no thing suffices for a thing.",
+        "issue": "Persian assertion with Arabic restatement crosses second half. Opening pen is ashamed and suffices fail to join securely."
+      },
+      "229D63081": {
+        "q": 2,
+        "first": 14,
+        "last": 18,
+        "gloss": "And you asked me of some knowledge.",
+        "issue": "Clear coordinated verb phrase with addressee and topic. Heart of conditional interrupted by blink words following knew me. Opening sun comparison breaks."
+      },
+      "D84BE1047": {
+        "q": 2,
+        "first": 11,
+        "last": 15,
+        "gloss": "We have manifested the cause and sent down the verses.",
+        "issue": "Two coordinated acts in second half. Opening testimony and Mother Book fragments are awkward; final a cause from Our presence is displaced."
+      },
+      "53D4E4ECA": {
+        "q": 3,
+        "first": 1,
+        "last": 12,
+        "gloss": "The friends of God did not consider wisdom, became heedless of his station, and became a cause.",
+        "issue": "Shared subject carries into second half. Closing raised clamor in some lands suggests effect but predicate clipped."
+      },
+      "9CAC0290F": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lord, Lord, Lord, a mustard seed of goodness, God blesses, prepositions.",
+        "issue": "Amount detached from verb and its governing preposition. No clear substantive clause."
+      },
+      "CAAFDDD0F": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "Since the water may grow strong early in the morning and weak when those drawing from it multiply, justice in this is like dividing shade.",
+        "issue": "Temporal relationship and pronoun link facts about water to justice comparison. Days at opening is an edge."
+      },
+      "3CEFC2CB7": {
+        "q": 3,
+        "first": 1,
+        "last": 11,
+        "gloss": "He himself has been and is manifest, and in proving his cause he has not needed and does not need anyone.",
+        "issue": "Same subject with two verbal pairs and governed purpose phrase. Closing equal to books before and after, from the heaven of his will is clipped."
+      },
+      "20D3AC9C8": {
+        "q": 2,
+        "first": 8,
+        "last": 12,
+        "gloss": "Let him name him in the correction so that a reader knows.",
+        "issue": "Purpose relationship locally intact. Object of knows displaced with newspaper and report words. Final obligation clause lacks stable linkage."
+      },
+      "E2D7B759F": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "All will sanctify You, affirm Your unity, exalt, magnify, worship, and thank You.",
+        "issue": "Repeated praise formula with displaced extent phrases. Second half remains repetition."
+      },
+      "4F871B329": {
+        "q": 2,
+        "first": 10,
+        "last": 17,
+        "gloss": "And that you marvel at His proof if you testify in truth.",
+        "issue": "Conditional within subordinate action. Final remembered you and those whom You mentioned by their Lord's leave has a plural/dual mismatch. Opening incoherent."
+      },
+      "252CEBFB9": {
+        "q": 2,
+        "first": 6,
+        "last": 8,
+        "gloss": "He performed [it] for God, by his own claim.",
+        "issue": "Verb with beneficiary and attribution. Earlier relative clause interrupted by a stranded in. Remaining demonstrative and concealment fragments break continuity."
+      },
+      "CAD582E1F": {
+        "q": 2,
+        "first": 1,
+        "last": 5,
+        "gloss": "The spirit of all besides him is his ransom.",
+        "issue": "Conventional Persian assertion with Arabic wording. Mine and mighty with intervening honorific obscure next subject. The regard for people's recognition clause can stand locally."
+      },
+      "4B11D4C31": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "They will assuredly be honored and attain.",
+        "issue": "Paired predicates share subject. A condition begins later with favor and grace but cuts off before relation becomes secure."
+      },
+      "81D588859": {
+        "q": 2,
+        "first": 14,
+        "last": 17,
+        "gloss": "As a ransom it was presented. He said.",
+        "issue": "Presentation verb and speech introduction adjacent. Earlier requested lines and Branch title are visible, honorific words interrupt recipient phrase."
+      },
+      "4EA6F3247": {
+        "q": 3,
+        "first": 4,
+        "last": 17,
+        "gloss": "In the Letters of the Living, which are present, and likewise in the endless numbers ending in a unit, it is explained.",
+        "issue": "Parallel locatives relate to final predicate. Relative with demonstrative awkward. Opening no doubt and closing that are edges."
+      },
+      "49EBFF3EE": {
+        "q": 2,
+        "first": 8,
+        "last": 13,
+        "gloss": "And the Mine, the Mighty, has regard for the people's recognition.",
+        "issue": "Nominal subject and predicate or topic and comment, force of Mine and Mighty uncertain. Conditional begins without completion. Earlier ransom honorific conventional."
+      },
+      "E49C621EC": {
+        "q": 2,
+        "first": 9,
+        "last": 17,
+        "gloss": "In the Letters of the Living, which end in one unit, it is explained.",
+        "issue": "Locative and relative followed by final predicate, antecedent of that remains awkward. Opening existing and endless numbers phrases weakly attached."
+      },
+      "0F3E37BDA": {
+        "q": 2,
+        "first": 2,
+        "last": 15,
+        "gloss": "If for one instant they be honored and attain his favor and grace from these manifestations of the glory of oneness.",
+        "issue": "Conditional with favor and grace and final pair of verbs, lacking clear object marking. Opening assuredly and closing this is it because do not yield a secure consequence."
+      },
+      "18C95BD63": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Not bodily death but death, from that dead one, and in God's fire, and four cities.",
+        "issue": "Contrast and object marker without governing verb, disconnected tail."
+      },
+      "49B007594": {
+        "q": 2,
+        "first": 3,
+        "last": 8,
+        "gloss": "He saw the closing of the cover and knew the trace of his error.",
+        "issue": "Locally coordinated verbs and objects. Following at may escape him, from his hand what, in a long explanation has disrupted dependencies."
+      },
+      "CAF4AE3DF": {
+        "q": 3,
+        "first": 1,
+        "last": 16,
+        "gloss": "Then distribute the remainder according to the number of people in the households and write the distribution date on the storehouse door.",
+        "issue": "Two coordinated instructions with distinct objects and modifiers. Clipped reason begins at end."
+      }
+    },
+    "b": {
+      "094A3AD61": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Beholding lights, in every Say, from the wondrous melodies of the dove of the Desired One, and this known.",
+        "issue": "Recognizable nested phrases; no secure predication between them."
+      },
+      "DBCE51179": {
+        "q": 2,
+        "first": 1,
+        "last": 15,
+        "gloss": "That that sign which he, in the creation of Jesus, used to do for God in his own estimation, that is the very sign from Him.",
+        "issue": "Relative tied to resumed demonstrative across midpoint; creation of Jesus has uncertain force; 16–21 unparsed."
+      },
+      "3CEFC2CB7": {
+        "q": 3,
+        "first": 1,
+        "last": 11,
+        "gloss": "He himself was and is manifest; in proving his Cause he had and has need of no one.",
+        "issue": "Second assertion carries the same subject across midpoint; 12–18 recognizable but lacks a secure tie."
+      },
+      "18C95BD63": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Not bodily death, but death; from that, dead; and in the fire of God, and four cities.",
+        "issue": "Opening contrast is a phrase; rest does not make a secure assertion."
+      },
+      "115010070": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "This is what the tongue of grandeur spoke.",
+        "issue": "Demonstrative and relative clause; 7–11 fragments including highest, ranks, this passage, most glorious."
+      },
+      "9FC68DD90": {
+        "q": 2,
+        "first": 9,
+        "last": 14,
+        "gloss": "And what came down, the tablets too will not suffice.",
+        "issue": "Negative sufficiency predicate in second half; relation between the relative and tablets uncertain; preceding phrases and trailing Jews unlinked."
+      },
+      "4F871B329": {
+        "q": 2,
+        "first": 18,
+        "last": 25,
+        "gloss": "We have mentioned you, then those two whom you mentioned, by permission of their Lord.",
+        "issue": "Then extends the object and a relative qualifies it; uneven earlier sequence, including you testify in truth."
+      },
+      "CAF4AE3DF": {
+        "q": 3,
+        "first": 1,
+        "last": 16,
+        "gloss": "Let them divide the remainder according to the number of households and write the appointed time of division on the storehouse door.",
+        "issue": "Coordinated instructions about the same division cross the midpoint; trailing for/because, sick, unparsed."
+      },
+      "81D588859": {
+        "q": 3,
+        "first": 2,
+        "last": 17,
+        "gloss": "The letters they had requested were presented to His Holiness the Greatest Branch of God, my soul a ransom for the dust of his most pure footstep; he said.",
+        "issue": "Requested letters qualify subject of presentation; parenthetic formula then next speech act; 1 and 18 clipped."
+      },
+      "733B928AA": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "An error has affected a man's name; let him name him in the correction so the reader of the paper can know what report he ought to drive from his memory.",
+        "issue": "Instruction develops into purpose and embedded question in second half; initial conditional force possible; 18 clipped."
+      },
+      "B6987F1EF": {
+        "q": 2,
+        "first": 5,
+        "last": 9,
+        "gloss": "It flows upon the souls of a thing.",
+        "issue": "Complement and verb across midpoint; scope of شئ uncertain; water of unity is recognizable earlier, air and مدد-like word later without a secure tie."
+      },
+      "9CAC0290F": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lord, Lord, Lord; the weight of a mustard seed of good; God, blesses, upon, by it, then upon what.",
+        "issue": "Recognizable invocation and measurement; interrupted verb tail."
+      },
+      "1BFCF4897": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "And his favor; highest; this perishing servant; highest; that.",
+        "issue": "Object marker and relative marker do not yield a complete relationship."
+      },
+      "C030FAB3A": {
+        "q": 3,
+        "first": 3,
+        "last": 13,
+        "gloss": "Indeed I am the true King; in the Mother Book I was mighty in command.",
+        "issue": "Identity followed by attributed condition; second half repeats I was in truth but after 13 syntax is uncertain, and the Book is split."
+      },
+      "229D63081": {
+        "q": 2,
+        "first": 10,
+        "last": 18,
+        "gloss": "By my life, if you knew me in the twinkle of an eye and asked me concerning knowledge of what.",
+        "issue": "Oath leads into two conditional verbs in second half; bare time expression possible; 1–9 shining simile interrupted; consequent clipped."
+      },
+      "CAD582E1F": {
+        "q": 2,
+        "first": 10,
+        "last": 13,
+        "gloss": "The consideration is for the recognition of the people.",
+        "issue": "Predication in second half; preceding ransom formula and titles interrupt; conditional concerning the named person is unfinished."
+      },
+      "B50990C68": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Not bodily death, but death of the fire of God; from that, dead; and in; and four cities.",
+        "issue": "Opening opposition only; object marker and later words lack secure governing verb."
+      },
+      "6C8A5F799": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Of every grandeur the most majestic, of every greatness the greatest, of every mercy the widest, and so on through names and will.",
+        "issue": "Extended superlative series; irregular introductory may mention you does not securely govern it."
+      },
+      "48236B11E": {
+        "q": 2,
+        "first": 14,
+        "last": 18,
+        "gloss": "We have manifested a command from before [Me].",
+        "issue": "Complete core assertion in second half, with prepositional edge clipped; 8–9 independent revelation clause, 10–13 relation uncertain."
+      },
+      "49B007594": {
+        "q": 2,
+        "first": 6,
+        "last": 8,
+        "gloss": "And he knew the effect of his error.",
+        "issue": "Verb and object; preceding seeing the closing of the cover and later may escape him are recognizable, but their relationship is insecure."
+      },
+      "CB275747D": {
+        "q": 2,
+        "first": 11,
+        "last": 15,
+        "gloss": "And it weakens when those taking from it become many.",
+        "issue": "Temporal subordinate clause in second half; earlier water strengthens and justice this morning interrupt the connection."
+      },
+      "6FE694BE8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "May all sanctify You, affirm Your oneness, magnify You, exalt You, worship You, thank You as is possible.",
+        "issue": "Repeated invocation pattern in both halves; interrupted measures and duplicated words."
+      },
+      "CD6AEB8A4": {
+        "q": 2,
+        "first": 5,
+        "last": 8,
+        "gloss": "They are the beauty of the Truth and subsist by the Truth.",
+        "issue": "Linked predicates with common plural subject; no stable connection through 9–13, later heaven-and-earth phrase recognizable."
+      },
+      "E7758B4E6": {
+        "q": 2,
+        "first": 1,
+        "last": 3,
+        "gloss": "Someone entered Your religion.",
+        "issue": "Subject and object; whether preceding context negates it is unknown; following precedence fragments and praise formula lack a secure tie."
+      },
+      "49EBFF3EE": {
+        "q": 2,
+        "first": 10,
+        "last": 13,
+        "gloss": "The consideration is for the recognition of the people.",
+        "issue": "Predication in second half; ransom formula and intervening titles; conditional concerning the named person unfinished."
+      },
+      "67C60BA0C": {
+        "q": 2,
+        "first": 3,
+        "last": 11,
+        "gloss": "Then let them begin the discussion from the same place that.",
+        "issue": "Inference marker, imperative and source phrase reach midpoint; relative continuation fails; going upon a firm stone is easier is separate."
+      },
+      "B3A7362B4": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "He himself was and is manifest.",
+        "issue": "Two tenses on the same predicate; later needs no one vocabulary is interrupted and disconnected."
+      },
+      "ED7E6E575": {
+        "q": 2,
+        "first": 13,
+        "last": 18,
+        "gloss": "Going upon a firm stone is easier.",
+        "issue": "Infinitive phrase is subject of assertion in second half; an earlier then let them begin at the same place is separate and displaced discussion words interrupt."
+      },
+      "D84BE1047": {
+        "q": 2,
+        "first": 11,
+        "last": 13,
+        "gloss": "We have manifested the command.",
+        "issue": "Verb and object in second half; adjacent sending down verses and command from before are recognizable, but the placement of 16 breaks their tie."
+      },
+      "4D7CF91EC": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "This is what the tongue of grandeur spoke.",
+        "issue": "Demonstrative and relative clause; 7–11 fragments including ranks, highest, this passage, most glorious."
+      },
+      "8FF5D5C4D": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Dry wood, from; cast; how much better; onto the passerby's head; and the wind; it; inside; become light; gardener.",
+        "issue": "Recognizable words and local images without stable argument order."
+      },
+      "53D4E4ECA": {
+        "q": 3,
+        "first": 1,
+        "last": 12,
+        "gloss": "The friends of God did not heed wisdom, became heedless of its station, and became the cause.",
+        "issue": "Same subject across coordinated predicates; cause's consequence is disrupted at 13–18, where some towns and uproar rising are recognizable."
+      },
+      "4B11D4C31": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "They must be honored and attain.",
+        "issue": "Coordinated predicates under necessity; later interrupted conditional and incomplete because."
+      },
+      "F3BB71434": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "God of the world, and the object of worship; this passage; for proclaiming his Cause; O Desire of those brought near.",
+        "issue": "Titles, vocative and purpose phrase; 5–7 unparsed and no predicate."
+      },
+      "40A968364": {
+        "q": 2,
+        "first": 7,
+        "last": 9,
+        "gloss": "Turn away from his command / he turned away from his command.",
+        "issue": "Verb plus prepositional complement across midpoint; preceding follow me could be imperative or past but link is insecure, tail unparsed."
+      },
+      "EFC3DF2F3": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "God of the world, and object of worship; for proclaiming his Cause; this passage; O Desire of those brought near.",
+        "issue": "Titles, vocative and purpose phrase; 4–6 unparsed and no predicate."
+      },
+      "60C97F83E": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Friends of God; wisdom; became, became the cause; its station; heedless; did not consider; uproar rising.",
+        "issue": "Subjects and predicates recognizable but misplaced markers prevent a defensible connected assertion."
+      },
+      "DD0CB2E7B": {
+        "q": 3,
+        "first": 7,
+        "last": 17,
+        "gloss": "And nothing suffices in place of him, and nothing suffices in place of anything.",
+        "issue": "Second statement extends or restates first across second half; pen shrinks from its mention earlier, with 6 interrupting; 18–19 clipped."
+      },
+      "EA74B3AEA": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The noble, the bounteous, the luminous, the all-knowing, the effusive.",
+        "issue": "Epithets in series; middle readings uncertain; no assertion developed."
+      },
+      "1C37067E0": {
+        "q": 2,
+        "first": 12,
+        "last": 19,
+        "gloss": "I was indeed in the Mother Book mighty in command.",
+        "issue": "Predicate and location span midpoint; earlier I am the true King is recognizable; intervening upon the encompassing alif is uncertain and tail is broken."
+      },
+      "66BE694D4": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "And do not be among those who hold back. Say, truly this is a youth who has come to you with God's proof, demonstration, evidence, signs, grandeur and authority.",
+        "issue": "Prohibition followed by proclamation with its proof governed across the midpoint; trailing and do not clipped."
+      },
+      "98D1BBBFE": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Beholding lights from the wondrous melodies of the dove of the Desired One, in each Say, and this known.",
+        "issue": "Continuous nominal phrase possible; ending is clipped and supplies no secure assertion."
+      },
+      "278A7E3AD": {
+        "q": 2,
+        "first": 10,
+        "last": 17,
+        "gloss": "He has come to you with God's proof, demonstration, evidence, signs, grandeur and authority.",
+        "issue": "Verb governs instrumental series in second half; misplaced This is a youth and those who hold back break opening."
+      },
+      "F05EFA7A0": {
+        "q": 3,
+        "first": 1,
+        "last": 13,
+        "gloss": "Dry wood becomes light within, and the wind casts it onto the passerby's head.",
+        "issue": "Coordinated action with pronoun referring back to wood; 14–18 opens a clipped how much better that the gardener."
+      },
+      "7129AFAF2": {
+        "q": 2,
+        "first": 1,
+        "last": 5,
+        "gloss": "That the people of a book barred [the way].",
+        "issue": "Subject and compound verb read with Arabic ṣadd; following straight path lacks overt relation marker, later phrases disconnected."
+      },
+      "1AE7CDD69": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The letters they had requested; to His Holiness the Greatest Branch of God; most pure, ransom, presentation, my soul for the dust of his footstep, was; he said, you.",
+        "issue": "Relative qualifies letters locally, presentation split by disrupted ransom formula; final reported speech clipped."
+      },
+      "041585A74": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "He saw the effect of his error when closing the cover, and learned from his hand what might escape him in a lengthy explanation.",
+        "issue": "Coordinated cognition with timing and embedded object across midpoint; from his hand is unusual; nail's place at 1–2 clipped."
+      },
+      "FA698FC63": {
+        "q": 2,
+        "first": 7,
+        "last": 18,
+        "gloss": "By my life, if you knew me in less than the twinkling of an eye and asked me of knowledge of what.",
+        "issue": "Coordinated protasis with temporal modifier; no consequent; earlier shining sun simile lacks a subject in the window."
+      },
+      "0F6C1D1D4": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lord, Lord, Lord; God blesses upon the weight of a mustard seed of good; and not from, by it, then upon what.",
+        "issue": "Formula begins but complement is anomalous and tail disconnected."
+      },
+      "E49C621EC": {
+        "q": 2,
+        "first": 9,
+        "last": 17,
+        "gloss": "In the Letters of the Living, which come to an end in a Váḥid of the Bayán.",
+        "issue": "Relative predication crosses midpoint; subject demonstrative could be singular; earlier exist in number without limit is awkwardly connected and tail clipped."
+      },
+      "20D3AC9C8": {
+        "q": 2,
+        "first": 13,
+        "last": 17,
+        "gloss": "He ought to drive [it] from his memory.",
+        "issue": "Modal governs removal and source; opening error and newspaper words are disrupted, while name him in the correction is a separate local command."
+      },
+      "252CEBFB9": {
+        "q": 2,
+        "first": 9,
+        "last": 13,
+        "gloss": "That is the very sign from Him.",
+        "issue": "Demonstrative and nominal predicate; preceding in lacks complement; following creation of Jesus and concealment unlinked."
+      },
+      "E02E933BB": {
+        "q": 2,
+        "first": 1,
+        "last": 3,
+        "gloss": "Someone entered Your religion.",
+        "issue": "Subject and object; 4–13 interrupted precedence phrase recognizable, 14–15 praise formula, 16–17 unlinked."
+      },
+      "9184F3417": {
+        "q": 2,
+        "first": 2,
+        "last": 6,
+        "gloss": "For he created certainty in a heart.",
+        "issue": "Causal clause with verb, object and location; like/by what and one are displaced, and later was steadfast lacks a sure subject."
+      },
+      "CAAFDDD0F": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "For the water grows stronger at the start of morning and weakens when those who draw from it multiply, and fairness in this is like division of a shadow.",
+        "issue": "Shared subject and time contrast, then a comparison explicitly refers back to the situation; shadow comparison clipped at edge."
+      },
+      "E2D7B759F": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "May all sanctify You, affirm Your oneness, exalt You, magnify You, worship You, thank You as is possible.",
+        "issue": "Repeated invocation with several displaced or duplicated measures; same pattern in second half."
+      },
+      "0D3D7026E": {
+        "q": 2,
+        "first": 10,
+        "last": 16,
+        "gloss": "And let them write the appointed time of division by the count of the people.",
+        "issue": "Object and verb joined across second half; numerical modifier semantically odd; earlier door, storehouse, houses misplaced."
+      },
+      "0F3E37BDA": {
+        "q": 2,
+        "first": 1,
+        "last": 15,
+        "gloss": "Necessarily, if for a moment they are honored and attain His favor and grace from these manifestations of the glory of oneness.",
+        "issue": "Conditional frame can govern the closing predicates across midpoint; wording of complement elliptical; ensuing this is, because clipped."
+      },
+      "4EA6F3247": {
+        "q": 2,
+        "first": 10,
+        "last": 17,
+        "gloss": "And likewise, in numbers without end, it comes to an end in a Váḥid of the Bayán.",
+        "issue": "Locative and terminative complements of verb across second half; apparent tension between endlessness and termination retained; early exist clause and final that clipped."
+      }
+    }
+  },
+  "note": "Overlapping spans only. A shared interpretation also needs agreement on semantic relations. Repeated pieces count in every comparison in which they occur."
+}

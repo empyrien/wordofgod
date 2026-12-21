@@ -1,0 +1,3171 @@
+{
+  "method": {
+    "scope": "Pinned PI BH/BB and AB inputs. Descriptive, after the openings were seen.",
+    "tokens": "Exact normalized joined words, allowing one prefixed و (including an originally standalone و joined by materials.tokens). No other affixes.",
+    "openings": "The paragraph containing the label is counted including its two label words. Where it has only the label, the next paragraph is appended for the opening scan. The corpus scan retains original paragraphs.",
+    "deduplication": "Exact equality of complete normalized joined paragraphs. Per-author for singular counts, across all authors for plural rows. Related families and contextual duplicate judgments are also reported.",
+    "complete_order": "Exactly one of each plural token in the paragraph. Contextual title status is reviewed separately.",
+    "parallel_variants": "من/ومن/فمن عرف نفسه followed within six intervening words by عرف/وعرف/فعرف ربه/الله. Exact allows an optional initial و. This bounded lexical scan omits looser paraphrases."
+  },
+  "corpus": {
+    "BH": {
+      "paragraphs": 78882,
+      "unique_paragraphs": 70758,
+      "documents": 11658,
+      "raw": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 203,
+            "طراز": 49,
+            "تجلي": 180,
+            "معرفت": 66
+          },
+          "tokens": {
+            "اشراق": 205,
+            "طراز": 51,
+            "تجلي": 184,
+            "معرفت": 68
+          },
+          "distinct_terms": {
+            "0": 78395,
+            "1": 479,
+            "2": 6,
+            "3": 1,
+            "4": 1
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 974,
+            "طراز": 258,
+            "تجلي": 636,
+            "معرفت": 264
+          },
+          "tokens": {
+            "اشراق": 1013,
+            "طراز": 268,
+            "تجلي": 728,
+            "معرفت": 282
+          },
+          "distinct_terms": {
+            "0": 76863,
+            "1": 1914,
+            "2": 98,
+            "3": 6,
+            "4": 1
+          }
+        }
+      },
+      "exact_unique": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 203,
+            "طراز": 48,
+            "تجلي": 180,
+            "معرفت": 66
+          },
+          "tokens": {
+            "اشراق": 205,
+            "طراز": 50,
+            "تجلي": 184,
+            "معرفت": 68
+          },
+          "distinct_terms": {
+            "0": 70272,
+            "1": 478,
+            "2": 6,
+            "3": 1,
+            "4": 1
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 974,
+            "طراز": 257,
+            "تجلي": 636,
+            "معرفت": 264
+          },
+          "tokens": {
+            "اشراق": 1013,
+            "طراز": 267,
+            "تجلي": 728,
+            "معرفت": 282
+          },
+          "distinct_terms": {
+            "0": 68740,
+            "1": 1913,
+            "2": 98,
+            "3": 6,
+            "4": 1
+          }
+        }
+      }
+    },
+    "BB": {
+      "paragraphs": 28094,
+      "unique_paragraphs": 26162,
+      "documents": 651,
+      "raw": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 8,
+            "طراز": 26,
+            "تجلي": 122,
+            "معرفت": 24
+          },
+          "tokens": {
+            "اشراق": 8,
+            "طراز": 33,
+            "تجلي": 124,
+            "معرفت": 30
+          },
+          "distinct_terms": {
+            "0": 27916,
+            "1": 176,
+            "2": 2,
+            "3": 0,
+            "4": 0
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 41,
+            "طراز": 48,
+            "تجلي": 473,
+            "معرفت": 58
+          },
+          "tokens": {
+            "اشراق": 43,
+            "طراز": 74,
+            "تجلي": 512,
+            "معرفت": 86
+          },
+          "distinct_terms": {
+            "0": 27486,
+            "1": 596,
+            "2": 12,
+            "3": 0,
+            "4": 0
+          }
+        }
+      },
+      "exact_unique": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 8,
+            "طراز": 26,
+            "تجلي": 122,
+            "معرفت": 24
+          },
+          "tokens": {
+            "اشراق": 8,
+            "طراز": 33,
+            "تجلي": 124,
+            "معرفت": 30
+          },
+          "distinct_terms": {
+            "0": 25984,
+            "1": 176,
+            "2": 2,
+            "3": 0,
+            "4": 0
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 41,
+            "طراز": 48,
+            "تجلي": 473,
+            "معرفت": 58
+          },
+          "tokens": {
+            "اشراق": 43,
+            "طراز": 74,
+            "تجلي": 512,
+            "معرفت": 86
+          },
+          "distinct_terms": {
+            "0": 25554,
+            "1": 596,
+            "2": 12,
+            "3": 0,
+            "4": 0
+          }
+        }
+      }
+    },
+    "AB": {
+      "paragraphs": 41578,
+      "unique_paragraphs": 38189,
+      "documents": 10902,
+      "raw": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 225,
+            "طراز": 32,
+            "تجلي": 120,
+            "معرفت": 64
+          },
+          "tokens": {
+            "اشراق": 226,
+            "طراز": 37,
+            "تجلي": 123,
+            "معرفت": 68
+          },
+          "distinct_terms": {
+            "0": 41149,
+            "1": 417,
+            "2": 12,
+            "3": 0,
+            "4": 0
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 716,
+            "طراز": 47,
+            "تجلي": 439,
+            "معرفت": 294
+          },
+          "tokens": {
+            "اشراق": 773,
+            "طراز": 59,
+            "تجلي": 489,
+            "معرفت": 315
+          },
+          "distinct_terms": {
+            "0": 40166,
+            "1": 1329,
+            "2": 82,
+            "3": 1,
+            "4": 0
+          }
+        }
+      },
+      "exact_unique": {
+        "first_15_joined_words": {
+          "paragraphs_with": {
+            "اشراق": 224,
+            "طراز": 32,
+            "تجلي": 120,
+            "معرفت": 64
+          },
+          "tokens": {
+            "اشراق": 225,
+            "طراز": 37,
+            "تجلي": 123,
+            "معرفت": 68
+          },
+          "distinct_terms": {
+            "0": 37761,
+            "1": 416,
+            "2": 12,
+            "3": 0,
+            "4": 0
+          }
+        },
+        "full": {
+          "paragraphs_with": {
+            "اشراق": 715,
+            "طراز": 47,
+            "تجلي": 439,
+            "معرفت": 294
+          },
+          "tokens": {
+            "اشراق": 772,
+            "طراز": 59,
+            "تجلي": 489,
+            "معرفت": 315
+          },
+          "distinct_terms": {
+            "0": 36778,
+            "1": 1328,
+            "2": 82,
+            "3": 1,
+            "4": 0
+          }
+        }
+      }
+    }
+  },
+  "openings": {
+    "rows": [
+      {
+        "pin": "BH00053",
+        "section": 1,
+        "label_paragraph": 54,
+        "body_paragraph": 55,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 84
+      },
+      {
+        "pin": "BH00053",
+        "section": 2,
+        "label_paragraph": 56,
+        "body_paragraph": 57,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 63
+      },
+      {
+        "pin": "BH00053",
+        "section": 3,
+        "label_paragraph": 58,
+        "body_paragraph": 59,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 32
+      },
+      {
+        "pin": "BH00053",
+        "section": 4,
+        "label_paragraph": 60,
+        "body_paragraph": 61,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 23
+      },
+      {
+        "pin": "BH00053",
+        "section": 5,
+        "label_paragraph": 62,
+        "body_paragraph": 63,
+        "body_hits": [
+          [
+            3,
+            "معرفت"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ],
+          [
+            3,
+            "معرفت"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ],
+          [
+            3,
+            "معرفت"
+          ]
+        ],
+        "joined_word_count": 71
+      },
+      {
+        "pin": "BH00053",
+        "section": 6,
+        "label_paragraph": 64,
+        "body_paragraph": 65,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 95
+      },
+      {
+        "pin": "BH00053",
+        "section": 7,
+        "label_paragraph": 66,
+        "body_paragraph": 67,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 87
+      },
+      {
+        "pin": "BH00053",
+        "section": 8,
+        "label_paragraph": 68,
+        "body_paragraph": 69,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 31
+      },
+      {
+        "pin": "BH00053",
+        "section": 9,
+        "label_paragraph": 72,
+        "body_paragraph": 73,
+        "body_hits": [
+          [
+            33,
+            "اشراق"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "اشراق"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "اشراق"
+          ],
+          [
+            33,
+            "اشراق"
+          ]
+        ],
+        "joined_word_count": 127
+      },
+      {
+        "pin": "BH00308",
+        "section": 1,
+        "label_paragraph": 8,
+        "body_paragraph": 8,
+        "body_hits": [
+          [
+            3,
+            "تجلي"
+          ],
+          [
+            11,
+            "اشراق"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ],
+          [
+            3,
+            "تجلي"
+          ],
+          [
+            11,
+            "اشراق"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ],
+          [
+            3,
+            "تجلي"
+          ],
+          [
+            11,
+            "اشراق"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "joined_word_count": 97
+      },
+      {
+        "pin": "BH00308",
+        "section": 2,
+        "label_paragraph": 10,
+        "body_paragraph": 10,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "joined_word_count": 16
+      },
+      {
+        "pin": "BH00308",
+        "section": 3,
+        "label_paragraph": 13,
+        "body_paragraph": 13,
+        "body_hits": [
+          [
+            7,
+            "طراز"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ],
+          [
+            7,
+            "طراز"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ],
+          [
+            7,
+            "طراز"
+          ]
+        ],
+        "joined_word_count": 59
+      },
+      {
+        "pin": "BH00308",
+        "section": 4,
+        "label_paragraph": 17,
+        "body_paragraph": 17,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "joined_word_count": 48
+      },
+      {
+        "pin": "BH00308",
+        "section": 5,
+        "label_paragraph": 21,
+        "body_paragraph": 21,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "joined_word_count": 38
+      },
+      {
+        "pin": "BH00308",
+        "section": 6,
+        "label_paragraph": 24,
+        "body_paragraph": 25,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "طراز"
+          ]
+        ],
+        "joined_word_count": 48
+      },
+      {
+        "pin": "BH00668",
+        "section": 1,
+        "label_paragraph": 10,
+        "body_paragraph": 10,
+        "body_hits": [
+          [
+            7,
+            "اشراق"
+          ],
+          [
+            9,
+            "معرفت"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "تجلي"
+          ],
+          [
+            7,
+            "اشراق"
+          ],
+          [
+            9,
+            "معرفت"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "تجلي"
+          ],
+          [
+            7,
+            "اشراق"
+          ],
+          [
+            9,
+            "معرفت"
+          ],
+          [
+            14,
+            "معرفت"
+          ]
+        ],
+        "joined_word_count": 112
+      },
+      {
+        "pin": "BH00668",
+        "section": 2,
+        "label_paragraph": 12,
+        "body_paragraph": 12,
+        "body_hits": [
+          [
+            17,
+            "معرفت"
+          ]
+        ],
+        "first_15_hits": [
+          [
+            1,
+            "تجلي"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "تجلي"
+          ],
+          [
+            17,
+            "معرفت"
+          ]
+        ],
+        "joined_word_count": 66
+      },
+      {
+        "pin": "BH00668",
+        "section": 3,
+        "label_paragraph": 14,
+        "body_paragraph": 14,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "تجلي"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "تجلي"
+          ]
+        ],
+        "joined_word_count": 80
+      },
+      {
+        "pin": "BH00668",
+        "section": 4,
+        "label_paragraph": 15,
+        "body_paragraph": 15,
+        "body_hits": [],
+        "first_15_hits": [
+          [
+            1,
+            "تجلي"
+          ]
+        ],
+        "full_hits": [
+          [
+            1,
+            "تجلي"
+          ]
+        ],
+        "joined_word_count": 32
+      }
+    ],
+    "coverage": {
+      "first_15_joined_words": {
+        "paragraphs_with": {
+          "اشراق": 11,
+          "طراز": 6,
+          "تجلي": 5,
+          "معرفت": 3
+        },
+        "tokens": {
+          "اشراق": 11,
+          "طراز": 7,
+          "تجلي": 5,
+          "معرفت": 4
+        },
+        "distinct_terms": {
+          "0": 0,
+          "1": 16,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        }
+      },
+      "full": {
+        "paragraphs_with": {
+          "اشراق": 11,
+          "طراز": 6,
+          "تجلي": 5,
+          "معرفت": 4
+        },
+        "tokens": {
+          "اشراق": 12,
+          "طراز": 7,
+          "تجلي": 5,
+          "معرفت": 5
+        },
+        "distinct_terms": {
+          "0": 0,
+          "1": 15,
+          "2": 2,
+          "3": 1,
+          "4": 1
+        }
+      }
+    }
+  },
+  "bh_excluding_three_opening_works": {
+    "paragraphs": 78733,
+    "unique_paragraphs": 70614,
+    "raw": {
+      "first_15_joined_words": {
+        "paragraphs_with": {
+          "اشراق": 192,
+          "طراز": 42,
+          "تجلي": 175,
+          "معرفت": 63
+        },
+        "tokens": {
+          "اشراق": 194,
+          "طراز": 43,
+          "تجلي": 179,
+          "معرفت": 64
+        },
+        "distinct_terms": {
+          "0": 78267,
+          "1": 460,
+          "2": 6,
+          "3": 0,
+          "4": 0
+        }
+      },
+      "full": {
+        "paragraphs_with": {
+          "اشراق": 959,
+          "طراز": 248,
+          "تجلي": 630,
+          "معرفت": 260
+        },
+        "tokens": {
+          "اشراق": 998,
+          "طراز": 257,
+          "تجلي": 722,
+          "معرفت": 277
+        },
+        "distinct_terms": {
+          "0": 76743,
+          "1": 1888,
+          "2": 97,
+          "3": 5,
+          "4": 0
+        }
+      }
+    },
+    "exact_unique": {
+      "first_15_joined_words": {
+        "paragraphs_with": {
+          "اشراق": 192,
+          "طراز": 41,
+          "تجلي": 175,
+          "معرفت": 63
+        },
+        "tokens": {
+          "اشراق": 194,
+          "طراز": 42,
+          "تجلي": 179,
+          "معرفت": 64
+        },
+        "distinct_terms": {
+          "0": 70149,
+          "1": 459,
+          "2": 6,
+          "3": 0,
+          "4": 0
+        }
+      },
+      "full": {
+        "paragraphs_with": {
+          "اشراق": 959,
+          "طراز": 247,
+          "تجلي": 630,
+          "معرفت": 260
+        },
+        "tokens": {
+          "اشراق": 998,
+          "طراز": 256,
+          "تجلي": 722,
+          "معرفت": 277
+        },
+        "distinct_terms": {
+          "0": 68625,
+          "1": 1887,
+          "2": 97,
+          "3": 5,
+          "4": 0
+        }
+      }
+    }
+  },
+  "corpus_singular_all_three": [
+    {
+      "pin": "BH00271",
+      "paragraph": 11,
+      "hits": [
+        [
+          16,
+          "طراز"
+        ],
+        [
+          57,
+          "اشراق"
+        ],
+        [
+          139,
+          "تجلي"
+        ]
+      ]
+    },
+    {
+      "pin": "BH00308",
+      "paragraph": 8,
+      "hits": [
+        [
+          1,
+          "طراز"
+        ],
+        [
+          3,
+          "تجلي"
+        ],
+        [
+          11,
+          "اشراق"
+        ],
+        [
+          14,
+          "معرفت"
+        ]
+      ]
+    }
+  ],
+  "plural": {
+    "rows": [
+      {
+        "pin": "BH01003",
+        "paragraph": 2,
+        "family": "BH01003",
+        "digest": "31c57f51970cec330d218e5417cb4a56fdb6b0c05d7c4387517d9d8e6e16a8c1",
+        "lexical_hits": [
+          [
+            41,
+            "اشراقات"
+          ],
+          [
+            42,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "كجا امم لايق اشراقات تجليات نير عنايت",
+          "امم لايق اشراقات تجليات نير عنايت الهي"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH03636",
+        "paragraph": 72,
+        "family": "BH03636",
+        "digest": "5a7533fb5c3b2d5a75835e0bac03cab5362003ee88264281874ebe767d82c005",
+        "lexical_hits": [
+          [
+            1,
+            "تجليات"
+          ],
+          [
+            4,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "تجليات افتاب عنايت واشراقات",
+          "تجليات افتاب عنايت واشراقات نير مرحمت عالم"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH05904",
+        "paragraph": 5,
+        "family": "BH05904",
+        "digest": "8ca4341e457d16c58619a92e89da94a56521d7b6bc9747e23409ab1c092283d5",
+        "lexical_hits": [
+          [
+            25,
+            "اشراقات"
+          ],
+          [
+            26,
+            "تجليات"
+          ],
+          [
+            27,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Supply the named and other Tablets with the Ḥaydar-‘Alí Tablet to the ambassador.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "اوامر واحكام در اشراقات وتجليات وطرازات وكلمات",
+          "واحكام در اشراقات وتجليات وطرازات وكلمات فردوسيه",
+          "در اشراقات وتجليات وطرازات وكلمات فردوسيه والواح"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH03159",
+        "paragraph": 3,
+        "family": "BH03159",
+        "digest": "cab2fdb3dffdfa213691372b9768f962c87be4bc16808fd805fda29cbcea070b",
+        "lexical_hits": [
+          [
+            8,
+            "اشراقات"
+          ],
+          [
+            55,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "مقصود عالميان مرتفع واشراقات انوار نير فضل",
+          "او را از تجليات انوار نير اعظم"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00208",
+        "paragraph": 38,
+        "family": "BH00208",
+        "digest": "3451d754d73dfdd519066300c71b1cb7331676fb56e59173e9a9b9f3e9abb132",
+        "lexical_hits": [
+          [
+            14,
+            "اشراقات"
+          ],
+          [
+            39,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "اعترف بالجهل عند اشراقات انوار شمس علمك",
+          "اقر بالفناء لدي تجليات انوار جمالك وكل"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00754",
+        "paragraph": 9,
+        "family": "BH00754",
+        "digest": "bfbdb6f50f829e5046bbacba4ca06f3de7a41bad28ba0a52dcdd1ec7b17859cc",
+        "lexical_hits": [
+          [
+            66,
+            "اشراقات"
+          ],
+          [
+            69,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "منكل الجهات از اشراقات نير محبت وتجليات",
+          "اشراقات نير محبت وتجليات نور مودت مراعات"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH01752",
+        "paragraph": 3,
+        "family": "BH00588",
+        "digest": "a55ee285e5a32920c7abe54d80c60249784877d4b9c309a865a2af4dd6dd79a2",
+        "lexical_hits": [
+          [
+            15,
+            "تجليات"
+          ],
+          [
+            32,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "حالت بيني وبين تجليات اسمائك وصفاتك اي",
+          "بامواج بحر جودك واشراقات انوار شمس عطائك"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00106",
+        "paragraph": 2,
+        "family": "BH00106",
+        "digest": "1d67cba203a8b2db4c8945629279f2107e429ef01646737003998c7efd0b3103",
+        "lexical_hits": [
+          [
+            26,
+            "اشراقات"
+          ],
+          [
+            73,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "فرمود وذره را اشراقات انوار شمسي بخشيد",
+          "بيك تجلي از تجليات اسم اعظمش عالم"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00690",
+        "paragraph": 3,
+        "family": "BH00690",
+        "digest": "df739d407c35a2b37126197575389112bc8b4762d3d165d508088b80540a9e06",
+        "lexical_hits": [
+          [
+            3,
+            "تجليات"
+          ],
+          [
+            7,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "ولكن اين تجليات انوار صبح هدايت",
+          "انوار صبح هدايت واشراقات انوار شمس عنايت"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH05358",
+        "paragraph": 2,
+        "family": "BH05358",
+        "digest": "b922a334a581cf6d9ffadb64b07b185aa736b8ab0520917cedf9a50843518c16",
+        "lexical_hits": [
+          [
+            60,
+            "تجليات"
+          ],
+          [
+            112,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "منع منمائيد واز تجليات نير رحمت الهي",
+          "احاطه نموده واز اشراقات انوار نير ايقان"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH09959",
+        "paragraph": 2,
+        "family": "BH09959",
+        "digest": "97df54375b523a35853c2d7742463e3a4158255359dc1c419cf84302ff2bd404",
+        "lexical_hits": [
+          [
+            41,
+            "اشراقات"
+          ],
+          [
+            42,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "اسئلك باياتك الكبري واشراقات تجليات شمس فضلك",
+          "باياتك الكبري واشراقات تجليات شمس فضلك من"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00028",
+        "paragraph": 88,
+        "family": "BH00028",
+        "digest": "c3e1280e49ee6d0c9198d719092a4b01ac236ca2b44f342f9642a9c16e9bb781",
+        "lexical_hits": [
+          [
+            30,
+            "تجليات"
+          ],
+          [
+            65,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "داشتند فيالحقيقه منع تجليات نور بيان از",
+          "ساحت امنع اقدس اشراقات انوار نير عفو"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00131",
+        "paragraph": 12,
+        "family": "BH00131",
+        "digest": "2a3359518ff07d6a788245338f52136cbd51a5d4bdbf5ff4b8150d24e9206a77",
+        "lexical_hits": [
+          [
+            6,
+            "اشراقات"
+          ],
+          [
+            7,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "قبل اكبر مع اشراقات تجليات نير عنايت",
+          "اكبر مع اشراقات تجليات نير عنايت حق"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH01028",
+        "paragraph": 3,
+        "family": "BH01028",
+        "digest": "0bc0f894cfc662513b02d73f9f1f1f7c0d663b4f1d7194d6ab27985ea8e1beb4",
+        "lexical_hits": [
+          [
+            99,
+            "تجليات"
+          ],
+          [
+            106,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "لا تمنعه عن تجليات نور عرفانك ولا",
+          "تجعله محروما عن اشراقات فجر عنايتك فاجعل"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00033",
+        "paragraph": 28,
+        "family": "BH00033",
+        "digest": "0fa29271ebb30733ead686308be15865587fcb066560d72a772907782d809c94",
+        "lexical_hits": [
+          [
+            25,
+            "اشراقات"
+          ],
+          [
+            26,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "بمثابهٴ سحاب حجاب اشراقات وتجليات ان نور",
+          "سحاب حجاب اشراقات وتجليات ان نور شدند"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH01227",
+        "paragraph": 5,
+        "family": "BH01227",
+        "digest": "92c20cb618145fa28952e103bfcc21b428befdac7537e7503d3693c5100aade1",
+        "lexical_hits": [
+          [
+            24,
+            "اشراقات"
+          ],
+          [
+            25,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "نور را سوخته واشراقات وتجليات شمس ظهور",
+          "را سوخته واشراقات وتجليات شمس ظهور عالم"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00002",
+        "paragraph": 3,
+        "family": "BH00002",
+        "digest": "ca0d8af83ab5c0fcd8706ab8f930d10e735bd5ee136a90ec8e077c39f548b8c2",
+        "lexical_hits": [
+          [
+            57,
+            "تجليات"
+          ],
+          [
+            58,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "تا انكه قابل تجليات اشراقات شموس علم",
+          "انكه قابل تجليات اشراقات شموس علم وعرفان"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH11872",
+        "paragraph": 16,
+        "family": "BH11872",
+        "digest": "db2fcecd1354188faaa7f780232d74cbb3ab65a333c3cc2866c0ba0f89c9cd32",
+        "lexical_hits": [
+          [
+            12,
+            "اشراقات"
+          ],
+          [
+            13,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "چون مشاهده نمودند اشراقات تجليات انوار نير",
+          "مشاهده نمودند اشراقات تجليات انوار نير ابهي"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00412",
+        "paragraph": 2,
+        "family": "BH00412",
+        "digest": "7f68a95201e71a77504cfb21e36b0bf33a566787f4bbcb42554c687113309c04",
+        "lexical_hits": [
+          [
+            66,
+            "تجليات"
+          ],
+          [
+            67,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "امواج بحر بيانه وتجليات اشراقات نير عرفانه",
+          "بحر بيانه وتجليات اشراقات نير عرفانه اولئك"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH00588",
+        "paragraph": 14,
+        "family": "BH00588",
+        "digest": "93eac8a48c3b69a74830ba7f5e96d8272e330bb38cd3961d9ee873a1cb67fbb2",
+        "lexical_hits": [
+          [
+            15,
+            "تجليات"
+          ],
+          [
+            32,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "حالت بيني وبين تجليات اسمائك وصفاتك اي",
+          "بامواج بحر جودك واشراقات انوار شمس عطائك"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH11577",
+        "paragraph": 13,
+        "family": "BH11577",
+        "digest": "fcc3b269b0301fc8a46660cd31c1b0df361653b309ae406cdd651e42bd010356",
+        "lexical_hits": [
+          [
+            9,
+            "اشراقات"
+          ],
+          [
+            10,
+            "طرازات"
+          ],
+          [
+            11,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Approves the recipient’s intent to collect Tablets, among other works and topics.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "لوح قبل خود واشراقات وطرازات وتجليات وغير",
+          "قبل خود واشراقات وطرازات وتجليات وغير ان",
+          "خود واشراقات وطرازات وتجليات وغير ان وهمچنين"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "طرازات",
+          "تجليات"
+        ],
+        "adjacent_categories": {
+          "recipient's earlier tablet": [
+            6
+          ],
+          "prohibition of sword, corruption and contention": [
+            19
+          ],
+          "Lawḥ-i-Burhán": [
+            27
+          ],
+          "love, fellowship and unity": [
+            33
+          ]
+        }
+      },
+      {
+        "pin": "BH00045",
+        "paragraph": 27,
+        "family": "BH00045",
+        "digest": "ad2852f0579bafd5f603257bf614c4bed14e5801fb7a4749b0bdf6ba7c9cad81",
+        "lexical_hits": [
+          [
+            2,
+            "اشراقات"
+          ],
+          [
+            3,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "باري اشراقات وتجليات ان يوم",
+          "باري اشراقات وتجليات ان يوم خارج"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "BH01175",
+        "paragraph": 2,
+        "family": "BH01175",
+        "digest": "1f91d2c0a036e6dbf704aeea56511ff6f9e14650c7856907e38ba16a08263163",
+        "lexical_hits": [
+          [
+            88,
+            "اشراقات"
+          ],
+          [
+            89,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "افئده وعقول نزد اشراقات تجليات شمس علمش",
+          "وعقول نزد اشراقات تجليات شمس علمش متحير"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00304",
+        "paragraph": 6,
+        "family": "AB00304",
+        "digest": "972ecffedd427d5a0a1764c08d9ce6aad9c696229235aaa76a00b0228437613b",
+        "lexical_hits": [
+          [
+            22,
+            "تجليات"
+          ],
+          [
+            23,
+            "اشراقات"
+          ],
+          [
+            26,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Consult for teachings on unity.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "نمايد مراجعت بالواح تجليات واشراقات وكلمات وبشارات",
+          "مراجعت بالواح تجليات واشراقات وكلمات وبشارات وطرازات",
+          "واشراقات وكلمات وبشارات وطرازات نمائيد واضح ومشهود"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB01911",
+        "paragraph": 2,
+        "family": "AB01911",
+        "digest": "2b613f521960b87f6b8b30ff7258c74cc1dc5b908c3d0ea84804311440fccfd7",
+        "lexical_hits": [
+          [
+            89,
+            "اشراقات"
+          ],
+          [
+            90,
+            "تجليات"
+          ],
+          [
+            91,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Examples of Tablets giving teachings, counsel and admonitions.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "متعدده نازل مثل اشراقات وتجليات وطرازات وبشارات",
+          "نازل مثل اشراقات وتجليات وطرازات وبشارات وكلمات",
+          "مثل اشراقات وتجليات وطرازات وبشارات وكلمات وغيرها"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00006",
+        "paragraph": 43,
+        "family": "AB00006",
+        "digest": "398a0a8303c0d343c674649286418a5bcb1c8d067876cf002c83dd08644226cf",
+        "lexical_hits": [
+          [
+            47,
+            "تجليات"
+          ],
+          [
+            51,
+            "اشراقات"
+          ],
+          [
+            95,
+            "اشراقات"
+          ],
+          [
+            96,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "گردند وچنان در تجليات جمال قديم ودر",
+          "جمال قديم ودر اشراقات افتاب طلعت محبوب",
+          "وچشم از مشاهدهٴ اشراقات وتجليات شمس حقيقت",
+          "از مشاهدهٴ اشراقات وتجليات شمس حقيقت در"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00774",
+        "paragraph": 10,
+        "family": "AB00774",
+        "digest": "1455cd07d2d167308bd4792923e7e63784fde8d9bfd1c941684a8ce1b4424689",
+        "lexical_hits": [
+          [
+            2,
+            "اشراقات"
+          ],
+          [
+            3,
+            "طرازات"
+          ],
+          [
+            5,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Reports translations and print publication.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "الواح اشراقات وطرازات وبشارات وتجليات",
+          "الواح اشراقات وطرازات وبشارات وتجليات وكلمات",
+          "اشراقات وطرازات وبشارات وتجليات وكلمات از قرار"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "طرازات",
+          "تجليات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02206",
+        "paragraph": 2,
+        "family": "AB02206",
+        "digest": "f02d65b6e1ea42bc66b5d2cd28c03217221fab178cb09af05fc430c97f975de2",
+        "lexical_hits": [
+          [
+            22,
+            "تجليات"
+          ],
+          [
+            23,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Instruction on supplying Tablets.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "باو ندهيد الواح تجليات واشراقات وبشارات را",
+          "ندهيد الواح تجليات واشراقات وبشارات را باينگونه"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02275",
+        "paragraph": 2,
+        "family": "AB02275",
+        "digest": "9f44e4fa966e17e558451112883457f3800c6d4d56038400c2858e799238ed3b",
+        "lexical_hits": [
+          [
+            76,
+            "تجليات"
+          ],
+          [
+            77,
+            "اشراقات"
+          ],
+          [
+            78,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Read the Tablets to understand the teachings.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "يابد والواح كلمات وتجليات واشراقات وطرازات وبشارات",
+          "والواح كلمات وتجليات واشراقات وطرازات وبشارات را",
+          "كلمات وتجليات واشراقات وطرازات وبشارات را بخواند"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00013",
+        "paragraph": 30,
+        "family": "AB00013",
+        "digest": "7c7721a0c81b9493bee62380f4194414ce583f279b7f0562b4b26a07e0622b14",
+        "lexical_hits": [
+          [
+            9,
+            "تجليات"
+          ],
+          [
+            10,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "حيث الربوبية لها تجليات واشراقات علي الحقائق",
+          "الربوبية لها تجليات واشراقات علي الحقائق الكونية"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB03276",
+        "paragraph": 3,
+        "family": "AB03276",
+        "digest": "0b82d02853df551a0a645da9e59e4eac924b2243d20871b990c9a34227d56068",
+        "lexical_hits": [
+          [
+            2,
+            "اشراقات"
+          ],
+          [
+            3,
+            "طرازات"
+          ],
+          [
+            4,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Circulate the translated Tablets among the friends.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "وهمچنين اشراقات وطرازات وتجليات ترجمه",
+          "وهمچنين اشراقات وطرازات وتجليات ترجمه شده",
+          "وهمچنين اشراقات وطرازات وتجليات ترجمه شده در"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "طرازات",
+          "تجليات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00105",
+        "paragraph": 5,
+        "family": "AB00105",
+        "digest": "35d179a97e31a429ea607d4cf6affe5d99686acd7f7146d96a279d64be4ea66b",
+        "lexical_hits": [
+          [
+            29,
+            "تجليات"
+          ],
+          [
+            30,
+            "اشراقات"
+          ],
+          [
+            62,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "وسر الاسرار را تجليات واشراقات وظهور وجلوهئي",
+          "الاسرار را تجليات واشراقات وظهور وجلوهئي در",
+          "وجميع كمالات وفيوضات وتجليات از حق در"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00105",
+        "paragraph": 13,
+        "family": "AB00105",
+        "digest": "f951774301087146c7ff55142320059d4a293e03f069644e7183ee08c1f46fcf",
+        "lexical_hits": [
+          [
+            95,
+            "اشراقات"
+          ],
+          [
+            96,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "وكمالات حضرت مسيح واشراقات وتجليات جمال مبارك",
+          "حضرت مسيح واشراقات وتجليات جمال مبارك كجا"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00138",
+        "paragraph": 7,
+        "family": "AB00138",
+        "digest": "78a79707f3097d9c30f0575a1c267754d6f19cde488c1f272efb0806a220e2bf",
+        "lexical_hits": [
+          [
+            9,
+            "اشراقات"
+          ],
+          [
+            10,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Consult the epistles for understanding.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "رسائل كلمات فردوس واشراقات وتجليات وبشارات خواهيد",
+          "كلمات فردوس واشراقات وتجليات وبشارات خواهيد ادراك"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00276",
+        "paragraph": 11,
+        "family": "AB00276",
+        "digest": "879aa968ac4cb2e80dbd4351cccf5233ed5aeaae10d1bf71f629504184b7f61b",
+        "lexical_hits": [
+          [
+            5,
+            "اشراقات"
+          ],
+          [
+            6,
+            "تجليات"
+          ],
+          [
+            9,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Consult the Tablets for the teachings.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "مقدسه مراجعت نمائيد اشراقات وتجليات وكلمات وبشارات",
+          "مراجعت نمائيد اشراقات وتجليات وكلمات وبشارات وطرازات",
+          "وتجليات وكلمات وبشارات وطرازات وكتاب اقدس ملاحظه"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00617",
+        "paragraph": 2,
+        "family": "AB00617",
+        "digest": "12d516a30cbadb5e4a75d6a038a1d74a464cd3bf8a502b5364f7f9122c6e7803",
+        "lexical_hits": [
+          [
+            57,
+            "اشراقات"
+          ],
+          [
+            70,
+            "تجليات"
+          ],
+          [
+            71,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "چون گنج روان واشراقات شمس حقيقت از",
+          "را با اين تجليات واشراقات چه حكم",
+          "با اين تجليات واشراقات چه حكم واثري"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB03091",
+        "paragraph": 3,
+        "family": "AB03091",
+        "digest": "59f58bbfaad28d18e636afc7a8fe48b87a6eee2f69df83b98ab57f451c20b07f",
+        "lexical_hits": [
+          [
+            44,
+            "تجليات"
+          ],
+          [
+            45,
+            "اشراقات"
+          ],
+          [
+            48,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Copy and send texts for the public library.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "بايد عبارت از تجليات واشراقات وكلمات وبشارات",
+          "عبارت از تجليات واشراقات وكلمات وبشارات وطرازات",
+          "واشراقات وكلمات وبشارات وطرازات وامثالها وكتاب ايقان"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00014",
+        "paragraph": 26,
+        "family": "AB00014",
+        "digest": "d51e4a3ef131593aa112f879e116baf3fdea3ed6bc5b57f7a071dee1da5845f3",
+        "lexical_hits": [
+          [
+            38,
+            "تجليات"
+          ],
+          [
+            42,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "يحيط علي عرفان تجليات طلعت عز بهائي",
+          "طلعت عز بهائي واشراقات قدس كبريائي ولكن"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00043",
+        "paragraph": 10,
+        "family": "AB00043",
+        "digest": "b71193cc1dde57640181ecd948cc7fa736c7ebd56847cd1c4ece7f3db30778fc",
+        "lexical_hits": [
+          [
+            20,
+            "اشراقات"
+          ],
+          [
+            22,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Act according to the named Tablets.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "ولوح كلمات ولوح اشراقات ولوح تجليات سلوك",
+          "ولوح اشراقات ولوح تجليات سلوك وحركت نمائيد"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB11671",
+        "paragraph": 1,
+        "family": "AB11671",
+        "digest": "b19ea65bf1339c2ab1f30e5922c914b384c0fc127c75be38c8eb75228bf7ddac",
+        "lexical_hits": [
+          [
+            69,
+            "اشراقات"
+          ],
+          [
+            70,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Conditional proposal to print translations with originals and send abroad.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "گردد از جمله اشراقات وتجليات وچون در",
+          "از جمله اشراقات وتجليات وچون در فرنگستان"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02798",
+        "paragraph": 2,
+        "family": "AB02798",
+        "digest": "92126cf88cb4e0496ddfa5177be3c2c9ee1f900ba0d032dd8ee27320fa5a4c0b",
+        "lexical_hits": [
+          [
+            8,
+            "اشراقات"
+          ],
+          [
+            9,
+            "تجليات"
+          ],
+          [
+            12,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Read the Tablets and put their counsel into practice.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "مثل كلمات مكنونه واشراقات وتجليات وبشارات وكلمات",
+          "كلمات مكنونه واشراقات وتجليات وبشارات وكلمات وطرازات",
+          "وتجليات وبشارات وكلمات وطرازات تلاوت شود وبموجب"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB12228",
+        "paragraph": 2,
+        "family": "AB12228",
+        "digest": "a89ab3d2325411167b55b985c960b899b254087b0bb0e152e18b28f8d69280e5",
+        "lexical_hits": [
+          [
+            49,
+            "طرازات"
+          ],
+          [
+            50,
+            "تجليات"
+          ],
+          [
+            53,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Prepare two calligraphic copies of a collection including these titles.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "مندرج كتاب الواح طرازات وتجليات وبشارات وكلمات",
+          "كتاب الواح طرازات وتجليات وبشارات وكلمات واشراقات",
+          "وتجليات وبشارات وكلمات واشراقات دو نسخه مرقوم"
+        ],
+        "complete_order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB12265",
+        "paragraph": 7,
+        "family": "AB12265",
+        "digest": "002fc90c250efae8429e90c3f704bbe96877becab1a0959a0ce342c320aa27ca",
+        "lexical_hits": [
+          [
+            3,
+            "اشراقات"
+          ],
+          [
+            4,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Anticipates an effect from translation in Germany.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "ترجمهٴ الواح اشراقات وطرازات وكلمات وبشارات",
+          "ترجمهٴ الواح اشراقات وطرازات وكلمات وبشارات البته"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00397",
+        "paragraph": 3,
+        "family": "AB00397",
+        "digest": "73b6a4feeb6ccaac64518c10625a6acf0a682e004cf645ac66076676e879630f",
+        "lexical_hits": [
+          [
+            37,
+            "طرازات"
+          ],
+          [
+            39,
+            "تجليات"
+          ],
+          [
+            40,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Read these Tablets attentively and act on the teachings.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "عمل نمائيد الواح طرازات وكلمات وتجليات واشراقات",
+          "الواح طرازات وكلمات وتجليات واشراقات وبشارات را",
+          "طرازات وكلمات وتجليات واشراقات وبشارات را بامعان"
+        ],
+        "complete_order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB09050",
+        "paragraph": 2,
+        "family": "AB09050",
+        "digest": "5a8c9e113d045b8e66f8828b6d554ee2c0dba0aa044a7b6f05235541c27e3564",
+        "lexical_hits": [
+          [
+            19,
+            "تجليات"
+          ],
+          [
+            21,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Identifies named works.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "كتاب اقدس لوح تجليات لوح اشراقات كتاب",
+          "لوح تجليات لوح اشراقات كتاب ايقان هفت"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00648",
+        "paragraph": 4,
+        "family": "AB00648",
+        "digest": "80cf28a553bbabb6827dc36857cfe01e5f8556f98456e0ff5ff6837efbf09568",
+        "lexical_hits": [
+          [
+            49,
+            "اشراقات"
+          ],
+          [
+            50,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Identifies teachings with the named works.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "بموجب كتاب اقدس واشراقات وتجليات است روشني",
+          "كتاب اقدس واشراقات وتجليات است روشني عالم"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02910",
+        "paragraph": 1,
+        "family": "AB02910",
+        "digest": "03fddbd7665217730e0a5d0c0825e1d4fda380ccb97c9fa7f14b0444baca6c88",
+        "lexical_hits": [
+          [
+            63,
+            "اشراقات"
+          ],
+          [
+            65,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Names Tablets for a later stage of translation.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "از مدتي بشارات واشراقات وكلمات وطرازات كه",
+          "بشارات واشراقات وكلمات وطرازات كه هر حرفي"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB03380",
+        "paragraph": 4,
+        "family": "AB03380",
+        "digest": "0da5b7ca9f7817762ae7a1af7d89c9862f7d21762f84b39851af475102034639",
+        "lexical_hits": [
+          [
+            18,
+            "تجليات"
+          ],
+          [
+            21,
+            "طرازات"
+          ],
+          [
+            22,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Translate into Hindi and publish selected works.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "از جمله مقاله وتجليات وبشارات وكلمات وطرازات",
+          "وتجليات وبشارات وكلمات وطرازات واشراقات وامثالها اگر",
+          "وبشارات وكلمات وطرازات واشراقات وامثالها اگر بتوانيد"
+        ],
+        "complete_order": [
+          "تجليات",
+          "طرازات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00084",
+        "paragraph": 7,
+        "family": "AB00084",
+        "digest": "a170a0dc8c775cf37e3c106c143309043a4a5afc1321c257f2579130d726a0df",
+        "lexical_hits": [
+          [
+            19,
+            "تجليات"
+          ],
+          [
+            20,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Refers to teachings in the Tablets.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "كه در الواح تجليات واشراقات وكلمات وبشارات",
+          "در الواح تجليات واشراقات وكلمات وبشارات ومكاتيب"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00181",
+        "paragraph": 3,
+        "family": "AB00181",
+        "digest": "e68fbe95bad4e9937cec7a0f0153852aa53fa6cf664eddb5f6753608f2a53350",
+        "lexical_hits": [
+          [
+            45,
+            "تجليات"
+          ],
+          [
+            46,
+            "اشراقات"
+          ],
+          [
+            47,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Consult their prohibitions of contention and war.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "ونزاع در الواح تجليات واشراقات وطرازات وبشارات",
+          "در الواح تجليات واشراقات وطرازات وبشارات وكلمات",
+          "الواح تجليات واشراقات وطرازات وبشارات وكلمات كه"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00181",
+        "paragraph": 4,
+        "family": "AB00181",
+        "digest": "55d9fc4309951489066b77931cb4831a93641f2a746314e2648e50e0588afb26",
+        "lexical_hits": [
+          [
+            61,
+            "تجليات"
+          ],
+          [
+            62,
+            "اشراقات"
+          ],
+          [
+            63,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Consult the texts on prohibitions of contention and war.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "كتاب اقدس والواح تجليات واشراقات وطرازات وبشارات",
+          "اقدس والواح تجليات واشراقات وطرازات وبشارات وكلمات",
+          "والواح تجليات واشراقات وطرازات وبشارات وكلمات نمايند"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00181",
+        "paragraph": 7,
+        "family": "AB00181",
+        "digest": "6ab3681c9c64da77883e4b169e462ff3a33797edc4da7e06fa7ef4929e7ebdf4",
+        "lexical_hits": [
+          [
+            31,
+            "تجليات"
+          ],
+          [
+            34,
+            "اشراقات"
+          ],
+          [
+            35,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Cites Tablets in a discussion of Aqdas and Bayán laws.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "وهمچنين بنصوص قاطعهٴ تجليات وبشارات وكلمات واشراقات",
+          "تجليات وبشارات وكلمات واشراقات وطرازات باوجود اين",
+          "وبشارات وكلمات واشراقات وطرازات باوجود اين فرق"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB00546",
+        "paragraph": 6,
+        "family": "AB00546",
+        "digest": "9ac249a937005f9301ade51011b531ce3be1171c41ed1efcd09ee4a98f0df6f9",
+        "lexical_hits": [
+          [
+            5,
+            "طرازات"
+          ],
+          [
+            7,
+            "تجليات"
+          ],
+          [
+            13,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Read translations at gatherings and explain them.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "محافل ترجمهٴ لوح طرازات ولوح تجليات ولوح",
+          "لوح طرازات ولوح تجليات ولوح كلمات ولوح",
+          "ولوح بشارات ولوح اشراقات بخوانيد وشرح وتفصيل"
+        ],
+        "complete_order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB11829",
+        "paragraph": 2,
+        "family": "AB11829",
+        "digest": "41d148516c868070d25396dbde1f566fc3c3cd0ef57d12fe560efec5d881fbfa",
+        "lexical_hits": [
+          [
+            26,
+            "اشراقات"
+          ],
+          [
+            27,
+            "تجليات"
+          ]
+        ],
+        "title_context": "Instruction concerning the named Tablets.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "نمائيد كه الواح اشراقات وتجليات وبشارات را",
+          "كه الواح اشراقات وتجليات وبشارات را از"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB01509",
+        "paragraph": 2,
+        "family": "AB01509",
+        "digest": "bf850759539e9526b84b1be208db231fa40f8e5ce31443870290a6c3131630db",
+        "lexical_hits": [
+          [
+            36,
+            "تجليات"
+          ],
+          [
+            40,
+            "اشراقات"
+          ],
+          [
+            44,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Translate and send works to Lord Curzon.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "ممكن ترجمهٴ لوح تجليات ولوح كلمات ولوح",
+          "ولوح كلمات ولوح اشراقات ولوح بشارات ولوح",
+          "ولوح بشارات ولوح طرازات را با بعضي"
+        ],
+        "complete_order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB01317",
+        "paragraph": 2,
+        "family": "AB01317",
+        "digest": "a3a467790a5fafe9b666f7d5f4fd6967ea45e8cb080f1ab50556bc7a951d7185",
+        "lexical_hits": [
+          [
+            80,
+            "طرازات"
+          ],
+          [
+            81,
+            "تجليات"
+          ],
+          [
+            84,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Suggests obtaining and translating works.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "وهمچنين ترجمهٴ الواح طرازات وتجليات وكلمات وبشارات",
+          "ترجمهٴ الواح طرازات وتجليات وكلمات وبشارات واشراقات",
+          "وتجليات وكلمات وبشارات واشراقات خلاصه كتبيكه در"
+        ],
+        "complete_order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02538",
+        "paragraph": 1,
+        "family": "AB02538",
+        "digest": "4dfb4af15324bbbc85ecaec72da14b1c15b677eab93d513a9cc3b312389c0860",
+        "lexical_hits": [
+          [
+            53,
+            "طرازات"
+          ],
+          [
+            56,
+            "تجليات"
+          ],
+          [
+            57,
+            "اشراقات"
+          ]
+        ],
+        "title_context": "Send the Tablets and a letter on unity to Lord Curzon.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "او بفرستيد الواح طرازات وكلمات وبشارات وتجليات",
+          "طرازات وكلمات وبشارات وتجليات واشراقات را با",
+          "وكلمات وبشارات وتجليات واشراقات را با مكتوبيكه"
+        ],
+        "complete_order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB02633",
+        "paragraph": 1,
+        "family": "AB02633",
+        "digest": "533c5bf5aaba1350787d5ebfb9a7ca96e293a223ac9304be0f6cfd220a7b509c",
+        "lexical_hits": [
+          [
+            20,
+            "اشراقات"
+          ],
+          [
+            22,
+            "تجليات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "رحمانيه وسنوحات سبحانيه واشراقات ربانيه وتجليات صمدانيه",
+          "سبحانيه واشراقات ربانيه وتجليات صمدانيه غبطهٴ بهشت"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB04445",
+        "paragraph": 3,
+        "family": "AB04445",
+        "digest": "9ac31f3b5e96fa9018736e3844a6659db8c3a75405818742089c4642c487f82e",
+        "lexical_hits": [
+          [
+            44,
+            "تجليات"
+          ],
+          [
+            46,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Show examples of Tablets to impartial readers.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "از الواح نظير تجليات وكلمات وطرازات وبشارات",
+          "نظير تجليات وكلمات وطرازات وبشارات والواح سائره"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB05674",
+        "paragraph": 1,
+        "family": "AB05674",
+        "digest": "448bde6536e9c84cf567189657a23350f2a3623bc8d4f475e91bbad379db98a9",
+        "lexical_hits": [
+          [
+            19,
+            "تجليات"
+          ],
+          [
+            25,
+            "تجليات"
+          ],
+          [
+            46,
+            "تجليات"
+          ],
+          [
+            97,
+            "اشراقات"
+          ]
+        ],
+        "title_context": null,
+        "nouns_or_titles": "common_nouns",
+        "anchors": [
+          "وكل ذرات از تجليات اسما وصفات بانصيب",
+          "بانصيب وبابهره ولي تجليات الهيه چون ايات",
+          "ندارد واما چون تجليات حقيقيه كه ايات",
+          "وكاشف علي الاطلاق اشراقات نير اعظم است"
+        ],
+        "complete_order": null,
+        "adjacent_categories": {}
+      },
+      {
+        "pin": "AB10258",
+        "paragraph": 3,
+        "family": "AB10258",
+        "digest": "46ef1b3472b96534f6d52587c7ea42bf15b19afa520bf9c16d4313a082008f90",
+        "lexical_hits": [
+          [
+            1,
+            "اشراقات"
+          ],
+          [
+            2,
+            "تجليات"
+          ],
+          [
+            5,
+            "طرازات"
+          ]
+        ],
+        "title_context": "Translate and publish these or similar Tablets of counsel.",
+        "nouns_or_titles": "tablet_titles",
+        "anchors": [
+          "اشراقات وتجليات وكلمات وبشارات",
+          "اشراقات وتجليات وكلمات وبشارات وطرازات",
+          "وتجليات وكلمات وبشارات وطرازات از اين قبيل"
+        ],
+        "complete_order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "adjacent_categories": {}
+      }
+    ],
+    "raw_counts": {
+      "BH": 23,
+      "BB": 0,
+      "AB": 38
+    },
+    "title_context_counts": {
+      "BH": 2,
+      "BB": 0,
+      "AB": 30
+    },
+    "context_review": {
+      "distinct_passages": 60,
+      "distinct_after_also_collapsing_the_repeated_list": 59,
+      "variant_copies_of_same_prayer": [
+        [
+          "BH01752",
+          3
+        ],
+        [
+          "BH00588",
+          14
+        ]
+      ],
+      "same_five_title_list_repeated_in_one_document": [
+        [
+          "AB00181",
+          3
+        ],
+        [
+          "AB00181",
+          4
+        ]
+      ],
+      "same_filtered_order_with_different_other_titles_in_same_document": [
+        [
+          "AB00181",
+          7
+        ]
+      ],
+      "scope": "No further copies or direct title-list quotations identified in the reviewed candidates. Shared topical references and congruent lists across documents alone do not establish a duplicate.",
+      "directions": "Several lists direct the reader to consult, collect, copy, circulate, translate or publish a group of Tablets. No reviewed list gives a concatenation, numerical ratio or sequence-reading instruction."
+    },
+    "exact_unique_paragraphs": 61,
+    "exact_duplicate_groups": [],
+    "family_groups": {
+      "BH01003": [
+        [
+          "BH01003",
+          2
+        ]
+      ],
+      "BH03636": [
+        [
+          "BH03636",
+          72
+        ]
+      ],
+      "BH05904": [
+        [
+          "BH05904",
+          5
+        ]
+      ],
+      "BH03159": [
+        [
+          "BH03159",
+          3
+        ]
+      ],
+      "BH00208": [
+        [
+          "BH00208",
+          38
+        ]
+      ],
+      "BH00754": [
+        [
+          "BH00754",
+          9
+        ]
+      ],
+      "BH00588": [
+        [
+          "BH01752",
+          3
+        ],
+        [
+          "BH00588",
+          14
+        ]
+      ],
+      "BH00106": [
+        [
+          "BH00106",
+          2
+        ]
+      ],
+      "BH00690": [
+        [
+          "BH00690",
+          3
+        ]
+      ],
+      "BH05358": [
+        [
+          "BH05358",
+          2
+        ]
+      ],
+      "BH09959": [
+        [
+          "BH09959",
+          2
+        ]
+      ],
+      "BH00028": [
+        [
+          "BH00028",
+          88
+        ]
+      ],
+      "BH00131": [
+        [
+          "BH00131",
+          12
+        ]
+      ],
+      "BH01028": [
+        [
+          "BH01028",
+          3
+        ]
+      ],
+      "BH00033": [
+        [
+          "BH00033",
+          28
+        ]
+      ],
+      "BH01227": [
+        [
+          "BH01227",
+          5
+        ]
+      ],
+      "BH00002": [
+        [
+          "BH00002",
+          3
+        ]
+      ],
+      "BH11872": [
+        [
+          "BH11872",
+          16
+        ]
+      ],
+      "BH00412": [
+        [
+          "BH00412",
+          2
+        ]
+      ],
+      "BH11577": [
+        [
+          "BH11577",
+          13
+        ]
+      ],
+      "BH00045": [
+        [
+          "BH00045",
+          27
+        ]
+      ],
+      "BH01175": [
+        [
+          "BH01175",
+          2
+        ]
+      ],
+      "AB00304": [
+        [
+          "AB00304",
+          6
+        ]
+      ],
+      "AB01911": [
+        [
+          "AB01911",
+          2
+        ]
+      ],
+      "AB00006": [
+        [
+          "AB00006",
+          43
+        ]
+      ],
+      "AB00774": [
+        [
+          "AB00774",
+          10
+        ]
+      ],
+      "AB02206": [
+        [
+          "AB02206",
+          2
+        ]
+      ],
+      "AB02275": [
+        [
+          "AB02275",
+          2
+        ]
+      ],
+      "AB00013": [
+        [
+          "AB00013",
+          30
+        ]
+      ],
+      "AB03276": [
+        [
+          "AB03276",
+          3
+        ]
+      ],
+      "AB00105": [
+        [
+          "AB00105",
+          5
+        ],
+        [
+          "AB00105",
+          13
+        ]
+      ],
+      "AB00138": [
+        [
+          "AB00138",
+          7
+        ]
+      ],
+      "AB00276": [
+        [
+          "AB00276",
+          11
+        ]
+      ],
+      "AB00617": [
+        [
+          "AB00617",
+          2
+        ]
+      ],
+      "AB03091": [
+        [
+          "AB03091",
+          3
+        ]
+      ],
+      "AB00014": [
+        [
+          "AB00014",
+          26
+        ]
+      ],
+      "AB00043": [
+        [
+          "AB00043",
+          10
+        ]
+      ],
+      "AB11671": [
+        [
+          "AB11671",
+          1
+        ]
+      ],
+      "AB02798": [
+        [
+          "AB02798",
+          2
+        ]
+      ],
+      "AB12228": [
+        [
+          "AB12228",
+          2
+        ]
+      ],
+      "AB12265": [
+        [
+          "AB12265",
+          7
+        ]
+      ],
+      "AB00397": [
+        [
+          "AB00397",
+          3
+        ]
+      ],
+      "AB09050": [
+        [
+          "AB09050",
+          2
+        ]
+      ],
+      "AB00648": [
+        [
+          "AB00648",
+          4
+        ]
+      ],
+      "AB02910": [
+        [
+          "AB02910",
+          1
+        ]
+      ],
+      "AB03380": [
+        [
+          "AB03380",
+          4
+        ]
+      ],
+      "AB00084": [
+        [
+          "AB00084",
+          7
+        ]
+      ],
+      "AB00181": [
+        [
+          "AB00181",
+          3
+        ],
+        [
+          "AB00181",
+          4
+        ],
+        [
+          "AB00181",
+          7
+        ]
+      ],
+      "AB00546": [
+        [
+          "AB00546",
+          6
+        ]
+      ],
+      "AB11829": [
+        [
+          "AB11829",
+          2
+        ]
+      ],
+      "AB01509": [
+        [
+          "AB01509",
+          2
+        ]
+      ],
+      "AB01317": [
+        [
+          "AB01317",
+          2
+        ]
+      ],
+      "AB02538": [
+        [
+          "AB02538",
+          1
+        ]
+      ],
+      "AB02633": [
+        [
+          "AB02633",
+          1
+        ]
+      ],
+      "AB04445": [
+        [
+          "AB04445",
+          3
+        ]
+      ],
+      "AB05674": [
+        [
+          "AB05674",
+          1
+        ]
+      ],
+      "AB10258": [
+        [
+          "AB10258",
+          3
+        ]
+      ]
+    },
+    "complete_orders": [
+      {
+        "order": [
+          "اشراقات",
+          "طرازات",
+          "تجليات"
+        ],
+        "raw": 3,
+        "after_repeated_list": 3,
+        "distinct_document_families": 3,
+        "consecutive": 2,
+        "exact_unique": 3
+      },
+      {
+        "order": [
+          "اشراقات",
+          "تجليات",
+          "طرازات"
+        ],
+        "raw": 5,
+        "after_repeated_list": 5,
+        "distinct_document_families": 5,
+        "consecutive": 2,
+        "exact_unique": 5
+      },
+      {
+        "order": [
+          "طرازات",
+          "اشراقات",
+          "تجليات"
+        ],
+        "raw": 0,
+        "after_repeated_list": 0,
+        "distinct_document_families": 0,
+        "consecutive": 0,
+        "exact_unique": 0
+      },
+      {
+        "order": [
+          "طرازات",
+          "تجليات",
+          "اشراقات"
+        ],
+        "raw": 5,
+        "after_repeated_list": 5,
+        "distinct_document_families": 5,
+        "consecutive": 0,
+        "exact_unique": 5
+      },
+      {
+        "order": [
+          "تجليات",
+          "اشراقات",
+          "طرازات"
+        ],
+        "raw": 7,
+        "after_repeated_list": 6,
+        "distinct_document_families": 5,
+        "consecutive": 3,
+        "exact_unique": 7
+      },
+      {
+        "order": [
+          "تجليات",
+          "طرازات",
+          "اشراقات"
+        ],
+        "raw": 1,
+        "after_repeated_list": 1,
+        "distinct_document_families": 1,
+        "consecutive": 0,
+        "exact_unique": 1
+      }
+    ]
+  },
+  "bh_recognition_parallels": [
+    {
+      "pin": "BH00210",
+      "paragraph": 8,
+      "digest": "40e4d233546178776ee71fefa171187dd85648783c936ac8600250ba86b855b2",
+      "preceding_anchor": "سالت في حديث المشهور",
+      "kind": "exact",
+      "joined_word": 7,
+      "target": "ربه",
+      "anchor": "من عرف نفسه فقد عرف ربه"
+    },
+    {
+      "pin": "BH00002",
+      "paragraph": 108,
+      "digest": "e545d7c1aca8aa03f44424db9015ff015a9123dd7a23641a4d41814555a33d40",
+      "preceding_anchor": "سرادق العماء فداه ميفرمايد",
+      "kind": "exact",
+      "joined_word": 172,
+      "target": "ربه",
+      "anchor": "من عرف نفسه فقد عرف ربه"
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+{
+  "lists": [
+    {
+      "loc": [
+        "BB00299",
+        59,
+        3
+      ],
+      "actions": [
+        "نعبد",
+        "نسجد",
+        "نقنت",
+        "نخشع",
+        "نخضع",
+        "نرجو",
+        "نسبح",
+        "نقدس",
+        "نوحد",
+        "نكبر",
+        "نستعين"
+      ],
+      "letters": 100,
+      "middle": "نرجو",
+      "mid_val": 209,
+      "midpoint3": "رجو",
+      "midpoint3_value": 209,
+      "sum_variable": 3740,
+      "n_times_nineteen": true,
+      "divisible": true,
+      "begins": true,
+      "ends": true,
+      "linked": true,
+      "four_anywhere": true,
+      "first9": [
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        11
+      ]
+    },
+    {
+      "loc": [
+        "BB00413",
+        6,
+        13
+      ],
+      "actions": [
+        "نعبد",
+        "نسجد",
+        "نرجو",
+        "نسئل",
+        "نستعين"
+      ],
+      "letters": 46,
+      "middle": "نرجو",
+      "mid_val": 209,
+      "midpoint3": "رجو",
+      "midpoint3_value": 209,
+      "sum_variable": 376,
+      "n_times_nineteen": false,
+      "divisible": false,
+      "begins": true,
+      "ends": true,
+      "linked": true,
+      "four_anywhere": false,
+      "first9": [
+        8,
+        9,
+        9,
+        9,
+        11
+      ]
+    },
+    {
+      "loc": [
+        "BB00130",
+        10,
+        77
+      ],
+      "actions": [
+        "تسجد",
+        "نقنت",
+        "نخضع",
+        "نخشع",
+        "نحمد",
+        "نذكر",
+        "نقصد",
+        "نريد",
+        "نحب"
+      ],
+      "letters": 79,
+      "middle": "نحمد",
+      "mid_val": 52,
+      "midpoint3": "كنح",
+      "midpoint3_value": 78,
+      "sum_variable": 4370,
+      "n_times_nineteen": false,
+      "divisible": false,
+      "begins": false,
+      "ends": false,
+      "linked": false,
+      "four_anywhere": false,
+      "first9": [
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8
+      ]
+    }
+  ],
+  "forecast_three": {
+    "first": {
+      "words": [
+        "نسجد",
+        "نقنت",
+        "نخشع"
+      ],
+      "n": 3,
+      "hits": 1,
+      "overlap": 1
+    },
+    "first_swapped": {
+      "words": [
+        "نسجد",
+        "نقنت",
+        "نخضع"
+      ],
+      "n": 3,
+      "hits": 1,
+      "overlap": 1
+    },
+    "last": {
+      "words": [
+        "نقدس",
+        "نوحد",
+        "نكبر"
+      ],
+      "n": 3,
+      "hits": 0,
+      "overlap": 0
+    },
+    "middle_thirds": {
+      "words": [
+        "نقنت",
+        "نرجو",
+        "نوحد"
+      ],
+      "n": 3,
+      "hits": 1,
+      "overlap": 1
+    },
+    "thirds": {
+      "words": [
+        "نخشع",
+        "نسبح",
+        "نكبر"
+      ],
+      "n": 3,
+      "hits": 0,
+      "overlap": 0
+    },
+    "common": {
+      "words": [
+        "نعبد",
+        "نسجد",
+        "نرجو"
+      ],
+      "n": 3,
+      "hits": 0,
+      "overlap": 2
+    }
+  },
+  "forecast_eight": {
+    "words": [
+      "نقنت",
+      "نخشع",
+      "نخضع",
+      "نرجو",
+      "نسبح",
+      "نقدس",
+      "نوحد",
+      "نكبر"
+    ],
+    "n": 8,
+    "hits": 1,
+    "overlap": 3
+  },
+  "candidates": {
+    "نعبد": 20,
+    "نسجد": 4,
+    "نقنت": 2,
+    "نرجو": 2,
+    "نخضع": 1,
+    "نخشع": 1,
+    "نرغب": 1,
+    "نعرف": 1,
+    "نوحد": 1
+  },
+  "openings": {
+    "BB": {
+      "نستعين": 15,
+      "نسجد": 3
+    },
+    "IT": {
+      "نستعين": 13
+    }
+  },
+  "longer": [
+    [
+      "BB00299",
+      59,
+      3,
+      "نسجد",
+      "نستعين"
+    ],
+    [
+      "BB00413",
+      6,
+      13,
+      "نسجد",
+      "نستعين"
+    ],
+    [
+      "BB00003",
+      1794,
+      23,
+      "نسجد",
+      "نسجد"
+    ]
+  ],
+  "after_verb": {
+    "AB": {
+      "n": 2,
+      "usual": [
+        [
+          "ما",
+          1
+        ],
+        [
+          "حقيقة",
+          1
+        ]
+      ],
+      "next": {}
+    },
+    "BB": {
+      "n": 14,
+      "usual": [
+        [
+          "الا",
+          5
+        ],
+        [
+          "قبل",
+          1
+        ],
+        [
+          "واياك",
+          1
+        ],
+        [
+          "ميگويد",
+          1
+        ],
+        [
+          "في",
+          1
+        ]
+      ],
+      "next": {
+        "within20": 3
+      }
+    },
+    "BH": {
+      "n": 2,
+      "usual": [
+        [
+          "الهك",
+          1
+        ],
+        [
+          "ما",
+          1
+        ]
+      ],
+      "next": {}
+    },
+    "IT": {
+      "n": 24,
+      "usual": [
+        [
+          "الا",
+          15
+        ],
+        [
+          "ولك",
+          3
+        ],
+        [
+          "بكسر",
+          1
+        ],
+        [
+          "سواك",
+          1
+        ],
+        [
+          "ومعني",
+          1
+        ]
+      ],
+      "next": {
+        "within20": 3
+      }
+    }
+  },
+  "three_words": {
+    "BB": {
+      "literal": {
+        "نعبد نسجد نرجو": {
+          "all": 1,
+          "works": 1,
+          "same_para": 0,
+          "samples": [
+            [
+              "BB00004",
+              322,
+              72,
+              6,
+              12,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "and": {
+        "نعبد نسجد نرجو": {
+          "all": 1,
+          "works": 1,
+          "same_para": 0,
+          "samples": [
+            [
+              "BB00004",
+              322,
+              72,
+              6,
+              12,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "relaxed": {
+        "نعبد نسجد نرجو": {
+          "all": 1,
+          "works": 1,
+          "same_para": 0,
+          "samples": [
+            [
+              "BB00004",
+              322,
+              72,
+              6,
+              12,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      }
+    },
+    "BH": {
+      "literal": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "and": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "relaxed": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      }
+    },
+    "AB": {
+      "literal": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "and": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "relaxed": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      }
+    },
+    "IT": {
+      "literal": {
+        "نعبد نسجد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "and": {
+        "نعبد نسجد نرجو": {
+          "all": 2,
+          "works": 2,
+          "same_para": 2,
+          "samples": [
+            [
+              "IT01",
+              763,
+              37,
+              3,
+              4,
+              [
+                "نعبد",
+                "ونسجد",
+                "نرجو"
+              ]
+            ],
+            [
+              "IT08",
+              2513,
+              88,
+              3,
+              4,
+              [
+                "نعبد",
+                "ونسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "relaxed": {
+        "نعبد نسجد نرجو": {
+          "all": 2,
+          "works": 2,
+          "same_para": 2,
+          "samples": [
+            [
+              "IT01",
+              763,
+              37,
+              3,
+              4,
+              [
+                "نعبد",
+                "ونسجد",
+                "نرجو"
+              ]
+            ],
+            [
+              "IT08",
+              2513,
+              88,
+              3,
+              4,
+              [
+                "نعبد",
+                "ونسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      }
+    },
+    "studied": {
+      "literal": {
+        "نعبد نسجد نرجو": {
+          "all": 2,
+          "works": 2,
+          "same_para": 2,
+          "samples": [
+            [
+              "BB00299",
+              59,
+              4,
+              2,
+              8,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ],
+            [
+              "BB00413",
+              6,
+              14,
+              2,
+              2,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "and": {
+        "نعبد نسجد نرجو": {
+          "all": 2,
+          "works": 2,
+          "same_para": 2,
+          "samples": [
+            [
+              "BB00299",
+              59,
+              4,
+              2,
+              8,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ],
+            [
+              "BB00413",
+              6,
+              14,
+              2,
+              2,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      },
+      "relaxed": {
+        "نعبد نسجد نرجو": {
+          "all": 2,
+          "works": 2,
+          "same_para": 2,
+          "samples": [
+            [
+              "BB00299",
+              59,
+              4,
+              2,
+              8,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ],
+            [
+              "BB00413",
+              6,
+              14,
+              2,
+              2,
+              [
+                "نعبد",
+                "نسجد",
+                "نرجو"
+              ]
+            ]
+          ]
+        },
+        "نعبد نرجو نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نعبد نرجو": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نسجد نرجو نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نعبد نسجد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        },
+        "نرجو نسجد نعبد": {
+          "all": 0,
+          "works": 0,
+          "same_para": 0,
+          "samples": []
+        }
+      }
+    }
+  },
+  "one_in_9_conditioning_on_words": 0.1111111111111111
+}

@@ -1,0 +1,747 @@
+{
+  "BH": {
+    "coverage": {
+      "records": 11417,
+      "words": 4275829
+    },
+    "maximal_runs": {
+      "literal/written": {},
+      "literal/joined": {},
+      "literal/expanded": {},
+      "ta/written": {},
+      "ta/joined": {},
+      "ta/expanded": {},
+      "hamza/written": {},
+      "hamza/joined": {},
+      "hamza/expanded": {},
+      "ta_hamza/written": {},
+      "ta_hamza/joined": {},
+      "ta_hamza/expanded": {}
+    },
+    "distinct_long_locations": {},
+    "repeated_word_groups": 0,
+    "repeated_with_cue": 0,
+    "seven_ending_proxies_with_cue": 0,
+    "exact_formula_locations": {},
+    "lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "lexical_clusters": []
+  },
+  "BB": {
+    "coverage": {
+      "records": 617,
+      "words": 1611548
+    },
+    "maximal_runs": {
+      "literal/written": {},
+      "literal/joined": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "7": 1
+      },
+      "literal/expanded": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "7": 1
+      },
+      "ta/written": {},
+      "ta/joined": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "10": 1
+      },
+      "ta/expanded": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "10": 1
+      },
+      "hamza/written": {},
+      "hamza/joined": {
+        "2": 2,
+        "3": 2,
+        "7": 2
+      },
+      "hamza/expanded": {
+        "2": 2,
+        "3": 2,
+        "7": 2
+      },
+      "ta_hamza/written": {},
+      "ta_hamza/joined": {
+        "2": 2,
+        "3": 1,
+        "7": 1,
+        "12": 1
+      },
+      "ta_hamza/expanded": {
+        "2": 2,
+        "3": 1,
+        "7": 1,
+        "12": 1
+      }
+    },
+    "distinct_long_locations": {
+      "7": 2,
+      "10": 1,
+      "12": 1
+    },
+    "repeated_word_groups": 1,
+    "repeated_with_cue": 1,
+    "seven_ending_proxies_with_cue": 1,
+    "exact_formula_locations": {
+      "AD": 1,
+      "ZB": 2,
+      "ADZB": 1
+    },
+    "lexical_orders": {
+      "ADZB": 33,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 5,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 1,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 2,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 39,
+      "ADZB_observed": 33,
+      "uniform_expected_ADZB_all_24_orders": 1.625,
+      "blocked_axis_quartets": 34,
+      "uniform_expected_ADZB_8_block_orders": 4.25,
+      "blocked_forward_on_both_axes": 34,
+      "uniform_expected_ADZB_2_forward_block_orders": 17.0
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 2,
+      "ADZB_observed": 2,
+      "uniform_expected_ADZB_all_24_orders": 0.08333333333333333,
+      "blocked_axis_quartets": 2,
+      "uniform_expected_ADZB_8_block_orders": 0.25,
+      "blocked_forward_on_both_axes": 2,
+      "uniform_expected_ADZB_2_forward_block_orders": 1.0
+    },
+    "lexical_clusters": [
+      {
+        "pin": "BB00005",
+        "start": "411.83",
+        "end": "411.88",
+        "orders": {
+          "ZBAD": 1
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "BB00011",
+        "start": "160.86",
+        "end": "160.135",
+        "orders": {
+          "ADZB": 8,
+          "DZBA": 4
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "BB00011",
+        "start": "291.34",
+        "end": "291.61",
+        "orders": {
+          "ADZB": 1
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "BB00108",
+        "start": "35.88",
+        "end": "35.104",
+        "orders": {
+          "ADZB": 8
+        },
+        "bare_orders": {
+          "ADZB": 1
+        }
+      },
+      {
+        "pin": "BB00248",
+        "start": "18.14",
+        "end": "19.30",
+        "orders": {
+          "DZBA": 1
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "BB00349",
+        "start": "11.34",
+        "end": "11.51",
+        "orders": {
+          "ADZB": 16
+        },
+        "bare_orders": {
+          "ADZB": 1
+        }
+      }
+    ]
+  },
+  "AB": {
+    "coverage": {
+      "records": 10908,
+      "words": 2104844
+    },
+    "maximal_runs": {
+      "literal/written": {},
+      "literal/joined": {},
+      "literal/expanded": {},
+      "ta/written": {},
+      "ta/joined": {},
+      "ta/expanded": {},
+      "hamza/written": {},
+      "hamza/joined": {},
+      "hamza/expanded": {},
+      "ta_hamza/written": {},
+      "ta_hamza/joined": {},
+      "ta_hamza/expanded": {}
+    },
+    "distinct_long_locations": {},
+    "repeated_word_groups": 0,
+    "repeated_with_cue": 0,
+    "seven_ending_proxies_with_cue": 0,
+    "exact_formula_locations": {},
+    "lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "lexical_clusters": []
+  },
+  "SA": {
+    "coverage": {
+      "records": 150,
+      "words": 1953272
+    },
+    "maximal_runs": {
+      "literal/written": {},
+      "literal/joined": {},
+      "literal/expanded": {},
+      "ta/written": {},
+      "ta/joined": {},
+      "ta/expanded": {},
+      "hamza/written": {},
+      "hamza/joined": {},
+      "hamza/expanded": {},
+      "ta_hamza/written": {},
+      "ta_hamza/joined": {},
+      "ta_hamza/expanded": {}
+    },
+    "distinct_long_locations": {},
+    "repeated_word_groups": 0,
+    "repeated_with_cue": 0,
+    "seven_ending_proxies_with_cue": 0,
+    "exact_formula_locations": {},
+    "lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 2,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 1,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 3,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.125,
+      "blocked_axis_quartets": 3,
+      "uniform_expected_ADZB_8_block_orders": 0.375,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "lexical_clusters": [
+      {
+        "pin": "SA014",
+        "start": "43.915",
+        "end": "43.924",
+        "orders": {
+          "DABZ": 1
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "SA017",
+        "start": "419.587",
+        "end": "419.602",
+        "orders": {
+          "BZAD": 1
+        },
+        "bare_orders": {}
+      },
+      {
+        "pin": "SA017",
+        "start": "420.70",
+        "end": "420.79",
+        "orders": {
+          "DABZ": 1
+        },
+        "bare_orders": {}
+      }
+    ]
+  },
+  "SK": {
+    "coverage": {
+      "records": 149,
+      "words": 2431170
+    },
+    "maximal_runs": {
+      "literal/written": {
+        "3": 1
+      },
+      "literal/joined": {
+        "3": 1
+      },
+      "literal/expanded": {
+        "3": 1
+      },
+      "ta/written": {
+        "3": 1
+      },
+      "ta/joined": {
+        "3": 1
+      },
+      "ta/expanded": {
+        "3": 1
+      },
+      "hamza/written": {
+        "3": 1
+      },
+      "hamza/joined": {
+        "3": 1
+      },
+      "hamza/expanded": {
+        "3": 1
+      },
+      "ta_hamza/written": {
+        "3": 1
+      },
+      "ta_hamza/joined": {
+        "3": 1
+      },
+      "ta_hamza/expanded": {
+        "3": 1
+      }
+    },
+    "distinct_long_locations": {},
+    "repeated_word_groups": 0,
+    "repeated_with_cue": 0,
+    "seven_ending_proxies_with_cue": 0,
+    "exact_formula_locations": {},
+    "lexical_orders": {
+      "ADZB": 1,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 3,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 4,
+      "ADZB_observed": 1,
+      "uniform_expected_ADZB_all_24_orders": 0.16666666666666666,
+      "blocked_axis_quartets": 1,
+      "uniform_expected_ADZB_8_block_orders": 0.125,
+      "blocked_forward_on_both_axes": 1,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.5
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "lexical_clusters": [
+      {
+        "pin": "SK122",
+        "start": "151.43",
+        "end": "151.63",
+        "orders": {
+          "ZADB": 3,
+          "ADZB": 1
+        },
+        "bare_orders": {}
+      }
+    ]
+  },
+  "QU": {
+    "coverage": {
+      "records": 114,
+      "words": 77429
+    },
+    "maximal_runs": {
+      "literal/written": {},
+      "literal/joined": {},
+      "literal/expanded": {},
+      "ta/written": {},
+      "ta/joined": {},
+      "ta/expanded": {},
+      "hamza/written": {},
+      "hamza/joined": {},
+      "hamza/expanded": {},
+      "ta_hamza/written": {},
+      "ta_hamza/joined": {},
+      "ta_hamza/expanded": {}
+    },
+    "distinct_long_locations": {},
+    "repeated_word_groups": 0,
+    "repeated_with_cue": 0,
+    "seven_ending_proxies_with_cue": 0,
+    "exact_formula_locations": {},
+    "lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "bare_lexical_orders": {
+      "ADZB": 0,
+      "ADBZ": 0,
+      "AZDB": 0,
+      "AZBD": 0,
+      "ABDZ": 0,
+      "ABZD": 0,
+      "DAZB": 0,
+      "DABZ": 0,
+      "DZAB": 0,
+      "DZBA": 0,
+      "DBAZ": 0,
+      "DBZA": 0,
+      "ZADB": 0,
+      "ZABD": 0,
+      "ZDAB": 0,
+      "ZDBA": 0,
+      "ZBAD": 0,
+      "ZBDA": 0,
+      "BADZ": 0,
+      "BAZD": 0,
+      "BDAZ": 0,
+      "BDZA": 0,
+      "BZAD": 0,
+      "BZDA": 0
+    },
+    "lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "bare_lexical_order_controls": {
+      "all_quartets": 0,
+      "ADZB_observed": 0,
+      "uniform_expected_ADZB_all_24_orders": 0.0,
+      "blocked_axis_quartets": 0,
+      "uniform_expected_ADZB_8_block_orders": 0.0,
+      "blocked_forward_on_both_axes": 0,
+      "uniform_expected_ADZB_2_forward_block_orders": 0.0
+    },
+    "lexical_clusters": []
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "components": {
+    "pairs": [
+      {
+        "four": "محمد",
+        "three": "علي",
+        "value": 92,
+        "digits": 11,
+        "raised": 110,
+        "forward": "عدم",
+        "backward": "ميد"
+      },
+      {
+        "four": "حسين",
+        "three": "علي",
+        "value": 128,
+        "digits": 11,
+        "raised": 110,
+        "forward": "عنح",
+        "backward": "حين"
+      },
+      {
+        "four": "كاظم",
+        "three": "نقي",
+        "value": 961,
+        "digits": 16,
+        "raised": 160,
+        "forward": "نمك",
+        "backward": "كيم"
+      },
+      {
+        "four": "جعفر",
+        "three": "علي",
+        "value": 353,
+        "digits": 11,
+        "raised": 110,
+        "forward": "عرج",
+        "backward": "جير"
+      },
+      {
+        "four": "جمال",
+        "three": "علي",
+        "value": 74,
+        "digits": 11,
+        "raised": 110,
+        "forward": "علج",
+        "backward": "جيل"
+      },
+      {
+        "four": "نبيل",
+        "three": "علي",
+        "value": 92,
+        "digits": 11,
+        "raised": 110,
+        "forward": "علن",
+        "backward": "نيل"
+      }
+    ],
+    "total_candidates_each_direction": 182,
+    "compatible": 6,
+    "eleven": [
+      "محمد علي",
+      "حسين علي",
+      "جعفر علي",
+      "جمال علي",
+      "نبيل علي"
+    ],
+    "ali": [
+      "محمد",
+      "حسين",
+      "جعفر",
+      "جمال",
+      "نبيل"
+    ],
+    "four_letter_components": {
+      "محمد": 92,
+      "حسين": 128,
+      "جعفر": 353,
+      "جمال": 74,
+      "نبيل": 92
+    },
+    "chains": 26,
+    "chains_distinct": 20,
+    "match_slots": [
+      [
+        "علي",
+        "محمد",
+        "حسين"
+      ]
+    ],
+    "match_totals": [
+      [
+        "علي",
+        "محمد",
+        "حسين"
+      ],
+      [
+        "علي",
+        "نبيل",
+        "حسين"
+      ]
+    ],
+    "match_totals_slots": [
+      [
+        "علي",
+        "محمد",
+        "حسين"
+      ]
+    ]
+  },
+  "worked": [
+    {
+      "word": "علي",
+      "value": 110,
+      "digits": 2,
+      "letters": 11,
+      "raised": 20
+    },
+    {
+      "word": "محمد",
+      "value": 92,
+      "digits": 11,
+      "letters": 20,
+      "raised": 110
+    },
+    {
+      "word": "حسين",
+      "value": 128,
+      "digits": 11,
+      "letters": 20,
+      "raised": 110
+    },
+    {
+      "word": "حسن",
+      "value": 118,
+      "digits": 10,
+      "letters": 19,
+      "raised": 100
+    },
+    {
+      "word": "جعفر",
+      "value": 353,
+      "digits": 11,
+      "letters": 20,
+      "raised": 110
+    },
+    {
+      "word": "موسي",
+      "value": 116,
+      "digits": 8,
+      "letters": 17,
+      "raised": 80
+    }
+  ],
+  "four_letters": {
+    "types": 16378,
+    "scorable": 16310,
+    "digit_sum_11": 1512,
+    "digit_sum_11_occurrences": 89307,
+    "top": [
+      [
+        "جناب",
+        6729
+      ],
+      [
+        "محمد",
+        5298
+      ],
+      [
+        "جمال",
+        2297
+      ],
+      [
+        "نداء",
+        1987
+      ],
+      [
+        "مظهر",
+        1851
+      ],
+      [
+        "فضلا",
+        1747
+      ],
+      [
+        "اولي",
+        1735
+      ],
+      [
+        "قدرت",
+        1585
+      ],
+      [
+        "يقول",
+        1454
+      ],
+      [
+        "كلها",
+        1429
+      ],
+      [
+        "دوست",
+        1361
+      ],
+      [
+        "ظهرت",
+        1340
+      ]
+    ]
+  },
+  "textual_candidates": {
+    "same_paragraph": [
+      [
+        "BB00067",
+        17
+      ],
+      [
+        "BB00007",
+        851
+      ],
+      [
+        "BB00007",
+        852
+      ],
+      [
+        "BB00022",
+        12
+      ]
+    ],
+    "possible_promotion": [
+      [
+        "BB00047",
+        44
+      ],
+      [
+        "BB00047",
+        52
+      ]
+    ],
+    "name_with_ten_and_raising": [
+      [
+        "BB00025",
+        135
+      ]
+    ]
+  },
+  "one_deletion": {
+    "علي": [
+      "لي",
+      "عي",
+      "عل"
+    ],
+    "محمد": [
+      "حمد",
+      "ممد",
+      "محد",
+      "محم"
+    ],
+    "حسين": [
+      "سين",
+      "حين",
+      "حسن",
+      "حسي"
+    ]
+  }
+}

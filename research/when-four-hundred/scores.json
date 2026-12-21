@@ -1,0 +1,6312 @@
+{
+  "ending": {
+    "added": {
+      "actual": {
+        "other": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "added_all": {
+      "actual": {
+        "other": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "added_unique": {
+      "actual": {
+        "other": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "base": {
+      "actual": {
+        "other": 19
+      },
+      "baseline": 0,
+      "contexts": 19,
+      "correct": 0,
+      "losses": 0,
+      "n": 19,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 13
+          },
+          "base": 0,
+          "n": 13,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 6
+          },
+          "base": 0,
+          "n": 6,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 19
+    },
+    "base_all": {
+      "actual": {
+        "other": 20
+      },
+      "baseline": 0,
+      "contexts": 20,
+      "correct": 0,
+      "losses": 0,
+      "n": 20,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 14
+          },
+          "base": 0,
+          "n": 14,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 6
+          },
+          "base": 0,
+          "n": 6,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 19
+    },
+    "exposed": {
+      "actual": {
+        "+": 4,
+        "other": 27
+      },
+      "baseline": 1,
+      "contexts": 30,
+      "correct": 0,
+      "losses": 1,
+      "n": 31,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 13
+          },
+          "base": 0,
+          "n": 13,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "+": 4,
+            "other": 14
+          },
+          "base": 1,
+          "n": 18,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 31
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 4,
+        "other": 31
+      },
+      "baseline": 1,
+      "contexts": 34,
+      "correct": 0,
+      "losses": 1,
+      "n": 35,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 15
+          },
+          "base": 0,
+          "n": 15,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "+": 4,
+            "other": 16
+          },
+          "base": 1,
+          "n": 20,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 31
+    },
+    "strict": {
+      "actual": {
+        "other": 14
+      },
+      "baseline": 0,
+      "contexts": 14,
+      "correct": 0,
+      "losses": 0,
+      "n": 14,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 10
+          },
+          "base": 0,
+          "n": 10,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 4
+          },
+          "base": 0,
+          "n": 4,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 14
+    },
+    "strict_unique": {
+      "actual": {
+        "other": 14
+      },
+      "baseline": 0,
+      "contexts": 14,
+      "correct": 0,
+      "losses": 0,
+      "n": 14,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 10
+          },
+          "base": 0,
+          "n": 10,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 4
+          },
+          "base": 0,
+          "n": 4,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 14
+    },
+    "unlisted": {
+      "actual": {
+        "other": 17
+      },
+      "baseline": 0,
+      "contexts": 17,
+      "correct": 0,
+      "losses": 0,
+      "n": 17,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 12
+          },
+          "base": 0,
+          "n": 12,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 5
+          },
+          "base": 0,
+          "n": 5,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 17
+    }
+  },
+  "irregular": {
+    "added": {
+      "actual": {
+        "+": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 0,
+        "actual_plus": 1,
+        "expected": 1.0,
+        "minus_correct": 0,
+        "plus_correct": 1,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.5,
+          "wins": 1
+        }
+      },
+      "contexts": 1,
+      "correct": 1,
+      "losses": 0,
+      "n": 1,
+      "paired": 0.5,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 1
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 1,
+      "works": 1
+    },
+    "added_all": {
+      "actual": {
+        "+": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 0,
+        "actual_plus": 1,
+        "expected": 1.0,
+        "minus_correct": 0,
+        "plus_correct": 1,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.5,
+          "wins": 1
+        }
+      },
+      "contexts": 1,
+      "correct": 1,
+      "losses": 0,
+      "n": 1,
+      "paired": 0.5,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 1
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 1,
+      "works": 1
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "+": 238,
+        "-": 1032
+      },
+      "baseline": 1032,
+      "conditional": {
+        "actual_minus": 1032,
+        "actual_plus": 238,
+        "expected": 875.7007874015748,
+        "minus_correct": 955,
+        "plus_correct": 173,
+        "pred_minus": 1020,
+        "pred_plus": 250,
+        "tail": 9.679736895613025e-96
+      },
+      "constant": {
+        "+": {
+          "losses": 65,
+          "right": 238,
+          "tail": 5.220673351840307e-204,
+          "wins": 955
+        },
+        "-": {
+          "losses": 77,
+          "right": 1032,
+          "tail": 5.912998026945456e-10,
+          "wins": 173
+        }
+      },
+      "contexts": 1234,
+      "correct": 1128,
+      "losses": 77,
+      "n": 1270,
+      "paired": 5.912998026945456e-10,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 173,
+            "-": 77
+          },
+          "base": 77,
+          "n": 250,
+          "right": 173
+        },
+        "-": {
+          "actual": {
+            "+": 65,
+            "-": 955
+          },
+          "base": 955,
+          "n": 1020,
+          "right": 955
+        }
+      },
+      "wins": 173,
+      "works": 1270
+    },
+    "base_all": {
+      "actual": {
+        "+": 339,
+        "-": 1448
+      },
+      "baseline": 1448,
+      "conditional": {
+        "actual_minus": 1448,
+        "actual_plus": 339,
+        "expected": 1235.7571348628987,
+        "minus_correct": 1350,
+        "plus_correct": 244,
+        "pred_minus": 1445,
+        "pred_plus": 342,
+        "tail": 1.1695126129691665e-137
+      },
+      "constant": {
+        "+": {
+          "losses": 95,
+          "right": 339,
+          "tail": 6.989332763713039e-285,
+          "wins": 1350
+        },
+        "-": {
+          "losses": 98,
+          "right": 1448,
+          "tail": 8.294791640453411e-16,
+          "wins": 244
+        }
+      },
+      "contexts": 1743,
+      "correct": 1594,
+      "losses": 98,
+      "n": 1787,
+      "paired": 8.294791640453411e-16,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 244,
+            "-": 98
+          },
+          "base": 98,
+          "n": 342,
+          "right": 244
+        },
+        "-": {
+          "actual": {
+            "+": 95,
+            "-": 1350
+          },
+          "base": 1350,
+          "n": 1445,
+          "right": 1350
+        }
+      },
+      "wins": 244,
+      "works": 1270
+    },
+    "exposed": {
+      "actual": {
+        "+": 229,
+        "-": 1031
+      },
+      "baseline": 1031,
+      "conditional": {
+        "actual_minus": 1031,
+        "actual_plus": 229,
+        "expected": 881.4206349206349,
+        "minus_correct": 941,
+        "plus_correct": 145,
+        "pred_minus": 1025,
+        "pred_plus": 235,
+        "tail": 4.7393670064450455e-67
+      },
+      "constant": {
+        "+": {
+          "losses": 84,
+          "right": 229,
+          "tail": 2.219904056220902e-184,
+          "wins": 941
+        },
+        "-": {
+          "losses": 90,
+          "right": 1031,
+          "tail": 0.00020227315308994336,
+          "wins": 145
+        }
+      },
+      "contexts": 1232,
+      "correct": 1086,
+      "losses": 90,
+      "n": 1260,
+      "paired": 0.00020227315308994336,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 145,
+            "-": 90
+          },
+          "base": 90,
+          "n": 235,
+          "right": 145
+        },
+        "-": {
+          "actual": {
+            "+": 84,
+            "-": 941
+          },
+          "base": 941,
+          "n": 1025,
+          "right": 941
+        }
+      },
+      "wins": 145,
+      "works": 1260
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 497,
+        "-": 2266
+      },
+      "baseline": 2266,
+      "conditional": {
+        "actual_minus": 2266,
+        "actual_plus": 497,
+        "expected": 1940.7549764748462,
+        "minus_correct": 2080,
+        "plus_correct": 322,
+        "pred_minus": 2255,
+        "pred_plus": 508,
+        "tail": 3.326523971667822e-155
+      },
+      "constant": {
+        "+": {
+          "losses": 175,
+          "right": 497,
+          "tail": 0.0,
+          "wins": 2080
+        },
+        "-": {
+          "losses": 186,
+          "right": 2266,
+          "tail": 8.464361448742853e-10,
+          "wins": 322
+        }
+      },
+      "contexts": 2661,
+      "correct": 2402,
+      "losses": 186,
+      "n": 2763,
+      "paired": 8.464361448742853e-10,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 322,
+            "-": 186
+          },
+          "base": 186,
+          "n": 508,
+          "right": 322
+        },
+        "-": {
+          "actual": {
+            "+": 175,
+            "-": 2080
+          },
+          "base": 2080,
+          "n": 2255,
+          "right": 2080
+        }
+      },
+      "wins": 322,
+      "works": 1260
+    },
+    "strict": {
+      "actual": {
+        "+": 176,
+        "-": 875
+      },
+      "baseline": 875,
+      "conditional": {
+        "actual_minus": 875,
+        "actual_plus": 176,
+        "expected": 753.2901998097051,
+        "minus_correct": 810,
+        "plus_correct": 118,
+        "pred_minus": 868,
+        "pred_plus": 183,
+        "tail": 9.452662260000595e-64
+      },
+      "constant": {
+        "+": {
+          "losses": 58,
+          "right": 176,
+          "tail": 9.019059378974612e-171,
+          "wins": 810
+        },
+        "-": {
+          "losses": 65,
+          "right": 875,
+          "tail": 5.468697797947809e-05,
+          "wins": 118
+        }
+      },
+      "contexts": 1037,
+      "correct": 928,
+      "losses": 65,
+      "n": 1051,
+      "paired": 5.468697797947809e-05,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 118,
+            "-": 65
+          },
+          "base": 65,
+          "n": 183,
+          "right": 118
+        },
+        "-": {
+          "actual": {
+            "+": 58,
+            "-": 810
+          },
+          "base": 810,
+          "n": 868,
+          "right": 810
+        }
+      },
+      "wins": 118,
+      "works": 1051
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 175,
+        "-": 862
+      },
+      "baseline": 862,
+      "conditional": {
+        "actual_minus": 862,
+        "actual_plus": 175,
+        "expected": 741.427193828351,
+        "minus_correct": 797,
+        "plus_correct": 117,
+        "pred_minus": 855,
+        "pred_plus": 182,
+        "tail": 1.5999450302152922e-62
+      },
+      "constant": {
+        "+": {
+          "losses": 58,
+          "right": 175,
+          "tail": 2.9910314666794623e-167,
+          "wins": 797
+        },
+        "-": {
+          "losses": 65,
+          "right": 862,
+          "tail": 7.117309182995178e-05,
+          "wins": 117
+        }
+      },
+      "contexts": 1037,
+      "correct": 914,
+      "losses": 65,
+      "n": 1037,
+      "paired": 7.117309182995178e-05,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 117,
+            "-": 65
+          },
+          "base": 65,
+          "n": 182,
+          "right": 117
+        },
+        "-": {
+          "actual": {
+            "+": 58,
+            "-": 797
+          },
+          "base": 797,
+          "n": 855,
+          "right": 797
+        }
+      },
+      "wins": 117,
+      "works": 1037
+    },
+    "unlisted": {
+      "actual": {
+        "+": 218,
+        "-": 969
+      },
+      "baseline": 969,
+      "conditional": {
+        "actual_minus": 969,
+        "actual_plus": 218,
+        "expected": 824.1145745577085,
+        "minus_correct": 895,
+        "plus_correct": 155,
+        "pred_minus": 958,
+        "pred_plus": 229,
+        "tail": 4.458206504283361e-84
+      },
+      "constant": {
+        "+": {
+          "losses": 63,
+          "right": 218,
+          "tail": 1.855263133773394e-189,
+          "wins": 895
+        },
+        "-": {
+          "losses": 74,
+          "right": 969,
+          "tail": 4.626123781589364e-08,
+          "wins": 155
+        }
+      },
+      "contexts": 1154,
+      "correct": 1050,
+      "losses": 74,
+      "n": 1187,
+      "paired": 4.626123781589364e-08,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 155,
+            "-": 74
+          },
+          "base": 74,
+          "n": 229,
+          "right": 155
+        },
+        "-": {
+          "actual": {
+            "+": 63,
+            "-": 895
+          },
+          "base": 895,
+          "n": 958,
+          "right": 895
+        }
+      },
+      "wins": 155,
+      "works": 1187
+    }
+  },
+  "noun": {
+    "added": {
+      "actual": {
+        "-": 3
+      },
+      "baseline": 3,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 3,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 3,
+      "correct": 0,
+      "losses": 3,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 3
+    },
+    "added_all": {
+      "actual": {
+        "-": 3
+      },
+      "baseline": 3,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 3,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 3,
+      "correct": 0,
+      "losses": 3,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 3
+    },
+    "added_alone": {
+      "actual": {
+        "-": 3
+      },
+      "baseline": 3,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 3,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 3,
+      "correct": 0,
+      "losses": 3,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 3
+    },
+    "added_near_pair": {
+      "n": 0
+    },
+    "added_unique": {
+      "actual": {
+        "-": 3
+      },
+      "baseline": 3,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 3,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 3,
+      "correct": 0,
+      "losses": 3,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 3
+    },
+    "base": {
+      "actual": {
+        "+": 3,
+        "-": 317
+      },
+      "baseline": 317,
+      "conditional": {
+        "actual_minus": 317,
+        "actual_plus": 3,
+        "expected": 91.3125,
+        "minus_correct": 89,
+        "plus_correct": 2,
+        "pred_minus": 90,
+        "pred_plus": 230,
+        "tail": 0.8080251523037795
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 7.350921459211476e-26,
+          "wins": 89
+        },
+        "-": {
+          "losses": 228,
+          "right": 317,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 312,
+      "correct": 91,
+      "losses": 228,
+      "n": 320,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 228
+          },
+          "base": 228,
+          "n": 230,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 89
+          },
+          "base": 89,
+          "n": 90,
+          "right": 89
+        }
+      },
+      "wins": 2,
+      "works": 320
+    },
+    "base_all": {
+      "actual": {
+        "+": 3,
+        "-": 345
+      },
+      "baseline": 345,
+      "conditional": {
+        "actual_minus": 345,
+        "actual_plus": 3,
+        "expected": 99.3103448275862,
+        "minus_correct": 97,
+        "plus_correct": 2,
+        "pred_minus": 98,
+        "pred_plus": 250,
+        "tail": 0.8075209992078806
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 3.1238891846752067e-28,
+          "wins": 97
+        },
+        "-": {
+          "losses": 248,
+          "right": 345,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 339,
+      "correct": 99,
+      "losses": 248,
+      "n": 348,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 248
+          },
+          "base": 248,
+          "n": 250,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 97
+          },
+          "base": 97,
+          "n": 98,
+          "right": 97
+        }
+      },
+      "wins": 2,
+      "works": 320
+    },
+    "base_alone": {
+      "actual": {
+        "+": 3,
+        "-": 317
+      },
+      "baseline": 317,
+      "conditional": {
+        "actual_minus": 317,
+        "actual_plus": 3,
+        "expected": 91.3125,
+        "minus_correct": 89,
+        "plus_correct": 2,
+        "pred_minus": 90,
+        "pred_plus": 230,
+        "tail": 0.8080251523037795
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 7.350921459211476e-26,
+          "wins": 89
+        },
+        "-": {
+          "losses": 228,
+          "right": 317,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 312,
+      "correct": 91,
+      "losses": 228,
+      "n": 320,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 228
+          },
+          "base": 228,
+          "n": 230,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 89
+          },
+          "base": 89,
+          "n": 90,
+          "right": 89
+        }
+      },
+      "wins": 2,
+      "works": 320
+    },
+    "base_near_pair": {
+      "n": 0
+    },
+    "exposed": {
+      "actual": {
+        "+": 17,
+        "-": 679
+      },
+      "baseline": 679,
+      "conditional": {
+        "actual_minus": 679,
+        "actual_plus": 17,
+        "expected": 295.6867816091954,
+        "minus_correct": 285,
+        "plus_correct": 9,
+        "pred_minus": 293,
+        "pred_plus": 403,
+        "tail": 0.7496506361494618
+      },
+      "constant": {
+        "+": {
+          "losses": 8,
+          "right": 17,
+          "tail": 7.90762392013687e-74,
+          "wins": 285
+        },
+        "-": {
+          "losses": 394,
+          "right": 679,
+          "tail": 1.0,
+          "wins": 9
+        }
+      },
+      "contexts": 684,
+      "correct": 294,
+      "losses": 394,
+      "n": 696,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 9,
+            "-": 394
+          },
+          "base": 394,
+          "n": 403,
+          "right": 9
+        },
+        "-": {
+          "actual": {
+            "+": 8,
+            "-": 285
+          },
+          "base": 285,
+          "n": 293,
+          "right": 285
+        }
+      },
+      "wins": 9,
+      "works": 696
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 33,
+        "-": 1007
+      },
+      "baseline": 1007,
+      "conditional": {
+        "actual_minus": 1007,
+        "actual_plus": 33,
+        "expected": 420.7269230769231,
+        "minus_correct": 404,
+        "plus_correct": 23,
+        "pred_minus": 414,
+        "pred_plus": 626,
+        "tail": 0.17067076604668432
+      },
+      "constant": {
+        "+": {
+          "losses": 10,
+          "right": 33,
+          "tail": 8.85279925215833e-106,
+          "wins": 404
+        },
+        "-": {
+          "losses": 603,
+          "right": 1007,
+          "tail": 1.0,
+          "wins": 23
+        }
+      },
+      "contexts": 1019,
+      "correct": 427,
+      "losses": 603,
+      "n": 1040,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 23,
+            "-": 603
+          },
+          "base": 603,
+          "n": 626,
+          "right": 23
+        },
+        "-": {
+          "actual": {
+            "+": 10,
+            "-": 404
+          },
+          "base": 404,
+          "n": 414,
+          "right": 404
+        }
+      },
+      "wins": 23,
+      "works": 696
+    },
+    "strict": {
+      "actual": {
+        "+": 2,
+        "-": 262
+      },
+      "baseline": 262,
+      "conditional": {
+        "actual_minus": 262,
+        "actual_plus": 2,
+        "expected": 83.74242424242425,
+        "minus_correct": 82,
+        "plus_correct": 1,
+        "pred_minus": 83,
+        "pred_plus": 181,
+        "tail": 0.9019760341053117
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 8.68539643180679e-24,
+          "wins": 82
+        },
+        "-": {
+          "losses": 180,
+          "right": 262,
+          "tail": 1.0,
+          "wins": 1
+        }
+      },
+      "contexts": 261,
+      "correct": 83,
+      "losses": 180,
+      "n": 264,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 180
+          },
+          "base": 180,
+          "n": 181,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 82
+          },
+          "base": 82,
+          "n": 83,
+          "right": 82
+        }
+      },
+      "wins": 1,
+      "works": 264
+    },
+    "strict_alone": {
+      "actual": {
+        "+": 2,
+        "-": 262
+      },
+      "baseline": 262,
+      "conditional": {
+        "actual_minus": 262,
+        "actual_plus": 2,
+        "expected": 83.74242424242425,
+        "minus_correct": 82,
+        "plus_correct": 1,
+        "pred_minus": 83,
+        "pred_plus": 181,
+        "tail": 0.9019760341053117
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 8.68539643180679e-24,
+          "wins": 82
+        },
+        "-": {
+          "losses": 180,
+          "right": 262,
+          "tail": 1.0,
+          "wins": 1
+        }
+      },
+      "contexts": 261,
+      "correct": 83,
+      "losses": 180,
+      "n": 264,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 180
+          },
+          "base": 180,
+          "n": 181,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 82
+          },
+          "base": 82,
+          "n": 83,
+          "right": 82
+        }
+      },
+      "wins": 1,
+      "works": 264
+    },
+    "strict_near_pair": {
+      "n": 0
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 2,
+        "-": 259
+      },
+      "baseline": 259,
+      "conditional": {
+        "actual_minus": 259,
+        "actual_plus": 2,
+        "expected": 83.727969348659,
+        "minus_correct": 82,
+        "plus_correct": 1,
+        "pred_minus": 83,
+        "pred_plus": 178,
+        "tail": 0.8997052755673446
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 8.68539643180679e-24,
+          "wins": 82
+        },
+        "-": {
+          "losses": 177,
+          "right": 259,
+          "tail": 1.0,
+          "wins": 1
+        }
+      },
+      "contexts": 261,
+      "correct": 83,
+      "losses": 177,
+      "n": 261,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 177
+          },
+          "base": 177,
+          "n": 178,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 82
+          },
+          "base": 82,
+          "n": 83,
+          "right": 82
+        }
+      },
+      "wins": 1,
+      "works": 261
+    },
+    "unlisted": {
+      "actual": {
+        "+": 3,
+        "-": 296
+      },
+      "baseline": 296,
+      "conditional": {
+        "actual_minus": 296,
+        "actual_plus": 3,
+        "expected": 89.23411371237458,
+        "minus_correct": 87,
+        "plus_correct": 2,
+        "pred_minus": 88,
+        "pred_plus": 211,
+        "tail": 0.7919887070747882
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 2.8757450983288853e-25,
+          "wins": 87
+        },
+        "-": {
+          "losses": 209,
+          "right": 296,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 291,
+      "correct": 89,
+      "losses": 209,
+      "n": 299,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 209
+          },
+          "base": 209,
+          "n": 211,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 87
+          },
+          "base": 87,
+          "n": 88,
+          "right": 87
+        }
+      },
+      "wins": 2,
+      "works": 299
+    }
+  },
+  "noun_restricted": {
+    "added": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 2,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 2,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 2,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "added_all": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 2,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 2,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 2,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "added_unique": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 2,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 2,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 2,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base": {
+      "actual": {
+        "+": 3,
+        "-": 226
+      },
+      "baseline": 226,
+      "conditional": {
+        "actual_minus": 226,
+        "actual_plus": 3,
+        "expected": 29.292576419213972,
+        "minus_correct": 26,
+        "plus_correct": 2,
+        "pred_minus": 27,
+        "pred_plus": 202,
+        "tail": 0.9626259394518654
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 2.086162567138672e-07,
+          "wins": 26
+        },
+        "-": {
+          "losses": 200,
+          "right": 226,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 221,
+      "correct": 28,
+      "losses": 200,
+      "n": 229,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 200
+          },
+          "base": 200,
+          "n": 202,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 26
+          },
+          "base": 26,
+          "n": 27,
+          "right": 26
+        }
+      },
+      "wins": 2,
+      "works": 229
+    },
+    "base_all": {
+      "actual": {
+        "+": 3,
+        "-": 247
+      },
+      "baseline": 247,
+      "conditional": {
+        "actual_minus": 247,
+        "actual_plus": 3,
+        "expected": 32.28,
+        "minus_correct": 29,
+        "plus_correct": 2,
+        "pred_minus": 30,
+        "pred_plus": 220,
+        "tail": 0.9612281383598912
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 2.8870999813079834e-08,
+          "wins": 29
+        },
+        "-": {
+          "losses": 218,
+          "right": 247,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 242,
+      "correct": 31,
+      "losses": 218,
+      "n": 250,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 218
+          },
+          "base": 218,
+          "n": 220,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 29
+          },
+          "base": 29,
+          "n": 30,
+          "right": 29
+        }
+      },
+      "wins": 2,
+      "works": 229
+    },
+    "exposed": {
+      "actual": {
+        "+": 16,
+        "-": 531
+      },
+      "baseline": 531,
+      "conditional": {
+        "actual_minus": 531,
+        "actual_plus": 16,
+        "expected": 152.51736745886654,
+        "minus_correct": 138,
+        "plus_correct": 9,
+        "pred_minus": 145,
+        "pred_plus": 402,
+        "tail": 0.9643109295188111
+      },
+      "constant": {
+        "+": {
+          "losses": 7,
+          "right": 16,
+          "tail": 5.4475212143585436e-33,
+          "wins": 138
+        },
+        "-": {
+          "losses": 393,
+          "right": 531,
+          "tail": 1.0,
+          "wins": 9
+        }
+      },
+      "contexts": 536,
+      "correct": 147,
+      "losses": 393,
+      "n": 547,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 9,
+            "-": 393
+          },
+          "base": 393,
+          "n": 402,
+          "right": 9
+        },
+        "-": {
+          "actual": {
+            "+": 7,
+            "-": 138
+          },
+          "base": 138,
+          "n": 145,
+          "right": 138
+        }
+      },
+      "wins": 9,
+      "works": 547
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 32,
+        "-": 738
+      },
+      "baseline": 738,
+      "conditional": {
+        "actual_minus": 738,
+        "actual_plus": 32,
+        "expected": 197.03896103896105,
+        "minus_correct": 171,
+        "plus_correct": 23,
+        "pred_minus": 180,
+        "pred_plus": 590,
+        "tail": 0.8081665044835402
+      },
+      "constant": {
+        "+": {
+          "losses": 9,
+          "right": 32,
+          "tail": 3.070578069200541e-40,
+          "wins": 171
+        },
+        "-": {
+          "losses": 567,
+          "right": 738,
+          "tail": 1.0,
+          "wins": 23
+        }
+      },
+      "contexts": 753,
+      "correct": 194,
+      "losses": 567,
+      "n": 770,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 23,
+            "-": 567
+          },
+          "base": 567,
+          "n": 590,
+          "right": 23
+        },
+        "-": {
+          "actual": {
+            "+": 9,
+            "-": 171
+          },
+          "base": 171,
+          "n": 180,
+          "right": 171
+        }
+      },
+      "wins": 23,
+      "works": 547
+    },
+    "strict": {
+      "actual": {
+        "+": 2,
+        "-": 179
+      },
+      "baseline": 179,
+      "conditional": {
+        "actual_minus": 179,
+        "actual_plus": 2,
+        "expected": 25.46961325966851,
+        "minus_correct": 23,
+        "plus_correct": 1,
+        "pred_minus": 24,
+        "pred_plus": 157,
+        "tail": 0.9830570902394107
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 1.4901161193847656e-06,
+          "wins": 23
+        },
+        "-": {
+          "losses": 156,
+          "right": 179,
+          "tail": 1.0,
+          "wins": 1
+        }
+      },
+      "contexts": 178,
+      "correct": 24,
+      "losses": 156,
+      "n": 181,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 156
+          },
+          "base": 156,
+          "n": 157,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 23
+          },
+          "base": 23,
+          "n": 24,
+          "right": 23
+        }
+      },
+      "wins": 1,
+      "works": 181
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 2,
+        "-": 176
+      },
+      "baseline": 176,
+      "conditional": {
+        "actual_minus": 176,
+        "actual_plus": 2,
+        "expected": 25.46067415730337,
+        "minus_correct": 23,
+        "plus_correct": 1,
+        "pred_minus": 24,
+        "pred_plus": 154,
+        "tail": 0.9824795277090078
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 1.4901161193847656e-06,
+          "wins": 23
+        },
+        "-": {
+          "losses": 153,
+          "right": 176,
+          "tail": 1.0,
+          "wins": 1
+        }
+      },
+      "contexts": 178,
+      "correct": 24,
+      "losses": 153,
+      "n": 178,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 153
+          },
+          "base": 153,
+          "n": 154,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 23
+          },
+          "base": 23,
+          "n": 24,
+          "right": 23
+        }
+      },
+      "wins": 1,
+      "works": 178
+    },
+    "unlisted": {
+      "actual": {
+        "+": 3,
+        "-": 208
+      },
+      "baseline": 208,
+      "conditional": {
+        "actual_minus": 208,
+        "actual_plus": 3,
+        "expected": 29.232227488151658,
+        "minus_correct": 26,
+        "plus_correct": 2,
+        "pred_minus": 27,
+        "pred_plus": 184,
+        "tail": 0.9562613988655395
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 3,
+          "tail": 2.086162567138672e-07,
+          "wins": 26
+        },
+        "-": {
+          "losses": 182,
+          "right": 208,
+          "tail": 1.0,
+          "wins": 2
+        }
+      },
+      "contexts": 203,
+      "correct": 28,
+      "losses": 182,
+      "n": 211,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 2,
+            "-": 182
+          },
+          "base": 182,
+          "n": 184,
+          "right": 2
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 26
+          },
+          "base": 26,
+          "n": 27,
+          "right": 26
+        }
+      },
+      "wins": 2,
+      "works": 211
+    }
+  },
+  "pair": {
+    "added": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_other": {
+      "n": 0
+    },
+    "added_sun": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_all": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_other": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_sun": {
+      "n": 0
+    },
+    "exposed": {
+      "actual": {
+        "+": 22,
+        "-": 1
+      },
+      "baseline": 22,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 22,
+        "expected": 19.26086956521739,
+        "minus_correct": 0,
+        "plus_correct": 19,
+        "pred_minus": 3,
+        "pred_plus": 20,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 3,
+          "right": 22,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 2.002716064453125e-05,
+          "wins": 19
+        }
+      },
+      "contexts": 23,
+      "correct": 19,
+      "losses": 3,
+      "n": 23,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 19,
+            "-": 1
+          },
+          "base": 19,
+          "n": 20,
+          "right": 19
+        },
+        "-": {
+          "actual": {
+            "+": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 23
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 22,
+        "-": 3
+      },
+      "baseline": 22,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 22,
+        "expected": 19.72,
+        "minus_correct": 0,
+        "plus_correct": 19,
+        "pred_minus": 3,
+        "pred_plus": 22,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 3,
+          "right": 22,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 0.0004277229309082031,
+          "wins": 19
+        }
+      },
+      "contexts": 25,
+      "correct": 19,
+      "losses": 3,
+      "n": 25,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 19,
+            "-": 3
+          },
+          "base": 19,
+          "n": 22,
+          "right": 19
+        },
+        "-": {
+          "actual": {
+            "+": 3
+          },
+          "base": 3,
+          "n": 3,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 23
+    },
+    "strict": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "strict_other": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "strict_sun": {
+      "n": 0
+    },
+    "strict_unique": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "unlisted": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    }
+  },
+  "pair_plus_after": {
+    "added": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_other": {
+      "n": 0
+    },
+    "added_sun": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_all": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_other": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    },
+    "base_sun": {
+      "n": 0
+    },
+    "exposed": {
+      "actual": {
+        "+": 36,
+        "-": 1
+      },
+      "baseline": 36,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 36,
+        "expected": 26.54054054054054,
+        "minus_correct": 0,
+        "plus_correct": 26,
+        "pred_minus": 10,
+        "pred_plus": 27,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 10,
+          "right": 36,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 2.086162567138672e-07,
+          "wins": 26
+        }
+      },
+      "contexts": 37,
+      "correct": 26,
+      "losses": 10,
+      "n": 37,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 26,
+            "-": 1
+          },
+          "base": 26,
+          "n": 27,
+          "right": 26
+        },
+        "-": {
+          "actual": {
+            "+": 10
+          },
+          "base": 10,
+          "n": 10,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 37
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 36,
+        "-": 3
+      },
+      "baseline": 36,
+      "conditional": {
+        "actual_minus": 3,
+        "actual_plus": 36,
+        "expected": 27.53846153846154,
+        "minus_correct": 0,
+        "plus_correct": 26,
+        "pred_minus": 10,
+        "pred_plus": 29,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 10,
+          "right": 36,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 3,
+          "right": 3,
+          "tail": 7.618218660354614e-06,
+          "wins": 26
+        }
+      },
+      "contexts": 39,
+      "correct": 26,
+      "losses": 10,
+      "n": 39,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 26,
+            "-": 3
+          },
+          "base": 26,
+          "n": 29,
+          "right": 26
+        },
+        "-": {
+          "actual": {
+            "+": 10
+          },
+          "base": 10,
+          "n": 10,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 37
+    },
+    "strict": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "strict_other": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "strict_sun": {
+      "n": 0
+    },
+    "strict_unique": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 1,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 1,
+          "right": 1,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "unlisted": {
+      "actual": {
+        "-": 2
+      },
+      "baseline": 0,
+      "conditional": {
+        "actual_minus": 2,
+        "actual_plus": 0,
+        "expected": 0.0,
+        "minus_correct": 0,
+        "plus_correct": 0,
+        "pred_minus": 0,
+        "pred_plus": 2,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 2,
+      "correct": 0,
+      "losses": 0,
+      "n": 2,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 2
+          },
+          "base": 0,
+          "n": 2,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 2
+    }
+  },
+  "paired_stem": {
+    "added": {
+      "n": 0
+    },
+    "added_+": {
+      "n": 0
+    },
+    "added_-": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "+": 6,
+        "-": 6,
+        "same": 43
+      },
+      "baseline": 39,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 2,
+          "right": 6,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 43,
+          "right": 43,
+          "tail": 0.9999993895744912,
+          "wins": 10
+        }
+      },
+      "contexts": 55,
+      "correct": 10,
+      "losses": 39,
+      "n": 55,
+      "paired": 0.999995368226795,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 23
+          },
+          "base": 21,
+          "n": 31,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 20
+          },
+          "base": 18,
+          "n": 24,
+          "right": 4
+        }
+      },
+      "wins": 10,
+      "without_change": 43,
+      "works": 55
+    },
+    "base_+": {
+      "actual": {
+        "+": 6,
+        "-": 2,
+        "same": 25
+      },
+      "baseline": 23,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 25,
+          "right": 25,
+          "tail": 0.9999039024114609,
+          "wins": 6
+        }
+      },
+      "contexts": 33,
+      "correct": 6,
+      "losses": 23,
+      "n": 33,
+      "paired": 0.9997269436717033,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 25
+          },
+          "base": 23,
+          "n": 33,
+          "right": 6
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 6,
+      "without_change": 25,
+      "works": 33
+    },
+    "base_-": {
+      "actual": {
+        "-": 4,
+        "same": 23
+      },
+      "baseline": 20,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 0,
+          "right": 4,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "same": {
+          "losses": 23,
+          "right": 23,
+          "tail": 0.9999753832817078,
+          "wins": 4
+        }
+      },
+      "contexts": 27,
+      "correct": 4,
+      "losses": 20,
+      "n": 27,
+      "paired": 0.9998614192008972,
+      "sign": {
+        "+": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 23
+          },
+          "base": 20,
+          "n": 27,
+          "right": 4
+        }
+      },
+      "wins": 4,
+      "without_change": 23,
+      "works": 27
+    },
+    "base_all": {
+      "actual": {
+        "+": 7,
+        "-": 6,
+        "same": 60
+      },
+      "baseline": 54,
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 7,
+          "tail": 0.1875,
+          "wins": 4
+        },
+        "-": {
+          "losses": 2,
+          "right": 6,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 60,
+          "right": 60,
+          "tail": 0.9999999999357806,
+          "wins": 10
+        }
+      },
+      "contexts": 73,
+      "correct": 10,
+      "losses": 54,
+      "n": 73,
+      "paired": 0.9999999982288883,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 34
+          },
+          "base": 32,
+          "n": 42,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 4,
+            "same": 26
+          },
+          "base": 22,
+          "n": 31,
+          "right": 4
+        }
+      },
+      "wins": 10,
+      "without_change": 60,
+      "works": 55
+    },
+    "exposed": {
+      "actual": {
+        "+": 43,
+        "-": 32,
+        "same": 226
+      },
+      "baseline": 200,
+      "constant": {
+        "+": {
+          "losses": 8,
+          "right": 43,
+          "tail": 0.0009391127387061715,
+          "wins": 27
+        },
+        "-": {
+          "losses": 5,
+          "right": 32,
+          "tail": 6.91306013322901e-07,
+          "wins": 35
+        },
+        "same": {
+          "losses": 226,
+          "right": 226,
+          "tail": 1.0,
+          "wins": 62
+        }
+      },
+      "contexts": 301,
+      "correct": 62,
+      "losses": 200,
+      "n": 301,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 35,
+            "-": 5,
+            "same": 135
+          },
+          "base": 122,
+          "n": 175,
+          "right": 35
+        },
+        "-": {
+          "actual": {
+            "+": 8,
+            "-": 27,
+            "same": 91
+          },
+          "base": 78,
+          "n": 126,
+          "right": 27
+        }
+      },
+      "wins": 62,
+      "without_change": 226,
+      "works": 301
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 138,
+        "-": 105,
+        "same": 754
+      },
+      "baseline": 695,
+      "constant": {
+        "+": {
+          "losses": 19,
+          "right": 138,
+          "tail": 2.1970139145447105e-10,
+          "wins": 80
+        },
+        "-": {
+          "losses": 25,
+          "right": 105,
+          "tail": 3.624142983019322e-16,
+          "wins": 119
+        },
+        "same": {
+          "losses": 754,
+          "right": 754,
+          "tail": 1.0,
+          "wins": 199
+        }
+      },
+      "contexts": 995,
+      "correct": 199,
+      "losses": 695,
+      "n": 997,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 119,
+            "-": 25,
+            "same": 452
+          },
+          "base": 424,
+          "n": 596,
+          "right": 119
+        },
+        "-": {
+          "actual": {
+            "+": 19,
+            "-": 80,
+            "same": 302
+          },
+          "base": 271,
+          "n": 401,
+          "right": 80
+        }
+      },
+      "wins": 199,
+      "without_change": 754,
+      "works": 301
+    },
+    "strict": {
+      "actual": {
+        "+": 6,
+        "-": 6,
+        "same": 32
+      },
+      "baseline": 29,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 2,
+          "right": 6,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 32,
+          "right": 32,
+          "tail": 0.9998642303828547,
+          "wins": 10
+        }
+      },
+      "contexts": 44,
+      "correct": 10,
+      "losses": 29,
+      "n": 44,
+      "paired": 0.9994674901827239,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 18
+          },
+          "base": 17,
+          "n": 26,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 14
+          },
+          "base": 12,
+          "n": 18,
+          "right": 4
+        }
+      },
+      "wins": 10,
+      "without_change": 32,
+      "works": 44
+    },
+    "strict_+": {
+      "actual": {
+        "+": 6,
+        "-": 2,
+        "same": 19
+      },
+      "baseline": 18,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "-": {
+          "losses": 2,
+          "right": 2,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 19,
+          "right": 19,
+          "tail": 0.9979613423347473,
+          "wins": 6
+        }
+      },
+      "contexts": 27,
+      "correct": 6,
+      "losses": 18,
+      "n": 27,
+      "paired": 0.9966946244239807,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 19
+          },
+          "base": 18,
+          "n": 27,
+          "right": 6
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 6,
+      "without_change": 19,
+      "works": 27
+    },
+    "strict_-": {
+      "actual": {
+        "-": 4,
+        "same": 15
+      },
+      "baseline": 13,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 0,
+          "right": 4,
+          "tail": 1.0,
+          "wins": 0
+        },
+        "same": {
+          "losses": 15,
+          "right": 15,
+          "tail": 0.9977874755859375,
+          "wins": 4
+        }
+      },
+      "contexts": 19,
+      "correct": 4,
+      "losses": 13,
+      "n": 19,
+      "paired": 0.9936370849609375,
+      "sign": {
+        "+": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 15
+          },
+          "base": 13,
+          "n": 19,
+          "right": 4
+        }
+      },
+      "wins": 4,
+      "without_change": 15,
+      "works": 19
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 6,
+        "-": 6,
+        "same": 32
+      },
+      "baseline": 29,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 2,
+          "right": 6,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 32,
+          "right": 32,
+          "tail": 0.9998642303828547,
+          "wins": 10
+        }
+      },
+      "contexts": 44,
+      "correct": 10,
+      "losses": 29,
+      "n": 44,
+      "paired": 0.9994674901827239,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 18
+          },
+          "base": 17,
+          "n": 26,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 14
+          },
+          "base": 12,
+          "n": 18,
+          "right": 4
+        }
+      },
+      "wins": 10,
+      "without_change": 32,
+      "works": 44
+    },
+    "unlisted": {
+      "actual": {
+        "+": 6,
+        "-": 6,
+        "same": 38
+      },
+      "baseline": 35,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 6,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 2,
+          "right": 6,
+          "tail": 0.14453125,
+          "wins": 6
+        },
+        "same": {
+          "losses": 38,
+          "right": 38,
+          "tail": 0.9999923890869447,
+          "wins": 10
+        }
+      },
+      "contexts": 50,
+      "correct": 10,
+      "losses": 35,
+      "n": 50,
+      "paired": 0.9999671266837709,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6,
+            "-": 2,
+            "same": 22
+          },
+          "base": 21,
+          "n": 30,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "-": 4,
+            "same": 16
+          },
+          "base": 14,
+          "n": 20,
+          "right": 4
+        }
+      },
+      "wins": 10,
+      "without_change": 38,
+      "works": 50
+    }
+  },
+  "pronoun": {
+    "added": {
+      "actual": {
+        "+": 4,
+        "-": 5
+      },
+      "baseline": 5,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 4,
+          "tail": 0.03125,
+          "wins": 5
+        },
+        "-": {
+          "losses": 0,
+          "right": 5,
+          "tail": 0.0625,
+          "wins": 4
+        }
+      },
+      "contexts": 8,
+      "correct": 9,
+      "losses": 0,
+      "n": 9,
+      "paired": 0.0625,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 4
+          },
+          "base": 0,
+          "n": 4,
+          "right": 4
+        },
+        "-": {
+          "actual": {
+            "-": 5
+          },
+          "base": 5,
+          "n": 5,
+          "right": 5
+        }
+      },
+      "wins": 4,
+      "works": 9
+    },
+    "added_all": {
+      "actual": {
+        "+": 7,
+        "-": 8
+      },
+      "baseline": 8,
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 7,
+          "tail": 0.01953125,
+          "wins": 8
+        },
+        "-": {
+          "losses": 0,
+          "right": 8,
+          "tail": 0.015625,
+          "wins": 6
+        }
+      },
+      "contexts": 14,
+      "correct": 14,
+      "losses": 0,
+      "n": 15,
+      "paired": 0.015625,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 6
+          },
+          "base": 0,
+          "n": 6,
+          "right": 6
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 8
+          },
+          "base": 8,
+          "n": 9,
+          "right": 8
+        }
+      },
+      "wins": 6,
+      "works": 9
+    },
+    "added_unique": {
+      "actual": {
+        "+": 1,
+        "-": 5
+      },
+      "baseline": 5,
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 1,
+          "tail": 0.03125,
+          "wins": 5
+        },
+        "-": {
+          "losses": 0,
+          "right": 5,
+          "tail": 0.5,
+          "wins": 1
+        }
+      },
+      "contexts": 6,
+      "correct": 6,
+      "losses": 0,
+      "n": 6,
+      "paired": 0.5,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "-": 5
+          },
+          "base": 5,
+          "n": 5,
+          "right": 5
+        }
+      },
+      "wins": 1,
+      "works": 6
+    },
+    "base": {
+      "actual": {
+        "+": 644,
+        "-": 890,
+        "other": 312
+      },
+      "baseline": 890,
+      "constant": {
+        "+": {
+          "losses": 64,
+          "right": 644,
+          "tail": 1.3290252965637438e-185,
+          "wins": 884
+        },
+        "-": {
+          "losses": 6,
+          "right": 890,
+          "tail": 2.1868772792976315e-163,
+          "wins": 580
+        }
+      },
+      "contexts": 1539,
+      "correct": 1464,
+      "losses": 6,
+      "n": 1846,
+      "paired": 2.1868772792976315e-163,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 580,
+            "-": 6
+          },
+          "base": 6,
+          "n": 586,
+          "right": 580
+        },
+        "-": {
+          "actual": {
+            "+": 64,
+            "-": 884,
+            "other": 312
+          },
+          "base": 884,
+          "n": 1260,
+          "right": 884
+        }
+      },
+      "wins": 580,
+      "works": 1846
+    },
+    "base_all": {
+      "actual": {
+        "+": 802,
+        "-": 1053,
+        "other": 362
+      },
+      "baseline": 1053,
+      "constant": {
+        "+": {
+          "losses": 73,
+          "right": 802,
+          "tail": 6.005554943898244e-222,
+          "wins": 1047
+        },
+        "-": {
+          "losses": 6,
+          "right": 1053,
+          "tail": 1.1968471367975131e-207,
+          "wins": 729
+        }
+      },
+      "contexts": 1826,
+      "correct": 1776,
+      "losses": 6,
+      "n": 2217,
+      "paired": 1.1968471367975131e-207,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 729,
+            "-": 6
+          },
+          "base": 6,
+          "n": 735,
+          "right": 729
+        },
+        "-": {
+          "actual": {
+            "+": 73,
+            "-": 1047,
+            "other": 362
+          },
+          "base": 1047,
+          "n": 1482,
+          "right": 1047
+        }
+      },
+      "wins": 729,
+      "works": 1846
+    },
+    "exposed": {
+      "actual": {
+        "+": 653,
+        "-": 848,
+        "other": 297
+      },
+      "baseline": 848,
+      "constant": {
+        "+": {
+          "losses": 65,
+          "right": 653,
+          "tail": 5.896947624622224e-174,
+          "wins": 844
+        },
+        "-": {
+          "losses": 4,
+          "right": 848,
+          "tail": 3.146749440769356e-169,
+          "wins": 588
+        }
+      },
+      "contexts": 1540,
+      "correct": 1432,
+      "losses": 4,
+      "n": 1798,
+      "paired": 3.146749440769356e-169,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 588,
+            "-": 4,
+            "other": 2
+          },
+          "base": 4,
+          "n": 594,
+          "right": 588
+        },
+        "-": {
+          "actual": {
+            "+": 65,
+            "-": 844,
+            "other": 295
+          },
+          "base": 844,
+          "n": 1204,
+          "right": 844
+        }
+      },
+      "wins": 588,
+      "works": 1798
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 1210,
+        "-": 1659,
+        "other": 647
+      },
+      "baseline": 1659,
+      "constant": {
+        "+": {
+          "losses": 115,
+          "right": 1210,
+          "tail": 0.0,
+          "wins": 1651
+        },
+        "-": {
+          "losses": 8,
+          "right": 1659,
+          "tail": 4.9105178614e-313,
+          "wins": 1095
+        }
+      },
+      "contexts": 2966,
+      "correct": 2746,
+      "losses": 8,
+      "n": 3516,
+      "paired": 4.9105178614e-313,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1095,
+            "-": 8,
+            "other": 7
+          },
+          "base": 8,
+          "n": 1110,
+          "right": 1095
+        },
+        "-": {
+          "actual": {
+            "+": 115,
+            "-": 1651,
+            "other": 640
+          },
+          "base": 1651,
+          "n": 2406,
+          "right": 1651
+        }
+      },
+      "wins": 1095,
+      "works": 1798
+    },
+    "strict": {
+      "actual": {
+        "+": 390,
+        "-": 738,
+        "other": 280
+      },
+      "baseline": 738,
+      "constant": {
+        "+": {
+          "losses": 39,
+          "right": 390,
+          "tail": 1.71184714808689e-167,
+          "wins": 734
+        },
+        "-": {
+          "losses": 4,
+          "right": 738,
+          "tail": 8.966817270618761e-99,
+          "wins": 351
+        }
+      },
+      "contexts": 1317,
+      "correct": 1085,
+      "losses": 4,
+      "n": 1408,
+      "paired": 8.966817270618761e-99,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 351,
+            "-": 4
+          },
+          "base": 4,
+          "n": 355,
+          "right": 351
+        },
+        "-": {
+          "actual": {
+            "+": 39,
+            "-": 734,
+            "other": 280
+          },
+          "base": 734,
+          "n": 1053,
+          "right": 734
+        }
+      },
+      "wins": 351,
+      "works": 1408
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 352,
+        "-": 694,
+        "other": 271
+      },
+      "baseline": 694,
+      "constant": {
+        "+": {
+          "losses": 35,
+          "right": 352,
+          "tail": 3.2447033077188574e-159,
+          "wins": 690
+        },
+        "-": {
+          "losses": 4,
+          "right": 694,
+          "tail": 1.0292307832534063e-88,
+          "wins": 317
+        }
+      },
+      "contexts": 1317,
+      "correct": 1007,
+      "losses": 4,
+      "n": 1317,
+      "paired": 1.0292307832534063e-88,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 317,
+            "-": 4
+          },
+          "base": 4,
+          "n": 321,
+          "right": 317
+        },
+        "-": {
+          "actual": {
+            "+": 35,
+            "-": 690,
+            "other": 271
+          },
+          "base": 690,
+          "n": 996,
+          "right": 690
+        }
+      },
+      "wins": 317,
+      "works": 1317
+    },
+    "unlisted": {
+      "actual": {
+        "+": 617,
+        "-": 825,
+        "other": 300
+      },
+      "baseline": 825,
+      "constant": {
+        "+": {
+          "losses": 60,
+          "right": 617,
+          "tail": 1.7856536616042731e-171,
+          "wins": 819
+        },
+        "-": {
+          "losses": 6,
+          "right": 825,
+          "tail": 1.4418101390839374e-156,
+          "wins": 557
+        }
+      },
+      "contexts": 1453,
+      "correct": 1376,
+      "losses": 6,
+      "n": 1742,
+      "paired": 1.4418101390839374e-156,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 557,
+            "-": 6
+          },
+          "base": 6,
+          "n": 563,
+          "right": 557
+        },
+        "-": {
+          "actual": {
+            "+": 60,
+            "-": 819,
+            "other": 300
+          },
+          "base": 819,
+          "n": 1179,
+          "right": 819
+        }
+      },
+      "wins": 557,
+      "works": 1742
+    }
+  },
+  "station": {
+    "added": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "-": 5
+      },
+      "baseline": 5,
+      "conditional": {
+        "actual_minus": 5,
+        "actual_plus": 0,
+        "expected": 4.0,
+        "minus_correct": 4,
+        "plus_correct": 0,
+        "pred_minus": 4,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 1,
+          "right": 5,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 5,
+      "correct": 4,
+      "losses": 1,
+      "n": 5,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 1,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4
+          },
+          "base": 4,
+          "n": 4,
+          "right": 4
+        }
+      },
+      "wins": 0,
+      "works": 5
+    },
+    "base_all": {
+      "actual": {
+        "-": 5
+      },
+      "baseline": 5,
+      "conditional": {
+        "actual_minus": 5,
+        "actual_plus": 0,
+        "expected": 4.0,
+        "minus_correct": 4,
+        "plus_correct": 0,
+        "pred_minus": 4,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 1,
+          "right": 5,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 5,
+      "correct": 4,
+      "losses": 1,
+      "n": 5,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 1,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4
+          },
+          "base": 4,
+          "n": 4,
+          "right": 4
+        }
+      },
+      "wins": 0,
+      "works": 5
+    },
+    "exposed": {
+      "actual": {
+        "+": 1,
+        "-": 28
+      },
+      "baseline": 28,
+      "conditional": {
+        "actual_minus": 28,
+        "actual_plus": 1,
+        "expected": 20.551724137931036,
+        "minus_correct": 21,
+        "plus_correct": 1,
+        "pred_minus": 21,
+        "pred_plus": 8,
+        "tail": 0.27586206896551724
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 1,
+          "tail": 4.76837158203125e-07,
+          "wins": 21
+        },
+        "-": {
+          "losses": 7,
+          "right": 28,
+          "tail": 0.99609375,
+          "wins": 1
+        }
+      },
+      "contexts": 28,
+      "correct": 22,
+      "losses": 7,
+      "n": 29,
+      "paired": 0.99609375,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 7
+          },
+          "base": 7,
+          "n": 8,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "-": 21
+          },
+          "base": 21,
+          "n": 21,
+          "right": 21
+        }
+      },
+      "wins": 1,
+      "works": 29
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 1,
+        "-": 28
+      },
+      "baseline": 28,
+      "conditional": {
+        "actual_minus": 28,
+        "actual_plus": 1,
+        "expected": 20.551724137931036,
+        "minus_correct": 21,
+        "plus_correct": 1,
+        "pred_minus": 21,
+        "pred_plus": 8,
+        "tail": 0.27586206896551724
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 1,
+          "tail": 4.76837158203125e-07,
+          "wins": 21
+        },
+        "-": {
+          "losses": 7,
+          "right": 28,
+          "tail": 0.99609375,
+          "wins": 1
+        }
+      },
+      "contexts": 28,
+      "correct": 22,
+      "losses": 7,
+      "n": 29,
+      "paired": 0.99609375,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 7
+          },
+          "base": 7,
+          "n": 8,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "-": 21
+          },
+          "base": 21,
+          "n": 21,
+          "right": 21
+        }
+      },
+      "wins": 1,
+      "works": 29
+    },
+    "strict": {
+      "actual": {
+        "-": 5
+      },
+      "baseline": 5,
+      "conditional": {
+        "actual_minus": 5,
+        "actual_plus": 0,
+        "expected": 4.0,
+        "minus_correct": 4,
+        "plus_correct": 0,
+        "pred_minus": 4,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 1,
+          "right": 5,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 5,
+      "correct": 4,
+      "losses": 1,
+      "n": 5,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 1,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4
+          },
+          "base": 4,
+          "n": 4,
+          "right": 4
+        }
+      },
+      "wins": 0,
+      "works": 5
+    },
+    "strict_unique": {
+      "actual": {
+        "-": 5
+      },
+      "baseline": 5,
+      "conditional": {
+        "actual_minus": 5,
+        "actual_plus": 0,
+        "expected": 4.0,
+        "minus_correct": 4,
+        "plus_correct": 0,
+        "pred_minus": 4,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 1,
+          "right": 5,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 5,
+      "correct": 4,
+      "losses": 1,
+      "n": 5,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 1,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4
+          },
+          "base": 4,
+          "n": 4,
+          "right": 4
+        }
+      },
+      "wins": 0,
+      "works": 5
+    },
+    "unlisted": {
+      "actual": {
+        "-": 5
+      },
+      "baseline": 5,
+      "conditional": {
+        "actual_minus": 5,
+        "actual_plus": 0,
+        "expected": 4.0,
+        "minus_correct": 4,
+        "plus_correct": 0,
+        "pred_minus": 4,
+        "pred_plus": 1,
+        "tail": 1.0
+      },
+      "constant": {
+        "+": {
+          "losses": 0,
+          "right": 0,
+          "tail": 0.0625,
+          "wins": 4
+        },
+        "-": {
+          "losses": 1,
+          "right": 5,
+          "tail": 1.0,
+          "wins": 0
+        }
+      },
+      "contexts": 5,
+      "correct": 4,
+      "losses": 1,
+      "n": 5,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 1,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "-": 4
+          },
+          "base": 4,
+          "n": 4,
+          "right": 4
+        }
+      },
+      "wins": 0,
+      "works": 5
+    }
+  },
+  "stem": {
+    "added": {
+      "actual": {
+        "+": 2,
+        "-": 9
+      },
+      "baseline": 9,
+      "conditional": {
+        "actual_minus": 9,
+        "actual_plus": 2,
+        "expected": 7.090909090909091,
+        "minus_correct": 7,
+        "plus_correct": 1,
+        "pred_minus": 8,
+        "pred_plus": 3,
+        "tail": 0.4909090909090909
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 0.03515625,
+          "wins": 7
+        },
+        "-": {
+          "losses": 2,
+          "right": 9,
+          "tail": 0.875,
+          "wins": 1
+        }
+      },
+      "contexts": 11,
+      "correct": 8,
+      "losses": 2,
+      "n": 11,
+      "paired": 0.875,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 2
+          },
+          "base": 2,
+          "n": 3,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 7
+          },
+          "base": 7,
+          "n": 8,
+          "right": 7
+        }
+      },
+      "wins": 1,
+      "works": 11
+    },
+    "added_all": {
+      "actual": {
+        "+": 6,
+        "-": 18
+      },
+      "baseline": 18,
+      "conditional": {
+        "actual_minus": 18,
+        "actual_plus": 6,
+        "expected": 14.0,
+        "minus_correct": 13,
+        "plus_correct": 3,
+        "pred_minus": 16,
+        "pred_plus": 8,
+        "tail": 0.30226752652381944
+      },
+      "constant": {
+        "+": {
+          "losses": 3,
+          "right": 6,
+          "tail": 0.0106353759765625,
+          "wins": 13
+        },
+        "-": {
+          "losses": 5,
+          "right": 18,
+          "tail": 0.85546875,
+          "wins": 3
+        }
+      },
+      "contexts": 24,
+      "correct": 16,
+      "losses": 5,
+      "n": 24,
+      "paired": 0.85546875,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 3,
+            "-": 5
+          },
+          "base": 5,
+          "n": 8,
+          "right": 3
+        },
+        "-": {
+          "actual": {
+            "+": 3,
+            "-": 13
+          },
+          "base": 13,
+          "n": 16,
+          "right": 13
+        }
+      },
+      "wins": 3,
+      "works": 11
+    },
+    "added_close": {
+      "n": 0
+    },
+    "added_other": {
+      "actual": {
+        "+": 2,
+        "-": 9
+      },
+      "baseline": 9,
+      "conditional": {
+        "actual_minus": 9,
+        "actual_plus": 2,
+        "expected": 7.090909090909091,
+        "minus_correct": 7,
+        "plus_correct": 1,
+        "pred_minus": 8,
+        "pred_plus": 3,
+        "tail": 0.4909090909090909
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 0.03515625,
+          "wins": 7
+        },
+        "-": {
+          "losses": 2,
+          "right": 9,
+          "tail": 0.875,
+          "wins": 1
+        }
+      },
+      "contexts": 11,
+      "correct": 8,
+      "losses": 2,
+      "n": 11,
+      "paired": 0.875,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 2
+          },
+          "base": 2,
+          "n": 3,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 7
+          },
+          "base": 7,
+          "n": 8,
+          "right": 7
+        }
+      },
+      "wins": 1,
+      "works": 11
+    },
+    "added_unique": {
+      "actual": {
+        "+": 2,
+        "-": 9
+      },
+      "baseline": 9,
+      "conditional": {
+        "actual_minus": 9,
+        "actual_plus": 2,
+        "expected": 7.090909090909091,
+        "minus_correct": 7,
+        "plus_correct": 1,
+        "pred_minus": 8,
+        "pred_plus": 3,
+        "tail": 0.4909090909090909
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 2,
+          "tail": 0.03515625,
+          "wins": 7
+        },
+        "-": {
+          "losses": 2,
+          "right": 9,
+          "tail": 0.875,
+          "wins": 1
+        }
+      },
+      "contexts": 11,
+      "correct": 8,
+      "losses": 2,
+      "n": 11,
+      "paired": 0.875,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 1,
+            "-": 2
+          },
+          "base": 2,
+          "n": 3,
+          "right": 1
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 7
+          },
+          "base": 7,
+          "n": 8,
+          "right": 7
+        }
+      },
+      "wins": 1,
+      "works": 11
+    },
+    "base": {
+      "actual": {
+        "+": 689,
+        "-": 2297
+      },
+      "baseline": 2297,
+      "conditional": {
+        "actual_minus": 2297,
+        "actual_plus": 689,
+        "expected": 1848.9571332886806,
+        "minus_correct": 1804,
+        "plus_correct": 339,
+        "pred_minus": 2154,
+        "pred_plus": 832,
+        "tail": 3.8948329845009805e-43
+      },
+      "constant": {
+        "+": {
+          "losses": 350,
+          "right": 689,
+          "tail": 1.5097539805420075e-235,
+          "wins": 1804
+        },
+        "-": {
+          "losses": 493,
+          "right": 2297,
+          "tail": 0.9999999645456731,
+          "wins": 339
+        }
+      },
+      "contexts": 2976,
+      "correct": 2143,
+      "losses": 493,
+      "n": 2986,
+      "paired": 0.9999999645456731,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 339,
+            "-": 493
+          },
+          "base": 493,
+          "n": 832,
+          "right": 339
+        },
+        "-": {
+          "actual": {
+            "+": 350,
+            "-": 1804
+          },
+          "base": 1804,
+          "n": 2154,
+          "right": 1804
+        }
+      },
+      "wins": 339,
+      "works": 2986
+    },
+    "base_all": {
+      "actual": {
+        "+": 1047,
+        "-": 3898
+      },
+      "baseline": 3898,
+      "conditional": {
+        "actual_minus": 3898,
+        "actual_plus": 1047,
+        "expected": 3131.199191102123,
+        "minus_correct": 3076,
+        "plus_correct": 508,
+        "pred_minus": 3615,
+        "pred_plus": 1330,
+        "tail": 1.84411763023222e-65
+      },
+      "constant": {
+        "+": {
+          "losses": 539,
+          "right": 1047,
+          "tail": 0.0,
+          "wins": 3076
+        },
+        "-": {
+          "losses": 822,
+          "right": 3898,
+          "tail": 1.0,
+          "wins": 508
+        }
+      },
+      "contexts": 4920,
+      "correct": 3584,
+      "losses": 822,
+      "n": 4945,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 508,
+            "-": 822
+          },
+          "base": 822,
+          "n": 1330,
+          "right": 508
+        },
+        "-": {
+          "actual": {
+            "+": 539,
+            "-": 3076
+          },
+          "base": 3076,
+          "n": 3615,
+          "right": 3076
+        }
+      },
+      "wins": 508,
+      "works": 2986
+    },
+    "base_close": {
+      "actual": {
+        "+": 33,
+        "-": 44
+      },
+      "baseline": 44,
+      "conditional": {
+        "actual_minus": 44,
+        "actual_plus": 33,
+        "expected": 37.0,
+        "minus_correct": 27,
+        "plus_correct": 32,
+        "pred_minus": 28,
+        "pred_plus": 49,
+        "tail": 2.946519246434667e-08
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 33,
+          "tail": 1.0803341865539551e-07,
+          "wins": 27
+        },
+        "-": {
+          "losses": 17,
+          "right": 44,
+          "tail": 0.022192080493574906,
+          "wins": 32
+        }
+      },
+      "contexts": 77,
+      "correct": 59,
+      "losses": 17,
+      "n": 77,
+      "paired": 0.022192080493574906,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 32,
+            "-": 17
+          },
+          "base": 17,
+          "n": 49,
+          "right": 32
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 27
+          },
+          "base": 27,
+          "n": 28,
+          "right": 27
+        }
+      },
+      "wins": 32,
+      "works": 77
+    },
+    "base_other": {
+      "actual": {
+        "+": 656,
+        "-": 2253
+      },
+      "baseline": 2253,
+      "conditional": {
+        "actual_minus": 2253,
+        "actual_plus": 656,
+        "expected": 1823.1440357511171,
+        "minus_correct": 1777,
+        "plus_correct": 307,
+        "pred_minus": 2126,
+        "pred_plus": 783,
+        "tail": 2.2558629563646956e-36
+      },
+      "constant": {
+        "+": {
+          "losses": 349,
+          "right": 656,
+          "tail": 5.3979192658700605e-230,
+          "wins": 1777
+        },
+        "-": {
+          "losses": 476,
+          "right": 2253,
+          "tail": 0.9999999994660873,
+          "wins": 307
+        }
+      },
+      "contexts": 2899,
+      "correct": 2084,
+      "losses": 476,
+      "n": 2909,
+      "paired": 0.9999999994660873,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 307,
+            "-": 476
+          },
+          "base": 476,
+          "n": 783,
+          "right": 307
+        },
+        "-": {
+          "actual": {
+            "+": 349,
+            "-": 1777
+          },
+          "base": 1777,
+          "n": 2126,
+          "right": 1777
+        }
+      },
+      "wins": 307,
+      "works": 2909
+    },
+    "exposed": {
+      "actual": {
+        "+": 530,
+        "-": 1908
+      },
+      "baseline": 1908,
+      "conditional": {
+        "actual_minus": 1908,
+        "actual_plus": 530,
+        "expected": 1557.0,
+        "minus_correct": 1543,
+        "plus_correct": 256,
+        "pred_minus": 1817,
+        "pred_plus": 621,
+        "tail": 6.365371938356213e-39
+      },
+      "constant": {
+        "+": {
+          "losses": 274,
+          "right": 530,
+          "tail": 1.5355830873426226e-214,
+          "wins": 1543
+        },
+        "-": {
+          "losses": 365,
+          "right": 1908,
+          "tail": 0.9999951828722556,
+          "wins": 256
+        }
+      },
+      "contexts": 2420,
+      "correct": 1799,
+      "losses": 365,
+      "n": 2438,
+      "paired": 0.9999951828722556,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 256,
+            "-": 365
+          },
+          "base": 365,
+          "n": 621,
+          "right": 256
+        },
+        "-": {
+          "actual": {
+            "+": 274,
+            "-": 1543
+          },
+          "base": 1543,
+          "n": 1817,
+          "right": 1543
+        }
+      },
+      "wins": 256,
+      "works": 2438
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 1761,
+        "-": 7683
+      },
+      "baseline": 7683,
+      "conditional": {
+        "actual_minus": 7683,
+        "actual_plus": 1761,
+        "expected": 6173.0279542566705,
+        "minus_correct": 6215,
+        "plus_correct": 940,
+        "pred_minus": 7036,
+        "pred_plus": 2408,
+        "tail": 6.594772778293482e-175
+      },
+      "constant": {
+        "+": {
+          "losses": 821,
+          "right": 1761,
+          "tail": 0.0,
+          "wins": 6215
+        },
+        "-": {
+          "losses": 1468,
+          "right": 7683,
+          "tail": 1.0,
+          "wins": 940
+        }
+      },
+      "contexts": 9244,
+      "correct": 7155,
+      "losses": 1468,
+      "n": 9444,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 940,
+            "-": 1468
+          },
+          "base": 1468,
+          "n": 2408,
+          "right": 940
+        },
+        "-": {
+          "actual": {
+            "+": 821,
+            "-": 6215
+          },
+          "base": 6215,
+          "n": 7036,
+          "right": 6215
+        }
+      },
+      "wins": 940,
+      "works": 2438
+    },
+    "strict": {
+      "actual": {
+        "+": 597,
+        "-": 2019
+      },
+      "baseline": 2019,
+      "conditional": {
+        "actual_minus": 2019,
+        "actual_plus": 597,
+        "expected": 1634.1467889908256,
+        "minus_correct": 1599,
+        "plus_correct": 288,
+        "pred_minus": 1908,
+        "pred_plus": 708,
+        "tail": 1.9275383984066436e-37
+      },
+      "constant": {
+        "+": {
+          "losses": 309,
+          "right": 597,
+          "tail": 1.3022916139324746e-209,
+          "wins": 1599
+        },
+        "-": {
+          "losses": 420,
+          "right": 2019,
+          "tail": 0.9999997316981103,
+          "wins": 288
+        }
+      },
+      "contexts": 2612,
+      "correct": 1887,
+      "losses": 420,
+      "n": 2616,
+      "paired": 0.9999997316981103,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 288,
+            "-": 420
+          },
+          "base": 420,
+          "n": 708,
+          "right": 288
+        },
+        "-": {
+          "actual": {
+            "+": 309,
+            "-": 1599
+          },
+          "base": 1599,
+          "n": 1908,
+          "right": 1599
+        }
+      },
+      "wins": 288,
+      "works": 2616
+    },
+    "strict_close": {
+      "actual": {
+        "+": 29,
+        "-": 38
+      },
+      "baseline": 38,
+      "conditional": {
+        "actual_minus": 38,
+        "actual_plus": 29,
+        "expected": 32.223880597014926,
+        "minus_correct": 23,
+        "plus_correct": 28,
+        "pred_minus": 24,
+        "pred_plus": 43,
+        "tail": 4.710729187473985e-07
+      },
+      "constant": {
+        "+": {
+          "losses": 1,
+          "right": 29,
+          "tail": 1.4901161193847656e-06,
+          "wins": 23
+        },
+        "-": {
+          "losses": 15,
+          "right": 38,
+          "tail": 0.03299701722789905,
+          "wins": 28
+        }
+      },
+      "contexts": 67,
+      "correct": 51,
+      "losses": 15,
+      "n": 67,
+      "paired": 0.03299701722789905,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 28,
+            "-": 15
+          },
+          "base": 15,
+          "n": 43,
+          "right": 28
+        },
+        "-": {
+          "actual": {
+            "+": 1,
+            "-": 23
+          },
+          "base": 23,
+          "n": 24,
+          "right": 23
+        }
+      },
+      "wins": 28,
+      "works": 67
+    },
+    "strict_other": {
+      "actual": {
+        "+": 568,
+        "-": 1981
+      },
+      "baseline": 1981,
+      "conditional": {
+        "actual_minus": 1981,
+        "actual_plus": 568,
+        "expected": 1612.3672028246372,
+        "minus_correct": 1576,
+        "plus_correct": 260,
+        "pred_minus": 1884,
+        "pred_plus": 665,
+        "tail": 1.695571989978673e-31
+      },
+      "constant": {
+        "+": {
+          "losses": 308,
+          "right": 568,
+          "tail": 6.014993491598727e-205,
+          "wins": 1576
+        },
+        "-": {
+          "losses": 405,
+          "right": 1981,
+          "tail": 0.9999999934233902,
+          "wins": 260
+        }
+      },
+      "contexts": 2545,
+      "correct": 1836,
+      "losses": 405,
+      "n": 2549,
+      "paired": 0.9999999934233902,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 260,
+            "-": 405
+          },
+          "base": 405,
+          "n": 665,
+          "right": 260
+        },
+        "-": {
+          "actual": {
+            "+": 308,
+            "-": 1576
+          },
+          "base": 1576,
+          "n": 1884,
+          "right": 1576
+        }
+      },
+      "wins": 260,
+      "works": 2549
+    },
+    "strict_unique": {
+      "actual": {
+        "+": 596,
+        "-": 2016
+      },
+      "baseline": 2016,
+      "conditional": {
+        "actual_minus": 2016,
+        "actual_plus": 596,
+        "expected": 1631.0995405819297,
+        "minus_correct": 1596,
+        "plus_correct": 288,
+        "pred_minus": 1904,
+        "pred_plus": 708,
+        "tail": 1.751185006612221e-37
+      },
+      "constant": {
+        "+": {
+          "losses": 308,
+          "right": 596,
+          "tail": 1.988054173301576e-209,
+          "wins": 1596
+        },
+        "-": {
+          "losses": 420,
+          "right": 2016,
+          "tail": 0.9999997316981103,
+          "wins": 288
+        }
+      },
+      "contexts": 2612,
+      "correct": 1884,
+      "losses": 420,
+      "n": 2612,
+      "paired": 0.9999997316981103,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 288,
+            "-": 420
+          },
+          "base": 420,
+          "n": 708,
+          "right": 288
+        },
+        "-": {
+          "actual": {
+            "+": 308,
+            "-": 1596
+          },
+          "base": 1596,
+          "n": 1904,
+          "right": 1596
+        }
+      },
+      "wins": 288,
+      "works": 2612
+    },
+    "unlisted": {
+      "actual": {
+        "+": 651,
+        "-": 2169
+      },
+      "baseline": 2169,
+      "conditional": {
+        "actual_minus": 2169,
+        "actual_plus": 651,
+        "expected": 1744.2829787234043,
+        "minus_correct": 1705,
+        "plus_correct": 325,
+        "pred_minus": 2031,
+        "pred_plus": 789,
+        "tail": 5.513499648198213e-43
+      },
+      "constant": {
+        "+": {
+          "losses": 326,
+          "right": 651,
+          "tail": 4.386451387164879e-225,
+          "wins": 1705
+        },
+        "-": {
+          "losses": 464,
+          "right": 2169,
+          "tail": 0.9999997085945049,
+          "wins": 325
+        }
+      },
+      "contexts": 2814,
+      "correct": 2030,
+      "losses": 464,
+      "n": 2820,
+      "paired": 0.9999997085945049,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 325,
+            "-": 464
+          },
+          "base": 464,
+          "n": 789,
+          "right": 325
+        },
+        "-": {
+          "actual": {
+            "+": 326,
+            "-": 1705
+          },
+          "base": 1705,
+          "n": 2031,
+          "right": 1705
+        }
+      },
+      "wins": 325,
+      "works": 2820
+    }
+  },
+  "whole": {
+    "added": {
+      "n": 0
+    },
+    "added_+": {
+      "n": 0
+    },
+    "added_-": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "base_+": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "base_-": {
+      "n": 0
+    },
+    "base_all": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "exposed": {
+      "actual": {
+        "other": 17
+      },
+      "baseline": 0,
+      "contexts": 17,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 17,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 14
+          },
+          "base": 0,
+          "n": 14,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 17
+    },
+    "exposed_all": {
+      "actual": {
+        "other": 19
+      },
+      "baseline": 0,
+      "contexts": 18,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 19,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 14
+          },
+          "base": 0,
+          "n": 14,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 5
+          },
+          "base": 0,
+          "n": 5,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 17
+    },
+    "strict": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "strict_+": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "strict_-": {
+      "n": 0
+    },
+    "strict_unique": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    },
+    "unlisted": {
+      "actual": {
+        "other": 3
+      },
+      "baseline": 0,
+      "contexts": 3,
+      "copy": 0,
+      "correct": 0,
+      "losses": 0,
+      "n": 3,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 3
+          },
+          "base": 0,
+          "n": 3,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "total_only": 0,
+      "wins": 0,
+      "works": 3
+    }
+  },
+  "wider_sun": {
+    "added": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "other": 20
+      },
+      "baseline": 0,
+      "contexts": 20,
+      "correct": 0,
+      "losses": 0,
+      "n": 20,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 9
+          },
+          "base": 0,
+          "n": 9,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 11
+          },
+          "base": 0,
+          "n": 11,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 20
+    },
+    "base_all": {
+      "actual": {
+        "other": 20
+      },
+      "baseline": 0,
+      "contexts": 20,
+      "correct": 0,
+      "losses": 0,
+      "n": 20,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 9
+          },
+          "base": 0,
+          "n": 9,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 11
+          },
+          "base": 0,
+          "n": 11,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 20
+    },
+    "exposed": {
+      "actual": {
+        "other": 50
+      },
+      "baseline": 0,
+      "contexts": 49,
+      "correct": 0,
+      "losses": 0,
+      "n": 50,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 22
+          },
+          "base": 0,
+          "n": 22,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 28
+          },
+          "base": 0,
+          "n": 28,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 50
+    },
+    "exposed_all": {
+      "actual": {
+        "other": 56
+      },
+      "baseline": 0,
+      "contexts": 54,
+      "correct": 0,
+      "losses": 0,
+      "n": 56,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 27
+          },
+          "base": 0,
+          "n": 27,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 29
+          },
+          "base": 0,
+          "n": 29,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 50
+    },
+    "strict": {
+      "actual": {
+        "other": 19
+      },
+      "baseline": 0,
+      "contexts": 19,
+      "correct": 0,
+      "losses": 0,
+      "n": 19,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 8
+          },
+          "base": 0,
+          "n": 8,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 11
+          },
+          "base": 0,
+          "n": 11,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 19
+    },
+    "strict_unique": {
+      "actual": {
+        "other": 19
+      },
+      "baseline": 0,
+      "contexts": 19,
+      "correct": 0,
+      "losses": 0,
+      "n": 19,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 8
+          },
+          "base": 0,
+          "n": 8,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 11
+          },
+          "base": 0,
+          "n": 11,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 19
+    },
+    "unlisted": {
+      "actual": {
+        "other": 19
+      },
+      "baseline": 0,
+      "contexts": 19,
+      "correct": 0,
+      "losses": 0,
+      "n": 19,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "other": 8
+          },
+          "base": 0,
+          "n": 8,
+          "right": 0
+        },
+        "-": {
+          "actual": {
+            "other": 11
+          },
+          "base": 0,
+          "n": 11,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 19
+    }
+  },
+  "wisdom": {
+    "added": {
+      "n": 0
+    },
+    "added_all": {
+      "n": 0
+    },
+    "added_unique": {
+      "n": 0
+    },
+    "base": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "base_all": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "exposed": {
+      "actual": {
+        "+": 39,
+        "-": 469,
+        "other": 138
+      },
+      "baseline": 1,
+      "contexts": 479,
+      "correct": 39,
+      "losses": 1,
+      "n": 646,
+      "paired": 3.728928277269006e-11,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 39,
+            "-": 469,
+            "other": 138
+          },
+          "base": 1,
+          "n": 646,
+          "right": 39
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 39,
+      "works": 646
+    },
+    "exposed_all": {
+      "actual": {
+        "+": 45,
+        "-": 550,
+        "other": 178
+      },
+      "baseline": 1,
+      "contexts": 605,
+      "correct": 45,
+      "losses": 1,
+      "n": 773,
+      "paired": 6.679101716144942e-13,
+      "sign": {
+        "+": {
+          "actual": {
+            "+": 45,
+            "-": 550,
+            "other": 178
+          },
+          "base": 1,
+          "n": 773,
+          "right": 45
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 45,
+      "works": 646
+    },
+    "strict": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "strict_unique": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    },
+    "unlisted": {
+      "actual": {
+        "-": 1
+      },
+      "baseline": 0,
+      "contexts": 1,
+      "correct": 0,
+      "losses": 0,
+      "n": 1,
+      "paired": 1.0,
+      "sign": {
+        "+": {
+          "actual": {
+            "-": 1
+          },
+          "base": 0,
+          "n": 1,
+          "right": 0
+        },
+        "-": {
+          "actual": {},
+          "base": 0,
+          "n": 0,
+          "right": 0
+        }
+      },
+      "wins": 0,
+      "works": 1
+    }
+  }
+}

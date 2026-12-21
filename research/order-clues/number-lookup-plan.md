@@ -1,0 +1,21 @@
+# Can a number plus nineteen slots identify the actual Arabic?
+
+The two passages at 836 have a concrete analogue. A [circulating devotional table](https://nafa7at.yoo7.com/t525-نيل-المطالب-في-قضاء-الحوائج) already attaches that total to **both**. It prints numbers next to phrases. This permits a known-answer check outside the Báb and Bahá’u’lláh. These proofs of concept do not establish that any of Their numbers are intended this way. A real challenge for a lookup method is preserving the wording, including the boundaries, in the presence of ambiguous sums and imperfect texts. These modern posts also cannot date a practice to the nineteenth century.
+
+## Lock the independent input and the answer key
+
+The web page has rows 1–47, omits 41 and uses a space where a tab is expected in 5. I have seen examples and search snippets, including ones overlapping the earlier list and an apparent omission of الله in 28. I also looked at the HTML with the Arabic masked to work out where the columns are. Give three scores.
+
+* **All** parsed items, with all failures as well as successes.
+* **Unseen subset** excluding the already exposed 1, 3, 11–17, 19, 21, 22, 28, 31, 33–35, 37–40, 42 and 43, and any other item with number 2018, 426, 515, 1006, 1452, 836 or a quotation shared with the Báb's twenty, the alternate readings, or the album candidates (even with a changed initial conjunction). The shape or length of some rows has been visible. Exclude prior search snippets identified on review even if not covered here. Unknown prior publication and model training preclude a claim of total blindness. Use no judgment calls to choose a phrase.
+* **Independent printed check** if a corresponding table can be located inside the 520-page volume of the same title (download SHA-256 6f35de730ff56613b7265cacd6e33381a18afb62f9975a58d49c4bcc550a8b68). Lock the first forecasts before opening the table. Copies of a source do not count as separate trials.
+
+## Candidate recipe
+
+Use every **contiguous whole-word** string in one verse of Tanzil Simple Clean, including single words. Also allow the removal of a leading و if there is at least one more letter in the first word. Use exactly the normalized forms and abjad rules of the preceding [test](nineteen-cells-plan.md). Treat the numbers as totals, never as approximations. Deduplicate identical text while counting repeated occurrences. Accept an answer only for a **single** distinct candidate. If multiple candidates survive, report ambiguity and whether the target was in the set. If none, abstain. Commit the complete numbers-only forecasts for all rows, including unique answers and hashes of every candidate set, before comparing the concealed Arabic. No reading of the purpose column. Show verse and position instead of distributing long texts.
+
+1. Sum alone. Compare with sum and **exactly 19 written letters**. Primary question, how many exact quotations in order are identifiable in each condition? Do any fail in spite of uniqueness? Also show the result counting letter strings with word spacing removed as a sensitivity check.
+2. Sum plus 19 letters plus just the first letter. Then also the last. These are additional supplied clues from the known answer for the purpose of a capacity test. Repeat for **the correct length supplied by the answer**. Condition 2 is never to be scored as a blind numerical prediction. Use the first/last pair as a control without a numerical total on 19-letter windows. Include the exact stored spelling in the denominator, even where an alternate would work.
+3. Score against the twenty quotations from the Báb's instructions separately, with the totals calculated from their own words. Give the scores with the alternative readings as well. Assess whether 836 is resolvable and whether 19 distinguishes the shortened quotation versus the complete verse. This is a round trip on texts we already know, never evidence that their author used the sum as a key.
+
+In any positive demonstration seek independent passages giving the actual inputs before proposing a test in Bahá’u’lláh. Assess specificity with an unrelated number and an unrelated word bank. A number which maps to some Arabic sentence-like fragment is not sufficient.

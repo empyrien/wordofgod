@@ -1,0 +1,33 @@
+# Do the other letters making 110 behave the same way?
+
+In the Báb’s recurring five-term formula and Bahá’u’lláh's [Súriy-i-Haykal §22](https://www.bahai.org/r/944369815), the two changing letters in الياقوت and الناسوت are يق and نس. Both sum to 110 in eastern abjad. A [previous test](../four-realms/numbers.md) required a single very narrow word pattern. It found no new equal pair. The numerical fact suggests a more general, **different** test. There is one way to pair all ten letters worth 10 through 100 so each pair sums to 110.
+
+| First letter | ي | ك | ل | م | ن |
+| --- | --- | --- | --- | --- | --- |
+| First value | 10 | 20 | 30 | 40 | 50 |
+| Partner | ق | ص | ف | ع | س |
+| Value | 100 | 90 | 80 | 70 | 60 |
+
+The original observation supplied two of those five pairs. A genuine extension should give us evidence involving the other three. The Báb does not supply this search procedure in the observation. The 110 and its association with the written name علي motivate the question. We can compare all the alternatives without adjusting the letter set after reading the output.
+
+## Fixed selection
+
+* Use the same pinned PI archive, [normalization](../blind/predict.py), paragraph divisions, and one main representative per component as in [the last comparison](../four-realms/README.md). Keep the Báb and Bahá’u’lláh separate. The inventory has been studied many times. This is a newly specified comparison of already exposed material.
+* Work in written order. Keep the positions of **all** normalized tokens, including standalone conjunctions. For comparisons remove exactly one leading و or ف if followed by ال. Keep the article. Use words composed only of the 28 abjad letters, at least four letters long. Permit all lengths above four and all placements of the two variable letters. We now admit indefinite words, varying vowels and endings. No stemming or spelling repairs.
+* Within a paragraph, compare two equal-length words differing at exactly two positions. The four changing letters must all be **distinct** members of يكلمنسعفصق. Record the unordered pair in each word. This excludes permutations of two letters and the same-slot repetition of a single change. For example, a synthetic pair with fixed outer letters ا and ب, and changing interiors كص and مع, qualifies. Only compare positions strictly in reading order.
+* Withhold every comparison containing either of the two discovery words and every instance of the **two original changed-letter pairs together**, in either direction or internal order, in any vocabulary. Exclude the three named families of BH00007, BH00004 and BH00648 from both authors. Report a check excluding all remaining families that contained both original nouns in the same paragraph. Count the three original families and exclusions separately where applicable.
+* Local distance is 1 to 19 word positions. Compare with distance 20 to 38 within the same paragraph. Count an unordered pair of normalized word forms **once** in each band per collection, even if frequent. If it occurs in both bands it enters each once. Also give occurrence counts, first locations, the number of text families and a separate count of distinct changed-letter configurations. No extra trials for selecting from those summaries.
+
+## Compare every pairing
+
+Use all 945 divisions of the ten letters into five disjoint unordered pairs. Keep the texts, positions and spellings fixed. A match means that both changed-letter pairs belong to the division. The same rule applies to every division. For each one calculate the proportion of local word pairs matched minus the proportion of farther word pairs matched. Rank the abjad choice against all 945, **including ties**. Report the exact fractions without rounding for the ranking. For a secondary check, compare only the 15 divisions keeping the original two pairs. Also show the nearest band alone and the calculation after removing the original four letters from eligibility entirely. These are sensitivity checks.
+
+For a promising lead require a positive local advantage, at least 63 eligible distinct word pairs per distance band, and at most 9 of 945 scores at least as high, in **each author**. Require at least two other configurations in different representatives per author and the historical assignment to be among the best in the restricted 15 in both. This is an exploratory rank under a specified model of reassigning pairs. Letters differ in frequency, phonology and grammatical role. Neither rank nor number of occurrences is a probability of authorial intent. The 945 matchings are alternatives for the same data, not independent samples. Apply the same measurement to earlier [Shaykhí writings and five Arabic works](../when-four-hundred/reproduction.md) separately as literary controls. A comparable positive pattern in these controls would challenge an interpretation specific to the two Authors.
+
+## The words between the two marks
+
+The original example in Bahá’u’lláh has لعل اهل between the two equal words in the project transcription. **Do not seek those words.** Ask whether the words in that position can carry an unknown statement. Within each representative take qualifying abjad matches of distance **3 to 19** in source order by paragraph, first position and then second. Keep the earliest and resume strictly after its second word. Never reuse an endpoint or cross a paragraph in recognizing a match. Between separate matches one can move to the next paragraph in the same work. Take the final two tokens immediately preceding the second word of each pair. No reversal, sorting or guessing.
+
+Require four disjoint pairs in one work for an eight-word opening and eight for its continuation. Log every selected position, including when too few exist. Report the maximum and the count of openings and continuations before interpretation. If there are complete samples, mix in the same pairs reordered 3,1,4,2, a one-word-earlier comparison, and equal-length ordinary prose from the same work. Use masked independent readings per [the reading protocol](../../READING.md). Leave the topic open. Keep a fragment if both readers can gloss every intervening join compatibly. Open the next four pairs without a change of method. Require continued compatible readings in at least two distinct works of Bahá’u’lláh without matches in either control, and both readers to recognize the genuine prose. If the method provides too few pairs, stop at eligibility. Do not stitch between unrelated works.
+
+All rules above are fixed after the 548 study and before the new search. A different rule would require another decision record.

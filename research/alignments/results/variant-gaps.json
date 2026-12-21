@@ -1,0 +1,1560 @@
+{
+  "checks": {
+    "verified_block_entries": 786,
+    "verified_word_pair_entries": 11527,
+    "BB_records": 22,
+    "BB_paragraphs": 96,
+    "BH_records": 34,
+    "BH_paragraphs": 107
+  },
+  "folds": {
+    "fold": {
+      "raw": {
+        "n": 182,
+        "same": 8,
+        "equal_different": 0
+      },
+      "unique": {
+        "n": 168,
+        "same": 4,
+        "equal_different": 0
+      }
+    },
+    "wider": {
+      "raw": {
+        "n": 182,
+        "same": 11,
+        "equal_different": 0
+      },
+      "unique": {
+        "n": 168,
+        "same": 5,
+        "equal_different": 0
+      }
+    }
+  },
+  "near": [
+    {
+      "label": "core-forward-2",
+      "gap": 7,
+      "ids": [
+        "BB00001",
+        "BH00008"
+      ],
+      "paragraphs": [
+        1080,
+        148
+      ],
+      "width": [
+        16,
+        16
+      ],
+      "totals": [
+        3943,
+        3938
+      ],
+      "words": [
+        [
+          "باشداگر",
+          "چه",
+          "اين",
+          "تصوري",
+          "است",
+          "محال",
+          "ولي",
+          "همين",
+          "قدر",
+          "كه",
+          "ذكر",
+          "اسم",
+          "او",
+          "گردد",
+          "بر",
+          "صاحبانحب"
+        ],
+        [
+          "باشد",
+          "اگر",
+          "چه",
+          "اين",
+          "تصوريست",
+          "محال",
+          "ولي",
+          "همينقدر",
+          "كه",
+          "ذكر",
+          "اسم",
+          "او",
+          "كرد",
+          "بر",
+          "صاحبان",
+          "حب"
+        ]
+      ],
+      "folded": [
+        3943,
+        3938
+      ],
+      "wider": [
+        3943,
+        3938
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-2",
+      "gap": 13,
+      "ids": [
+        "BB00001",
+        "BH00008"
+      ],
+      "paragraphs": [
+        1080,
+        148
+      ],
+      "width": [
+        8,
+        8
+      ],
+      "totals": [
+        2158,
+        2159
+      ],
+      "words": [
+        [
+          "بهم",
+          "رسيد",
+          "درين",
+          "كور",
+          "هم",
+          "خوا",
+          "هد",
+          "رسيدايات"
+        ],
+        [
+          "بهمرسيد",
+          "در",
+          "اين",
+          "كور",
+          "هم",
+          "خواهد",
+          "رسيد",
+          "ايات"
+        ]
+      ],
+      "folded": [
+        2158,
+        2159
+      ],
+      "wider": [
+        2158,
+        2159
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-3",
+      "gap": 1,
+      "ids": [
+        "BB00078",
+        "BH00217"
+      ],
+      "paragraphs": [
+        16,
+        15
+      ],
+      "width": [
+        2,
+        3
+      ],
+      "totals": [
+        608,
+        609
+      ],
+      "words": [
+        [
+          "كلشئ",
+          "بامره"
+        ],
+        [
+          "كل",
+          "شيء",
+          "بامره"
+        ]
+      ],
+      "folded": [
+        609,
+        609
+      ],
+      "wider": [
+        609,
+        609
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-4",
+      "gap": 2,
+      "ids": [
+        "BB00078",
+        "BH00004"
+      ],
+      "paragraphs": [
+        4,
+        411
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        408,
+        409
+      ],
+      "words": [
+        [
+          "بعرفنها"
+        ],
+        [
+          "بعرفانها"
+        ]
+      ],
+      "folded": [
+        408,
+        409
+      ],
+      "wider": [
+        409,
+        409
+      ],
+      "same_folded": false,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-7",
+      "gap": 2,
+      "ids": [
+        "BB00078",
+        "BH00074"
+      ],
+      "paragraphs": [
+        4,
+        15
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        408,
+        409
+      ],
+      "words": [
+        [
+          "بعرفنها"
+        ],
+        [
+          "بعرفانها"
+        ]
+      ],
+      "folded": [
+        408,
+        409
+      ],
+      "wider": [
+        409,
+        409
+      ],
+      "same_folded": false,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-8",
+      "gap": 3,
+      "ids": [
+        "BB00005",
+        "BH00004"
+      ],
+      "paragraphs": [
+        1105,
+        491
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        57,
+        56
+      ],
+      "words": [
+        [
+          "يوما"
+        ],
+        [
+          "يوم"
+        ]
+      ],
+      "folded": [
+        57,
+        56
+      ],
+      "wider": [
+        57,
+        56
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-9",
+      "gap": 3,
+      "ids": [
+        "BB00002",
+        "BH00004"
+      ],
+      "paragraphs": [
+        1284,
+        438
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        289,
+        288
+      ],
+      "words": [
+        [
+          "محمرا"
+        ],
+        [
+          "محمر"
+        ]
+      ],
+      "folded": [
+        289,
+        288
+      ],
+      "wider": [
+        289,
+        288
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-12",
+      "gap": 5,
+      "ids": [
+        "BB00506",
+        "BH00005"
+      ],
+      "paragraphs": [
+        105,
+        228
+      ],
+      "width": [
+        4,
+        5
+      ],
+      "totals": [
+        1139,
+        1144
+      ],
+      "words": [
+        [
+          "باني",
+          "قد",
+          "ربيت",
+          "كلشئ"
+        ],
+        [
+          "واني",
+          "قد",
+          "ربيت",
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        1140,
+        1144
+      ],
+      "wider": [
+        1140,
+        1144
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-14",
+      "gap": 3,
+      "ids": [
+        "BB00078",
+        "BH00004"
+      ],
+      "paragraphs": [
+        12,
+        709
+      ],
+      "width": [
+        1,
+        2
+      ],
+      "totals": [
+        360,
+        361
+      ],
+      "words": [
+        [
+          "كلشئ"
+        ],
+        [
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        361,
+        361
+      ],
+      "wider": [
+        361,
+        361
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-15",
+      "gap": 2,
+      "ids": [
+        "BB00078",
+        "BH00033"
+      ],
+      "paragraphs": [
+        4,
+        73
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        408,
+        409
+      ],
+      "words": [
+        [
+          "بعرفنها"
+        ],
+        [
+          "بعرفانها"
+        ]
+      ],
+      "folded": [
+        408,
+        409
+      ],
+      "wider": [
+        409,
+        409
+      ],
+      "same_folded": false,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-15",
+      "gap": 6,
+      "ids": [
+        "BB00078",
+        "BH00033"
+      ],
+      "paragraphs": [
+        5,
+        73
+      ],
+      "width": [
+        3,
+        4
+      ],
+      "totals": [
+        1157,
+        1156
+      ],
+      "words": [
+        [
+          "الحديث",
+          "قد",
+          "سئلت"
+        ],
+        [
+          "الحد",
+          "حيث",
+          "قد",
+          "سالت"
+        ]
+      ],
+      "folded": [
+        1157,
+        1156
+      ],
+      "wider": [
+        1157,
+        1156
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-23",
+      "gap": 4,
+      "ids": [
+        "BB00171",
+        "BH00033"
+      ],
+      "paragraphs": [
+        12,
+        79
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        141,
+        142
+      ],
+      "words": [
+        [
+          "العلي"
+        ],
+        [
+          "الاعلي"
+        ]
+      ],
+      "folded": [
+        141,
+        142
+      ],
+      "wider": [
+        141,
+        142
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-24",
+      "gap": 4,
+      "ids": [
+        "BB00551",
+        "BH00004"
+      ],
+      "paragraphs": [
+        61,
+        512
+      ],
+      "width": [
+        5,
+        3
+      ],
+      "totals": [
+        559,
+        560
+      ],
+      "words": [
+        [
+          "مي",
+          "نمود",
+          "حكم",
+          "لا",
+          "شئ"
+        ],
+        [
+          "مينمود",
+          "حكم",
+          "لاشيء"
+        ]
+      ],
+      "folded": [
+        560,
+        560
+      ],
+      "wider": [
+        560,
+        560
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-25",
+      "gap": 2,
+      "ids": [
+        "BB00020",
+        "BH00004"
+      ],
+      "paragraphs": [
+        176,
+        451
+      ],
+      "width": [
+        5,
+        6
+      ],
+      "totals": [
+        2879,
+        2874
+      ],
+      "words": [
+        [
+          "لعلكمتدركون",
+          "هذا",
+          "قبل",
+          "ان",
+          "يظهره"
+        ],
+        [
+          "لعلكم",
+          "تدركون",
+          "هذا",
+          "قبل",
+          "ان",
+          "يظهر"
+        ]
+      ],
+      "folded": [
+        2879,
+        2874
+      ],
+      "wider": [
+        2879,
+        2874
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-27",
+      "gap": 2,
+      "ids": [
+        "BB00001",
+        "BH00004"
+      ],
+      "paragraphs": [
+        971,
+        308
+      ],
+      "width": [
+        2,
+        3
+      ],
+      "totals": [
+        470,
+        468
+      ],
+      "words": [
+        [
+          "ارواح",
+          "كلدر"
+        ],
+        [
+          "روح",
+          "كل",
+          "در"
+        ]
+      ],
+      "folded": [
+        470,
+        468
+      ],
+      "wider": [
+        470,
+        468
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-28",
+      "gap": 3,
+      "ids": [
+        "BB00001",
+        "BH00004"
+      ],
+      "paragraphs": [
+        974,
+        350
+      ],
+      "width": [
+        12,
+        13
+      ],
+      "totals": [
+        3717,
+        3722
+      ],
+      "words": [
+        [
+          "كلاز",
+          "او",
+          "است",
+          "وراجع",
+          "باو",
+          "ميگردد",
+          "او",
+          "را",
+          "شناخته",
+          "بايات",
+          "او",
+          "واحتياطدر"
+        ],
+        [
+          "كل",
+          "از",
+          "اوست",
+          "وباو",
+          "راجع",
+          "ميگردد",
+          "واو",
+          "را",
+          "شناخته",
+          "بايات",
+          "او",
+          "واحتياط",
+          "در"
+        ]
+      ],
+      "folded": [
+        3717,
+        3722
+      ],
+      "wider": [
+        3717,
+        3722
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-30",
+      "gap": 1,
+      "ids": [
+        "BB00001",
+        "BH00008"
+      ],
+      "paragraphs": [
+        207,
+        246
+      ],
+      "width": [
+        1,
+        3
+      ],
+      "totals": [
+        544,
+        549
+      ],
+      "words": [
+        [
+          "ببيانهستيد"
+        ],
+        [
+          "به",
+          "بيان",
+          "هستيد"
+        ]
+      ],
+      "folded": [
+        544,
+        549
+      ],
+      "wider": [
+        544,
+        549
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-31",
+      "gap": 4,
+      "ids": [
+        "BB00001",
+        "BH00319"
+      ],
+      "paragraphs": [
+        1391,
+        17
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        411,
+        414
+      ],
+      "words": [
+        [
+          "شنواند"
+        ],
+        [
+          "شنودند"
+        ]
+      ],
+      "folded": [
+        411,
+        414
+      ],
+      "wider": [
+        411,
+        414
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-33",
+      "gap": 1,
+      "ids": [
+        "BB00005",
+        "BH00004"
+      ],
+      "paragraphs": [
+        706,
+        344
+      ],
+      "width": [
+        5,
+        6
+      ],
+      "totals": [
+        2380,
+        2379
+      ],
+      "words": [
+        [
+          "برامر",
+          "خود",
+          "كه",
+          "اكر",
+          "فرضا"
+        ],
+        [
+          "بر",
+          "امر",
+          "خود",
+          "كه",
+          "اگر",
+          "فرض"
+        ]
+      ],
+      "folded": [
+        2380,
+        2379
+      ],
+      "wider": [
+        2380,
+        2379
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-34",
+      "gap": 3,
+      "ids": [
+        "BB00005",
+        "BH01771"
+      ],
+      "paragraphs": [
+        934,
+        4
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        53,
+        52
+      ],
+      "words": [
+        [
+          "ابن"
+        ],
+        [
+          "بن"
+        ]
+      ],
+      "folded": [
+        53,
+        52
+      ],
+      "wider": [
+        53,
+        52
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-38",
+      "gap": 1,
+      "ids": [
+        "BB00012",
+        "BH00002"
+      ],
+      "paragraphs": [
+        157,
+        260
+      ],
+      "width": [
+        2,
+        2
+      ],
+      "totals": [
+        95,
+        96
+      ],
+      "words": [
+        [
+          "فدا",
+          "حب"
+        ],
+        [
+          "افد",
+          "احب"
+        ]
+      ],
+      "folded": [
+        95,
+        96
+      ],
+      "wider": [
+        95,
+        96
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-43",
+      "gap": 2,
+      "ids": [
+        "BB00078",
+        "BH00217"
+      ],
+      "paragraphs": [
+        15,
+        14
+      ],
+      "width": [
+        1,
+        2
+      ],
+      "totals": [
+        360,
+        361
+      ],
+      "words": [
+        [
+          "كلشئ"
+        ],
+        [
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        361,
+        361
+      ],
+      "wider": [
+        361,
+        361
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-47",
+      "gap": 1,
+      "ids": [
+        "BB00095",
+        "BH00015"
+      ],
+      "paragraphs": [
+        22,
+        11
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        310,
+        311
+      ],
+      "words": [
+        [
+          "شئ"
+        ],
+        [
+          "شيء"
+        ]
+      ],
+      "folded": [
+        311,
+        311
+      ],
+      "wider": [
+        311,
+        311
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-49",
+      "gap": 3,
+      "ids": [
+        "BB00525",
+        "BH00008"
+      ],
+      "paragraphs": [
+        3,
+        110
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        1061,
+        1066
+      ],
+      "words": [
+        [
+          "كخاتم"
+        ],
+        [
+          "كخاتمة"
+        ]
+      ],
+      "folded": [
+        1061,
+        1066
+      ],
+      "wider": [
+        1061,
+        1066
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-50",
+      "gap": 2,
+      "ids": [
+        "BB00001",
+        "BH00004"
+      ],
+      "paragraphs": [
+        493,
+        146
+      ],
+      "width": [
+        13,
+        16
+      ],
+      "totals": [
+        5180,
+        5184
+      ],
+      "words": [
+        [
+          "اولوالابصار",
+          "كه",
+          "ايشان",
+          "حقايقاشياء",
+          "را",
+          "كماهي",
+          "مشاهده",
+          "مي",
+          "نمايند",
+          "وهميشه",
+          "ناظر",
+          "بشمس",
+          "حقيقتهستند"
+        ],
+        [
+          "اولي",
+          "الابصار",
+          "كه",
+          "ايشان",
+          "حقايق",
+          "اشياء",
+          "را",
+          "كما",
+          "هي",
+          "مشاهده",
+          "مينمايند",
+          "وهميشه",
+          "ناظر",
+          "بشمس",
+          "حقيقت",
+          "هستند"
+        ]
+      ],
+      "folded": [
+        5180,
+        5184
+      ],
+      "wider": [
+        5180,
+        5184
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-51",
+      "gap": 1,
+      "ids": [
+        "BB00001",
+        "BH00006"
+      ],
+      "paragraphs": [
+        971,
+        102
+      ],
+      "width": [
+        6,
+        7
+      ],
+      "totals": [
+        1410,
+        1409
+      ],
+      "words": [
+        [
+          "ازكلمات",
+          "او",
+          "بر",
+          "او",
+          "احتجاج",
+          "نكرده"
+        ],
+        [
+          "از",
+          "كلمات",
+          "او",
+          "بر",
+          "او",
+          "احتجاج",
+          "نگردد"
+        ]
+      ],
+      "folded": [
+        1410,
+        1409
+      ],
+      "wider": [
+        1410,
+        1409
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-51",
+      "gap": 3,
+      "ids": [
+        "BB00001",
+        "BH00006"
+      ],
+      "paragraphs": [
+        971,
+        102
+      ],
+      "width": [
+        3,
+        4
+      ],
+      "totals": [
+        1377,
+        1376
+      ],
+      "words": [
+        [
+          "ارواح",
+          "كلدر",
+          "قبضه"
+        ],
+        [
+          "روح",
+          "كل",
+          "در",
+          "قبضهٴ"
+        ]
+      ],
+      "folded": [
+        1377,
+        1376
+      ],
+      "wider": [
+        1377,
+        1376
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-52",
+      "gap": 1,
+      "ids": [
+        "BB00078",
+        "BH00004"
+      ],
+      "paragraphs": [
+        16,
+        413
+      ],
+      "width": [
+        1,
+        2
+      ],
+      "totals": [
+        360,
+        361
+      ],
+      "words": [
+        [
+          "كلشئ"
+        ],
+        [
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        361,
+        361
+      ],
+      "wider": [
+        361,
+        361
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-52",
+      "gap": 3,
+      "ids": [
+        "BB00078",
+        "BH00004"
+      ],
+      "paragraphs": [
+        16,
+        413
+      ],
+      "width": [
+        1,
+        2
+      ],
+      "totals": [
+        360,
+        361
+      ],
+      "words": [
+        [
+          "كلشئ"
+        ],
+        [
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        361,
+        361
+      ],
+      "wider": [
+        361,
+        361
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-61",
+      "gap": 2,
+      "ids": [
+        "BB00551",
+        "BH00373"
+      ],
+      "paragraphs": [
+        22,
+        7
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        360,
+        361
+      ],
+      "words": [
+        [
+          "كلشئ"
+        ],
+        [
+          "كلشيء"
+        ]
+      ],
+      "folded": [
+        361,
+        361
+      ],
+      "wider": [
+        361,
+        361
+      ],
+      "same_folded": true,
+      "same_wider": true
+    },
+    {
+      "label": "core-forward-63",
+      "gap": 1,
+      "ids": [
+        "BB00001",
+        "BH00118"
+      ],
+      "paragraphs": [
+        1080,
+        27
+      ],
+      "width": [
+        11,
+        9
+      ],
+      "totals": [
+        3591,
+        3590
+      ],
+      "words": [
+        [
+          "اگر",
+          "چه",
+          "در",
+          "واقع",
+          "غير",
+          "او",
+          "باشداگر",
+          "چه",
+          "اين",
+          "تصوري",
+          "است"
+        ],
+        [
+          "اگرچه",
+          "در",
+          "واقع",
+          "غير",
+          "او",
+          "باشد",
+          "اگرچه",
+          "اين",
+          "تصوريست"
+        ]
+      ],
+      "folded": [
+        3591,
+        3590
+      ],
+      "wider": [
+        3591,
+        3590
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-64",
+      "gap": 1,
+      "ids": [
+        "BB00078",
+        "BH00005"
+      ],
+      "paragraphs": [
+        15,
+        223
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        70,
+        69
+      ],
+      "words": [
+        [
+          "اجلاله"
+        ],
+        [
+          "جلاله"
+        ]
+      ],
+      "folded": [
+        70,
+        69
+      ],
+      "wider": [
+        70,
+        69
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-64",
+      "gap": 2,
+      "ids": [
+        "BB00078",
+        "BH00005"
+      ],
+      "paragraphs": [
+        15,
+        223
+      ],
+      "width": [
+        3,
+        4
+      ],
+      "totals": [
+        1492,
+        1489
+      ],
+      "words": [
+        [
+          "شئوناته",
+          "يعرف",
+          "كلشئ"
+        ],
+        [
+          "شؤوناته",
+          "يعرف",
+          "كل",
+          "شيء"
+        ]
+      ],
+      "folded": [
+        1494,
+        1489
+      ],
+      "wider": [
+        1494,
+        1489
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-68",
+      "gap": 1,
+      "ids": [
+        "BB00005",
+        "BH00005"
+      ],
+      "paragraphs": [
+        1504,
+        253
+      ],
+      "width": [
+        1,
+        1
+      ],
+      "totals": [
+        92,
+        87
+      ],
+      "words": [
+        [
+          "نزله"
+        ],
+        [
+          "نزل"
+        ]
+      ],
+      "folded": [
+        92,
+        87
+      ],
+      "wider": [
+        92,
+        87
+      ],
+      "same_folded": false,
+      "same_wider": false
+    },
+    {
+      "label": "core-forward-68",
+      "gap": 2,
+      "ids": [
+        "BB00005",
+        "BH00005"
+      ],
+      "paragraphs": [
+        1504,
+        253
+      ],
+      "width": [
+        5,
+        6
+      ],
+      "totals": [
+        551,
+        550
+      ],
+      "words": [
+        [
+          "عندالله",
+          "سبحانه",
+          "وقد",
+          "جعلها",
+          "حجه"
+        ],
+        [
+          "عند",
+          "الله",
+          "سبحانه",
+          "وقد",
+          "جعله",
+          "حجة"
+        ]
+      ],
+      "folded": [
+        551,
+        550
+      ],
+      "wider": [
+        551,
+        550
+      ],
+      "same_folded": false,
+      "same_wider": false
+    }
+  ]
+}

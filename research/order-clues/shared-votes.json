@@ -1,0 +1,1175 @@
+{
+  "readers": "Two separate gpt-6.2-sol sessions with different row orders, without joins or score labels.",
+  "counts": {
+    "reading": {
+      "n": 8,
+      "complete_six": 8,
+      "ge2": 4,
+      "any3": 1,
+      "shared1": 3,
+      "shared3": 0,
+      "shared3_new": 0
+    },
+    "alternative": {
+      "n": 8,
+      "complete_six": 8,
+      "ge2": 4,
+      "any3": 0,
+      "shared1": 3,
+      "shared3": 0,
+      "shared3_new": 0
+    },
+    "next": {
+      "n": 6,
+      "complete_six": 4,
+      "ge2": 1,
+      "any3": 0,
+      "shared1": 0,
+      "shared3": 0
+    },
+    "positive": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 11,
+      "any3": 11,
+      "shared1": 11,
+      "shared3": 9
+    },
+    "permuted": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 10,
+      "any3": 2,
+      "shared1": 8,
+      "shared3": 1
+    }
+  },
+  "details": [
+    {
+      "uid": "CA68F85C1E",
+      "raw": [
+        3,
+        1
+      ],
+      "overlap": [
+        4
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "85F4A7C729",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        5
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "B80A6B2FFC",
+      "raw": [
+        1,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "7BBE658D1C",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        10
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "0C0AD97B7B",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        6
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "591C5E7DE1",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "A202D25A93",
+      "raw": [
+        1,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "6BAC4718D8",
+      "raw": [
+        1,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "67E5282F01",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "229884F654",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "505E464BA6",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "28909C78F6",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "D16C1F3B7F",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": [
+        5
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "F9ADE1960E",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        7
+      ],
+      "longest_new": 1
+    },
+    {
+      "uid": "4CDD805478",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "3051302143",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "3223421335",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "BAB77DF5B6",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "5A40A9D399",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "0C00282B08",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "E8E68F0CEA",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "FCB5170F85",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": [],
+      "longest_new": 0
+    },
+    {
+      "uid": "FDFF7F483D",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "232EE87779",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "5AD0DDC144",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "99DF949D4E",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "A5F49627D7",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "1D355A6312",
+      "raw": [
+        2,
+        2
+      ],
+      "overlap": [
+        9,
+        12
+      ]
+    },
+    {
+      "uid": "879717769A",
+      "raw": [
+        5,
+        3
+      ],
+      "overlap": [
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "A179A2F4F2",
+      "raw": [
+        2,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "FFF047AE0C",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "42C6FE991F",
+      "raw": [
+        2,
+        2
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    {
+      "uid": "EDE14E43EE",
+      "raw": [
+        2,
+        5
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    {
+      "uid": "24F8A39A05",
+      "raw": [
+        5,
+        2
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    {
+      "uid": "C276B0076F",
+      "raw": [
+        4,
+        4
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "uid": "C6D7E03059",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        12
+      ]
+    },
+    {
+      "uid": "30C4759FA9",
+      "raw": [
+        1,
+        4
+      ],
+      "overlap": [
+        3
+      ]
+    },
+    {
+      "uid": "FEA2163D5D",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        12
+      ]
+    },
+    {
+      "uid": "A170CA3A3F",
+      "raw": [
+        4,
+        4
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "uid": "EB944FD036",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "A24AB52D4D",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "D358E2D0FC",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "5FAC8D8B08",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "7BACEA2845",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "F6A6BB4223",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "4EC7E5B3F9",
+      "raw": [
+        2,
+        2
+      ],
+      "overlap": [
+        12,
+        15
+      ]
+    }
+  ],
+  "votes": {
+    "a": {
+      "5AD0DDC144": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "He chose to run the grill alone. He moved the loaves to a lower rack, turned on the lower flame, and covered their tops with paper so they would not burn.",
+        "issue": "Shared actor and loaves carry through to purpose clause."
+      },
+      "A5F49627D7": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "Sitting in front because he forgot his glasses in the hall. At the break Fuad went out to the parking lot and caught up with the man.",
+        "issue": "Initial nominal fragment, trailing “before” incomplete. Explicit sequence in second half."
+      },
+      "F6A6BB4223": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "He learned [something] new and erased specification and imitation from the book. This wronged one restrained the party of God from corruption and strife.",
+        "issue": "جديد has clipped context. منع can be a short Persian predicate for restraint. Both halves have grammatical structure, discourse link less certain."
+      },
+      "FDFF7F483D": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "The order number became a gray blot from which nothing could be read. She remembered photographing the paper to send it to her father, so she opened her messages.",
+        "issue": "Causal sequence into second half."
+      },
+      "42C6FE991F": {
+        "q": 2,
+        "first": 3,
+        "last": 8,
+        "gloss": "Every good mention descended in the Bayan.",
+        "issue": "Recognizable sacred register. “Manifest,” “await,” “what was intended,” and “his days” fail to form a continuing syntax."
+      },
+      "A24AB52D4D": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "On the pretext “I am taking it for safekeeping,” he himself plunders. He seized all the late, forgiven man's property, in cash and goods.",
+        "issue": "نامي at left may be a clipped designation. Pretext and seizure relate across halves."
+      },
+      "1D355A6312": {
+        "q": 2,
+        "first": 8,
+        "last": 14,
+        "gloss": "Fuad went out because he forgot his glasses in the hall.",
+        "issue": "Break precedes without its preposition. “At and caught up with the man before” breaks immediately afterward."
+      },
+      "C276B0076F": {
+        "q": 3,
+        "first": 2,
+        "last": 15,
+        "gloss": "Kamran shut the tap and went downstairs to help them rinse the sheet again.",
+        "issue": "Purpose links halves. “Was dripping” has clipped reference and “then for the flowerpot” is unfinished."
+      },
+      "4CDD805478": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Then he begins, messengers, God's pure essence, all by God's command, God's camphor, all by God's command, truth, and they by what descended.",
+        "issue": "Repeated command formula and sacred vocabulary. Syntax linking the clauses is indeterminate."
+      },
+      "E8E68F0CEA": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Glorious is His majesty and universal His bounty, exalted is His station, repeated glorification, enduring.",
+        "issue": "Recognizable formulas only. Final باقي hangs."
+      },
+      "A202D25A93": {
+        "q": 2,
+        "first": 17,
+        "last": 22,
+        "gloss": "He says that [it is] for all souls.",
+        "issue": "“Cycle that is in your hearts” and “from people's imagination” are recognizable early but unconnected. “And also knowledge” hangs after reported fragment."
+      },
+      "229884F654": {
+        "q": 2,
+        "first": 16,
+        "last": 19,
+        "gloss": "Having become informed of divine knowledge.",
+        "issue": "Recognizable Persian predicate with complement. Repeated “from all,” “mirrors of the heart” with object marker, and final “all” have no defensible link."
+      },
+      "3223421335": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Ali also, Ali al-Sadiq, Ali the Imam.",
+        "issue": "Recognizable names and titles, possible “upon” readings, no assertion."
+      },
+      "F9ADE1960E": {
+        "q": 2,
+        "first": 5,
+        "last": 10,
+        "gloss": "They were provided with what descended in the length of your night.",
+        "issue": "“Signs in it” is separate, “and thereafter” suspended, and “from you the paths of truth” onward fails to continue the relation."
+      },
+      "24F8A39A05": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "For a community that found familiarity in you, heard your remembrance, held fast to the cord of your love, and sought proximity to your originator and creator, and she who, through you toward God, did not taste your love.",
+        "issue": "Coordinated relative clauses, devotional wording. بك الي الله is awkward in the last clause, whose relation to the preceding group is less clear."
+      },
+      "CA68F85C1E": {
+        "q": 3,
+        "first": 1,
+        "last": 14,
+        "gloss": "And his abode becomes fire, which is the limit of pleasure. For instance, other than God is unseen.",
+        "issue": "Relative clause and illustrative marker carry into second half. “That in his own seat also that” trails off."
+      },
+      "EDE14E43EE": {
+        "q": 2,
+        "first": 1,
+        "last": 8,
+        "gloss": "For a community that found familiarity in you, heard your remembrance, and held fast to the cord of your love.",
+        "issue": "Last “and she who did not taste your love” parses separately. The placement of “through you toward God, your originator and creator” interrupts continuity."
+      },
+      "D16C1F3B7F": {
+        "q": 2,
+        "first": 1,
+        "last": 8,
+        "gloss": "In it are signs, and they were provided with what descended in the length of your night.",
+        "issue": "Coordinated wording through night. “From you the paths of truth” and repeated temporal particles remain loose."
+      },
+      "505E464BA6": {
+        "q": 2,
+        "first": 16,
+        "last": 19,
+        "gloss": "Having become informed of divine knowledge.",
+        "issue": "Recognizable Persian predicate with complement. “Lest at the time of manifestation” never joins it cleanly, and repeated “from all” and final “all” hang."
+      },
+      "85F4A7C729": {
+        "q": 2,
+        "first": 1,
+        "last": 9,
+        "gloss": "And his abode becomes fire. For instance, other than God is unseen.",
+        "issue": "Illustrative transition is present but conceptual link is opaque. Second-half sequence with two successive “that” clauses and stranded “limit of pleasure” fails."
+      },
+      "3051302143": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Ali al-Sadiq, Ali also, Ali the Imam.",
+        "issue": "Recognizable names and titles, possible “upon” readings, no assertion."
+      },
+      "5FAC8D8B08": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Majesty surging in their radiant heart, a sign of thirst apparent from their lips, and thousands of holy rivers flowing in their heart.",
+        "issue": "Coordinated elliptical images with common possessors, then dangling “but.”"
+      },
+      "FCB5170F85": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Glorious is His majesty and universal His bounty, exalted is His station, repeated glorification, enduring.",
+        "issue": "Recognizable formulas only. Final باقي hangs."
+      },
+      "7BACEA2845": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Majesty surging in their radiant heart, “and from holy rivers in their lips a sign of thirst apparent,” thousands and thousands, their heart flowing.",
+        "issue": "Local nominal image only. Placement of rivers and numbers prevents clean parallel syntax."
+      },
+      "A170CA3A3F": {
+        "q": 3,
+        "first": 1,
+        "last": 13,
+        "gloss": "It was attached to the inner seam with the same thread. They carefully slit the thread.",
+        "issue": "Thread is the link into second half. “And with it the front button of the coat” unfinished."
+      },
+      "7BBE658D1C": {
+        "q": 2,
+        "first": 9,
+        "last": 15,
+        "gloss": "This one whose justice and might are the very essence of bounty and generosity.",
+        "issue": "Linked relative clause in second half. “Apart from God, he will not love in all that benefits you” has unstable attachment, and “when all” trails."
+      },
+      "FEA2163D5D": {
+        "q": 2,
+        "first": 10,
+        "last": 13,
+        "gloss": "He took [it] by the four corners.",
+        "issue": "Box and pouring at left, Nima and flooring before misplaced “reached the street.” The rice and pot follow without a completed action."
+      },
+      "591C5E7DE1": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Before, previously.",
+        "issue": "Recognizable prepositional phrase only."
+      },
+      "EB944FD036": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "With the same thread, they slit [it].",
+        "issue": "Instrument and verb can stand as a clipped clause. The later marked object “the thread” conflicts with passive “had been attached.”"
+      },
+      "28909C78F6": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "This servant never intended that…",
+        "issue": "Subject, negated intention, and complement introducer. Complement beyond edge."
+      },
+      "0C0AD97B7B": {
+        "q": 2,
+        "first": 5,
+        "last": 11,
+        "gloss": "This one whose justice and might are the very essence of bounty and generosity.",
+        "issue": "Surrounding “apart from all that benefits you” and “for God will not love in all” do not develop the relative clause."
+      },
+      "879717769A": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "On the shore of holiness is an abode of noble might. By God, there blew the breezes of permanence and the dove sang on the boughs of the lote tree of the unknowable realm.",
+        "issue": "به refers back to the place. احد at left clipped. Recognizable devotional diction, final epithet uncertain."
+      },
+      "232EE87779": {
+        "q": 2,
+        "first": 13,
+        "last": 18,
+        "gloss": "She remembered that she had photographed her father, so she opened her messages.",
+        "issue": "Causal construction works locally, with صورت understood as “photographed.” Beginning joins “number became the paper” to “to send it to a gray spot,” breaking the earlier account."
+      },
+      "6BAC4718D8": {
+        "q": 2,
+        "first": 17,
+        "last": 22,
+        "gloss": "He says that [it is] for all souls.",
+        "issue": "Relative “that is in your hearts” and “people's imagination” recognizable but relocated without secure heads. Final “and also knowledge” hangs."
+      },
+      "FFF047AE0C": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "Every good mention descended in the Bayan. None was intended but himself, so await his days, O assembly.",
+        "issue": "Revelation, exclusive intent, and injunction form a sequence. لايح مبين at left is clipped, pronoun antecedent uncertain."
+      },
+      "C6D7E03059": {
+        "q": 2,
+        "first": 11,
+        "last": 15,
+        "gloss": "That they rinse the sheet again.",
+        "issue": "Verb and marked object fit. First half tangles tap, going, help and closing. “Then for the flowerpot” trails off."
+      },
+      "BAB77DF5B6": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Abu Abdullah, al-Rida, Imam Hasan al-Askari, al-Sadiq, Imam Ali.",
+        "issue": "Recognizable naming and titles, boundaries uncertain, no assertion."
+      },
+      "A179A2F4F2": {
+        "q": 2,
+        "first": 10,
+        "last": 18,
+        "gloss": "The breezes of permanence blew, and the dove sang on the boughs of the lote tree of the unknowable realm.",
+        "issue": "Coordinated predicates in second half. Oath, locative, and “abode of might” cannot be joined cleanly in first half."
+      },
+      "B80A6B2FFC": {
+        "q": 2,
+        "first": 5,
+        "last": 8,
+        "gloss": "The person of the worshipper becomes invalid.",
+        "issue": "Local subject and predicate with odd semantic fit after fused نيستبر. Later list of visiting the Seats of the Living, trading, and helping, with recognizable “Him whom God shall make manifest” at end, has no shared syntax."
+      },
+      "67E5282F01": {
+        "q": 0,
+        "first": 0,
+        "last": 0,
+        "gloss": "Among the creatures, tongue, petitions, evident, invalidity, someone in the essence of knowledge, like.",
+        "issue": "Scattered parts with repeated “that” and loose prepositions. No defensible assertion."
+      },
+      "5A40A9D399": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Eye, hearing, tongue, foot or man, chest, heart.",
+        "issue": "Body vocabulary list, no discernible assertion."
+      },
+      "4EC7E5B3F9": {
+        "q": 2,
+        "first": 10,
+        "last": 18,
+        "gloss": "This wronged one restrained the party of God from corruption and strife.",
+        "issue": "Final object marker and prepositional complement link to منع. Earlier erased book and marginal “and imitation from” are broken."
+      },
+      "D358E2D0FC": {
+        "q": 2,
+        "first": 12,
+        "last": 18,
+        "gloss": "He seized all the late, forgiven man's property and goods.",
+        "issue": "Final verbal clause readable without را. “In trust” and plunder wording upstream are interrupted by “himself [object] from cash.”"
+      },
+      "30C4759FA9": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "[It] poured into the box and the rest reached the street.",
+        "issue": "The remainder connects the first two verbs. Nima grasping the floor covering is grammatical separately, and the rice clause cuts off."
+      },
+      "99DF949D4E": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "He chose to run the grill alone. He moved the loaves to a lower rack, covered their tops with paper, and turned on the lower flame so they would not burn.",
+        "issue": "Shared actor and loaves link both halves to purpose, with proximate scope of purpose ambiguous."
+      },
+      "0C00282B08": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Eye, hearing, chest, tongue, foot or man, heart.",
+        "issue": "Body vocabulary list, no discernible assertion."
+      }
+    },
+    "b": {
+      "E8E68F0CEA": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Exalted is His majesty, all-reaching His bounty, exalted His station.",
+        "issue": "Recognizable repeated doxology. Final “remaining” unattached."
+      },
+      "5AD0DDC144": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "He chose to run the grill alone, moved the loaves to a lower rack, lit the lower flame and covered their tops with paper so they would not burn.",
+        "issue": "Same actor and loaves throughout. Final purpose clause attaches naturally to covering. “Alone” describes the initial choice."
+      },
+      "D16C1F3B7F": {
+        "q": 2,
+        "first": 3,
+        "last": 8,
+        "gloss": "And they were provided with what came down in the length of your night.",
+        "issue": "Provision takes a relative complement with a time phrase. “From you, paths of truth” and later connectors have no secure attachment."
+      },
+      "4EC7E5B3F9": {
+        "q": 2,
+        "first": 12,
+        "last": 18,
+        "gloss": "He forbade the party of God from corruption and strife.",
+        "issue": "Object and prohibition complement are clear at the end. Earlier learned/erased material and “from this wronged one” have no secure continuity into it."
+      },
+      "3051302143": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "ʿAlī, al-Ṣādiq, ʿAlī also, ʿAlī the Imam.",
+        "issue": "Names or titles and also. No discernible action."
+      },
+      "A202D25A93": {
+        "q": 2,
+        "first": 2,
+        "last": 5,
+        "gloss": "Which is in your hearts.",
+        "issue": "Relative clause has a location and an explicit copula. “And cycle” could be the antecedent. Following particles, speech verbs and “for all souls” form disconnected material."
+      },
+      "28909C78F6": {
+        "q": 2,
+        "first": 1,
+        "last": 5,
+        "gloss": "This servant has never intended.",
+        "issue": "Subject and negated intention. Final “that” opens a complement beyond the span."
+      },
+      "FDFF7F483D": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "The order number became a gray blot from which nothing could be read. She remembered that she had photographed the paper to send it to her father, so she opened her messages.",
+        "issue": "Unreadability motivates the memory and ensuing search. Continuous through the end."
+      },
+      "F9ADE1960E": {
+        "q": 2,
+        "first": 5,
+        "last": 10,
+        "gloss": "And they were provided with what came down in the length of your night.",
+        "issue": "Provision takes a relative complement with a time phrase. Following “from you, paths of truth” and connectors remain unattached."
+      },
+      "A5F49627D7": {
+        "q": 3,
+        "first": 1,
+        "last": 17,
+        "gloss": "Sitting at the front because he forgot his glasses in the hall. At the break Fuad went out to the parking lot and caught up with the man.",
+        "issue": "Opens with a nominal action and its reason, then develops a timed sequence with Fuad. Final “before” awaits a complement."
+      },
+      "4CDD805478": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Then he begins [messengers], pure of God, each by God's command, camphor of God, each by God's command.",
+        "issue": "Repeated “by God's command” with uncertain attachments. “True, and they with what came down” trails off."
+      },
+      "879717769A": {
+        "q": 2,
+        "first": 8,
+        "last": 18,
+        "gloss": "By God, there the breezes of eternity blew, and the dove sang upon the branches of the lote-tree of blindness.",
+        "issue": "Oath and locative frame coordinate two events in one setting. The opening shore and seat of honor supply a possible referent. Little progression."
+      },
+      "0C0AD97B7B": {
+        "q": 2,
+        "first": 5,
+        "last": 11,
+        "gloss": "This is the one whose justice and severity are the very essence of grace and generosity.",
+        "issue": "Connected relative assertion. Initial “apart from everything that benefits you” and trailing “since God will not love in every” have unclear attachment."
+      },
+      "229884F654": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lest at the time of manifestation, in something of all, the mirror of the heart, informed of divine knowledge.",
+        "issue": "Recognizable opening and participial phrase but intervening objects and repeated “from all” do not resolve into a clause."
+      },
+      "A179A2F4F2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The breezes of eternity blew, and the dove sang on the branches of the lote-tree of blindness.",
+        "issue": "Two grammatical images juxtaposed. Preceding shore, oath, locative and seat fragments provide no secure setting."
+      },
+      "C6D7E03059": {
+        "q": 2,
+        "first": 11,
+        "last": 15,
+        "gloss": "They rinse the sheet again.",
+        "issue": "Object and subjunctive predicate. Missing governor at the left edge. The earlier faucet/help words fail to supply a continuous action and “then for the pot” is incomplete."
+      },
+      "FEA2163D5D": {
+        "q": 2,
+        "first": 10,
+        "last": 13,
+        "gloss": "He took hold from four corners.",
+        "issue": "Verb and manner/source phrase. The object is separated by the competing “reached the street.” Following rice and pot lack a clear completed action."
+      },
+      "5A40A9D399": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Eye, hearing, tongue, foot/man, chest, heart.",
+        "issue": "List of organs or faculties."
+      },
+      "FFF047AE0C": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "Every good mention descended in the Bayān. None but he himself was intended. Await his days, O assembly.",
+        "issue": "The assertion of intended referent carries into the directive through “his.” Opening manifest/clear adjectives unattached."
+      },
+      "1D355A6312": {
+        "q": 2,
+        "first": 8,
+        "last": 14,
+        "gloss": "Fuad went out because he forgot his glasses in the hall.",
+        "issue": "Explicit causal link. Earlier locations and break and later “at, and caught up with the man, before” do not join securely."
+      },
+      "FCB5170F85": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Exalted is His majesty, all-reaching His bounty, exalted His station.",
+        "issue": "Recognizable repeated doxology. Final “remaining” unattached."
+      },
+      "A170CA3A3F": {
+        "q": 3,
+        "first": 1,
+        "last": 13,
+        "gloss": "It had been attached to the inside seam with the same thread. He gently undid the thread.",
+        "issue": "The thread recurs as instrument then object. Opening subject implied. Following button and coat phrase awaits its action."
+      },
+      "5FAC8D8B08": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Majesty surges in their luminous heart, thirst is apparent on their lips, and a thousand thousand holy rivers flow in their hearts.",
+        "issue": "Parallel elliptical images with repeated possessive, little progression. Final “but” incomplete."
+      },
+      "C276B0076F": {
+        "q": 3,
+        "first": 2,
+        "last": 15,
+        "gloss": "Kamran shut the tap and went downstairs to help them rinse the sheet again.",
+        "issue": "Purpose derives from going down and expands into the sheet action. Initial “was dripping” lacks explicit subject, and “then for the pot” trails off."
+      },
+      "7BBE658D1C": {
+        "q": 2,
+        "first": 9,
+        "last": 15,
+        "gloss": "This is the one whose justice and severity are the very essence of grace and generosity.",
+        "issue": "Connected relative assertion. Prior “apart from God, he will not love in everything that benefits you” has uncertain construction. Final “since all” incomplete."
+      },
+      "CA68F85C1E": {
+        "q": 2,
+        "first": 1,
+        "last": 9,
+        "gloss": "And his abode becomes fire, which is the utmost limit of delight.",
+        "issue": "Relative clause develops the main assertion. Subsequent “for example, other than God is not seen” is readable locally but the following connectors and “in his own seat” trail off."
+      },
+      "3223421335": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "ʿAlī also, ʿAlī al-Ṣādiq, ʿAlī the Imam.",
+        "issue": "Names and titles, without a discernible predicate."
+      },
+      "EB944FD036": {
+        "q": 2,
+        "first": 10,
+        "last": 15,
+        "gloss": "It had been attached to the inside seam.",
+        "issue": "Clear attachment predicate. Preceding marked object “thread” and “gently” do not fit the passive construction. The coat button at the end is a possible postposed subject."
+      },
+      "6BAC4718D8": {
+        "q": 2,
+        "first": 9,
+        "last": 12,
+        "gloss": "Which is in your hearts.",
+        "issue": "Relative location clause with explicit copula and uncertain antecedent. Earlier denial and later “says that for all souls and also knowledge” do not connect securely."
+      },
+      "EDE14E43EE": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "For a handmaid who found comfort in you, heard your mention, held to the rope of your love, and drew near through you to God, your originator and creator, and she who has not tasted your love.",
+        "issue": "Shared subject and addressee across the series. Final relative introduces a contrasting woman. Outer construction clipped."
+      },
+      "505E464BA6": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lest at the time of manifestation, in something of all, the mirror of the heart, informed of divine knowledge.",
+        "issue": "Recognizable opening and participial phrase but repeated “from all” impedes the clause."
+      },
+      "42C6FE991F": {
+        "q": 2,
+        "first": 3,
+        "last": 8,
+        "gloss": "Every good mention descended in the Bayān.",
+        "issue": "Coherent subject, action and location. Following negation, pronoun and imperative break before “his days, O assembly.”"
+      },
+      "BAB77DF5B6": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Abū ʿAbd Allāh, al-Riḍā, Imam al-Ḥasan al-ʿAskarī, al-Ṣādiq, Imam ʿAlī.",
+        "issue": "List of recognizable names and titles."
+      },
+      "99DF949D4E": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "He chose to run the grill alone, moved the loaves to a lower rack, covered their tops with paper, and lit the lower flame so they would not burn.",
+        "issue": "Same actor and loaves. Final purpose can cover the sequence. “Alone” describes the initial choice."
+      },
+      "85F4A7C729": {
+        "q": 2,
+        "first": 5,
+        "last": 9,
+        "gloss": "For example, none other than God is seen.",
+        "issue": "Recognizable assertion with negated passive. Prior abode/fire clause and later phrases about a seat and utmost delight have no secure link to it."
+      },
+      "30C4759FA9": {
+        "q": 3,
+        "first": 1,
+        "last": 13,
+        "gloss": "The chest spilled, and what remained reached the street. Nima took the floor covering by its four corners.",
+        "issue": "Coordinated events in the same scene. The rice and pot at the end lead into “empty,” but the light-verb construction is incomplete. Initial chest/spilling relationship is uncertain."
+      },
+      "D358E2D0FC": {
+        "q": 2,
+        "first": 3,
+        "last": 5,
+        "gloss": "That I take it in trust.",
+        "issue": "Quoted act with trust as manner. “In the name of” just before it signals a pretext. Scattered marked object, cash, plundering, estate and goods do not form a secure later clause."
+      },
+      "24F8A39A05": {
+        "q": 2,
+        "first": 1,
+        "last": 8,
+        "gloss": "For a handmaid who found comfort in you, heard your mention, and held to the rope of your love.",
+        "issue": "Same subject and addressee. Following “drew near” has displaced complements. The final “has not tasted your love” cannot be smoothly attached."
+      },
+      "B80A6B2FFC": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "[It] becomes invalid, for less than that, and visiting the seats of the living, trade, helping a person, drinking water.",
+        "issue": "Fused words near the start and “Him whom God shall make manifest” near the end. Uncertain subject of invalidation and no continuous syntax."
+      },
+      "F6A6BB4223": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "He erased delimitation and imitation from the book. This wronged one forbade the party of God from corruption and strife.",
+        "issue": "Complete coordinated objects in the first action and a named actor with object and complement in the second. Both concern restraints. Initial “learned something new” has unclear attachment."
+      },
+      "232EE87779": {
+        "q": 2,
+        "first": 13,
+        "last": 18,
+        "gloss": "She remembered that she had photographed her father, so she opened her messages.",
+        "issue": "A remembered action is followed by a consequence marked with “so,” with motivation unclear. The earlier gray blot is detached by an interrupted “to send it to.”"
+      },
+      "591C5E7DE1": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Before, or previously.",
+        "issue": "Temporal phrase only."
+      },
+      "67E5282F01": {
+        "q": 0,
+        "first": 0,
+        "last": 0,
+        "gloss": "Among the people, tongue, submissions, invalidity, essence of knowledge.",
+        "issue": "Recognizable bits separated by unresolved particles and relative markers. No secure statement."
+      },
+      "A24AB52D4D": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "On the pretext that “I am taking it in trust,” he himself plunders. He seized all the property of the late departed, cash and goods.",
+        "issue": "Trust pretext connects to pillage and the seizure specifies its object. Unattached opening “a name” or “a certain person.”"
+      },
+      "7BACEA2845": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Majesty surges in their luminous heart. Holy rivers, traces of thirst on lips, their hearts flowing.",
+        "issue": "Opening image interpretable. Subsequent “and from,” thousands and “but” leave the images disordered."
+      },
+      "0C00282B08": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Eye, hearing, chest, tongue, foot/man, heart.",
+        "issue": "List of organs or faculties."
+      }
+    }
+  },
+  "note": "Overlapping spans only. A shared interpretation also needs agreement on semantic relations. Repeated pieces count in every comparison in which they occur."
+}

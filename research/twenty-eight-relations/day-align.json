@@ -1,0 +1,69 @@
+{
+  "centers": {
+    "book_given": {
+      "at": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      "best_allowed": 2,
+      "best_unambiguous": 2,
+      "n": 115
+    },
+    "book_reversed": {
+      "at": [
+        [
+          1,
+          8
+        ]
+      ],
+      "best_allowed": 3,
+      "best_unambiguous": 2,
+      "n": 115
+    },
+    "register_given": {
+      "at": [
+        [
+          1,
+          8
+        ]
+      ],
+      "best_allowed": 3,
+      "best_unambiguous": 2,
+      "n": 115
+    },
+    "register_reversed": {
+      "at": [
+        [
+          1,
+          8
+        ]
+      ],
+      "best_allowed": 3,
+      "best_unambiguous": 2,
+      "n": 115
+    }
+  },
+  "gap_allowed": 5,
+  "posthoc": [
+    "14",
+    "2",
+    "3",
+    "2",
+    "4"
+  ],
+  "practice": "41324",
+  "readers": {
+    "1": "42324",
+    "2": "42324"
+  }
+}

@@ -1,0 +1,1269 @@
+{
+  "written": {
+    "source": {
+      "volumes": {
+        "DR": {
+          "numbered": 522,
+          "eligible_paragraphs": 514,
+          "units": 1183,
+          "retained": 1140,
+          "joined_words": 25972,
+          "duplicate": 43,
+          "omission": 7,
+          "unfinished": 1
+        },
+        "CB": {
+          "numbered": 197,
+          "unfinished": 34,
+          "eligible_paragraphs": 162,
+          "units": 399,
+          "retained": 399,
+          "joined_words": 8609,
+          "numeral": 1
+        },
+        "TU": {
+          "numbered": 121,
+          "eligible_paragraphs": 121,
+          "units": 121,
+          "retained": 121,
+          "joined_words": 7890
+        }
+      },
+      "unknown": {},
+      "panels": {
+        "A": {
+          "works": 44,
+          "units": 1183,
+          "unique": 1140,
+          "consecutive": 1052,
+          "text_sha256": "5099bcca480de83298875448b73d4a07b0613ee13135a99133c0fce61079c1fc"
+        },
+        "B": {
+          "works": 11,
+          "units": 520,
+          "unique": 520,
+          "consecutive": 472,
+          "text_sha256": "1f901dad36976dee077eb3926ecc2003018f119273e532366ca6121702c783db"
+        }
+      }
+    },
+    "A": {
+      "rows": 1140,
+      "links": 1052,
+      "opportunities": {
+        "equal": 627094,
+        "double": 532910,
+        "step": 532910,
+        "triple": 221805980
+      },
+      "ordinary": {
+        "equal": 56,
+        "double": 0,
+        "step": 59,
+        "triple": 1
+      },
+      "near": {
+        "1": 99,
+        "2": 104,
+        "3": 87,
+        "4": 118,
+        "5": 103
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 56,
+          "mean": 40.502550255025504,
+          "q025_50_975": [
+            26.0,
+            40.0,
+            58.04999999999927
+          ],
+          "more": 385,
+          "ties": 67,
+          "n": 9999,
+          "p": 0.0453
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.004800480048004801,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 48,
+          "ties": 9951,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 59,
+          "mean": 45.04900490049005,
+          "q025_50_975": [
+            29.0,
+            45.0,
+            64.0
+          ],
+          "more": 615,
+          "ties": 117,
+          "n": 9999,
+          "p": 0.0733
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 1.205920592059206,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            4.0
+          ],
+          "more": 3166,
+          "ties": 3498,
+          "n": 9999,
+          "p": 0.6665
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 56,
+          "mean": 20.45014501450145,
+          "q025_50_975": [
+            9.0,
+            19.0,
+            38.0
+          ],
+          "more": 2,
+          "ties": 1,
+          "n": 9999,
+          "p": 0.0004
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.0007000700070007,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 7,
+          "ties": 9992,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 59,
+          "mean": 24.746374637463745,
+          "q025_50_975": [
+            11.0,
+            24.0,
+            44.0
+          ],
+          "more": 9,
+          "ties": 4,
+          "n": 9999,
+          "p": 0.0014
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 0.30753075307530753,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "more": 462,
+          "ties": 2002,
+          "n": 9999,
+          "p": 0.2465
+        }
+      }
+    },
+    "B": {
+      "rows": 520,
+      "links": 472,
+      "opportunities": {
+        "equal": 103144,
+        "double": 85330,
+        "step": 85330,
+        "triple": 10895684
+      },
+      "ordinary": {
+        "equal": 2,
+        "double": 0,
+        "step": 10,
+        "triple": 0
+      },
+      "near": {
+        "1": 14,
+        "2": 20,
+        "3": 5,
+        "4": 8,
+        "5": 14
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 2,
+          "mean": 3.926992699269927,
+          "q025_50_975": [
+            1.0,
+            4.0,
+            9.0
+          ],
+          "more": 7427,
+          "ties": 1511,
+          "n": 9999,
+          "p": 0.8939
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00040004000400040005,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 4,
+          "ties": 9995,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 10,
+          "mean": 5.426342634263427,
+          "q025_50_975": [
+            1.0,
+            5.0,
+            11.0
+          ],
+          "more": 313,
+          "ties": 308,
+          "n": 9999,
+          "p": 0.0622
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.019101910191019103,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 180,
+          "ties": 9819,
+          "n": 9999,
+          "p": 1.0
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 2,
+          "mean": 2.1144114411441146,
+          "q025_50_975": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "more": 3534,
+          "ties": 2522,
+          "n": 9999,
+          "p": 0.6057
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00010001000100010001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 1,
+          "ties": 9998,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 10,
+          "mean": 3.1885188518851884,
+          "q025_50_975": [
+            0.0,
+            3.0,
+            8.0
+          ],
+          "more": 24,
+          "ties": 21,
+          "n": 9999,
+          "p": 0.0046
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.006600660066006601,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 65,
+          "ties": 9934,
+          "n": 9999,
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "shadda": {
+    "source": {
+      "volumes": {
+        "DR": {
+          "numbered": 522,
+          "eligible_paragraphs": 514,
+          "units": 1183,
+          "retained": 1140,
+          "joined_words": 25972,
+          "duplicate": 43,
+          "omission": 7,
+          "unfinished": 1
+        },
+        "CB": {
+          "numbered": 197,
+          "unfinished": 34,
+          "eligible_paragraphs": 162,
+          "units": 399,
+          "retained": 399,
+          "joined_words": 8609,
+          "numeral": 1
+        },
+        "TU": {
+          "numbered": 121,
+          "eligible_paragraphs": 121,
+          "units": 121,
+          "retained": 121,
+          "joined_words": 7890
+        }
+      },
+      "unknown": {},
+      "panels": {
+        "A": {
+          "works": 44,
+          "units": 1183,
+          "unique": 1140,
+          "consecutive": 1052,
+          "text_sha256": "5099bcca480de83298875448b73d4a07b0613ee13135a99133c0fce61079c1fc"
+        },
+        "B": {
+          "works": 11,
+          "units": 520,
+          "unique": 520,
+          "consecutive": 472,
+          "text_sha256": "1f901dad36976dee077eb3926ecc2003018f119273e532366ca6121702c783db"
+        }
+      }
+    },
+    "A": {
+      "rows": 1140,
+      "links": 1052,
+      "opportunities": {
+        "equal": 627094,
+        "double": 532910,
+        "step": 532910,
+        "triple": 221805980
+      },
+      "ordinary": {
+        "equal": 56,
+        "double": 0,
+        "step": 68,
+        "triple": 1
+      },
+      "near": {
+        "1": 119,
+        "2": 103,
+        "3": 101,
+        "4": 100,
+        "5": 93
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 56,
+          "mean": 38.257425742574256,
+          "q025_50_975": [
+            24.0,
+            38.0,
+            55.0
+          ],
+          "more": 184,
+          "ties": 53,
+          "n": 9999,
+          "p": 0.0238
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.004100410041004101,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 41,
+          "ties": 9958,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 68,
+          "mean": 42.6955695569557,
+          "q025_50_975": [
+            28.0,
+            42.0,
+            61.0
+          ],
+          "more": 39,
+          "ties": 12,
+          "n": 9999,
+          "p": 0.0052
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 1.05990599059906,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            4.0
+          ],
+          "more": 2701,
+          "ties": 3486,
+          "n": 9999,
+          "p": 0.6188
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 56,
+          "mean": 19.450445044504452,
+          "q025_50_975": [
+            8.0,
+            18.0,
+            36.0
+          ],
+          "more": 1,
+          "ties": 1,
+          "n": 9999,
+          "p": 0.0003
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.0021002100210021,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 21,
+          "ties": 9978,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 68,
+          "mean": 23.454845484548454,
+          "q025_50_975": [
+            11.0,
+            22.0,
+            42.0
+          ],
+          "more": 0,
+          "ties": 1,
+          "n": 9999,
+          "p": 0.0002
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 0.2925292529252925,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "more": 400,
+          "ties": 1979,
+          "n": 9999,
+          "p": 0.238
+        }
+      }
+    },
+    "B": {
+      "rows": 520,
+      "links": 472,
+      "opportunities": {
+        "equal": 103144,
+        "double": 85330,
+        "step": 85330,
+        "triple": 10895684
+      },
+      "ordinary": {
+        "equal": 3,
+        "double": 0,
+        "step": 10,
+        "triple": 0
+      },
+      "near": {
+        "1": 17,
+        "2": 10,
+        "3": 14,
+        "4": 6,
+        "5": 9
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 3,
+          "mean": 3.7922792279227924,
+          "q025_50_975": [
+            0.0,
+            4.0,
+            8.0
+          ],
+          "more": 5162,
+          "ties": 2025,
+          "n": 9999,
+          "p": 0.7188
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00030003000300030005,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 3,
+          "ties": 9996,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 10,
+          "mean": 5.396339633963397,
+          "q025_50_975": [
+            1.0,
+            5.0,
+            11.0
+          ],
+          "more": 344,
+          "ties": 320,
+          "n": 9999,
+          "p": 0.0665
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.018001800180018002,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 179,
+          "ties": 9820,
+          "n": 9999,
+          "p": 1.0
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 3,
+          "mean": 2.0684068406840685,
+          "q025_50_975": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "more": 1661,
+          "ties": 1672,
+          "n": 9999,
+          "p": 0.3334
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00010001000100010001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 1,
+          "ties": 9998,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 10,
+          "mean": 3.1444144414441446,
+          "q025_50_975": [
+            0.0,
+            3.0,
+            8.0
+          ],
+          "more": 27,
+          "ties": 35,
+          "n": 9999,
+          "p": 0.0063
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.0054005400540054005,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 54,
+          "ties": 9945,
+          "n": 9999,
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "seat": {
+    "source": {
+      "volumes": {
+        "DR": {
+          "numbered": 522,
+          "eligible_paragraphs": 514,
+          "units": 1183,
+          "retained": 1140,
+          "joined_words": 25972,
+          "duplicate": 43,
+          "omission": 7,
+          "unfinished": 1
+        },
+        "CB": {
+          "numbered": 197,
+          "unfinished": 34,
+          "eligible_paragraphs": 162,
+          "units": 399,
+          "retained": 399,
+          "joined_words": 8609,
+          "numeral": 1
+        },
+        "TU": {
+          "numbered": 121,
+          "eligible_paragraphs": 121,
+          "units": 121,
+          "retained": 121,
+          "joined_words": 7890
+        }
+      },
+      "unknown": {},
+      "panels": {
+        "A": {
+          "works": 44,
+          "units": 1183,
+          "unique": 1140,
+          "consecutive": 1052,
+          "text_sha256": "5099bcca480de83298875448b73d4a07b0613ee13135a99133c0fce61079c1fc"
+        },
+        "B": {
+          "works": 11,
+          "units": 520,
+          "unique": 520,
+          "consecutive": 472,
+          "text_sha256": "1f901dad36976dee077eb3926ecc2003018f119273e532366ca6121702c783db"
+        }
+      }
+    },
+    "A": {
+      "rows": 1140,
+      "links": 1052,
+      "opportunities": {
+        "equal": 627094,
+        "double": 532910,
+        "step": 532910,
+        "triple": 221805980
+      },
+      "ordinary": {
+        "equal": 56,
+        "double": 0,
+        "step": 52,
+        "triple": 1
+      },
+      "near": {
+        "1": 112,
+        "2": 101,
+        "3": 99,
+        "4": 106,
+        "5": 109
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 56,
+          "mean": 40.62786278627863,
+          "q025_50_975": [
+            26.0,
+            40.0,
+            58.0
+          ],
+          "more": 360,
+          "ties": 93,
+          "n": 9999,
+          "p": 0.0454
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.0058005800580058,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 58,
+          "ties": 9941,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 52,
+          "mean": 45.128912891289126,
+          "q025_50_975": [
+            29.0,
+            45.0,
+            64.0
+          ],
+          "more": 1972,
+          "ties": 298,
+          "n": 9999,
+          "p": 0.2271
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 1.2115211521152116,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            4.0
+          ],
+          "more": 3204,
+          "ties": 3418,
+          "n": 9999,
+          "p": 0.6623
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 56,
+          "mean": 20.527052705270528,
+          "q025_50_975": [
+            9.0,
+            20.0,
+            38.0
+          ],
+          "more": 4,
+          "ties": 2,
+          "n": 9999,
+          "p": 0.0007
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.0019001900190019003,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 19,
+          "ties": 9980,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 52,
+          "mean": 24.724772477247726,
+          "q025_50_975": [
+            11.0,
+            24.0,
+            44.0
+          ],
+          "more": 39,
+          "ties": 10,
+          "n": 9999,
+          "p": 0.005
+        },
+        "triple": {
+          "observed": 1,
+          "mean": 0.3124312431243124,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "more": 465,
+          "ties": 2008,
+          "n": 9999,
+          "p": 0.2474
+        }
+      }
+    },
+    "B": {
+      "rows": 520,
+      "links": 472,
+      "opportunities": {
+        "equal": 103144,
+        "double": 85330,
+        "step": 85330,
+        "triple": 10895684
+      },
+      "ordinary": {
+        "equal": 1,
+        "double": 0,
+        "step": 4,
+        "triple": 0
+      },
+      "near": {
+        "1": 11,
+        "2": 11,
+        "3": 5,
+        "4": 11,
+        "5": 12
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 1,
+          "mean": 3.901090109010901,
+          "q025_50_975": [
+            0.0,
+            4.0,
+            9.0
+          ],
+          "more": 8887,
+          "ties": 861,
+          "n": 9999,
+          "p": 0.9749
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00020002000200020003,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 2,
+          "ties": 9997,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 4,
+          "mean": 5.408740874087409,
+          "q025_50_975": [
+            1.0,
+            5.0,
+            11.0
+          ],
+          "more": 6045,
+          "ties": 1540,
+          "n": 9999,
+          "p": 0.7586
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.018001800180018002,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 174,
+          "ties": 9825,
+          "n": 9999,
+          "p": 1.0
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 1,
+          "mean": 2.1228122812281227,
+          "q025_50_975": [
+            0.0,
+            2.0,
+            6.0
+          ],
+          "more": 6085,
+          "ties": 2523,
+          "n": 9999,
+          "p": 0.8609
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00010001000100010001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 1,
+          "ties": 9998,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 4,
+          "mean": 3.2035203520352034,
+          "q025_50_975": [
+            0.0,
+            3.0,
+            8.0
+          ],
+          "more": 2300,
+          "ties": 1658,
+          "n": 9999,
+          "p": 0.3959
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.005900590059005901,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 59,
+          "ties": 9940,
+          "n": 9999,
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "paragraph": {
+    "source": {
+      "volumes": {
+        "DR": {
+          "numbered": 522,
+          "eligible_paragraphs": 514,
+          "units": 514,
+          "retained": 514,
+          "joined_words": 25972,
+          "omission": 7,
+          "unfinished": 1
+        },
+        "CB": {
+          "numbered": 197,
+          "unfinished": 34,
+          "eligible_paragraphs": 162,
+          "units": 162,
+          "retained": 162,
+          "joined_words": 8609,
+          "numeral": 1
+        },
+        "TU": {
+          "numbered": 121,
+          "eligible_paragraphs": 121,
+          "units": 121,
+          "retained": 121,
+          "joined_words": 7890
+        }
+      },
+      "unknown": {},
+      "panels": {
+        "A": {
+          "works": 44,
+          "units": 514,
+          "unique": 514,
+          "consecutive": 467,
+          "text_sha256": "4de18d9d1427f81a6195ce90bf98724f09f99f0b8461bfb4c957a1eb4a42c7d7"
+        },
+        "B": {
+          "works": 11,
+          "units": 283,
+          "unique": 283,
+          "consecutive": 235,
+          "text_sha256": "070e8df25b71e23039f1558a5b78f75c5bc7b14eb6c8c4f4a13f517642030295"
+        }
+      }
+    },
+    "A": {
+      "rows": 514,
+      "links": 467,
+      "opportunities": {
+        "equal": 127214,
+        "double": 104682,
+        "step": 104682,
+        "triple": 20204348
+      },
+      "ordinary": {
+        "equal": 9,
+        "double": 0,
+        "step": 7,
+        "triple": 0
+      },
+      "near": {
+        "1": 4,
+        "2": 7,
+        "3": 2,
+        "4": 9,
+        "5": 10
+      },
+      "step_continuations": 0,
+      "longest_equal": 1,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 9,
+          "mean": 2.8363836383638366,
+          "q025_50_975": [
+            0.0,
+            3.0,
+            7.0
+          ],
+          "more": 12,
+          "ties": 23,
+          "n": 9999,
+          "p": 0.0036
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00030003000300030005,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 3,
+          "ties": 9996,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 7,
+          "mean": 5.744174417441744,
+          "q025_50_975": [
+            2.0,
+            6.0,
+            11.0
+          ],
+          "more": 2230,
+          "ties": 1277,
+          "n": 9999,
+          "p": 0.3508
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.011501150115011502,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 113,
+          "ties": 9886,
+          "n": 9999,
+          "p": 1.0
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 9,
+          "mean": 1.4705470547054706,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            4.0
+          ],
+          "more": 1,
+          "ties": 1,
+          "n": 9999,
+          "p": 0.0003
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00010001000100010001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 1,
+          "ties": 9998,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 7,
+          "mean": 3.1955195519551953,
+          "q025_50_975": [
+            0.0,
+            3.0,
+            8.0
+          ],
+          "more": 289,
+          "ties": 348,
+          "n": 9999,
+          "p": 0.0638
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.002000200020002,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 20,
+          "ties": 9979,
+          "n": 9999,
+          "p": 1.0
+        }
+      }
+    },
+    "B": {
+      "rows": 283,
+      "links": 235,
+      "opportunities": {
+        "equal": 32842,
+        "double": 22772,
+        "step": 22772,
+        "triple": 2078582
+      },
+      "ordinary": {
+        "equal": 0,
+        "double": 0,
+        "step": 2,
+        "triple": 0
+      },
+      "near": {
+        "1": 4,
+        "2": 1,
+        "3": 4,
+        "4": 1,
+        "5": 0
+      },
+      "step_continuations": 0,
+      "longest_equal": 0,
+      "longest_step": 2,
+      "matched": {
+        "equal": {
+          "observed": 0,
+          "mean": 0.7090709070907091,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "more": 5045,
+          "ties": 4954,
+          "n": 9999,
+          "p": 1.0
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.00010001000100010001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 1,
+          "ties": 9998,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 2,
+          "mean": 0.7745774577457746,
+          "q025_50_975": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "more": 439,
+          "ties": 1384,
+          "n": 9999,
+          "p": 0.1824
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.0013001300130013002,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 13,
+          "ties": 9986,
+          "n": 9999,
+          "p": 1.0
+        }
+      },
+      "unrestricted": {
+        "equal": {
+          "observed": 0,
+          "mean": 0.3765376537653765,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "more": 3099,
+          "ties": 6900,
+          "n": 9999,
+          "p": 1.0
+        },
+        "double": {
+          "observed": 0,
+          "mean": 0.0,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 0,
+          "ties": 9999,
+          "n": 9999,
+          "p": 1.0
+        },
+        "step": {
+          "observed": 2,
+          "mean": 0.45814581458145814,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "more": 132,
+          "ties": 655,
+          "n": 9999,
+          "p": 0.0788
+        },
+        "triple": {
+          "observed": 0,
+          "mean": 0.0006000600060006001,
+          "q025_50_975": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "more": 6,
+          "ties": 9993,
+          "n": 9999,
+          "p": 1.0
+        }
+      }
+    }
+  }
+}

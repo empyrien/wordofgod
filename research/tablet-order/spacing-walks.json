@@ -1,0 +1,188 @@
+{
+  "training": {
+    "tokens": {
+      "BB.ar": 1203373,
+      "BB.fa": 99420,
+      "AB.fa": 1315044,
+      "AB.ar": 276852
+    },
+    "paragraphs": 49140,
+    "pairs": {
+      "ar": 1455598,
+      "fa": 1389951
+    }
+  },
+  "letters/after": {
+    "walks": {
+      "all": {
+        "longest": 3,
+        "paths": 0,
+        "histogram": {
+          "1": 10999,
+          "2": 634,
+          "3": 25
+        }
+      },
+      "multiple": {
+        "longest": 3,
+        "paths": 0,
+        "histogram": {
+          "1": 11571,
+          "2": 86,
+          "3": 1
+        }
+      }
+    },
+    "screen": {
+      "eligible": 0
+    },
+    "tests": {},
+    "chosen": []
+  },
+  "letters/before": {
+    "walks": {
+      "all": {
+        "longest": 3,
+        "paths": 0,
+        "histogram": {
+          "1": 10999,
+          "2": 634,
+          "3": 25
+        }
+      },
+      "multiple": {
+        "longest": 3,
+        "paths": 0,
+        "histogram": {
+          "1": 11571,
+          "2": 86,
+          "3": 1
+        }
+      }
+    },
+    "screen": {
+      "eligible": 0
+    },
+    "tests": {},
+    "chosen": []
+  },
+  "words/after": {
+    "walks": {
+      "all": {
+        "longest": 6,
+        "paths": 1,
+        "histogram": {
+          "1": 10288,
+          "2": 1059,
+          "3": 240,
+          "4": 60,
+          "5": 10,
+          "6": 1
+        }
+      },
+      "multiple": {
+        "longest": 6,
+        "paths": 1,
+        "histogram": {
+          "1": 10426,
+          "2": 939,
+          "3": 223,
+          "4": 59,
+          "5": 10,
+          "6": 1
+        }
+      }
+    },
+    "screen": {
+      "eligible": 0
+    },
+    "tests": {},
+    "chosen": []
+  },
+  "words/before": {
+    "walks": {
+      "all": {
+        "longest": 6,
+        "paths": 1,
+        "histogram": {
+          "1": 10288,
+          "2": 1059,
+          "3": 240,
+          "4": 60,
+          "5": 10,
+          "6": 1
+        }
+      },
+      "multiple": {
+        "longest": 6,
+        "paths": 1,
+        "histogram": {
+          "1": 10426,
+          "2": 939,
+          "3": 223,
+          "4": 59,
+          "5": 10,
+          "6": 1
+        }
+      }
+    },
+    "screen": {
+      "eligible": 2,
+      "distinct": 1,
+      "best": [
+        "all/BH07509"
+      ],
+      "longest": [
+        "all/BH07509"
+      ]
+    },
+    "tests": {
+      "mean": {
+        "observed": 1.5458942,
+        "expected": -0.09682022972222222,
+        "score": 7729471,
+        "ties": 6,
+        "p": 0.12777777777777777
+      },
+      "maximum": {
+        "observed": 1.5458942,
+        "expected": -0.09682022972222222,
+        "score": 7729471,
+        "ties": 6,
+        "p": 0.12777777777777777
+      }
+    },
+    "chosen": [
+      "all/BH07509",
+      "multiple/BH07509"
+    ]
+  },
+  "holm": {
+    "words/before/maximum": 0.25555555555555554,
+    "words/before/mean": 0.25555555555555554
+  },
+  "blind": {
+    "count": 4,
+    "sheets": {
+      "1": {
+        "sha": "6ae639e35a6a1cc0da84bcd71c69bc576f5935b29d3084103189c08f88ae8c0a",
+        "order": [
+          "B88B0D",
+          "2119A8",
+          "ADB999",
+          "0EAFC2"
+        ]
+      },
+      "2": {
+        "sha": "3d0eaf7f065da0516aaefa3ac8c0f0b1e8be408db50c2d9d469f9d0256e597bd",
+        "order": [
+          "B88B0D",
+          "2119A8",
+          "0EAFC2",
+          "ADB999"
+        ]
+      }
+    },
+    "commitment": "ec5ce038da07080a8db45afbe597058dea0010f807c9bddfce501ea9921ba957"
+  }
+}

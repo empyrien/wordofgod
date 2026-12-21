@@ -1,0 +1,558 @@
+{
+  "aqa": {
+    "order": {
+      "info": {
+        "bags": 36,
+        "pairs": 77,
+        "multi": 50,
+        "variable": 8,
+        "variable_same": 7
+      },
+      "comparison": {
+        "observed": 76.0,
+        "null": 74.22762276227623,
+        "sd": 1.2836501996608887,
+        "p": 0.1637,
+        "ties": 1386
+      }
+    },
+    "paired": {
+      "records": 775,
+      "comparison": {
+        "covered": 56,
+        "empty": 14,
+        "agree": 49,
+        "present": 42,
+        "same_nonempty": 35,
+        "reordered": 0
+      },
+      "pairs": {
+        "both": {
+          "retained": 1,
+          "total": 9,
+          "neither": 8
+        },
+        "either": {
+          "neither": 85,
+          "total": 92,
+          "retained": 6,
+          "lost": 1
+        }
+      }
+    },
+    "inspection": [
+      {
+        "pin": "BH09318",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 452,
+        "official": null
+      },
+      {
+        "pin": "BH00338",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 453,
+        "official": null
+      },
+      {
+        "pin": "BH00036",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 463,
+        "official": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ]
+      },
+      {
+        "pin": "BH00790",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 499,
+        "official": null
+      },
+      {
+        "pin": "BH00114",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 503,
+        "official": null
+      },
+      {
+        "pin": "BH05775",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 523,
+        "official": null
+      },
+      {
+        "pin": "BH00229",
+        "inventory": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "combined_pdf": 524,
+        "official": null
+      },
+      {
+        "pin": "BH06575",
+        "inventory": [
+          "الاعظم",
+          "الاقدس",
+          "العلي",
+          "الابهي",
+          "العالم"
+        ],
+        "printed_invocation": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي"
+        ],
+        "printed_ten": [
+          "الاقدس",
+          "الاعظم",
+          "العلي",
+          "الابهي",
+          "العالم"
+        ],
+        "combined_pdf": 537,
+        "official": null
+      }
+    ],
+    "original/base": {
+      "pairs": 605,
+      "match": {
+        "observed": 62.0,
+        "null": 28.23722372237224,
+        "sd": 4.375893666165926,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 4.655165516551655,
+        "sd": 0.993478620848994,
+        "p": 0.0746,
+        "ties": 745
+      }
+    },
+    "original/tight": {
+      "pairs": 420,
+      "match": {
+        "observed": 47.0,
+        "null": 32.52585258525853,
+        "sd": 3.4965024329460186,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 7.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    },
+    "available/base": {
+      "pairs": 605,
+      "match": {
+        "observed": 62.0,
+        "null": 28.23722372237224,
+        "sd": 4.375893666165926,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 4.582558255825583,
+        "sd": 1.0721356087071934,
+        "p": 0.0746,
+        "ties": 745
+      }
+    },
+    "available/tight": {
+      "pairs": 413,
+      "match": {
+        "observed": 47.0,
+        "null": 32.393639363936394,
+        "sd": 3.5929868496565383,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 7.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    },
+    "print248/base": {
+      "pairs": 605,
+      "match": {
+        "observed": 62.0,
+        "null": 28.23722372237224,
+        "sd": 4.375893666165926,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 4.655165516551655,
+        "sd": 0.993478620848994,
+        "p": 0.0746,
+        "ties": 745
+      }
+    },
+    "print248/tight": {
+      "pairs": 420,
+      "match": {
+        "observed": 47.0,
+        "null": 32.52585258525853,
+        "sd": 3.4965024329460186,
+        "p": 0.0001,
+        "ties": 0
+      },
+      "longest": {
+        "observed": 7.0,
+        "null": 7.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    }
+  },
+  "prayers": {
+    "order": {
+      "info": {
+        "bags": 5,
+        "pairs": 36,
+        "multi": 35,
+        "variable": 1,
+        "variable_same": 1
+      },
+      "comparison": {
+        "observed": 36.0,
+        "null": 35.333333333333336,
+        "sd": 0.4714045207910317,
+        "p": 0.3334,
+        "ties": 3333
+      }
+    },
+    "paired": {
+      "records": 380,
+      "comparison": {
+        "covered": 16,
+        "empty": 1,
+        "agree": 14,
+        "present": 13,
+        "same_nonempty": 13,
+        "reordered": 0
+      },
+      "pairs": {
+        "both": {
+          "neither": 1,
+          "total": 1
+        },
+        "either": {
+          "neither": 21,
+          "total": 21
+        }
+      }
+    },
+    "original/base": {
+      "pairs": 283,
+      "match": {
+        "observed": 35.0,
+        "null": 34.256825682568255,
+        "sd": 1.8380383573845225,
+        "p": 0.4166,
+        "ties": 1758
+      },
+      "longest": {
+        "observed": 22.0,
+        "null": 19.22102210221022,
+        "sd": 4.173211675074731,
+        "p": 0.2229,
+        "ties": 560
+      }
+    },
+    "original/tight": {
+      "pairs": 185,
+      "match": {
+        "observed": 34.0,
+        "null": 34.74417441744174,
+        "sd": 1.4244868311974048,
+        "p": 0.8067,
+        "ties": 2678
+      },
+      "longest": {
+        "observed": 22.0,
+        "null": 22.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    },
+    "available/base": {
+      "pairs": 283,
+      "match": {
+        "observed": 35.0,
+        "null": 34.256825682568255,
+        "sd": 1.8380383573845225,
+        "p": 0.4166,
+        "ties": 1758
+      },
+      "longest": {
+        "observed": 22.0,
+        "null": 19.22102210221022,
+        "sd": 4.173211675074731,
+        "p": 0.2229,
+        "ties": 560
+      }
+    },
+    "available/tight": {
+      "pairs": 184,
+      "match": {
+        "observed": 34.0,
+        "null": 34.75037503750375,
+        "sd": 1.4284598906258617,
+        "p": 0.8007,
+        "ties": 2578
+      },
+      "longest": {
+        "observed": 22.0,
+        "null": 22.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    }
+  },
+  "official": {
+    "order": {
+      "info": {
+        "bags": 4,
+        "pairs": 4,
+        "multi": 1,
+        "variable": 1,
+        "variable_same": 1
+      },
+      "comparison": {
+        "observed": 4.0,
+        "null": 3.722172217221722,
+        "sd": 0.44792801418842276,
+        "p": 0.7222,
+        "ties": 7221
+      }
+    }
+  },
+  "archive": {
+    "order": {
+      "info": {
+        "bags": 34,
+        "pairs": 90,
+        "multi": 33,
+        "variable": 2,
+        "variable_same": 1
+      },
+      "comparison": {
+        "observed": 89.0,
+        "null": 89.04330433043305,
+        "sd": 0.6541159753921132,
+        "p": 0.8068,
+        "ties": 5702
+      }
+    },
+    "paired": {
+      "records": 2376,
+      "comparison": {},
+      "pairs": {
+        "both": {},
+        "either": {}
+      }
+    },
+    "original/base": {
+      "pairs": 1328,
+      "match": {
+        "observed": 73.0,
+        "null": 58.87538753875388,
+        "sd": 4.484293051947688,
+        "p": 0.0019,
+        "ties": 9
+      },
+      "longest": {
+        "observed": 18.0,
+        "null": 12.96119611961196,
+        "sd": 3.33565691733247,
+        "p": 0.0696,
+        "ties": 695
+      }
+    },
+    "original/tight": {
+      "pairs": 504,
+      "match": {
+        "observed": 46.0,
+        "null": 47.494349434943494,
+        "sd": 1.7549504435776448,
+        "p": 0.874,
+        "ties": 1671
+      },
+      "longest": {
+        "observed": 18.0,
+        "null": 18.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    },
+    "available/base": {
+      "pairs": 1328,
+      "match": {
+        "observed": 73.0,
+        "null": 58.87538753875388,
+        "sd": 4.484293051947688,
+        "p": 0.0019,
+        "ties": 9
+      },
+      "longest": {
+        "observed": 18.0,
+        "null": 12.96119611961196,
+        "sd": 3.33565691733247,
+        "p": 0.0696,
+        "ties": 695
+      }
+    },
+    "available/tight": {
+      "pairs": 504,
+      "match": {
+        "observed": 46.0,
+        "null": 47.494349434943494,
+        "sd": 1.7549504435776448,
+        "p": 0.874,
+        "ties": 1671
+      },
+      "longest": {
+        "observed": 18.0,
+        "null": 18.0,
+        "sd": 0.0,
+        "p": 1.0,
+        "ties": 9999
+      }
+    }
+  }
+}

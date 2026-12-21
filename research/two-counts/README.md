@@ -32,6 +32,8 @@ Do not reduce everything to one digit. It would erase precisely the distinction 
 
 ## Checks that failed
 
+**Later reading of 328.** Our prediction of 454 below still misses. The [six-letter exposition and return after the prayer](https://github.com/empyrien/wordofgod/blob/dd255f0fefe429df237bab8e73b81fddb3683bf4/research/third-word/README.md) now favor الرحمن as the subject. Azal had already proposed leaving out its initial alif. The number 328 appears in both manuscripts. The precise counting instruction remains unresolved.
+
 At [Princeton f. 61r on the left](https://iiif-cloud.princeton.edu/iiif/2/b3%2F26%2F3c%2Fb3263cf2e8824e1e989677c902bdffad%2Fintermediate_file/full/full/0/default.jpg) the written number at Muḥammad on line 7 looks like 1902. It does not verify our **92**. The Cambridge transcription has 92, the inventory 921. Line 11 gives separate letters but we could not find the four predicted figures 4, 8, 4, 4 under them. A reading of 353 at Jaʿfar on line 13 and 135 and 27 at Fáṭimih near line 19 agrees. [The next canvas](https://iiif-cloud.princeton.edu/iiif/2/ed%2F9e%2F7e%2Fed9e7ea12faa49b5822b854758d03450%2Fintermediate_file/full/full/0/default.jpg) repeats the spread. [Volume manifest](https://figgy.princeton.edu/iiif/lookup/ark:/88435/k0698c639).
 
 The [next forecasts](forecast.md) used excerpts with digits removed. The material was already known in part. These were targeted reading tests.

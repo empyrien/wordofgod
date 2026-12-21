@@ -1,5 +1,7 @@
 # Is a doubled letter counted once or twice?
 
+**Reproduction note.** [Freeze the earlier source index](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/doubled-letters/replay.md) when rerunning the two searches. Otherwise the evidence links in newer files change which examples are treated as new. For the unresolved name calculation see [the later title comparison](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md). The historical scores below are retained.
+
 Before a number is computed for a word, a reader has to decide how to count a letter that is written once and pronounced twice. The mark for this is the shadda, as in محمّد, Muḥammad, or حقّ, truth. [Frontier 7](../frontiers.md) asks that the choice be fixed before any decoding rule is tried. The Báb names it himself twice. In the *Persian Bayán* VI.7 he gives للّه as 95, which [needs a third lām](../persian-bayan-vi-7.md). In BB00043 ¶4 he gives the number of «لله» “if the doubled Lám is not counted” as 65. This study asks which count the two authors use when they do not say.
 
 **Result: the doubled letter counts once, as written. This holds at 25 of the 26 places where a stated number decides it. The planned test could not be run, because new stated numbers are rare.**
@@ -91,4 +93,4 @@ Until this date both searches collected the “seen” places from whatever the 
 
 [`protocol.md`](protocol.md) · [`doubled.py`](doubled.py) and [`stage2.py`](stage2.py), the two searches · [`make_kit.py`](make_kit.py) and [`reader-instructions.md`](reader-instructions.md), the readers’ kit · [`reader-items.md`](reader-items.md), [`reader-key.json`](reader-key.json), [`stage2-items.md`](stage2-items.md) and [`stage2-key.json`](stage2-key.json), what the readers saw and the key · [`readings.csv`](readings.csv) and [`stage2-readings.csv`](stage2-readings.csv), every answer of the four readers · [`census.py`](census.py), [`census.csv`](census.csv) · [`score.py`](score.py), [`result.json`](result.json) · [`lexicon.json`](lexicon.json), the doubled stems of stage 2.
 
-To reproduce: `python3 doubled.py COLLECTION`, `python3 stage2.py COLLECTION`, `python3 make_kit.py COLLECTION`, `python3 census.py`, `python3 score.py`. Here COLLECTION is `PI_browser/data/collection` at the pinned commit.
+For a stable reproduction run `python3 -B replay.py COLLECTION`. See the [replay note](replay.md) for the fixed index, the earlier command sequence’s dependence on the changing repository, and the checks on the reader keys. COLLECTION is `PI_browser/data/collection` at the pinned commit.

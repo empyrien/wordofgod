@@ -1,0 +1,5331 @@
+{
+  "model": "gpt-6.2-sol",
+  "sessions": 4,
+  "note": "Separate AI sessions with shared training. The original and altered prose versions are in different panels and judged by different readers. The local variants and the candidate are visible together. Ratings are literal reader observations, including possible disagreements with the stated rubric. A partial span does not account for the rest of the words.",
+  "results": {
+    "a8": {
+      "focal": 3,
+      "by_kind": {
+        "ordinary": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 9,
+          "equal": 9,
+          "distribution": [
+            0,
+            0,
+            3,
+            9
+          ]
+        },
+        "swap": {
+          "n": 7,
+          "ge2": 2,
+          "ge_focal": 0,
+          "equal": 0,
+          "distribution": [
+            0,
+            5,
+            2,
+            0
+          ]
+        },
+        "switched": {
+          "n": 12,
+          "ge2": 6,
+          "ge_focal": 3,
+          "equal": 3,
+          "distribution": [
+            0,
+            6,
+            3,
+            3
+          ]
+        },
+        "side": {
+          "n": 6,
+          "ge2": 0,
+          "ge_focal": 0,
+          "equal": 0,
+          "distribution": [
+            1,
+            5,
+            0,
+            0
+          ]
+        },
+        "reverse": {
+          "n": 1,
+          "ge2": 0,
+          "ge_focal": 0,
+          "equal": 0,
+          "distribution": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "focal": {
+          "n": 1,
+          "ge2": 1,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "a22": {
+      "focal": 2,
+      "by_kind": {
+        "swap": {
+          "n": 7,
+          "ge2": 7,
+          "ge_focal": 7,
+          "equal": 7,
+          "distribution": [
+            0,
+            0,
+            7,
+            0
+          ]
+        },
+        "ordinary": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 12,
+          "equal": 1,
+          "distribution": [
+            0,
+            0,
+            1,
+            11
+          ]
+        },
+        "switched": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 12,
+          "equal": 8,
+          "distribution": [
+            0,
+            0,
+            8,
+            4
+          ]
+        },
+        "side": {
+          "n": 6,
+          "ge2": 0,
+          "ge_focal": 0,
+          "equal": 0,
+          "distribution": [
+            0,
+            6,
+            0,
+            0
+          ]
+        },
+        "reverse": {
+          "n": 1,
+          "ge2": 0,
+          "ge_focal": 0,
+          "equal": 0,
+          "distribution": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "focal": {
+          "n": 1,
+          "ge2": 1,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "b8": {
+      "focal": 2,
+      "by_kind": {
+        "switched": {
+          "n": 12,
+          "ge2": 9,
+          "ge_focal": 9,
+          "equal": 6,
+          "distribution": [
+            0,
+            3,
+            6,
+            3
+          ]
+        },
+        "side": {
+          "n": 6,
+          "ge2": 1,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            0,
+            5,
+            1,
+            0
+          ]
+        },
+        "ordinary": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 12,
+          "equal": 1,
+          "distribution": [
+            0,
+            0,
+            1,
+            11
+          ]
+        },
+        "sample": {
+          "n": 8,
+          "ge2": 6,
+          "ge_focal": 6,
+          "equal": 6,
+          "distribution": [
+            0,
+            2,
+            6,
+            0
+          ]
+        },
+        "focal": {
+          "n": 1,
+          "ge2": 1,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "b22": {
+      "focal": 1,
+      "by_kind": {
+        "sample": {
+          "n": 8,
+          "ge2": 0,
+          "ge_focal": 8,
+          "equal": 8,
+          "distribution": [
+            0,
+            8,
+            0,
+            0
+          ]
+        },
+        "switched": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 12,
+          "equal": 0,
+          "distribution": [
+            0,
+            0,
+            5,
+            7
+          ]
+        },
+        "ordinary": {
+          "n": 12,
+          "ge2": 12,
+          "ge_focal": 12,
+          "equal": 0,
+          "distribution": [
+            0,
+            0,
+            0,
+            12
+          ]
+        },
+        "side": {
+          "n": 6,
+          "ge2": 0,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            5,
+            1,
+            0,
+            0
+          ]
+        },
+        "focal": {
+          "n": 1,
+          "ge2": 0,
+          "ge_focal": 1,
+          "equal": 1,
+          "distribution": [
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "prose": {
+    "8": {
+      "groups": {
+        "all": {
+          "n": 24,
+          "intact": 24,
+          "alternative": 15,
+          "wins": 15,
+          "ties": 9,
+          "same": 0
+        },
+        "historical": {
+          "n": 12,
+          "intact": 12,
+          "alternative": 10,
+          "wins": 5,
+          "ties": 7,
+          "same": 0
+        },
+        "composed": {
+          "n": 12,
+          "intact": 12,
+          "alternative": 5,
+          "wins": 10,
+          "ties": 2,
+          "same": 0
+        }
+      },
+      "cases": [
+        {
+          "case": "distance-BH00238",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00279",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00472",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00527",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00638",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00698",
+          "intact": 2,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00713",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00812",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00862",
+          "intact": 2,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00882",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH01050",
+          "intact": 2,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH11663",
+          "intact": 2,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P01",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P02",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-P03",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P04",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P05",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P06",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P07",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P08",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-P09",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P10",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P11",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        },
+        {
+          "case": "distance-P12",
+          "intact": 3,
+          "alternative": 1,
+          "same_words": false
+        }
+      ]
+    },
+    "22": {
+      "groups": {
+        "all": {
+          "n": 24,
+          "intact": 24,
+          "alternative": 24,
+          "wins": 12,
+          "ties": 12,
+          "same": 0
+        },
+        "historical": {
+          "n": 12,
+          "intact": 12,
+          "alternative": 12,
+          "wins": 4,
+          "ties": 8,
+          "same": 0
+        },
+        "composed": {
+          "n": 12,
+          "intact": 12,
+          "alternative": 12,
+          "wins": 8,
+          "ties": 4,
+          "same": 0
+        }
+      },
+      "cases": [
+        {
+          "case": "distance-BH00238",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00279",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00472",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00527",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00638",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00698",
+          "intact": 2,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00713",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00812",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00862",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH00882",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH01050",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-BH11663",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P01",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P02",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P03",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P04",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P05",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P06",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P07",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-P08",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-P09",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P10",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        },
+        {
+          "case": "distance-P11",
+          "intact": 3,
+          "alternative": 2,
+          "same_words": false
+        },
+        {
+          "case": "distance-P12",
+          "intact": 3,
+          "alternative": 3,
+          "same_words": false
+        }
+      ]
+    }
+  },
+  "readers": {
+    "a8": [
+      {
+        "uid": "E82FD76A",
+        "case": "distance-BH00862",
+        "kind": "ordinary",
+        "pin": "BH00862",
+        "positions": [
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458
+        ],
+        "digest": "4502afd0c440eb0bec1996afec933f75d792f49476addf93913efeedd78de0f0",
+        "vote": {
+          "rating": 2,
+          "gloss": "Having said an unworthy word about the friends, a ruling upon… Said can be a participle; an unworthy word is its object.",
+          "issue": "Ruling upon opens an unfinished construction.",
+          "span": "1-6"
+        }
+      },
+      {
+        "uid": "A0C7DB5B",
+        "case": "order2",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3583,
+          3576,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "40de32e645839f3ae43e6a2adac287d9e575f2d3389b1c9c2475e746568690d0",
+        "vote": {
+          "rating": 2,
+          "gloss": "This world is; you; it has been your own self that… The second you belongs to own self as its possessor.",
+          "issue": "The first you after is lacks a clear role and that opens a clause.",
+          "span": "4-8"
+        }
+      },
+      {
+        "uid": "6DDD0151",
+        "case": "distance-P06",
+        "kind": "switched",
+        "pin": "distance-P06",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "f22a486ea7bfae95cf945077a4110655b179d46c670c742679b9bacbaffd4c48",
+        "vote": {
+          "rating": 1,
+          "gloss": "Internal; had been joined; thread; was; [object marker]; split gently. Split can take a direct object and gently modifies it.",
+          "issue": "The object marker follows was, and internal has no clear head.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "32BDC269",
+        "case": "distance-P09",
+        "kind": "switched",
+        "pin": "distance-P09",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "ed412bd1f5442748188f7a48792c0b6682e54534ce55ce8e7cda284557876b08",
+        "vote": {
+          "rating": 1,
+          "gloss": "The missing word [object]; memory; to; bring; then if. The word and its modifier form a marked object.",
+          "issue": "Memory precedes its preposition and if opens a new condition.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "788BC862",
+        "case": "distance-BH01050",
+        "kind": "switched",
+        "pin": "BH01050",
+        "positions": [
+          224,
+          225,
+          226,
+          228,
+          227,
+          229,
+          230,
+          231
+        ],
+        "digest": "2139384d89e2dde5c27c6af567d58c71c4b742f42725bc0cfeab5b70261a69c3",
+        "vote": {
+          "rating": 2,
+          "gloss": "And from their lips, the visible trace of thirst, and a thousand thousand rivers. Their modifies lips; the trace can be read as of thirst, with visible attributive.",
+          "issue": "No predicate; rivers attach as a coordinate phrase with unclear wider function.",
+          "span": "1-8"
+        }
+      },
+      {
+        "uid": "EDDB187C",
+        "case": "distance-P11",
+        "kind": "switched",
+        "pin": "distance-P11",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "189e7a0ff5ec52541ee10b86fc54e86b76a83b1487c53b67fc889014f8d08132",
+        "vote": {
+          "rating": 1,
+          "gloss": "May become; and its wind; upon; [object marker]; the passerby's head; cast. Its modifies wind; the passerby possesses head.",
+          "issue": "Upon and the object marker are adjacent and have no workable complements in place.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "7689D185",
+        "case": "distance-P10",
+        "kind": "ordinary",
+        "pin": "distance-P10",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "ab0852565e774d26b93b1aa247d60b105b7a2837f213d91b5a93eb873fe15090",
+        "vote": {
+          "rating": 3,
+          "gloss": "Let the household members divide it, and the appointed time for division [object marker], upon… The first verb has an implicit object and the second marked object has no verb yet.",
+          "issue": "The last preposition opens an unfinished continuation.",
+          "span": "1-7"
+        }
+      },
+      {
+        "uid": "CC874289",
+        "case": "distance-BH00527",
+        "kind": "switched",
+        "pin": "BH00527",
+        "positions": [
+          534,
+          535,
+          536,
+          538,
+          537,
+          539,
+          540,
+          541
+        ],
+        "digest": "74d9bb7f93c9f93c1ce3de4215c8f5657391e2826167efcdda48626a9dcdf29d",
+        "vote": {
+          "rating": 1,
+          "gloss": "The sphere was sent; each; in the state of God's host. The sphere is the passive subject, and God's modifies host.",
+          "issue": "Each lacks a clear noun and the last expression has no clear clause role.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "4CA50687",
+        "case": "distance-BH00812",
+        "kind": "switched",
+        "pin": "BH00812",
+        "positions": [
+          216,
+          217,
+          218,
+          220,
+          219,
+          221,
+          222,
+          223
+        ],
+        "digest": "95f1cca8bca311fcc6b40c8f5260615c4142f7476bb6b3a2d3f708903c0d487d",
+        "vote": {
+          "rating": 2,
+          "gloss": "For proving his cause he did not need anyone, and there is no equivalent to the books. His modifies cause; the person needing is implicit.",
+          "issue": "With anyone occurs late and is an awkward complement of need; the books construction is terse.",
+          "span": "1-6"
+        }
+      },
+      {
+        "uid": "C57FD9B6",
+        "case": "distance-P05",
+        "kind": "ordinary",
+        "pin": "distance-P05",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "950ea7c2551e5906a750072d398d54742b17cc589665b3091f520efbb0962f99",
+        "vote": {
+          "rating": 3,
+          "gloss": "Nima arrived and took hold of the floor covering by all four corners. Nima can follow arrived and supply the subject of took; the floor covering bears the object marker.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "005B3370",
+        "case": "distance-P03",
+        "kind": "ordinary",
+        "pin": "distance-P03",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "c1452142d77cac27a6cc9db3fe4fab9c7a65ee066fbf6ddd0639b506f686aa06",
+        "vote": {
+          "rating": 3,
+          "gloss": "Was; [someone] notified the lifeguard, and he or she [with] his or her little light… To introduces the recipient; the two third-person forms need not refer to the same person.",
+          "issue": "Was closes earlier material; the coordinate subject and possessed noun are left without a predicate.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "0BA68E73",
+        "case": "side2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3571,
+          3578,
+          3585,
+          3592,
+          3599,
+          3606,
+          3613,
+          3620
+        ],
+        "digest": "fa74a4d8f1b74ee320ef6c42cc4ee8ca0e823f4c611fe9a256c8fd60298c9fe7",
+        "vote": {
+          "rating": 1,
+          "gloss": "Did or showed; in; do; toward the beginning; thus; returned; he makes him or it manifest. The Arabic manifest verb carries a third-person object.",
+          "issue": "In has no clear complement and the Persian and Arabic predicates lack clear attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "8C1FE271",
+        "case": "order3",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3590,
+          3583,
+          3597,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "1b225cc8cfcfb68e4916689d836f3dfc654b58e6a4897b857481110983f8fc2f",
+        "vote": {
+          "rating": 1,
+          "gloss": "This world is you yourself; it has been you that… You yourself is a possible emphatic predicate of the first copula.",
+          "issue": "The second you has no clear subject for the third-person verb if read as a predicate; that is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "D9E54D1A",
+        "case": "order6",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3611,
+          3604,
+          3618
+        ],
+        "digest": "2d7cdaa555cced4117f3b67b687b29fa804126898d9c7ea55f5cb94a3f25b11a",
+        "vote": {
+          "rating": 1,
+          "gloss": "This world is you; it is your own self; been; that. You first serves as a copular predicate, then possesses self.",
+          "issue": "Been follows is without a clear construction; that is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "6FD4A78B",
+        "case": "side-1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3568,
+          3575,
+          3582,
+          3589,
+          3596,
+          3603,
+          3610,
+          3617
+        ],
+        "digest": "2176a5d747ccd856929e8f0f9e8bc62e105f1e2a92a114177583591032ae5421",
+        "vote": {
+          "rating": 1,
+          "gloss": "In the comprehension of this world; to God; and his destination; he or she; when. The first his modifies destination, and the second third-person pronoun stands alone.",
+          "issue": "The prepositional groups, standalone pronoun and when are not connected by a predicate.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "CC21C326",
+        "case": "side-2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3567,
+          3574,
+          3581,
+          3588,
+          3595,
+          3602,
+          3609,
+          3616
+        ],
+        "digest": "2d36de536ebe54032e379360bda535357319b8bc2706fd7dc5ace97c506817e2",
+        "vote": {
+          "rating": 0,
+          "gloss": "That [object]; what; kind [object]; reference; from; by command; is. The first pronoun is demonstrative and marked as an object.",
+          "issue": "The markers and prepositions do not yield a workable clause.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "5BE42FFC",
+        "case": "side-3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3566,
+          3573,
+          3580,
+          3587,
+          3594,
+          3601,
+          3608,
+          3615
+        ],
+        "digest": "c5cafcef478a021320731ba73f8bd872ff6374a6a6f9fc8519f94527e6e46f07",
+        "vote": {
+          "rating": 1,
+          "gloss": "Understanding; that; is from self; you; you; when or who. Self is reflexive with no clear antecedent and neither you has a clear role.",
+          "issue": "The repeated second-person pronouns and final question word have no coherent attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "50CD821C",
+        "case": "order0",
+        "kind": "reverse",
+        "pin": "BB00551",
+        "positions": [
+          3618,
+          3611,
+          3604,
+          3597,
+          3590,
+          3583,
+          3576,
+          3569
+        ],
+        "digest": "dd2e7f0e0254b28b0328d04f5eebe2257fbb5ccfc7c5625f49287022c781bb4a",
+        "vote": {
+          "rating": 0,
+          "gloss": "That; is; been; you; self; is; you; this world. You occurs twice and self can be reflexive or emphatic.",
+          "issue": "The copulas and participle do not form a workable sequence.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "4E4E707B",
+        "case": "distance-P02",
+        "kind": "switched",
+        "pin": "distance-P02",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "8f6b12df765de217f1dc8535b33c49c91202ec884f6ebb4c7eff96e9078dcde6",
+        "vote": {
+          "rating": 3,
+          "gloss": "Had gone; with or by the door; [someone] pulled out the pliers. The pliers are the explicit direct object of pulled out.",
+          "issue": "With or by the door is awkward and its attachment uncertain.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "85909E3F",
+        "case": "distance-BH00638",
+        "kind": "ordinary",
+        "pin": "BH00638",
+        "positions": [
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154
+        ],
+        "digest": "f2054d57cdae6e550797ef94e5bf4bd0a9b72e5bfc9b24cab3dd978583acf00f",
+        "vote": {
+          "rating": 3,
+          "gloss": "When the Truth appears with a shining, manifest proof, assuredly… Truth is the subject of appears and the proof is introduced by with.",
+          "issue": "Assuredly introduces the unfinished main assertion.",
+          "span": "1-7"
+        }
+      },
+      {
+        "uid": "F03113FC",
+        "case": "distance-P01",
+        "kind": "switched",
+        "pin": "distance-P01",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "f6f672763a2ac59c198189931fc16774cd32169fead18be4cb3d82ec2bfadb66",
+        "vote": {
+          "rating": 1,
+          "gloss": "Was not coming; poured the doogh, pitcher, in, and the drawer [object marker]. Doogh and drawer are separately marked as objects.",
+          "issue": "In follows the pitcher instead of introducing it; the drawer has no attached predicate.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "D6C2F7E5",
+        "case": "distance-BH00698",
+        "kind": "ordinary",
+        "pin": "BH00698",
+        "positions": [
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "digest": "260338862e003b8928f97a00a98446cc21332ee9a24f0dfb345ecb498a472e9e",
+        "vote": {
+          "rating": 2,
+          "gloss": "To or by the first light, and this light which comes from the sun of knowledge… This modifies light, and knowledge modifies sun.",
+          "issue": "The relative has a source phrase but no overt verb.",
+          "span": "3-8"
+        }
+      },
+      {
+        "uid": "B8B1CA3D",
+        "case": "distance-BH00238",
+        "kind": "switched",
+        "pin": "BH00238",
+        "positions": [
+          717,
+          718,
+          719,
+          721,
+          720,
+          722,
+          723,
+          724
+        ],
+        "digest": "d954bcf51ebe3e08cc8d7c32e2803a6689f3f16844a929acd8521920f69c3243",
+        "vote": {
+          "rating": 2,
+          "gloss": "From the book [someone] erased this; the oppressed one of the party of God. This is a possible unmarked object of erased.",
+          "issue": "The final noun phrase can be a delayed subject or begin new material.",
+          "span": "1-5"
+        }
+      },
+      {
+        "uid": "A5AC291A",
+        "case": "distance-BH11663",
+        "kind": "ordinary",
+        "pin": "BH11663",
+        "positions": [
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270
+        ],
+        "digest": "1ec8377faa4a5a753a1e96f81a5b1daa7b9e76c80308f0be31c123f5a342b99b",
+        "vote": {
+          "rating": 2,
+          "gloss": "When the measure was taken, one thousand two hundred verses or lines in… When introduces the passive clause; the Arabic number modifies verses or lines.",
+          "issue": "The numeral phrase is left open at in.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "9573EDB0",
+        "case": "side1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3570,
+          3577,
+          3584,
+          3591,
+          3598,
+          3605,
+          3612,
+          3619
+        ],
+        "digest": "c8f61f2d9a575f936a2e9b7e65e438c9208bad7457dc0c4c7469d0d89f6fdea6",
+        "vote": {
+          "rating": 1,
+          "gloss": "You cannot; delegation happens; that if; illusion; and you know; I. Both finite second-person verbs encode you; I is a separate subject or topic.",
+          "issue": "That if, illusion, and I do not attach into a workable sequence.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "4A019BFA",
+        "case": "order7",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3618,
+          3611
+        ],
+        "digest": "029c5866c290f6959baefa8968636af841c6cedb1945616ca5b13011a66c80c0",
+        "vote": {
+          "rating": 1,
+          "gloss": "This world is you; it has been your own self; that; is. First you is predicative and second you possesses own self.",
+          "issue": "Is after that lacks a clear predicate or subject in place.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F3AF74AD",
+        "case": "distance-P08",
+        "kind": "ordinary",
+        "pin": "distance-P08",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "2960fcc5938cd9cf25ef375a3753c02d2927639fe6c9833d957d7e8d6f6e5036",
+        "vote": {
+          "rating": 3,
+          "gloss": "Should it appear, they should register it immediately. That or it is the marked object of register, and same moment is a temporal adverbial.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "038BFE71",
+        "case": "order4",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3597,
+          3590,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "f6e0b1d3ec725b46f28488457087f1390b449395dd9e78d99f18ee4d5720b5d4",
+        "vote": {
+          "rating": 1,
+          "gloss": "This world is you; you yourself; has been; that. The first you is a possible copular predicate and self emphasizes the second you.",
+          "issue": "The second-person pronoun clashes as subject with the third-person auxiliary; that is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B06466CF",
+        "case": "distance-BH00279",
+        "kind": "switched",
+        "pin": "BH00279",
+        "positions": [
+          1738,
+          1739,
+          1740,
+          1742,
+          1741,
+          1743,
+          1744,
+          1745
+        ],
+        "digest": "b9b95ffbfe21000840eda8d56f1ca2850cc5105af332777951039bee36b037e6",
+        "vote": {
+          "rating": 3,
+          "gloss": "They should remove him or her from Iran, beyond the border, and afterward… The third-person pronoun is the marked direct object.",
+          "issue": "Border is compressed into the source or destination phrase; afterward opens a continuation.",
+          "span": "1-7"
+        }
+      },
+      {
+        "uid": "EF94E970",
+        "case": "distance-BH00882",
+        "kind": "switched",
+        "pin": "BH00882",
+        "positions": [
+          401,
+          402,
+          403,
+          405,
+          404,
+          406,
+          407,
+          408
+        ],
+        "digest": "d116870f9c6f661fb70b71c752b36c8f6cc98b30a1de1a9763160266f9be71c1",
+        "vote": {
+          "rating": 3,
+          "gloss": "He himself plundered all the property of the late, forgiven man. Self emphasizes the implicit subject, and the complete property phrase is a postposed marked object.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "A6A82CDE",
+        "case": "order1",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3576,
+          3569,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "c3ccd61d03947f61c137921b86d56ae22e4a1971e723ecb7f4b79a5aad706be0",
+        "vote": {
+          "rating": 2,
+          "gloss": "You; this world is; it has been your own self that… The later you is the possessor in own self.",
+          "issue": "The first you has uncertain attachment and that opens a continuation.",
+          "span": "4-8"
+        }
+      },
+      {
+        "uid": "18A74504",
+        "case": "distance-BH00713",
+        "kind": "ordinary",
+        "pin": "BH00713",
+        "positions": [
+          754,
+          755,
+          756,
+          757,
+          758,
+          759,
+          760,
+          761
+        ],
+        "digest": "7b19c79dde2722c203ac25fe088fa1aff310a7758cc4b517a9ec3756b9bcc768",
+        "vote": {
+          "rating": 3,
+          "gloss": "His Holiness the Most Great Branch of God, may my soul be for the dust of his most pure approach. The Persian title is followed by an Arabic nominal blessing; my modifies soul and his modifies approach.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "56E031B0",
+        "case": "side3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3572,
+          3579,
+          3586,
+          3593,
+          3600,
+          3607,
+          3614,
+          3621
+        ],
+        "digest": "732a32638dadf0ea3a29076d255e2a7084767195d22a65ad2822a72b100e9883",
+        "vote": {
+          "rating": 1,
+          "gloss": "Because this world; his cause or command; existence; returned; you or inside; God. His modifies cause; you or inside remains ambiguous in isolation.",
+          "issue": "The nouns and possible Arabic verb do not give because a clear clause.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "005E4377",
+        "case": "distance-BH00472",
+        "kind": "ordinary",
+        "pin": "BH00472",
+        "positions": [
+          1083,
+          1084,
+          1085,
+          1086,
+          1087,
+          1088,
+          1089,
+          1090
+        ],
+        "digest": "fa4b779777b2850f92f9ee0a4dc51c94ecbfd756b81cec8e46599251f3f8e0c6",
+        "vote": {
+          "rating": 3,
+          "gloss": "They have not done [it], and they neglected his or her rank, and they became a cause in… The same unexpressed plural subject can govern all three verbs; his or her possesses rank.",
+          "issue": "In opens a continuation.",
+          "span": "1-7"
+        }
+      },
+      {
+        "uid": "D5179F6B",
+        "case": "order5",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3590,
+          3604,
+          3597,
+          3611,
+          3618
+        ],
+        "digest": "4f50d9d1f07aae40e83917327bcf8511f193fe55d4dfe948e2e6c074f7bb4b82",
+        "vote": {
+          "rating": 1,
+          "gloss": "This world is you; self; been; you; is; that. First you can be the copular predicate.",
+          "issue": "Self, been, the second you and is do not form a clear construction.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "27FAD754",
+        "case": "distance-P07",
+        "kind": "ordinary",
+        "pin": "distance-P07",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "ab3719187e428e2ad807293711bb3815c694a4b00741f049ab9b5308e0bff08a",
+        "vote": {
+          "rating": 3,
+          "gloss": "[Someone] returns by the same route, if the burden of keeping watch is upon… Same modifies route, and keeping watch can specify burden.",
+          "issue": "Upon leaves the condition unfinished.",
+          "span": "1-8"
+        }
+      },
+      {
+        "uid": "E78C0D31",
+        "case": "focal",
+        "kind": "focal",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "9deafaa14f401afab876f414d2e2cd7a2c28ef0f091a6d5fae16c2f90962c1b9",
+        "vote": {
+          "rating": 3,
+          "gloss": "This world is you. It has been your own self that… First you is the copular predicate; second you possesses self in the next clause.",
+          "issue": "A pause between clauses supplies the boundary, and that opens the rest of the cleft.",
+          "span": "4-8"
+        }
+      },
+      {
+        "uid": "0C9A44CE",
+        "case": "distance-P12",
+        "kind": "switched",
+        "pin": "distance-P12",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "21f7d2d4ef9ecb83ce2c317ea07eb1d1c97275305e6a95e48fc889c47aa138eb",
+        "vote": {
+          "rating": 1,
+          "gloss": "From the same place; they do; start; that; forward going. Same modifies place, and going can combine with forward.",
+          "issue": "The start construction and following that do not fit together in this order.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "84893D45",
+        "case": "distance-P04",
+        "kind": "ordinary",
+        "pin": "distance-P04",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "b072126de82a97b0b2a3f59d5c4cb433af1df18a2a2639b6d5bc1e924ae870a8",
+        "vote": {
+          "rating": 3,
+          "gloss": "And [someone] went down in order to help; the sheet [object marker], again… So that introduces the purpose verb help.",
+          "issue": "The marked sheet and again point to a following predicate.",
+          "span": "1-5"
+        }
+      }
+    ],
+    "a22": [
+      {
+        "uid": "4878CE88",
+        "case": "order4",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3597,
+          3590,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "9623a5270f9224481f24c0d133e4a87d7083aea753797786cee1afbad2188a87",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is your world; you yourself have been; تو is first possessor and then emphatic subject.",
+          "issue": "Although/because conflict, world repeats, and the ending has unresolved so-and-so, showed/manifestation and this.",
+          "span": "8-15"
+        }
+      },
+      {
+        "uid": "799CE11A",
+        "case": "distance-BH00472",
+        "kind": "ordinary",
+        "pin": "BH00472",
+        "positions": [
+          1076,
+          1077,
+          1078,
+          1079,
+          1080,
+          1081,
+          1082,
+          1083,
+          1084,
+          1085,
+          1086,
+          1087,
+          1088,
+          1089,
+          1090,
+          1091,
+          1092,
+          1093,
+          1094,
+          1095,
+          1096,
+          1097
+        ],
+        "digest": "6c55e81081b08f26f9df445220788d1b2866886ef74676e28439ef78b482f555",
+        "vote": {
+          "rating": 3,
+          "gloss": "Some of the divine friends disregarded wisdom and neglected its station; they caused a commotion to arise in some towns. Listen. The suffix on station points back to wisdom.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "D9D8E61C",
+        "case": "distance-BH00279",
+        "kind": "switched",
+        "pin": "BH00279",
+        "positions": [
+          1731,
+          1732,
+          1733,
+          1734,
+          1735,
+          1736,
+          1737,
+          1738,
+          1739,
+          1740,
+          1742,
+          1741,
+          1743,
+          1744,
+          1745,
+          1746,
+          1747,
+          1748,
+          1749,
+          1750,
+          1751,
+          1752
+        ],
+        "digest": "eeee918d3470d0662868dc06672260aee53d6d6a0a733ef9f9a92b3480386774",
+        "vote": {
+          "rating": 3,
+          "gloss": "Then they ordered that they seize him and take him from Iran beyond the frontier; after his expulsion again in some houses. Both object pronouns and the possessor of expulsion refer to the person seized.",
+          "issue": "The last temporal and locative phrases await a predicate.",
+          "span": "1-14"
+        }
+      },
+      {
+        "uid": "6BE59A2B",
+        "case": "side-3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3517,
+          3524,
+          3531,
+          3538,
+          3545,
+          3552,
+          3559,
+          3566,
+          3573,
+          3580,
+          3587,
+          3594,
+          3601,
+          3608,
+          3615,
+          3622,
+          3629,
+          3636,
+          3643,
+          3650,
+          3657,
+          3664
+        ],
+        "digest": "7eaeb55c6cbcf0a4a53c625252edc5e3c88c0f1f49fb4ce3833daadec4c781ce",
+        "vote": {
+          "rating": 1,
+          "gloss": "That manifestation, blessed mat, which may be, was absent, garden, understanding; from self it is; you you, who would say, and testimony. Two you forms lack a shared construction; self is reflexive without a clear antecedent.",
+          "issue": "Relative markers, the duplicated you and the testimony cluster fail to join.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "3BC44F44",
+        "case": "order6",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3611,
+          3604,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "27c26018c4c5c9dc0165d6597611d0d0d5e2ba614ffa13f2812566bfda4d2887",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is your world; it is you yourself; has been; the first تو possesses world and the second is the emphatic predicative you.",
+          "issue": "Initial conjunctions conflict; has been follows is without a link; so-and-so and the final this are unresolved.",
+          "span": "8-13"
+        }
+      },
+      {
+        "uid": "836889A8",
+        "case": "distance-P12",
+        "kind": "switched",
+        "pin": "distance-P12",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "03e71392ddc44da974d51492ef048c4c689682098466f1dad120e5a6f0712d39",
+        "vote": {
+          "rating": 3,
+          "gloss": "Let them write what they agree upon, then begin the discussion from that same point, since advancing on firm rock is easier. The first that denotes what they agree on and same points back to the point of agreement.",
+          "issue": "The last maybe dispute starts an unfinished thought.",
+          "span": "1-20"
+        }
+      },
+      {
+        "uid": "AD4453C8",
+        "case": "distance-P02",
+        "kind": "switched",
+        "pin": "distance-P02",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "792a077810a56bf77d295d6d24745d7e9ffe89beb2e98c4b29596b4fe3d3a35a",
+        "vote": {
+          "rating": 2,
+          "gloss": "They found a bottle that had gone into the groove; later they pulled out an object, pushed the button again and the shutter rose. The bottle heads the relative.",
+          "issue": "With/in before pliers leaves the extraction construction uncertain; در can also mean a lid or door.",
+          "span": "1-9"
+        }
+      },
+      {
+        "uid": "C8222368",
+        "case": "side2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3522,
+          3529,
+          3536,
+          3543,
+          3550,
+          3557,
+          3564,
+          3571,
+          3578,
+          3585,
+          3592,
+          3599,
+          3606,
+          3613,
+          3620,
+          3627,
+          3634,
+          3641,
+          3648,
+          3655,
+          3662,
+          3669
+        ],
+        "digest": "3ddd0298ca1ac67f332f943a8426bf89c697f518b2d1625e5139c8560fb022a9",
+        "vote": {
+          "rating": 1,
+          "gloss": "That, according to entitlement, like it; this is; from manifestation; toward the beginning; return; Bayan/worlds, for all changes. This and that have no established referents.",
+          "issue": "Arabic-like forms such as كمثله and يظهره and the Persian prepositions fail to form a continuous construction.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "C1CD7110",
+        "case": "distance-P01",
+        "kind": "switched",
+        "pin": "distance-P01",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "ef262703b3854246f2af933a0dd994c07b9f2cf35d46107c178cae7c6116cd49",
+        "vote": {
+          "rating": 2,
+          "gloss": "It had a narrowness that was invisible from outside; they poured the doogh, pulled out the drawer and washed it; then the wet basil leaves. The relative describes the narrowness and the unexpressed washed object is the drawer.",
+          "issue": "Pitcher followed by in disrupts the pouring phrase; the basil phrase is open.",
+          "span": "1-8"
+        }
+      },
+      {
+        "uid": "AB6522D4",
+        "case": "side-2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3518,
+          3525,
+          3532,
+          3539,
+          3546,
+          3553,
+          3560,
+          3567,
+          3574,
+          3581,
+          3588,
+          3595,
+          3602,
+          3609,
+          3616,
+          3623,
+          3630,
+          3637,
+          3644,
+          3651,
+          3658,
+          3665
+        ],
+        "digest": "9f009c072b23a7d6b35bac682aebcdabfab13085b8af74901bb528647c611a45",
+        "vote": {
+          "rating": 1,
+          "gloss": "No/not sitting, stone, what, near, although, and fire, that as object, what, type, source, by command, is, today, course, as, that word, other. Both what-forms lack integrated clauses.",
+          "issue": "Prepositions and markers such as although and كه do not link the local groups.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "87546ED3",
+        "case": "distance-BH00698",
+        "kind": "ordinary",
+        "pin": "BH00698",
+        "positions": [
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "digest": "d8e261d8c23939e355bf36382ff40c7bf7a1d2d67a6e1d91629a08f954f9bc15",
+        "vote": {
+          "rating": 2,
+          "gloss": "May the gate of knowledge revive ignorance; when this light that appeared from the sun of knowledge shone, the first movement manifest. Ignorance is the marked object, and this light is relative-clause head and likely subject of shone.",
+          "issue": "The earlier when/to first light phrase is loose and manifest awaits a verb.",
+          "span": "10-19"
+        }
+      },
+      {
+        "uid": "3F6713E5",
+        "case": "distance-P09",
+        "kind": "switched",
+        "pin": "distance-P09",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "857344e9adf0733b2b582dc96eb77cfa2772cae870ccbef9cf68f529eb17bb88",
+        "vote": {
+          "rating": 2,
+          "gloss": "May they find the break in the speech; may the author himself the omitted word recall; then if the slip remains, the teacher, cause. خود emphasizes the author, who is the subject of the attempted recall construction.",
+          "issue": "Recall compound is interrupted by به; the teacher phrase is unfinished.",
+          "span": "14-20"
+        }
+      },
+      {
+        "uid": "F398A20D",
+        "case": "distance-P08",
+        "kind": "ordinary",
+        "pin": "distance-P08",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "b51e785aae1aedc9d38a5f8a87610048f464b9f9af1cae62cb5023c9dc14c2bd",
+        "vote": {
+          "rating": 3,
+          "gloss": "Let them check. If a broken seal or short count turns up, let them record it immediately so that tomorrow one person's error upon another. It is the discovered problem; one and another denote different people.",
+          "issue": "Purpose clause ends before its predicate.",
+          "span": "1-15"
+        }
+      },
+      {
+        "uid": "EB24B8D1",
+        "case": "distance-P04",
+        "kind": "ordinary",
+        "pin": "distance-P04",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "7403a485f04c6ffce82295c323f996496f8dd63e95d40f413777570ff076f665",
+        "vote": {
+          "rating": 3,
+          "gloss": "Freshly washed, woman, was dripping; Kamran shut off the tap and went down to help them rinse the sheet again; then a saucer for the pot. Kamran is the subject of help; rinse is plural with implicit subject.",
+          "issue": "Opening drip construction is unclear; the last phrase lacks its predicate.",
+          "span": "4-17"
+        }
+      },
+      {
+        "uid": "35599D68",
+        "case": "distance-P06",
+        "kind": "switched",
+        "pin": "distance-P06",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "db36355636b091353ac130df53bd38f6d29d78291dc58b7ccbcfe357adf850ab",
+        "vote": {
+          "rating": 2,
+          "gloss": "It fell, which with that same thread had been attached to the inner seam; thread was they carefully split; and with it the front coat button firm. Same singles out a previously mentioned thread, and it after with likely refers to the thread.",
+          "issue": "Thread interrupts the relative perfect and leaves the object marker stranded; the end awaits a verb.",
+          "span": "16-22"
+        }
+      },
+      {
+        "uid": "01519714",
+        "case": "side3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3523,
+          3530,
+          3537,
+          3544,
+          3551,
+          3558,
+          3565,
+          3572,
+          3579,
+          3586,
+          3593,
+          3600,
+          3607,
+          3614,
+          3621,
+          3628,
+          3635,
+          3642,
+          3649,
+          3656,
+          3663,
+          3670
+        ],
+        "digest": "e3d83e2e16016525a57a30e18231a50acfcb1657bbfc9fec8de3ab1e5eb9ffae",
+        "vote": {
+          "rating": 1,
+          "gloss": "On the belly had; a thing deserving recognition of death; because this world, his cause, existence, return, you, God is, unseen, one unseen, this very thing. His is possessive with no antecedent and you has no secure role.",
+          "issue": "The reason clause has no stable parse and final on is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "1E9C50A4",
+        "case": "distance-P10",
+        "kind": "ordinary",
+        "pin": "distance-P10",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "c627ed0ad4d7e7b5c5b50d2a11dbc2e798f3faf20d221c11e0a1e56c9c96b652",
+        "vote": {
+          "rating": 3,
+          "gloss": "Let them set aside; then divide the remainder by the number of households and write the time for dividing it on the storehouse door, for the sick person has the tolerance of it. It refers to an earlier action or state and its precise antecedent is open.",
+          "issue": "The final reason clause is cut off.",
+          "span": "1-18"
+        }
+      },
+      {
+        "uid": "13655734",
+        "case": "distance-BH00638",
+        "kind": "ordinary",
+        "pin": "BH00638",
+        "positions": [
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "digest": "08a717320870a595cc000e06198fa971a508fdba16df9a766ea1337c5d60870a",
+        "vote": {
+          "rating": 3,
+          "gloss": "It will ever be so; even if the Truth appears at all times with a shining clear proof, there is surely no benefit for the polytheists. So refers back to an earlier state.",
+          "issue": "The concluding as in is open.",
+          "span": "1-20"
+        }
+      },
+      {
+        "uid": "114A270C",
+        "case": "order2",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3583,
+          3576,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "9a7c5255691847b1c9763c8605e9da57075f0d33e5ceea182766d603414f27d8",
+        "vote": {
+          "rating": 2,
+          "gloss": "This world is; you yourself, you have been; although/because and so-and-so are unattached, and showed may instead denote a manifestation. The first and second you can be emphasis and resumed subject.",
+          "issue": "Initial conjunctions conflict, and both world and you repeat; unfinished final this.",
+          "span": "8-15"
+        }
+      },
+      {
+        "uid": "DD88C0BE",
+        "case": "distance-P05",
+        "kind": "ordinary",
+        "pin": "distance-P05",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "63cc1d19064ce5b57316c0651c8137e4bb8c2cd95e29f0d7d2b238bff9d491dd",
+        "vote": {
+          "rating": 3,
+          "gloss": "It spilled clean trunk mat; the rest of it reached the street. Nima picked up the mat by its four corners and emptied the rice into a pot. The possessive on rest points back to the spilled material.",
+          "issue": "The first spill phrase has unclear relations and rice repeats at the open end.",
+          "span": "5-21"
+        }
+      },
+      {
+        "uid": "85E04C2D",
+        "case": "order5",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3590,
+          3604,
+          3597,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "6d761428884deadf466b7af5eee2d168f2c16a4fc6e44c044bb92b3269c09cd0",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is your world; self has been, you are; تو is first possessor and later subject of are.",
+          "issue": "Initial conjunctions conflict, self lacks a secure antecedent, and so-and-so and the final this remain loose.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "19A13012",
+        "case": "distance-P07",
+        "kind": "ordinary",
+        "pin": "distance-P07",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "f0248a760c645c967dfdc30403623c211b0a599d2c604856c23a7368f2f56b6a",
+        "vote": {
+          "rating": 3,
+          "gloss": "They carry wheat along that road and the school pupil returns along the same road. If the burden of guarding falls on the bridge's neighbors, little by little from. That and same designate the route.",
+          "issue": "The conditional consequent is open.",
+          "span": "1-19"
+        }
+      },
+      {
+        "uid": "EABDBB4D",
+        "case": "distance-BH00238",
+        "kind": "switched",
+        "pin": "BH00238",
+        "positions": [
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          721,
+          720,
+          722,
+          723,
+          724,
+          725,
+          726,
+          727,
+          728,
+          729,
+          730,
+          731
+        ],
+        "digest": "f49f480eb5ba6323bcfe59d1afe1d0de14533ed14c43a9f96fa7f1d6d9f05e43",
+        "vote": {
+          "rating": 2,
+          "gloss": "They taught new flight to an open object; restriction and imitation from the book, erase, this did; the wronged one forbade the party of God from corruption and strife. This is a demonstrative with unclear syntactic role.",
+          "issue": "Initial object is missing and this interrupts the erasing compound; the final with acts group is open.",
+          "span": "13-21"
+        }
+      },
+      {
+        "uid": "9934EAF0",
+        "case": "order0",
+        "kind": "reverse",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3618,
+          3611,
+          3604,
+          3597,
+          3590,
+          3583,
+          3576,
+          3569,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "79a53805aad7b791f3e58d9087343140ea55e9a4eb367173ebe01b0436e99e60",
+        "vote": {
+          "rating": 1,
+          "gloss": "Although severity, because land may be; that world which is been, you yourself is, you this world, so-and-so that day from worlds you showed/manifestation, which this. You cannot be reliably assigned to the third-person is forms.",
+          "issue": "Copulas and relative markers fail to join the local groups.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "9DA7F588",
+        "case": "focal",
+        "kind": "focal",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "2be94d1d0e958dfd51c2b8f877d4b15ee6f33b0349536808b782ed985b9913f3",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is your world; it has been you yourself; the first you possesses world and self emphasizes the second you.",
+          "issue": "Although and because fail to connect, world repeats and the so-and-so clause ends with an unresolved this.",
+          "span": "8-15"
+        }
+      },
+      {
+        "uid": "B35B9218",
+        "case": "distance-BH00812",
+        "kind": "switched",
+        "pin": "BH00812",
+        "positions": [
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          220,
+          219,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230
+        ],
+        "digest": "d949e3670928fd1772d98c5fb06cdcf363019c7778c5386d732bc766fc825aeb",
+        "vote": {
+          "rating": 3,
+          "gloss": "The Greatest has appeared in person and still does; he has needed no one to prove his Cause and does not. Previous and later books descended from the heaven of his Will; and what. Self emphasizes the Greatest and both possessives refer to that figure.",
+          "issue": "Equivalent at the transition has ambiguous attachment, and and what is open.",
+          "span": "1-13"
+        }
+      },
+      {
+        "uid": "116F5D31",
+        "case": "distance-BH11663",
+        "kind": "ordinary",
+        "pin": "BH11663",
+        "positions": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277
+        ],
+        "digest": "4783a588de792ab35bfd02aaa6a37b3edbcceba4f3fcb1b21797a79b6369d8eb",
+        "vote": {
+          "rating": 3,
+          "gloss": "Unable to write it down, for when the measure was taken, twelve hundred verses were revealed in an hour; in this case all are incapable of. It is the object of writing and this case refers to the stated rate.",
+          "issue": "The final of lacks a complement.",
+          "span": "1-21"
+        }
+      },
+      {
+        "uid": "4F8C1838",
+        "case": "order7",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3618,
+          3611,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "daf29d1ce4a6a8c0cad8e2a775d8d2069c84fb4d173be76c2c58255f9e0fa5aa",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is your world; it was you yourself; that is so-and-so; you is possessor first and emphatic predicate or subject second.",
+          "issue": "Clashing conjunctions at start; the so-and-so clause is fragmentary and showed/manifestation is ambiguous.",
+          "span": "8-13"
+        }
+      },
+      {
+        "uid": "40B197EC",
+        "case": "order3",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3590,
+          3583,
+          3597,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "b44d63fae75fc037b353cd4628516d7c000a521f9813ef79df48d9099c2fb50a",
+        "vote": {
+          "rating": 2,
+          "gloss": "It is you yourself, this world; you have been; world could be subject and emphatic you predicate of the first copula, then you is subject of have been.",
+          "issue": "Clashing conjunctions, repeated world and loose so-and-so and final this.",
+          "span": "8-15"
+        }
+      },
+      {
+        "uid": "DDF6168D",
+        "case": "distance-BH01050",
+        "kind": "switched",
+        "pin": "BH01050",
+        "positions": [
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          228,
+          227,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238
+        ],
+        "digest": "029edca78e6f0aefb0ce02b18ba5065a19b367f63867de7e8de4492ee5a9cac9",
+        "vote": {
+          "rating": 2,
+          "gloss": "A hundred thousand seas of grandeur surge in their luminous heart; from their lips sign apparent thirst; thousands upon thousands of holy rivers flow in their heart; but outwardly. The possessives refer to the same implicit plural group.",
+          "issue": "The middle nominal segment has unclear order and the final adversative is open.",
+          "span": "13-19"
+        }
+      },
+      {
+        "uid": "EBEDCE72",
+        "case": "order1",
+        "kind": "swap",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3576,
+          3569,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "258c2d83d3c2e86a34473af57eddbd95709bdfe64cad87833969e5613fb66cee",
+        "vote": {
+          "rating": 2,
+          "gloss": "Your world is this world; it has been you yourself. The first you is possessive and the second is emphasized by self.",
+          "issue": "Although/because clash and so-and-so and the final this are unresolved.",
+          "span": "7-15"
+        }
+      },
+      {
+        "uid": "0EF20446",
+        "case": "side-1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3519,
+          3526,
+          3533,
+          3540,
+          3547,
+          3554,
+          3561,
+          3568,
+          3575,
+          3582,
+          3589,
+          3596,
+          3603,
+          3610,
+          3617,
+          3624,
+          3631,
+          3638,
+          3645,
+          3652,
+          3659,
+          3666
+        ],
+        "digest": "67bf541ea9fd1ebf6e12226543e78c6a2caab5b37175400f9a0b4b380932575f",
+        "vote": {
+          "rating": 1,
+          "gloss": "Had been, and from closed, above that, near in in, understanding of this world, to God and his destination, he, when, this until, you do in the course of the Cause, from. His is possessive, he has no predicate securely linked to it, and the verb addresses you.",
+          "issue": "Repeated in, adjacent he forms and when/until fail to connect.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "7F0B1249",
+        "case": "distance-BH00527",
+        "kind": "switched",
+        "pin": "BH00527",
+        "positions": [
+          527,
+          528,
+          529,
+          530,
+          531,
+          532,
+          533,
+          534,
+          535,
+          536,
+          538,
+          537,
+          539,
+          540,
+          541,
+          542,
+          543,
+          544,
+          545,
+          546,
+          547,
+          548
+        ],
+        "digest": "3c6e712cbb23e2d78d370099339f845ec7caa5470e3610894019bc2b24eee10d",
+        "vote": {
+          "rating": 2,
+          "gloss": "Something of their handwritten letters arrived; a reply was also sent twice, and God's army has been and will be victorious; in prison, mention. Their can also be respectful singular.",
+          "issue": "Twice is a possible reading of كره; every in state disrupts the usual phrase and prison mention is open.",
+          "span": "14-19"
+        }
+      },
+      {
+        "uid": "E5A58975",
+        "case": "side1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3521,
+          3528,
+          3535,
+          3542,
+          3549,
+          3556,
+          3563,
+          3570,
+          3577,
+          3584,
+          3591,
+          3598,
+          3605,
+          3612,
+          3619,
+          3626,
+          3633,
+          3640,
+          3647,
+          3654,
+          3661,
+          3668
+        ],
+        "digest": "aca871acae77c6bb8498d82fba9449f428933c07a3a07eff41a261f828d8e91d",
+        "vote": {
+          "rating": 1,
+          "gloss": "He saw hunger, which is-not and low/apart was, and then you cannot, it becomes delegation; and you know, I/one, in, for the Quran, from essence and what. The explicit I may also admit another reading; you is built into cannot and know.",
+          "issue": "Negation, relatives and prepositions fail to join.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "6AB88B17",
+        "case": "distance-P11",
+        "kind": "switched",
+        "pin": "distance-P11",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "340667b0fbb18f4ba3415c15a41eb0336acc2ea475ba68fa149326e85cd27705",
+        "vote": {
+          "rating": 2,
+          "gloss": "May it be pleasant; dry wood becomes light from within; and the wind throw it at a passerby's head; better that the gardener before cutting. That is the apparent wind-thrown object.",
+          "issue": "On precedes the object marker and cannot directly govern head; the gardener clause is open.",
+          "span": "3-8"
+        }
+      },
+      {
+        "uid": "F35C4A1D",
+        "case": "distance-P03",
+        "kind": "ordinary",
+        "pin": "distance-P03",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "a0bdb40becdec13fcb4ca8510daa1f9344b1f36b0a74c90949fc5917ac5d2b4e",
+        "vote": {
+          "rating": 3,
+          "gloss": "Coming out of the water, their hand had struck the rail; they told the lifeguard, and the latter moved their small flashlight from beside the platform toward the pool floor. First possessive is the water-exiter's; he or she likely refers to the lifeguard, who likely owns the flashlight.",
+          "issue": "The initial coming phrase has an open lead-in and the flashlight clause has no verb in view.",
+          "span": "4-12"
+        }
+      },
+      {
+        "uid": "85E73EA8",
+        "case": "distance-BH00862",
+        "kind": "ordinary",
+        "pin": "BH00862",
+        "positions": [
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          462,
+          463,
+          464,
+          465
+        ],
+        "digest": "0fe9d31ed2b671ea069de11e3a686acbb00961610ec6d7ad0f93c11dca930016",
+        "vote": {
+          "rating": 3,
+          "gloss": "They had acted such that someone from the land of Ṭā uttered an unworthy word about the friends; an order was issued for his banishment and that person went into the house of. His and that person refer to the offender.",
+          "issue": "The house phrase awaits its possessor.",
+          "span": "1-20"
+        }
+      },
+      {
+        "uid": "1639B275",
+        "case": "distance-BH00882",
+        "kind": "switched",
+        "pin": "BH00882",
+        "positions": [
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          405,
+          404,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415
+        ],
+        "digest": "8813430a5deabb32285bbc434d74ca8031821ac80ec5d5aa1f2c0634e2b85a18",
+        "vote": {
+          "rating": 3,
+          "gloss": "A certain Abd al-Vahhab went under the pretense of I am taking it in trust; he himself was carrying it off as loot. He seized the deceased's entire property in cash and goods. Self emphasizes Abd al-Vahhab and I is his quoted speech.",
+          "issue": "The final disclosure phrase is open.",
+          "span": "1-20"
+        }
+      },
+      {
+        "uid": "3F8B0D94",
+        "case": "distance-BH00713",
+        "kind": "ordinary",
+        "pin": "BH00713",
+        "positions": [
+          747,
+          748,
+          749,
+          750,
+          751,
+          752,
+          753,
+          754,
+          755,
+          756,
+          757,
+          758,
+          759,
+          760,
+          761,
+          762,
+          763,
+          764,
+          765,
+          766,
+          767,
+          768
+        ],
+        "digest": "18c82c6abbc1e678e1e7f89307238a36aab6ba449f34e3813195962cd1f283b6",
+        "vote": {
+          "rating": 3,
+          "gloss": "It is not of that; the letters they had asked for were presented to His Holiness the Most Great Branch of God, my soul a ransom for the dust of his most pure approach; he said, you yourself witness. That points back; my is the speaker's; emphatic you addresses the witness.",
+          "issue": "The witness predication is cut off or elliptical.",
+          "span": "4-18"
+        }
+      }
+    ],
+    "b8": [
+      {
+        "uid": "6D99AD2D",
+        "case": "distance-P04",
+        "kind": "switched",
+        "pin": "distance-P04",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "5e7287f1ecefd02f6cf6602d16115460ea24d4d02d096af3c7a040b4106721be",
+        "vote": {
+          "rating": 2,
+          "gloss": "And went down so as to do help the sheet again. Went down is complete and ta introduces purpose, but the marked sheet lacks a clear role with do help.",
+          "issue": "Purpose sequence fails at the marked object.",
+          "span": "1-5"
+        }
+      },
+      {
+        "uid": "8B30652F",
+        "case": "side-2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3567,
+          3574,
+          3581,
+          3588,
+          3595,
+          3602,
+          3609,
+          3616
+        ],
+        "digest": "2d36de536ebe54032e379360bda535357319b8bc2706fd7dc5ace97c506817e2",
+        "vote": {
+          "rating": 1,
+          "gloss": "That one (object), what, kind (object), authority/source, from, by command, is. The two ra phrases have no governing verb and az does not link transparently to the ending.",
+          "issue": "Unassigned demonstrative object and prepositions.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "E147FE22",
+        "case": "side1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3570,
+          3577,
+          3584,
+          3591,
+          3598,
+          3605,
+          3612,
+          3619
+        ],
+        "digest": "c8f61f2d9a575f936a2e9b7e65e438c9208bad7457dc0c4c7469d0d89f6fdea6",
+        "vote": {
+          "rating": 1,
+          "gloss": "You cannot, it becomes, delegation, that, if, illusion/and also, and you know, I/me. The inflected verbs are local anchors but no sustained dependency emerges.",
+          "issue": "Man has no clear role after you know.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "E6106F7A",
+        "case": "distance-BH00862",
+        "kind": "switched",
+        "pin": "BH00862",
+        "positions": [
+          451,
+          452,
+          453,
+          455,
+          454,
+          456,
+          457,
+          458
+        ],
+        "digest": "82eb11ec5b7738e1ed5162df0e433de383df93d8cab43a9ffbf7d54f1b6f8b92",
+        "vote": {
+          "rating": 2,
+          "gloss": "Concerning some unworthy friends, a word said, a ruling on. Dar haqq-e governs the friends phrase, with a possible following passive participial expression.",
+          "issue": "Hokm bar opens another relation without completing it.",
+          "span": "1-6"
+        }
+      },
+      {
+        "uid": "72472CE7",
+        "case": "distance-P11",
+        "kind": "ordinary",
+        "pin": "distance-P11",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "ed3f88356912ff90fae51fb0b969083609dd3d0acd707235e7f6d82213d93e17",
+        "vote": {
+          "rating": 3,
+          "gloss": "Become, and the wind cast it onto the passerby's head. The wind is the subject and an ra marks the thing thrown.",
+          "issue": "Initial subjunctive belongs to an open preceding edge.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "CE278346",
+        "case": "distance-BH00698",
+        "kind": "switched",
+        "pin": "BH00698",
+        "positions": [
+          54,
+          55,
+          56,
+          58,
+          57,
+          59,
+          60,
+          61
+        ],
+        "digest": "204eb26dd1833e186c6d5badbb56fafc1e70220f5467094140b3c6077c3e9ddb",
+        "vote": {
+          "rating": 2,
+          "gloss": "To the first brightness, and the fact that brightness is from the sun of knowledge. In ke introduces the nominalized proposition and az introduces its source.",
+          "issue": "No overt matrix predicate or clause-final copula.",
+          "span": "3-8"
+        }
+      },
+      {
+        "uid": "AA937727",
+        "case": "distance-P03",
+        "kind": "switched",
+        "pin": "distance-P03",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "a2f36f1a1dfed237c59c8eb5f38a15a9d5ea7c022fc38d1a0b479c33e0895c06",
+        "vote": {
+          "rating": 2,
+          "gloss": "Was, gave the lifeguard news, and he/she his/her little lamp. Recipient and indefinite object fit the verb despite their position.",
+          "issue": "U opens a new clause and the possessive lamp phrase awaits a predicate.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "5550ACDF",
+        "case": "distance-P06",
+        "kind": "ordinary",
+        "pin": "distance-P06",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "c549be1578ae8f9dd7101cb4eda941ee3eb9dd31f5958058d9f4d3a1d9b26415",
+        "vote": {
+          "rating": 3,
+          "gloss": "Inner, had been attached, slit the thread gently. The past passive closes a preceding unit and the next transitive verb governs thread with ra.",
+          "issue": "Dakheli may be a prior noun's modifier or a nominalized inner part.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "EC132B13",
+        "case": "distance-P05",
+        "kind": "switched",
+        "pin": "distance-P05",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "5b08426cd9632a4e0eac7e09474fb5f003c99942f33e93181b8fe86808663fb6",
+        "vote": {
+          "rating": 1,
+          "gloss": "Arrived, Nima, flooring, from, object marker, four corners, took. The first verb can have a postposed subject and the ending has a local verb-object join.",
+          "issue": "Az ra has no readable complement or marked object.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "0C782165",
+        "case": "distance-BH00638",
+        "kind": "switched",
+        "pin": "BH00638",
+        "positions": [
+          147,
+          148,
+          149,
+          151,
+          150,
+          152,
+          153,
+          154
+        ],
+        "digest": "6e72cdd259eaf344d17e87ded0d399d8c603e7fad72fa86531caa03958414a24",
+        "vote": {
+          "rating": 3,
+          "gloss": "When the Truth appears with a clear shining proof, surely. Hin introduces the temporal unit, Haqq is subject, and the proof phrase modifies appear.",
+          "issue": "The consequent after surely lies beyond the edge.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "201BADB3",
+        "case": "distance-BH00238",
+        "kind": "ordinary",
+        "pin": "BH00238",
+        "positions": [
+          717,
+          718,
+          719,
+          720,
+          721,
+          722,
+          723,
+          724
+        ],
+        "digest": "7d825671e1b6f1d959048e86f1437aa01d12816b51e555fb1b4df40590c60bed",
+        "vote": {
+          "rating": 3,
+          "gloss": "From the book this wronged one erased God's party. This wronged one can be the postposed subject; God's party can be the object or an adjacent title.",
+          "issue": "Role of hezbollah is ambiguous without punctuation or an object marker.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "615A8242",
+        "case": "distance-BH01050",
+        "kind": "ordinary",
+        "pin": "BH01050",
+        "positions": [
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231
+        ],
+        "digest": "3a72681adff5b7395c3c33a7993fae0c8834510663e4cc307b024715adde763b",
+        "vote": {
+          "rating": 2,
+          "gloss": "And from their lips the trace of thirst apparent, and a thousand thousand rivers. The possessive suffix refers to the owners of the lips and the opening supports a verbless predication.",
+          "issue": "The rivers begin another open coordinated unit.",
+          "span": "1-5"
+        }
+      },
+      {
+        "uid": "3CC7AF0E",
+        "case": "distance-BH11663",
+        "kind": "switched",
+        "pin": "BH11663",
+        "positions": [
+          263,
+          264,
+          265,
+          267,
+          266,
+          268,
+          269,
+          270
+        ],
+        "digest": "4e2caa2628b313c1ebea582375d27d1798455409616ca59b94ec9af5186498a7",
+        "vote": {
+          "rating": 1,
+          "gloss": "When, balance, taken, alif, became, and two hundred, house/verse, in. Taken and became are interrupted by alif; the ending has a possible amount-plus-noun group.",
+          "issue": "The temporal clause and final dar are unassigned.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "D7CFA9F1",
+        "case": "distance-BH00713",
+        "kind": "switched",
+        "pin": "BH00713",
+        "positions": [
+          754,
+          755,
+          756,
+          758,
+          757,
+          759,
+          760,
+          761
+        ],
+        "digest": "38a9b0832790bf372fe413ff71a30eb0b0f191b1fd583be0692100a57c069f2b",
+        "vote": {
+          "rating": 2,
+          "gloss": "His Holiness the Branch of God, my spirit for the dust of his most holy approach. Arabic honorific and elliptical devotional phrase have intelligible internal relations.",
+          "issue": "Ruhi is first-person possessive and muqaddamihi contains a third-person possessor.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "8FAE71DD",
+        "case": "distance-BH00279",
+        "kind": "ordinary",
+        "pin": "BH00279",
+        "positions": [
+          1738,
+          1739,
+          1740,
+          1741,
+          1742,
+          1743,
+          1744,
+          1745
+        ],
+        "digest": "58f268d55034b62a16a5221ccdb0cabb56ec2c5b4ecc507b3d17458dcb96c09d",
+        "vote": {
+          "rating": 3,
+          "gloss": "They should remove him/her from the Iranian border, and afterward. U ra is the object, az marks the source, and the third-person plural predicate closes the clause.",
+          "issue": "Bad opens the next unit.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "980A0E04",
+        "case": "order6",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3618,
+          3583,
+          3576,
+          3604,
+          3569,
+          3590,
+          3597,
+          3611
+        ],
+        "digest": "fa7d7312d8d34e99875f08eb831a1f39ecf1b9fa5460c1db1c9cb05123b79070",
+        "vote": {
+          "rating": 2,
+          "gloss": "That, is, you had been, this world is you yourself. The final string can be a copular clause with khod to as the complement.",
+          "issue": "The initial ke ast and tu bude lack a stable shared attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F65342BE",
+        "case": "order7",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3583,
+          3590,
+          3618,
+          3569,
+          3576,
+          3597,
+          3604,
+          3611
+        ],
+        "digest": "bf38ac6e070db341dc74f43f334257aee849c8c69cb64a3477093ebd21b6fabc",
+        "vote": {
+          "rating": 2,
+          "gloss": "Is, self, that, this world, you, you had been. The end permits this world, you, as a topic and predicate only if one tu is left outside it.",
+          "issue": "Duplicated tu and unanchored initial ast khod.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "E8EECC95",
+        "case": "distance-BH00472",
+        "kind": "switched",
+        "pin": "BH00472",
+        "positions": [
+          1083,
+          1084,
+          1085,
+          1087,
+          1086,
+          1088,
+          1089,
+          1090
+        ],
+        "digest": "865f9434b79a80af65f425dc8202d739327b50965aafce3911ad87df63024579",
+        "vote": {
+          "rating": 3,
+          "gloss": "They have not done, and became heedless of his/her station, and became a cause in. Shared plural subject and the possessor on station are interpretable across three predicates.",
+          "issue": "Final dar opens an incomplete complement.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "484EEDCF",
+        "case": "distance-BH00527",
+        "kind": "ordinary",
+        "pin": "BH00527",
+        "positions": [
+          534,
+          535,
+          536,
+          537,
+          538,
+          539,
+          540,
+          541
+        ],
+        "digest": "e98e748a56cf064d7bef50f85825480b15eae5b94b66918d7ed94c133da40c95",
+        "vote": {
+          "rating": 3,
+          "gloss": "Korea/sphere was sent, in any event God's army. The first noun can be subject of the passive, and dar har hal is a discourse adverb.",
+          "issue": "Final army has an open syntactic role.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "83752A3A",
+        "case": "distance-P10",
+        "kind": "switched",
+        "pin": "distance-P10",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "0deba2954487a0ba28e1a277274f76c278c22651c378a6a6a8ee693bf1d75671",
+        "vote": {
+          "rating": 1,
+          "gloss": "Household people, share, and appointment, let them do, the share as object, on. Konand may combine locally with qesmat as divide, but va mow'ed interrupts that reading.",
+          "issue": "No clear matrix relation for the opening group or final bar.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "4B3AE6DB",
+        "case": "distance-P01",
+        "kind": "ordinary",
+        "pin": "distance-P01",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "6d78078850e2350c3b54e03eb9bcc8ee158c87664cbb655291ccd46576e16ed5",
+        "vote": {
+          "rating": 3,
+          "gloss": "Was not coming, poured the doogh into the pitcher, and the drawer as object. Doogh is marked with ra and the pitcher is the destination.",
+          "issue": "The marked drawer awaits a predicate at the right edge.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "2331FA73",
+        "case": "side-1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3568,
+          3575,
+          3582,
+          3589,
+          3596,
+          3603,
+          3610,
+          3617
+        ],
+        "digest": "2176a5d747ccd856929e8f0f9e8bc62e105f1e2a92a114177583591032ae5421",
+        "vote": {
+          "rating": 1,
+          "gloss": "In the evidence of this world, to God, and his/her destination, he/she, when. The first prepositional phrase is internally readable and the first u can be possessor of masir.",
+          "issue": "Second u and vaqti have no attached predicate.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B36CAAFD",
+        "case": "order0",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3604,
+          3569,
+          3576,
+          3583,
+          3597,
+          3611,
+          3590,
+          3618
+        ],
+        "digest": "b01bbe9587bd4fdde2fc3363fc40a182da7df26c189d79e228ebb15d2d37f9c3",
+        "vote": {
+          "rating": 2,
+          "gloss": "Having been, this world is you, you is, self, that. A copular clause is available near the opening, followed by a pronoun and mismatched copula.",
+          "issue": "Second tu conflicts with ast as its subject; khod ke remains open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "42F65269",
+        "case": "order5",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3597,
+          3583,
+          3604,
+          3611,
+          3618,
+          3590
+        ],
+        "digest": "6edf0735f45a721f60aff391df0bd61c1282fbc6ed5bc594722e7638a61423fa",
+        "vote": {
+          "rating": 2,
+          "gloss": "This world, you, you has been, that, self. Bude ast is a valid perfect for a third-person subject, with this world available and consecutive tu tokens competing for roles.",
+          "issue": "Repeated tu and final ke khod lack clear attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "015A2384",
+        "case": "side-3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3566,
+          3573,
+          3580,
+          3587,
+          3594,
+          3601,
+          3608,
+          3615
+        ],
+        "digest": "c5cafcef478a021320731ba73f8bd872ff6374a6a6f9fc8519f94527e6e46f07",
+        "vote": {
+          "rating": 2,
+          "gloss": "Understanding that is from self, you, you, when/who. The initial noun can take a relative clause whose predicate is az khod ast.",
+          "issue": "Repeated tu and ki fail to form a governed ending.",
+          "span": "1-5"
+        }
+      },
+      {
+        "uid": "80F628D0",
+        "case": "distance-P08",
+        "kind": "switched",
+        "pin": "distance-P08",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "b441ff523a238f5ae338e067c085c8a52565bf4466d5d3eaec5db79e7387adc0",
+        "vote": {
+          "rating": 3,
+          "gloss": "Should appear, they should record that very moment. The subjunctive first predicate can close a preceding condition, and ra marks the demonstrative time phrase as object.",
+          "issue": "Haman an is emphatic or repetitive.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "A53EDC28",
+        "case": "distance-P09",
+        "kind": "ordinary",
+        "pin": "distance-P09",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "43fa092abe80479dc9ed7f04caf0b29764a7fcc6e88cc478150845665dd1f7ec",
+        "vote": {
+          "rating": 3,
+          "gloss": "Recall the dropped word, then if. The participle modifies word, ra marks the object and be yad arad gives the predicate.",
+          "issue": "Agar opens a conditional at the edge.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F51A4742",
+        "case": "distance-P12",
+        "kind": "ordinary",
+        "pin": "distance-P12",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "a36c2385e3731a0f2690c2744a0ac528210f63b440e11c767d451ada4ff791d5",
+        "vote": {
+          "rating": 3,
+          "gloss": "Let them begin from the very place where going forward. Source phrase with haman and relative ke relate to the completed plural imperative/subjunctive.",
+          "issue": "Relative opens with an infinitive and awaits its continuation.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "19075B52",
+        "case": "side3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3572,
+          3579,
+          3586,
+          3593,
+          3600,
+          3607,
+          3614,
+          3621
+        ],
+        "digest": "732a32638dadf0ea3a29076d255e2a7084767195d22a65ad2822a72b100e9883",
+        "vote": {
+          "rating": 1,
+          "gloss": "Because, this world, his/her affair, existence, return/returned, you, God. U can possess affair, but raj' or raja'a and the final pronoun and divine name do not establish a shared syntax.",
+          "issue": "Unresolved Arabic return form and final tu Allah relation.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "67356462",
+        "case": "order2",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3583,
+          3576,
+          3569,
+          3618,
+          3611,
+          3604,
+          3590,
+          3597
+        ],
+        "digest": "daded4096a050e743c2657a23a2de869de1a75b8cfae45b6ad2b767d955c9553",
+        "vote": {
+          "rating": 1,
+          "gloss": "Is, you, this world, that, is, having been, self, you. The deictic world expression and self-you are local groups, but ast bude has no clear use here.",
+          "issue": "Ke and the subject pronouns lack stable roles.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "3DECB958",
+        "case": "order3",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3576,
+          3604,
+          3597,
+          3590,
+          3583,
+          3611,
+          3618,
+          3569
+        ],
+        "digest": "52343a2c60b2b4a8813871073056f5482a7ae5ae43d563837c1fc2ff4e932d9e",
+        "vote": {
+          "rating": 1,
+          "gloss": "You having been, you, self, is, is, that, this world. Self could intensify you, but the consecutive copulas prevent a connected reading.",
+          "issue": "Second ast and final relative start are unanchored.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "6CF9D690",
+        "case": "focal",
+        "kind": "focal",
+        "pin": "BB00551",
+        "positions": [
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618
+        ],
+        "digest": "9deafaa14f401afab876f414d2e2cd7a2c28ef0f091a6d5fae16c2f90962c1b9",
+        "vote": {
+          "rating": 2,
+          "gloss": "This world is you, you yourself has been, that. This world takes tu as a predicate nominal and khod can intensify the following tu.",
+          "issue": "Bude ast disagrees with second-person tu on that reading, and ke has an open continuation.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "FB76E947",
+        "case": "order1",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3583,
+          3569,
+          3604,
+          3576,
+          3590,
+          3611,
+          3597,
+          3618
+        ],
+        "digest": "1670bae835c9964f9eb86fe5af412de050c3e5ca8d9755c9bbe713c94c3e0a80",
+        "vote": {
+          "rating": 2,
+          "gloss": "Is, this world has been, your own self is you, that. In a possible segmentation khod belongs with the adjacent tu, but the competing copulas and pronouns leave the dependencies uncertain.",
+          "issue": "Initial ast and final ke are unanchored.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "0AA7FB4F",
+        "case": "distance-P02",
+        "kind": "ordinary",
+        "pin": "distance-P02",
+        "positions": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "digest": "5d4089622de06fe21b8a1a3afd9b0b9deaa65ce48fa81633591f925b12661b25",
+        "vote": {
+          "rating": 3,
+          "gloss": "Had gone, pulled the door out with pliers. A completed prior verb leads into a transitive past predicate with an instrumental phrase and a marked door object.",
+          "issue": "The first predicate's subject is implicit.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "AE0C45DC",
+        "case": "distance-BH00812",
+        "kind": "ordinary",
+        "pin": "BH00812",
+        "positions": [
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223
+        ],
+        "digest": "3f9710435de98fea7cb5c8dc00b009e38ad5e5a3b28b389c4cc2ae4358174ded",
+        "vote": {
+          "rating": 3,
+          "gloss": "Proving his/her cause has needed and needs no one, equivalent to books. Esbat-e amrash is the subject and the past and present negatives coordinate.",
+          "issue": "Amrash has a third-person possessor; mo'adel-e kotob opens a new group.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "E37E37C3",
+        "case": "distance-BH00882",
+        "kind": "ordinary",
+        "pin": "BH00882",
+        "positions": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408
+        ],
+        "digest": "606eeb4f3d9155dd7d02272627edd9c8b35e9a15ffe372d70faef294c1062059",
+        "vote": {
+          "rating": 3,
+          "gloss": "Himself/herself plunders all the late forgiven person's property. Khod is emphatic, and ra closes the full property phrase governed by be gharat mibarad.",
+          "issue": "The person emphasized by khod is context-dependent.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "FE12D26B",
+        "case": "side2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3571,
+          3578,
+          3585,
+          3592,
+          3599,
+          3606,
+          3613,
+          3620
+        ],
+        "digest": "fa74a4d8f1b74ee320ef6c42cc4ee8ca0e823f4c611fe9a256c8fd60298c9fe7",
+        "vote": {
+          "rating": 1,
+          "gloss": "Did, in, be, toward the beginning, thus, return/returned, he makes it/him manifest. Besuy-e bad' is a local prepositional phrase and yuzhiruhu contains an object suffix.",
+          "issue": "Dar kon and the Arabic verb or noun forms lack a stable shared syntax.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "17992C79",
+        "case": "distance-P07",
+        "kind": "switched",
+        "pin": "distance-P07",
+        "positions": [
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26
+        ],
+        "digest": "bff6d11aa9f1369b527d3f95fcfe659d3e604424d4742843883a99a5cd4f7843",
+        "vote": {
+          "rating": 2,
+          "gloss": "By the same route, if he/she returns, burden of watchkeeping on. A preposed route modifies the conditional verb, followed by an open noun and preposition.",
+          "issue": "Final bar is unfulfilled and the consequent remains open.",
+          "span": "1-5"
+        }
+      },
+      {
+        "uid": "F5062541",
+        "case": "order4",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3583,
+          3618,
+          3590,
+          3569,
+          3576,
+          3611,
+          3604,
+          3597
+        ],
+        "digest": "75239bf0e6c24f1fe0aff9733c8ebbf15765aca24cbedaaaa22ef0aeecf0aa04",
+        "vote": {
+          "rating": 2,
+          "gloss": "Is, that self, this world is you, having been you. This world and predicate tu form a local clause inside a sequence with incompatible surrounding copulas.",
+          "issue": "Khod and the last tu cannot both be assigned stable roles.",
+          "span": "-"
+        }
+      }
+    ],
+    "b22": [
+      {
+        "uid": "B4AFCED4",
+        "case": "order4",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3583,
+          3618,
+          3590,
+          3569,
+          3576,
+          3611,
+          3604,
+          3597,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "13e23b543c8359180b4da829bd011bb25b3167e511d5e40c44a8379c314dc3c7",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; colloquial “that” then “this world is”; khod intensifies “this world,” to is second-person singular, namudi can be “you manifested.”",
+          "issue": "Competing copulas and broken conjunctions.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "7FAAC5BE",
+        "case": "distance-BH00638",
+        "kind": "switched",
+        "pin": "BH00638",
+        "positions": [
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          151,
+          150,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "digest": "2460641362edda737995266297c9d30f2fc7f813eb0069db72a34e419208da7d",
+        "vote": {
+          "rating": 3,
+          "gloss": "“It will always be thus, and if at every moment the Truth should visibly appear with manifest proof, surely no benefit accrues to the polytheists”; chenin refers back.",
+          "issue": "Final “as in” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "6FB1649A",
+        "case": "distance-BH00698",
+        "kind": "switched",
+        "pin": "BH00698",
+        "positions": [
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          58,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "digest": "940752e435ae556c3b1aaa9386144554e8fc7ba39e43a2c7a814cf90d92fccc6",
+        "vote": {
+          "rating": 2,
+          "gloss": "“May [he] revive ignorance by the door of knowledge”; “the light became visible from the sun of knowledge; when it shone, the first movement [became] manifest.” “It” in “shone” is implicit and refers to the light.",
+          "issue": "The temporal phrase and “and this that” leave an unresolved join.",
+          "span": "12-22"
+        }
+      },
+      {
+        "uid": "8CF2CEF7",
+        "case": "distance-P04",
+        "kind": "switched",
+        "pin": "distance-P04",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "d7a02c8b9a376fd5436fc31815fc6264d0f7c02f5a539623b0854455ea0f9701",
+        "vote": {
+          "rating": 2,
+          "gloss": "“Was dripping”; Kamran closed the tap and went downstairs “so that he do help,” then the sheet is rinsed again by an implicit plural subject; a saucer for the flowerpot follows.",
+          "issue": "The opening woman/freshly-washed sequence and order of “do help” are awkward; final object is open.",
+          "span": "4-9"
+        }
+      },
+      {
+        "uid": "41A40BC9",
+        "case": "distance-BH01050",
+        "kind": "ordinary",
+        "pin": "BH01050",
+        "positions": [
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238
+        ],
+        "digest": "2172b0ecf0a61215a77e840ce83926c51afefdff1d0601eac531b3ca3fa24e6a",
+        "vote": {
+          "rating": 3,
+          "gloss": "“A hundred thousand seas of grandeur surge in their radiant heart, a trace of thirst appears on their lips, and a thousand thousand sacred rivers flow in their hearts.” The enclitic -shan is plural possessive throughout.",
+          "issue": "Final “but outwardly” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B47F5E2F",
+        "case": "distance-BH11663",
+        "kind": "switched",
+        "pin": "BH11663",
+        "positions": [
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          267,
+          266,
+          268,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277
+        ],
+        "digest": "abb75cd367388a407ffec1945ab2d2661bf74754024f29d188803a31eac5d9bd",
+        "vote": {
+          "rating": 2,
+          "gloss": "“[Is] incapable of writing it, for when it was measured it became a thousand, and two hundred verses [were] revealed in an hour; in this case all are incapable of…” an points to the writing's object.",
+          "issue": "Mizan gerefte has an implicit object/subject and uncertain exact reading; final az awaits a complement.",
+          "span": "13-21"
+        }
+      },
+      {
+        "uid": "4D040580",
+        "case": "distance-BH00238",
+        "kind": "ordinary",
+        "pin": "BH00238",
+        "positions": [
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          721,
+          722,
+          723,
+          724,
+          725,
+          726,
+          727,
+          728,
+          729,
+          730,
+          731
+        ],
+        "digest": "9f8dbbd7cb58661aff6849441bd41a233b235a26d593c78c4b21d609ae4210ec",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[He] taught [someone] a new flight and erased restriction and imitation from the Book; this Wronged One forbade the party of God corruption and contention.” In is demonstrative.",
+          "issue": "Opening ra has its noun outside the edge; final “and by deeds” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F9BD0AE8",
+        "case": "side-2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3518,
+          3525,
+          3532,
+          3539,
+          3546,
+          3553,
+          3560,
+          3567,
+          3574,
+          3581,
+          3588,
+          3595,
+          3602,
+          3609,
+          3616,
+          3623,
+          3630,
+          3637,
+          3644,
+          3651,
+          3658,
+          3665
+        ],
+        "digest": "9f009c072b23a7d6b35bac682aebcdabfab13085b8af74901bb528647c611a45",
+        "vote": {
+          "rating": 0,
+          "gloss": "“Not seated, stone, what, near, although, and fire, it, what, kind, source”; an-ra is an object with no governing predicate, an in “that word” is demonstrative.",
+          "issue": "Residual “is that today” and “as that word other” lack reliable attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "CCAAEB6C",
+        "case": "distance-BH00527",
+        "kind": "ordinary",
+        "pin": "BH00527",
+        "positions": [
+          527,
+          528,
+          529,
+          530,
+          531,
+          532,
+          533,
+          534,
+          535,
+          536,
+          537,
+          538,
+          539,
+          540,
+          541,
+          542,
+          543,
+          544,
+          545,
+          546,
+          547,
+          548
+        ],
+        "digest": "a45d35979b159082245d3a38f68e0125d03b1b6c47e5203ee684477dc90964bc",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[Some] of their handwritten texts arrived; a reply was sent twice too; in any case God's hosts have prevailed and will prevail.” Ishan refers honorifically or plurally to the writers.",
+          "issue": "Final “in prison, mention” is open or begins another clause.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F015AF0D",
+        "case": "distance-BH00882",
+        "kind": "ordinary",
+        "pin": "BH00882",
+        "positions": [
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415
+        ],
+        "digest": "fba20b4b8dd5fd3f57abf65bf50c229a7e13bf831a2edd247c92fb4c8d70adf4",
+        "vote": {
+          "rating": 3,
+          "gloss": "“A man named Abd al-Wahhab went; under the pretext ‘I am taking [it] in trust,’ he himself was plundering; he seized all the deceased's property, cash and goods.” Khod emphasizes the plunderer.",
+          "issue": "Final “and to anyone, disclosure” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "EAB94677",
+        "case": "distance-BH00812",
+        "kind": "ordinary",
+        "pin": "BH00812",
+        "positions": [
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230
+        ],
+        "digest": "625db72747fc56da02d8d964a5d7cde9cf7f7358c7413666bed127bd77958e24",
+        "vote": {
+          "rating": 3,
+          "gloss": "“The Most Great has been and is manifest in his own person; he has needed and needs no one to prove his Cause; the equivalent of earlier and later books [has been] revealed from the heaven of his will.” Khod is reflexive and -sh possessive.",
+          "issue": "Opening title may have a missing first part; final “and what” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B13E8C01",
+        "case": "distance-P11",
+        "kind": "ordinary",
+        "pin": "distance-P11",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "642a60496e6a12d4c7febbb2bd227d0fe290657000bc3581fbbf7454d30e07bd",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[It] pleases; dry wood becomes light from within and the wind may cast it onto a passerby; how much better that the gardener, before cutting…” An-ra refers to dry wood.",
+          "issue": "Last subordinate clause is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "96DE9716",
+        "case": "distance-P07",
+        "kind": "switched",
+        "pin": "distance-P07",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "45bbcd541c7859d4ddf93285d38e790cf373e14fcf415740933812873debd48e",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[Someone] carries wheat along that road, and if the school pupil comes back along the same road, the burden of guarding may fall on the bridge's neighbors.” An and haman point to the road.",
+          "issue": "Final “little by little from” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "53BEF914",
+        "case": "distance-BH00472",
+        "kind": "switched",
+        "pin": "BH00472",
+        "positions": [
+          1076,
+          1077,
+          1078,
+          1079,
+          1080,
+          1081,
+          1082,
+          1083,
+          1084,
+          1085,
+          1087,
+          1086,
+          1088,
+          1089,
+          1090,
+          1091,
+          1092,
+          1093,
+          1094,
+          1095,
+          1096,
+          1097
+        ],
+        "digest": "17af14d0796d48e26f6d2761cbbd8f4e660607f7f1871c328c21bfe5add9cf3e",
+        "vote": {
+          "rating": 3,
+          "gloss": "“Some of God's friends failed to observe wisdom, became heedless of its station, and caused an uproar to rise in some towns; listen.” -sh refers to wisdom, or to an unstated referent.",
+          "issue": "Causative linkage is asyndetic.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "91DADA03",
+        "case": "distance-BH00713",
+        "kind": "switched",
+        "pin": "BH00713",
+        "positions": [
+          747,
+          748,
+          749,
+          750,
+          751,
+          752,
+          753,
+          754,
+          755,
+          756,
+          758,
+          757,
+          759,
+          760,
+          761,
+          762,
+          763,
+          764,
+          765,
+          766,
+          767,
+          768
+        ],
+        "digest": "3d37d08d02b30a887d38cdef1176651f8f536794a84f5ccbc502f1a037a2b00e",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[It] is not of that; the letters they had requested were presented to the Branch of God, may my greatest spirit be sacrificed for the dust of his most pure approach; he said, ‘you yourself [are] witness.’” To is singular and khod emphatic.",
+          "issue": "An and the subject of opening “is not” depend on preceding context.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "721F2608",
+        "case": "side1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3521,
+          3528,
+          3535,
+          3542,
+          3549,
+          3556,
+          3563,
+          3570,
+          3577,
+          3584,
+          3591,
+          3598,
+          3605,
+          3612,
+          3619,
+          3626,
+          3633,
+          3640,
+          3647,
+          3654,
+          3661,
+          3668
+        ],
+        "digest": "aca871acae77c6bb8498d82fba9449f428933c07a3a07eff41a261f828d8e91d",
+        "vote": {
+          "rating": 0,
+          "gloss": "“[He] saw hunger, that not and below was, and afterward you cannot, it becomes delegation”; mi-dani is singular “you know,” man can be “I” or an Arabic relative marker here.",
+          "issue": "Mixed particles and a stranded “for the Quran, from the essence and what.”",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "35BDE39A",
+        "case": "distance-P12",
+        "kind": "ordinary",
+        "pin": "distance-P12",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "93d806045c9934e6555644fed021a1c64b552784bb07e851d2909fec6a4871be",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[What] they agree on, let them write; then let them start the discussion from that same place, since moving ahead on firm stone is easier.” An is the object of the preposition, haman points back.",
+          "issue": "Final “perhaps the dispute” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B928B971",
+        "case": "order3",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3576,
+          3604,
+          3597,
+          3590,
+          3583,
+          3611,
+          3618,
+          3569,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "1bec45d54f75ae644ddd6808880ffa128b8a5de265f68fcb2db36c6ed6329447",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; un is colloquial “that,” “this world [of] you was,” then “you yourself is is”; namudi can mean “you manifested.”",
+          "issue": "The copulas and linked phrases clash.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "5ED4C93C",
+        "case": "side-3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3517,
+          3524,
+          3531,
+          3538,
+          3545,
+          3552,
+          3559,
+          3566,
+          3573,
+          3580,
+          3587,
+          3594,
+          3601,
+          3608,
+          3615,
+          3622,
+          3629,
+          3636,
+          3643,
+          3650,
+          3657,
+          3664
+        ],
+        "digest": "7eaeb55c6cbcf0a4a53c625252edc5e3c88c0f1f49fb4ce3833daadec4c781ce",
+        "vote": {
+          "rating": 0,
+          "gloss": "“That manifestation, mat, blessed, which may be, was not, paradise, understanding”; khod is reflexive, repeated to is singular “you,” key can mean “when” or “who.”",
+          "issue": "Unlicensed joins and stranded prepositions; no stable clause.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "3BEE5AAB",
+        "case": "side-1",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3519,
+          3526,
+          3533,
+          3540,
+          3547,
+          3554,
+          3561,
+          3568,
+          3575,
+          3582,
+          3589,
+          3596,
+          3603,
+          3610,
+          3617,
+          3624,
+          3631,
+          3638,
+          3645,
+          3652,
+          3659,
+          3666
+        ],
+        "digest": "67bf541ea9fd1ebf6e12226543e78c6a2caab5b37175400f9a0b4b380932575f",
+        "vote": {
+          "rating": 0,
+          "gloss": "“Was and from closed above that, near, in in”; “to God and his destination”; u repeats as a third-person pronoun and mikoni addresses one person.",
+          "issue": "Repeated prepositions and competing boundaries prevent stable attachment.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "B3E71FF5",
+        "case": "distance-P05",
+        "kind": "switched",
+        "pin": "distance-P05",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "d13c9e48067ca2441d73b1e30b68f3a7c4dbb8142950b6e3eccf75659271aefe",
+        "vote": {
+          "rating": 2,
+          "gloss": "“[It] spilled [on?] the clean lining of the box and the rest reached the street; Nima took the four corners … and emptied the rice into the pot.” -ash refers to the substance that spilled.",
+          "issue": "Az ra interrupts the object construction; opening location lacks its expected overt relation.",
+          "span": "16-21"
+        }
+      },
+      {
+        "uid": "959CCD3C",
+        "case": "side3",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3523,
+          3530,
+          3537,
+          3544,
+          3551,
+          3558,
+          3565,
+          3572,
+          3579,
+          3586,
+          3593,
+          3600,
+          3607,
+          3614,
+          3621,
+          3628,
+          3635,
+          3642,
+          3649,
+          3656,
+          3663,
+          3670
+        ],
+        "digest": "e3d83e2e16016525a57a30e18231a50acfcb1657bbfc9fec8de3ab1e5eb9ffae",
+        "vote": {
+          "rating": 1,
+          "gloss": "“[He] had [it] on [his] belly”; “a thing deserving knowledge of death”; u is possessive after amr, to may be “you” or “inside.”",
+          "issue": "The string with wujud, rajʿ, and Allah gives no stable relation.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "8E28E111",
+        "case": "distance-P09",
+        "kind": "ordinary",
+        "pin": "distance-P09",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "9745e764bd759cbd47104e58485c3a04e012182f8e8b6d1ded75f2d9b187e405",
+        "vote": {
+          "rating": 3,
+          "gloss": "“Let [someone] find the break in the speech and the writer himself recall the dropped word; then if the slip stays in place, the teacher causes…” Khod emphasizes “writer.”",
+          "issue": "Predicate after “the teacher” is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "7FC3DD13",
+        "case": "order5",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3597,
+          3583,
+          3604,
+          3611,
+          3618,
+          3590,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "1339e0ef8f02569a7f4ce081924fbfc00c33ab10953743af6414bccf2dd2a152",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; un is “that,” repeated “this world” and singular to followed by several copulas; namudi can mean “you manifested.”",
+          "issue": "No stable parse across repeated subjects and copulas.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "4D1F6F43",
+        "case": "order7",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3583,
+          3590,
+          3618,
+          3569,
+          3576,
+          3597,
+          3604,
+          3611,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "c857753b0ed245ed23b305a343542c5870392d4735869d4138b51562a446e349",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; “that, this world is, self, that this world, you, you, has been”; namudi can mean “you manifested.”",
+          "issue": "Khod lacks stable attachment and the persons of the copulas do not resolve the sequence.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "43F9FD4A",
+        "case": "distance-P01",
+        "kind": "ordinary",
+        "pin": "distance-P01",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "afa15448d2dc34b1079e06b8bb03ae2df5e67d2472eca8fe238d31223e99cb43",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[It] had a narrow [part] which could not be seen from outside; [someone] poured the doogh into the jug, pulled out the drawer, and washed [it].” Ke refers back to the narrow feature and the washed object is implicit.",
+          "issue": "“Then the wet basil leaves” is an open object.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "210FED7E",
+        "case": "distance-P10",
+        "kind": "switched",
+        "pin": "distance-P10",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "18f0a3d8effeb517a9db2226acffd1d0557bca2fc100e719051b38acd62c5cb3",
+        "vote": {
+          "rating": 3,
+          "gloss": "“Let them set [it] aside, then divide and schedule what remains by the number of household members, and write the share on the storeroom door.” An in “the sick person's tolerance of it” points back.",
+          "issue": "Final causal clause is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "7F47A270",
+        "case": "distance-BH00279",
+        "kind": "ordinary",
+        "pin": "BH00279",
+        "positions": [
+          1731,
+          1732,
+          1733,
+          1734,
+          1735,
+          1736,
+          1737,
+          1738,
+          1739,
+          1740,
+          1741,
+          1742,
+          1743,
+          1744,
+          1745,
+          1746,
+          1747,
+          1748,
+          1749,
+          1750,
+          1751,
+          1752
+        ],
+        "digest": "4530d17bf8cdef84f7076e2531aba99fc1e21c80b2ad41dc7d24aca490b3dae1",
+        "vote": {
+          "rating": 3,
+          "gloss": "“Then he ordered that they seize him and remove him across Iran's border, and after his expulsion, again in some houses…” The three instances of u refer to the person being expelled.",
+          "issue": "Post-expulsion phrase is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "F183686A",
+        "case": "order0",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3604,
+          3569,
+          3576,
+          3583,
+          3597,
+          3611,
+          3590,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "5a14b6ded54dfef3c90778dd25d7d6a365608f59bdef581aa4d52812f9a3ef2c",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; “that, this world has been, this world is yours, you …, self”; to marks possession or person. Namudi can mean “you manifested.”",
+          "issue": "Successive copulas and orphaned khod/ke leave no stable clause chain.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "02AF7998",
+        "case": "order1",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3583,
+          3569,
+          3604,
+          3576,
+          3590,
+          3611,
+          3597,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "9449c6ac12efd007f2bebebd4d4fa35efa8b767a8399b472e35bb873b8daa2e0",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; “that, this world is, this world has been, you yourself is, you that”; namudi can mean “you manifested.”",
+          "issue": "Singular to khod and third-person ast mismatch under the immediate reading.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "73C86338",
+        "case": "distance-P08",
+        "kind": "switched",
+        "pin": "distance-P08",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "b1d8248254f06b78238cea5576dc8c33824cad1558f0b74fe4336fd19a60a431",
+        "vote": {
+          "rating": 3,
+          "gloss": "“Let them measure; if a tear in the seal or a shortfall in the count appears, let them record that very moment, so that tomorrow one person's error [does not fall] on another.” Haman is demonstrative and yeki/digari are indefinite persons.",
+          "issue": "Concluding purpose clause is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "BD56A211",
+        "case": "order6",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3618,
+          3583,
+          3576,
+          3604,
+          3569,
+          3590,
+          3597,
+          3611,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "dc0849cca8af26fcca7cb45418f8fa99c83ccbc1a3acd6178d482bb5998b4d2b",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; “that, this world which is, you has been, this world of yourself is”; namudi can mean “you manifested.”",
+          "issue": "Possessive khod-to is locally possible; conjunctions and copulas do not form a stable chain.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "93DBBEE3",
+        "case": "distance-BH00862",
+        "kind": "switched",
+        "pin": "BH00862",
+        "positions": [
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450,
+          451,
+          452,
+          453,
+          455,
+          454,
+          456,
+          457,
+          458,
+          459,
+          460,
+          461,
+          462,
+          463,
+          464,
+          465
+        ],
+        "digest": "3bf699c23d37e02a89d6f15356eed1d784dd82182685f1f3d39765be6a7d79eb",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[They] acted such that someone from the Land of Ta uttered an unworthy word about the friends; a decree of banishment was issued against him and that person went into a house…” -sh refers to the offender, an identifies him again.",
+          "issue": "Modifier preceding kalame is marked; last house phrase is open.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "8D19E04F",
+        "case": "side2",
+        "kind": "side",
+        "pin": "BB00551",
+        "positions": [
+          3522,
+          3529,
+          3536,
+          3543,
+          3550,
+          3557,
+          3564,
+          3571,
+          3578,
+          3585,
+          3592,
+          3599,
+          3606,
+          3613,
+          3620,
+          3627,
+          3634,
+          3641,
+          3648,
+          3655,
+          3662,
+          3669
+        ],
+        "digest": "3ddd0298ca1ac67f332f943a8426bf89c697f518b2d1625e5139c8560fb022a9",
+        "vote": {
+          "rating": 0,
+          "gloss": "“That upon entitlement like its likeness this is from appearance, in, do, toward the beginning”; Arabic yuzhiruhu can mean “he manifests it/him.”",
+          "issue": "Contiguous items mix fragments with unclear direction and no secure arguments.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "838E0E25",
+        "case": "distance-P03",
+        "kind": "switched",
+        "pin": "distance-P03",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "3cc479d5f3ce9b686ac6f6b2cf791ee8e35dea53c86f7723db1eeebbbd860b80",
+        "vote": {
+          "rating": 2,
+          "gloss": "“Coming out of the water, his hand had hit the railing; [someone] gave the lifeguard news, and he [his] little lamp from the side of the platform to the pool floor…” -sh is possessive, u may denote either person.",
+          "issue": "Opening infinitive is loose; dad khabar is marked order; final motion clause lacks a verb.",
+          "span": "1-8"
+        }
+      },
+      {
+        "uid": "107DC471",
+        "case": "focal",
+        "kind": "focal",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3569,
+          3576,
+          3583,
+          3590,
+          3597,
+          3604,
+          3611,
+          3618,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "2be94d1d0e958dfd51c2b8f877d4b15ee6f33b0349536808b782ed985b9913f3",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; repeated “this world,” “you/yours is,” “your own self has been,” ke; namudi can mean “you manifested.”",
+          "issue": "Early conjunctions and juxtaposed repeated nouns do not yield stable connected syntax.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "A863A982",
+        "case": "order2",
+        "kind": "sample",
+        "pin": "BB00551",
+        "positions": [
+          3520,
+          3527,
+          3534,
+          3541,
+          3548,
+          3555,
+          3562,
+          3583,
+          3576,
+          3569,
+          3618,
+          3611,
+          3604,
+          3590,
+          3597,
+          3625,
+          3632,
+          3639,
+          3646,
+          3653,
+          3660,
+          3667
+        ],
+        "digest": "b6d0e9ed2dc3b6cc4023dfacc097f93e5d79dd6db09304577caac3d4c1b58c0f",
+        "vote": {
+          "rating": 1,
+          "gloss": "“Although intensity because land be”; “that, this world is, you, this world which is has been, your self”; namudi can mean “you manifested.”",
+          "issue": "No stable attachment for un, doubled copula, or khod to.",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "9BD79AF3",
+        "case": "distance-P02",
+        "kind": "ordinary",
+        "pin": "distance-P02",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "b68a9be044759f4b4e7654671633532db8cdf2ab6941b8ef92a730b8d44587b8",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[Someone] found a bottle wedged in a groove, pulled out the door/lid with pliers, pressed the button again, and the shutter went up.” Ke refers to the bottle; dar is the marked object and could be a lid.",
+          "issue": "-",
+          "span": "-"
+        }
+      },
+      {
+        "uid": "9D199F66",
+        "case": "distance-P06",
+        "kind": "ordinary",
+        "pin": "distance-P06",
+        "positions": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "digest": "a620bb00bd455c5bcb770ea544f72f29b6b7199fb9600129411f074ee0dc9279",
+        "vote": {
+          "rating": 3,
+          "gloss": "“[It] fell, which had been attached to the inner seam with the same thread; [someone] gently unpicked the thread and with it [secured] the button at the front of the coat.” Haman recalls the thread and an refers to it.",
+          "issue": "Opening antecedent external; final mohkam lacks its light verb.",
+          "span": "-"
+        }
+      }
+    ]
+  }
+}

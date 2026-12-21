@@ -1,0 +1,199 @@
+{
+  "all": {
+    "all_pairs": {
+      "draws": 9999,
+      "exceed": 2459,
+      "expected": 1.853985398539854,
+      "histogram": {
+        "0": 722,
+        "1": 2926,
+        "2": 3892,
+        "3": 2026,
+        "4": 415,
+        "5": 18
+      },
+      "observed": 3,
+      "tail": 0.246
+    },
+    "different_bases": 3,
+    "free": 548,
+    "matches": {
+      "ماج هطلت": 1,
+      "هطلت ماج": 2
+    },
+    "max_two_way": {
+      "draws": 9999,
+      "exceed": 2316,
+      "expected": 1.2647264726472647,
+      "histogram": {
+        "0": 5012,
+        "2": 2671,
+        "3": 1960,
+        "4": 356
+      },
+      "observed": 3,
+      "tail": 0.2317
+    },
+    "n": 552,
+    "potential_strata_sites": 107,
+    "same_base": 0,
+    "sea_rain": {
+      "draws": 9999,
+      "exceed": 2316,
+      "expected": 1.8125812581258125,
+      "histogram": {
+        "0": 752,
+        "1": 3042,
+        "2": 3889,
+        "3": 1960,
+        "4": 356
+      },
+      "observed": 3,
+      "tail": 0.2317
+    },
+    "works": 455
+  },
+  "all_first": {
+    "all_pairs": {
+      "draws": 9999,
+      "exceed": 6415,
+      "expected": 0.6640664066406641,
+      "histogram": {
+        "0": 3584,
+        "1": 6190,
+        "2": 225
+      },
+      "observed": 1,
+      "tail": 0.6416
+    },
+    "different_bases": 1,
+    "free": 450,
+    "matches": {
+      "ماج هطلت": 1
+    },
+    "max_two_way": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.0,
+      "histogram": {
+        "0": 9999
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "n": 455,
+    "potential_strata_sites": 33,
+    "same_base": 0,
+    "sea_rain": {
+      "draws": 9999,
+      "exceed": 6268,
+      "expected": 0.6268626862686268,
+      "histogram": {
+        "0": 3731,
+        "1": 6268
+      },
+      "observed": 1,
+      "tail": 0.6269
+    },
+    "works": 455
+  },
+  "unrestricted": {
+    "BH": {
+      "all": 390527,
+      "different": 107,
+      "opposite": 46004,
+      "same": 30
+    },
+    "discovery": {
+      "all": 38,
+      "different": 3,
+      "opposite": 7
+    },
+    "previous": {
+      "all": 213,
+      "opposite": 15
+    }
+  },
+  "without_examples": {
+    "all_pairs": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.32243224322432246,
+      "histogram": {
+        "0": 6877,
+        "1": 3020,
+        "2": 102
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "different_bases": 0,
+    "free": 541,
+    "matches": {},
+    "max_two_way": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.0,
+      "histogram": {
+        "0": 9999
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "n": 545,
+    "potential_strata_sites": 33,
+    "same_base": 0,
+    "sea_rain": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.2863286328632863,
+      "histogram": {
+        "0": 7136,
+        "1": 2863
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "works": 452
+  },
+  "without_examples_first": {
+    "all_pairs": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.045304530453045305,
+      "histogram": {
+        "0": 9546,
+        "1": 453
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "different_bases": 0,
+    "free": 447,
+    "matches": {},
+    "max_two_way": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.0,
+      "histogram": {
+        "0": 9999
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "n": 452,
+    "potential_strata_sites": 25,
+    "same_base": 0,
+    "sea_rain": {
+      "draws": 9999,
+      "exceed": 9999,
+      "expected": 0.0,
+      "histogram": {
+        "0": 9999
+      },
+      "observed": 0,
+      "tail": 1.0
+    },
+    "works": 452
+  }
+}

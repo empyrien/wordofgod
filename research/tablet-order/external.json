@@ -1,0 +1,545 @@
+{
+  "aqa": {
+    "count": {
+      "works": 756,
+      "unlinked": 0,
+      "eligible": 686,
+      "joint": 3,
+      "joint_with_target": 3,
+      "joint_hit": 0,
+      "spell_hit": 13,
+      "distance_hit": 2,
+      "equations": 9
+    },
+    "by_book": {
+      "AQA1": {
+        "works": 204,
+        "unlinked": 0,
+        "eligible": 196,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 3,
+        "distance_hit": 0,
+        "equations": 3
+      },
+      "AQA2": {
+        "works": 64,
+        "unlinked": 0,
+        "eligible": 62,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 2,
+        "distance_hit": 1,
+        "equations": 1
+      },
+      "AQA3": {
+        "works": 4,
+        "unlinked": 0,
+        "eligible": 2,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "AQA4": {
+        "works": 27,
+        "unlinked": 0,
+        "eligible": 23,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 1,
+        "equations": 1
+      },
+      "AQA5": {
+        "works": 162,
+        "unlinked": 0,
+        "eligible": 153,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 2,
+        "distance_hit": 0,
+        "equations": 1
+      },
+      "AQA6": {
+        "works": 133,
+        "unlinked": 0,
+        "eligible": 121,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 3,
+        "distance_hit": 0,
+        "equations": 2
+      },
+      "AQA7": {
+        "works": 162,
+        "unlinked": 0,
+        "eligible": 129,
+        "joint": 2,
+        "joint_with_target": 2,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 1
+      }
+    },
+    "longest": 2,
+    "tests": {
+      "joint": {
+        "observed": 0.0,
+        "null": 0.0425042504250425,
+        "sd": 0.2032183533218601,
+        "p": 1.0,
+        "ties": 9577
+      },
+      "distance": {
+        "observed": 2.0,
+        "null": 1.7573757375737573,
+        "sd": 1.348303061648233,
+        "p": 0.522,
+        "ties": 2646
+      },
+      "equations": {
+        "observed": 9.0,
+        "null": 7.801580158015802,
+        "sd": 2.75735268015004,
+        "p": 0.3787,
+        "ties": 1188
+      }
+    }
+  },
+  "prayers": {
+    "count": {
+      "works": 354,
+      "unlinked": 0,
+      "eligible": 261,
+      "joint": 2,
+      "joint_with_target": 2,
+      "joint_hit": 0,
+      "spell_hit": 5,
+      "distance_hit": 1,
+      "equations": 2
+    },
+    "by_book": {
+      "NFR": {
+        "works": 123,
+        "unlinked": 0,
+        "eligible": 105,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "ADM1": {
+        "works": 31,
+        "unlinked": 0,
+        "eligible": 15,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "ADM2": {
+        "works": 38,
+        "unlinked": 0,
+        "eligible": 23,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 2,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "ADM3": {
+        "works": 54,
+        "unlinked": 0,
+        "eligible": 43,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 1,
+        "equations": 1
+      },
+      "PMP": {
+        "works": 108,
+        "unlinked": 0,
+        "eligible": 75,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 1
+      }
+    },
+    "longest": 2,
+    "tests": {
+      "joint": {
+        "observed": 0.0,
+        "null": 0.06410641064106411,
+        "sd": 0.2473800694635373,
+        "p": 1.0,
+        "ties": 9364
+      },
+      "distance": {
+        "observed": 1.0,
+        "null": 0.6324632463246325,
+        "sd": 0.7605840465283805,
+        "p": 0.487,
+        "ties": 3655
+      },
+      "equations": {
+        "observed": 2.0,
+        "null": 1.590859085908591,
+        "sd": 1.3413054693400057,
+        "p": 0.4617,
+        "ties": 2439
+      }
+    }
+  },
+  "official": {
+    "count": {
+      "works": 685,
+      "unlinked": 42,
+      "eligible": 547,
+      "joint": 0,
+      "joint_with_target": 0,
+      "joint_hit": 0,
+      "spell_hit": 2,
+      "distance_hit": 0,
+      "equations": 6
+    },
+    "by_book": {
+      "DA": {
+        "works": 685,
+        "unlinked": 42,
+        "eligible": 547,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 2,
+        "distance_hit": 0,
+        "equations": 6
+      }
+    },
+    "longest": 0,
+    "tests": {
+      "joint": {
+        "observed": 0.0,
+        "null": 0.00020002000200020003,
+        "sd": 0.014141428287093208,
+        "p": 1.0,
+        "ties": 9997
+      },
+      "distance": {
+        "observed": 0.0,
+        "null": 0.08350835083508351,
+        "sd": 0.28589373240400584,
+        "p": 1.0,
+        "ties": 9190
+      },
+      "equations": {
+        "observed": 6.0,
+        "null": 4.072407240724073,
+        "sd": 1.9768025927291373,
+        "p": 0.2234,
+        "ties": 1097
+      }
+    }
+  },
+  "archive": {
+    "count": {
+      "works": 1911,
+      "unlinked": 0,
+      "eligible": 1344,
+      "joint": 6,
+      "joint_with_target": 4,
+      "joint_hit": 0,
+      "spell_hit": 17,
+      "distance_hit": 1,
+      "equations": 7
+    },
+    "by_book": {
+      "INBA15": {
+        "works": 1,
+        "unlinked": 0
+      },
+      "INBA18": {
+        "works": 203,
+        "unlinked": 0,
+        "eligible": 154,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 2
+      },
+      "INBA19": {
+        "works": 55,
+        "unlinked": 0,
+        "eligible": 44,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA23": {
+        "works": 201,
+        "unlinked": 0,
+        "eligible": 151,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA26": {
+        "works": 0,
+        "unlinked": 0
+      },
+      "INBA27": {
+        "works": 114,
+        "unlinked": 0,
+        "eligible": 76,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 1,
+        "equations": 2
+      },
+      "INBA28": {
+        "works": 80,
+        "unlinked": 0,
+        "eligible": 51,
+        "joint": 1,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA32": {
+        "works": 2,
+        "unlinked": 0,
+        "eligible": 1,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA35": {
+        "works": 70,
+        "unlinked": 0,
+        "eligible": 49,
+        "joint": 1,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 3,
+        "distance_hit": 0,
+        "equations": 1
+      },
+      "INBA36": {
+        "works": 47,
+        "unlinked": 0,
+        "eligible": 23,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA38": {
+        "works": 46,
+        "unlinked": 0,
+        "eligible": 25,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA41": {
+        "works": 161,
+        "unlinked": 0,
+        "eligible": 115,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA44": {
+        "works": 88,
+        "unlinked": 0,
+        "eligible": 56,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA48": {
+        "works": 50,
+        "unlinked": 0,
+        "eligible": 18,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA49": {
+        "works": 38,
+        "unlinked": 0,
+        "eligible": 19,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 3,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA51": {
+        "works": 469,
+        "unlinked": 0,
+        "eligible": 358,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 2
+      },
+      "INBA71": {
+        "works": 110,
+        "unlinked": 0,
+        "eligible": 90,
+        "joint": 1,
+        "joint_with_target": 1,
+        "joint_hit": 0,
+        "spell_hit": 1,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA84": {
+        "works": 96,
+        "unlinked": 0,
+        "eligible": 77,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 0,
+        "distance_hit": 0,
+        "equations": 0
+      },
+      "INBA92": {
+        "works": 80,
+        "unlinked": 0,
+        "eligible": 37,
+        "joint": 0,
+        "joint_with_target": 0,
+        "joint_hit": 0,
+        "spell_hit": 3,
+        "distance_hit": 0,
+        "equations": 0
+      }
+    },
+    "longest": 2,
+    "tests": {
+      "joint": {
+        "observed": 0.0,
+        "null": 0.061706170617061705,
+        "sd": 0.24269037709567468,
+        "p": 1.0,
+        "ties": 9387
+      },
+      "distance": {
+        "observed": 1.0,
+        "null": 2.6067606760676068,
+        "sd": 1.519147484195546,
+        "p": 0.9371,
+        "ties": 1831
+      },
+      "equations": {
+        "observed": 7.0,
+        "null": 8.211421142114212,
+        "sd": 2.784758707440004,
+        "p": 0.718,
+        "ties": 1335
+      }
+    }
+  },
+  "pooled": {
+    "count": {
+      "works": 3706,
+      "eligible": 2838,
+      "joint": 11,
+      "joint_with_target": 9,
+      "spell_hit": 37,
+      "distance_hit": 4,
+      "equations": 24,
+      "unlinked": 42
+    },
+    "tests": {
+      "joint": {
+        "observed": 0.0,
+        "null": 0.16851685168516853,
+        "sd": 0.39990111600407824,
+        "p": 1.0,
+        "ties": 8413
+      },
+      "distance": {
+        "observed": 4.0,
+        "null": 5.08010801080108,
+        "sd": 2.3674551384805804,
+        "p": 0.7316,
+        "ties": 1759
+      },
+      "equations": {
+        "observed": 24.0,
+        "null": 21.676267626762677,
+        "sd": 4.78896661618226,
+        "p": 0.34,
+        "ties": 660
+      }
+    }
+  },
+  "reading": {
+    "count": 0,
+    "sheets": {
+      "1": {
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "order": []
+      },
+      "2": {
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "order": []
+      }
+    },
+    "commitment": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+}

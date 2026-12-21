@@ -1,0 +1,155 @@
+{
+  "INBA15": {
+    "id": "1659043742-inba_v015",
+    "digest": "f24e6f90c1579037169452f0c099337f9c6d440b79a6f2a99a18bbd98e411384",
+    "pdf": [
+      179,
+      180
+    ],
+    "starts": {
+      "355": "ABABABABABA",
+      "356": "BAABABABABABABBABA",
+      "357": "BABABABABABABBABA"
+    },
+    "uncertain": "27 final بلى unclear in line-end space",
+    "breaks": "13x -26 -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "?",
+    "blind": true
+  },
+  "INBA26": {
+    "id": "1659038242-inba_v026",
+    "digest": "edff7f63667ea3506b6ec70a2f5dc659d59bbc2d200420ef4d19fbdeb186b3b6",
+    "pdf": [
+      180,
+      181
+    ],
+    "starts": {
+      "359": "ABABABABABABAA",
+      "360": "BABABABABABBABABA",
+      "361": "BABABABABABBABA"
+    },
+    "breaks": "13x -26 -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "blind": false
+  },
+  "INBA19": {
+    "id": "1663709923-inba_v019",
+    "digest": "1bbc2fa66791d5660c587e7f24b5d1be678f6ea24dcbc5d0ee8890504025ae2c",
+    "pdf": [
+      17,
+      18,
+      19
+    ],
+    "starts": {
+      "29": "ABABABA",
+      "30": "BABABBAABABABABAA",
+      "31": "BBABABABABABABABBAB",
+      "32": "ABAB"
+    },
+    "breaks": "36a -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "blind": true
+  },
+  "INBA32": {
+    "id": "1659043575-inba_v032",
+    "digest": "cb971f1c1b2202833941b28cd7672c58fda1ec482cc9a44d83f95b4043e0550b",
+    "pdf": [
+      17,
+      18
+    ],
+    "starts": {
+      "28": "ABABA",
+      "29": "BABABABBAABABABABAAB",
+      "30": "BABABABABABABABBABAB",
+      "31": "AB"
+    },
+    "breaks": "36a -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "blind": false
+  },
+  "INBA36": {
+    "id": "1670590472-inba_v036",
+    "digest": "3439f138322e84670372e1b33e05262e15b32e4357625e5292a3fc5c9bece9c1",
+    "pdf": [
+      463,
+      464
+    ],
+    "starts": {
+      "462": "BABABABABABABABABABABABABABABABABABBABABA",
+      "463": "BABA"
+    },
+    "breaks": "-26 -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "uncertain": "33 A crowded at left margin, 25 and 42 faint",
+    "blind": true
+  },
+  "INBA81": {
+    "id": "1659040813-inba_v081",
+    "digest": "fd98c7e0ee40080c12f942f165783f63e63e54d0d6b65f5902a045f8bb593373",
+    "pdf": [
+      142,
+      143,
+      144,
+      145,
+      146
+    ],
+    "starts": {
+      "139": "ABABABA",
+      "140": "BABABABABA",
+      "141": "BABABBABAB",
+      "142": "BABABABABA",
+      "143": "BABABABA"
+    },
+    "breaks": "-38 -44",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "uncertain": "18 B? partly illegible between سبحان and الأعلى",
+    "blind": true
+  },
+  "GSH": {
+    "id": "https://reference.bahai.org/fa/t/o/GS/images/",
+    "digest": [
+      "92cafeaf12a73d1fe1851d2fc1293d0927b9893f5427091394fb609d72d08a1f",
+      "9180c7798358d985b34136ee2479e081ec9b4c35a338c163b48ab17fb1e1872a",
+      "2be89b003a955e56ed7e53cb64905fa8e2fc17803656b003a0d098863fa166e3",
+      "f03fa2dd9d01c62e058dfa6aec9446d80d68ff445ed1db0e04f3b67f32d4b486"
+    ],
+    "starts": {
+      "61": "B",
+      "62": "ABABABABABABABA",
+      "63": "BABABABABABABAB",
+      "64": "ABABAABABABABA"
+    },
+    "breaks": "-26 -38",
+    "brow": [
+      "غرتها",
+      "جبينها"
+    ],
+    "yes": "twice",
+    "uncertain": "4 A family lacks من. Check رب at 42 against the typed OOL.",
+    "blind": false
+  }
+}

@@ -1,0 +1,1763 @@
+{
+  "screen": {
+    "eligible": {
+      "BB": 9226,
+      "BH": 261
+    },
+    "families": {
+      "BB": 161,
+      "BH": 54
+    }
+  },
+  "table": {
+    "seen": {
+      "BB": {
+        "n": 12,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 4,
+              "negative": 3,
+              "tie": 5,
+              "half": 0.5416666666666666,
+              "tail": 0.5,
+              "bonferroni_two": 1
+            },
+            "first": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 2,
+              "negative": 2,
+              "tie": 8,
+              "half": 0.5
+            },
+            "letters": {
+              "positive": 6,
+              "negative": 4,
+              "tie": 2,
+              "half": 0.5833333333333334
+            },
+            "adjacent": {
+              "positive": 1,
+              "negative": 1,
+              "tie": 10,
+              "half": 0.5
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 8,
+              "negative": 2,
+              "tie": 2,
+              "half": 0.75
+            },
+            "first": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            },
+            "last": {
+              "positive": 3,
+              "negative": 0,
+              "tie": 9,
+              "half": 0.625
+            },
+            "letters": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 2,
+              "half": 0.6666666666666666
+            },
+            "adjacent": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 6,
+              "negative": 3,
+              "tie": 3,
+              "half": 0.625
+            },
+            "first": {
+              "positive": 0,
+              "negative": 1,
+              "tie": 11,
+              "half": 0.4583333333333333
+            },
+            "last": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 8,
+              "half": 0.5833333333333334
+            },
+            "letters": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 2,
+              "half": 0.5
+            },
+            "adjacent": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 7,
+              "negative": 2,
+              "tie": 3,
+              "half": 0.7083333333333334
+            },
+            "first": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 9,
+              "half": 0.5416666666666666
+            },
+            "last": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            },
+            "letters": {
+              "positive": 7,
+              "negative": 2,
+              "tie": 3,
+              "half": 0.7083333333333334
+            },
+            "adjacent": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 9,
+              "half": 0.5416666666666666
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 11,
+            "unique": 0,
+            "credit": 3.666666666666667
+          },
+          "C": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 12,
+            "unique": 0,
+            "credit": 4.166666666666667
+          },
+          "D": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 12,
+            "unique": 0,
+            "credit": 4.166666666666667
+          }
+        }
+      },
+      "BH": {
+        "n": 12,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 6,
+              "negative": 3,
+              "tie": 3,
+              "half": 0.625,
+              "tail": 0.25390625,
+              "bonferroni_two": 0.5078125
+            },
+            "first": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            },
+            "last": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 11,
+              "half": 0.5416666666666666
+            },
+            "letters": {
+              "positive": 6,
+              "negative": 3,
+              "tie": 3,
+              "half": 0.625
+            },
+            "adjacent": {
+              "positive": 4,
+              "negative": 1,
+              "tie": 7,
+              "half": 0.625
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 4,
+              "negative": 4,
+              "tie": 4,
+              "half": 0.5
+            },
+            "first": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 9,
+              "half": 0.5416666666666666
+            },
+            "last": {
+              "positive": 1,
+              "negative": 3,
+              "tie": 8,
+              "half": 0.4166666666666667
+            },
+            "letters": {
+              "positive": 5,
+              "negative": 3,
+              "tie": 4,
+              "half": 0.5833333333333334
+            },
+            "adjacent": {
+              "positive": 5,
+              "negative": 1,
+              "tie": 6,
+              "half": 0.6666666666666666
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 7,
+              "negative": 0,
+              "tie": 5,
+              "half": 0.7916666666666666
+            },
+            "first": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 10,
+              "half": 0.5833333333333334
+            },
+            "last": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12,
+              "half": 0.5
+            },
+            "letters": {
+              "positive": 7,
+              "negative": 0,
+              "tie": 5,
+              "half": 0.7916666666666666
+            },
+            "adjacent": {
+              "positive": 6,
+              "negative": 0,
+              "tie": 6,
+              "half": 0.75
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 2,
+              "half": 0.6666666666666666
+            },
+            "first": {
+              "positive": 3,
+              "negative": 0,
+              "tie": 9,
+              "half": 0.625
+            },
+            "last": {
+              "positive": 2,
+              "negative": 4,
+              "tie": 6,
+              "half": 0.4166666666666667
+            },
+            "letters": {
+              "positive": 6,
+              "negative": 3,
+              "tie": 3,
+              "half": 0.625
+            },
+            "adjacent": {
+              "positive": 5,
+              "negative": 0,
+              "tie": 7,
+              "half": 0.7083333333333334
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 2,
+            "flag": 0,
+            "best": 10,
+            "unique": 0,
+            "credit": 3.3333333333333335
+          },
+          "C": {
+            "eligible": 2,
+            "flag": 0,
+            "best": 10,
+            "unique": 0,
+            "credit": 3.3333333333333335
+          },
+          "D": {
+            "eligible": 2,
+            "flag": 2,
+            "best": 12,
+            "unique": 2,
+            "credit": 5.333333333333332
+          }
+        }
+      },
+      "all": {
+        "n": 24,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 8,
+              "half": 0.5833333333333334,
+              "tail": 0.2272491455078125,
+              "bonferroni_two": 0.454498291015625
+            },
+            "first": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 22,
+              "half": 0.5416666666666666
+            },
+            "last": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 19,
+              "half": 0.5208333333333334
+            },
+            "letters": {
+              "positive": 12,
+              "negative": 7,
+              "tie": 5,
+              "half": 0.6041666666666666
+            },
+            "adjacent": {
+              "positive": 5,
+              "negative": 2,
+              "tie": 17,
+              "half": 0.5625
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 6,
+              "half": 0.625
+            },
+            "first": {
+              "positive": 4,
+              "negative": 1,
+              "tie": 19,
+              "half": 0.5625
+            },
+            "last": {
+              "positive": 4,
+              "negative": 3,
+              "tie": 17,
+              "half": 0.5208333333333334
+            },
+            "letters": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 6,
+              "half": 0.625
+            },
+            "adjacent": {
+              "positive": 7,
+              "negative": 1,
+              "tie": 16,
+              "half": 0.625
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 13,
+              "negative": 3,
+              "tie": 8,
+              "half": 0.7083333333333334
+            },
+            "first": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 21,
+              "half": 0.5208333333333334
+            },
+            "last": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 20,
+              "half": 0.5416666666666666
+            },
+            "letters": {
+              "positive": 12,
+              "negative": 5,
+              "tie": 7,
+              "half": 0.6458333333333334
+            },
+            "adjacent": {
+              "positive": 8,
+              "negative": 0,
+              "tie": 16,
+              "half": 0.6666666666666666
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 14,
+              "negative": 5,
+              "tie": 5,
+              "half": 0.6875
+            },
+            "first": {
+              "positive": 5,
+              "negative": 1,
+              "tie": 18,
+              "half": 0.5833333333333334
+            },
+            "last": {
+              "positive": 4,
+              "negative": 4,
+              "tie": 16,
+              "half": 0.5
+            },
+            "letters": {
+              "positive": 13,
+              "negative": 5,
+              "tie": 6,
+              "half": 0.6666666666666666
+            },
+            "adjacent": {
+              "positive": 7,
+              "negative": 1,
+              "tie": 16,
+              "half": 0.625
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 3,
+            "flag": 0,
+            "best": 21,
+            "unique": 0,
+            "credit": 6.999999999999997
+          },
+          "C": {
+            "eligible": 3,
+            "flag": 0,
+            "best": 22,
+            "unique": 0,
+            "credit": 7.499999999999997
+          },
+          "D": {
+            "eligible": 3,
+            "flag": 2,
+            "best": 24,
+            "unique": 2,
+            "credit": 9.500000000000002
+          }
+        }
+      }
+    },
+    "test": {
+      "BB": {
+        "n": 149,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 73,
+              "negative": 51,
+              "tie": 25,
+              "half": 0.5738255033557047,
+              "tail": 0.029437936640367503,
+              "bonferroni_two": 0.05887587328073501
+            },
+            "first": {
+              "positive": 9,
+              "negative": 5,
+              "tie": 135,
+              "half": 0.5134228187919463
+            },
+            "last": {
+              "positive": 7,
+              "negative": 12,
+              "tie": 130,
+              "half": 0.48322147651006714
+            },
+            "letters": {
+              "positive": 76,
+              "negative": 50,
+              "tie": 23,
+              "half": 0.587248322147651
+            },
+            "adjacent": {
+              "positive": 35,
+              "negative": 5,
+              "tie": 109,
+              "half": 0.6006711409395973
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 82,
+              "negative": 43,
+              "tie": 24,
+              "half": 0.6308724832214765
+            },
+            "first": {
+              "positive": 11,
+              "negative": 12,
+              "tie": 126,
+              "half": 0.4966442953020134
+            },
+            "last": {
+              "positive": 15,
+              "negative": 8,
+              "tie": 126,
+              "half": 0.5234899328859061
+            },
+            "letters": {
+              "positive": 81,
+              "negative": 46,
+              "tie": 22,
+              "half": 0.6174496644295302
+            },
+            "adjacent": {
+              "positive": 42,
+              "negative": 3,
+              "tie": 104,
+              "half": 0.6308724832214765
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 66,
+              "negative": 42,
+              "tie": 41,
+              "half": 0.5805369127516778
+            },
+            "first": {
+              "positive": 8,
+              "negative": 6,
+              "tie": 135,
+              "half": 0.5067114093959731
+            },
+            "last": {
+              "positive": 16,
+              "negative": 8,
+              "tie": 125,
+              "half": 0.5268456375838926
+            },
+            "letters": {
+              "positive": 69,
+              "negative": 46,
+              "tie": 34,
+              "half": 0.5771812080536913
+            },
+            "adjacent": {
+              "positive": 41,
+              "negative": 2,
+              "tie": 106,
+              "half": 0.6308724832214765
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 74,
+              "negative": 52,
+              "tie": 23,
+              "half": 0.5738255033557047
+            },
+            "first": {
+              "positive": 12,
+              "negative": 13,
+              "tie": 124,
+              "half": 0.4966442953020134
+            },
+            "last": {
+              "positive": 18,
+              "negative": 16,
+              "tie": 115,
+              "half": 0.5067114093959731
+            },
+            "letters": {
+              "positive": 79,
+              "negative": 47,
+              "tie": 23,
+              "half": 0.6073825503355704
+            },
+            "adjacent": {
+              "positive": 45,
+              "negative": 9,
+              "tie": 95,
+              "half": 0.6208053691275168
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 23,
+            "flag": 4,
+            "best": 135,
+            "unique": 4,
+            "credit": 48.000000000000064
+          },
+          "C": {
+            "eligible": 23,
+            "flag": 3,
+            "best": 135,
+            "unique": 2,
+            "credit": 47.000000000000064
+          },
+          "D": {
+            "eligible": 23,
+            "flag": 9,
+            "best": 142,
+            "unique": 9,
+            "credit": 54.00000000000009
+          }
+        }
+      },
+      "BH": {
+        "n": 42,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 20,
+              "negative": 17,
+              "tie": 5,
+              "half": 0.5357142857142857,
+              "tail": 0.3714146793645341,
+              "bonferroni_two": 0.7428293587290682
+            },
+            "first": {
+              "positive": 4,
+              "negative": 4,
+              "tie": 34,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 18,
+              "negative": 16,
+              "tie": 8,
+              "half": 0.5238095238095238
+            },
+            "adjacent": {
+              "positive": 13,
+              "negative": 1,
+              "tie": 28,
+              "half": 0.6428571428571429
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 25,
+              "negative": 11,
+              "tie": 6,
+              "half": 0.6666666666666666
+            },
+            "first": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 32,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 5,
+              "tie": 34,
+              "half": 0.47619047619047616
+            },
+            "letters": {
+              "positive": 22,
+              "negative": 13,
+              "tie": 7,
+              "half": 0.6071428571428571
+            },
+            "adjacent": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 25,
+              "half": 0.5357142857142857
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 17,
+              "negative": 20,
+              "tie": 5,
+              "half": 0.4642857142857143
+            },
+            "first": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 32,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 14,
+              "negative": 25,
+              "tie": 3,
+              "half": 0.36904761904761907
+            },
+            "adjacent": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 30,
+              "half": 0.5238095238095238
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 20,
+              "negative": 19,
+              "tie": 3,
+              "half": 0.5119047619047619
+            },
+            "first": {
+              "positive": 3,
+              "negative": 6,
+              "tie": 33,
+              "half": 0.4642857142857143
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 19,
+              "negative": 18,
+              "tie": 5,
+              "half": 0.5119047619047619
+            },
+            "adjacent": {
+              "positive": 12,
+              "negative": 2,
+              "tie": 28,
+              "half": 0.6190476190476191
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 41,
+            "unique": 0,
+            "credit": 13.666666666666673
+          },
+          "C": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 41,
+            "unique": 0,
+            "credit": 13.666666666666673
+          },
+          "D": {
+            "eligible": 1,
+            "flag": 1,
+            "best": 42,
+            "unique": 1,
+            "credit": 14.666666666666675
+          }
+        }
+      },
+      "all": {
+        "n": 191,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 93,
+              "negative": 68,
+              "tie": 30,
+              "half": 0.5654450261780105,
+              "tail": 0.0291123220173706,
+              "bonferroni_two": 0.0582246440347412
+            },
+            "first": {
+              "positive": 13,
+              "negative": 9,
+              "tie": 169,
+              "half": 0.5104712041884817
+            },
+            "last": {
+              "positive": 10,
+              "negative": 16,
+              "tie": 165,
+              "half": 0.48429319371727747
+            },
+            "letters": {
+              "positive": 94,
+              "negative": 66,
+              "tie": 31,
+              "half": 0.5732984293193717
+            },
+            "adjacent": {
+              "positive": 48,
+              "negative": 6,
+              "tie": 137,
+              "half": 0.6099476439790575
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 107,
+              "negative": 54,
+              "tie": 30,
+              "half": 0.6387434554973822
+            },
+            "first": {
+              "positive": 16,
+              "negative": 17,
+              "tie": 158,
+              "half": 0.4973821989528796
+            },
+            "last": {
+              "positive": 18,
+              "negative": 13,
+              "tie": 160,
+              "half": 0.5130890052356021
+            },
+            "letters": {
+              "positive": 103,
+              "negative": 59,
+              "tie": 29,
+              "half": 0.6151832460732984
+            },
+            "adjacent": {
+              "positive": 52,
+              "negative": 10,
+              "tie": 129,
+              "half": 0.6099476439790575
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 83,
+              "negative": 62,
+              "tie": 46,
+              "half": 0.5549738219895288
+            },
+            "first": {
+              "positive": 13,
+              "negative": 11,
+              "tie": 167,
+              "half": 0.5052356020942408
+            },
+            "last": {
+              "positive": 19,
+              "negative": 12,
+              "tie": 160,
+              "half": 0.518324607329843
+            },
+            "letters": {
+              "positive": 83,
+              "negative": 71,
+              "tie": 37,
+              "half": 0.5314136125654451
+            },
+            "adjacent": {
+              "positive": 48,
+              "negative": 7,
+              "tie": 136,
+              "half": 0.6073298429319371
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 94,
+              "negative": 71,
+              "tie": 26,
+              "half": 0.5602094240837696
+            },
+            "first": {
+              "positive": 15,
+              "negative": 19,
+              "tie": 157,
+              "half": 0.4895287958115183
+            },
+            "last": {
+              "positive": 21,
+              "negative": 20,
+              "tie": 150,
+              "half": 0.5026178010471204
+            },
+            "letters": {
+              "positive": 98,
+              "negative": 65,
+              "tie": 28,
+              "half": 0.5863874345549738
+            },
+            "adjacent": {
+              "positive": 57,
+              "negative": 11,
+              "tie": 123,
+              "half": 0.6204188481675392
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 24,
+            "flag": 4,
+            "best": 176,
+            "unique": 4,
+            "credit": 61.66666666666683
+          },
+          "C": {
+            "eligible": 24,
+            "flag": 3,
+            "best": 176,
+            "unique": 2,
+            "credit": 60.66666666666681
+          },
+          "D": {
+            "eligible": 24,
+            "flag": 10,
+            "best": 184,
+            "unique": 10,
+            "credit": 68.66666666666676
+          }
+        }
+      }
+    },
+    "test_without_overlap": {
+      "BB": {
+        "n": 145,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 69,
+              "negative": 51,
+              "tie": 25,
+              "half": 0.5620689655172414,
+              "tail": 0.060163913869329004,
+              "bonferroni_two": 0.12032782773865801
+            },
+            "first": {
+              "positive": 8,
+              "negative": 5,
+              "tie": 132,
+              "half": 0.5103448275862069
+            },
+            "last": {
+              "positive": 7,
+              "negative": 12,
+              "tie": 126,
+              "half": 0.4827586206896552
+            },
+            "letters": {
+              "positive": 72,
+              "negative": 50,
+              "tie": 23,
+              "half": 0.5758620689655173
+            },
+            "adjacent": {
+              "positive": 33,
+              "negative": 5,
+              "tie": 107,
+              "half": 0.596551724137931
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 78,
+              "negative": 43,
+              "tie": 24,
+              "half": 0.6206896551724138
+            },
+            "first": {
+              "positive": 11,
+              "negative": 11,
+              "tie": 123,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 15,
+              "negative": 7,
+              "tie": 123,
+              "half": 0.5275862068965518
+            },
+            "letters": {
+              "positive": 77,
+              "negative": 46,
+              "tie": 22,
+              "half": 0.6068965517241379
+            },
+            "adjacent": {
+              "positive": 39,
+              "negative": 3,
+              "tie": 103,
+              "half": 0.6241379310344828
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 63,
+              "negative": 41,
+              "tie": 41,
+              "half": 0.5758620689655173
+            },
+            "first": {
+              "positive": 8,
+              "negative": 5,
+              "tie": 132,
+              "half": 0.5103448275862069
+            },
+            "last": {
+              "positive": 16,
+              "negative": 7,
+              "tie": 122,
+              "half": 0.5310344827586206
+            },
+            "letters": {
+              "positive": 66,
+              "negative": 45,
+              "tie": 34,
+              "half": 0.5724137931034483
+            },
+            "adjacent": {
+              "positive": 38,
+              "negative": 2,
+              "tie": 105,
+              "half": 0.6241379310344828
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 70,
+              "negative": 52,
+              "tie": 23,
+              "half": 0.5620689655172414
+            },
+            "first": {
+              "positive": 11,
+              "negative": 13,
+              "tie": 121,
+              "half": 0.49310344827586206
+            },
+            "last": {
+              "positive": 18,
+              "negative": 16,
+              "tie": 111,
+              "half": 0.506896551724138
+            },
+            "letters": {
+              "positive": 75,
+              "negative": 47,
+              "tie": 23,
+              "half": 0.596551724137931
+            },
+            "adjacent": {
+              "positive": 44,
+              "negative": 9,
+              "tie": 92,
+              "half": 0.6206896551724138
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 23,
+            "flag": 4,
+            "best": 131,
+            "unique": 4,
+            "credit": 46.66666666666672
+          },
+          "C": {
+            "eligible": 23,
+            "flag": 3,
+            "best": 131,
+            "unique": 2,
+            "credit": 45.66666666666672
+          },
+          "D": {
+            "eligible": 23,
+            "flag": 9,
+            "best": 138,
+            "unique": 9,
+            "credit": 52.66666666666675
+          }
+        }
+      },
+      "BH": {
+        "n": 42,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 20,
+              "negative": 17,
+              "tie": 5,
+              "half": 0.5357142857142857,
+              "tail": 0.3714146793645341,
+              "bonferroni_two": 0.7428293587290682
+            },
+            "first": {
+              "positive": 4,
+              "negative": 4,
+              "tie": 34,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 18,
+              "negative": 16,
+              "tie": 8,
+              "half": 0.5238095238095238
+            },
+            "adjacent": {
+              "positive": 13,
+              "negative": 1,
+              "tie": 28,
+              "half": 0.6428571428571429
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 25,
+              "negative": 11,
+              "tie": 6,
+              "half": 0.6666666666666666
+            },
+            "first": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 32,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 5,
+              "tie": 34,
+              "half": 0.47619047619047616
+            },
+            "letters": {
+              "positive": 22,
+              "negative": 13,
+              "tie": 7,
+              "half": 0.6071428571428571
+            },
+            "adjacent": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 25,
+              "half": 0.5357142857142857
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 17,
+              "negative": 20,
+              "tie": 5,
+              "half": 0.4642857142857143
+            },
+            "first": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 32,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 14,
+              "negative": 25,
+              "tie": 3,
+              "half": 0.36904761904761907
+            },
+            "adjacent": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 30,
+              "half": 0.5238095238095238
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 20,
+              "negative": 19,
+              "tie": 3,
+              "half": 0.5119047619047619
+            },
+            "first": {
+              "positive": 3,
+              "negative": 6,
+              "tie": 33,
+              "half": 0.4642857142857143
+            },
+            "last": {
+              "positive": 3,
+              "negative": 4,
+              "tie": 35,
+              "half": 0.4880952380952381
+            },
+            "letters": {
+              "positive": 19,
+              "negative": 18,
+              "tie": 5,
+              "half": 0.5119047619047619
+            },
+            "adjacent": {
+              "positive": 12,
+              "negative": 2,
+              "tie": 28,
+              "half": 0.6190476190476191
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 41,
+            "unique": 0,
+            "credit": 13.666666666666673
+          },
+          "C": {
+            "eligible": 1,
+            "flag": 0,
+            "best": 41,
+            "unique": 0,
+            "credit": 13.666666666666673
+          },
+          "D": {
+            "eligible": 1,
+            "flag": 1,
+            "best": 42,
+            "unique": 1,
+            "credit": 14.666666666666675
+          }
+        }
+      },
+      "all": {
+        "n": 187,
+        "contrasts": {
+          "23": {
+            "sequence": {
+              "positive": 89,
+              "negative": 68,
+              "tie": 30,
+              "half": 0.5561497326203209,
+              "tail": 0.055078630380561426,
+              "bonferroni_two": 0.11015726076112285
+            },
+            "first": {
+              "positive": 12,
+              "negative": 9,
+              "tie": 166,
+              "half": 0.5080213903743316
+            },
+            "last": {
+              "positive": 10,
+              "negative": 16,
+              "tie": 161,
+              "half": 0.4839572192513369
+            },
+            "letters": {
+              "positive": 90,
+              "negative": 66,
+              "tie": 31,
+              "half": 0.5641711229946524
+            },
+            "adjacent": {
+              "positive": 46,
+              "negative": 6,
+              "tie": 135,
+              "half": 0.606951871657754
+            }
+          },
+          "14": {
+            "sequence": {
+              "positive": 103,
+              "negative": 54,
+              "tie": 30,
+              "half": 0.6310160427807486
+            },
+            "first": {
+              "positive": 16,
+              "negative": 16,
+              "tie": 155,
+              "half": 0.5
+            },
+            "last": {
+              "positive": 18,
+              "negative": 12,
+              "tie": 157,
+              "half": 0.516042780748663
+            },
+            "letters": {
+              "positive": 99,
+              "negative": 59,
+              "tie": 29,
+              "half": 0.606951871657754
+            },
+            "adjacent": {
+              "positive": 49,
+              "negative": 10,
+              "tie": 128,
+              "half": 0.6042780748663101
+            }
+          },
+          "13": {
+            "sequence": {
+              "positive": 80,
+              "negative": 61,
+              "tie": 46,
+              "half": 0.5508021390374331
+            },
+            "first": {
+              "positive": 13,
+              "negative": 10,
+              "tie": 164,
+              "half": 0.5080213903743316
+            },
+            "last": {
+              "positive": 19,
+              "negative": 11,
+              "tie": 157,
+              "half": 0.5213903743315508
+            },
+            "letters": {
+              "positive": 80,
+              "negative": 70,
+              "tie": 37,
+              "half": 0.5267379679144385
+            },
+            "adjacent": {
+              "positive": 45,
+              "negative": 7,
+              "tie": 135,
+              "half": 0.6016042780748663
+            }
+          },
+          "24": {
+            "sequence": {
+              "positive": 90,
+              "negative": 71,
+              "tie": 26,
+              "half": 0.5508021390374331
+            },
+            "first": {
+              "positive": 14,
+              "negative": 19,
+              "tie": 154,
+              "half": 0.48663101604278075
+            },
+            "last": {
+              "positive": 21,
+              "negative": 20,
+              "tie": 146,
+              "half": 0.5026737967914439
+            },
+            "letters": {
+              "positive": 94,
+              "negative": 65,
+              "tie": 28,
+              "half": 0.5775401069518716
+            },
+            "adjacent": {
+              "positive": 56,
+              "negative": 11,
+              "tie": 120,
+              "half": 0.6203208556149733
+            }
+          }
+        },
+        "suspect": {
+          "B": {
+            "eligible": 24,
+            "flag": 4,
+            "best": 172,
+            "unique": 4,
+            "credit": 60.333333333333485
+          },
+          "C": {
+            "eligible": 24,
+            "flag": 3,
+            "best": 172,
+            "unique": 2,
+            "credit": 59.333333333333485
+          },
+          "D": {
+            "eligible": 24,
+            "flag": 10,
+            "best": 180,
+            "unique": 10,
+            "credit": 67.33333333333344
+          }
+        }
+      }
+    }
+  },
+  "documents": {
+    "first": {
+      "A": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 1,
+            "deficit": 0.15442261375561472,
+            "alert": false,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  8
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.5163977794943222,
+                  0.6708203932499369
+                ],
+                "diff": 0.15442261375561472
+              }
+            ]
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 1,
+            "deficit": 0.0,
+            "alert": false,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  8
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.6708203932499369,
+                  0.6708203932499369
+                ],
+                "diff": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "B": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 1,
+            "deficit": 0.15442261375561472,
+            "alert": false,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  8
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.5163977794943222,
+                  0.6708203932499369
+                ],
+                "diff": 0.15442261375561472
+              }
+            ]
+          }
+        ]
+      },
+      "C": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 1,
+            "deficit": 0.15442261375561472,
+            "alert": false,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  8
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.5163977794943222,
+                  0.6708203932499369
+                ],
+                "diff": 0.15442261375561472
+              }
+            ]
+          }
+        ]
+      },
+      "D": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 1,
+            "deficit": 0.447213595499958,
+            "alert": true,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  8
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.22360679774997896,
+                  0.6708203932499369
+                ],
+                "diff": 0.447213595499958
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "fourth": {
+      "A": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 2,
+            "deficit": 0.19438281897290782,
+            "alert": false,
+            "top": [
+              {
+                "columns": [
+                  3,
+                  5
+                ],
+                "scores": [
+                  0.6708203932499369,
+                  0.4472135954999579,
+                  0.6123724356957946
+                ],
+                "diff": 0.19438281897290782
+              }
+            ]
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "B": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "C": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "D": {
+        "units": 3,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      }
+    },
+    "point": {
+      "A": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "B": {
+        "units": 2,
+        "tests": []
+      },
+      "C": {
+        "units": 2,
+        "tests": []
+      },
+      "D": {
+        "units": 2,
+        "tests": []
+      }
+    },
+    "margin": {
+      "A": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "B": {
+        "units": 4,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "C": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      },
+      "D": {
+        "units": 5,
+        "tests": [
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          },
+          {
+            "count": 0,
+            "deficit": 0.0,
+            "alert": false,
+            "top": []
+          }
+        ]
+      }
+    }
+  }
+}

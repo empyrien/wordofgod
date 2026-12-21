@@ -1,0 +1,7432 @@
+{
+  "pairs": {
+    "all.article.time.four": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 2,
+        "-": 1
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "all.article.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 16,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 16,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 11,
+        "-": 5
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "all.face.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 2,
+          "win": 2
+        },
+        "n": 4,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 4,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 4
+      },
+      "numeric": 2,
+      "same": 4,
+      "single_t": 2
+    },
+    "all.face.horizon.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 2,
+          "win": 2
+        },
+        "n": 4,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 4,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 4
+      },
+      "numeric": 2,
+      "same": 4,
+      "single_t": 2
+    },
+    "all.face.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 3,
+          "win": 2
+        },
+        "n": 8,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 8,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 6,
+        "-": 2
+      },
+      "numeric": 2,
+      "same": 5,
+      "single_t": 2
+    },
+    "all.face.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 25,
+        "plus": {
+          "loss": 2,
+          "p": 1.0,
+          "right": 2,
+          "win": 0
+        },
+        "right": 0,
+        "works": 25,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 24,
+        "-": 1
+      },
+      "numeric": 0,
+      "same": 2,
+      "single_t": 0
+    },
+    "all.light.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 2,
+          "win": 2
+        },
+        "n": 4,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 4,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 4
+      },
+      "numeric": 2,
+      "same": 4,
+      "single_t": 2
+    },
+    "all.light.horizon.two": {
+      "accuracy": {
+        "contexts": 2,
+        "minus": {
+          "loss": 2,
+          "p": 0.5,
+          "right": 2,
+          "win": 3
+        },
+        "n": 5,
+        "plus": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "right": 3,
+        "works": 5,
+        "سطع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        }
+      },
+      "directions": {
+        "+": 5
+      },
+      "numeric": 3,
+      "same": 5,
+      "single_t": 3
+    },
+    "all.light.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 3,
+          "win": 2
+        },
+        "n": 8,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 8,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 6,
+        "-": 2
+      },
+      "numeric": 2,
+      "same": 5,
+      "single_t": 2
+    },
+    "all.light.time.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 45,
+        "plus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "right": 1,
+        "works": 45,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 35,
+        "-": 10
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    },
+    "base.article.time.four": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "-": 1
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "base.article.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 9,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 9,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 7,
+        "-": 2
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "base.face.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.face.horizon.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.face.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.face.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 13,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 13,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 13
+      },
+      "numeric": 0,
+      "same": 2,
+      "single_t": 0
+    },
+    "base.light.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.light.horizon.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.light.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "base.light.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 21,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 21,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 18,
+        "-": 3
+      },
+      "numeric": 0,
+      "same": 2,
+      "single_t": 0
+    },
+    "exposed.article.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 7,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 7,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 4,
+        "-": 3
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "exposed.face.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "exposed.face.horizon.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "exposed.face.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "n": 5,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 5,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 4,
+        "-": 1
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    },
+    "exposed.face.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 12,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 12,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 11,
+        "-": 1
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "exposed.light.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "exposed.light.horizon.two": {
+      "accuracy": {
+        "contexts": 2,
+        "minus": {
+          "loss": 1,
+          "p": 0.5,
+          "right": 1,
+          "win": 2
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 3
+      },
+      "numeric": 2,
+      "same": 3,
+      "single_t": 2
+    },
+    "exposed.light.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "n": 5,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 5,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 4,
+        "-": 1
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    },
+    "exposed.light.time.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 22,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 22,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 15,
+        "-": 7
+      },
+      "numeric": 1,
+      "same": 1,
+      "single_t": 1
+    },
+    "other.article.time.four": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 2,
+        "-": 1
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "other.article.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 14,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 14,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 10,
+        "-": 4
+      },
+      "numeric": 0,
+      "same": 0,
+      "single_t": 0
+    },
+    "other.face.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "other.face.horizon.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "other.face.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "n": 6,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 6,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 4,
+        "-": 2
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    },
+    "other.face.time.two": {
+      "accuracy": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 21,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 21,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "directions": {
+        "+": 21
+      },
+      "numeric": 0,
+      "same": 2,
+      "single_t": 0
+    },
+    "other.light.horizon.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 2
+      },
+      "numeric": 1,
+      "same": 2,
+      "single_t": 1
+    },
+    "other.light.horizon.two": {
+      "accuracy": {
+        "contexts": 2,
+        "minus": {
+          "loss": 1,
+          "p": 0.5,
+          "right": 1,
+          "win": 2
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "right": 2,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "directions": {
+        "+": 3
+      },
+      "numeric": 2,
+      "same": 3,
+      "single_t": 2
+    },
+    "other.light.time.four": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "n": 6,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 6,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 4,
+        "-": 2
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    },
+    "other.light.time.two": {
+      "accuracy": {
+        "contexts": 1,
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 39,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "right": 1,
+        "works": 39,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "directions": {
+        "+": 32,
+        "-": 7
+      },
+      "numeric": 1,
+      "same": 3,
+      "single_t": 1
+    }
+  },
+  "sites": {
+    "BB.article.idh": {
+      "all": {
+        "n": 476,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 145,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 145,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 145
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.article.time": {
+      "all": {
+        "n": 476,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 145,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 145,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 145
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.light.idh": {
+      "all": {
+        "n": 16,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 12,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 12,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 10
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.light.time": {
+      "all": {
+        "n": 177,
+        "right": 3
+      },
+      "correct": {
+        "+": 1
+      },
+      "first": {
+        "contexts": 1,
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 69,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "right": 1,
+        "works": 69,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 4,
+          "p": 0.96875,
+          "right": 4,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 2,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        }
+      },
+      "guesses": {
+        "+": 34,
+        "-": 35
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.long.idh": {
+      "all": {
+        "n": 6,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 4,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 4,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.long.time": {
+      "all": {
+        "n": 53,
+        "right": 1
+      },
+      "correct": {
+        "+": 1
+      },
+      "first": {
+        "contexts": 1,
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 29,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "right": 1,
+        "works": 29,
+        "سطع": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        }
+      },
+      "guesses": {
+        "+": 12,
+        "-": 17
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.short.idh": {
+      "all": {
+        "n": 10,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 9,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 9,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 8
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "BB.short.time": {
+      "all": {
+        "n": 124,
+        "right": 2
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 52,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 52,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 4,
+          "p": 1.0,
+          "right": 4,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 2,
+          "p": 1.0,
+          "right": 2,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 25,
+        "-": 27
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "added.article.idh": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "added.article.time": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.article.horizon": {
+      "all": {
+        "n": 20,
+        "right": 8
+      },
+      "correct": {
+        "-": 8
+      },
+      "first": {
+        "contexts": 8,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 8,
+          "win": 0
+        },
+        "n": 19,
+        "plus": {
+          "loss": 5,
+          "p": 0.29052734375,
+          "right": 5,
+          "win": 8
+        },
+        "right": 8,
+        "works": 19,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 1,
+          "win": 8
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        }
+      },
+      "guesses": {
+        "-": 19
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.article.idh": {
+      "all": {
+        "n": 2025,
+        "right": 18
+      },
+      "correct": {
+        "+": 1,
+        "-": 11
+      },
+      "first": {
+        "contexts": 12,
+        "minus": {
+          "loss": 3,
+          "p": 0.9375,
+          "right": 14,
+          "win": 1
+        },
+        "n": 1358,
+        "plus": {
+          "loss": 9,
+          "p": 0.41190147399902344,
+          "right": 10,
+          "win": 11
+        },
+        "right": 12,
+        "works": 1358,
+        "سطع": {
+          "loss": 3,
+          "p": 0.017578125,
+          "right": 3,
+          "win": 12
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 0.017578125,
+          "right": 3,
+          "win": 12
+        },
+        "ظهر": {
+          "loss": 87,
+          "p": 0.9999999999999998,
+          "right": 87,
+          "win": 12
+        },
+        "لاح": {
+          "loss": 2,
+          "p": 0.0064697265625,
+          "right": 2,
+          "win": 12
+        }
+      },
+      "guesses": {
+        "+": 29,
+        "-": 1329
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.article.time": {
+      "all": {
+        "n": 2025,
+        "right": 18
+      },
+      "correct": {
+        "+": 1,
+        "-": 11
+      },
+      "first": {
+        "contexts": 12,
+        "minus": {
+          "loss": 3,
+          "p": 0.9375,
+          "right": 14,
+          "win": 1
+        },
+        "n": 1358,
+        "plus": {
+          "loss": 9,
+          "p": 0.41190147399902344,
+          "right": 10,
+          "win": 11
+        },
+        "right": 12,
+        "works": 1358,
+        "سطع": {
+          "loss": 3,
+          "p": 0.017578125,
+          "right": 3,
+          "win": 12
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 0.017578125,
+          "right": 3,
+          "win": 12
+        },
+        "ظهر": {
+          "loss": 87,
+          "p": 0.9999999999999998,
+          "right": 87,
+          "win": 12
+        },
+        "لاح": {
+          "loss": 2,
+          "p": 0.0064697265625,
+          "right": 2,
+          "win": 12
+        }
+      },
+      "guesses": {
+        "+": 29,
+        "-": 1329
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.article.wider": {
+      "all": {
+        "n": 13,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 13,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 13,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 13
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.face.horizon": {
+      "all": {
+        "n": 11,
+        "right": 9
+      },
+      "correct": {
+        "+": 2,
+        "-": 7
+      },
+      "first": {
+        "contexts": 9,
+        "minus": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 9,
+          "win": 2
+        },
+        "n": 11,
+        "plus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 2,
+          "win": 7
+        },
+        "right": 9,
+        "works": 11,
+        "سطع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        }
+      },
+      "guesses": {
+        "+": 4,
+        "-": 7
+      },
+      "near": {
+        "losses": 2,
+        "n": 4,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "all.face.idh": {
+      "all": {
+        "n": 97,
+        "right": 14
+      },
+      "correct": {
+        "+": 2,
+        "-": 11
+      },
+      "first": {
+        "contexts": 13,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 14,
+          "win": 2
+        },
+        "n": 95,
+        "plus": {
+          "loss": 5,
+          "p": 0.1050567626953125,
+          "right": 7,
+          "win": 11
+        },
+        "right": 13,
+        "works": 95,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0001220703125,
+          "right": 0,
+          "win": 13
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0001220703125,
+          "right": 0,
+          "win": 13
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.19165515899658203,
+          "right": 8,
+          "win": 13
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.00091552734375,
+          "right": 1,
+          "win": 13
+        }
+      },
+      "guesses": {
+        "+": 25,
+        "-": 70
+      },
+      "near": {
+        "losses": 3,
+        "n": 25,
+        "p": 0.8125,
+        "wins": 2
+      }
+    },
+    "all.face.time": {
+      "all": {
+        "n": 97,
+        "right": 14
+      },
+      "correct": {
+        "+": 2,
+        "-": 11
+      },
+      "first": {
+        "contexts": 13,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 14,
+          "win": 2
+        },
+        "n": 95,
+        "plus": {
+          "loss": 5,
+          "p": 0.1050567626953125,
+          "right": 7,
+          "win": 11
+        },
+        "right": 13,
+        "works": 95,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0001220703125,
+          "right": 0,
+          "win": 13
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0001220703125,
+          "right": 0,
+          "win": 13
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.19165515899658203,
+          "right": 8,
+          "win": 13
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.00091552734375,
+          "right": 1,
+          "win": 13
+        }
+      },
+      "guesses": {
+        "+": 25,
+        "-": 70
+      },
+      "near": {
+        "losses": 3,
+        "n": 25,
+        "p": 0.8125,
+        "wins": 2
+      }
+    },
+    "all.face.wider": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.light.horizon": {
+      "all": {
+        "n": 41,
+        "right": 33
+      },
+      "correct": {
+        "+": 18,
+        "-": 15
+      },
+      "first": {
+        "contexts": 33,
+        "minus": {
+          "loss": 2,
+          "p": 0.00020122528076171875,
+          "right": 17,
+          "win": 18
+        },
+        "n": 41,
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 18,
+          "win": 15
+        },
+        "right": 33,
+        "works": 41,
+        "سطع": {
+          "loss": 0,
+          "p": 1.1641532182693481e-10,
+          "right": 0,
+          "win": 33
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.1641532182693481e-10,
+          "right": 0,
+          "win": 33
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 2.0372681319713593e-09,
+          "right": 1,
+          "win": 33
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.1641532182693481e-10,
+          "right": 0,
+          "win": 33
+        }
+      },
+      "guesses": {
+        "+": 20,
+        "-": 21
+      },
+      "near": {
+        "losses": 2,
+        "n": 4,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "all.light.idh": {
+      "all": {
+        "n": 163,
+        "right": 21
+      },
+      "correct": {
+        "+": 6,
+        "-": 14
+      },
+      "first": {
+        "contexts": 20,
+        "minus": {
+          "loss": 7,
+          "p": 0.70947265625,
+          "right": 21,
+          "win": 6
+        },
+        "n": 158,
+        "plus": {
+          "loss": 5,
+          "p": 0.0317840576171875,
+          "right": 11,
+          "win": 14
+        },
+        "right": 20,
+        "works": 158,
+        "سطع": {
+          "loss": 1,
+          "p": 1.049041748046875e-05,
+          "right": 1,
+          "win": 20
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 9.5367431640625e-07,
+          "right": 0,
+          "win": 20
+        },
+        "ظهر": {
+          "loss": 9,
+          "p": 0.03071417286992073,
+          "right": 9,
+          "win": 20
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 1.049041748046875e-05,
+          "right": 1,
+          "win": 20
+        }
+      },
+      "guesses": {
+        "+": 65,
+        "-": 93
+      },
+      "near": {
+        "losses": 3,
+        "n": 25,
+        "p": 0.8125,
+        "wins": 2
+      }
+    },
+    "all.light.time": {
+      "all": {
+        "n": 544,
+        "right": 56
+      },
+      "correct": {
+        "+": 29,
+        "-": 22
+      },
+      "first": {
+        "contexts": 51,
+        "minus": {
+          "loss": 7,
+          "p": 0.00015627557877451181,
+          "right": 29,
+          "win": 29
+        },
+        "n": 474,
+        "plus": {
+          "loss": 6,
+          "p": 0.0018595829606056213,
+          "right": 35,
+          "win": 22
+        },
+        "right": 51,
+        "works": 474,
+        "سطع": {
+          "loss": 1,
+          "p": 1.176836406102666e-14,
+          "right": 1,
+          "win": 51
+        },
+        "طلع": {
+          "loss": 6,
+          "p": 2.8380965633179045e-10,
+          "right": 6,
+          "win": 51
+        },
+        "ظهر": {
+          "loss": 28,
+          "p": 0.006406201087915683,
+          "right": 28,
+          "win": 51
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 1.176836406102666e-14,
+          "right": 1,
+          "win": 51
+        }
+      },
+      "guesses": {
+        "+": 142,
+        "-": 332
+      },
+      "near": {
+        "losses": 3,
+        "n": 33,
+        "p": 0.65625,
+        "wins": 3
+      }
+    },
+    "all.light.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.long.horizon": {
+      "all": {
+        "n": 21,
+        "right": 16
+      },
+      "correct": {
+        "+": 9,
+        "-": 7
+      },
+      "first": {
+        "contexts": 16,
+        "minus": {
+          "loss": 2,
+          "p": 0.03271484375,
+          "right": 9,
+          "win": 9
+        },
+        "n": 21,
+        "plus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 9,
+          "win": 7
+        },
+        "right": 16,
+        "works": 21,
+        "سطع": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        }
+      },
+      "guesses": {
+        "+": 11,
+        "-": 10
+      },
+      "near": {
+        "losses": 2,
+        "n": 4,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "all.long.idh": {
+      "all": {
+        "n": 83,
+        "right": 9
+      },
+      "correct": {
+        "+": 6,
+        "-": 3
+      },
+      "first": {
+        "contexts": 9,
+        "minus": {
+          "loss": 7,
+          "p": 0.70947265625,
+          "right": 10,
+          "win": 6
+        },
+        "n": 81,
+        "plus": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 6,
+          "win": 3
+        },
+        "right": 9,
+        "works": 81,
+        "سطع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        }
+      },
+      "guesses": {
+        "+": 64,
+        "-": 17
+      },
+      "near": {
+        "losses": 3,
+        "n": 25,
+        "p": 0.8125,
+        "wins": 2
+      }
+    },
+    "all.long.time": {
+      "all": {
+        "n": 230,
+        "right": 27
+      },
+      "correct": {
+        "+": 15,
+        "-": 10
+      },
+      "first": {
+        "contexts": 25,
+        "minus": {
+          "loss": 7,
+          "p": 0.06690025329589844,
+          "right": 17,
+          "win": 15
+        },
+        "n": 205,
+        "plus": {
+          "loss": 1,
+          "p": 0.005859375,
+          "right": 16,
+          "win": 10
+        },
+        "right": 25,
+        "works": 205,
+        "سطع": {
+          "loss": 0,
+          "p": 2.9802322387695312e-08,
+          "right": 0,
+          "win": 25
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 1.372024416923523e-05,
+          "right": 3,
+          "win": 25
+        },
+        "ظهر": {
+          "loss": 12,
+          "p": 0.02351551371975802,
+          "right": 12,
+          "win": 25
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 2.9802322387695312e-08,
+          "right": 0,
+          "win": 25
+        }
+      },
+      "guesses": {
+        "+": 96,
+        "-": 109
+      },
+      "near": {
+        "losses": 3,
+        "n": 33,
+        "p": 0.65625,
+        "wins": 3
+      }
+    },
+    "all.short.horizon": {
+      "all": {
+        "n": 20,
+        "right": 17
+      },
+      "correct": {
+        "+": 9,
+        "-": 8
+      },
+      "first": {
+        "contexts": 17,
+        "minus": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 8,
+          "win": 9
+        },
+        "n": 20,
+        "plus": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 9,
+          "win": 8
+        },
+        "right": 17,
+        "works": 20,
+        "سطع": {
+          "loss": 0,
+          "p": 7.62939453125e-06,
+          "right": 0,
+          "win": 17
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 7.62939453125e-06,
+          "right": 0,
+          "win": 17
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 7.2479248046875e-05,
+          "right": 1,
+          "win": 17
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 7.62939453125e-06,
+          "right": 0,
+          "win": 17
+        }
+      },
+      "guesses": {
+        "+": 9,
+        "-": 11
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.short.idh": {
+      "all": {
+        "n": 80,
+        "right": 12
+      },
+      "correct": {
+        "-": 11
+      },
+      "first": {
+        "contexts": 11,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 11,
+          "win": 0
+        },
+        "n": 79,
+        "plus": {
+          "loss": 5,
+          "p": 0.1050567626953125,
+          "right": 5,
+          "win": 11
+        },
+        "right": 11,
+        "works": 79,
+        "سطع": {
+          "loss": 1,
+          "p": 0.003173828125,
+          "right": 1,
+          "win": 11
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "ظهر": {
+          "loss": 10,
+          "p": 0.5,
+          "right": 10,
+          "win": 11
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.003173828125,
+          "right": 1,
+          "win": 11
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 78
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.short.time": {
+      "all": {
+        "n": 314,
+        "right": 29
+      },
+      "correct": {
+        "+": 14,
+        "-": 13
+      },
+      "first": {
+        "contexts": 27,
+        "minus": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 13,
+          "win": 14
+        },
+        "n": 292,
+        "plus": {
+          "loss": 5,
+          "p": 0.048126220703125,
+          "right": 19,
+          "win": 13
+        },
+        "right": 27,
+        "works": 292,
+        "سطع": {
+          "loss": 1,
+          "p": 1.0803341865539551e-07,
+          "right": 1,
+          "win": 27
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 4.215165972709656e-06,
+          "right": 3,
+          "win": 27
+        },
+        "ظهر": {
+          "loss": 16,
+          "p": 0.06314473719271518,
+          "right": 16,
+          "win": 27
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 1.0803341865539551e-07,
+          "right": 1,
+          "win": 27
+        }
+      },
+      "guesses": {
+        "+": 51,
+        "-": 241
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "all.short.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.article.horizon": {
+      "all": {
+        "n": 6,
+        "right": 3
+      },
+      "correct": {
+        "-": 3
+      },
+      "first": {
+        "contexts": 3,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "n": 6,
+        "plus": {
+          "loss": 2,
+          "p": 0.5,
+          "right": 2,
+          "win": 3
+        },
+        "right": 3,
+        "works": 6,
+        "سطع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        }
+      },
+      "guesses": {
+        "-": 6
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.article.idh": {
+      "all": {
+        "n": 666,
+        "right": 5
+      },
+      "correct": {
+        "-": 5
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 2,
+          "p": 1.0,
+          "right": 7,
+          "win": 0
+        },
+        "n": 567,
+        "plus": {
+          "loss": 4,
+          "p": 0.5,
+          "right": 4,
+          "win": 5
+        },
+        "right": 5,
+        "works": 567,
+        "سطع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 31,
+          "p": 0.9999990292126313,
+          "right": 31,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "+": 13,
+        "-": 554
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.article.time": {
+      "all": {
+        "n": 666,
+        "right": 5
+      },
+      "correct": {
+        "-": 5
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 2,
+          "p": 1.0,
+          "right": 7,
+          "win": 0
+        },
+        "n": 567,
+        "plus": {
+          "loss": 4,
+          "p": 0.5,
+          "right": 4,
+          "win": 5
+        },
+        "right": 5,
+        "works": 567,
+        "سطع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 31,
+          "p": 0.9999990292126313,
+          "right": 31,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "+": 13,
+        "-": 554
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.article.wider": {
+      "all": {
+        "n": 4,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 4,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 4,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 4
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.face.horizon": {
+      "all": {
+        "n": 5,
+        "right": 4
+      },
+      "correct": {
+        "+": 1,
+        "-": 3
+      },
+      "first": {
+        "contexts": 4,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 4,
+          "win": 1
+        },
+        "n": 5,
+        "plus": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 1,
+          "win": 3
+        },
+        "right": 4,
+        "works": 5,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 3
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.face.idh": {
+      "all": {
+        "n": 39,
+        "right": 5
+      },
+      "correct": {
+        "+": 1,
+        "-": 4
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 5,
+          "win": 1
+        },
+        "n": 39,
+        "plus": {
+          "loss": 1,
+          "p": 0.1875,
+          "right": 2,
+          "win": 4
+        },
+        "right": 5,
+        "works": 39,
+        "سطع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 3,
+          "p": 0.36328125,
+          "right": 3,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "+": 13,
+        "-": 26
+      },
+      "near": {
+        "losses": 1,
+        "n": 13,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.face.time": {
+      "all": {
+        "n": 39,
+        "right": 5
+      },
+      "correct": {
+        "+": 1,
+        "-": 4
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 5,
+          "win": 1
+        },
+        "n": 39,
+        "plus": {
+          "loss": 1,
+          "p": 0.1875,
+          "right": 2,
+          "win": 4
+        },
+        "right": 5,
+        "works": 39,
+        "سطع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 3,
+          "p": 0.36328125,
+          "right": 3,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "+": 13,
+        "-": 26
+      },
+      "near": {
+        "losses": 1,
+        "n": 13,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.light.horizon": {
+      "all": {
+        "n": 12,
+        "right": 9
+      },
+      "correct": {
+        "+": 5,
+        "-": 4
+      },
+      "first": {
+        "contexts": 9,
+        "minus": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 5,
+          "win": 5
+        },
+        "n": 12,
+        "plus": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 5,
+          "win": 4
+        },
+        "right": 9,
+        "works": 12,
+        "سطع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 0.0107421875,
+          "right": 1,
+          "win": 9
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 0,
+          "win": 9
+        }
+      },
+      "guesses": {
+        "+": 6,
+        "-": 6
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.light.idh": {
+      "all": {
+        "n": 67,
+        "right": 7
+      },
+      "correct": {
+        "+": 2,
+        "-": 5
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 8,
+          "win": 2
+        },
+        "n": 66,
+        "plus": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 3,
+          "win": 5
+        },
+        "right": 7,
+        "works": 66,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 4,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 29,
+        "-": 37
+      },
+      "near": {
+        "losses": 1,
+        "n": 13,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.light.time": {
+      "all": {
+        "n": 191,
+        "right": 20
+      },
+      "correct": {
+        "+": 11,
+        "-": 7
+      },
+      "first": {
+        "contexts": 18,
+        "minus": {
+          "loss": 3,
+          "p": 0.0286865234375,
+          "right": 10,
+          "win": 11
+        },
+        "n": 178,
+        "plus": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 13,
+          "win": 7
+        },
+        "right": 18,
+        "works": 178,
+        "سطع": {
+          "loss": 0,
+          "p": 3.814697265625e-06,
+          "right": 0,
+          "win": 18
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 0.0007448196411132812,
+          "right": 3,
+          "win": 18
+        },
+        "ظهر": {
+          "loss": 14,
+          "p": 0.29830744792707264,
+          "right": 14,
+          "win": 18
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 3.814697265625e-06,
+          "right": 0,
+          "win": 18
+        }
+      },
+      "guesses": {
+        "+": 55,
+        "-": 123
+      },
+      "near": {
+        "losses": 1,
+        "n": 16,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.long.horizon": {
+      "all": {
+        "n": 3,
+        "right": 2
+      },
+      "correct": {
+        "+": 1,
+        "-": 1
+      },
+      "first": {
+        "contexts": 2,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 2,
+          "win": 1
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 1,
+          "win": 1
+        },
+        "right": 2,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 1
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.long.idh": {
+      "all": {
+        "n": 38,
+        "right": 3
+      },
+      "correct": {
+        "+": 2,
+        "-": 1
+      },
+      "first": {
+        "contexts": 3,
+        "minus": {
+          "loss": 3,
+          "p": 0.8125,
+          "right": 4,
+          "win": 2
+        },
+        "n": 38,
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "right": 3,
+        "works": 38,
+        "سطع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        }
+      },
+      "guesses": {
+        "+": 29,
+        "-": 9
+      },
+      "near": {
+        "losses": 1,
+        "n": 13,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.long.time": {
+      "all": {
+        "n": 89,
+        "right": 8
+      },
+      "correct": {
+        "+": 4,
+        "-": 3
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 3,
+          "p": 0.5,
+          "right": 6,
+          "win": 4
+        },
+        "n": 81,
+        "plus": {
+          "loss": 1,
+          "p": 0.3125,
+          "right": 5,
+          "win": 3
+        },
+        "right": 7,
+        "works": 81,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 2,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 6,
+          "p": 0.5,
+          "right": 6,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 39,
+        "-": 42
+      },
+      "near": {
+        "losses": 1,
+        "n": 16,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "base.short.horizon": {
+      "all": {
+        "n": 9,
+        "right": 7
+      },
+      "correct": {
+        "+": 4,
+        "-": 3
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 3,
+          "win": 4
+        },
+        "n": 9,
+        "plus": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 4,
+          "win": 3
+        },
+        "right": 7,
+        "works": 9,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 0.03515625,
+          "right": 1,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 4,
+        "-": 5
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.short.idh": {
+      "all": {
+        "n": 29,
+        "right": 4
+      },
+      "correct": {
+        "-": 4
+      },
+      "first": {
+        "contexts": 4,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 4,
+          "win": 0
+        },
+        "n": 29,
+        "plus": {
+          "loss": 1,
+          "p": 0.1875,
+          "right": 1,
+          "win": 4
+        },
+        "right": 4,
+        "works": 29,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        },
+        "ظهر": {
+          "loss": 4,
+          "p": 0.63671875,
+          "right": 4,
+          "win": 4
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 0,
+          "win": 4
+        }
+      },
+      "guesses": {
+        "-": 29
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "base.short.time": {
+      "all": {
+        "n": 102,
+        "right": 12
+      },
+      "correct": {
+        "+": 7,
+        "-": 4
+      },
+      "first": {
+        "contexts": 11,
+        "minus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 4,
+          "win": 7
+        },
+        "n": 101,
+        "plus": {
+          "loss": 1,
+          "p": 0.1875,
+          "right": 8,
+          "win": 4
+        },
+        "right": 11,
+        "works": 101,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.003173828125,
+          "right": 1,
+          "win": 11
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.3238029479980469,
+          "right": 8,
+          "win": 11
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        }
+      },
+      "guesses": {
+        "+": 16,
+        "-": 85
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.article.horizon": {
+      "all": {
+        "n": 14,
+        "right": 5
+      },
+      "correct": {
+        "-": 5
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 5,
+          "win": 0
+        },
+        "n": 13,
+        "plus": {
+          "loss": 3,
+          "p": 0.36328125,
+          "right": 3,
+          "win": 5
+        },
+        "right": 5,
+        "works": 13,
+        "سطع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "-": 13
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.article.idh": {
+      "all": {
+        "n": 1357,
+        "right": 13
+      },
+      "correct": {
+        "+": 1,
+        "-": 6
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 7,
+          "win": 1
+        },
+        "n": 790,
+        "plus": {
+          "loss": 5,
+          "p": 0.5,
+          "right": 6,
+          "win": 6
+        },
+        "right": 7,
+        "works": 790,
+        "سطع": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 2,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 2,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 56,
+          "p": 0.9999999999918021,
+          "right": 56,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.03515625,
+          "right": 1,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 16,
+        "-": 774
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.article.time": {
+      "all": {
+        "n": 1357,
+        "right": 13
+      },
+      "correct": {
+        "+": 1,
+        "-": 6
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 7,
+          "win": 1
+        },
+        "n": 790,
+        "plus": {
+          "loss": 5,
+          "p": 0.5,
+          "right": 6,
+          "win": 6
+        },
+        "right": 7,
+        "works": 790,
+        "سطع": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 2,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 2,
+          "p": 0.08984375,
+          "right": 2,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 56,
+          "p": 0.9999999999918021,
+          "right": 56,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.03515625,
+          "right": 1,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 16,
+        "-": 774
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.article.wider": {
+      "all": {
+        "n": 9,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 9,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 9,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 9
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.face.horizon": {
+      "all": {
+        "n": 6,
+        "right": 5
+      },
+      "correct": {
+        "+": 1,
+        "-": 4
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 5,
+          "win": 1
+        },
+        "n": 6,
+        "plus": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 1,
+          "win": 4
+        },
+        "right": 5,
+        "works": 6,
+        "سطع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 4
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "exposed.face.idh": {
+      "all": {
+        "n": 58,
+        "right": 9
+      },
+      "correct": {
+        "+": 1,
+        "-": 7
+      },
+      "first": {
+        "contexts": 8,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 9,
+          "win": 1
+        },
+        "n": 56,
+        "plus": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 5,
+          "win": 7
+        },
+        "right": 8,
+        "works": 56,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "ظهر": {
+          "loss": 5,
+          "p": 0.29052734375,
+          "right": 5,
+          "win": 8
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 1,
+          "win": 8
+        }
+      },
+      "guesses": {
+        "+": 12,
+        "-": 44
+      },
+      "near": {
+        "losses": 2,
+        "n": 12,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "exposed.face.time": {
+      "all": {
+        "n": 58,
+        "right": 9
+      },
+      "correct": {
+        "+": 1,
+        "-": 7
+      },
+      "first": {
+        "contexts": 8,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 9,
+          "win": 1
+        },
+        "n": 56,
+        "plus": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 5,
+          "win": 7
+        },
+        "right": 8,
+        "works": 56,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00390625,
+          "right": 0,
+          "win": 8
+        },
+        "ظهر": {
+          "loss": 5,
+          "p": 0.29052734375,
+          "right": 5,
+          "win": 8
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 1,
+          "win": 8
+        }
+      },
+      "guesses": {
+        "+": 12,
+        "-": 44
+      },
+      "near": {
+        "losses": 2,
+        "n": 12,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "exposed.face.wider": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.light.horizon": {
+      "all": {
+        "n": 29,
+        "right": 24
+      },
+      "correct": {
+        "+": 13,
+        "-": 11
+      },
+      "first": {
+        "contexts": 24,
+        "minus": {
+          "loss": 1,
+          "p": 0.00091552734375,
+          "right": 12,
+          "win": 13
+        },
+        "n": 29,
+        "plus": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 13,
+          "win": 11
+        },
+        "right": 24,
+        "works": 29,
+        "سطع": {
+          "loss": 0,
+          "p": 5.960464477539063e-08,
+          "right": 0,
+          "win": 24
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 5.960464477539063e-08,
+          "right": 0,
+          "win": 24
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 5.960464477539063e-08,
+          "right": 0,
+          "win": 24
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 5.960464477539063e-08,
+          "right": 0,
+          "win": 24
+        }
+      },
+      "guesses": {
+        "+": 14,
+        "-": 15
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "exposed.light.idh": {
+      "all": {
+        "n": 96,
+        "right": 14
+      },
+      "correct": {
+        "+": 4,
+        "-": 9
+      },
+      "first": {
+        "contexts": 13,
+        "minus": {
+          "loss": 4,
+          "p": 0.63671875,
+          "right": 13,
+          "win": 4
+        },
+        "n": 92,
+        "plus": {
+          "loss": 4,
+          "p": 0.1334228515625,
+          "right": 8,
+          "win": 9
+        },
+        "right": 13,
+        "works": 92,
+        "سطع": {
+          "loss": 1,
+          "p": 0.00091552734375,
+          "right": 1,
+          "win": 13
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0001220703125,
+          "right": 0,
+          "win": 13
+        },
+        "ظهر": {
+          "loss": 5,
+          "p": 0.048126220703125,
+          "right": 5,
+          "win": 13
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.00091552734375,
+          "right": 1,
+          "win": 13
+        }
+      },
+      "guesses": {
+        "+": 36,
+        "-": 56
+      },
+      "near": {
+        "losses": 2,
+        "n": 12,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "exposed.light.time": {
+      "all": {
+        "n": 353,
+        "right": 36
+      },
+      "correct": {
+        "+": 18,
+        "-": 15
+      },
+      "first": {
+        "contexts": 33,
+        "minus": {
+          "loss": 4,
+          "p": 0.002171754837036133,
+          "right": 19,
+          "win": 18
+        },
+        "n": 296,
+        "plus": {
+          "loss": 4,
+          "p": 0.00960540771484375,
+          "right": 22,
+          "win": 15
+        },
+        "right": 33,
+        "works": 296,
+        "سطع": {
+          "loss": 1,
+          "p": 2.0372681319713593e-09,
+          "right": 1,
+          "win": 33
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 1.1360680218786001e-07,
+          "right": 3,
+          "win": 33
+        },
+        "ظهر": {
+          "loss": 14,
+          "p": 0.003971363254741789,
+          "right": 14,
+          "win": 33
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 2.0372681319713593e-09,
+          "right": 1,
+          "win": 33
+        }
+      },
+      "guesses": {
+        "+": 87,
+        "-": 209
+      },
+      "near": {
+        "losses": 2,
+        "n": 17,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "exposed.light.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.long.horizon": {
+      "all": {
+        "n": 18,
+        "right": 14
+      },
+      "correct": {
+        "+": 8,
+        "-": 6
+      },
+      "first": {
+        "contexts": 14,
+        "minus": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 7,
+          "win": 8
+        },
+        "n": 18,
+        "plus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 8,
+          "win": 6
+        },
+        "right": 14,
+        "works": 18,
+        "سطع": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 0,
+          "win": 14
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 0,
+          "win": 14
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 0,
+          "win": 14
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 0,
+          "win": 14
+        }
+      },
+      "guesses": {
+        "+": 9,
+        "-": 9
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "exposed.long.idh": {
+      "all": {
+        "n": 45,
+        "right": 6
+      },
+      "correct": {
+        "+": 4,
+        "-": 2
+      },
+      "first": {
+        "contexts": 6,
+        "minus": {
+          "loss": 4,
+          "p": 0.63671875,
+          "right": 6,
+          "win": 4
+        },
+        "n": 43,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "right": 6,
+        "works": 43,
+        "سطع": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        }
+      },
+      "guesses": {
+        "+": 35,
+        "-": 8
+      },
+      "near": {
+        "losses": 2,
+        "n": 12,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "exposed.long.time": {
+      "all": {
+        "n": 141,
+        "right": 19
+      },
+      "correct": {
+        "+": 11,
+        "-": 7
+      },
+      "first": {
+        "contexts": 18,
+        "minus": {
+          "loss": 4,
+          "p": 0.059234619140625,
+          "right": 11,
+          "win": 11
+        },
+        "n": 124,
+        "plus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 11,
+          "win": 7
+        },
+        "right": 18,
+        "works": 124,
+        "سطع": {
+          "loss": 0,
+          "p": 3.814697265625e-06,
+          "right": 0,
+          "win": 18
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 3.814697265625e-05,
+          "right": 1,
+          "win": 18
+        },
+        "ظهر": {
+          "loss": 6,
+          "p": 0.011327922344207764,
+          "right": 6,
+          "win": 18
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 3.814697265625e-06,
+          "right": 0,
+          "win": 18
+        }
+      },
+      "guesses": {
+        "+": 57,
+        "-": 67
+      },
+      "near": {
+        "losses": 2,
+        "n": 17,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "exposed.short.horizon": {
+      "all": {
+        "n": 11,
+        "right": 10
+      },
+      "correct": {
+        "+": 5,
+        "-": 5
+      },
+      "first": {
+        "contexts": 10,
+        "minus": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 5,
+          "win": 5
+        },
+        "n": 11,
+        "plus": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 5,
+          "win": 5
+        },
+        "right": 10,
+        "works": 11,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0009765625,
+          "right": 0,
+          "win": 10
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0009765625,
+          "right": 0,
+          "win": 10
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.0009765625,
+          "right": 0,
+          "win": 10
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0009765625,
+          "right": 0,
+          "win": 10
+        }
+      },
+      "guesses": {
+        "+": 5,
+        "-": 6
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.short.idh": {
+      "all": {
+        "n": 51,
+        "right": 8
+      },
+      "correct": {
+        "-": 7
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 7,
+          "win": 0
+        },
+        "n": 50,
+        "plus": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 4,
+          "win": 7
+        },
+        "right": 7,
+        "works": 50,
+        "سطع": {
+          "loss": 1,
+          "p": 0.03515625,
+          "right": 1,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 6,
+          "p": 0.5,
+          "right": 6,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.03515625,
+          "right": 1,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 49
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.short.time": {
+      "all": {
+        "n": 212,
+        "right": 17
+      },
+      "correct": {
+        "+": 7,
+        "-": 9
+      },
+      "first": {
+        "contexts": 16,
+        "minus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 9,
+          "win": 7
+        },
+        "n": 191,
+        "plus": {
+          "loss": 4,
+          "p": 0.1334228515625,
+          "right": 11,
+          "win": 9
+        },
+        "right": 16,
+        "works": 191,
+        "سطع": {
+          "loss": 1,
+          "p": 0.0001373291015625,
+          "right": 1,
+          "win": 16
+        },
+        "طلع": {
+          "loss": 2,
+          "p": 0.0006561279296875,
+          "right": 2,
+          "win": 16
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.07579481601715088,
+          "right": 8,
+          "win": 16
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.0001373291015625,
+          "right": 1,
+          "win": 16
+        }
+      },
+      "guesses": {
+        "+": 35,
+        "-": 156
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "exposed.short.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.article.horizon": {
+      "all": {
+        "n": 14,
+        "right": 5
+      },
+      "correct": {
+        "-": 5
+      },
+      "first": {
+        "contexts": 5,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 5,
+          "win": 0
+        },
+        "n": 13,
+        "plus": {
+          "loss": 3,
+          "p": 0.36328125,
+          "right": 3,
+          "win": 5
+        },
+        "right": 5,
+        "works": 13,
+        "سطع": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.109375,
+          "right": 1,
+          "win": 5
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        }
+      },
+      "guesses": {
+        "-": 13
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.article.idh": {
+      "all": {
+        "n": 1967,
+        "right": 13
+      },
+      "correct": {
+        "+": 1,
+        "-": 7
+      },
+      "first": {
+        "contexts": 8,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 8,
+          "win": 1
+        },
+        "n": 1325,
+        "plus": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 5,
+          "win": 7
+        },
+        "right": 8,
+        "works": 1325,
+        "سطع": {
+          "loss": 3,
+          "p": 0.11328125,
+          "right": 3,
+          "win": 8
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 1,
+          "win": 8
+        },
+        "ظهر": {
+          "loss": 86,
+          "p": 1.0,
+          "right": 86,
+          "win": 8
+        },
+        "لاح": {
+          "loss": 2,
+          "p": 0.0546875,
+          "right": 2,
+          "win": 8
+        }
+      },
+      "guesses": {
+        "+": 27,
+        "-": 1298
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.article.time": {
+      "all": {
+        "n": 1967,
+        "right": 13
+      },
+      "correct": {
+        "+": 1,
+        "-": 7
+      },
+      "first": {
+        "contexts": 8,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 8,
+          "win": 1
+        },
+        "n": 1325,
+        "plus": {
+          "loss": 4,
+          "p": 0.2744140625,
+          "right": 5,
+          "win": 7
+        },
+        "right": 8,
+        "works": 1325,
+        "سطع": {
+          "loss": 3,
+          "p": 0.11328125,
+          "right": 3,
+          "win": 8
+        },
+        "طلع": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 1,
+          "win": 8
+        },
+        "ظهر": {
+          "loss": 86,
+          "p": 1.0,
+          "right": 86,
+          "win": 8
+        },
+        "لاح": {
+          "loss": 2,
+          "p": 0.0546875,
+          "right": 2,
+          "win": 8
+        }
+      },
+      "guesses": {
+        "+": 27,
+        "-": 1298
+      },
+      "near": {
+        "losses": 0,
+        "n": 1,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.article.wider": {
+      "all": {
+        "n": 13,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 13,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 13,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 13
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.face.horizon": {
+      "all": {
+        "n": 8,
+        "right": 7
+      },
+      "correct": {
+        "+": 1,
+        "-": 6
+      },
+      "first": {
+        "contexts": 7,
+        "minus": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 7,
+          "win": 1
+        },
+        "n": 8,
+        "plus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 1,
+          "win": 6
+        },
+        "right": 7,
+        "works": 8,
+        "سطع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 6
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "other.face.idh": {
+      "all": {
+        "n": 92,
+        "right": 12
+      },
+      "correct": {
+        "+": 1,
+        "-": 10
+      },
+      "first": {
+        "contexts": 11,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 12,
+          "win": 1
+        },
+        "n": 90,
+        "plus": {
+          "loss": 5,
+          "p": 0.15087890625,
+          "right": 6,
+          "win": 10
+        },
+        "right": 11,
+        "works": 90,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.3238029479980469,
+          "right": 8,
+          "win": 11
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.003173828125,
+          "right": 1,
+          "win": 11
+        }
+      },
+      "guesses": {
+        "+": 21,
+        "-": 69
+      },
+      "near": {
+        "losses": 2,
+        "n": 21,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "other.face.time": {
+      "all": {
+        "n": 92,
+        "right": 12
+      },
+      "correct": {
+        "+": 1,
+        "-": 10
+      },
+      "first": {
+        "contexts": 11,
+        "minus": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 12,
+          "win": 1
+        },
+        "n": 90,
+        "plus": {
+          "loss": 5,
+          "p": 0.15087890625,
+          "right": 6,
+          "win": 10
+        },
+        "right": 11,
+        "works": 90,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "ظهر": {
+          "loss": 8,
+          "p": 0.3238029479980469,
+          "right": 8,
+          "win": 11
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.003173828125,
+          "right": 1,
+          "win": 11
+        }
+      },
+      "guesses": {
+        "+": 21,
+        "-": 69
+      },
+      "near": {
+        "losses": 2,
+        "n": 21,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "other.face.wider": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.light.horizon": {
+      "all": {
+        "n": 33,
+        "right": 27
+      },
+      "correct": {
+        "+": 15,
+        "-": 12
+      },
+      "first": {
+        "contexts": 27,
+        "minus": {
+          "loss": 1,
+          "p": 0.0002593994140625,
+          "right": 13,
+          "win": 15
+        },
+        "n": 33,
+        "plus": {
+          "loss": 0,
+          "p": 0.000244140625,
+          "right": 15,
+          "win": 12
+        },
+        "right": 27,
+        "works": 33,
+        "سطع": {
+          "loss": 0,
+          "p": 7.450580596923828e-09,
+          "right": 0,
+          "win": 27
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 7.450580596923828e-09,
+          "right": 0,
+          "win": 27
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 1.0803341865539551e-07,
+          "right": 1,
+          "win": 27
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 7.450580596923828e-09,
+          "right": 0,
+          "win": 27
+        }
+      },
+      "guesses": {
+        "+": 16,
+        "-": 17
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "other.light.idh": {
+      "all": {
+        "n": 153,
+        "right": 17
+      },
+      "correct": {
+        "+": 4,
+        "-": 12
+      },
+      "first": {
+        "contexts": 16,
+        "minus": {
+          "loss": 3,
+          "p": 0.5,
+          "right": 15,
+          "win": 4
+        },
+        "n": 148,
+        "plus": {
+          "loss": 5,
+          "p": 0.0717315673828125,
+          "right": 9,
+          "win": 12
+        },
+        "right": 16,
+        "works": 148,
+        "سطع": {
+          "loss": 1,
+          "p": 0.0001373291015625,
+          "right": 1,
+          "win": 16
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "ظهر": {
+          "loss": 9,
+          "p": 0.11476147174835205,
+          "right": 9,
+          "win": 16
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.0001373291015625,
+          "right": 1,
+          "win": 16
+        }
+      },
+      "guesses": {
+        "+": 57,
+        "-": 91
+      },
+      "near": {
+        "losses": 2,
+        "n": 21,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "other.light.time": {
+      "all": {
+        "n": 521,
+        "right": 50
+      },
+      "correct": {
+        "+": 26,
+        "-": 19
+      },
+      "first": {
+        "contexts": 45,
+        "minus": {
+          "loss": 3,
+          "p": 7.618218660354614e-06,
+          "right": 22,
+          "win": 26
+        },
+        "n": 455,
+        "plus": {
+          "loss": 6,
+          "p": 0.007316648960113525,
+          "right": 32,
+          "win": 19
+        },
+        "right": 45,
+        "works": 455,
+        "سطع": {
+          "loss": 1,
+          "p": 6.679101716144942e-13,
+          "right": 1,
+          "win": 45
+        },
+        "طلع": {
+          "loss": 6,
+          "p": 9.161814418234826e-09,
+          "right": 6,
+          "win": 45
+        },
+        "ظهر": {
+          "loss": 28,
+          "p": 0.030185018669964273,
+          "right": 28,
+          "win": 45
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 6.679101716144942e-13,
+          "right": 1,
+          "win": 45
+        }
+      },
+      "guesses": {
+        "+": 129,
+        "-": 326
+      },
+      "near": {
+        "losses": 2,
+        "n": 28,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "other.light.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.long.horizon": {
+      "all": {
+        "n": 14,
+        "right": 11
+      },
+      "correct": {
+        "+": 6,
+        "-": 5
+      },
+      "first": {
+        "contexts": 11,
+        "minus": {
+          "loss": 1,
+          "p": 0.0625,
+          "right": 6,
+          "win": 6
+        },
+        "n": 14,
+        "plus": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 6,
+          "win": 5
+        },
+        "right": 11,
+        "works": 14,
+        "سطع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.00048828125,
+          "right": 0,
+          "win": 11
+        }
+      },
+      "guesses": {
+        "+": 7,
+        "-": 7
+      },
+      "near": {
+        "losses": 1,
+        "n": 2,
+        "p": 0.75,
+        "wins": 1
+      }
+    },
+    "other.long.idh": {
+      "all": {
+        "n": 74,
+        "right": 6
+      },
+      "correct": {
+        "+": 4,
+        "-": 2
+      },
+      "first": {
+        "contexts": 6,
+        "minus": {
+          "loss": 3,
+          "p": 0.5,
+          "right": 5,
+          "win": 4
+        },
+        "n": 72,
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "right": 6,
+        "works": 72,
+        "سطع": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        }
+      },
+      "guesses": {
+        "+": 56,
+        "-": 16
+      },
+      "near": {
+        "losses": 2,
+        "n": 21,
+        "p": 0.875,
+        "wins": 1
+      }
+    },
+    "other.long.time": {
+      "all": {
+        "n": 213,
+        "right": 22
+      },
+      "correct": {
+        "+": 12,
+        "-": 8
+      },
+      "first": {
+        "contexts": 20,
+        "minus": {
+          "loss": 3,
+          "p": 0.017578125,
+          "right": 11,
+          "win": 12
+        },
+        "n": 188,
+        "plus": {
+          "loss": 1,
+          "p": 0.01953125,
+          "right": 13,
+          "win": 8
+        },
+        "right": 20,
+        "works": 188,
+        "سطع": {
+          "loss": 0,
+          "p": 9.5367431640625e-07,
+          "right": 0,
+          "win": 20
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 0.000244140625,
+          "right": 3,
+          "win": 20
+        },
+        "ظهر": {
+          "loss": 12,
+          "p": 0.10766357486136258,
+          "right": 12,
+          "win": 20
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 9.5367431640625e-07,
+          "right": 0,
+          "win": 20
+        }
+      },
+      "guesses": {
+        "+": 84,
+        "-": 104
+      },
+      "near": {
+        "losses": 2,
+        "n": 28,
+        "p": 0.6875,
+        "wins": 2
+      }
+    },
+    "other.short.horizon": {
+      "all": {
+        "n": 19,
+        "right": 16
+      },
+      "correct": {
+        "+": 9,
+        "-": 7
+      },
+      "first": {
+        "contexts": 16,
+        "minus": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 7,
+          "win": 9
+        },
+        "n": 19,
+        "plus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 9,
+          "win": 7
+        },
+        "right": 16,
+        "works": 19,
+        "سطع": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 0.0001373291015625,
+          "right": 1,
+          "win": 16
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        }
+      },
+      "guesses": {
+        "+": 9,
+        "-": 10
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.short.idh": {
+      "all": {
+        "n": 79,
+        "right": 11
+      },
+      "correct": {
+        "-": 10
+      },
+      "first": {
+        "contexts": 10,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 10,
+          "win": 0
+        },
+        "n": 78,
+        "plus": {
+          "loss": 5,
+          "p": 0.15087890625,
+          "right": 5,
+          "win": 10
+        },
+        "right": 10,
+        "works": 78,
+        "سطع": {
+          "loss": 1,
+          "p": 0.005859375,
+          "right": 1,
+          "win": 10
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 0.0009765625,
+          "right": 0,
+          "win": 10
+        },
+        "ظهر": {
+          "loss": 10,
+          "p": 0.5880985260009766,
+          "right": 10,
+          "win": 10
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 0.005859375,
+          "right": 1,
+          "win": 10
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 77
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.short.time": {
+      "all": {
+        "n": 308,
+        "right": 28
+      },
+      "correct": {
+        "+": 14,
+        "-": 12
+      },
+      "first": {
+        "contexts": 26,
+        "minus": {
+          "loss": 0,
+          "p": 6.103515625e-05,
+          "right": 12,
+          "win": 14
+        },
+        "n": 287,
+        "plus": {
+          "loss": 5,
+          "p": 0.0717315673828125,
+          "right": 19,
+          "win": 12
+        },
+        "right": 26,
+        "works": 287,
+        "سطع": {
+          "loss": 1,
+          "p": 2.086162567138672e-07,
+          "right": 1,
+          "win": 26
+        },
+        "طلع": {
+          "loss": 3,
+          "p": 7.618218660354614e-06,
+          "right": 3,
+          "win": 26
+        },
+        "ظهر": {
+          "loss": 16,
+          "p": 0.08207470089155322,
+          "right": 16,
+          "win": 26
+        },
+        "لاح": {
+          "loss": 1,
+          "p": 2.086162567138672e-07,
+          "right": 1,
+          "win": 26
+        }
+      },
+      "guesses": {
+        "+": 48,
+        "-": 239
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "other.short.wider": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.article.idh": {
+      "all": {
+        "n": 27,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 26,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 26,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 25
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.article.time": {
+      "all": {
+        "n": 27,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 26,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 26,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 1,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 1,
+        "-": 25
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.light.idh": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.light.time": {
+      "all": {
+        "n": 3,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 3,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 3,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 2,
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.long.idh": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.long.time": {
+      "all": {
+        "n": 2,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 2,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "+": 2
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "strict.short.time": {
+      "all": {
+        "n": 1,
+        "right": 0
+      },
+      "correct": {},
+      "first": {
+        "contexts": 0,
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "right": 0,
+        "works": 1,
+        "سطع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "طلع": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ظهر": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "لاح": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        }
+      },
+      "guesses": {
+        "-": 1
+      },
+      "near": {
+        "losses": 0,
+        "n": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    }
+  }
+}

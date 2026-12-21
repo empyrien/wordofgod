@@ -1,0 +1,712 @@
+{
+  "calibration": {
+    "all": [
+      19,
+      32
+    ],
+    "excl_VI": [
+      19,
+      26
+    ]
+  },
+  "controls": [
+    {
+      "vahid": 2,
+      "marker": 2,
+      "target": "رع",
+      "summary": 76,
+      "forms": [
+        "رفاعا",
+        "رافعا",
+        "رفيعا"
+      ],
+      "ends": "رع",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 81,
+      "target": "كم",
+      "summary": 77,
+      "forms": [
+        "كراما",
+        "كارما",
+        "كريما"
+      ],
+      "ends": "كم",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 162,
+      "target": "رب",
+      "summary": 79,
+      "forms": [
+        "رقابا",
+        "راقبا",
+        "رقيبا"
+      ],
+      "ends": "رب",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 236,
+      "target": "وب",
+      "summary": 81,
+      "forms": [
+        "وهابا",
+        "واهبا",
+        "وهيبا"
+      ],
+      "ends": "وب",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 278,
+      "target": "بن",
+      "summary": 82,
+      "forms": [
+        "بطانا",
+        "باطنا",
+        "بطينا"
+      ],
+      "ends": "بن",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 370,
+      "target": "قر",
+      "summary": 84,
+      "forms": [
+        "قهارا",
+        "قاهرا",
+        "قهيرا"
+      ],
+      "ends": "قر",
+      "exact": true
+    },
+    {
+      "vahid": 2,
+      "marker": 418,
+      "target": "شد",
+      "summary": 85,
+      "forms": [
+        "شدادا",
+        "شاددا",
+        "شديدا"
+      ],
+      "ends": "شد",
+      "exact": true
+    },
+    {
+      "vahid": 3,
+      "marker": 468,
+      "target": "بش",
+      "summary": 87,
+      "forms": [
+        "بطاشا",
+        "باطشا",
+        "بطيشا"
+      ],
+      "ends": "بش",
+      "exact": true
+    },
+    {
+      "vahid": 3,
+      "marker": 504,
+      "target": "سع",
+      "summary": 88,
+      "forms": [
+        "سماعا",
+        "سامعا",
+        "سميعا"
+      ],
+      "ends": "سع",
+      "exact": true
+    },
+    {
+      "vahid": 3,
+      "marker": 646,
+      "target": "نر",
+      "summary": 92,
+      "forms": [
+        "نصارا",
+        "ناصرا",
+        "نصيرا"
+      ],
+      "ends": "نر",
+      "exact": true
+    },
+    {
+      "vahid": 3,
+      "marker": 719,
+      "target": "لف",
+      "summary": 94,
+      "forms": [
+        "لطافا",
+        "لاطفا",
+        "لطيفا"
+      ],
+      "ends": "لف",
+      "exact": true
+    },
+    {
+      "vahid": 3,
+      "marker": 859,
+      "target": "حق",
+      "summary": 100,
+      "forms": [
+        "حقاقا",
+        "حاققا",
+        "حقيقا"
+      ],
+      "ends": "حق",
+      "exact": true
+    },
+    {
+      "vahid": 4,
+      "marker": 1202,
+      "target": "مد",
+      "summary": 113,
+      "forms": [
+        "حسانا",
+        "حاسنا",
+        "حسينا"
+      ],
+      "ends": "حن",
+      "exact": false
+    },
+    {
+      "vahid": 4,
+      "marker": 1300,
+      "target": "سع",
+      "summary": 116,
+      "forms": [
+        "سراعا",
+        "سارعا",
+        "سريعا"
+      ],
+      "ends": "سع",
+      "exact": true
+    },
+    {
+      "vahid": 4,
+      "marker": 1370,
+      "target": "حن",
+      "summary": 118,
+      "forms": [
+        "حنانا",
+        "حاننا",
+        "حنينا"
+      ],
+      "ends": "حن",
+      "exact": true
+    },
+    {
+      "vahid": 4,
+      "marker": 1444,
+      "target": "دن",
+      "summary": 121,
+      "forms": [
+        "ديانا",
+        "داينا",
+        "ديينا"
+      ],
+      "ends": "دن",
+      "exact": true
+    },
+    {
+      "vahid": 4,
+      "marker": 1555,
+      "target": "من",
+      "summary": 124,
+      "forms": [
+        "سلاطا",
+        "سالطا",
+        "سليطا"
+      ],
+      "ends": "سط",
+      "exact": false
+    },
+    {
+      "vahid": 4,
+      "marker": 1665,
+      "target": "مل",
+      "summary": 125,
+      "forms": [
+        "عوانا",
+        "عاونا",
+        "عوينا"
+      ],
+      "ends": "عن",
+      "exact": false
+    },
+    {
+      "vahid": 5,
+      "marker": 1848,
+      "target": "نع",
+      "summary": 132,
+      "forms": [
+        "نفاعا",
+        "نافعا",
+        "نفيعا"
+      ],
+      "ends": "نع",
+      "exact": true
+    },
+    {
+      "vahid": 5,
+      "marker": 1885,
+      "target": "جع",
+      "summary": 133,
+      "forms": [
+        "جماعا",
+        "جامعا",
+        "جميعا"
+      ],
+      "ends": "جع",
+      "exact": true
+    },
+    {
+      "vahid": 5,
+      "marker": 1921,
+      "target": "ثي",
+      "summary": 134,
+      "forms": [
+        "شفاء",
+        "شافيا",
+        "شفيا"
+      ],
+      "stop": "form or length",
+      "exact": null
+    },
+    {
+      "vahid": 5,
+      "marker": 1960,
+      "target": "شع",
+      "summary": 135,
+      "forms": [
+        "شفاعا",
+        "شافعا",
+        "شفيعا"
+      ],
+      "ends": "شع",
+      "exact": true
+    },
+    {
+      "vahid": 5,
+      "marker": 1999,
+      "target": "مج",
+      "summary": 136,
+      "forms": [
+        "فراحا",
+        "فارحا",
+        "فريحا"
+      ],
+      "ends": "فح",
+      "exact": false
+    },
+    {
+      "vahid": 5,
+      "marker": 2068,
+      "target": "صب",
+      "summary": 138,
+      "forms": [
+        "صحابا",
+        "صاحبا",
+        "صحيبا"
+      ],
+      "ends": "صب",
+      "exact": true
+    },
+    {
+      "vahid": 5,
+      "marker": 2187,
+      "target": "هي",
+      "summary": 142,
+      "forms": [
+        "هداء",
+        "هاديا",
+        "هديئا"
+      ],
+      "stop": "form or length",
+      "exact": null
+    },
+    {
+      "vahid": 5,
+      "marker": 2220,
+      "target": "مب",
+      "summary": 143,
+      "forms": [
+        "قلابا",
+        "قالبا",
+        "قليبا"
+      ],
+      "ends": "قب",
+      "exact": false
+    },
+    {
+      "vahid": 5,
+      "marker": 2253,
+      "target": "مب",
+      "summary": 144,
+      "forms": [
+        "طلابا",
+        "طالبا",
+        "طليبا"
+      ],
+      "ends": "طب",
+      "exact": false
+    },
+    {
+      "vahid": 5,
+      "marker": 2286,
+      "target": "مس",
+      "summary": 145,
+      "forms": [
+        "نفاسا",
+        "نافسا",
+        "نفيسا"
+      ],
+      "ends": "نس",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2385,
+      "target": "مز",
+      "summary": 149,
+      "forms": [
+        "ديالا",
+        "دايلا",
+        "دييلا"
+      ],
+      "ends": "دل",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2416,
+      "target": "قل",
+      "summary": 150,
+      "forms": [
+        "طرازا",
+        "طارزا",
+        "طريزا"
+      ],
+      "ends": "طز",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2470,
+      "target": "من",
+      "summary": 152,
+      "forms": [
+        "صراخا",
+        "صارخا",
+        "صريخا"
+      ],
+      "ends": "صخ",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2501,
+      "target": "مف",
+      "summary": 153,
+      "forms": [
+        "امانا",
+        "امنا",
+        "امينا"
+      ],
+      "stop": "form or length",
+      "exact": null
+    },
+    {
+      "vahid": 6,
+      "marker": 2598,
+      "target": "من",
+      "summary": 157,
+      "forms": [
+        "بيانا",
+        "باينا",
+        "بينا"
+      ],
+      "stop": "form or length",
+      "exact": null
+    },
+    {
+      "vahid": 6,
+      "marker": 2627,
+      "target": "من",
+      "summary": 158,
+      "forms": [
+        "لقانا",
+        "لاقنا",
+        "لقينا"
+      ],
+      "ends": "لن",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2705,
+      "target": "من",
+      "summary": 161,
+      "forms": [
+        "زيانا",
+        "زاينا",
+        "زينا"
+      ],
+      "stop": "form or length",
+      "exact": null
+    },
+    {
+      "vahid": 6,
+      "marker": 2740,
+      "target": "مر",
+      "summary": 162,
+      "forms": [
+        "علانا",
+        "عالنا",
+        "علينا"
+      ],
+      "ends": "عن",
+      "exact": false
+    },
+    {
+      "vahid": 6,
+      "marker": 2770,
+      "target": "مم",
+      "summary": 163,
+      "forms": [
+        "سرارا",
+        "ساررا",
+        "سريرا"
+      ],
+      "ends": "سر",
+      "exact": false
+    }
+  ],
+  "first": {
+    "hits": 10,
+    "edges": 17,
+    "reverse": 6,
+    "sizes": {
+      "2": 3,
+      "3": 1,
+      "4": 1,
+      "5": 7,
+      "6": 5
+    },
+    "expectation": 7.428571428571429,
+    "assignments": 3628800,
+    "at_least": 92664,
+    "p": 0.025535714285714287,
+    "hist": {
+      "3": 216,
+      "4": 10512,
+      "5": 119088,
+      "6": 561168,
+      "7": 1216800,
+      "8": 1153584,
+      "9": 474768,
+      "10": 86832,
+      "11": 5832
+    },
+    "rows": [
+      {
+        "vahid": 2,
+        "left": 2,
+        "right": 81,
+        "words": [
+          "جلال",
+          "كرمه"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 2,
+        "left": 236,
+        "right": 278,
+        "words": [
+          "لله",
+          "لا"
+        ],
+        "hit": true,
+        "reverse": false
+      },
+      {
+        "vahid": 2,
+        "left": 370,
+        "right": 418,
+        "words": [
+          "لا",
+          "تحزنون"
+        ],
+        "hit": true,
+        "reverse": false
+      },
+      {
+        "vahid": 3,
+        "left": 468,
+        "right": 504,
+        "words": [
+          "كيوم",
+          "له"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 4,
+        "left": 1555,
+        "right": 1665,
+        "words": [
+          "كل",
+          "بينهما"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 5,
+        "left": 1848,
+        "right": 1885,
+        "words": [
+          "بالذكر",
+          "اله"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 5,
+        "left": 1885,
+        "right": 1921,
+        "words": [
+          "موت",
+          "و"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 5,
+        "left": 1921,
+        "right": 1960,
+        "words": [
+          "و",
+          "قل"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 5,
+        "left": 1960,
+        "right": 1999,
+        "words": [
+          "مثل",
+          "ما"
+        ],
+        "hit": true,
+        "reverse": false
+      },
+      {
+        "vahid": 5,
+        "left": 2187,
+        "right": 2220,
+        "words": [
+          "و",
+          "بامره"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 5,
+        "left": 2220,
+        "right": 2253,
+        "words": [
+          "لله",
+          "الذي"
+        ],
+        "hit": true,
+        "reverse": false
+      },
+      {
+        "vahid": 5,
+        "left": 2253,
+        "right": 2286,
+        "words": [
+          "لله",
+          "نفيسا"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 6,
+        "left": 2385,
+        "right": 2416,
+        "words": [
+          "هو",
+          "و"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 6,
+        "left": 2470,
+        "right": 2501,
+        "words": [
+          "كل",
+          "انه"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 6,
+        "left": 2598,
+        "right": 2627,
+        "words": [
+          "الا",
+          "يسجدله"
+        ],
+        "hit": false,
+        "reverse": false
+      },
+      {
+        "vahid": 6,
+        "left": 2705,
+        "right": 2740,
+        "words": [
+          "هو",
+          "كان"
+        ],
+        "hit": true,
+        "reverse": true
+      },
+      {
+        "vahid": 6,
+        "left": 2740,
+        "right": 2770,
+        "words": [
+          "يسرن",
+          "انه"
+        ],
+        "hit": false,
+        "reverse": false
+      }
+    ]
+  },
+  "stop": "calibration threshold"
+}

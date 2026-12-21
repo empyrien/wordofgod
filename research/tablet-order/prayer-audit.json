@@ -1,0 +1,309 @@
+{
+  "edges": {
+    "BH06257/BH06072": {
+      "all/completed": {
+        "group": "mixed/18",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "العطوف",
+            "الاقدس",
+            196
+          ]
+        ]
+      },
+      "all/started": {
+        "group": "mixed/19",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "العطوف",
+            "الاقدس",
+            196
+          ]
+        ]
+      }
+    },
+    "BH08386/BH08165": {
+      "all/completed": {
+        "group": "mixed/13",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      },
+      "all/started": {
+        "group": "mixed/14",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      }
+    },
+    "BH09961/BH09398": {
+      "reserve/completed": {
+        "group": "Ara/11",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      },
+      "all/completed": {
+        "group": "Ara/11",
+        "values": 1,
+        "equal_names": 0,
+        "forced": false,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      },
+      "all/started": {
+        "group": "Ara/12",
+        "values": 1,
+        "equal_names": 0,
+        "forced": false,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      },
+      "reserve/started": {
+        "group": "Ara/12",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "المهيمن",
+            "الاقدم",
+            176
+          ]
+        ]
+      }
+    },
+    "BH10242/BH10518": {
+      "all/completed": {
+        "group": "Ara/9",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "الاعلي",
+            "الكافي",
+            142
+          ]
+        ]
+      },
+      "all/started": {
+        "group": "Ara/10",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "الاعلي",
+            "الكافي",
+            142
+          ]
+        ]
+      }
+    },
+    "BH10576/BH10586": {
+      "reserve/completed": {
+        "group": "Ara/9",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "الظاهر",
+            "الاظهر",
+            1137
+          ]
+        ]
+      },
+      "all/completed": {
+        "group": "Ara/9",
+        "values": 1,
+        "equal_names": 0,
+        "forced": true,
+        "spelling_forced": false,
+        "matched": [
+          [
+            "الظاهر",
+            "الاظهر",
+            1137
+          ]
+        ]
+      }
+    }
+  },
+  "explore": {
+    "coupling": {
+      "one": 132,
+      "many": 72,
+      "eligible": 70,
+      "groups": 13,
+      "one_two": 62,
+      "diag": 130,
+      "diag_single": 125,
+      "optimized": {
+        "real": 146,
+        "null": 145.64064064064064,
+        "min": 141,
+        "max": 147,
+        "upper": 0.61,
+        "lower": 0.756
+      },
+      "available": {
+        "real": 503,
+        "null": 499.31531531531533,
+        "min": 491,
+        "max": 507,
+        "upper": 0.132,
+        "lower": 0.939
+      }
+    },
+    "numeric": {
+      "matrices": {
+        "Ara/7": 19,
+        "Ara/8": 10,
+        "Ara/9": 13,
+        "Ara/10": 97,
+        "Ara/11": 9,
+        "Ara/12": 363,
+        "Ara/13": 97,
+        "Ara/14": 69,
+        "Ara/15": 49,
+        "Ara/16": 59,
+        "Ara/17": 26,
+        "Ara/18": 14,
+        "Ara/20": 26,
+        "Ara/22": 10,
+        "mixed/15": 5
+      },
+      "points": {
+        "observed": 1,
+        "anagrams": 0,
+        "mean": 2.0683068306830683,
+        "ties": 2786,
+        "p": 0.6728
+      },
+      "new_links": {
+        "observed": 0,
+        "anagrams": 0,
+        "mean": 1.3743374337433742,
+        "ties": 4100,
+        "p": 1.0
+      }
+    }
+  },
+  "reserve": {
+    "coupling": {
+      "one": 143,
+      "many": 73,
+      "eligible": 72,
+      "groups": 15,
+      "one_two": 71,
+      "diag": 148,
+      "diag_single": 142,
+      "optimized": {
+        "real": 144,
+        "null": 143.94894894894895,
+        "min": 140,
+        "max": 145,
+        "upper": 0.723,
+        "lower": 0.669
+      },
+      "available": {
+        "real": 529,
+        "null": 525.8588588588589,
+        "min": 519,
+        "max": 532,
+        "upper": 0.135,
+        "lower": 0.94
+      }
+    },
+    "numeric": {
+      "matrices": {
+        "Ara/7": 25,
+        "Ara/8": 8,
+        "Ara/9": 22,
+        "Ara/10": 209,
+        "Ara/11": 35,
+        "Ara/12": 44,
+        "Ara/13": 18,
+        "Ara/14": 79,
+        "Ara/15": 119,
+        "Ara/16": 20,
+        "Ara/17": 36,
+        "Ara/18": 3,
+        "Ara/21": 7,
+        "Ara/24": 7,
+        "mixed/13": 8,
+        "mixed/21": 5
+      },
+      "points": {
+        "observed": 3,
+        "anagrams": 1,
+        "mean": 2.2989298929892987,
+        "ties": 1293,
+        "p": 0.3261
+      },
+      "new_links": {
+        "observed": 2,
+        "anagrams": 1,
+        "mean": 1.7165716571657166,
+        "ties": 2665,
+        "p": 0.4093
+      }
+    }
+  },
+  "holm": {
+    "reserve/points": 1,
+    "reserve/new_links": 1,
+    "explore/points": 1,
+    "explore/new_links": 1
+  }
+}

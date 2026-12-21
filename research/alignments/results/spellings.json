@@ -1,0 +1,3329 @@
+{
+  "counts": {
+    "AB": {
+      "noun": {
+        "شيء": 513,
+        "شئ": 6,
+        "شي": 2
+      },
+      "kull": {
+        "شيء": 311,
+        "شئ": 5,
+        "شي": 1
+      },
+      "separate": {
+        "شيء": 203,
+        "شئ": 5,
+        "شي": 1
+      },
+      "joined": {
+        "شيء": 108
+      }
+    },
+    "AB_elsewhere": {
+      "noun": {
+        "شيء": 513,
+        "شئ": 6,
+        "شي": 2
+      },
+      "kull": {
+        "شيء": 311,
+        "شئ": 5,
+        "شي": 1
+      },
+      "separate": {
+        "شيء": 203,
+        "شئ": 5,
+        "شي": 1
+      },
+      "joined": {
+        "شيء": 108
+      }
+    },
+    "BB": {
+      "noun": {
+        "شئ": 4477,
+        "شيء": 5547,
+        "شي": 188,
+        "شيئ": 693,
+        "شء": 1
+      },
+      "kull": {
+        "شئ": 2854,
+        "شيء": 3644,
+        "شي": 61,
+        "شيئ": 441,
+        "شء": 1
+      },
+      "separate": {
+        "شئ": 989,
+        "شيء": 2878,
+        "شيئ": 354,
+        "شي": 41,
+        "شء": 1
+      },
+      "joined": {
+        "شئ": 1865,
+        "شي": 20,
+        "شيء": 766,
+        "شيئ": 87
+      }
+    },
+    "BB_elsewhere": {
+      "noun": {
+        "شئ": 4445,
+        "شيء": 5537,
+        "شي": 188,
+        "شيئ": 689,
+        "شء": 1
+      },
+      "kull": {
+        "شئ": 2835,
+        "شيء": 3638,
+        "شي": 61,
+        "شيئ": 437,
+        "شء": 1
+      },
+      "separate": {
+        "شئ": 986,
+        "شيء": 2874,
+        "شيئ": 352,
+        "شي": 41,
+        "شء": 1
+      },
+      "joined": {
+        "شئ": 1849,
+        "شي": 20,
+        "شيء": 764,
+        "شيئ": 85
+      }
+    },
+    "BB_marked": {
+      "noun": {
+        "شئ": 32,
+        "شيء": 10,
+        "شيئ": 4
+      },
+      "kull": {
+        "شئ": 19,
+        "شيء": 6,
+        "شيئ": 4
+      },
+      "separate": {
+        "شيء": 4,
+        "شيئ": 2,
+        "شئ": 3
+      },
+      "joined": {
+        "شئ": 16,
+        "شيئ": 2,
+        "شيء": 2
+      }
+    },
+    "BH": {
+      "noun": {
+        "شيء": 5812,
+        "شئ": 120,
+        "شي": 26,
+        "شيئ": 17
+      },
+      "kull": {
+        "شيء": 3081,
+        "شئ": 70,
+        "شي": 20,
+        "شيئ": 8
+      },
+      "separate": {
+        "شيء": 2069,
+        "شئ": 52,
+        "شي": 11,
+        "شيئ": 6
+      },
+      "joined": {
+        "شيء": 1012,
+        "شئ": 18,
+        "شي": 9,
+        "شيئ": 2
+      }
+    },
+    "BH_elsewhere": {
+      "noun": {
+        "شيء": 5764,
+        "شئ": 114,
+        "شي": 26,
+        "شيئ": 17
+      },
+      "kull": {
+        "شيء": 3051,
+        "شئ": 65,
+        "شي": 20,
+        "شيئ": 8
+      },
+      "separate": {
+        "شيء": 2043,
+        "شئ": 49,
+        "شي": 11,
+        "شيئ": 6
+      },
+      "joined": {
+        "شيء": 1008,
+        "شئ": 16,
+        "شي": 9,
+        "شيئ": 2
+      }
+    },
+    "BH_marked": {
+      "noun": {
+        "شيء": 48,
+        "شئ": 6
+      },
+      "kull": {
+        "شيء": 30,
+        "شئ": 5
+      },
+      "separate": {
+        "شيء": 26,
+        "شئ": 3
+      },
+      "joined": {
+        "شيء": 4,
+        "شئ": 2
+      }
+    }
+  },
+  "targets": [
+    {
+      "record": "BB00078",
+      "target": [
+        [
+          12,
+          "شئ"
+        ],
+        [
+          15,
+          "شئ"
+        ],
+        [
+          16,
+          "شئ"
+        ]
+      ],
+      "total": {
+        "kull": [
+          21,
+          0
+        ],
+        "noun": [
+          37,
+          0
+        ],
+        "primary": "شئ",
+        "backoff": "شئ"
+      },
+      "outside": {
+        "kull": [
+          13,
+          0
+        ],
+        "noun": [
+          25,
+          0
+        ],
+        "primary": "شئ",
+        "backoff": "شئ"
+      }
+    },
+    {
+      "record": "BB00551",
+      "target": [
+        [
+          22,
+          "شئ"
+        ]
+      ],
+      "total": {
+        "kull": [
+          9,
+          0
+        ],
+        "noun": [
+          19,
+          0
+        ],
+        "primary": "شئ",
+        "backoff": "شئ"
+      },
+      "outside": {
+        "kull": [
+          8,
+          0
+        ],
+        "noun": [
+          17,
+          0
+        ],
+        "primary": "شئ",
+        "backoff": "شئ"
+      }
+    },
+    {
+      "record": "BH00004",
+      "target": [
+        [
+          413,
+          "شيء"
+        ],
+        [
+          709,
+          "شيء"
+        ]
+      ],
+      "total": {
+        "kull": [
+          0,
+          108
+        ],
+        "noun": [
+          0,
+          145
+        ],
+        "primary": "شيء",
+        "backoff": "شيء"
+      },
+      "outside": {
+        "kull": [
+          0,
+          98
+        ],
+        "noun": [
+          0,
+          130
+        ],
+        "primary": "شيء",
+        "backoff": "شيء"
+      }
+    },
+    {
+      "record": "BH00217",
+      "target": [
+        [
+          14,
+          "شيء"
+        ],
+        [
+          15,
+          "شيء"
+        ]
+      ],
+      "total": {
+        "kull": [
+          0,
+          5
+        ],
+        "noun": [
+          0,
+          6
+        ],
+        "primary": "شيء",
+        "backoff": "شيء"
+      },
+      "outside": {
+        "kull": [
+          0,
+          3
+        ],
+        "noun": [
+          0,
+          3
+        ],
+        "primary": "شيء",
+        "backoff": "شيء"
+      }
+    },
+    {
+      "record": "BH00373",
+      "target": [
+        [
+          7,
+          "شيء"
+        ]
+      ],
+      "total": {
+        "kull": [
+          0,
+          2
+        ],
+        "noun": [
+          0,
+          3
+        ],
+        "primary": "شيء",
+        "backoff": "شيء"
+      },
+      "outside": {
+        "kull": [
+          0,
+          0
+        ],
+        "noun": [
+          0,
+          1
+        ],
+        "primary": null,
+        "backoff": "شيء"
+      }
+    }
+  ],
+  "books": {
+    "additional-tablets-bahaullah": {
+      "noun": {
+        "شئ": 118,
+        "شيء": 781,
+        "شيئ": 164,
+        "شي": 1
+      },
+      "kull": {
+        "شئ": 68,
+        "شيء": 417,
+        "شيئ": 98,
+        "شي": 1
+      },
+      "separate": {
+        "شيء": 381,
+        "شئ": 37,
+        "شيئ": 95,
+        "شي": 1
+      },
+      "joined": {
+        "شئ": 31,
+        "شيء": 36,
+        "شيئ": 3
+      }
+    },
+    "call-divine-beloved": {
+      "noun": {
+        "شيئ": 9,
+        "شي": 1,
+        "شئ": 1
+      },
+      "kull": {
+        "شيئ": 6
+      },
+      "separate": {
+        "شيئ": 6
+      },
+      "joined": {}
+    },
+    "days-remembrance": {
+      "noun": {
+        "شئ": 6,
+        "شيئ": 16
+      },
+      "kull": {
+        "شئ": 3,
+        "شيئ": 13
+      },
+      "separate": {
+        "شئ": 2,
+        "شيئ": 12
+      },
+      "joined": {
+        "شيئ": 1,
+        "شئ": 1
+      }
+    },
+    "epistle-son-wolf": {
+      "noun": {
+        "شيء": 25
+      },
+      "kull": {
+        "شيء": 15
+      },
+      "separate": {
+        "شيء": 15
+      },
+      "joined": {}
+    },
+    "gems-divine-mysteries": {
+      "noun": {
+        "شيء": 13
+      },
+      "kull": {
+        "شيء": 6
+      },
+      "separate": {
+        "شيء": 6
+      },
+      "joined": {}
+    },
+    "gleanings-writings-bahaullah": {
+      "noun": {
+        "شيء": 74
+      },
+      "kull": {
+        "شيء": 29
+      },
+      "separate": {
+        "شيء": 28
+      },
+      "joined": {
+        "شيء": 1
+      }
+    },
+    "hidden-words": {
+      "noun": {
+        "شيء": 7
+      },
+      "kull": {
+        "شيء": 5
+      },
+      "separate": {
+        "شيء": 5
+      },
+      "joined": {}
+    },
+    "kitab-i-aqdas": {
+      "noun": {
+        "شيء": 23
+      },
+      "kull": {
+        "شيء": 14
+      },
+      "separate": {
+        "شيء": 14
+      },
+      "joined": {}
+    },
+    "kitab-i-iqan": {
+      "noun": {
+        "شيء": 22
+      },
+      "kull": {
+        "شيء": 9
+      },
+      "separate": {
+        "شيء": 9
+      },
+      "joined": {}
+    },
+    "prayers-meditations": {
+      "noun": {
+        "شيء": 69,
+        "شئ": 4
+      },
+      "kull": {
+        "شيء": 44,
+        "شئ": 3
+      },
+      "separate": {
+        "شيء": 44,
+        "شئ": 3
+      },
+      "joined": {}
+    },
+    "selections-writings-bab": {
+      "noun": {
+        "شيء": 207
+      },
+      "kull": {
+        "شيء": 120
+      },
+      "separate": {
+        "شيء": 116
+      },
+      "joined": {
+        "شيء": 4
+      }
+    },
+    "summons-lord-hosts": {
+      "noun": {
+        "شيء": 42
+      },
+      "kull": {
+        "شيء": 27
+      },
+      "separate": {
+        "شيء": 27
+      },
+      "joined": {}
+    },
+    "tabernacle-unity": {
+      "noun": {
+        "شئ": 5
+      },
+      "kull": {
+        "شئ": 3
+      },
+      "separate": {
+        "شئ": 1
+      },
+      "joined": {
+        "شئ": 2
+      }
+    },
+    "tablets-bahaullah": {
+      "noun": {
+        "شيء": 19
+      },
+      "kull": {
+        "شيء": 13
+      },
+      "separate": {
+        "شيء": 13
+      },
+      "joined": {}
+    }
+  },
+  "windows": {
+    "5": {
+      "distinct": 6376,
+      "summary": {
+        "with_two_records": 94,
+        "both_authors": 12
+      },
+      "counts": {
+        "BB-BB/all/any": {
+          "same": 37,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 4,
+          "short_long": 7
+        },
+        "BB-BB/all/other": {
+          "same": 37,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 2,
+          "short_long": 1
+        },
+        "BB-BB/outside_paragraphs/any": {
+          "same": 36,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 4,
+          "short_long": 7
+        },
+        "BB-BB/outside_paragraphs/other": {
+          "same": 36,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 2,
+          "short_long": 1
+        },
+        "BB-BB/outside_records/any": {
+          "same": 37,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 4,
+          "short_long": 7
+        },
+        "BB-BB/outside_records/other": {
+          "same": 37,
+          "long_short,same": 2,
+          "long_short,same,short_long": 4,
+          "long_short": 2,
+          "short_long": 1
+        },
+        "BB-BH/all/any": {
+          "short_long": 8,
+          "same": 3,
+          "same,short_long": 1
+        },
+        "BB-BH/all/other": {
+          "short_long": 8,
+          "same": 2,
+          "same,short_long": 1
+        },
+        "BH-BH/all/any": {
+          "same": 30,
+          "same,short_long": 1,
+          "long_short": 1
+        },
+        "BH-BH/all/other": {
+          "same": 10,
+          "same,short_long": 1
+        },
+        "BH-BH/outside_paragraphs/any": {
+          "same": 28,
+          "same,short_long": 1,
+          "long_short": 1
+        },
+        "BH-BH/outside_records/any": {
+          "same": 20,
+          "same,short_long": 1,
+          "long_short": 1
+        },
+        "BB-BH/outside_paragraphs/any": {
+          "short_long": 1,
+          "same,short_long": 1
+        },
+        "BB-BH/outside_paragraphs/other": {
+          "short_long": 1,
+          "same,short_long": 1
+        },
+        "BB-BH/outside_records/any": {
+          "short_long": 1,
+          "same": 2
+        },
+        "BB-BH/outside_records/other": {
+          "short_long": 1,
+          "same": 1
+        },
+        "BH-BH/outside_paragraphs/other": {
+          "same": 8,
+          "same,short_long": 1
+        },
+        "BH-BH/outside_records/other": {
+          "same": 7,
+          "same,short_long": 1
+        }
+      },
+      "forecasts": {
+        "primary_marked": {
+          "right": 17,
+          "abstained": 3
+        },
+        "backoff_marked": {
+          "right": 18,
+          "abstained": 2
+        },
+        "primary_outside": {
+          "right": 12,
+          "abstained": 4
+        },
+        "backoff_outside": {
+          "right": 14,
+          "abstained": 2
+        }
+      },
+      "cross": [
+        {
+          "context": "8155df9b4f7f7da6a0445fb33e5aadec5e92939da41ad738fd97a1df6a3fa19d",
+          "instances": [
+            [
+              "BB00551",
+              22,
+              63,
+              "شئ"
+            ],
+            [
+              "BH00004",
+              121,
+              138,
+              "شيء"
+            ],
+            [
+              "BH00004",
+              358,
+              124,
+              "شيء"
+            ],
+            [
+              "BH00373",
+              7,
+              41,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00551": {
+              "kull": [
+                8,
+                0
+              ],
+              "noun": [
+                18,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                106
+              ],
+              "noun": [
+                0,
+                142
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00373": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                1
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "same"
+            ],
+            "BH-BH/all/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "05c85a4c9c61128d9928fcc266cb5b2b1ce7ac57fb96f5134f1e50f39a9d34ff",
+          "instances": [
+            [
+              "BH00217",
+              14,
+              66,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              15,
+              52,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                20,
+                0
+              ],
+              "noun": [
+                35,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00217": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                4
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "6febc50d98b65e20fb94951548705467303729fcb164a6afedc65d4b98ed85ca",
+          "instances": [
+            [
+              "BH00668",
+              19,
+              73,
+              "شيء"
+            ],
+            [
+              "BH09331",
+              23,
+              20,
+              "شيء"
+            ],
+            [
+              "BH00040",
+              72,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00001",
+              28,
+              23,
+              "شئ"
+            ],
+            [
+              "BH00171",
+              5,
+              62,
+              "شيء"
+            ],
+            [
+              "BH00273",
+              24,
+              21,
+              "شيء"
+            ],
+            [
+              "BH00654",
+              11,
+              112,
+              "شيء"
+            ],
+            [
+              "BH00220",
+              3,
+              72,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00001": {
+              "kull": [
+                239,
+                0
+              ],
+              "noun": [
+                536,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00040": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                8
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00171": {
+              "kull": [
+                0,
+                2
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00220": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                1
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            },
+            "BH00273": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH00654": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                2
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            },
+            "BH00668": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH09331": {
+              "kull": [
+                0,
+                2
+              ],
+              "noun": [
+                0,
+                2
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "same"
+            ],
+            "BH-BH/all/other": [
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/any": [
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/other": [
+              "same"
+            ],
+            "BH-BH/outside_records/any": [
+              "same"
+            ],
+            "BH-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "b84358995c337bd95cf8d101d09b810c045e8d60aedd8c10166cf3cd5a2e25d5",
+          "instances": [
+            [
+              "BB00575",
+              1,
+              83,
+              "شيء"
+            ],
+            [
+              "BH00005",
+              228,
+              85,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00575": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH00005": {
+              "kull": [
+                0,
+                14
+              ],
+              "noun": [
+                0,
+                24
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "eca5142675c0e338e94153cf1e19ad325609565892e8f7378e808e15719e1e6d",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              6,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "15c8d14e7c43d71486d7ecde33974064b8316a6d59065ec0bb64a1917930ae7b",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              51,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              13,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "a4915e35802632d7e8c4f74ec06ffd651641f05375c702ba5cdd5f0b5448dfc0",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              59,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              27,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "dc5ec0b49152595da241c03e1ab95b955cf58382aa74c65d02e61b7dc0efdc48",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              67,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              34,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "c0b92eaa2553d8123adaca6c77614de2974035b3322be4446aea0c9eed2ab207",
+          "instances": [
+            [
+              "BH00004",
+              451,
+              88,
+              "شيء"
+            ],
+            [
+              "BB00020",
+              176,
+              71,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00020": {
+              "kull": [
+                0,
+                33
+              ],
+              "noun": [
+                0,
+                57
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                107
+              ],
+              "noun": [
+                0,
+                144
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "55a7f6b2b22cab235715492179a36c67c15c7053dd53b925096b106ff9be1865",
+          "instances": [
+            [
+              "BH00004",
+              709,
+              66,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              12,
+              118,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                20,
+                0
+              ],
+              "noun": [
+                36,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                107
+              ],
+              "noun": [
+                0,
+                144
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "b16710f60033274ae7cc16aeb4d00eb11f1888dd1040208ccb2ab1a6812f8248",
+          "instances": [
+            [
+              "BH01712",
+              4,
+              31,
+              "شيء"
+            ],
+            [
+              "BB00015",
+              124,
+              45,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2037,
+              13,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2262,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2512,
+              7,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00003": {
+              "kull": [
+                3,
+                1027
+              ],
+              "noun": [
+                3,
+                1585
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BB00015": {
+              "kull": [
+                0,
+                3
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH01712": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BB/all/any": [
+              "same"
+            ],
+            "BB-BB/all/other": [
+              "same"
+            ],
+            "BB-BB/outside_records/any": [
+              "same"
+            ],
+            "BB-BB/outside_records/other": [
+              "same"
+            ],
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "b31254d775af3af478d520c81a530e593bbf27409add2af9953142f12ccf8fff",
+          "instances": [
+            [
+              "BB00078",
+              29,
+              15,
+              "شئ"
+            ],
+            [
+              "BH00008",
+              238,
+              36,
+              "شئ"
+            ],
+            [
+              "BH00005",
+              233,
+              35,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                19,
+                0
+              ],
+              "noun": [
+                35,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00005": {
+              "kull": [
+                0,
+                13
+              ],
+              "noun": [
+                0,
+                23
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00008": {
+              "kull": [
+                7,
+                4
+              ],
+              "noun": [
+                8,
+                6
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "same",
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "long_short"
+            ],
+            "BH-BH/outside_paragraphs/any": [
+              "long_short"
+            ],
+            "BH-BH/outside_records/any": [
+              "long_short"
+            ]
+          }
+        }
+      ]
+    },
+    "3": {
+      "distinct": 6521,
+      "summary": {
+        "with_two_records": 169,
+        "both_authors": 21
+      },
+      "counts": {
+        "BB-BB/all/any": {
+          "short_long": 15,
+          "same": 40,
+          "long_short": 14,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BB/all/other": {
+          "short_long": 7,
+          "same": 36,
+          "long_short": 11,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BB/outside_paragraphs/any": {
+          "short_long": 15,
+          "same": 38,
+          "long_short": 14,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BB/outside_paragraphs/other": {
+          "short_long": 7,
+          "same": 34,
+          "long_short": 11,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BB/outside_records/any": {
+          "short_long": 15,
+          "same": 40,
+          "long_short": 14,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BB/outside_records/other": {
+          "short_long": 7,
+          "same": 36,
+          "long_short": 11,
+          "long_short,same": 3,
+          "long_short,same,short_long": 7
+        },
+        "BB-BH/all/any": {
+          "short_long": 13,
+          "same": 5,
+          "same,short_long": 2,
+          "long_short,same": 1
+        },
+        "BB-BH/all/other": {
+          "short_long": 13,
+          "same,short_long": 2,
+          "same": 4,
+          "long_short,same": 1
+        },
+        "BB-BH/outside_paragraphs/any": {
+          "short_long": 3,
+          "same,short_long": 1,
+          "same": 1
+        },
+        "BB-BH/outside_paragraphs/other": {
+          "short_long": 3,
+          "same,short_long": 1,
+          "same": 1
+        },
+        "BB-BH/outside_records/any": {
+          "short_long": 5,
+          "same": 5,
+          "long_short,same": 1,
+          "same,short_long": 1
+        },
+        "BB-BH/outside_records/other": {
+          "short_long": 5,
+          "same": 4,
+          "long_short,same": 1,
+          "same,short_long": 1
+        },
+        "BH-BH/all/any": {
+          "same": 72,
+          "same,short_long": 1,
+          "long_short,same": 1,
+          "short_long": 2,
+          "long_short": 1
+        },
+        "BH-BH/all/other": {
+          "same": 50,
+          "same,short_long": 1,
+          "short_long": 2
+        },
+        "BH-BH/outside_paragraphs/any": {
+          "same": 70,
+          "same,short_long": 1,
+          "long_short,same": 1,
+          "short_long": 1
+        },
+        "BH-BH/outside_paragraphs/other": {
+          "same": 48,
+          "same,short_long": 1,
+          "short_long": 1
+        },
+        "BH-BH/outside_records/any": {
+          "same": 62,
+          "same,short_long": 1,
+          "long_short": 2,
+          "short_long": 2
+        },
+        "BH-BH/outside_records/other": {
+          "same": 47,
+          "same,short_long": 1,
+          "short_long": 2
+        }
+      },
+      "forecasts": {
+        "primary_outside": {
+          "right": 30,
+          "abstained": 6
+        },
+        "backoff_outside": {
+          "right": 32,
+          "abstained": 4
+        },
+        "primary_marked": {
+          "right": 29,
+          "abstained": 5
+        },
+        "backoff_marked": {
+          "right": 30,
+          "abstained": 4
+        }
+      },
+      "cross": [
+        {
+          "context": "21eeb49c3977901af0349e64b71c776648d0199902e5586c44bdd928c8abe69a",
+          "instances": [
+            [
+              "BB00004",
+              482,
+              91,
+              "شئ"
+            ],
+            [
+              "BH02118",
+              5,
+              92,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00004": {
+              "kull": [
+                363,
+                1
+              ],
+              "noun": [
+                498,
+                3
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH02118": {
+              "kull": [
+                0,
+                1
+              ],
+              "noun": [
+                0,
+                1
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "50c54ab86496b502bed9072e3cdefce27c32299519ac3051f892d0535b04a194",
+          "instances": [
+            [
+              "BB00551",
+              22,
+              63,
+              "شئ"
+            ],
+            [
+              "BH03018",
+              3,
+              33,
+              "شيء"
+            ],
+            [
+              "BH00004",
+              121,
+              138,
+              "شيء"
+            ],
+            [
+              "BH00004",
+              358,
+              124,
+              "شيء"
+            ],
+            [
+              "BH00004",
+              665,
+              125,
+              "شيء"
+            ],
+            [
+              "BH00373",
+              7,
+              41,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00551": {
+              "kull": [
+                8,
+                0
+              ],
+              "noun": [
+                18,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                105
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00373": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                1
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            },
+            "BH03018": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "same"
+            ],
+            "BH-BH/all/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "eeda3766e002b3777289538e11db7b94f894463e095be540e57e7d7de2f2cac9",
+          "instances": [
+            [
+              "BH00217",
+              14,
+              66,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              15,
+              52,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                20,
+                0
+              ],
+              "noun": [
+                35,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00217": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                4
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "663c7c963290d91e4922ac9aba85689728dc3989e821d70c17e2cb4b9a471086",
+          "instances": [
+            [
+              "BH00668",
+              19,
+              73,
+              "شيء"
+            ],
+            [
+              "BH09331",
+              23,
+              20,
+              "شيء"
+            ],
+            [
+              "BH00040",
+              72,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00001",
+              28,
+              23,
+              "شئ"
+            ],
+            [
+              "BH00171",
+              5,
+              62,
+              "شيء"
+            ],
+            [
+              "BH00273",
+              24,
+              21,
+              "شيء"
+            ],
+            [
+              "BH00654",
+              11,
+              112,
+              "شيء"
+            ],
+            [
+              "BH00220",
+              3,
+              72,
+              "شيء"
+            ],
+            [
+              "BH00048",
+              59,
+              41,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00001": {
+              "kull": [
+                239,
+                0
+              ],
+              "noun": [
+                536,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00040": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                8
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00048": {
+              "kull": [
+                0,
+                5
+              ],
+              "noun": [
+                0,
+                8
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00171": {
+              "kull": [
+                0,
+                2
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00220": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                1
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            },
+            "BH00273": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH00654": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                2
+              ],
+              "primary": null,
+              "backoff": "شيء"
+            },
+            "BH00668": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH09331": {
+              "kull": [
+                0,
+                2
+              ],
+              "noun": [
+                0,
+                2
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "same"
+            ],
+            "BH-BH/all/other": [
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/any": [
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/other": [
+              "same"
+            ],
+            "BH-BH/outside_records/any": [
+              "same"
+            ],
+            "BH-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "b7fc5ca68c865f31877d23118b0bd6835830311a9297804a1bfe60aacb437b73",
+          "instances": [
+            [
+              "BB00575",
+              1,
+              83,
+              "شيء"
+            ],
+            [
+              "BH00005",
+              228,
+              85,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00575": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            },
+            "BH00005": {
+              "kull": [
+                0,
+                14
+              ],
+              "noun": [
+                0,
+                24
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "bc7d79a3134d8a0aa5a365ff32c0b86f57b1ab5e144118a5c0c9d28ab91831dc",
+          "instances": [
+            [
+              "BH00004",
+              48,
+              89,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              29,
+              15,
+              "شئ"
+            ],
+            [
+              "BH00008",
+              238,
+              36,
+              "شئ"
+            ],
+            [
+              "BH00005",
+              233,
+              35,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                19,
+                0
+              ],
+              "noun": [
+                35,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                106
+              ],
+              "noun": [
+                0,
+                143
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00005": {
+              "kull": [
+                0,
+                13
+              ],
+              "noun": [
+                0,
+                23
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00008": {
+              "kull": [
+                7,
+                4
+              ],
+              "noun": [
+                8,
+                6
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "same",
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "long_short",
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/any": [
+              "long_short",
+              "same"
+            ],
+            "BH-BH/outside_records/any": [
+              "long_short"
+            ]
+          }
+        },
+        {
+          "context": "2e61627a8d0d22997524756de6e0441aad1d3168004b6e7a5ebde20e8cc7b955",
+          "instances": [
+            [
+              "BH00004",
+              286,
+              173,
+              "شيء"
+            ],
+            [
+              "BB00001",
+              1286,
+              62,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00001": {
+              "kull": [
+                238,
+                0
+              ],
+              "noun": [
+                536,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                107
+              ],
+              "noun": [
+                0,
+                144
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "2fad3918980f890d97ec9c5915469b1ed76f675e6f38b6f6a17633cdc89f9fb3",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              6,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "89154d972da4917495ddebea3d95215336fee7a0ee60b6ab22275eccc164d63b",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              51,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              13,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "6e24dcd36e10b4ecc01bdf042d3879a162c88ee164979c256251ec15955d6489",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              59,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              27,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "647dfefcc6271ead495144204a747575c7aad3765c25b0c760fb07e4f892d20b",
+          "instances": [
+            [
+              "BH00004",
+              413,
+              67,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              16,
+              34,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                15,
+                0
+              ],
+              "noun": [
+                31,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                104
+              ],
+              "noun": [
+                0,
+                141
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "1351bbaf7354cffe4c57a81bbabc1cc5913ae065d05aeb3b75c950592a4d19e9",
+          "instances": [
+            [
+              "BH00004",
+              451,
+              88,
+              "شيء"
+            ],
+            [
+              "BH00004",
+              683,
+              80,
+              "شيء"
+            ],
+            [
+              "BB00020",
+              176,
+              71,
+              "شيء"
+            ],
+            [
+              "BH00297",
+              4,
+              44,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00020": {
+              "kull": [
+                0,
+                33
+              ],
+              "noun": [
+                0,
+                57
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                106
+              ],
+              "noun": [
+                0,
+                143
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00297": {
+              "kull": [
+                0,
+                11
+              ],
+              "noun": [
+                0,
+                14
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "same"
+            ],
+            "BH-BH/all/any": [
+              "same"
+            ],
+            "BH-BH/outside_paragraphs/any": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "7ef09da69439fc450b7dbf52bf15b195a3c7e61a66325d26708da4997f05e281",
+          "instances": [
+            [
+              "BH00004",
+              709,
+              66,
+              "شيء"
+            ],
+            [
+              "BB00078",
+              12,
+              118,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00078": {
+              "kull": [
+                20,
+                0
+              ],
+              "noun": [
+                36,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00004": {
+              "kull": [
+                0,
+                107
+              ],
+              "noun": [
+                0,
+                144
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "f4472b782f52db19f0253dade0166d88cf27de623ca373f48d7d93d971205405",
+          "instances": [
+            [
+              "BH00095",
+              5,
+              89,
+              "شيء"
+            ],
+            [
+              "BB00506",
+              105,
+              54,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00506": {
+              "kull": [
+                32,
+                0
+              ],
+              "noun": [
+                47,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00095": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "4e566bad2dc72b4323425566cf2265948c260e34eba8e7473b81956de57c9a12",
+          "instances": [
+            [
+              "BH01712",
+              4,
+              28,
+              "شيء"
+            ],
+            [
+              "BB00015",
+              124,
+              42,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              224,
+              88,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              427,
+              13,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              1012,
+              4,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2012,
+              46,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2037,
+              10,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2262,
+              40,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2512,
+              4,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00003": {
+              "kull": [
+                3,
+                1013
+              ],
+              "noun": [
+                3,
+                1569
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BB00015": {
+              "kull": [
+                0,
+                3
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH01712": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BB/all/any": [
+              "same"
+            ],
+            "BB-BB/all/other": [
+              "same"
+            ],
+            "BB-BB/outside_records/any": [
+              "same"
+            ],
+            "BB-BB/outside_records/other": [
+              "same"
+            ],
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "fb94d108009f5d4d23d80610a873a3a7fab215f289b3c7f8d3c85287caba59e4",
+          "instances": [
+            [
+              "BH01712",
+              4,
+              31,
+              "شيء"
+            ],
+            [
+              "BB00015",
+              124,
+              45,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              224,
+              91,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2037,
+              13,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2262,
+              43,
+              "شيء"
+            ],
+            [
+              "BB00003",
+              2512,
+              7,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00003": {
+              "kull": [
+                3,
+                1022
+              ],
+              "noun": [
+                3,
+                1579
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BB00015": {
+              "kull": [
+                0,
+                3
+              ],
+              "noun": [
+                0,
+                5
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH01712": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BB/all/any": [
+              "same"
+            ],
+            "BB-BB/all/other": [
+              "same"
+            ],
+            "BB-BB/outside_records/any": [
+              "same"
+            ],
+            "BB-BB/outside_records/other": [
+              "same"
+            ],
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "49571b5c346e43cabf17a00c196a853853088a2eecca75697fc58c2f99dd45df",
+          "instances": [
+            [
+              "BH00267",
+              6,
+              11,
+              "شيء"
+            ],
+            [
+              "BB00156",
+              1,
+              9,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00156": {
+              "kull": [
+                1,
+                0
+              ],
+              "noun": [
+                4,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00267": {
+              "kull": [
+                0,
+                3
+              ],
+              "noun": [
+                0,
+                4
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "dc62ba8d6a70bdf3ba3e9f28b99f3a2cec02658177c58cd5a49e99e132f0bf15",
+          "instances": [
+            [
+              "BH00006",
+              117,
+              14,
+              "شيء"
+            ],
+            [
+              "BB00095",
+              22,
+              5,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00095": {
+              "kull": [
+                16,
+                0
+              ],
+              "noun": [
+                30,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00006": {
+              "kull": [
+                0,
+                27
+              ],
+              "noun": [
+                0,
+                39
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "67d1235c72ad9ac1e32e144d6f290187560a226beb7948ba937fb68fe8f07f87",
+          "instances": [
+            [
+              "BH08497",
+              5,
+              14,
+              "شيء"
+            ],
+            [
+              "BB00293",
+              2,
+              33,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00293": {
+              "kull": [
+                0,
+                4
+              ],
+              "noun": [
+                0,
+                6
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH08497": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "same"
+            ],
+            "BB-BH/outside_paragraphs/any": [
+              "same"
+            ],
+            "BB-BH/outside_paragraphs/other": [
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "same"
+            ]
+          }
+        },
+        {
+          "context": "667d136ef4e7924f05fcfb3cf0427467d7ad8a6d15fdf3c3adadf0b0d926352a",
+          "instances": [
+            [
+              "BH03935",
+              4,
+              25,
+              "شيء"
+            ],
+            [
+              "BB00020",
+              133,
+              36,
+              "شيء"
+            ],
+            [
+              "BH00001",
+              136,
+              56,
+              "شئ"
+            ]
+          ],
+          "forecasts": {
+            "BB00020": {
+              "kull": [
+                0,
+                33
+              ],
+              "noun": [
+                0,
+                57
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00001": {
+              "kull": [
+                10,
+                0
+              ],
+              "noun": [
+                14,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH03935": {
+              "kull": [
+                0,
+                0
+              ],
+              "noun": [
+                0,
+                0
+              ],
+              "primary": null,
+              "backoff": null
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "long_short",
+              "same"
+            ],
+            "BB-BH/all/other": [
+              "long_short",
+              "same"
+            ],
+            "BB-BH/outside_records/any": [
+              "long_short",
+              "same"
+            ],
+            "BB-BH/outside_records/other": [
+              "long_short",
+              "same"
+            ],
+            "BH-BH/all/any": [
+              "short_long"
+            ],
+            "BH-BH/all/other": [
+              "short_long"
+            ],
+            "BH-BH/outside_records/any": [
+              "short_long"
+            ],
+            "BH-BH/outside_records/other": [
+              "short_long"
+            ]
+          }
+        },
+        {
+          "context": "eae27510080cd0eda61d2a32dc13257cfb191de9d0408c2f30bf0abaffc552bd",
+          "instances": [
+            [
+              "BH00008",
+              110,
+              37,
+              "شئ"
+            ],
+            [
+              "BB00080",
+              15,
+              18,
+              "شئ"
+            ],
+            [
+              "BH00005",
+              225,
+              48,
+              "شيء"
+            ]
+          ],
+          "forecasts": {
+            "BB00080": {
+              "kull": [
+                8,
+                0
+              ],
+              "noun": [
+                12,
+                0
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            },
+            "BH00005": {
+              "kull": [
+                0,
+                13
+              ],
+              "noun": [
+                0,
+                23
+              ],
+              "primary": "شيء",
+              "backoff": "شيء"
+            },
+            "BH00008": {
+              "kull": [
+                7,
+                4
+              ],
+              "noun": [
+                8,
+                6
+              ],
+              "primary": "شئ",
+              "backoff": "شئ"
+            }
+          },
+          "states": {
+            "BB-BH/all/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/all/other": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_records/any": [
+              "same",
+              "short_long"
+            ],
+            "BB-BH/outside_records/other": [
+              "same",
+              "short_long"
+            ],
+            "BH-BH/all/any": [
+              "long_short"
+            ],
+            "BH-BH/outside_records/any": [
+              "long_short"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

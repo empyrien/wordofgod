@@ -1,0 +1,3517 @@
+{
+  "checks": 1000,
+  "left": [
+    "الا",
+    "ان",
+    "حمامة",
+    "الثاء"
+  ],
+  "right": [
+    "قد",
+    "استنقر",
+    "كذلك",
+    "الامر"
+  ],
+  "alternatives": [
+    {
+      "pin": "BH00275",
+      "family": "BH00275",
+      "paragraph": 6,
+      "first": 121,
+      "words": [
+        "بيت",
+        "الاحزان"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "وجدته",
+      "observed_next": "وشغلت"
+    },
+    {
+      "pin": "BH11005",
+      "family": "BH11005",
+      "paragraph": 2,
+      "first": 11,
+      "words": [
+        "بايات",
+        "الحزن"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "الله",
+      "observed_next": "بعد"
+    },
+    {
+      "pin": "BH01218",
+      "family": "BH01218",
+      "paragraph": 7,
+      "first": 94,
+      "words": [
+        "بايات",
+        "الاحزان"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "البيان",
+      "observed_next": "ومن"
+    },
+    {
+      "pin": "BH01542",
+      "family": "BH01542",
+      "paragraph": 7,
+      "first": 15,
+      "words": [
+        "بيت",
+        "الحزن"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "عن",
+      "observed_next": "لملاقاة"
+    },
+    {
+      "pin": "BH00181",
+      "family": "BH00181",
+      "paragraph": 9,
+      "first": 9,
+      "words": [
+        "بما",
+        "ناديت"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "الان",
+      "observed_next": "لنفسك"
+    },
+    {
+      "pin": "BH00181",
+      "family": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "words": [
+        "بايات",
+        "الحزن"
+      ],
+      "adjusted": 500,
+      "name_before": true,
+      "dove_before": true,
+      "predicate_after": true,
+      "observed_previous": "الثاء",
+      "observed_next": "قد"
+    },
+    {
+      "pin": "AB01565",
+      "family": "AB01565",
+      "paragraph": 2,
+      "first": 9,
+      "words": [
+        "بيت",
+        "الحزن"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "معتكف",
+      "observed_next": "كرد"
+    },
+    {
+      "pin": "AB00005",
+      "family": "AB00005",
+      "paragraph": 15,
+      "first": 9,
+      "words": [
+        "بيت",
+        "الحزن"
+      ],
+      "adjusted": 500,
+      "name_before": false,
+      "dove_before": false,
+      "predicate_after": false,
+      "observed_previous": "در",
+      "observed_next": "گريست"
+    }
+  ],
+  "counts": {
+    "BB": {
+      "occurrences": {
+        "eligible": 1488879,
+        "adjusted_500": 1022,
+        "fruit": 6,
+        "point": 13,
+        "fruit_19": 2,
+        "letter": 3,
+        "point_19": 4,
+        "letter_19": 1
+      },
+      "families": {
+        "eligible": 617,
+        "adjusted_500": 236,
+        "fruit": 3,
+        "point": 3,
+        "fruit_19": 2,
+        "letter": 3,
+        "point_19": 1,
+        "letter_19": 1
+      }
+    },
+    "BH": {
+      "occurrences": {
+        "eligible": 3984082,
+        "adjusted_500": 2017,
+        "fruit": 13,
+        "fruit_19": 5,
+        "point": 8,
+        "point_19": 2
+      },
+      "families": {
+        "eligible": 11415,
+        "adjusted_500": 1381,
+        "fruit": 13,
+        "fruit_19": 5,
+        "point": 8,
+        "point_19": 2
+      }
+    },
+    "AB": {
+      "occurrences": {
+        "eligible": 1781433,
+        "adjusted_500": 1504,
+        "fruit": 17,
+        "point": 2,
+        "fruit_19": 5,
+        "point_19": 1
+      },
+      "families": {
+        "eligible": 10902,
+        "adjusted_500": 1231,
+        "fruit": 17,
+        "point": 2,
+        "fruit_19": 5,
+        "point_19": 1
+      }
+    },
+    "IT": {
+      "occurrences": {
+        "eligible": 1144943,
+        "adjusted_500": 677
+      },
+      "families": {
+        "eligible": 10,
+        "adjusted_500": 10
+      }
+    },
+    "all": {
+      "occurrences": {
+        "eligible": 8399337,
+        "adjusted_500": 5220,
+        "fruit": 36,
+        "point": 23,
+        "fruit_19": 12,
+        "letter": 3,
+        "point_19": 7,
+        "letter_19": 1
+      },
+      "families": {
+        "eligible": 22942,
+        "adjusted_500": 2858,
+        "fruit": 33,
+        "point": 13,
+        "fruit_19": 12,
+        "letter": 3,
+        "point_19": 4,
+        "letter_19": 1
+      }
+    }
+  },
+  "proximity": [
+    {
+      "pin": "BB00005",
+      "family": "BB00005",
+      "paragraph": 1122,
+      "first": 25,
+      "words": [
+        "امرك",
+        "وامر"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 3,
+            "nearest_distance": -22
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00005",
+      "family": "BB00005",
+      "paragraph": 1504,
+      "first": 62,
+      "words": [
+        "حتجه",
+        "من"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 34,
+            "nearest_distance": -27
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00551",
+      "family": "BB00003",
+      "paragraph": 48,
+      "first": 29,
+      "words": [
+        "الهي",
+        "است"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 6,
+            "nearest_distance": -23
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00551",
+      "family": "BB00003",
+      "paragraph": 48,
+      "first": 40,
+      "words": [
+        "الهي",
+        "است"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 6,
+            "nearest_distance": -34
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH01295",
+      "family": "BH01295",
+      "paragraph": 5,
+      "first": 117,
+      "words": [
+        "بياناته",
+        "وله"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 59,
+            "nearest_distance": -58
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH02764",
+      "family": "BH02764",
+      "paragraph": 4,
+      "first": 16,
+      "words": [
+        "را",
+        "صدهزار"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 29,
+            "nearest_distance": 12
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00044",
+      "family": "BH00044",
+      "paragraph": 54,
+      "first": 40,
+      "words": [
+        "بودند",
+        "اينفقره"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 67,
+            "nearest_distance": 26
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00026",
+      "family": "BH00026",
+      "paragraph": 67,
+      "first": 58,
+      "words": [
+        "تالله",
+        "ما"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 28,
+            "nearest_distance": -29
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00231",
+      "family": "BH00231",
+      "paragraph": 5,
+      "first": 15,
+      "words": [
+        "مكتوب",
+        "يكي"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 97,
+            "nearest_distance": 81
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH01398",
+      "family": "BH01398",
+      "paragraph": 14,
+      "first": 82,
+      "words": [
+        "محصي",
+        "كلشيء"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 23,
+            "nearest_distance": -59
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH03390",
+      "family": "BH03390",
+      "paragraph": 5,
+      "first": 28,
+      "words": [
+        "بنديم",
+        "تا"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 17,
+            "nearest_distance": -11
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00064",
+      "family": "BH00064",
+      "paragraph": 40,
+      "first": 108,
+      "words": [
+        "المهيمن",
+        "القهار"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "النقطة الاولي",
+            "first": 39,
+            "nearest_distance": -68
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00015",
+      "family": "BB00015",
+      "paragraph": 72,
+      "first": 84,
+      "words": [
+        "مطلع",
+        "نشده"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمره",
+            "first": 86,
+            "nearest_distance": 1
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00118",
+      "family": "BB00118",
+      "paragraph": 10,
+      "first": 8,
+      "words": [
+        "وما",
+        "يميت"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 34,
+            "nearest_distance": 25
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00118",
+      "family": "BB00118",
+      "paragraph": 10,
+      "first": 9,
+      "words": [
+        "يميت",
+        "وما"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 34,
+            "nearest_distance": 24
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00255",
+      "family": "BH00255",
+      "paragraph": 13,
+      "first": 11,
+      "words": [
+        "فرمودند",
+        "بنويس"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 115,
+            "nearest_distance": 103
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00009",
+      "family": "BH00009",
+      "paragraph": 120,
+      "first": 35,
+      "words": [
+        "سقايه",
+        "فرموده"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 39,
+            "nearest_distance": 3
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00155",
+      "family": "BH00155",
+      "paragraph": 29,
+      "first": 101,
+      "words": [
+        "وانشق",
+        "كل"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 142,
+            "nearest_distance": 40
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00204",
+      "family": "BB00204",
+      "paragraph": 7,
+      "first": 30,
+      "words": [
+        "شعيعا",
+        "وان"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "letter": [
+          {
+            "term": "الثاء",
+            "first": 185,
+            "nearest_distance": 154
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00392",
+      "family": "BB00392",
+      "paragraph": 6,
+      "first": 30,
+      "words": [
+        "حجته",
+        "في"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "letter": [
+          {
+            "term": "الثاء",
+            "first": 6,
+            "nearest_distance": -24
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00112",
+      "family": "BH00112",
+      "paragraph": 34,
+      "first": 5,
+      "words": [
+        "الهي",
+        "است"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 45,
+            "nearest_distance": 39
+          },
+          {
+            "term": "وثمر",
+            "first": 85,
+            "nearest_distance": 79
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00558",
+      "family": "BH00558",
+      "paragraph": 11,
+      "first": 140,
+      "words": [
+        "مطمئن",
+        "نشود"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 116,
+            "nearest_distance": -24
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH06989",
+      "family": "BH06989",
+      "paragraph": 2,
+      "first": 70,
+      "words": [
+        "وحي",
+        "مردمرا"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 86,
+            "nearest_distance": 15
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 662,
+      "first": 52,
+      "words": [
+        "كنت",
+        "الها"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 7,
+            "nearest_distance": -44
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 1036,
+      "first": 51,
+      "words": [
+        "انتم",
+        "اياه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 31,
+            "nearest_distance": -19
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 1036,
+      "first": 63,
+      "words": [
+        "انتم",
+        "اياه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 31,
+            "nearest_distance": -31
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 1047,
+      "first": 13,
+      "words": [
+        "انتم",
+        "اياه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 42,
+            "nearest_distance": 28
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 1895,
+      "first": 7,
+      "words": [
+        "بدئت",
+        "من"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 9,
+            "nearest_distance": 1
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 2808,
+      "first": 43,
+      "words": [
+        "انتم",
+        "اياه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 54,
+            "nearest_distance": 10
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 3326,
+      "first": 32,
+      "words": [
+        "ما",
+        "تحبون"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 101,
+            "nearest_distance": 68
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 3660,
+      "first": 140,
+      "words": [
+        "امره",
+        "بالكبرياء"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 136,
+            "nearest_distance": -3
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 148,
+            "nearest_distance": 7
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 124,
+            "nearest_distance": -15
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 160,
+            "nearest_distance": 19
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 111,
+            "nearest_distance": -28
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 172,
+            "nearest_distance": 31
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 99,
+            "nearest_distance": -40
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 184,
+            "nearest_distance": 43
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 87,
+            "nearest_distance": -52
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 75,
+            "nearest_distance": -64
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 63,
+            "nearest_distance": -76
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 51,
+            "nearest_distance": -88
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 39,
+            "nearest_distance": -100
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 27,
+            "nearest_distance": -112
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 18,
+            "nearest_distance": -121
+          },
+          {
+            "term": "نقطه البيان",
+            "first": 6,
+            "nearest_distance": -133
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 3990,
+      "first": 5,
+      "words": [
+        "في",
+        "اياته"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 15,
+            "nearest_distance": 9
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 4587,
+      "first": 4,
+      "words": [
+        "انتم",
+        "اياه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 79,
+            "nearest_distance": 74
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00003",
+      "family": "BB00003",
+      "paragraph": 5319,
+      "first": 3,
+      "words": [
+        "المرايا",
+        "يقدسون"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 26,
+            "nearest_distance": 22
+          }
+        ],
+        "point": [
+          {
+            "term": "نقطه البيان",
+            "first": 68,
+            "nearest_distance": 64
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00005",
+      "family": "BB00060",
+      "paragraph": 225,
+      "first": 11,
+      "words": [
+        "وبدينه",
+        "وبكتابه"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 41,
+            "nearest_distance": 29
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH03119",
+      "family": "BH03119",
+      "paragraph": 4,
+      "first": 5,
+      "words": [
+        "واتي",
+        "مالك"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "النقطة الاولي",
+            "first": 10,
+            "nearest_distance": 4
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BB00339",
+      "family": "BB00339",
+      "paragraph": 7,
+      "first": 82,
+      "words": [
+        "محمد",
+        "حجته"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "letter": [
+          {
+            "term": "الثاء",
+            "first": 69,
+            "nearest_distance": -13
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00579",
+      "family": "BH00579",
+      "paragraph": 12,
+      "first": 5,
+      "words": [
+        "را",
+        "صدهزار"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 9,
+            "nearest_distance": 3
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH02540",
+      "family": "BH02540",
+      "paragraph": 1,
+      "first": 43,
+      "words": [
+        "القدير",
+        "وانطق"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 22,
+            "nearest_distance": -20
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH00001",
+      "family": "BH00001",
+      "paragraph": 130,
+      "first": 107,
+      "words": [
+        "بدئت",
+        "من"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 34,
+            "nearest_distance": -72
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH01121",
+      "family": "BH01121",
+      "paragraph": 7,
+      "first": 7,
+      "words": [
+        "مكتوب",
+        "يكي"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 45,
+            "nearest_distance": 37
+          }
+        ]
+      }
+    },
+    {
+      "pin": "BH05584",
+      "family": "BH05584",
+      "paragraph": 3,
+      "first": 24,
+      "words": [
+        "بسرور",
+        "حبيبك"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "النقطة الاولي",
+            "first": 30,
+            "nearest_distance": 5
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00169",
+      "family": "AB00169",
+      "paragraph": 5,
+      "first": 58,
+      "words": [
+        "الهي",
+        "است"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 21,
+            "nearest_distance": -37
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB04341",
+      "family": "AB04341",
+      "paragraph": 2,
+      "first": 53,
+      "words": [
+        "واياتك",
+        "انك"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمرة",
+            "first": 4,
+            "nearest_distance": -49
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00021",
+      "family": "AB00021",
+      "paragraph": 10,
+      "first": 141,
+      "words": [
+        "ودليلا",
+        "لعرفان"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "نقطة البيان",
+            "first": 67,
+            "nearest_distance": -73
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB01246",
+      "family": "AB01246",
+      "paragraph": 5,
+      "first": 37,
+      "words": [
+        "اينكه",
+        "كتاب"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 36,
+            "nearest_distance": -1
+          },
+          {
+            "term": "ثمره",
+            "first": 26,
+            "nearest_distance": -11
+          },
+          {
+            "term": "ثمره",
+            "first": 17,
+            "nearest_distance": -20
+          },
+          {
+            "term": "ثمره",
+            "first": 7,
+            "nearest_distance": -30
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB07308",
+      "family": "AB07308",
+      "paragraph": 1,
+      "first": 1,
+      "words": [
+        "اي",
+        "تازهنهال"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 35,
+            "nearest_distance": 33
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB02713",
+      "family": "AB02713",
+      "paragraph": 2,
+      "first": 16,
+      "words": [
+        "يار",
+        "مهربان"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 22,
+            "nearest_distance": 5
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB04839",
+      "family": "AB04839",
+      "paragraph": 2,
+      "first": 19,
+      "words": [
+        "الهي",
+        "است"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 42,
+            "nearest_distance": 22
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00476",
+      "family": "AB00476",
+      "paragraph": 3,
+      "first": 1,
+      "words": [
+        "اما",
+        "نهايت"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 36,
+            "nearest_distance": 34
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB12446",
+      "family": "AB12446",
+      "paragraph": 1,
+      "first": 29,
+      "words": [
+        "صادق",
+        "باشي"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 65,
+            "nearest_distance": 35
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00058",
+      "family": "AB00058",
+      "paragraph": 13,
+      "first": 9,
+      "words": [
+        "الهيكل",
+        "المرقوم"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "point": [
+          {
+            "term": "النقطة الاولي",
+            "first": 16,
+            "nearest_distance": 6
+          },
+          {
+            "term": "النقطة الاولي",
+            "first": 42,
+            "nearest_distance": 32
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB11806",
+      "family": "AB11806",
+      "paragraph": 4,
+      "first": 202,
+      "words": [
+        "اين",
+        "همت"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 50,
+            "nearest_distance": -152
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00003",
+      "family": "AB00003",
+      "paragraph": 201,
+      "first": 1,
+      "words": [
+        "اين",
+        "همت"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 14,
+            "nearest_distance": 12
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB02302",
+      "family": "AB02302",
+      "paragraph": 2,
+      "first": 2,
+      "words": [
+        "يار",
+        "مهربان"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 35,
+            "nearest_distance": 32
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00282",
+      "family": "AB00282",
+      "paragraph": 6,
+      "first": 20,
+      "words": [
+        "رجوع",
+        "كرده"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 70,
+            "nearest_distance": 49
+          },
+          {
+            "term": "ثمر",
+            "first": 72,
+            "nearest_distance": 51
+          },
+          {
+            "term": "ثمره",
+            "first": 85,
+            "nearest_distance": 64
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00419",
+      "family": "AB00419",
+      "paragraph": 8,
+      "first": 54,
+      "words": [
+        "رجوع",
+        "كرده"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 69,
+            "nearest_distance": 14
+          },
+          {
+            "term": "ثمر",
+            "first": 37,
+            "nearest_distance": -17
+          },
+          {
+            "term": "وثمر",
+            "first": 14,
+            "nearest_distance": -40
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00987",
+      "family": "AB00987",
+      "paragraph": 2,
+      "first": 18,
+      "words": [
+        "واين",
+        "شعاع"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمره",
+            "first": 44,
+            "nearest_distance": 25
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00007",
+      "family": "AB00007",
+      "paragraph": 51,
+      "first": 7,
+      "words": [
+        "الي",
+        "سرور"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمرة",
+            "first": 49,
+            "nearest_distance": 41
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB00899",
+      "family": "AB00899",
+      "paragraph": 3,
+      "first": 65,
+      "words": [
+        "نمود",
+        "وتا"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "وثمر",
+            "first": 107,
+            "nearest_distance": 41
+          }
+        ]
+      }
+    },
+    {
+      "pin": "AB04295",
+      "family": "AB04295",
+      "paragraph": 1,
+      "first": 39,
+      "words": [
+        "از",
+        "امتحان"
+      ],
+      "adjusted": 500,
+      "cues": {
+        "fruit": [
+          {
+            "term": "ثمر",
+            "first": 55,
+            "nearest_distance": 15
+          }
+        ]
+      }
+    }
+  ],
+  "flanks": [
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 37,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 2,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 38,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 2,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 1,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 2,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      },
+      "families": {
+        "all": 1,
+        "adjusted_500": 1,
+        "five_each": 1,
+        "prefixes": 1,
+        "both_forms": 1,
+        "value_both_forms": 1,
+        "value_lengths": 1,
+        "value_prefixes": 1
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "seed_family",
+      "left": 4,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 30844,
+        "adjusted_500": 10,
+        "five_each": 678,
+        "prefixes": 543,
+        "both_forms": 8,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 5951,
+        "adjusted_500": 10,
+        "five_each": 452,
+        "prefixes": 400,
+        "both_forms": 8,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 32542,
+        "adjusted_500": 10,
+        "five_each": 686,
+        "prefixes": 548,
+        "both_forms": 8,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 6173,
+        "adjusted_500": 10,
+        "five_each": 452,
+        "prefixes": 404,
+        "both_forms": 8,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 28,
+        "adjusted_500": 0,
+        "five_each": 1,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 12,
+        "adjusted_500": 0,
+        "five_each": 1,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 1,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 2,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 2,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 2,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 1,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 1,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 1,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 1,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 2,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 2,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 2,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 2,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 4,
+      "mode": "exact",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 4,
+      "mode": "name_wildcard",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 4,
+      "mode": "name_absent",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    },
+    {
+      "scope": "outside",
+      "left": 4,
+      "right": 4,
+      "mode": "other_name",
+      "occurrences": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      },
+      "families": {
+        "all": 0,
+        "adjusted_500": 0,
+        "five_each": 0,
+        "prefixes": 0,
+        "both_forms": 0,
+        "value_both_forms": 0,
+        "value_lengths": 0,
+        "value_prefixes": 0
+      }
+    }
+  ],
+  "close_flanks": [
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 1,
+      "right": 2,
+      "mode": "exact",
+      "value": 500
+    },
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 2,
+      "right": 2,
+      "mode": "exact",
+      "value": 500
+    },
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 4,
+      "right": 2,
+      "mode": "exact",
+      "value": 500
+    },
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 1,
+      "right": 4,
+      "mode": "exact",
+      "value": 500
+    },
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 2,
+      "right": 4,
+      "mode": "exact",
+      "value": 500
+    },
+    {
+      "pin": "BH00181",
+      "paragraph": 22,
+      "first": 143,
+      "left": 4,
+      "right": 4,
+      "mode": "exact",
+      "value": 500
+    }
+  ],
+  "outside_all_conditions": []
+}

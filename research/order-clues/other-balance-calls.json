@@ -1,0 +1,138 @@
+{
+  "fields": [
+    "record",
+    "paragraph",
+    "word",
+    "input_id",
+    "arithmetic_and_word",
+    "lower",
+    "upper",
+    "word_only",
+    "number_only",
+    "reprise",
+    "both_rules"
+  ],
+  "files": {
+    "BH": {
+      "words4": 256232,
+      "counts": {
+        "cases": 290161,
+        "word_only_ambiguous": 266165,
+        "number_only_ambiguous": 220972,
+        "upper": 12782,
+        "reprise": 1304,
+        "lower": 12099,
+        "number_only": 13948,
+        "arithmetic_and_word": 12097,
+        "word_only": 8778,
+        "lower_ambiguous": 4193,
+        "reprise_ambiguous": 3807,
+        "arithmetic_and_word_ambiguous": 3937,
+        "upper_ambiguous": 4241,
+        "both_rules": 6,
+        "both_rules_ambiguous": 1
+      },
+      "distinct_predictions": {
+        "arithmetic_and_word": 9228,
+        "lower": 9206,
+        "upper": 9249,
+        "word_only": 8248,
+        "number_only": 11905,
+        "reprise": 1106,
+        "both_rules": 6
+      },
+      "order_sha256": "b065c8ba2668aee6231b736f36b02fe2013360ea72ef0b093510b6fca7247a74",
+      "source_sha256": "f63781cd34d94f7cac0a005a1adcaccd8bb35673c44d0ebaed68e91c1b89b895"
+    },
+    "BB": {
+      "words4": 78610,
+      "counts": {
+        "cases": 83337,
+        "word_only_ambiguous": 62490,
+        "number_only_ambiguous": 57380,
+        "number_only": 5617,
+        "upper": 1711,
+        "lower": 1838,
+        "arithmetic_and_word": 1763,
+        "word_only": 5660,
+        "reprise": 1001,
+        "lower_ambiguous": 429,
+        "upper_ambiguous": 437,
+        "arithmetic_and_word_ambiguous": 437,
+        "reprise_ambiguous": 1151,
+        "both_rules": 2
+      },
+      "distinct_predictions": {
+        "arithmetic_and_word": 1497,
+        "lower": 1506,
+        "upper": 1489,
+        "word_only": 5357,
+        "number_only": 4437,
+        "reprise": 796,
+        "both_rules": 2
+      },
+      "order_sha256": "83b72f7c867f14c0b90c9d561d147024673030d3ac69432ae26e0e3ccde6b58d",
+      "source_sha256": "f4edff1c115a4d367b4060e42a74fc4b0ee40c5dd9abf87cac822c5c3384b9ad"
+    },
+    "AB": {
+      "words4": 146511,
+      "counts": {
+        "cases": 138786,
+        "word_only_ambiguous": 115693,
+        "number_only_ambiguous": 100830,
+        "arithmetic_and_word": 2937,
+        "number_only": 6669,
+        "upper": 3045,
+        "word_only": 7797,
+        "lower": 2928,
+        "upper_ambiguous": 469,
+        "reprise": 620,
+        "lower_ambiguous": 500,
+        "reprise_ambiguous": 532,
+        "arithmetic_and_word_ambiguous": 501,
+        "both_rules": 2
+      },
+      "distinct_predictions": {
+        "arithmetic_and_word": 2764,
+        "lower": 2705,
+        "upper": 2813,
+        "word_only": 7667,
+        "number_only": 6396,
+        "reprise": 605,
+        "both_rules": 2
+      },
+      "order_sha256": "37987b78e08920fb083e1f4bb04f37b1ca8c5013efd850dde5700b60ed182230",
+      "source_sha256": "42c04d11826cafc06cb35aaa88275d187b6821185956cc5a0ceac2b3f37e52fa"
+    },
+    "IT": {
+      "words4": 54835,
+      "counts": {
+        "cases": 70618,
+        "number_only_ambiguous": 48332,
+        "word_only_ambiguous": 47806,
+        "number_only": 4657,
+        "arithmetic_and_word": 1019,
+        "upper_ambiguous": 173,
+        "lower": 1126,
+        "word_only": 6734,
+        "reprise": 902,
+        "upper": 1271,
+        "arithmetic_and_word_ambiguous": 176,
+        "reprise_ambiguous": 819,
+        "lower_ambiguous": 144,
+        "both_rules": 3
+      },
+      "distinct_predictions": {
+        "arithmetic_and_word": 735,
+        "lower": 796,
+        "upper": 815,
+        "word_only": 5236,
+        "number_only": 3508,
+        "reprise": 593,
+        "both_rules": 1
+      },
+      "order_sha256": "4ef7ac907d19bec9260fee7575e93882f1378324b269c3999df9aed5f7caba2d",
+      "source_sha256": "78ef8f4b179ec7a52460e1fdb5cd1e152409ccd9f0cf5d9939f430c7ad4d8ec0"
+    }
+  }
+}

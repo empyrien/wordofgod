@@ -1,0 +1,7214 @@
+{
+  "BB": {
+    "pools": {
+      "all": {
+        "n": 498,
+        "tokens": 9951,
+        "sha256": "e3513d33a86a55c7038735ce8a5339b257891488c1e15886eb12d2679cc14973",
+        "missing": [
+          "نقدس",
+          "نكبر"
+        ],
+        "mode_count": 1776,
+        "modes": [
+          "نفسه"
+        ],
+        "frequency": 5,
+        "center_rank": 136,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نصنع"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبال",
+                "نرجو",
+                "نضار",
+                "نعنا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 36,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نصنع"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبال",
+                "نرجو",
+                "نضار",
+                "نعنا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 35,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسبه",
+              "نسجد",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نشرن",
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نخشع",
+              "نظلم"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نحسب",
+              "نساط",
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نجيه",
+              "نهجي",
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 498,
+            "all_sets": 4827542625768602740,
+            "at_goal": 1225111669514126,
+            "all_orders": 444568522633286042880,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              1229818298209554,
+              1228685261875824,
+              1227800444396872,
+              1227085302560798,
+              1226226999684795,
+              1225111669514126,
+              1223978019161024,
+              1223093397879167,
+              1222378451981437,
+              1221519522145590,
+              1220402636353136
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 497,
+            "all_sets": 87244746248830170,
+            "at_goal": 20209747906039,
+            "all_orders": 814857035571492480,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              20302685651230,
+              20295018299162,
+              20289760063905,
+              20268662742010,
+              20235133658478,
+              20209747906039,
+              20202114123946,
+              20196872178079,
+              20175752446558,
+              20142178982630,
+              20116822495340
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 496,
+            "all_sets": 245157170544,
+            "at_goal": 17430649,
+            "all_orders": 2091677880,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              17567345,
+              17933238,
+              17246796,
+              16331131,
+              16442108,
+              17430649,
+              17767480,
+              17036965,
+              16114993,
+              16245464,
+              17271950
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 495,
+            "all_sets": 2471342445,
+            "at_goal": 107200,
+            "all_orders": 2572800,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              110316,
+              93810,
+              83331,
+              97825,
+              113479,
+              107200,
+              90823,
+              80461,
+              96833,
+              116129,
+              109976
+            ]
+          }
+        }
+      },
+      "less_exposed": {
+        "n": 498,
+        "tokens": 9922,
+        "sha256": "e3513d33a86a55c7038735ce8a5339b257891488c1e15886eb12d2679cc14973",
+        "missing": [
+          "نقدس",
+          "نكبر"
+        ],
+        "mode_count": 1776,
+        "modes": [
+          "نفسه"
+        ],
+        "frequency": 4,
+        "center_rank": 153,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نصنع"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبال",
+                "نرجو",
+                "نضار",
+                "نعنا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 36,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نصنع"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبال",
+                "نرجو",
+                "نضار",
+                "نعنا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 35,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسبه",
+              "نسجد",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نشرن",
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نخشع",
+              "نظلم"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نحسب",
+              "نساط",
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نجيه",
+              "نهجي",
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 498,
+            "all_sets": 4827542625768602740,
+            "at_goal": 1225111669514126,
+            "all_orders": 444568522633286042880,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              1229818298209554,
+              1228685261875824,
+              1227800444396872,
+              1227085302560798,
+              1226226999684795,
+              1225111669514126,
+              1223978019161024,
+              1223093397879167,
+              1222378451981437,
+              1221519522145590,
+              1220402636353136
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 497,
+            "all_sets": 87244746248830170,
+            "at_goal": 20209747906039,
+            "all_orders": 814857035571492480,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              20302685651230,
+              20295018299162,
+              20289760063905,
+              20268662742010,
+              20235133658478,
+              20209747906039,
+              20202114123946,
+              20196872178079,
+              20175752446558,
+              20142178982630,
+              20116822495340
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 496,
+            "all_sets": 245157170544,
+            "at_goal": 17430649,
+            "all_orders": 2091677880,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              17567345,
+              17933238,
+              17246796,
+              16331131,
+              16442108,
+              17430649,
+              17767480,
+              17036965,
+              16114993,
+              16245464,
+              17271950
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 495,
+            "all_sets": 2471342445,
+            "at_goal": 107200,
+            "all_orders": 2572800,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              110316,
+              93810,
+              83331,
+              97825,
+              113479,
+              107200,
+              90823,
+              80461,
+              96833,
+              116129,
+              109976
+            ]
+          }
+        }
+      },
+      "address": {
+        "n": 14,
+        "tokens": 44,
+        "sha256": "c33daac1fca6ae5883e5b3eb4f23b79ec99533723f012646e2b312422bef38ff",
+        "missing": [
+          "نسبح",
+          "نقدس",
+          "نكبر"
+        ],
+        "mode_count": 21,
+        "modes": [
+          "نعبد"
+        ],
+        "frequency": 3,
+        "center_rank": 3,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نقنت"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسجد"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخشع"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 14,
+            "all_sets": 2002,
+            "at_goal": 1,
+            "all_orders": 362880,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2,
+              2
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 13,
+            "all_sets": 1287,
+            "at_goal": 1,
+            "all_orders": 40320,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              2,
+              1
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 13,
+            "all_sets": 1287,
+            "at_goal": 2,
+            "all_orders": 240,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 12,
+            "all_sets": 495,
+            "at_goal": 1,
+            "all_orders": 24,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "address_other": {
+        "n": 9,
+        "tokens": 33,
+        "sha256": "1e805885efd1b09c437d464398181a5b04226543f69724dbfce0abf08fa4d961",
+        "missing": [
+          "نسبح",
+          "نقدس",
+          "نكبر"
+        ],
+        "mode_count": 20,
+        "modes": [
+          "نعبد"
+        ],
+        "frequency": 2,
+        "center_rank": 3,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نقنت"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسجد"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخشع"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 9,
+            "all_sets": 1,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 8,
+            "all_sets": 1,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 8,
+            "all_sets": 56,
+            "at_goal": 1,
+            "all_orders": 120,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 7,
+            "all_sets": 35,
+            "at_goal": 1,
+            "all_orders": 24,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "list": {
+        "n": 293,
+        "tokens": 3574,
+        "sha256": "29b6f5c63564ba1416858d433a370c32b0902b4ac27b302bd24489fbe090d833",
+        "missing": [
+          "نقدس",
+          "نكبر"
+        ],
+        "mode_count": 558,
+        "modes": [
+          "نفسه"
+        ],
+        "frequency": 4,
+        "center_rank": 81,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبال",
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 18,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبال",
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 17,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسبه",
+              "نسجد",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخشع"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نجيه",
+              "نهجي",
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 293,
+            "all_sets": 38740172144007620,
+            "at_goal": 9388313223156,
+            "all_orders": 3406831102418849280,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              9425661044195,
+              9416574862473,
+              9408853249168,
+              9402850960170,
+              9396538321085,
+              9388313223156,
+              9379233341487,
+              9371510125057,
+              9365522430980,
+              9359200095962,
+              9350977944630
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 292,
+            "all_sets": 1189971158007060,
+            "at_goal": 262831169497,
+            "all_orders": 10597352754119040,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              264061128968,
+              263890342980,
+              263834263204,
+              263633144344,
+              263223597759,
+              262831169497,
+              262662020277,
+              262606473140,
+              262405422217,
+              261991757011,
+              261601075027
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 291,
+            "all_sets": 16798943448,
+            "at_goal": 1163054,
+            "all_orders": 139566480,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              1169387,
+              1203835,
+              1164320,
+              1100120,
+              1102743,
+              1163054,
+              1196936,
+              1152394,
+              1088442,
+              1089641,
+              1153747
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 290,
+            "all_sets": 288641640,
+            "at_goal": 12705,
+            "all_orders": 304920,
+            "possible": true,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر"
+            ],
+            "within5": [
+              13042,
+              11084,
+              10094,
+              11542,
+              13166,
+              12705,
+              10921,
+              9643,
+              11467,
+              13534,
+              13111
+            ]
+          }
+        }
+      },
+      "same_cue": {
+        "n": 80,
+        "tokens": 462,
+        "sha256": "f4976ed1b9180947fb6e9a228266e2c8c2937e5a9894e99baa40a76f3da04732",
+        "missing": [
+          "نسبح",
+          "نقدس",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 91,
+        "modes": [
+          "نفسه"
+        ],
+        "frequency": 4,
+        "center_rank": 13,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نضار",
+                "نقنت"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نضار"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسجد"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخشع"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 80,
+            "all_sets": 231900297200,
+            "at_goal": 66510823,
+            "all_orders": 24135447450240,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              66743729,
+              66694115,
+              66670346,
+              66623738,
+              66577051,
+              66510823,
+              66469026,
+              66433722,
+              66395881,
+              66337068,
+              66275328
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 79,
+            "all_sets": 26088783435,
+            "at_goal": 6922533,
+            "all_orders": 279116530560,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              6949053,
+              6954530,
+              6953562,
+              6941311,
+              6926196,
+              6922533,
+              6924929,
+              6926476,
+              6910527,
+              6898990,
+              6893078
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 80,
+            "all_sets": 24040016,
+            "at_goal": 2034,
+            "all_orders": 244080,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              1938,
+              2008,
+              1898,
+              1907,
+              1863,
+              2034,
+              1955,
+              1965,
+              1832,
+              1924,
+              1951
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 79,
+            "all_sets": 1502501,
+            "at_goal": 68,
+            "all_orders": 1632,
+            "possible": true,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              80,
+              73,
+              75,
+              65,
+              76,
+              68,
+              83,
+              73,
+              82,
+              74,
+              85
+            ]
+          }
+        }
+      },
+      "with_waw": {
+        "n": 326,
+        "tokens": 4007,
+        "sha256": "6740b650bb217d278e9a4541db78eaaea53e7a545877305bc7203252c055e27c",
+        "missing": [
+          "نكبر"
+        ],
+        "mode_count": 602,
+        "modes": [
+          "نفسه"
+        ],
+        "frequency": 4,
+        "center_rank": 91,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبال",
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 23,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نبال",
+                "نرجو",
+                "نضار"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 22,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسبه",
+              "نسجد",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقنت"
+            ]
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخشع"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقدس"
+            ]
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نجيه",
+              "نهجي",
+              "نوحد"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 326,
+            "all_sets": 102521309830196400,
+            "at_goal": 26798351685722,
+            "all_orders": 9724585859714799360,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              26892833106496,
+              26871740075489,
+              26852713552921,
+              26835972660028,
+              26818520063653,
+              26798351685722,
+              26777238406253,
+              26758200163162,
+              26741489299010,
+              26724008700563,
+              26703835026437
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 325,
+            "all_sets": 2830342909422600,
+            "at_goal": 681414929222,
+            "all_orders": 27474649946231040,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              684304427448,
+              683844211920,
+              683511620276,
+              682976098850,
+              682172522759,
+              681414929222,
+              680957860008,
+              680627373704,
+              680089747534,
+              679278743827,
+              678523027712
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 323,
+            "all_sets": 28400294384,
+            "at_goal": 2242457,
+            "all_orders": 269094840,
+            "possible": true,
+            "given_not_in_pool": [
+              "نكبر"
+            ],
+            "within5": [
+              2252367,
+              2294965,
+              2259051,
+              2187146,
+              2179971,
+              2242457,
+              2281926,
+              2235583,
+              2158625,
+              2150555,
+              2220862
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 322,
+            "all_sets": 439633040,
+            "at_goal": 21358,
+            "all_orders": 512592,
+            "possible": true,
+            "given_not_in_pool": [
+              "نكبر"
+            ],
+            "within5": [
+              22199,
+              20277,
+              18615,
+              19839,
+              21681,
+              21358,
+              19635,
+              17744,
+              19894,
+              22068,
+              22245
+            ]
+          }
+        }
+      }
+    },
+    "lists": {
+      "list_20": {
+        "n": 1,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 1,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "list_all": {
+        "n": 263,
+        "center": 0,
+        "any209": 1,
+        "div187": 3,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 24,
+          "11": 33,
+          "12": 15,
+          "17": 15,
+          "18": 10,
+          "19": 14,
+          "20": 13,
+          "44": 4,
+          "88": 3,
+          "186": 1,
+          "187": 3,
+          "188": 1
+        },
+        "occurrences": 263,
+        "works_represented_after_collapse": 19,
+        "refs": []
+      },
+      "list_paragraph": {
+        "n": 1,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 1,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "same_cue_all": {
+        "n": 11,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 2,
+          "11": 0,
+          "12": 1,
+          "17": 1,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 11,
+        "works_represented_after_collapse": 3,
+        "refs": []
+      },
+      "with_waw_20": {
+        "n": 1,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 1,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "with_waw_all": {
+        "n": 309,
+        "center": 0,
+        "any209": 1,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 3,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 45,
+          "11": 36,
+          "12": 17,
+          "17": 19,
+          "18": 21,
+          "19": 14,
+          "20": 20,
+          "44": 6,
+          "88": 3,
+          "186": 1,
+          "187": 0,
+          "188": 1
+        },
+        "occurrences": 309,
+        "works_represented_after_collapse": 22,
+        "refs": []
+      },
+      "with_waw_paragraph": {
+        "n": 1,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 1,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      }
+    },
+    "random": {
+      "n": 99999,
+      "center": 193,
+      "any209": 1816,
+      "div187": 503,
+      "exactly3740": 20,
+      "frame": 1093,
+      "last4": 43,
+      "firstfourSum": 5,
+      "any_and_187": 4,
+      "middle_and_187": 0,
+      "middle_and_frame": 3,
+      "mid_total": 0,
+      "all_three": 0,
+      "neighbor_centers": {
+        "17": 0,
+        "18": 0,
+        "19": 193,
+        "20": 0,
+        "21": 0
+      },
+      "divisor": {
+        "10": 10069,
+        "11": 8883,
+        "12": 8365,
+        "17": 5796,
+        "18": 5612,
+        "19": 5335,
+        "20": 4980,
+        "44": 2245,
+        "88": 1152,
+        "186": 559,
+        "187": 503,
+        "188": 526
+      }
+    }
+  },
+  "BH": {
+    "pools": {
+      "all": {
+        "n": 625,
+        "tokens": 48583,
+        "sha256": "61fe1f97770be75035060f8e9f1cd116857711012a168be2e97f4c715446c2c1",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نسجد",
+          "نقنت",
+          "نوحد"
+        ],
+        "mode_count": 4834,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 6,
+        "center_rank": 243,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نزهي",
+                "نعتش",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 55,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو",
+                "نزهي",
+                "نعتش",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 55,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": false,
+            "words": [
+              "نزين",
+              "نسبة",
+              "نسبه",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نفعت"
+            ]
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نصعد",
+              "نقدس"
+            ]
+          },
+          "نوحد": {
+            "n": 4,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نزوه",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نربك",
+              "نكبر"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 625,
+            "all_sets": 37846662147925946250,
+            "at_goal": 9347836821839861,
+            "all_orders": 3392143025909248759680,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              9388606318167957,
+              9380587176963081,
+              9373502184711022,
+              9365833094287706,
+              9356939236583890,
+              9347836821839861,
+              9339842204648949,
+              9332777599733174,
+              9325125161319192,
+              9316243382430505,
+              9307155534946459
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 624,
+            "all_sets": 544991934930133626,
+            "at_goal": 121021335121353,
+            "all_orders": 4879580232092952960,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              121648459040148,
+              121579461140386,
+              121457735674666,
+              121281411961246,
+              121117356683165,
+              121021335121353,
+              120952844588298,
+              120831825520527,
+              120656361206218,
+              120493650632720,
+              120398929094722
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 622,
+            "all_sets": 763434096354,
+            "at_goal": 46360688,
+            "all_orders": 5563282560,
+            "possible": false,
+            "given_not_in_pool": [
+              "نوحد"
+            ],
+            "within5": [
+              46506067,
+              46153240,
+              44794019,
+              43441346,
+              44482805,
+              46360688,
+              45854792,
+              44416466,
+              42940362,
+              44180292,
+              46090334
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 621,
+            "all_sets": 6136930035,
+            "at_goal": 211430,
+            "all_orders": 5074320,
+            "possible": false,
+            "given_not_in_pool": [
+              "نوحد"
+            ],
+            "within5": [
+              213560,
+              194748,
+              177943,
+              208552,
+              228909,
+              211430,
+              193459,
+              174432,
+              216705,
+              237961,
+              220980
+            ]
+          }
+        }
+      },
+      "address": {
+        "n": 0
+      },
+      "address_other": {
+        "n": 0
+      },
+      "list": {
+        "n": 451,
+        "tokens": 18551,
+        "sha256": "70e313eb5ba75653e2fb692cfc418d35420c2c261236c8afbda4f1bb7cf5543b",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نوحد"
+        ],
+        "mode_count": 2382,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبيي",
+                "نزهي",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 36,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبيي",
+                "نزهي",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 36,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": false,
+            "words": [
+              "نزين",
+              "نسبة",
+              "نسبه",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نصعد"
+            ]
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نربك",
+              "نكبر"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 451,
+            "all_sets": 1963086637803625400,
+            "at_goal": 458322618796075,
+            "all_orders": 166316111908719696000,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              460434415252866,
+              460008075879780,
+              459664192934242,
+              459293276563145,
+              458825460373099,
+              458322618796075,
+              457896391687446,
+              457551891362532,
+              457180959813111,
+              456713088150279,
+              456211289099720
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 451,
+            "all_sets": 39882121309780200,
+            "at_goal": 8314228997054,
+            "all_orders": 335229713161217280,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              8359339031304,
+              8356030133293,
+              8348277203836,
+              8334463357462,
+              8321055305375,
+              8314228997054,
+              8310847317009,
+              8303157854195,
+              8289433924870,
+              8276200388418,
+              8269501824813
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 449,
+            "all_sets": 148711824464,
+            "at_goal": 8352738,
+            "all_orders": 1002328560,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس",
+              "نوحد"
+            ],
+            "within5": [
+              8361453,
+              8423085,
+              8126162,
+              7815908,
+              7968538,
+              8352738,
+              8361409,
+              8048822,
+              7699166,
+              7908117,
+              8292058
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 449,
+            "all_sets": 1670919376,
+            "at_goal": 56259,
+            "all_orders": 1350216,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نقدس",
+              "نوحد"
+            ],
+            "within5": [
+              56762,
+              50187,
+              45052,
+              51643,
+              58448,
+              56259,
+              49302,
+              43871,
+              53800,
+              60327,
+              58952
+            ]
+          }
+        }
+      },
+      "same_cue": {
+        "n": 89,
+        "tokens": 602,
+        "sha256": "7c12f5d0dd5dac043dd28b5c3355932aa4366a6e15d50736c96909a702b03340",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسبح",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نوحد"
+        ],
+        "mode_count": 156,
+        "modes": [
+          "نفوس"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 8,
+              "correct": false,
+              "words": [
+                "ناطق",
+                "نباح",
+                "نبعث",
+                "نسبت",
+                "نسيم",
+                "نصاح",
+                "نفسش",
+                "نومك"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 8,
+              "correct": false,
+              "words": [
+                "ناطق",
+                "نباح",
+                "نبعث",
+                "نسبت",
+                "نسيم",
+                "نصاح",
+                "نفسش",
+                "نومك"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نسبة"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نصعد"
+            ]
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نكبر"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 89,
+            "all_sets": 635627275767,
+            "at_goal": 104159250,
+            "all_orders": 37797308640000,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              104857548,
+              104692425,
+              104483254,
+              104339757,
+              104256448,
+              104159250,
+              103979250,
+              103781245,
+              103638687,
+              103558703,
+              103450398
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 89,
+            "all_sets": 70625252863,
+            "at_goal": 10015259,
+            "all_orders": 403815242880,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              10086100,
+              10062369,
+              10061895,
+              10060857,
+              10042669,
+              10015259,
+              9993101,
+              9989069,
+              9984975,
+              9975357,
+              9941004
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 88,
+            "all_sets": 39175752,
+            "at_goal": 1192,
+            "all_orders": 143040,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نوحد"
+            ],
+            "within5": [
+              1167,
+              1267,
+              1272,
+              1231,
+              1131,
+              1192,
+              1257,
+              1238,
+              1083,
+              1106,
+              1172
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 88,
+            "all_sets": 2331890,
+            "at_goal": 50,
+            "all_orders": 1200,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نسبح",
+              "نقدس",
+              "نوحد"
+            ],
+            "within5": [
+              63,
+              42,
+              40,
+              41,
+              57,
+              50,
+              24,
+              32,
+              50,
+              34,
+              38
+            ]
+          }
+        }
+      },
+      "with_waw": {
+        "n": 528,
+        "tokens": 23981,
+        "sha256": "afebc19434461e109a52badd68c414a7a61f00c2e3556514318a48832c68d031",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسجد",
+          "نقنت",
+          "نوحد"
+        ],
+        "mode_count": 2526,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبيي",
+                "نزهي",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 47,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "ناطر",
+                "نربح",
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبيي",
+                "نزهي",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 47,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": false,
+            "words": [
+              "نزين",
+              "نسبة",
+              "نسبه",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نصعد",
+              "نقدس"
+            ]
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نربك",
+              "نكبر"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 528,
+            "all_sets": 8206748004261492400,
+            "at_goal": 1980441412154416,
+            "all_orders": 718662579642594478080,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              1989002036692439,
+              1987069621571418,
+              1985698656489150,
+              1984416792272490,
+              1982630001642292,
+              1980441412154416,
+              1978508090078790,
+              1977135396733017,
+              1975854750921173,
+              1974069119897612,
+              1971884444553458
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 528,
+            "all_sets": 142039869304525830,
+            "at_goal": 30812822492049,
+            "all_orders": 1242373002879415680,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              30970671246587,
+              30964176282031,
+              30946910832989,
+              30899396440030,
+              30843485407487,
+              30812822492049,
+              30806303858989,
+              30789443933777,
+              30742297118007,
+              30686881549263,
+              30656348130275
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 525,
+            "all_sets": 326076318855,
+            "at_goal": 20116308,
+            "all_orders": 2413956960,
+            "possible": false,
+            "given_not_in_pool": [
+              "نوحد"
+            ],
+            "within5": [
+              20250874,
+              20476256,
+              19791773,
+              19042212,
+              19201541,
+              20116308,
+              20203790,
+              19541715,
+              18727317,
+              19085906,
+              20004693
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 525,
+            "all_sets": 3129331275,
+            "at_goal": 115222,
+            "all_orders": 2765328,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نوحد"
+            ],
+            "within5": [
+              120103,
+              106446,
+              95756,
+              106743,
+              121182,
+              115222,
+              104349,
+              92939,
+              112897,
+              125492,
+              122444
+            ]
+          }
+        }
+      }
+    },
+    "lists": {
+      "list_all": {
+        "n": 972,
+        "center": 0,
+        "any209": 0,
+        "div187": 2,
+        "exactly3740": 0,
+        "frame": 8,
+        "last4": 1,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 119,
+          "11": 98,
+          "12": 79,
+          "17": 48,
+          "18": 52,
+          "19": 51,
+          "20": 50,
+          "44": 18,
+          "88": 10,
+          "186": 2,
+          "187": 2,
+          "188": 5
+        },
+        "occurrences": 973,
+        "works_represented_after_collapse": 298,
+        "refs": []
+      },
+      "same_cue_all": {
+        "n": 3,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 1,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 3,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "with_waw_all": {
+        "n": 1625,
+        "center": 0,
+        "any209": 5,
+        "div187": 3,
+        "exactly3740": 0,
+        "frame": 20,
+        "last4": 1,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 190,
+          "11": 162,
+          "12": 149,
+          "17": 76,
+          "18": 82,
+          "19": 94,
+          "20": 101,
+          "44": 41,
+          "88": 21,
+          "186": 10,
+          "187": 3,
+          "188": 8
+        },
+        "occurrences": 1626,
+        "works_represented_after_collapse": 422,
+        "refs": []
+      }
+    },
+    "random": {
+      "n": 99999,
+      "center": 152,
+      "any209": 1501,
+      "div187": 538,
+      "exactly3740": 26,
+      "frame": 1126,
+      "last4": 49,
+      "firstfourSum": 6,
+      "any_and_187": 8,
+      "middle_and_187": 2,
+      "middle_and_frame": 3,
+      "mid_total": 0,
+      "all_three": 0,
+      "neighbor_centers": {
+        "17": 0,
+        "18": 0,
+        "19": 152,
+        "20": 156,
+        "21": 0
+      },
+      "divisor": {
+        "10": 9873,
+        "11": 9115,
+        "12": 8366,
+        "17": 5920,
+        "18": 5561,
+        "19": 5341,
+        "20": 4979,
+        "44": 2226,
+        "88": 1100,
+        "186": 544,
+        "187": 538,
+        "188": 540
+      }
+    }
+  },
+  "AB": {
+    "pools": {
+      "all": {
+        "n": 539,
+        "tokens": 20493,
+        "sha256": "d86de8bf090f9e9869b3572eb1018109a32927b81179ba5f846a4d12252b1ecc",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 3851,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "ندرد"
+              ]
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 2,
+              "correct": false,
+              "words": [
+                "نرود",
+                "نهره"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 4,
+              "correct": false,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 51,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "ندرد"
+              ]
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 2,
+              "correct": false,
+              "words": [
+                "نرود",
+                "نهره"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 4,
+              "correct": false,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 51,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نزني",
+              "نسبة",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 2,
+            "correct": false,
+            "words": [
+              "نفعت",
+              "ننشر"
+            ]
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 5,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نهجي",
+              "نياز",
+              "نيجه"
+            ]
+          },
+          "نكبر": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نربك"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 539,
+            "all_sets": 9894081531608130857,
+            "at_goal": 2212842051471164,
+            "all_orders": 802996123637855992320,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              2224123990472241,
+              2221795225539110,
+              2219773892605507,
+              2217734073349658,
+              2215373412416614,
+              2212842051471164,
+              2210524852555186,
+              2208517284585054,
+              2206491761849683,
+              2204144988798930,
+              2201627131853604
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 539,
+            "all_sets": 167696297145900523,
+            "at_goal": 33146605199783,
+            "all_orders": 1336471121655250560,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              33346859466320,
+              33323830846024,
+              33290678447907,
+              33237650565820,
+              33182890073452,
+              33146605199783,
+              33124386940316,
+              33092005481154,
+              33039688578542,
+              32985589577380,
+              32949941489116
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 538,
+            "all_sets": 368667746292,
+            "at_goal": 17206878,
+            "all_orders": 2064825360,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              17269358,
+              17341907,
+              16656497,
+              16032432,
+              16303836,
+              17206878,
+              17288368,
+              16621516,
+              16034070,
+              16357514,
+              17293848
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 538,
+            "all_sets": 3451945190,
+            "at_goal": 88913,
+            "all_orders": 2133912,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              88001,
+              76928,
+              69367,
+              82029,
+              95701,
+              88913,
+              79322,
+              72486,
+              88176,
+              103051,
+              95265
+            ]
+          }
+        }
+      },
+      "address": {
+        "n": 0
+      },
+      "address_other": {
+        "n": 0
+      },
+      "list": {
+        "n": 342,
+        "tokens": 7584,
+        "sha256": "fdecc603f9dccfe7904370a6b05c35beeb8f55ea5397ad298e68469b3609625c",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسبح",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 1672,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 4,
+              "correct": false,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 38,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 4,
+              "correct": false,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 38,
+              "correct": false,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نزني"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نفعت"
+            ]
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 342,
+            "all_sets": 158625578809472060,
+            "at_goal": 28294330642891,
+            "all_orders": 10267446703692286080,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              28471066183057,
+              28432682847029,
+              28406513917973,
+              28380176498229,
+              28341123960752,
+              28294330642891,
+              28256077381373,
+              28230070334632,
+              28203915079677,
+              28165058525453,
+              28118469309239
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 342,
+            "all_sets": 4274341943967810,
+            "at_goal": 658784953549,
+            "all_orders": 26562209327095680,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              663528671407,
+              663481830511,
+              662960951164,
+              661316910114,
+              659552743507,
+              658784953549,
+              658753410828,
+              658248865009,
+              656622404841,
+              654878933654,
+              654130213027
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 342,
+            "all_sets": 37861215678,
+            "at_goal": 1230618,
+            "all_orders": 147674160,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              1240168,
+              1256198,
+              1164366,
+              1101292,
+              1128823,
+              1230618,
+              1238854,
+              1144138,
+              1084409,
+              1119371,
+              1224709
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 342,
+            "all_sets": 560077155,
+            "at_goal": 9866,
+            "all_orders": 236784,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              10339,
+              8307,
+              7596,
+              9170,
+              11364,
+              9866,
+              7935,
+              7604,
+              9925,
+              12335,
+              10648
+            ]
+          }
+        }
+      },
+      "same_cue": {
+        "n": 67,
+        "tokens": 308,
+        "sha256": "d003e6fd11180fce611d0a4e683720e5270ddec01d29d889b3a9f6a38131a1ce",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسبح",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 58,
+        "modes": [
+          "نفوس"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": false,
+              "words": [
+                "نبال",
+                "نصال"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 7,
+              "correct": false,
+              "words": [
+                "نافذ",
+                "نبال",
+                "نسبت",
+                "نسيم",
+                "نصال",
+                "نعره",
+                "نغمه"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": false,
+              "words": [
+                "نبال",
+                "نصال"
+              ]
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 7,
+              "correct": false,
+              "words": [
+                "نافذ",
+                "نبال",
+                "نسبت",
+                "نسيم",
+                "نصال",
+                "نعره",
+                "نغمه"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 67,
+            "all_sets": 42757703560,
+            "at_goal": 5010060,
+            "all_orders": 1818050572800,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              5051369,
+              5040464,
+              5032545,
+              5024906,
+              5017768,
+              5010060,
+              5001726,
+              4993749,
+              4985854,
+              4978051,
+              4969804
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 67,
+            "all_sets": 6522361560,
+            "at_goal": 649482,
+            "all_orders": 26187114240,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              655012,
+              654428,
+              653747,
+              653096,
+              651844,
+              649482,
+              649309,
+              647853,
+              647655,
+              645928,
+              644113
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 67,
+            "all_sets": 9657648,
+            "at_goal": 172,
+            "all_orders": 20640,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              189,
+              201,
+              161,
+              172,
+              172,
+              172,
+              194,
+              146,
+              170,
+              157,
+              177
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 67,
+            "all_sets": 766480,
+            "at_goal": 6,
+            "all_orders": 144,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              7,
+              8,
+              3,
+              8,
+              16,
+              6,
+              7,
+              5,
+              11,
+              11,
+              12
+            ]
+          }
+        }
+      },
+      "with_waw": {
+        "n": 438,
+        "tokens": 9819,
+        "sha256": "0b2a7525b5dfd24c0cb82ef212a0571efda29ff539fa3654b70e48b2616b7b78",
+        "missing": [
+          "نخشع",
+          "نسجد",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 1797,
+        "modes": [
+          "نمود"
+        ],
+        "frequency": 1,
+        "center_rank": 337,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نوبر"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نرجو",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 43,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نوبر"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نرود"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نرجو",
+                "نيزه"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "ناضر",
+                "نبال",
+                "نرجو",
+                "نصال",
+                "نضرا"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 43,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 2,
+            "correct": false,
+            "words": [
+              "نزني",
+              "نسوا"
+            ]
+          },
+          "نقنت": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نشرن",
+              "نفعت",
+              "ننشر"
+            ]
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نقدس"
+            ]
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نبوي",
+              "نديد",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 438,
+            "all_sets": 1505134668718619940,
+            "at_goal": 332540019115843,
+            "all_orders": 120672122136757107840,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              334237373412844,
+              333871675581662,
+              333611207181632,
+              333347619388133,
+              332974976291936,
+              332540019115843,
+              332175999597752,
+              331918054269388,
+              331657239144285,
+              331287163478365,
+              330854242042227
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 437,
+            "all_sets": 30927424699697670,
+            "at_goal": 6040346801271,
+            "all_orders": 243546783027246720,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              6076323953155,
+              6075749565553,
+              6071729010739,
+              6059732455901,
+              6046523561381,
+              6040346801271,
+              6039997933783,
+              6036227237065,
+              6024430803670,
+              6011364108430,
+              6005211469878
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 436,
+            "all_sets": 128308631472,
+            "at_goal": 6316581,
+            "all_orders": 757989720,
+            "possible": false,
+            "given_not_in_pool": [
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              6418459,
+              6480922,
+              6058310,
+              5723375,
+              5839985,
+              6316581,
+              6335206,
+              5905619,
+              5597616,
+              5822817,
+              6368435
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 435,
+            "all_sets": 1471429260,
+            "at_goal": 40906,
+            "all_orders": 981744,
+            "possible": false,
+            "given_not_in_pool": [
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              45737,
+              37223,
+              32170,
+              37996,
+              46654,
+              40906,
+              33552,
+              30497,
+              42123,
+              53127,
+              46840
+            ]
+          }
+        }
+      }
+    },
+    "lists": {
+      "list_all": {
+        "n": 94,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 12,
+          "11": 8,
+          "12": 3,
+          "17": 7,
+          "18": 2,
+          "19": 2,
+          "20": 6,
+          "44": 2,
+          "88": 2,
+          "186": 0,
+          "187": 0,
+          "188": 1
+        },
+        "occurrences": 94,
+        "works_represented_after_collapse": 29,
+        "refs": []
+      },
+      "with_waw_all": {
+        "n": 181,
+        "center": 0,
+        "any209": 0,
+        "div187": 1,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 19,
+          "11": 14,
+          "12": 13,
+          "17": 13,
+          "18": 10,
+          "19": 15,
+          "20": 14,
+          "44": 4,
+          "88": 3,
+          "186": 2,
+          "187": 1,
+          "188": 2
+        },
+        "occurrences": 182,
+        "works_represented_after_collapse": 50,
+        "refs": []
+      }
+    },
+    "random": null
+  },
+  "IT": {
+    "pools": {
+      "all": {
+        "n": 561,
+        "tokens": 5655,
+        "sha256": "7b0ab4f7903ef5e2dbd5bfba8e07cb28d73c5435e123ded9a4d953b6ff507c80",
+        "missing": [
+          "نخشع",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 818,
+        "modes": [
+          "نفسي"
+        ],
+        "frequency": 13,
+        "center_rank": 67,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نجره",
+                "نزار",
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبرح",
+                "نصنع",
+                "نورد"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبلا",
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 41,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نجره",
+                "نزار",
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 3,
+              "correct": false,
+              "words": [
+                "نبرح",
+                "نصنع",
+                "نورد"
+              ]
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 5,
+              "correct": true,
+              "words": [
+                "نابل",
+                "نبلا",
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 41,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 4,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسبه",
+              "نسجد",
+              "نواس"
+            ]
+          },
+          "نقنت": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نفعت"
+            ]
+          },
+          "نخشع": {
+            "n": 2,
+            "correct": false,
+            "words": [
+              "نظلم",
+              "نظنك"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": false,
+            "words": [
+              "نجية",
+              "نحود",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نركب"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 561,
+            "all_sets": 14219742373372666130,
+            "at_goal": 3208459811336208,
+            "all_orders": 1164285896337683159040,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              3223715499473138,
+              3220488907428623,
+              3217674542481338,
+              3214941579846474,
+              3211851686906755,
+              3208459811336208,
+              3205243709508536,
+              3202445042387660,
+              3199729011837176,
+              3196653156430736,
+              3193272912393270
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 560,
+            "all_sets": 228124209198491970,
+            "at_goal": 46003254983037,
+            "all_orders": 1854851240916051840,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              46259590010602,
+              46228523839432,
+              46189412053493,
+              46125493234004,
+              46053936164322,
+              46003254983037,
+              45973208459915,
+              45935000830642,
+              45871858691410,
+              45800922318661,
+              45750762894863
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 560,
+            "all_sets": 450798824112,
+            "at_goal": 23671122,
+            "all_orders": 2840534640,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              23949254,
+              23954853,
+              23077983,
+              22341622,
+              22784957,
+              23671122,
+              23577551,
+              22760230,
+              22092486,
+              22582042,
+              23582855
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 559,
+            "all_sets": 4024989501,
+            "at_goal": 119445,
+            "all_orders": 2866680,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              124586,
+              111433,
+              102811,
+              118958,
+              129694,
+              119445,
+              107991,
+              101233,
+              121639,
+              137167,
+              127673
+            ]
+          }
+        }
+      },
+      "address": {
+        "n": 2,
+        "tokens": 21,
+        "sha256": "5a446a0fd838815244f6bd38d374e0463a36aa6bc58dfcd05f429f86a13ee7b7",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسبح",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 20,
+        "modes": [
+          "نعبد"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "address_other": {
+        "n": 2,
+        "tokens": 21,
+        "sha256": "5a446a0fd838815244f6bd38d374e0463a36aa6bc58dfcd05f429f86a13ee7b7",
+        "missing": [
+          "نخشع",
+          "نخضع",
+          "نرجو",
+          "نسبح",
+          "نسجد",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 20,
+        "modes": [
+          "نعبد"
+        ],
+        "frequency": 0,
+        "center_rank": null,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "opening_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "frame_factor": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "both_factors": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "total_factor_11": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخضع": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نرجو": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 2,
+            "all_sets": 0,
+            "at_goal": 0,
+            "all_orders": 0,
+            "possible": false,
+            "given_not_in_pool": [
+              "نرجو",
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "list": {
+        "n": 294,
+        "tokens": 1471,
+        "sha256": "d9201791246505808066db6e0c2074b764fd2a8fa4337cb51c7dbabbd1517ba3",
+        "missing": [
+          "نخشع",
+          "نسبح",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 201,
+        "modes": [
+          "نفسي"
+        ],
+        "frequency": 11,
+        "center_rank": 22,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 18,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 18,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسجد",
+              "نواس"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نظلم"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 294,
+            "all_sets": 39963546001186808,
+            "at_goal": 10934072649483,
+            "all_orders": 3967756283044391040,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              10971932978208,
+              10961997912527,
+              10954952095084,
+              10950081609348,
+              10943657166835,
+              10934072649483,
+              10924112165655,
+              10917086033505,
+              10912272298634,
+              10905894832437,
+              10896355027410
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 293,
+            "all_sets": 1223373857179188,
+            "at_goal": 308196408054,
+            "all_orders": 12426479172737280,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              309519445125,
+              309447341123,
+              309443092961,
+              309145095291,
+              308598542352,
+              308196408054,
+              308133160404,
+              308141011105,
+              307853405680,
+              307315757488,
+              306910691351
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 294,
+            "all_sets": 17689173558,
+            "at_goal": 1425856,
+            "all_orders": 171102720,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              1459109,
+              1487893,
+              1421372,
+              1350044,
+              1359306,
+              1425856,
+              1443400,
+              1379033,
+              1322932,
+              1349458,
+              1433996
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 293,
+            "all_sets": 300836285,
+            "at_goal": 14671,
+            "all_orders": 352104,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              16503,
+              13975,
+              12428,
+              13833,
+              15963,
+              14671,
+              12741,
+              12047,
+              14471,
+              17366,
+              16564
+            ]
+          }
+        }
+      },
+      "same_cue": {
+        "n": 92,
+        "tokens": 361,
+        "sha256": "44d42ea188a0c3fccb51787dfa8f9ee6cdc0f1d5469849bc0ca9d75ac23be446",
+        "missing": [
+          "نخشع",
+          "نسبح",
+          "نقدس",
+          "نقنت",
+          "نكبر",
+          "نوحد"
+        ],
+        "mode_count": 49,
+        "modes": [
+          "نفسي"
+        ],
+        "frequency": 6,
+        "center_rank": 13,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 10,
+              "correct": true,
+              "words": [
+                "ناصح",
+                "ناطق",
+                "نافذ",
+                "نجيك",
+                "نرجو",
+                "نسرع",
+                "نصغي",
+                "نقبل",
+                "نمسي",
+                "ننصف"
+              ]
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 10,
+              "correct": true,
+              "words": [
+                "ناصح",
+                "ناطق",
+                "نافذ",
+                "نجيك",
+                "نرجو",
+                "نسرع",
+                "نصغي",
+                "نقبل",
+                "نمسي",
+                "ننصف"
+              ]
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 2,
+            "correct": true,
+            "words": [
+              "نسجد",
+              "نواس"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نظلم"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نكبر": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 92,
+            "all_sets": 868754947060,
+            "at_goal": 229855768,
+            "all_orders": 83410061091840,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              230664144,
+              230512565,
+              230786429,
+              230858200,
+              230435537,
+              229855768,
+              229712507,
+              229982443,
+              230062831,
+              229654179,
+              229077579
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 91,
+            "all_sets": 84986896995,
+            "at_goal": 20851151,
+            "all_orders": 840718408320,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              20944746,
+              21038299,
+              21059215,
+              20951993,
+              20834510,
+              20851151,
+              20946587,
+              20978504,
+              20867216,
+              20753766,
+              20769883
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 92,
+            "all_sets": 49177128,
+            "at_goal": 4297,
+            "all_orders": 515640,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              4437,
+              4293,
+              3791,
+              3362,
+              3799,
+              4297,
+              4326,
+              3888,
+              3663,
+              4042,
+              4411
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 91,
+            "all_sets": 2672670,
+            "at_goal": 130,
+            "all_orders": 3120,
+            "possible": false,
+            "given_not_in_pool": [
+              "نسبح",
+              "نقدس",
+              "نكبر",
+              "نوحد"
+            ],
+            "within5": [
+              178,
+              115,
+              75,
+              130,
+              163,
+              130,
+              106,
+              102,
+              161,
+              209,
+              165
+            ]
+          }
+        }
+      },
+      "with_waw": {
+        "n": 384,
+        "tokens": 2086,
+        "sha256": "bb096e8ab02b4050eacd0ddb84a078f23e7bc2d6c809124de53849e19ce12012",
+        "missing": [
+          "نخشع",
+          "نقدس",
+          "نقنت"
+        ],
+        "mode_count": 229,
+        "modes": [
+          "نورا"
+        ],
+        "frequency": 12,
+        "center_rank": 26,
+        "center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 25,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "distinct_center": {
+          "adjacent": {
+            "208": {
+              "n": 1,
+              "correct": false,
+              "words": [
+                "نزرا"
+              ]
+            },
+            "209": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "210": {
+              "n": 0,
+              "correct": false,
+              "words": []
+            }
+          },
+          "predicates": {
+            "quarter": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "opening_factor": {
+              "n": 2,
+              "correct": true,
+              "words": [
+                "نبيي",
+                "نرجو"
+              ]
+            },
+            "frame_factor": {
+              "n": 3,
+              "correct": true,
+              "words": [
+                "نجيك",
+                "نرجو",
+                "نشفه"
+              ]
+            },
+            "both_factors": {
+              "n": 1,
+              "correct": true,
+              "words": [
+                "نرجو"
+              ]
+            },
+            "total_factor_11": {
+              "n": 25,
+              "correct": true,
+              "words": null
+            }
+          }
+        },
+        "options_by_own_weight": {
+          "نسجد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نسبة",
+              "نسجد",
+              "نواس"
+            ]
+          },
+          "نقنت": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نخشع": {
+            "n": 1,
+            "correct": false,
+            "words": [
+              "نظلم"
+            ]
+          },
+          "نخضع": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نخضع"
+            ]
+          },
+          "نرجو": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نرجو"
+            ]
+          },
+          "نسبح": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نسبح"
+            ]
+          },
+          "نقدس": {
+            "n": 0,
+            "correct": false,
+            "words": []
+          },
+          "نوحد": {
+            "n": 3,
+            "correct": true,
+            "words": [
+              "نجيه",
+              "نوحد",
+              "نياز"
+            ]
+          },
+          "نكبر": {
+            "n": 1,
+            "correct": true,
+            "words": [
+              "نكبر"
+            ]
+          }
+        },
+        "sets": {
+          "none": {
+            "left": 9,
+            "goal": 3740,
+            "pool": 384,
+            "all_sets": 455196700703112576,
+            "at_goal": 128578305835209,
+            "all_orders": 46658495621480641920,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              128998180400885,
+              128886792042079,
+              128804338059824,
+              128748597503727,
+              128680598845697,
+              128578305835209,
+              128468041891102,
+              128388145757806,
+              128335297833988,
+              128269249472206,
+              128167134881336
+            ]
+          },
+          "fifth": {
+            "left": 8,
+            "goal": 3531,
+            "pool": 383,
+            "all_sets": 10668672672729201,
+            "at_goal": 2788548860302,
+            "all_orders": 112434290047376640,
+            "possible": false,
+            "given_not_in_pool": [],
+            "within5": [
+              2800022612272,
+              2799011906044,
+              2798879872548,
+              2796592744471,
+              2792092363415,
+              2788548860302,
+              2787843094651,
+              2787986959702,
+              2785830809644,
+              2781292969469,
+              2777545447548
+            ]
+          },
+          "last_four": {
+            "left": 5,
+            "goal": 3266,
+            "pool": 381,
+            "all_sets": 65162792331,
+            "at_goal": 5714103,
+            "all_orders": 685692360,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس"
+            ],
+            "within5": [
+              5831808,
+              5947181,
+              5774751,
+              5493114,
+              5494819,
+              5714103,
+              5779582,
+              5604783,
+              5379463,
+              5447332,
+              5739112
+            ]
+          },
+          "last_five": {
+            "left": 4,
+            "goal": 3057,
+            "pool": 380,
+            "all_sets": 855154755,
+            "at_goal": 46220,
+            "all_orders": 1109280,
+            "possible": false,
+            "given_not_in_pool": [
+              "نقدس"
+            ],
+            "within5": [
+              50403,
+              45448,
+              40741,
+              44532,
+              48227,
+              46220,
+              42639,
+              39193,
+              45667,
+              51422,
+              50912
+            ]
+          }
+        }
+      }
+    },
+    "lists": {
+      "list_20": {
+        "n": 11,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 1,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 11,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "list_all": {
+        "n": 580,
+        "center": 3,
+        "any209": 19,
+        "div187": 2,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 1,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 3,
+          "20": 2,
+          "21": 0
+        },
+        "divisor": {
+          "10": 57,
+          "11": 33,
+          "12": 43,
+          "17": 32,
+          "18": 24,
+          "19": 31,
+          "20": 32,
+          "44": 6,
+          "88": 5,
+          "186": 1,
+          "187": 2,
+          "188": 4
+        },
+        "occurrences": 591,
+        "works_represented_after_collapse": 10,
+        "refs": []
+      },
+      "list_paragraph": {
+        "n": 7,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 7,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "same_cue_20": {
+        "n": 9,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 1,
+          "18": 0,
+          "19": 1,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 9,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "same_cue_all": {
+        "n": 36,
+        "center": 0,
+        "any209": 0,
+        "div187": 1,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 2,
+          "11": 2,
+          "12": 1,
+          "17": 5,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "44": 1,
+          "88": 0,
+          "186": 0,
+          "187": 1,
+          "188": 0
+        },
+        "occurrences": 36,
+        "works_represented_after_collapse": 3,
+        "refs": []
+      },
+      "same_cue_paragraph": {
+        "n": 5,
+        "center": 0,
+        "any209": 0,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 0,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "17": 1,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "44": 0,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 5,
+        "works_represented_after_collapse": 1,
+        "refs": []
+      },
+      "with_waw_20": {
+        "n": 14,
+        "center": 0,
+        "any209": 3,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 2,
+          "11": 1,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 1,
+          "20": 1,
+          "44": 1,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 14,
+        "works_represented_after_collapse": 3,
+        "refs": []
+      },
+      "with_waw_all": {
+        "n": 914,
+        "center": 4,
+        "any209": 27,
+        "div187": 4,
+        "exactly3740": 0,
+        "frame": 5,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 4,
+          "20": 4,
+          "21": 0
+        },
+        "divisor": {
+          "10": 106,
+          "11": 85,
+          "12": 70,
+          "17": 55,
+          "18": 39,
+          "19": 42,
+          "20": 56,
+          "44": 21,
+          "88": 16,
+          "186": 4,
+          "187": 4,
+          "188": 5
+        },
+        "occurrences": 941,
+        "works_represented_after_collapse": 10,
+        "refs": []
+      },
+      "with_waw_paragraph": {
+        "n": 10,
+        "center": 0,
+        "any209": 3,
+        "div187": 0,
+        "exactly3740": 0,
+        "frame": 1,
+        "last4": 0,
+        "firstfourSum": 0,
+        "any_and_187": 0,
+        "middle_and_187": 0,
+        "middle_and_frame": 0,
+        "mid_total": 0,
+        "all_three": 0,
+        "neighbor_centers": {
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0,
+          "21": 0
+        },
+        "divisor": {
+          "10": 1,
+          "11": 1,
+          "12": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 1,
+          "44": 1,
+          "88": 0,
+          "186": 0,
+          "187": 0,
+          "188": 0
+        },
+        "occurrences": 10,
+        "works_represented_after_collapse": 3,
+        "refs": []
+      }
+    },
+    "random": null
+  }
+}

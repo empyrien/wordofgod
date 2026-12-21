@@ -1,0 +1,1900 @@
+{
+  "base": {
+    "readers": "Two separate gpt-6.2-sol sessions with different row orders, without joins or score labels.",
+    "counts": {
+      "full": {
+        "n": 7,
+        "complete_six": 0,
+        "ge2": 6,
+        "any3": 1,
+        "shared1": 4,
+        "shared3": 1
+      },
+      "reading": {
+        "n": 7,
+        "complete_six": 7,
+        "ge2": 6,
+        "any3": 1,
+        "shared1": 4,
+        "shared3": 1,
+        "shared3_new": 1
+      },
+      "alternative": {
+        "n": 7,
+        "complete_six": 7,
+        "ge2": 6,
+        "any3": 3,
+        "shared1": 5,
+        "shared3": 1,
+        "shared3_new": 1
+      },
+      "next": {
+        "n": 5,
+        "complete_six": 3,
+        "ge2": 3,
+        "any3": 1,
+        "shared1": 2,
+        "shared3": 1
+      },
+      "positive": {
+        "n": 12,
+        "complete_six": 12,
+        "ge2": 12,
+        "any3": 12,
+        "shared1": 12,
+        "shared3": 12
+      },
+      "permuted": {
+        "n": 12,
+        "complete_six": 12,
+        "ge2": 12,
+        "any3": 2,
+        "shared1": 11,
+        "shared3": 0
+      }
+    },
+    "details": [
+      {
+        "uid": "884D20597A",
+        "raw": [
+          0,
+          0
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "C675FE7239",
+        "raw": [
+          0,
+          0
+        ],
+        "overlap": [],
+        "longest_new": 0
+      },
+      {
+        "uid": "8C85F942A1",
+        "raw": [
+          0,
+          0
+        ],
+        "overlap": [],
+        "longest_new": 0
+      },
+      {
+        "uid": "5E7671603A",
+        "raw": [
+          3,
+          3
+        ],
+        "overlap": [
+          4,
+          8,
+          11
+        ]
+      },
+      {
+        "uid": "AF61572731",
+        "raw": [
+          4,
+          4
+        ],
+        "overlap": [
+          4,
+          8,
+          11,
+          15
+        ],
+        "longest_new": 4
+      },
+      {
+        "uid": "B5ADA7B93F",
+        "raw": [
+          3,
+          3
+        ],
+        "overlap": [
+          4,
+          8,
+          11
+        ],
+        "longest_new": 3
+      },
+      {
+        "uid": "FFE41F34F3",
+        "raw": [
+          3,
+          3
+        ],
+        "overlap": [
+          8,
+          11,
+          14
+        ]
+      },
+      {
+        "uid": "2D9FC9E0B3",
+        "raw": [
+          0,
+          1
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "938F6EEEB2",
+        "raw": [
+          0,
+          1
+        ],
+        "overlap": [],
+        "longest_new": 0
+      },
+      {
+        "uid": "78E15B459C",
+        "raw": [
+          0,
+          1
+        ],
+        "overlap": [],
+        "longest_new": 0
+      },
+      {
+        "uid": "226F94E894",
+        "raw": [
+          0,
+          0
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "E715E6FAB9",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          18
+        ]
+      },
+      {
+        "uid": "C5F184BBC3",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          15
+        ],
+        "longest_new": 1
+      },
+      {
+        "uid": "17B8E79038",
+        "raw": [
+          3,
+          2
+        ],
+        "overlap": [
+          10,
+          13
+        ],
+        "longest_new": 2
+      },
+      {
+        "uid": "862A05A958",
+        "raw": [
+          0,
+          2
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "499A3A50B0",
+        "raw": [
+          1,
+          1
+        ],
+        "overlap": [
+          12
+        ]
+      },
+      {
+        "uid": "FF25931FA9",
+        "raw": [
+          1,
+          2
+        ],
+        "overlap": [],
+        "longest_new": 0
+      },
+      {
+        "uid": "B143F18E44",
+        "raw": [
+          3,
+          1
+        ],
+        "overlap": [
+          6
+        ],
+        "longest_new": 1
+      },
+      {
+        "uid": "2B1DBD74A7",
+        "raw": [
+          1,
+          2
+        ],
+        "overlap": [
+          12
+        ]
+      },
+      {
+        "uid": "76B31AEF49",
+        "raw": [
+          1,
+          1
+        ],
+        "overlap": [
+          10
+        ]
+      },
+      {
+        "uid": "7A6ED0D6DE",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          5,
+          6
+        ],
+        "longest_new": 2
+      },
+      {
+        "uid": "5440FACD15",
+        "raw": [
+          1,
+          1
+        ],
+        "overlap": [
+          10
+        ],
+        "longest_new": 1
+      },
+      {
+        "uid": "E03A03BA18",
+        "raw": [
+          0,
+          1
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "E8B8B5ADC1",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          8,
+          11
+        ],
+        "longest_new": 2
+      },
+      {
+        "uid": "3F6F6C4398",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          9,
+          10
+        ],
+        "longest_new": 2
+      },
+      {
+        "uid": "AB5BAE5E58",
+        "raw": [
+          0,
+          0
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "6FE316206F",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "4824223E2C",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "78599303AC",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "BEF49058BB",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "A245E27FF5",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "AA3249E923",
+        "raw": [
+          2,
+          3
+        ],
+        "overlap": []
+      },
+      {
+        "uid": "8B18D7879C",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "FC8FBBE8C4",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "232BFC8EC6",
+        "raw": [
+          4,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12
+        ]
+      },
+      {
+        "uid": "37743B76EE",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          3,
+          6
+        ]
+      },
+      {
+        "uid": "B2268519DC",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "60AF9CD87C",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          3,
+          6
+        ]
+      },
+      {
+        "uid": "540753B194",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "17D59D0FE2",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "3971FC00CE",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "B06055A780",
+        "raw": [
+          2,
+          2
+        ],
+        "overlap": [
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "3C6F971534",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "14801C2D85",
+        "raw": [
+          1,
+          1
+        ],
+        "overlap": [
+          3
+        ]
+      },
+      {
+        "uid": "3B0495DE6C",
+        "raw": [
+          3,
+          3
+        ],
+        "overlap": [
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "030117C0F6",
+        "raw": [
+          2,
+          3
+        ],
+        "overlap": [
+          9,
+          12
+        ]
+      },
+      {
+        "uid": "342F904179",
+        "raw": [
+          5,
+          5
+        ],
+        "overlap": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ]
+      },
+      {
+        "uid": "112296E216",
+        "raw": [
+          1,
+          2
+        ],
+        "overlap": [
+          15
+        ]
+      },
+      {
+        "uid": "C8010F0C5B",
+        "raw": [
+          4,
+          4
+        ],
+        "overlap": [
+          6,
+          9,
+          12
+        ]
+      },
+      {
+        "uid": "B191593143",
+        "raw": [
+          1,
+          2
+        ],
+        "overlap": [
+          6
+        ]
+      }
+    ],
+    "votes": {
+      "a": {
+        "FF25931FA9": {
+          "q": 2,
+          "first": 7,
+          "last": 12,
+          "gloss": "He was indeed from upon the truth, in truth.",
+          "issue": "من علي piles up prepositions, unless من is the relative one who with an implicit predicate; the next repetition breaks the sense."
+        },
+        "2D9FC9E0B3": {
+          "q": 2,
+          "first": 19,
+          "last": 23,
+          "gloss": "Having become informed of divine knowledge.",
+          "issue": "The repeated from phrases and the intervening object marker را block attachment to a subject; مباد might mean may it not be or be an incomplete source expression."
+        },
+        "60AF9CD87C": {
+          "q": 2,
+          "first": 1,
+          "last": 8,
+          "gloss": "When I raised the mention of my brother among the people and his affair became widely known.",
+          "issue": "ارفعت is an unusual form for raised; هو عن بين هؤلاء obstructs the expected main clause."
+        },
+        "2B1DBD74A7": {
+          "q": 2,
+          "first": 10,
+          "last": 14,
+          "gloss": "The one who was severe in the affair.",
+          "issue": "شديد الامر can mean severe in bearing or of grave import; surrounding repetitions lack clear links."
+        },
+        "B191593143": {
+          "q": 2,
+          "first": 5,
+          "last": 9,
+          "gloss": "For when the measure was taken.",
+          "issue": "The following Arabic expressions give a face or facing and a writing of twelve hundred verses, with no clear predicate tying them in."
+        },
+        "499A3A50B0": {
+          "q": 2,
+          "first": 10,
+          "last": 15,
+          "gloss": "He was indeed from upon the truth, in truth.",
+          "issue": "من may alternatively be the one who; repeated كان clauses and loose prepositions impede continuity."
+        },
+        "3B0495DE6C": {
+          "q": 2,
+          "first": 8,
+          "last": 18,
+          "gloss": "And this light, which appeared from the sun of knowledge, when it shone, movement …",
+          "issue": "The light and shining connect, with the predicate of movement off the edge; the earlier words leave an unattached to the first light."
+        },
+        "E8B8B5ADC1": {
+          "q": 2,
+          "first": 8,
+          "last": 12,
+          "gloss": "In your presence you know everyone who …",
+          "issue": "تعرف can also be you recognize; the preceding phrase about milk running quickly has unclear attachment."
+        },
+        "5440FACD15": {
+          "q": 2,
+          "first": 9,
+          "last": 15,
+          "gloss": "This one whose justice and force are the very essence of bounty and generosity.",
+          "issue": "عدله and بطشه could carry verbal readings separately; the nominal reading works locally, and إذ then lacks a clear clause."
+        },
+        "4824223E2C": {
+          "q": 2,
+          "first": 10,
+          "last": 18,
+          "gloss": "Then she took the worn rubber ring to the shop so that he might choose.",
+          "issue": "Earlier وحين اخرجت sets up a when clause and then switches abruptly to ثم; also possible subject he throughout if the unvocalized verbs are read that way where allowed."
+        },
+        "862A05A958": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "God's camphor, all by God's command.",
+          "issue": "سازج can mean pure or plain; the beginning may read then he begins as messengers or with messages, but the relation of what follows is unclear."
+        },
+        "226F94E894": {
+          "q": 2,
+          "first": 2,
+          "last": 7,
+          "gloss": "This servant has never intended that …",
+          "issue": "The opening كل does not attach clearly; the intended action is missing at the right edge."
+        },
+        "E03A03BA18": {
+          "q": 2,
+          "first": 5,
+          "last": 9,
+          "gloss": "When they did not drink of water.",
+          "issue": "Milk versus water and the causal attachment are awkward; تعرف could instead be the start of a separate clause. The clear drinking clause is 5–9."
+        },
+        "17D59D0FE2": {
+          "q": 2,
+          "first": 12,
+          "last": 18,
+          "gloss": "He brought the doogh out and washed, then the leaves …",
+          "issue": "Washing the doogh would be strange; an omitted object for washed is possible in context. The preceding double doogh object cannot be integrated cleanly."
+        },
+        "AB5BAE5E58": {
+          "q": 0,
+          "first": 0,
+          "last": 0,
+          "gloss": "In; with the like of.",
+          "issue": "The prepositions do not form a phrase together."
+        },
+        "C675FE7239": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory, and all-embracing is His bounty, exalted is His station.",
+          "issue": "Conventional doxologies grouped with repetitions; باقي means remaining or remainder and lacks a clear link. No specific quotation recognized."
+        },
+        "78E15B459C": {
+          "q": 2,
+          "first": 14,
+          "last": 18,
+          "gloss": "Having become informed of divine knowledge.",
+          "issue": "Repeated from phrases and uncertain مباد leave preceding material without a dependable link."
+        },
+        "3971FC00CE": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "Which had gone down into the groove, with pliers he pulled the door out and pressed the button again, the shutter …",
+          "issue": "در could be a gate or door; the first relative and the shutter continuation have clipped edges."
+        },
+        "BEF49058BB": {
+          "q": 2,
+          "first": 11,
+          "last": 18,
+          "gloss": "He had no taxi fare with him; he called her.",
+          "issue": "The earlier sister was on the seat, but ريثما الحديقة lacks the expected verb. The pronoun can refer back to his sister."
+        },
+        "540753B194": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "Which was not visible from outside, he poured the doogh into the pitcher, pulled the drawer out and washed it, then the leaves …",
+          "issue": "The first relative has a missing antecedent. The leaves start the next action."
+        },
+        "6FE316206F": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "She shut the valve and put the oven tray under the pipe, then took the worn rubber ring to the shop so that he might choose.",
+          "issue": "The connection itself is likely the tail of an earlier clause. The chooser is grammatically masculine and unnamed."
+        },
+        "14801C2D85": {
+          "q": 2,
+          "first": 2,
+          "last": 6,
+          "gloss": "His hand had hit the railing.",
+          "issue": "Water at the opening may be the tail of an earlier phrase. Told the lifeguard is blocked by بند rather than a clear verb, and the following objects lack a predicate."
+        },
+        "A245E27FF5": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "And hanging by a nail in the frame, he secured the thread with a clothespin so it would not tighten on the foot, then cut it with small scissors and undid …",
+          "issue": "The thing hanging is supplied by preceding context; the last verb has no visible object. ثبت can also be read as the intransitive was fixed, less natural here."
+        },
+        "938F6EEEB2": {
+          "q": 2,
+          "first": 13,
+          "last": 17,
+          "gloss": "Having become informed of divine knowledge.",
+          "issue": "The preceding را object and repeated from expressions have no dependable relationship to becoming informed; مرات could mean times or be an anomalous spelling for mirror."
+        },
+        "B5ADA7B93F": {
+          "q": 2,
+          "first": 1,
+          "last": 15,
+          "gloss": "To an extent they have become bold, so that you interpret it allegorically, for he says that perhaps it is renewal and origination.",
+          "issue": "Switches from they to you, then an honorific he. After است, time and occasion could open the next statement, whose syntax is less transparent."
+        },
+        "232BFC8EC6": {
+          "q": 3,
+          "first": 1,
+          "last": 13,
+          "gloss": "And they killed our loved ones, took our people captive, violated Your sanctity in us, grew more wretched and increased in their unbelief.",
+          "issue": "The series continues with they stretched out their hands, though الي directly before that finite verb is irregular. Prayer register, no exact quotation recognized."
+        },
+        "112296E216": {
+          "q": 2,
+          "first": 13,
+          "last": 18,
+          "gloss": "Surely the associators derive no benefit.",
+          "issue": "The preceding conditional is recognizable in outline, but وبقلب خود ادراك disrupts the syntax around the evident proof; ادراك could be linked to heart as heart of understanding only under a strained reading."
+        },
+        "37743B76EE": {
+          "q": 2,
+          "first": 1,
+          "last": 7,
+          "gloss": "And they killed our loved ones, took our people captive and violated Your sanctity in us.",
+          "issue": "واشتدوا في بنا gives conflicting prepositions; the later phrase about their hands lacks a comparable clear relation. Prayer register, no exact quotation recognized."
+        },
+        "342F904179": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "And if at all times the Truth becomes manifest with a shining, clear proof, surely the associators derive no benefit.",
+          "issue": "حق may be God or the Truth. Opening will be belongs to a previous clause."
+        },
+        "3F6F6C4398": {
+          "q": 2,
+          "first": 5,
+          "last": 11,
+          "gloss": "When they did not drink from water in your presence.",
+          "issue": "في جنابك can instead modify you know, in which case the drinking clause ends at 9. The outer phrase for you among all people has no clear governor."
+        },
+        "C5F184BBC3": {
+          "q": 2,
+          "first": 13,
+          "last": 23,
+          "gloss": "And they were provided for by what was sent down in the length of your night, from among you the ways of truth, and what is after.",
+          "issue": "The final nouns could be belated specifications of what was sent down, but the attachment is strained; فايي and the preceding sequence frustrate a continuous reading across the two halves."
+        },
+        "C8010F0C5B": {
+          "q": 3,
+          "first": 5,
+          "last": 18,
+          "gloss": "For when the measure was taken, twelve hundred verses came down in an hour, in this case all …",
+          "issue": "نازل is a Persian predicative participle with understood copula or verb; the opening writing of it, no is unclear."
+        },
+        "3C6F971534": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "His hand had hit the railing, he told the lifeguard, and he his little lamp from beside the platform to …",
+          "issue": "The last coordinated clause lacks its verb beyond the cut. The two pronouns may refer to different people. Water belongs at the left edge."
+        },
+        "78599303AC": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "Before he came back his sister was waiting for him for the celebration in the garden. He had no taxi fare, so he called her.",
+          "issue": "The bus is an unattached left-edge noun. In the garden can modify either the waiting or the celebration."
+        },
+        "FC8FBBE8C4": {
+          "q": 2,
+          "first": 11,
+          "last": 18,
+          "gloss": "Ask God, the owner of the names, to ordain for you what …",
+          "issue": "اسئل looks like an imperative with nonstandard spelling; بنار والاتحاد disrupts the earlier address, which can be read as to someone burning with fire."
+        },
+        "AA3249E923": {
+          "q": 2,
+          "first": 1,
+          "last": 8,
+          "gloss": "And hanging by a nail in the frame, he secured the thread, and it did not fly away.",
+          "issue": "اراد لا يشتد can suggest he wanted it not to tighten, but omits the expected أن and interrupts the reading; the cutting action is legible afterward."
+        },
+        "B06055A780": {
+          "q": 2,
+          "first": 10,
+          "last": 18,
+          "gloss": "It goes up, and right there he pulled and pressed the button again, the shutter …",
+          "issue": "A sudden present with a different subject disrupts the transition from the earlier groove and pliers wording. The shutter continuation is clipped."
+        },
+        "76B31AEF49": {
+          "q": 2,
+          "first": 9,
+          "last": 15,
+          "gloss": "This one whose justice and force are the very essence of bounty and generosity.",
+          "issue": "عدله and بطشه admit other word divisions by vocalization; إذ كل من قبل is incomplete and does not follow clearly."
+        },
+        "B143F18E44": {
+          "q": 2,
+          "first": 1,
+          "last": 9,
+          "gloss": "They were indeed among those who were upon the truth, in truth.",
+          "issue": "Dependent on مَن in both positions and clipped after a later repeated cycle; the initial nested construction is viable."
+        },
+        "B2268519DC": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "When I raised the mention of my brother among the people and his affair became widely known, he stood up secretly to harm me, to the point that he did not sit with him.",
+          "issue": "ارفعت is nonstandard for raised; pronoun references shift and بحيث ما is awkward but intelligible with negative ما."
+        },
+        "030117C0F6": {
+          "q": 2,
+          "first": 8,
+          "last": 15,
+          "gloss": "And this light is the Creator; sometimes knowledge appeared.",
+          "issue": "The two local predications connect loosely and the claim can also read this is the Creator's light; when it shone, movement … starts another incomplete relation."
+        },
+        "7A6ED0D6DE": {
+          "q": 2,
+          "first": 3,
+          "last": 8,
+          "gloss": "He will not love, in all that benefits you.",
+          "issue": "يحب can alternatively be vocalized be loved; في marks a poorly specified domain. This one who, all from before provides no clear completion."
+        },
+        "E715E6FAB9": {
+          "q": 2,
+          "first": 16,
+          "last": 26,
+          "gloss": "And they were provided for by what was sent down in the length of your night, from among you the ways of truth, and what is after.",
+          "issue": "سبل الحق could specify what was sent down; فايي and the crowded earlier dependents prevent a clear cross-half reading."
+        },
+        "FFE41F34F3": {
+          "q": 2,
+          "first": 8,
+          "last": 17,
+          "gloss": "That soon the breath of the All-Merciful may arrive, that He may wish from the faction of the Shaykhis.",
+          "issue": "نفس could be breath or person; بخواهد may mean ask from them or want. The earlier chains of که and the trailing وچه leave relationships unexpressed."
+        },
+        "8C85F942A1": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory; exalted is His station; remaining.",
+          "issue": "Repeated conventional formulas, with a dangling remaining or remainder. No specific quotation recognized."
+        },
+        "5E7671603A": {
+          "q": 2,
+          "first": 1,
+          "last": 15,
+          "gloss": "To an extent they have become bold, so that you interpret it allegorically, for he says that perhaps it is renewal and origination.",
+          "issue": "The honorific says could use a different subject. Time and season then lead to an incomplete relative before the conditional."
+        },
+        "AF61572731": {
+          "q": 2,
+          "first": 1,
+          "last": 20,
+          "gloss": "To an extent they have become bold, so that you interpret it allegorically, for he says that perhaps it is renewal and origination, which in that age was manifest.",
+          "issue": "ظاهر can function as a predicative adjective with an understood copula, but واگر launches a conditional with no clear consequence."
+        },
+        "8B18D7879C": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "And disclose what is in your heart of the subtleties of love and union. Ask God, the owner of the names, to ordain for you what …",
+          "issue": "By the trace of ink at the left may attach to the preceding clause. اسئل is an unusual spelling of the imperative."
+        },
+        "17B8E79038": {
+          "q": 2,
+          "first": 9,
+          "last": 21,
+          "gloss": "In it are signs, and they were provided for by what was revealed in the length of your night, from among you the ways of truth, and what is after.",
+          "issue": "The final noun phrase has strained attachment. The earlier seven letters wording can name a person or describe a possessor, but the governing construction is uncertain."
+        },
+        "884D20597A": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory; all-embracing is His bounty; exalted is His station.",
+          "issue": "Recurrent doxological units with remaining at the end and no clear linkage beyond praise. No specific quotation recognized."
+        }
+      },
+      "b": {
+        "884D20597A": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory, and His bounty is widespread, exalted is His station, enduring.",
+          "issue": "Reiterated invocations and a detached remaining/enduring. Formula recognized, no exact quotation identified."
+        },
+        "76B31AEF49": {
+          "q": 2,
+          "first": 9,
+          "last": 15,
+          "gloss": "This one whose justice and might are the very essence of grace and generosity.",
+          "issue": "عين can mean essence or source, وجود possibly existence or wa-jūd. لن يحب lacks a clear connection to the demonstrative, and إذ كل من قبل trails off."
+        },
+        "030117C0F6": {
+          "q": 2,
+          "first": 8,
+          "last": 17,
+          "gloss": "And this light is the Creator's. At a time knowledge became manifest when it shone.",
+          "issue": "گاهي could be sometimes. The earlier first illumination hangs before واين and جنبش is detached or starts a new clause. No exact quotation identified."
+        },
+        "E715E6FAB9": {
+          "q": 2,
+          "first": 14,
+          "last": 24,
+          "gloss": "In it are signs, and they were provided with what descended in the length of your night, from among you, paths of the truth.",
+          "issue": "منكم may mark source and سبل الحق may be a delayed specification. فايي وصول is obscure and وما بعد trails off. Resurrection vocabulary, no exact quotation identified."
+        },
+        "226F94E894": {
+          "q": 2,
+          "first": 2,
+          "last": 7,
+          "gloss": "This servant has never intended that ...",
+          "issue": "كل hangs at the left and the content of the intention is beyond the right edge."
+        },
+        "8C85F942A1": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory, exalted is His station, enduring.",
+          "issue": "Repeated honorific formulas, then detached باقي. Formula recognized, no exact quotation identified."
+        },
+        "E03A03BA18": {
+          "q": 2,
+          "first": 5,
+          "last": 13,
+          "gloss": "When they did not drink any water, from the swiftness of the flow of milk ...",
+          "issue": "لما can also be read as causal and the مِن phrase is semantically odd. The left address hangs and تعرف كل من starts a different clipped relation. No exact quotation identified."
+        },
+        "6FE316206F": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "She shut the valve and put the oven tray under the pipe, then took the worn rubber ring to the shop so that he would choose ...",
+          "issue": "الوصلة نفسها is a detached object/topic at the left, or an implausible subject. The store selector and what is chosen are unresolved."
+        },
+        "499A3A50B0": {
+          "q": 2,
+          "first": 10,
+          "last": 15,
+          "gloss": "There was one who was upon the truth, in truth.",
+          "issue": "Repeated قد كان and من do not connect reliably, particularly في قد كان. الذكر can mean the Reminder or remembrance. No exact quotation identified."
+        },
+        "B143F18E44": {
+          "q": 2,
+          "first": 4,
+          "last": 9,
+          "gloss": "There was one who was upon the truth, in truth.",
+          "issue": "Preceding كانوا من قد repeats the construction; following من قد كانوا في قد كان loses the complement of في. No exact quotation identified."
+        },
+        "14801C2D85": {
+          "q": 2,
+          "first": 2,
+          "last": 6,
+          "gloss": "His or her hand had struck the railing.",
+          "issue": "Initial اب could be water or father as written, and is unattached. خبر بند ان and از كوچكش را do not yield the following action."
+        },
+        "37743B76EE": {
+          "q": 2,
+          "first": 1,
+          "last": 7,
+          "gloss": "And they killed our loved ones, took our people captive, and violated Your sanctity among us.",
+          "issue": "Then في بنا lacks an object before بنا, and increase in their hands has an uncertain link. Captivity may also read as binding. Devotional register, no exact quotation identified."
+        },
+        "342F904179": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "And if at every moment the Truth appears with a shining, clear proof, surely no benefit accrues to the polytheists.",
+          "issue": "خواهـد بود closes an earlier clause. حق could mean God or the truth. No exact quotation identified."
+        },
+        "232BFC8EC6": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "And they killed our loved ones, took our people captive, violated Your sanctity among us, grew in their wretchedness, and increased in their unbelief, until they stretched their hands against every ...",
+          "issue": "الي is awkward directly before بسطوا but intelligible as a temporal endpoint. Last كل is open. Devotional register, no exact quotation identified."
+        },
+        "862A05A958": {
+          "q": 2,
+          "first": 4,
+          "last": 11,
+          "gloss": "Then He begins messengers, the pure essence of God, all by God's command.",
+          "issue": "سازج may denote purity or unadulterated essence and its attachment is doubtful. The clearer core is ثم يبدء رسلا. كافور الله and repeated كل بامر الله read like separate labels. No exact quotation identified."
+        },
+        "B06055A780": {
+          "q": 2,
+          "first": 12,
+          "last": 17,
+          "gloss": "And right there [he/she] pulled, and pressed the button again.",
+          "issue": "An earlier object had gone into the groove. بالا ميرود is present tense amid past narration and is awkward after with pliers. The shutter starts a new fragment."
+        },
+        "78599303AC": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "Before he returned, his sister was waiting for him for the celebration in the garden. He did not have the fare for a taxi. He called her.",
+          "issue": "The bus is a left-edge fragment. بها probably means his sister. The chronology is recoverable."
+        },
+        "AF61572731": {
+          "q": 2,
+          "first": 1,
+          "last": 20,
+          "gloss": "They have become somewhat bold, that you interpret, for he says that perhaps it is renewal and origination which in that age [is] manifest.",
+          "issue": "The interpretation clause switches from plural to singular addressee. كه after شايد is awkward but common enough in older prose. واگر opens a new condition without a clear consequent. No exact quotation identified."
+        },
+        "5440FACD15": {
+          "q": 2,
+          "first": 9,
+          "last": 15,
+          "gloss": "This one whose justice and might are the very essence of grace and generosity.",
+          "issue": "عين may mean essence or source, وجود existence or wa-jūd. The earlier verb does not link clearly and the later إذ من قبل is clipped. No exact quotation identified."
+        },
+        "3B0495DE6C": {
+          "q": 2,
+          "first": 8,
+          "last": 17,
+          "gloss": "And this light, which appeared from the sun of knowledge, when it shone ...",
+          "issue": "The relative and temporal clauses work but the subject awaits a main clause. جنبش could start it as movement. The first illumination hangs separately. No exact quotation identified."
+        },
+        "B5ADA7B93F": {
+          "q": 2,
+          "first": 1,
+          "last": 15,
+          "gloss": "They have become somewhat bold, that you interpret, for he says that perhaps it is renewal and origination.",
+          "issue": "The plural to singular shift is abrupt. وقت وزمان does not readily link to the foregoing or to the following claims appear. No exact quotation identified."
+        },
+        "78E15B459C": {
+          "q": 2,
+          "first": 12,
+          "last": 18,
+          "gloss": "From all, [he/she] became informed of divine knowledge.",
+          "issue": "Repeated از phrases leave the scope of از كل doubtful. مباد may be a negative wish or a fragment. No exact quotation identified."
+        },
+        "2D9FC9E0B3": {
+          "q": 2,
+          "first": 17,
+          "last": 23,
+          "gloss": "From all, [he/she] became informed of divine knowledge.",
+          "issue": "مرات قلب could mean the mirror of the heart, but را does not fit in the predicate that follows. مباد and stacked prepositions obstruct the earlier span. No exact quotation identified."
+        },
+        "FC8FBBE8C4": {
+          "q": 2,
+          "first": 11,
+          "last": 18,
+          "gloss": "Ask God, Owner of the names, to decree for you what ...",
+          "issue": "اسئل could also be read as I ask. The earlier address ends with fire and union awkwardly after بنار. The object after ما continues. No exact quotation identified."
+        },
+        "2B1DBD74A7": {
+          "q": 2,
+          "first": 8,
+          "last": 14,
+          "gloss": "He who was severe in the matter did exist.",
+          "issue": "الذي قد كان شديد الامر is clear locally. Repeating قد كان leaves links to the upright line and trailing predicate uncertain. No exact quotation identified."
+        },
+        "5E7671603A": {
+          "q": 2,
+          "first": 1,
+          "last": 15,
+          "gloss": "They have become somewhat bold, that you interpret, for he says that perhaps it is renewal and origination.",
+          "issue": "The plural to singular shift is abrupt. وقت وزمان كه در ان عصر ظاهر lacks a clear syntactic attachment and واگر begins an unresolved condition. No exact quotation identified."
+        },
+        "A245E27FF5": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "And hanging by a nail in the frame, he fixed the thread with a clothes peg so it would not tighten on the foot, then cut it with small scissors and undid ...",
+          "issue": "معلقا could describe the actor or the thread. The last verb leaves its object open."
+        },
+        "E8B8B5ADC1": {
+          "q": 2,
+          "first": 8,
+          "last": 12,
+          "gloss": "In your presence you know everyone who ...",
+          "issue": "In your precinct is also possible. The leading for you in every from the speed of flowing milk is hard to attach. Relative من is open."
+        },
+        "C675FE7239": {
+          "q": 1,
+          "first": 0,
+          "last": 0,
+          "gloss": "Majestic is His glory, and His bounty is widespread, exalted is His station, enduring.",
+          "issue": "Repeated formulas with a final unattached remaining/enduring. Formula recognized, no exact quotation identified."
+        },
+        "FF25931FA9": {
+          "q": 2,
+          "first": 1,
+          "last": 6,
+          "gloss": "They were from those who were at the hands of the Reminder.",
+          "issue": "ذكر may mean remembrance, and على أيدي may mean through the agency of. A second viable clause follows but the offset repetition and في قد كان obscure the connection. No exact quotation identified."
+        },
+        "3C6F971534": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "His or her hand had struck the railing. [He/she] informed the lifeguard, and he/she [moved or intended something with] his/her little lamp from beside the platform toward ...",
+          "issue": "Initial اب does not attach. The lamp phrase marks an object with را but ends before the verb and destination. Subject identity is unresolved."
+        },
+        "17D59D0FE2": {
+          "q": 2,
+          "first": 11,
+          "last": 16,
+          "gloss": "[He/she] took out the doogh container and washed it.",
+          "issue": "ظرف can be read as in the ظرف linked to previous زیر but would leave doubled دوغ را. There is a coherent opening relative clause and a clipped afterward phrase."
+        },
+        "AB5BAE5E58": {
+          "q": 0,
+          "first": 0,
+          "last": 0,
+          "gloss": "In, by the like of.",
+          "issue": "Two incompatible prepositional starts with no complement."
+        },
+        "3F6F6C4398": {
+          "q": 2,
+          "first": 5,
+          "last": 11,
+          "gloss": "When they did not drink any water in your presence.",
+          "issue": "لما may also be causal. The left phrase hangs and you know everyone who begins a separate clipped relation."
+        },
+        "FFE41F34F3": {
+          "q": 2,
+          "first": 8,
+          "last": 17,
+          "gloss": "That the breath or person of the All-Merciful soon arrive, who may ask of the Shaykhi group.",
+          "issue": "نفس may mean breath, self or person, and بخواهد could be wants or asks. Stacked كه and incomplete opening obscure the larger statement. No exact quotation identified."
+        },
+        "938F6EEEB2": {
+          "q": 2,
+          "first": 11,
+          "last": 17,
+          "gloss": "From all, [he/she] became informed of divine knowledge.",
+          "issue": "The force of از كل is uncertain. قلب را supplies no obvious object for مطلع شده. No exact quotation identified."
+        },
+        "B2268519DC": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "When I raised my brother's renown among the people and his affair became famous, he rose in secret to harm me, such that whoever sat with him ...",
+          "issue": "ارفعت is irregular and could also read as second person, and ما جالس may be negative or introduce a relative. Sounds like religious polemic, no exact quotation identified."
+        },
+        "3971FC00CE": {
+          "q": 3,
+          "first": 2,
+          "last": 18,
+          "gloss": "Which had sunk into the groove, [he/she] pulled the door out with pliers and pressed the button again, the shutter ...",
+          "issue": "در را means the door as object, and the referent of initial كه is clipped. The shutter has no following predicate here."
+        },
+        "7A6ED0D6DE": {
+          "q": 2,
+          "first": 3,
+          "last": 8,
+          "gloss": "[He] will not love in all that benefits you.",
+          "issue": "يحب could mean will be loved, and في كل is an odd complement. هذا الذي كل من قبل breaks after the demonstrative."
+        },
+        "60AF9CD87C": {
+          "q": 2,
+          "first": 1,
+          "last": 8,
+          "gloss": "When I raised my brother's renown among the people and his affair became famous ...",
+          "issue": "ارفعت may be first or second person. هو عن بين هؤلاء lacks the verb linking to my harm. No exact quotation identified."
+        },
+        "C8010F0C5B": {
+          "q": 3,
+          "first": 1,
+          "last": 15,
+          "gloss": "[It is] not its writing, for once a measure was taken, one thousand and two hundred verses descended in an hour.",
+          "issue": "ميزان گرفته شد could mean when it was measured. نازل is predicative with the copula implicit. در اينصورت كل starts another clause. No exact quotation identified."
+        },
+        "4824223E2C": {
+          "q": 2,
+          "first": 10,
+          "last": 18,
+          "gloss": "Then she took the worn rubber ring to the shop so that he would choose ...",
+          "issue": "There is separately a valve-closing clause, but faucet tray and when she took out then disrupt continuity. The item to be selected is clipped."
+        },
+        "8B18D7879C": {
+          "q": 3,
+          "first": 3,
+          "last": 18,
+          "gloss": "And express what is in your heart of the subtleties of love and union. Ask God, Owner of the names, to decree for you what ...",
+          "issue": "اسئل might also be I ask. By the traces of ink is left detached, and the final object is open. No exact quotation identified."
+        },
+        "112296E216": {
+          "q": 2,
+          "first": 11,
+          "last": 18,
+          "gloss": "[If it] appears, surely the polytheists gain no benefit.",
+          "issue": "The proof clause is disrupted by وبقلب خود ادراك before مبين. The selected span begins with the conditional predicate, whose subject lies outside it. No exact quotation identified."
+        },
+        "17B8E79038": {
+          "q": 2,
+          "first": 9,
+          "last": 19,
+          "gloss": "In it are signs and they were provided with what descended in the length of your night, from among you, paths of the truth.",
+          "issue": "منكم may mark source and سبل الحق a delayed specification. ذات حروف السبع in the opening has unclear case and role. No exact quotation identified."
+        },
+        "AA3249E923": {
+          "q": 2,
+          "first": 9,
+          "last": 18,
+          "gloss": "He wanted it not to tighten against the foot, then cut it with small scissors and undid ...",
+          "issue": "اراد لا lacks the more usual connector أن. Before it لم يطر means it did not fly, and the relation to the stated purpose is uncertain."
+        },
+        "540753B194": {
+          "q": 3,
+          "first": 1,
+          "last": 18,
+          "gloss": "Which was not visible from outside, [he/she] poured the doogh into the pitcher, took out the drawer and washed it, then the leaves of ...",
+          "issue": "The first relative needs an antecedent and the last noun a complement or predicate. The middle sequence continues coherently."
+        },
+        "B191593143": {
+          "q": 2,
+          "first": 1,
+          "last": 9,
+          "gloss": "[It is] not its writing, for when a measure was taken ...",
+          "issue": "تلقاء وجه تحرير has no clear role before the bare count of verses. The reason starts but does not reach a main clause. No exact quotation identified."
+        },
+        "BEF49058BB": {
+          "q": 2,
+          "first": 11,
+          "last": 18,
+          "gloss": "He did not have the fare for a taxi. He called her.",
+          "issue": "Before that his sister was on the seat before his return, but ريثما الحديقة lacks a predicate."
+        },
+        "C5F184BBC3": {
+          "q": 2,
+          "first": 11,
+          "last": 21,
+          "gloss": "In it are signs and they were provided with what descended in the length of your night, from among you, paths of the truth.",
+          "issue": "منكم may mark source, سبل الحق a delayed specification. فايي وصول is difficult to connect and وما بعد trails off. No exact quotation identified."
+        }
+      }
+    },
+    "note": "Overlapping spans only. A shared interpretation also needs agreement on semantic relations. Repeated pieces count in every comparison in which they occur."
+  },
+  "totals": {
+    "full": {
+      "n": 7,
+      "span_any": 4,
+      "span3": 1,
+      "complete": 7
+    },
+    "reading": {
+      "n": 7,
+      "span_any": 4,
+      "span3": 1,
+      "complete": 7,
+      "bridge": 1,
+      "span3_with_bridge": 1
+    },
+    "alternative": {
+      "n": 7,
+      "span_any": 5,
+      "span3": 1,
+      "complete": 7,
+      "bridge": 2,
+      "span3_with_bridge": 0
+    },
+    "next": {
+      "n": 5,
+      "span_any": 2,
+      "span3": 1,
+      "complete": 3
+    },
+    "positive": {
+      "n": 12,
+      "span_any": 12,
+      "span3": 12,
+      "complete": 12,
+      "bridge": 12,
+      "span3_with_bridge": 12
+    },
+    "permuted": {
+      "n": 12,
+      "span_any": 11,
+      "span3": 0,
+      "complete": 12,
+      "bridge": 3,
+      "span3_with_bridge": 0
+    }
+  },
+  "checks": [
+    {
+      "uid": "C675FE7239",
+      "case": "BH00009",
+      "kind": "reading",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "8C85F942A1",
+      "case": "BH00009",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 1,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "AF61572731",
+      "case": "BH00004",
+      "kind": "reading",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "bridge": 4,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "B5ADA7B93F",
+      "case": "BH00004",
+      "kind": "alternative",
+      "mask": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "bridge": 5,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "938F6EEEB2",
+      "case": "BH00006",
+      "kind": "reading",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "78E15B459C",
+      "case": "BH00006",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 5,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "C5F184BBC3",
+      "case": "BB00003",
+      "kind": "reading",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "bridge": 1,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "17B8E79038",
+      "case": "BB00003",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "FF25931FA9",
+      "case": "BB00002",
+      "kind": "reading",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "B143F18E44",
+      "case": "BB00002",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "bridge": 3,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "7A6ED0D6DE",
+      "case": "BB00005",
+      "kind": "reading",
+      "mask": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "5440FACD15",
+      "case": "BB00005",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "bridge": 5,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "E8B8B5ADC1",
+      "case": "BB00007",
+      "kind": "reading",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "3F6F6C4398",
+      "case": "BB00007",
+      "kind": "alternative",
+      "mask": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "bridge": 3,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "6FE316206F",
+      "case": "distance-A01",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "4824223E2C",
+      "case": "distance-A01",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "78599303AC",
+      "case": "distance-A02",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "BEF49058BB",
+      "case": "distance-A02",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "A245E27FF5",
+      "case": "distance-A03",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "AA3249E923",
+      "case": "distance-A03",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 2,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "8B18D7879C",
+      "case": "distance-BH00636",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "FC8FBBE8C4",
+      "case": "distance-BH00636",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 1,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "232BFC8EC6",
+      "case": "distance-BH00947",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "37743B76EE",
+      "case": "distance-BH00947",
+      "kind": "permuted",
+      "mask": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "bridge": 5,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "B2268519DC",
+      "case": "distance-BH00899",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "60AF9CD87C",
+      "case": "distance-BH00899",
+      "kind": "permuted",
+      "mask": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "540753B194",
+      "case": "distance-P01",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "17D59D0FE2",
+      "case": "distance-P01",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "3971FC00CE",
+      "case": "distance-P02",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "B06055A780",
+      "case": "distance-P02",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "3C6F971534",
+      "case": "distance-P03",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "14801C2D85",
+      "case": "distance-P03",
+      "kind": "permuted",
+      "mask": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "3B0495DE6C",
+      "case": "distance-BH00698",
+      "kind": "positive",
+      "mask": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "030117C0F6",
+      "case": "distance-BH00698",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "bridge": 4,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "342F904179",
+      "case": "distance-BH00638",
+      "kind": "positive",
+      "mask": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "112296E216",
+      "case": "distance-BH00638",
+      "kind": "permuted",
+      "mask": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "bridge": 1,
+      "span3_with_bridge": false
+    },
+    {
+      "uid": "C8010F0C5B",
+      "case": "distance-BH11663",
+      "kind": "positive",
+      "mask": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "bridge": 3,
+      "span3_with_bridge": true
+    },
+    {
+      "uid": "B191593143",
+      "case": "distance-BH11663",
+      "kind": "permuted",
+      "mask": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "bridge": 5,
+      "span3_with_bridge": false
+    }
+  ]
+}

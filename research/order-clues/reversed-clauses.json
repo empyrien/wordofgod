@@ -1,0 +1,2987 @@
+{
+  "note": "1-based start of input in joined-waw paragraph. Seen is BH00155 only. Other stems excludes all four observed triples in either word. Near includes all wrong continuations differing by one edit (without spaces), or by 0–5 on valued letters. All equalities refer to written unvowelled forms. Conditions on clause position are diagnostics on a selected run. Positional counting includes unflanked centers, three-word analysis removes incomplete outer triples.",
+  "example": {
+    "equal_letters": {
+      "1": 2
+    },
+    "nonidentical": {
+      "1": 2
+    },
+    "positions": [
+      [
+        31,
+        32
+      ],
+      [
+        33,
+        34
+      ]
+    ],
+    "other_equal_value": {
+      "5": 1,
+      "3": 1
+    },
+    "double": 1,
+    "clauses": 45,
+    "strict_positions": [
+      2,
+      31,
+      32,
+      33,
+      34,
+      36,
+      39
+    ],
+    "total_letters": 465,
+    "clause_values": [
+      216,
+      231,
+      240,
+      304,
+      1433,
+      1138,
+      324,
+      1264,
+      1486,
+      1433,
+      815,
+      951,
+      1547,
+      264,
+      228,
+      1867,
+      431,
+      1967,
+      873,
+      431,
+      305,
+      903,
+      1318,
+      480,
+      586,
+      468,
+      342,
+      1531,
+      498,
+      1508,
+      401,
+      401,
+      235,
+      235,
+      710,
+      1120,
+      656,
+      1082,
+      1297,
+      763,
+      1283,
+      1322,
+      965,
+      1728,
+      1730
+    ],
+    "clause_word_lengths": [
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        3,
+        2,
+        5
+      ],
+      [
+        5,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        6,
+        2,
+        6
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        5,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        6,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        6,
+        2,
+        3
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        5,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        5
+      ],
+      [
+        5,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        5,
+        2,
+        4
+      ]
+    ],
+    "clauses_sha": "aa96c6901bd7",
+    "uniform": [
+      "2/21285",
+      9.396288466055907e-05
+    ],
+    "shape_conditioned": [
+      "1/105",
+      0.009523809523809525
+    ],
+    "blocks_12": {
+      "yes": 924,
+      "total": 10626,
+      "anywhere": [
+        "2/23",
+        0.08695652173913043
+      ]
+    },
+    "blocks_23": {
+      "yes": 420,
+      "total": 212520,
+      "anywhere": [
+        "1/506",
+        0.001976284584980237
+      ]
+    },
+    "inventory": [
+      "BH00155",
+      29,
+      14
+    ]
+  },
+  "forecasts": {
+    "strict": {
+      "BH": {
+        "counts": {
+          "opportunities": 212,
+          "mid": 41,
+          "other_stems": 199,
+          "same_pair": 1,
+          "prior": 7,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 3,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 84,
+        "sources": 196,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "BH00828",
+            14,
+            26,
+            "علي",
+            "ثبت",
+            -2,
+            false,
+            "c189ac6799e0",
+            false
+          ],
+          [
+            "BH05414",
+            2,
+            43,
+            "طلع",
+            "غئب",
+            -2,
+            false,
+            "4d6f6f44119e",
+            true
+          ],
+          [
+            "BH01678",
+            3,
+            23,
+            "رجع",
+            "علم",
+            4,
+            false,
+            "e5547019380c",
+            false
+          ]
+        ],
+        "first_examples": []
+      },
+      "BB": {
+        "counts": {
+          "opportunities": 11,
+          "mid": 0,
+          "other_stems": 8,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 9,
+        "sources": 9,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "AB": {
+        "counts": {
+          "opportunities": 122,
+          "mid": 1,
+          "other_stems": 122,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 1,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 12,
+        "sources": 122,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "AB05954",
+            4,
+            3,
+            "علي",
+            "فدي",
+            -3,
+            false,
+            "61fe9c26c4a4",
+            false
+          ]
+        ],
+        "first_examples": []
+      },
+      "IT": {
+        "counts": {
+          "opportunities": 17,
+          "mid": 4,
+          "other_stems": 17,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 9,
+        "sources": 6,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "seen": {
+        "counts": {
+          "opportunities": 7,
+          "mid": 7,
+          "other_stems": 3,
+          "same_pair": 4,
+          "prior": 3,
+          "first": 2,
+          "first_and_mid": 2,
+          "first_two": 2,
+          "last": 2,
+          "equal_values": 2,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 2,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0,
+          "correct": 2,
+          "correct_other_stems": 0,
+          "correct_other_pair": 0,
+          "correct_prior": 1
+        },
+        "inputs": 7,
+        "sources": 1,
+        "correct_inputs": 2,
+        "outputs": 2,
+        "works": 1,
+        "hits": [
+          [
+            "BH00155",
+            29,
+            104,
+            "فسق",
+            "عدل",
+            401,
+            false
+          ],
+          [
+            "BH00155",
+            29,
+            110,
+            "جهل",
+            "علم",
+            235,
+            true
+          ]
+        ],
+        "near": [],
+        "first_examples": []
+      }
+    },
+    "bare": {
+      "BH": {
+        "counts": {
+          "opportunities": 448,
+          "mid": 21,
+          "other_stems": 288,
+          "same_pair": 0,
+          "prior": 2,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 4,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 185,
+        "sources": 397,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "BH05336",
+            2,
+            72,
+            "وفي",
+            "علم",
+            5,
+            false,
+            "0b7cebc48382",
+            false
+          ],
+          [
+            "BH00541",
+            7,
+            71,
+            "عنه",
+            "غفل",
+            3,
+            false,
+            "f861ace76a6f",
+            false
+          ],
+          [
+            "BH00141",
+            17,
+            17,
+            "عنه",
+            "غفل",
+            1,
+            false,
+            "5e1291a137a9",
+            false
+          ],
+          [
+            "BH10182",
+            2,
+            26,
+            "عنه",
+            "غفل",
+            3,
+            false,
+            "0e5f15c43e19",
+            false
+          ]
+        ],
+        "first_examples": []
+      },
+      "BB": {
+        "counts": {
+          "opportunities": 69,
+          "mid": 0,
+          "other_stems": 67,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 57,
+        "sources": 34,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "AB": {
+        "counts": {
+          "opportunities": 53,
+          "mid": 4,
+          "other_stems": 52,
+          "same_pair": 0,
+          "prior": 2,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 34,
+        "sources": 49,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "IT": {
+        "counts": {
+          "opportunities": 58,
+          "mid": 5,
+          "other_stems": 58,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 27,
+        "sources": 8,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "seen": {
+        "counts": {
+          "opportunities": 1,
+          "mid": 1,
+          "other_stems": 1,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 1,
+          "first_and_mid": 1,
+          "first_two": 1,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 1,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 1,
+        "sources": 1,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "BH00155",
+            29,
+            14,
+            "علا",
+            "دني",
+            9,
+            true,
+            "100c9e07dc85",
+            true
+          ]
+        ],
+        "first_examples": [
+          [
+            "BH00155",
+            29,
+            14,
+            "علا",
+            "دني",
+            true,
+            "100c9e07dc85"
+          ]
+        ]
+      }
+    },
+    "the": {
+      "BH": {
+        "counts": {
+          "opportunities": 649,
+          "mid": 157,
+          "other_stems": 488,
+          "same_pair": 0,
+          "prior": 46,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 7,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 128,
+        "sources": 478,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "BH09426",
+            2,
+            34,
+            "انا",
+            "صدق",
+            1,
+            false,
+            "f6c328f270d0",
+            false
+          ],
+          [
+            "BH00238",
+            24,
+            62,
+            "اين",
+            "سئل",
+            4,
+            false,
+            "c94e8352a4bc",
+            true
+          ],
+          [
+            "BH00786",
+            6,
+            67,
+            "علي",
+            "لئي",
+            3,
+            false,
+            "469ba254d106",
+            false
+          ],
+          [
+            "BH00576",
+            14,
+            14,
+            "انا",
+            "نصح",
+            1,
+            false,
+            "7c5bb80c7d2c",
+            false
+          ],
+          [
+            "BH00013",
+            7,
+            83,
+            "هذا",
+            "عشق",
+            2,
+            false,
+            "bdb606813657",
+            false
+          ],
+          [
+            "BH00104",
+            43,
+            27,
+            "انا",
+            "نصح",
+            -5,
+            false,
+            "714bfb173c74",
+            false
+          ],
+          [
+            "BH00316",
+            11,
+            12,
+            "يدع",
+            "ملك",
+            2,
+            false,
+            "a816983e8535",
+            true
+          ]
+        ],
+        "first_examples": []
+      },
+      "BB": {
+        "counts": {
+          "opportunities": 199,
+          "mid": 36,
+          "other_stems": 191,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 103,
+        "sources": 68,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "AB": {
+        "counts": {
+          "opportunities": 47,
+          "mid": 19,
+          "other_stems": 46,
+          "same_pair": 0,
+          "prior": 2,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 28,
+        "sources": 44,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "IT": {
+        "counts": {
+          "opportunities": 348,
+          "mid": 129,
+          "other_stems": 332,
+          "same_pair": 0,
+          "prior": 18,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 1,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 156,
+        "sources": 10,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "IT06",
+            4367,
+            13,
+            "انت",
+            "قدر",
+            1,
+            false,
+            "2fe153140fc0",
+            true
+          ]
+        ],
+        "first_examples": []
+      },
+      "seen": {
+        "counts": {},
+        "inputs": 0,
+        "sources": 0,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      }
+    },
+    "long": {
+      "BH": {
+        "counts": {
+          "opportunities": 3,
+          "mid": 3,
+          "other_stems": 3,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 1,
+        "sources": 3,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "BB": {
+        "counts": {},
+        "inputs": 0,
+        "sources": 0,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "AB": {
+        "counts": {},
+        "inputs": 0,
+        "sources": 0,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "IT": {
+        "counts": {},
+        "inputs": 0,
+        "sources": 0,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      },
+      "seen": {
+        "counts": {
+          "opportunities": 1,
+          "mid": 1,
+          "other_stems": 1,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 1,
+        "sources": 1,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      }
+    },
+    "bare_both": {
+      "BH": {
+        "counts": {
+          "opportunities": 448,
+          "mid": 21,
+          "other_stems": 288,
+          "same_pair": 0,
+          "prior": 2,
+          "first": 1,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 5,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 185,
+        "sources": 397,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "BH00056",
+            50,
+            47,
+            "قوة",
+            "ظلم",
+            -4,
+            false,
+            "2d638edaa4f1",
+            false
+          ],
+          [
+            "BH03969",
+            4,
+            13,
+            "عنه",
+            "علم",
+            -4,
+            false,
+            "dfa3824102d0",
+            false
+          ],
+          [
+            "BH04717",
+            3,
+            39,
+            "عنه",
+            "جهل",
+            -5,
+            false,
+            "272157e1fd79",
+            false
+          ],
+          [
+            "BH02731",
+            5,
+            25,
+            "ومن",
+            "غفل",
+            -1,
+            false,
+            "cb490f7c0068",
+            true
+          ],
+          [
+            "BH10377",
+            2,
+            18,
+            "سبق",
+            "ذكر",
+            -4,
+            false,
+            "14e2a4c45d9c",
+            false
+          ]
+        ],
+        "first_examples": [
+          [
+            "BH00039",
+            42,
+            33,
+            "فيه",
+            "قصد",
+            false,
+            "38f6226057b5"
+          ]
+        ]
+      },
+      "BB": {
+        "counts": {
+          "opportunities": 69,
+          "mid": 0,
+          "other_stems": 67,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 1,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 57,
+        "sources": 34,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": [
+          [
+            "BB00005",
+            682,
+            47,
+            "وعن",
+            "طلع",
+            false,
+            "c94dd329ae3f"
+          ]
+        ]
+      },
+      "AB": {
+        "counts": {
+          "opportunities": 53,
+          "mid": 4,
+          "other_stems": 52,
+          "same_pair": 0,
+          "prior": 2,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 1,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 34,
+        "sources": 49,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [
+          [
+            "AB00041",
+            13,
+            11,
+            "علي",
+            "قئم",
+            -3,
+            false,
+            "d876626bfe55",
+            false
+          ]
+        ],
+        "first_examples": []
+      },
+      "IT": {
+        "counts": {
+          "opportunities": 58,
+          "mid": 5,
+          "other_stems": 58,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 1,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 27,
+        "sources": 8,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": [
+          [
+            "IT07",
+            217,
+            165,
+            "علي",
+            "ظلم",
+            false,
+            "8ac839391041"
+          ]
+        ]
+      },
+      "seen": {
+        "counts": {
+          "opportunities": 1,
+          "mid": 1,
+          "other_stems": 1,
+          "same_pair": 0,
+          "prior": 0,
+          "first": 0,
+          "first_and_mid": 0,
+          "first_two": 0,
+          "last": 0,
+          "equal_values": 0,
+          "one_to_five": 0,
+          "one_edit": 0,
+          "same_letters": 0,
+          "literal_repeat": 0,
+          "rotate_both_1": 0,
+          "rotate_both_1_excluding_ties": 0,
+          "rotate_verb_1": 0,
+          "rotate_verb_1_excluding_ties": 0,
+          "rotate_adj_1": 0,
+          "rotate_adj_1_excluding_ties": 0,
+          "rotate_both_2": 0,
+          "rotate_both_2_excluding_ties": 0,
+          "rotate_verb_2": 0,
+          "rotate_verb_2_excluding_ties": 0,
+          "rotate_adj_2": 0,
+          "rotate_adj_2_excluding_ties": 0,
+          "keep_verb": 0,
+          "keep_verb_excluding_ties": 0,
+          "keep_adj": 0,
+          "keep_adj_excluding_ties": 0,
+          "repeat_template": 0,
+          "repeat_template_excluding_ties": 0
+        },
+        "inputs": 1,
+        "sources": 1,
+        "correct_inputs": 0,
+        "outputs": 0,
+        "works": 0,
+        "hits": [],
+        "near": [],
+        "first_examples": []
+      }
+    }
+  },
+  "run_counts": {
+    "BH": {
+      "2": {
+        "all_counts": {
+          "6": 16,
+          "8": 4,
+          "9": 14,
+          "10": 4,
+          "12": 2,
+          "11": 1,
+          "7": 5
+        },
+        "kull": {},
+        "max": 12,
+        "examples": [
+          [
+            "BH04458",
+            5,
+            1,
+            "يا"
+          ],
+          [
+            "BH00440",
+            20,
+            8,
+            "البهاء"
+          ]
+        ]
+      },
+      "3": {
+        "all_counts": {
+          "6": 30,
+          "8": 8,
+          "7": 11,
+          "12": 3,
+          "17": 1,
+          "20": 2,
+          "9": 2,
+          "45": 1,
+          "11": 1
+        },
+        "kull": {
+          "6": 9,
+          "12": 3,
+          "7": 2,
+          "8": 3,
+          "9": 1,
+          "45": 1
+        },
+        "max": 45,
+        "examples": [
+          [
+            "BH00155",
+            29,
+            15,
+            "كل"
+          ]
+        ],
+        "all_double": [
+          [
+            "BH00155",
+            29,
+            15,
+            45,
+            "كل",
+            {
+              "equal_letters": {
+                "1": 2
+              },
+              "nonidentical": {
+                "1": 2
+              },
+              "positions": [
+                [
+                  31,
+                  32
+                ],
+                [
+                  33,
+                  34
+                ]
+              ],
+              "other_equal_value": {
+                "5": 1,
+                "3": 1
+              },
+              "double": 1
+            }
+          ]
+        ]
+      },
+      "4": {
+        "all_counts": {
+          "6": 18,
+          "7": 6,
+          "9": 3,
+          "8": 1
+        },
+        "kull": {
+          "9": 1,
+          "6": 2
+        },
+        "max": 9,
+        "examples": [
+          [
+            "BH03440",
+            3,
+            25,
+            "وما"
+          ],
+          [
+            "BH00462",
+            3,
+            46,
+            "به"
+          ],
+          [
+            "BH00462",
+            3,
+            47,
+            "كل"
+          ]
+        ]
+      },
+      "5": {
+        "all_counts": {
+          "11": 2,
+          "10": 2,
+          "6": 11,
+          "9": 4
+        },
+        "kull": {
+          "11": 1
+        },
+        "max": 11,
+        "examples": [
+          [
+            "BH00004",
+            129,
+            31,
+            "كل"
+          ],
+          [
+            "BH00004",
+            129,
+            32,
+            "ذي"
+          ]
+        ]
+      },
+      "6": {
+        "all_counts": {
+          "6": 12,
+          "9": 1,
+          "8": 1,
+          "10": 4,
+          "7": 3,
+          "23": 2,
+          "22": 1,
+          "24": 2
+        },
+        "kull": {
+          "6": 6,
+          "23": 1,
+          "22": 1
+        },
+        "max": 24,
+        "examples": [
+          [
+            "BH00181",
+            22,
+            1,
+            "الا"
+          ],
+          [
+            "BH00181",
+            22,
+            2,
+            "ان"
+          ]
+        ]
+      }
+    },
+    "BB": {
+      "2": {
+        "all_counts": {
+          "8": 9,
+          "6": 28,
+          "17": 2,
+          "18": 3,
+          "7": 7,
+          "23": 1,
+          "13": 2,
+          "9": 3,
+          "10": 1,
+          "38": 1,
+          "11": 5,
+          "20": 3,
+          "16": 3,
+          "15": 5,
+          "44": 1,
+          "12": 5,
+          "14": 3,
+          "19": 5,
+          "50": 2,
+          "45": 2,
+          "52": 2,
+          "25": 3,
+          "30": 1,
+          "54": 1,
+          "46": 1,
+          "22": 1
+        },
+        "kull": {},
+        "max": 54,
+        "examples": [
+          [
+            "BB00139",
+            4,
+            66,
+            "يا"
+          ]
+        ]
+      },
+      "3": {
+        "all_counts": {
+          "9": 55,
+          "8": 56,
+          "6": 61,
+          "7": 54,
+          "16": 23,
+          "10": 26,
+          "17": 15,
+          "18": 58,
+          "21": 2,
+          "22": 3,
+          "11": 17,
+          "33": 1,
+          "19": 14,
+          "31": 3,
+          "24": 1,
+          "12": 17,
+          "26": 1,
+          "14": 21,
+          "28": 2,
+          "42": 1,
+          "20": 7,
+          "13": 11,
+          "15": 13
+        },
+        "kull": {
+          "7": 1,
+          "6": 1
+        },
+        "max": 42,
+        "examples": [
+          [
+            "BB00005",
+            1313,
+            5,
+            "ومن"
+          ]
+        ]
+      },
+      "4": {
+        "all_counts": {
+          "7": 52,
+          "6": 121,
+          "10": 48,
+          "17": 11,
+          "9": 30,
+          "18": 13,
+          "16": 13,
+          "11": 27,
+          "12": 16,
+          "13": 32,
+          "15": 18,
+          "14": 22,
+          "8": 37,
+          "25": 7,
+          "24": 4,
+          "19": 10,
+          "22": 10,
+          "34": 2,
+          "23": 9,
+          "21": 5,
+          "20": 4,
+          "32": 2,
+          "55": 1,
+          "27": 6,
+          "43": 1,
+          "30": 2,
+          "29": 1,
+          "26": 6,
+          "35": 1
+        },
+        "kull": {
+          "7": 6,
+          "10": 9,
+          "17": 2,
+          "18": 4,
+          "6": 12,
+          "16": 5,
+          "11": 9,
+          "15": 5,
+          "25": 2,
+          "8": 1,
+          "13": 7,
+          "14": 10,
+          "9": 2,
+          "19": 1,
+          "34": 1,
+          "23": 2,
+          "32": 1,
+          "24": 1,
+          "12": 2,
+          "21": 1,
+          "20": 1
+        },
+        "max": 55,
+        "examples": [
+          [
+            "BB00078",
+            13,
+            2,
+            "تعالي"
+          ]
+        ]
+      },
+      "5": {
+        "all_counts": {
+          "6": 70,
+          "7": 70,
+          "10": 16,
+          "19": 15,
+          "8": 37,
+          "17": 8,
+          "9": 23,
+          "15": 6,
+          "11": 18,
+          "12": 21,
+          "30": 6,
+          "29": 3,
+          "24": 4,
+          "23": 4,
+          "20": 15,
+          "40": 4,
+          "39": 3,
+          "14": 11,
+          "41": 1,
+          "43": 1,
+          "22": 3,
+          "42": 1,
+          "18": 13,
+          "13": 20,
+          "21": 3,
+          "36": 3,
+          "16": 2,
+          "33": 2,
+          "35": 2,
+          "34": 1
+        },
+        "kull": {
+          "6": 6,
+          "19": 1,
+          "7": 1,
+          "11": 2,
+          "18": 1,
+          "20": 1,
+          "13": 1,
+          "33": 1
+        },
+        "max": 43,
+        "examples": [
+          [
+            "BB00034",
+            5,
+            2,
+            "الله"
+          ]
+        ]
+      },
+      "6": {
+        "all_counts": {
+          "6": 175,
+          "9": 190,
+          "7": 143,
+          "12": 18,
+          "11": 34,
+          "8": 120,
+          "10": 61,
+          "15": 15,
+          "25": 4,
+          "17": 10,
+          "16": 7,
+          "18": 12,
+          "31": 1,
+          "14": 20,
+          "13": 25,
+          "21": 2,
+          "26": 4,
+          "23": 3
+        },
+        "kull": {
+          "8": 1,
+          "6": 7,
+          "15": 1
+        },
+        "max": 31,
+        "examples": [
+          [
+            "BB00005",
+            546,
+            19,
+            "ومن"
+          ]
+        ]
+      }
+    },
+    "AB": {
+      "2": {
+        "all_counts": {
+          "6": 18,
+          "8": 5,
+          "9": 2,
+          "7": 6,
+          "10": 3,
+          "38": 1
+        },
+        "kull": {},
+        "max": 38,
+        "examples": [
+          [
+            "AB03288",
+            1,
+            8,
+            "عبدالبهاء"
+          ]
+        ]
+      },
+      "3": {
+        "all_counts": {
+          "6": 38,
+          "10": 4,
+          "9": 5,
+          "7": 4,
+          "8": 4
+        },
+        "kull": {
+          "6": 2
+        },
+        "max": 10,
+        "examples": [
+          [
+            "AB05426",
+            2,
+            21,
+            "خانم"
+          ],
+          [
+            "AB00057",
+            10,
+            3,
+            "كجا"
+          ],
+          [
+            "AB09824",
+            2,
+            7,
+            "اولور"
+          ],
+          [
+            "AB00045",
+            13,
+            45,
+            "واين"
+          ]
+        ]
+      },
+      "4": {
+        "all_counts": {
+          "9": 4,
+          "6": 20,
+          "7": 5,
+          "8": 5,
+          "10": 2,
+          "12": 2,
+          "19": 2
+        },
+        "kull": {},
+        "max": 19,
+        "examples": [
+          [
+            "AB03288",
+            1,
+            8,
+            "عبدالبهاء"
+          ],
+          [
+            "AB03288",
+            1,
+            10,
+            "عبدالبهاء"
+          ]
+        ]
+      },
+      "5": {
+        "all_counts": {
+          "6": 7,
+          "7": 3
+        },
+        "kull": {},
+        "max": 7,
+        "examples": [
+          [
+            "AB00001",
+            19,
+            40,
+            "فقد"
+          ],
+          [
+            "AB00001",
+            19,
+            42,
+            "الله"
+          ],
+          [
+            "AB00001",
+            19,
+            43,
+            "ومن"
+          ]
+        ]
+      },
+      "6": {
+        "all_counts": {
+          "6": 3,
+          "7": 3,
+          "13": 1,
+          "17": 1,
+          "12": 1
+        },
+        "kull": {},
+        "max": 17,
+        "examples": [
+          [
+            "AB03288",
+            1,
+            10,
+            "عبدالبهاء"
+          ]
+        ]
+      }
+    },
+    "IT": {
+      "2": {
+        "all_counts": {
+          "6": 91,
+          "14": 10,
+          "7": 78,
+          "9": 21,
+          "11": 22,
+          "8": 26,
+          "12": 11,
+          "10": 38,
+          "13": 11,
+          "15": 12,
+          "16": 8,
+          "22": 2,
+          "43": 2,
+          "59": 1,
+          "45": 1,
+          "21": 3,
+          "74": 1,
+          "18": 5,
+          "29": 4,
+          "52": 1,
+          "37": 2,
+          "27": 3,
+          "26": 4,
+          "24": 2,
+          "25": 2,
+          "20": 2,
+          "17": 5,
+          "33": 1,
+          "28": 1,
+          "36": 1,
+          "41": 3,
+          "35": 1,
+          "32": 1,
+          "23": 1,
+          "147": 1,
+          "157": 1,
+          "63": 1,
+          "61": 1,
+          "51": 1,
+          "90": 1
+        },
+        "kull": {},
+        "max": 157,
+        "examples": [
+          [
+            "IT07",
+            360,
+            1,
+            "يا"
+          ]
+        ]
+      },
+      "3": {
+        "all_counts": {
+          "6": 73,
+          "8": 35,
+          "7": 57,
+          "15": 5,
+          "11": 14,
+          "10": 31,
+          "9": 23,
+          "14": 5,
+          "16": 2,
+          "17": 6,
+          "12": 4,
+          "24": 2,
+          "13": 4,
+          "18": 1,
+          "79": 1,
+          "21": 1,
+          "38": 1,
+          "36": 1,
+          "22": 1,
+          "26": 2
+        },
+        "kull": {
+          "8": 5,
+          "7": 2,
+          "6": 1
+        },
+        "max": 79,
+        "examples": [
+          [
+            "IT07",
+            271,
+            2,
+            "يا"
+          ]
+        ]
+      },
+      "4": {
+        "all_counts": {
+          "11": 20,
+          "7": 82,
+          "6": 141,
+          "12": 13,
+          "10": 59,
+          "13": 22,
+          "8": 61,
+          "9": 25,
+          "20": 4,
+          "19": 6,
+          "22": 3,
+          "21": 5,
+          "30": 2,
+          "29": 2,
+          "23": 3,
+          "37": 2,
+          "16": 7,
+          "14": 13,
+          "26": 4,
+          "18": 6,
+          "17": 2,
+          "15": 7,
+          "89": 1,
+          "73": 1,
+          "79": 1,
+          "78": 1,
+          "32": 1,
+          "31": 2,
+          "25": 1,
+          "45": 3
+        },
+        "kull": {
+          "8": 2,
+          "6": 4,
+          "7": 1,
+          "9": 1,
+          "10": 1
+        },
+        "max": 89,
+        "examples": [
+          [
+            "IT07",
+            359,
+            1,
+            "يا"
+          ]
+        ]
+      },
+      "5": {
+        "all_counts": {
+          "6": 58,
+          "8": 33,
+          "7": 37,
+          "10": 10,
+          "9": 15,
+          "13": 3,
+          "21": 8,
+          "27": 1,
+          "26": 2,
+          "47": 1,
+          "46": 1,
+          "36": 1,
+          "14": 3,
+          "24": 1,
+          "63": 1,
+          "62": 1,
+          "54": 1
+        },
+        "kull": {
+          "10": 1,
+          "8": 3,
+          "9": 1,
+          "7": 1,
+          "54": 1,
+          "21": 1
+        },
+        "max": 63,
+        "examples": [
+          [
+            "IT07",
+            352,
+            38,
+            "يا"
+          ]
+        ]
+      },
+      "6": {
+        "all_counts": {
+          "8": 56,
+          "7": 107,
+          "6": 144,
+          "10": 28,
+          "9": 58,
+          "15": 7,
+          "14": 10,
+          "20": 5,
+          "19": 5,
+          "25": 4,
+          "24": 2,
+          "13": 10,
+          "12": 14,
+          "11": 13,
+          "18": 4,
+          "17": 5,
+          "40": 2,
+          "39": 2,
+          "49": 1,
+          "59": 2,
+          "54": 1,
+          "52": 2,
+          "21": 4,
+          "30": 3
+        },
+        "kull": {
+          "7": 3,
+          "8": 1
+        },
+        "max": 59,
+        "examples": [
+          [
+            "IT07",
+            359,
+            3,
+            "يا"
+          ],
+          [
+            "IT07",
+            359,
+            5,
+            "يا"
+          ]
+        ]
+      }
+    }
+  },
+  "triple_groups": {
+    "BH": {
+      "all": {
+        "runs": 59,
+        "neighbors": 429,
+        "doubles": 1,
+        "adjacent": 2,
+        "four": 311,
+        "pairs": 2
+      },
+      "kull": {
+        "runs": 19,
+        "neighbors": 163,
+        "doubles": 1,
+        "adjacent": 2,
+        "four": 125,
+        "pairs": 2
+      },
+      "non_kull": {
+        "runs": 40,
+        "neighbors": 266,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 186,
+        "pairs": 0
+      }
+    },
+    "BB": {
+      "all": {
+        "runs": 459,
+        "neighbors": 4939,
+        "doubles": 0,
+        "adjacent": 12,
+        "four": 4021,
+        "pairs": 29
+      },
+      "non_kull": {
+        "runs": 457,
+        "neighbors": 4928,
+        "doubles": 0,
+        "adjacent": 12,
+        "four": 4014,
+        "pairs": 29
+      },
+      "kull": {
+        "runs": 2,
+        "neighbors": 11,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 7,
+        "pairs": 0
+      }
+    },
+    "AB": {
+      "all": {
+        "runs": 55,
+        "neighbors": 318,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 208,
+        "pairs": 0
+      },
+      "non_kull": {
+        "runs": 53,
+        "neighbors": 308,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 202,
+        "pairs": 0
+      },
+      "kull": {
+        "runs": 2,
+        "neighbors": 10,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 6,
+        "pairs": 0
+      }
+    },
+    "IT": {
+      "all": {
+        "runs": 265,
+        "neighbors": 2183,
+        "doubles": 0,
+        "adjacent": 19,
+        "four": 1653,
+        "pairs": 32
+      },
+      "non_kull": {
+        "runs": 257,
+        "neighbors": 2132,
+        "doubles": 0,
+        "adjacent": 19,
+        "four": 1618,
+        "pairs": 32
+      },
+      "kull": {
+        "runs": 8,
+        "neighbors": 51,
+        "doubles": 0,
+        "adjacent": 0,
+        "four": 35,
+        "pairs": 0
+      }
+    }
+  },
+  "all_kull": [
+    [
+      "BH00125",
+      2,
+      42,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00244",
+      16,
+      63,
+      12,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00074",
+      2,
+      15,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH04990",
+      2,
+      7,
+      12,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00672",
+      9,
+      63,
+      12,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00704",
+      9,
+      23,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH04381",
+      5,
+      6,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00211",
+      3,
+      65,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00274",
+      21,
+      47,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00963",
+      12,
+      52,
+      9,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BB00076",
+      17,
+      4,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH02731",
+      5,
+      17,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00155",
+      29,
+      15,
+      45,
+      "كل",
+      {
+        "equal_letters": {
+          "1": 2
+        },
+        "nonidentical": {
+          "1": 2
+        },
+        "positions": [
+          [
+            31,
+            32
+          ],
+          [
+            33,
+            34
+          ]
+        ],
+        "other_equal_value": {
+          "5": 1,
+          "3": 1
+        },
+        "double": 1
+      }
+    ],
+    [
+      "BH00645",
+      2,
+      55,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00989",
+      5,
+      12,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH04219",
+      4,
+      5,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BB00003",
+      3805,
+      66,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00138",
+      23,
+      38,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH00416",
+      14,
+      64,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH02310",
+      2,
+      55,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "BH04301",
+      2,
+      40,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "AB00403",
+      1,
+      51,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "AB00058",
+      8,
+      104,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT02",
+      4140,
+      4,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT02",
+      4140,
+      55,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT06",
+      1386,
+      14,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT06",
+      1387,
+      10,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT06",
+      5029,
+      6,
+      7,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT07",
+      289,
+      205,
+      6,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT07",
+      695,
+      166,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ],
+    [
+      "IT07",
+      695,
+      224,
+      8,
+      "كل",
+      {
+        "equal_letters": {},
+        "nonidentical": {},
+        "positions": [],
+        "other_equal_value": {},
+        "double": 0
+      }
+    ]
+  ]
+}

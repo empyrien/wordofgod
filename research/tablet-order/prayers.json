@@ -1,0 +1,465 @@
+{
+  "coordinates": "All graph indices start at zero. Record fields are PIN, letters, first two names and last two names. Edge fields are from, to, number points and spelling points. Unlisted edges score zero. Witness orders illustrate the maximum only.",
+  "explore/completed": {
+    "groups": 15,
+    "works": 204,
+    "abjad": {
+      "total": 146,
+      "available": 503,
+      "links": 429,
+      "forced": 37,
+      "distribution": {
+        "2": 19,
+        "3": 9
+      },
+      "longest": 3,
+      "increasing": 30,
+      "ties": 46
+    },
+    "spelling": {
+      "total": 145,
+      "available": 501,
+      "links": 427,
+      "forced": 37,
+      "distribution": {
+        "2": 19,
+        "3": 9
+      },
+      "longest": 3,
+      "increasing": 30,
+      "ties": 46
+    },
+    "added": {
+      "change_in_maximum": 1,
+      "edges": 2
+    },
+    "null": {
+      "optimized": {
+        "observed": 146,
+        "mean": 184.83483483483482,
+        "spread": [
+          176,
+          191
+        ],
+        "ties": 0,
+        "p": 1.0
+      },
+      "available": {
+        "observed": 503,
+        "mean": 591.008008008008,
+        "spread": [
+          571,
+          609
+        ],
+        "ties": 0,
+        "p": 1.0
+      }
+    },
+    "cases": [
+      [
+        "Ara/14",
+        "BH08247",
+        "BH07123",
+        2
+      ],
+      [
+        "Ara/16",
+        "BH07355",
+        "BH07122",
+        2
+      ],
+      [
+        "Ara/13",
+        "BH08829",
+        "BH08959",
+        2
+      ],
+      [
+        "Ara/10",
+        "BH10370",
+        "BH09946",
+        2
+      ]
+    ]
+  },
+  "reserve/completed": {
+    "groups": 16,
+    "works": 216,
+    "abjad": {
+      "total": 144,
+      "available": 529,
+      "links": 476,
+      "forced": 36,
+      "distribution": {
+        "2": 20,
+        "3": 4,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 31,
+      "ties": 52
+    },
+    "spelling": {
+      "total": 141,
+      "available": 522,
+      "links": 469,
+      "forced": 34,
+      "distribution": {
+        "2": 20,
+        "3": 3,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 31,
+      "ties": 52
+    },
+    "added": {
+      "change_in_maximum": 3,
+      "edges": 7,
+      "with_numerical_change": 2,
+      "extra_forced": 2
+    },
+    "null": {
+      "optimized": {
+        "observed": 144,
+        "mean": 195.42342342342343,
+        "spread": [
+          179,
+          202
+        ],
+        "ties": 0,
+        "p": 1.0
+      },
+      "available": {
+        "observed": 529,
+        "mean": 633.2642642642643,
+        "spread": [
+          613,
+          653
+        ],
+        "ties": 0,
+        "p": 1.0
+      }
+    },
+    "cases": [
+      [
+        "Ara/9",
+        "BH10358",
+        "BH10362",
+        2
+      ],
+      [
+        "Ara/17",
+        "BH07214",
+        "BH06415",
+        2
+      ],
+      [
+        "Ara/7",
+        "BH10622",
+        "BH10274",
+        2
+      ],
+      [
+        "Ara/18",
+        "BH06429",
+        "BH06683",
+        2
+      ]
+    ]
+  },
+  "pmp/completed": {
+    "groups": 6,
+    "works": 56,
+    "abjad": {
+      "total": 41,
+      "available": 125,
+      "links": 109,
+      "forced": 10,
+      "distribution": {
+        "3": 3,
+        "2": 4
+      },
+      "longest": 3,
+      "increasing": 14,
+      "ties": 7
+    },
+    "spelling": {
+      "total": 41,
+      "available": 125,
+      "links": 109,
+      "forced": 10,
+      "distribution": {
+        "3": 3,
+        "2": 4
+      },
+      "longest": 3,
+      "increasing": 14,
+      "ties": 7
+    },
+    "added": {
+      "change_in_maximum": 0
+    }
+  },
+  "all/completed": {
+    "groups": 36,
+    "works": 690,
+    "abjad": {
+      "total": 553,
+      "available": 3347,
+      "links": 2896,
+      "forced": 111,
+      "distribution": {
+        "2": 63,
+        "3": 20,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 90,
+      "ties": 236
+    },
+    "spelling": {
+      "total": 545,
+      "available": 3328,
+      "links": 2877,
+      "forced": 107,
+      "distribution": {
+        "2": 61,
+        "3": 19,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 89,
+      "ties": 236
+    },
+    "added": {
+      "change_in_maximum": 6,
+      "edges": 19,
+      "with_numerical_change": 4,
+      "extra_forced": 4
+    }
+  },
+  "all/exact": {
+    "groups": 1,
+    "works": 6,
+    "abjad": {
+      "total": 1,
+      "available": 2,
+      "links": 2,
+      "forced": 0,
+      "distribution": {},
+      "longest": 1,
+      "increasing": 0,
+      "ties": 5
+    },
+    "spelling": {
+      "total": 1,
+      "available": 2,
+      "links": 2,
+      "forced": 0,
+      "distribution": {},
+      "longest": 1,
+      "increasing": 0,
+      "ties": 5
+    },
+    "added": {
+      "change_in_maximum": 0
+    }
+  },
+  "all/started": {
+    "groups": 36,
+    "works": 691,
+    "abjad": {
+      "total": 557,
+      "available": 3338,
+      "links": 2884,
+      "forced": 105,
+      "distribution": {
+        "3": 21,
+        "4": 2,
+        "2": 53,
+        "5": 1
+      },
+      "longest": 5,
+      "increasing": 91,
+      "ties": 235
+    },
+    "spelling": {
+      "total": 549,
+      "available": 3318,
+      "links": 2864,
+      "forced": 101,
+      "distribution": {
+        "3": 20,
+        "4": 2,
+        "2": 51,
+        "5": 1
+      },
+      "longest": 5,
+      "increasing": 90,
+      "ties": 235
+    },
+    "added": {
+      "change_in_maximum": 7,
+      "edges": 20,
+      "with_numerical_change": 4,
+      "extra_forced": 4
+    }
+  },
+  "explore/started": {
+    "groups": 15,
+    "works": 203,
+    "abjad": {
+      "total": 143,
+      "available": 493,
+      "links": 421,
+      "forced": 33,
+      "distribution": {
+        "2": 21,
+        "3": 6
+      },
+      "longest": 3,
+      "increasing": 29,
+      "ties": 46
+    },
+    "spelling": {
+      "total": 142,
+      "available": 491,
+      "links": 419,
+      "forced": 33,
+      "distribution": {
+        "2": 21,
+        "3": 6
+      },
+      "longest": 3,
+      "increasing": 29,
+      "ties": 46
+    },
+    "added": {
+      "change_in_maximum": 1,
+      "edges": 2
+    }
+  },
+  "reserve/started": {
+    "groups": 17,
+    "works": 221,
+    "abjad": {
+      "total": 148,
+      "available": 527,
+      "links": 474,
+      "forced": 40,
+      "distribution": {
+        "2": 24,
+        "3": 4,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 31,
+      "ties": 52
+    },
+    "spelling": {
+      "total": 145,
+      "available": 520,
+      "links": 467,
+      "forced": 39,
+      "distribution": {
+        "2": 23,
+        "3": 4,
+        "5": 2
+      },
+      "longest": 5,
+      "increasing": 31,
+      "ties": 52
+    },
+    "added": {
+      "change_in_maximum": 3,
+      "edges": 7,
+      "with_numerical_change": 1,
+      "extra_forced": 1
+    }
+  },
+  "holm": {
+    "explore": 1,
+    "reserve": 1
+  },
+  "blind": {
+    "count": 32,
+    "sheets": {
+      "1": {
+        "sha": "eef6b3a9fbf5d0801919e0ba82b33f41ddae605f5e9a90195b5777a4fe961e8d",
+        "order": [
+          "D3EC36",
+          "3D896E",
+          "33DB1E",
+          "3A9695",
+          "DA7E24",
+          "490957",
+          "810E0F",
+          "6A6A34",
+          "81EC1D",
+          "0FEE0B",
+          "88D9C7",
+          "BB6503",
+          "2C879E",
+          "99B4B9",
+          "9E853A",
+          "2CD7C1",
+          "8FB247",
+          "E1456A",
+          "5C7879",
+          "56BC3D",
+          "5E0220",
+          "EF00DB",
+          "48A247",
+          "18FD9C",
+          "BF268D",
+          "80FF6C",
+          "0A865B",
+          "578C26",
+          "378711",
+          "1141C2",
+          "C1FA7B",
+          "E173EE"
+        ]
+      },
+      "2": {
+        "sha": "3f635b1cbf51ca7aef9fc2dfe5ac54b8402d755042cb047892469eb8056e77d1",
+        "order": [
+          "DA7E24",
+          "0A865B",
+          "0FEE0B",
+          "3A9695",
+          "5C7879",
+          "1141C2",
+          "378711",
+          "BB6503",
+          "48A247",
+          "490957",
+          "56BC3D",
+          "2C879E",
+          "8FB247",
+          "80FF6C",
+          "9E853A",
+          "6A6A34",
+          "E173EE",
+          "578C26",
+          "BF268D",
+          "99B4B9",
+          "2CD7C1",
+          "18FD9C",
+          "EF00DB",
+          "E1456A",
+          "3D896E",
+          "D3EC36",
+          "C1FA7B",
+          "81EC1D",
+          "88D9C7",
+          "5E0220",
+          "810E0F",
+          "33DB1E"
+        ]
+      }
+    },
+    "commitment": "156ade06e06f2582553b1603cb18f91ff3cef1a3840204d450c4329f43e795b7"
+  }
+}

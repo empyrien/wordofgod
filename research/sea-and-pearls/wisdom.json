@@ -1,0 +1,2962 @@
+{
+  "coverage": {
+    "BRL": {
+      "all": 14,
+      "excluded": 0,
+      "searched": 14
+    },
+    "BB": {
+      "all": 651,
+      "excluded": 4,
+      "searched": 651
+    },
+    "BH": {
+      "all": 11661,
+      "excluded": 352,
+      "searched": 11309
+    },
+    "AB": {
+      "all": 10902,
+      "excluded": 2,
+      "searched": 10902
+    }
+  },
+  "tests": {
+    "BH": {
+      "first": {
+        "n": 538,
+        "cue": 10,
+        "win": 9,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 21,
+        "off_cue_b": 387,
+        "forecast": 396,
+        "always": 387,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            387
+          ],
+          [
+            "التبيان",
+            30
+          ],
+          [
+            "العرفان",
+            27
+          ],
+          [
+            "المعاني",
+            5
+          ]
+        ],
+        "cue_contexts": 10,
+        "cue_frames": 7,
+        "cue_full_contexts": 10
+      },
+      "single_context": {
+        "n": 386,
+        "cue": 10,
+        "win": 9,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 21,
+        "off_cue_b": 236,
+        "forecast": 245,
+        "always": 236,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            236
+          ],
+          [
+            "التبيان",
+            30
+          ],
+          [
+            "العرفان",
+            27
+          ],
+          [
+            "المعاني",
+            5
+          ]
+        ],
+        "cue_contexts": 10,
+        "cue_frames": 7,
+        "cue_full_contexts": 10
+      },
+      "single_frame": {
+        "n": 291,
+        "cue": 7,
+        "win": 6,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 18,
+        "off_cue_b": 184,
+        "forecast": 190,
+        "always": 184,
+        "one_sided": 0.015625,
+        "top": [
+          [
+            "البيان",
+            184
+          ],
+          [
+            "التبيان",
+            24
+          ],
+          [
+            "العرفان",
+            18
+          ],
+          [
+            "المعاني",
+            4
+          ]
+        ],
+        "cue_contexts": 7,
+        "cue_frames": 7,
+        "cue_full_contexts": 7
+      },
+      "all_positions": {
+        "n": 616,
+        "cue": 10,
+        "win": 9,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 22,
+        "off_cue_b": 436,
+        "forecast": 445,
+        "always": 436,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            436
+          ],
+          [
+            "العرفان",
+            34
+          ],
+          [
+            "التبيان",
+            31
+          ],
+          [
+            "لا",
+            7
+          ]
+        ],
+        "cue_contexts": 10,
+        "cue_frames": 7,
+        "cue_full_contexts": 10
+      },
+      "offsets": {
+        "1": {
+          "n": 538,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 30,
+          "off_cue_b": 387,
+          "forecast": 387,
+          "always": 387,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 538,
+          "cue": 10,
+          "win": 9,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 21,
+          "off_cue_b": 387,
+          "forecast": 396,
+          "always": 387,
+          "one_sided": 0.001953125,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 10,
+          "cue_frames": 7,
+          "cue_full_contexts": 10
+        },
+        "3": {
+          "n": 538,
+          "cue": 8,
+          "win": 6,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 24,
+          "off_cue_b": 387,
+          "forecast": 393,
+          "always": 387,
+          "one_sided": 0.015625,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 8,
+          "cue_frames": 8,
+          "cue_full_contexts": 7
+        },
+        "4": {
+          "n": 538,
+          "cue": 5,
+          "win": 1,
+          "lost": 0,
+          "other": 4,
+          "off_cue_t": 29,
+          "off_cue_b": 387,
+          "forecast": 388,
+          "always": 387,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 5,
+          "cue_frames": 5,
+          "cue_full_contexts": 5
+        },
+        "5": {
+          "n": 538,
+          "cue": 3,
+          "win": 1,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 29,
+          "off_cue_b": 387,
+          "forecast": 388,
+          "always": 387,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 3,
+          "cue_frames": 3,
+          "cue_full_contexts": 3
+        },
+        "6": {
+          "n": 538,
+          "cue": 2,
+          "win": 1,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 29,
+          "off_cue_b": 387,
+          "forecast": 388,
+          "always": 387,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 2,
+          "cue_frames": 2,
+          "cue_full_contexts": 2
+        },
+        "40": {
+          "n": 538,
+          "cue": 53,
+          "win": 22,
+          "lost": 13,
+          "other": 18,
+          "off_cue_t": 8,
+          "off_cue_b": 374,
+          "forecast": 396,
+          "always": 387,
+          "one_sided": 0.08773262449540198,
+          "top": [
+            [
+              "البيان",
+              387
+            ],
+            [
+              "التبيان",
+              30
+            ],
+            [
+              "العرفان",
+              27
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 53,
+          "cue_frames": 47,
+          "cue_full_contexts": 51
+        }
+      }
+    },
+    "BH-plus": {
+      "first": {
+        "n": 559,
+        "cue": 11,
+        "win": 9,
+        "lost": 0,
+        "other": 2,
+        "off_cue_t": 23,
+        "off_cue_b": 401,
+        "forecast": 410,
+        "always": 401,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            401
+          ],
+          [
+            "التبيان",
+            32
+          ],
+          [
+            "العرفان",
+            28
+          ],
+          [
+            "المعاني",
+            5
+          ]
+        ],
+        "cue_contexts": 11,
+        "cue_frames": 7,
+        "cue_full_contexts": 11
+      },
+      "single_context": {
+        "n": 406,
+        "cue": 11,
+        "win": 9,
+        "lost": 0,
+        "other": 2,
+        "off_cue_t": 23,
+        "off_cue_b": 249,
+        "forecast": 258,
+        "always": 249,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            249
+          ],
+          [
+            "التبيان",
+            32
+          ],
+          [
+            "العرفان",
+            28
+          ],
+          [
+            "المعاني",
+            5
+          ]
+        ],
+        "cue_contexts": 11,
+        "cue_frames": 7,
+        "cue_full_contexts": 11
+      },
+      "single_frame": {
+        "n": 305,
+        "cue": 7,
+        "win": 6,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 20,
+        "off_cue_b": 194,
+        "forecast": 200,
+        "always": 194,
+        "one_sided": 0.015625,
+        "top": [
+          [
+            "البيان",
+            194
+          ],
+          [
+            "التبيان",
+            26
+          ],
+          [
+            "العرفان",
+            18
+          ],
+          [
+            "المعاني",
+            4
+          ]
+        ],
+        "cue_contexts": 7,
+        "cue_frames": 7,
+        "cue_full_contexts": 7
+      },
+      "all_positions": {
+        "n": 642,
+        "cue": 11,
+        "win": 9,
+        "lost": 0,
+        "other": 2,
+        "off_cue_t": 24,
+        "off_cue_b": 452,
+        "forecast": 461,
+        "always": 452,
+        "one_sided": 0.001953125,
+        "top": [
+          [
+            "البيان",
+            452
+          ],
+          [
+            "العرفان",
+            35
+          ],
+          [
+            "التبيان",
+            33
+          ],
+          [
+            "لا",
+            7
+          ]
+        ],
+        "cue_contexts": 11,
+        "cue_frames": 7,
+        "cue_full_contexts": 11
+      },
+      "offsets": {
+        "1": {
+          "n": 559,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 32,
+          "off_cue_b": 401,
+          "forecast": 401,
+          "always": 401,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 559,
+          "cue": 11,
+          "win": 9,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 23,
+          "off_cue_b": 401,
+          "forecast": 410,
+          "always": 401,
+          "one_sided": 0.001953125,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 11,
+          "cue_frames": 7,
+          "cue_full_contexts": 11
+        },
+        "3": {
+          "n": 559,
+          "cue": 8,
+          "win": 6,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 26,
+          "off_cue_b": 401,
+          "forecast": 407,
+          "always": 401,
+          "one_sided": 0.015625,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 8,
+          "cue_frames": 8,
+          "cue_full_contexts": 7
+        },
+        "4": {
+          "n": 559,
+          "cue": 5,
+          "win": 1,
+          "lost": 0,
+          "other": 4,
+          "off_cue_t": 31,
+          "off_cue_b": 401,
+          "forecast": 402,
+          "always": 401,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 5,
+          "cue_frames": 5,
+          "cue_full_contexts": 5
+        },
+        "5": {
+          "n": 559,
+          "cue": 3,
+          "win": 1,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 31,
+          "off_cue_b": 401,
+          "forecast": 402,
+          "always": 401,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 3,
+          "cue_frames": 3,
+          "cue_full_contexts": 3
+        },
+        "6": {
+          "n": 559,
+          "cue": 2,
+          "win": 1,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 31,
+          "off_cue_b": 401,
+          "forecast": 402,
+          "always": 401,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 2,
+          "cue_frames": 2,
+          "cue_full_contexts": 2
+        },
+        "40": {
+          "n": 559,
+          "cue": 56,
+          "win": 23,
+          "lost": 14,
+          "other": 19,
+          "off_cue_t": 9,
+          "off_cue_b": 387,
+          "forecast": 410,
+          "always": 401,
+          "one_sided": 0.09387077949941158,
+          "top": [
+            [
+              "البيان",
+              401
+            ],
+            [
+              "التبيان",
+              32
+            ],
+            [
+              "العرفان",
+              28
+            ],
+            [
+              "المعاني",
+              5
+            ]
+          ],
+          "cue_contexts": 56,
+          "cue_frames": 48,
+          "cue_full_contexts": 53
+        }
+      }
+    },
+    "BB": {
+      "first": {
+        "n": 13,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "ان",
+            2
+          ],
+          [
+            "انتم",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 13,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "ان",
+            2
+          ],
+          [
+            "انتم",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 10,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "ان",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ],
+          [
+            "العلم",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 26,
+        "cue": 1,
+        "win": 0,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "اتقن",
+            3
+          ],
+          [
+            "ان",
+            3
+          ],
+          [
+            "انتم",
+            2
+          ],
+          [
+            "لا",
+            2
+          ]
+        ],
+        "cue_contexts": 1,
+        "cue_frames": 1,
+        "cue_full_contexts": 0
+      },
+      "offsets": {
+        "1": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "4": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "5": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "6": {
+          "n": 13,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 13,
+          "cue": 2,
+          "win": 0,
+          "lost": 1,
+          "other": 1,
+          "off_cue_t": 0,
+          "off_cue_b": 0,
+          "forecast": 0,
+          "always": 1,
+          "one_sided": 1.0,
+          "top": [
+            [
+              "ان",
+              2
+            ],
+            [
+              "انتم",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 2,
+          "cue_frames": 2,
+          "cue_full_contexts": 2
+        }
+      }
+    },
+    "BB-plus": {
+      "first": {
+        "n": 16,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "انتم",
+            3
+          ],
+          [
+            "ان",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 16,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "انتم",
+            3
+          ],
+          [
+            "ان",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 13,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "ان",
+            2
+          ],
+          [
+            "انتم",
+            2
+          ],
+          [
+            "اتقن",
+            1
+          ],
+          [
+            "البيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 29,
+        "cue": 1,
+        "win": 0,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 0,
+        "off_cue_b": 1,
+        "forecast": 1,
+        "always": 1,
+        "one_sided": null,
+        "top": [
+          [
+            "اتقن",
+            3
+          ],
+          [
+            "ان",
+            3
+          ],
+          [
+            "انتم",
+            3
+          ],
+          [
+            "لا",
+            2
+          ]
+        ],
+        "cue_contexts": 1,
+        "cue_frames": 1,
+        "cue_full_contexts": 0
+      },
+      "offsets": {
+        "1": {
+          "n": 16,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 16,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 16,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "4": {
+          "n": 16,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "5": {
+          "n": 16,
+          "cue": 1,
+          "win": 0,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "6": {
+          "n": 16,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 1,
+          "forecast": 1,
+          "always": 1,
+          "one_sided": null,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 16,
+          "cue": 3,
+          "win": 0,
+          "lost": 1,
+          "other": 2,
+          "off_cue_t": 0,
+          "off_cue_b": 0,
+          "forecast": 0,
+          "always": 1,
+          "one_sided": 1.0,
+          "top": [
+            [
+              "انتم",
+              3
+            ],
+            [
+              "ان",
+              2
+            ],
+            [
+              "اتقن",
+              1
+            ],
+            [
+              "البيان",
+              1
+            ]
+          ],
+          "cue_contexts": 3,
+          "cue_frames": 3,
+          "cue_full_contexts": 3
+        }
+      }
+    },
+    "AB": {
+      "first": {
+        "n": 21,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 1,
+        "off_cue_b": 10,
+        "forecast": 10,
+        "always": 10,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            10
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ],
+          [
+            "التبيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 20,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 1,
+        "off_cue_b": 9,
+        "forecast": 9,
+        "always": 9,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            9
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ],
+          [
+            "التبيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 20,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 1,
+        "off_cue_b": 9,
+        "forecast": 9,
+        "always": 9,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            9
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ],
+          [
+            "التبيان",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 24,
+        "cue": 2,
+        "win": 2,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 1,
+        "off_cue_b": 10,
+        "forecast": 12,
+        "always": 10,
+        "one_sided": 0.25,
+        "top": [
+          [
+            "البيان",
+            10
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "سماء",
+            2
+          ]
+        ],
+        "cue_contexts": 2,
+        "cue_frames": 1,
+        "cue_full_contexts": 1
+      },
+      "offsets": {
+        "1": {
+          "n": 21,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 1,
+          "off_cue_b": 10,
+          "forecast": 10,
+          "always": 10,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 21,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 1,
+          "off_cue_b": 10,
+          "forecast": 10,
+          "always": 10,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 21,
+          "cue": 1,
+          "win": 0,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 1,
+          "off_cue_b": 10,
+          "forecast": 10,
+          "always": 10,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "4": {
+          "n": 21,
+          "cue": 1,
+          "win": 1,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 0,
+          "off_cue_b": 10,
+          "forecast": 11,
+          "always": 10,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 0
+        },
+        "5": {
+          "n": 21,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 1,
+          "off_cue_b": 10,
+          "forecast": 10,
+          "always": 10,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "6": {
+          "n": 21,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 1,
+          "off_cue_b": 10,
+          "forecast": 10,
+          "always": 10,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 21,
+          "cue": 3,
+          "win": 1,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 0,
+          "off_cue_b": 10,
+          "forecast": 11,
+          "always": 10,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              10
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ],
+            [
+              "التبيان",
+              1
+            ]
+          ],
+          "cue_contexts": 3,
+          "cue_frames": 3,
+          "cue_full_contexts": 2
+        }
+      }
+    },
+    "AB-plus": {
+      "first": {
+        "n": 24,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 2,
+        "off_cue_b": 11,
+        "forecast": 11,
+        "always": 11,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            11
+          ],
+          [
+            "التبيان",
+            2
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 23,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 2,
+        "off_cue_b": 10,
+        "forecast": 10,
+        "always": 10,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            10
+          ],
+          [
+            "التبيان",
+            2
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 22,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 2,
+        "off_cue_b": 9,
+        "forecast": 9,
+        "always": 9,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            9
+          ],
+          [
+            "التبيان",
+            2
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "التاويل",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 28,
+        "cue": 2,
+        "win": 2,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 2,
+        "off_cue_b": 11,
+        "forecast": 13,
+        "always": 11,
+        "one_sided": 0.25,
+        "top": [
+          [
+            "البيان",
+            11
+          ],
+          [
+            "التبيان",
+            4
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "سماء",
+            2
+          ]
+        ],
+        "cue_contexts": 2,
+        "cue_frames": 1,
+        "cue_full_contexts": 1
+      },
+      "offsets": {
+        "1": {
+          "n": 24,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 11,
+          "forecast": 11,
+          "always": 11,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 24,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 11,
+          "forecast": 11,
+          "always": 11,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 24,
+          "cue": 1,
+          "win": 0,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 2,
+          "off_cue_b": 11,
+          "forecast": 11,
+          "always": 11,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "4": {
+          "n": 24,
+          "cue": 1,
+          "win": 1,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 1,
+          "off_cue_b": 11,
+          "forecast": 12,
+          "always": 11,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 0
+        },
+        "5": {
+          "n": 24,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 11,
+          "forecast": 11,
+          "always": 11,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "6": {
+          "n": 24,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 11,
+          "forecast": 11,
+          "always": 11,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 24,
+          "cue": 4,
+          "win": 2,
+          "lost": 0,
+          "other": 2,
+          "off_cue_t": 0,
+          "off_cue_b": 11,
+          "forecast": 13,
+          "always": 11,
+          "one_sided": 0.25,
+          "top": [
+            [
+              "البيان",
+              11
+            ],
+            [
+              "التبيان",
+              2
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "التاويل",
+              1
+            ]
+          ],
+          "cue_contexts": 4,
+          "cue_frames": 4,
+          "cue_full_contexts": 2
+        }
+      }
+    },
+    "BRL": {
+      "first": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 177,
+        "cue": 3,
+        "win": 2,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 11,
+        "off_cue_b": 97,
+        "forecast": 99,
+        "always": 97,
+        "one_sided": 0.25,
+        "top": [
+          [
+            "البيان",
+            97
+          ],
+          [
+            "التبيان",
+            13
+          ],
+          [
+            "العرفان",
+            10
+          ],
+          [
+            "لا",
+            4
+          ]
+        ],
+        "cue_contexts": 3,
+        "cue_frames": 3,
+        "cue_full_contexts": 3
+      },
+      "offsets": {
+        "1": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 9,
+          "cue": 1,
+          "win": 1,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 3,
+          "forecast": 4,
+          "always": 3,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "4": {
+          "n": 9,
+          "cue": 1,
+          "win": 0,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "5": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "6": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 9,
+          "cue": 2,
+          "win": 1,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 2,
+          "off_cue_b": 3,
+          "forecast": 4,
+          "always": 3,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 2,
+          "cue_frames": 2,
+          "cue_full_contexts": 2
+        }
+      }
+    },
+    "BRL-plus": {
+      "first": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_context": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "single_frame": {
+        "n": 9,
+        "cue": 0,
+        "win": 0,
+        "lost": 0,
+        "other": 0,
+        "off_cue_t": 3,
+        "off_cue_b": 3,
+        "forecast": 3,
+        "always": 3,
+        "one_sided": null,
+        "top": [
+          [
+            "البيان",
+            3
+          ],
+          [
+            "التبيان",
+            3
+          ],
+          [
+            "العرفان",
+            2
+          ],
+          [
+            "الفلاح",
+            1
+          ]
+        ],
+        "cue_contexts": 0,
+        "cue_frames": 0,
+        "cue_full_contexts": 0
+      },
+      "all_positions": {
+        "n": 179,
+        "cue": 3,
+        "win": 2,
+        "lost": 0,
+        "other": 1,
+        "off_cue_t": 11,
+        "off_cue_b": 97,
+        "forecast": 99,
+        "always": 97,
+        "one_sided": 0.25,
+        "top": [
+          [
+            "البيان",
+            97
+          ],
+          [
+            "التبيان",
+            13
+          ],
+          [
+            "العرفان",
+            10
+          ],
+          [
+            "لا",
+            4
+          ]
+        ],
+        "cue_contexts": 3,
+        "cue_frames": 3,
+        "cue_full_contexts": 3
+      },
+      "offsets": {
+        "1": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "2": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "3": {
+          "n": 9,
+          "cue": 1,
+          "win": 1,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 2,
+          "off_cue_b": 3,
+          "forecast": 4,
+          "always": 3,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "4": {
+          "n": 9,
+          "cue": 1,
+          "win": 0,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 1,
+          "cue_frames": 1,
+          "cue_full_contexts": 1
+        },
+        "5": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "6": {
+          "n": 9,
+          "cue": 0,
+          "win": 0,
+          "lost": 0,
+          "other": 0,
+          "off_cue_t": 3,
+          "off_cue_b": 3,
+          "forecast": 3,
+          "always": 3,
+          "one_sided": null,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 0,
+          "cue_frames": 0,
+          "cue_full_contexts": 0
+        },
+        "40": {
+          "n": 9,
+          "cue": 2,
+          "win": 1,
+          "lost": 0,
+          "other": 1,
+          "off_cue_t": 2,
+          "off_cue_b": 3,
+          "forecast": 4,
+          "always": 3,
+          "one_sided": 0.5,
+          "top": [
+            [
+              "البيان",
+              3
+            ],
+            [
+              "التبيان",
+              3
+            ],
+            [
+              "العرفان",
+              2
+            ],
+            [
+              "الفلاح",
+              1
+            ]
+          ],
+          "cue_contexts": 2,
+          "cue_frames": 2,
+          "cue_full_contexts": 2
+        }
+      }
+    }
+  }
+}

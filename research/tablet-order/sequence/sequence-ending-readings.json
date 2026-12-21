@@ -1,0 +1,3886 @@
+{
+  "results": {
+    "permuted": {
+      "total": 30,
+      "full1": 8,
+      "full2": 7,
+      "full_both": 7,
+      "one_short_both": 14,
+      "minimum_2_each_side": 0
+    },
+    "actual": {
+      "total": 30,
+      "full1": 9,
+      "full2": 9,
+      "full_both": 7,
+      "one_short_both": 14,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 10,
+      "full1": 5,
+      "full2": 6,
+      "full_both": 5,
+      "one_short_both": 4,
+      "minimum_2_each_side": 0
+    },
+    "extension": {
+      "total": 2,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 1,
+      "minimum_2_each_side": 1
+    },
+    "other1": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 0
+    },
+    "other2": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 0
+    },
+    "other3": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 0
+    },
+    "other4": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "3B8D11": {
+      "batch": "endings",
+      "case": "I1",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "526940696",
+          63,
+          66,
+          66,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          84,
+          93,
+          94,
+          "وميدهد"
+        ],
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ]
+      ],
+      "text": "للعاملين وميدهد ومكافات",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "For the workers, and he gives, and recompense. The conjunctions leave the phrases without a clear relation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "For the workers, and he gives, and recompense lack a continuous construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8714FC": {
+      "batch": "endings",
+      "case": "K6",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ],
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ]
+      ],
+      "text": "العظيم بينائي شود",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The Great One becomes sight. This is a figurative Persian predication with an Arabic title as subject."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Becomes a person who can see. The leading Great One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "2ACDCB": {
+      "batch": "endings",
+      "case": "T1",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00308",
+          "219009227",
+          62,
+          66,
+          66,
+          "سازند"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ]
+      ],
+      "text": "سازند نمانند للغافلين",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "May they not remain for the heedless. The preceding they make lacks a connector to that clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "They make, they do not remain, and for the heedless stand apart."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3E3D33": {
+      "batch": "endings",
+      "case": "B2",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "756968390",
+          33,
+          36,
+          36,
+          "العالمين"
+        ],
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ]
+      ],
+      "text": "العالمين العظيم للعاملين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "The Great One is for the workers. The preceding oblique worlds cannot serve as the head of Great."
+        ],
+        [
+          3,
+          2,
+          3,
+          "The Great One is for the workers. The opening The worlds has no role."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "1D2E02": {
+      "batch": "endings",
+      "case": "Tp10",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00308",
+          "219009226",
+          13,
+          14,
+          14,
+          "در"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          14,
+          15,
+          15,
+          "معرفت"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          15,
+          16,
+          16,
+          "انسانست"
+        ]
+      ],
+      "text": "در معرفت انسانست",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "It is within human knowledge. The final token incorporates the Persian copula."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Is within human understanding. The subject is implicit."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "A4B2E0": {
+      "batch": "endings",
+      "case": "I6",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "642255934",
+          73,
+          80,
+          80,
+          "يكبحر"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ]
+      ],
+      "text": "يكبحر العالمين للعاملين",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The worlds for the workers. Worlds is oblique, so the sequence can continue a larger phrase. The initial fused form is unclear."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The opening fused form does not link the worlds to for the workers."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F65023": {
+      "batch": "endings",
+      "case": "B6",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ],
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ],
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ]
+      ],
+      "text": "الحكيم الجاهلين الرفيع",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The Wise One, the ignorant, the Exalted One. The oblique plural interrupts the agreeing titles."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The wise, the ignorant, and the exalted. The singular epithets do not agree with the intervening plural."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6E2DA5": {
+      "batch": "endings",
+      "case": "J4long",
+      "role": "extension",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم الحميد",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And he denied the great, praiseworthy dawn. Both adjectives agree with dawn."
+        ],
+        [
+          3,
+          1,
+          4,
+          "And he denied the great, praiseworthy dawn."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "55A38E": {
+      "batch": "endings",
+      "case": "K3",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ],
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ],
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ]
+      ],
+      "text": "للغافلين الاعتساف العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "Great injustice is for the heedless. The fronted prepositional predicate completes the nominal clause."
+        ],
+        [
+          3,
+          1,
+          3,
+          "For the heedless there is great arbitrariness."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "AA4494": {
+      "batch": "endings",
+      "case": "Bp10",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00568",
+          "756968399",
+          13,
+          13,
+          13,
+          "عالم"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          14,
+          14,
+          14,
+          "عنايت"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          15,
+          15,
+          15,
+          "شد"
+        ]
+      ],
+      "text": "عالم عنايت شد",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "It became the realm of grace. An unwritten Persian ezafe joins realm and grace."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Became a world of grace, with the subject implicit."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "FC8DC3": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "other1",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الاصباح وانكر العظيم",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he denied the Great One. The initial dawn is unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "And he denied the Great One. The leading dawn stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "80C462": {
+      "batch": "endings",
+      "case": "K8",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "323300011",
+          58,
+          62,
+          62,
+          "الحكيم"
+        ],
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ],
+        [
+          "Kalimát",
+          "833130879",
+          93,
+          104,
+          104,
+          "الرحيم"
+        ]
+      ],
+      "text": "الحكيم شود الرحيم",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "May he become the Wise One. The Merciful One then stands without a clear role in the normal Persian order."
+        ],
+        [
+          2,
+          1,
+          2,
+          "Becomes the Wise One. The final Merciful One stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "AFB5D6": {
+      "batch": "endings",
+      "case": "B3",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ],
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ]
+      ],
+      "text": "گردد العظيم للعاملين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "The Great One is for the workers. The initial Persian become stands outside the clear Arabic clause."
+        ],
+        [
+          3,
+          2,
+          3,
+          "The Great One is for the workers. The preceding Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "245C18": {
+      "batch": "endings",
+      "case": "I6",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ],
+        [
+          "BH00053",
+          "642255934",
+          73,
+          80,
+          80,
+          "يكبحر"
+        ]
+      ],
+      "text": "للعاملين العالمين يكبحر",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "For the learned workers. The second word can be the agreeing adjective learned, with the fused final form left over."
+        ],
+        [
+          2,
+          1,
+          2,
+          "For the knowledgeable workers, reading the second word as those who know. The last fused form stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "4CACD6": {
+      "batch": "endings",
+      "case": "K2",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ],
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ],
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ]
+      ],
+      "text": "الانظار للغافلين الاعتساف",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "Respite is for the heedless. The final word for injustice has no clear role."
+        ],
+        [
+          3,
+          1,
+          2,
+          "The glances are for the heedless. Arbitrary conduct at the end stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "9D1E1F": {
+      "batch": "endings",
+      "case": "J4short",
+      "role": "extension",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم العالمين",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And he denied the great dawn. The final oblique plural for worlds lacks a governor."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And he denied the great dawn. The final worlds cannot serve as a nominative subject."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "265C5B": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "other2",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الاصباح العظيم وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "The great dawn. The following and he denied opens a new clause."
+        ],
+        [
+          2,
+          1,
+          2,
+          "The great dawn. The trailing and he denied starts a separate thought."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "98BF05": {
+      "batch": "endings",
+      "case": "B1",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "756968399",
+          36,
+          36,
+          37,
+          "والارضين"
+        ],
+        [
+          "BH00568",
+          "756968390",
+          33,
+          36,
+          36,
+          "العالمين"
+        ],
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ]
+      ],
+      "text": "والارضين العالمين العظيم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And the lands, the worlds, the Great One. The nouns and epithet do not form a clear construction."
+        ],
+        [
+          1,
+          0,
+          0,
+          "And the lands, the worlds, and the Great One. The nominal forms do not join."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C5BC46": {
+      "batch": "endings",
+      "case": "T2",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ]
+      ],
+      "text": "نمانند للغافلين خبير",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "The heedless have an expert. The preceding Persian verb can mean they do not remain and has no clear role."
+        ],
+        [
+          3,
+          2,
+          3,
+          "The heedless have someone well informed. The opening Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "9B306E": {
+      "batch": "endings",
+      "case": "Kp20",
+      "role": "prose",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          28,
+          30,
+          30,
+          "است"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          29,
+          31,
+          31,
+          "سبب"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          30,
+          32,
+          32,
+          "اكبر"
+        ]
+      ],
+      "text": "است سبب اكبر",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "A greater cause. The Persian copula precedes this noun phrase and lacks a clear subject here."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Is the greatest cause, with the Persian copula before its complement."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "A48927": {
+      "batch": "endings",
+      "case": "K7",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "833130879",
+          93,
+          104,
+          104,
+          "الرحيم"
+        ],
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ],
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ]
+      ],
+      "text": "الرحيم بينائي شود",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The Merciful One becomes sight. The Arabic title can stand as subject of the Persian clause."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Becomes a person who can see. The initial Arabic epithet stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "72EB12": {
+      "batch": "endings",
+      "case": "T1",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00308",
+          "219009227",
+          62,
+          66,
+          66,
+          "سازند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ]
+      ],
+      "text": "سازند للغافلين نمانند",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "May they make something for the heedless. The final may they not remain has no connecting particle."
+        ],
+        [
+          1,
+          0,
+          0,
+          "They make and they do not remain are separated by the Arabic for the heedless."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1CA134": {
+      "batch": "endings",
+      "case": "K7",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ],
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ],
+        [
+          "Kalimát",
+          "833130879",
+          93,
+          104,
+          104,
+          "الرحيم"
+        ]
+      ],
+      "text": "بينائي شود الرحيم",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The Merciful One becomes sight. This uses literary Persian order with the subject after the verb."
+        ],
+        [
+          2,
+          1,
+          2,
+          "Becomes a person who can see. The final Merciful One stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "35D062": {
+      "batch": "endings",
+      "case": "B5",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ],
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ],
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ]
+      ],
+      "text": "الجاهلين الحكيم گردد",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "May he become the Wise One. The preceding Arabic oblique plural for the ignorant is unintegrated."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Becomes the Wise One. The initial plural Arabic word has no role."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "136661": {
+      "batch": "endings",
+      "case": "B2",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "756968390",
+          33,
+          36,
+          36,
+          "العالمين"
+        ],
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ]
+      ],
+      "text": "العظيم العالمين للعاملين",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The worlds for the workers. The oblique worlds can be part of a larger phrase, and the preceding Great One is unattached."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Great One, the worlds, and for the workers do not form a continuous construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E0550F": {
+      "batch": "endings",
+      "case": "B7",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ],
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ],
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ]
+      ],
+      "text": "الجاهلين الرفيع الفضال",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The Exalted, Bountiful One. The initial oblique plural for the ignorant has no clear role."
+        ],
+        [
+          2,
+          2,
+          3,
+          "The exalted and exceedingly bountiful one. The preceding plural the ignorant stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "BDA528": {
+      "batch": "endings",
+      "case": "T2",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ]
+      ],
+      "text": "للغافلين نمانند خبير",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "May they not remain for the heedless. Knowledgeable has no clear role in that reading."
+        ],
+        [
+          1,
+          0,
+          0,
+          "For the heedless, they do not remain, and well informed occur without a continuous construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "81D9C0": {
+      "batch": "endings",
+      "case": "I5",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ]
+      ],
+      "text": "نشوند للعاملين العالمين",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "For the learned workers. The Arabic prepositional phrase is clear, with the Persian negative verb left over."
+        ],
+        [
+          2,
+          2,
+          3,
+          "For the knowledgeable workers, reading the last word as those who know. The leading Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "F9FC6E": {
+      "batch": "endings",
+      "case": "I2",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ],
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ],
+        [
+          "BH00053",
+          "526940696",
+          63,
+          66,
+          66,
+          "للعاملين"
+        ]
+      ],
+      "text": "ومكافات كل للعاملين",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And the rewards of all are for the workers. The prepositional phrase serves as predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And everyone's recompense is for the workers."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "AEC78B": {
+      "batch": "endings",
+      "case": "B10",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ],
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ]
+      ],
+      "text": "العظيم حكيم العميم",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "The Great One is wise. The final All-Encompassing One is unattached in this reading."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The Great One is the sage of the All-Encompassing One."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "185530": {
+      "batch": "endings",
+      "case": "B9",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ],
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ]
+      ],
+      "text": "الفضال العظيم حكيم",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The great Bountiful One is wise. The final indefinite adjective supplies the predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The greatly bountiful one is wise."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "0FBEAC": {
+      "batch": "endings",
+      "case": "I2",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940696",
+          63,
+          66,
+          66,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ],
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ]
+      ],
+      "text": "للعاملين ومكافات كل",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "And the recompense of all. For the workers precedes the conjunction without a clear link to it."
+        ],
+        [
+          2,
+          2,
+          3,
+          "And everyone's recompense. The opening for the workers stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "F3C572": {
+      "batch": "endings",
+      "case": "I3",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ],
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ],
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ]
+      ],
+      "text": "ومكافات كل نشوند",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "And the recompense of all. The following negative Persian become would need a clear subject to complete that reading."
+        ],
+        [
+          2,
+          1,
+          2,
+          "And everyone's recompense. The final plural verb does not attach naturally."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "89788C": {
+      "batch": "endings",
+      "case": "B8",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ],
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ],
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ]
+      ],
+      "text": "الرفيع الفضال العظيم",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The exalted, bountiful, great one. These can read as a head and agreeing epithets."
+        ],
+        [
+          2,
+          1,
+          3,
+          "The exalted, exceedingly bountiful and great one."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "D995DA": {
+      "batch": "endings",
+      "case": "K5",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ],
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ]
+      ],
+      "text": "العظيم بينائي العظيم",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The sight of the Great One. The first Great One has no clear role in this Persian ezafe phrase."
+        ],
+        [
+          2,
+          2,
+          3,
+          "The Great One's sight, using Persian ezafe. The opening epithet stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "458FFC": {
+      "batch": "endings",
+      "case": "K2",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ],
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ]
+      ],
+      "text": "الاعتساف للغافلين الانظار",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "Injustice is for the heedless. The final word for respite or gazes is unattached."
+        ],
+        [
+          3,
+          1,
+          2,
+          "Arbitrary conduct is for the heedless. The final glances stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "234845": {
+      "batch": "endings",
+      "case": "B12",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "658554342",
+          26,
+          28,
+          28,
+          "للعاملين"
+        ],
+        [
+          "BH00568",
+          "658554341",
+          74,
+          81,
+          81,
+          "بحر"
+        ],
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ]
+      ],
+      "text": "للعاملين بحر العميم",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "For the workers there is a sea of the All-Encompassing One. The fronted phrase serves as predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The workers have the sea of the All-Encompassing One."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "89FF05": {
+      "batch": "endings",
+      "case": "B5",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ],
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ],
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ]
+      ],
+      "text": "گردد الحكيم الجاهلين",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Become, the Wise One, the ignorant. The oblique plural has no clear role with the adjacent title."
+        ],
+        [
+          2,
+          1,
+          2,
+          "Becomes the Wise One, with the Persian verb first. The ignorant ones stands apart."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "FC1028": {
+      "batch": "endings",
+      "case": "T3",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ]
+      ],
+      "text": "است نمانند خبير",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "A copula, a form meaning they do not remain, and knowledgeable. The order gives no clear Persian clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Is, they do not remain, and well informed occur without a continuous construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "72199F": {
+      "batch": "endings",
+      "case": "Ip20",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00053",
+          "526940695",
+          23,
+          25,
+          25,
+          "حرمت"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          24,
+          26,
+          26,
+          "دين"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          25,
+          27,
+          27,
+          "را"
+        ]
+      ],
+      "text": "حرمت دين را",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The sanctity of religion. The Persian object marker makes this an open fragment awaiting its verb."
+        ],
+        [
+          2,
+          1,
+          3,
+          "The sanctity of religion, marked as a Persian direct object."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "C0CECF": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "other3",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العظيم وانكر الاصباح",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he denied the dawn. The preceding Great One is left hanging before the conjunction."
+        ],
+        [
+          3,
+          2,
+          3,
+          "And he denied the dawn. The initial epithet stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "FE6815": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "other4",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العظيم الاصباح وانكر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The Great One, the dawn, and he denied. The epithets and nouns do not attach in this order."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The great, the dawn, and and he denied occur without a natural construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8A8537": {
+      "batch": "endings",
+      "case": "B4",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ],
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ],
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ]
+      ],
+      "text": "گردد للعاملين الحكيم",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "The Wise One is for the workers. The initial Persian become has no clear role in the Arabic construction."
+        ],
+        [
+          3,
+          2,
+          3,
+          "For the workers is the Wise One. The opening Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "BEA0EE": {
+      "batch": "endings",
+      "case": "B11",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "658554341",
+          74,
+          81,
+          81,
+          "بحر"
+        ],
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ],
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ]
+      ],
+      "text": "بحر العميم حكيم",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "A sea of the All-Encompassing One. The trailing wise stands outside this genitive phrase."
+        ],
+        [
+          2,
+          1,
+          2,
+          "The sea of the All-Encompassing One. The final wise is left outside the phrase."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "94F422": {
+      "batch": "endings",
+      "case": "I1",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940695",
+          84,
+          93,
+          94,
+          "وميدهد"
+        ],
+        [
+          "BH00053",
+          "526940696",
+          63,
+          66,
+          66,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ]
+      ],
+      "text": "وميدهد للعاملين ومكافات",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "And he gives to the workers. The gift is open, and the following and recompense does not supply it directly."
+        ],
+        [
+          1,
+          0,
+          0,
+          "And he gives, for the workers, and recompense. The final conjunction leaves the noun unattached."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C65BC8": {
+      "batch": "endings",
+      "case": "I5",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ],
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ]
+      ],
+      "text": "للعاملين نشوند العالمين",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "May they not become for the workers. The final Arabic oblique form for worlds is left over."
+        ],
+        [
+          1,
+          0,
+          0,
+          "For the workers, they do not become, and the worlds occur without a continuous construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "377E22": {
+      "batch": "endings",
+      "case": "K3",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ],
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ]
+      ],
+      "text": "العظيم الاعتساف للغافلين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "Injustice is for the heedless. The first Great One is unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "Arbitrary conduct is for the heedless. The initial epithet stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "0A25CE": {
+      "batch": "endings",
+      "case": "B7",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ],
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ],
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ]
+      ],
+      "text": "الفضال الجاهلين الرفيع",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The Bountiful One, the ignorant, the Exalted One. The oblique plural interrupts the agreeing titles."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The bountiful, the ignorant, and the lofty. The singular epithets do not agree with the intervening plural."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "804A36": {
+      "batch": "endings",
+      "case": "Jp20",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          23,
+          24,
+          24,
+          "اوست"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          24,
+          25,
+          25,
+          "مكلم"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          25,
+          26,
+          26,
+          "طور"
+        ]
+      ],
+      "text": "اوست مكلم طور",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "He is the speaker of the Mount. The Persian pronoun and copula take the following title as predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "It is he who speaks at Mount Tur."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "84F160": {
+      "batch": "endings",
+      "case": "K5",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ]
+      ],
+      "text": "العظيم العظيم بينائي",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "The Great, Great One. The repeated title can emphasize the first, with sight left unattached."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A repeated Arabic Great One followed by Persian sight."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F8BD01": {
+      "batch": "endings",
+      "case": "Jp10",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          13,
+          13,
+          13,
+          "بوده"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          14,
+          14,
+          15,
+          "ومعرفت"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          15,
+          16,
+          16,
+          "سلطان"
+        ]
+      ],
+      "text": "بوده ومعرفت سلطان",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "And knowledge of the sovereign. The opening been has no clear role in the genitive phrase."
+        ],
+        [
+          2,
+          2,
+          3,
+          "And knowledge of the sovereign. The opening has been stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "A10177": {
+      "batch": "endings",
+      "case": "I3",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "526940697",
+          32,
+          36,
+          37,
+          "ومكافات"
+        ],
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ],
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ]
+      ],
+      "text": "ومكافات نشوند كل",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "And may they not be punished. The Persian passive is complete, with all left over in ordinary word order."
+        ],
+        [
+          2,
+          1,
+          2,
+          "And they are not punished. The final all does not attach naturally."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "CA9442": {
+      "batch": "endings",
+      "case": "K8",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ],
+        [
+          "Kalimát",
+          "833130879",
+          93,
+          104,
+          104,
+          "الرحيم"
+        ],
+        [
+          "Kalimát",
+          "323300011",
+          58,
+          62,
+          62,
+          "الحكيم"
+        ]
+      ],
+      "text": "شود الرحيم الحكيم",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The Merciful, Wise One. The initial becomes has no clear subject and complement in that reading."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Becomes the Merciful, Wise One, with the Persian verb first and the subject implicit."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "090B01": {
+      "batch": "endings",
+      "case": "Ip10",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00053",
+          "526940695",
+          13,
+          13,
+          13,
+          "كلمه"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          14,
+          14,
+          14,
+          "عليا"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          15,
+          15,
+          15,
+          "نطق"
+        ]
+      ],
+      "text": "كلمه عليا نطق",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "A supreme word. The next word can mean speech or spoke, with no clear attachment here."
+        ],
+        [
+          2,
+          1,
+          2,
+          "A sublime word. The final utterance stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "60F792": {
+      "batch": "endings",
+      "case": "B11",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ],
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ],
+        [
+          "BH00568",
+          "658554341",
+          74,
+          81,
+          81,
+          "بحر"
+        ]
+      ],
+      "text": "حكيم العميم بحر",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The sage of the All-Encompassing One is a sea. Sea can be a figurative nominal predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The sage of the All-Encompassing One is a sea."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "02E093": {
+      "batch": "endings",
+      "case": "I4",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ],
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ]
+      ],
+      "text": "كل نشوند للعاملين",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "May all not become. The resulting state is unspecified, and for the workers does not clearly supply it."
+        ],
+        [
+          1,
+          0,
+          0,
+          "All, they do not become, and for the workers do not form a continuous reading."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "A953D9": {
+      "batch": "endings",
+      "case": "T3",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ],
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ]
+      ],
+      "text": "نمانند خبير است",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "He is knowledgeable. The preceding Persian form can mean they do not remain and is unintegrated."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Is well informed. The preceding plural verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "72B1BB": {
+      "batch": "endings",
+      "case": "Bp20",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00568",
+          "756968399",
+          23,
+          23,
+          23,
+          "الكريم"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          24,
+          24,
+          24,
+          "ذو"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          25,
+          25,
+          25,
+          "الفضل"
+        ]
+      ],
+      "text": "الكريم ذو الفضل",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The generous one possesses bounty. The expression possessor of bounty can serve as the nominal predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The generous one possesses bounty."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "C052D3": {
+      "batch": "endings",
+      "case": "B9",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ],
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ],
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ]
+      ],
+      "text": "حكيم الفضال العظيم",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "A sage of the great Bountiful One. The final two words can form the genitive dependent."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Sage of the greatly bountiful and great one."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "A9190D": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And he denied the great dawn. The adjective agrees with dawn."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And he denied the great dawn."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "CF5FE3": {
+      "batch": "endings",
+      "case": "B12",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ],
+        [
+          "BH00568",
+          "658554341",
+          74,
+          81,
+          81,
+          "بحر"
+        ],
+        [
+          "BH00568",
+          "658554342",
+          26,
+          28,
+          28,
+          "للعاملين"
+        ]
+      ],
+      "text": "العميم بحر للعاملين",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "The All-Encompassing One is a sea for the workers. Sea serves as a figurative predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "The All-Encompassing One is a sea for the workers."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "A2AF3D": {
+      "batch": "endings",
+      "case": "B4",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ],
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ],
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ]
+      ],
+      "text": "للعاملين گردد الحكيم",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "May it become for the workers. The prepositional complement can go with the Persian verb, with the Wise One left over."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Becomes the Wise One, with the Persian verb first. The opening Arabic phrase stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        2
+      ]
+    },
+    "BC024C": {
+      "batch": "endings",
+      "case": "K4",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ],
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ]
+      ],
+      "text": "الاعتساف العظيم العظيم",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The great, great injustice. The second adjective can repeat the first for emphasis."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Great, great arbitrariness, with the adjective repeated for emphasis."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "8B9794": {
+      "batch": "endings",
+      "case": "Tp20",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00308",
+          "219009226",
+          23,
+          27,
+          28,
+          "وعزت"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          24,
+          29,
+          30,
+          "وثروت"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          25,
+          31,
+          32,
+          "وفقر"
+        ]
+      ],
+      "text": "وعزت وثروت وفقر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And honor, and wealth, and poverty. This is a coordinated list of nouns."
+        ],
+        [
+          1,
+          0,
+          0,
+          "A coordinated list of honor, wealth, and poverty."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2E9867": {
+      "batch": "endings",
+      "case": "K4",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189457",
+          61,
+          73,
+          73,
+          "الاعتساف"
+        ],
+        [
+          "Kalimát",
+          "505189458",
+          125,
+          144,
+          144,
+          "العظيم"
+        ]
+      ],
+      "text": "العظيم الاعتساف العظيم",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The great injustice. The first Great One does not join the noun and its adjective."
+        ],
+        [
+          2,
+          2,
+          3,
+          "Great arbitrariness. The preceding Great One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "1067F9": {
+      "batch": "endings",
+      "case": "K6",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189450",
+          88,
+          98,
+          98,
+          "بينائي"
+        ],
+        [
+          "Kalimát",
+          "505189459",
+          110,
+          116,
+          116,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "833130873",
+          37,
+          42,
+          42,
+          "شود"
+        ]
+      ],
+      "text": "بينائي العظيم شود",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "It becomes the sight of the Great One. A Persian ezafe connects sight to the title."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Becomes the Great One's sight, with the subject implicit."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "8916C4": {
+      "batch": "endings",
+      "case": "Kp10",
+      "role": "prose",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          18,
+          20,
+          20,
+          "متين"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          19,
+          21,
+          21,
+          "از"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          20,
+          22,
+          22,
+          "براي"
+        ]
+      ],
+      "text": "متين از براي",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "For the sake of. The Persian prepositional expression is open at the right edge, and steadfast has no clear role."
+        ],
+        [
+          2,
+          2,
+          3,
+          "For, using the Persian compound preposition with its complement open. The preceding firm stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "6405AA": {
+      "batch": "endings",
+      "case": "K1",
+      "role": "permuted",
+      "loci": [
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ]
+      ],
+      "text": "للغافلين الانظار ونيستند",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "For the heedless there is respite. The following and they are not opens an incomplete Persian clause."
+        ],
+        [
+          3,
+          1,
+          2,
+          "For the heedless are the glances. The trailing Persian and they are not stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "391CF2": {
+      "batch": "endings",
+      "case": "B6",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ],
+        [
+          "BH00568",
+          "401051277",
+          23,
+          25,
+          25,
+          "الجاهلين"
+        ],
+        [
+          "BH00568",
+          "401051276",
+          27,
+          28,
+          28,
+          "الحكيم"
+        ]
+      ],
+      "text": "الرفيع الجاهلين الحكيم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The Exalted One, the ignorant, the Wise One. The oblique plural cannot serve as an agreeing modifier."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The lofty, the ignorant, and the wise. The singular epithets do not agree with the intervening plural."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C295DD": {
+      "batch": "endings",
+      "case": "J1",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر العظيم الاصباح",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And the Great One denied the dawn. This is a normal verb, subject, and object order in Arabic."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And the Great One denied the dawn."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "0CDEC7": {
+      "batch": "endings",
+      "case": "B8",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "879464074",
+          10,
+          10,
+          10,
+          "الفضال"
+        ],
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "401051278",
+          51,
+          58,
+          58,
+          "الرفيع"
+        ]
+      ],
+      "text": "الفضال العظيم الرفيع",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The great, exalted Bountiful One. The two adjectives agree with the title."
+        ],
+        [
+          2,
+          1,
+          3,
+          "The exceedingly bountiful, great and exalted one."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "8EEDAC": {
+      "batch": "endings",
+      "case": "K1",
+      "role": "actual",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ],
+        [
+          "Kalimát",
+          "505189454",
+          51,
+          54,
+          54,
+          "للغافلين"
+        ]
+      ],
+      "text": "ونيستند الانظار للغافلين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "Respite is for the heedless. The preceding Persian and they are not lacks a clear attachment."
+        ],
+        [
+          3,
+          2,
+          3,
+          "The glances are for the heedless. The opening and they are not stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "B3EFB7": {
+      "batch": "endings",
+      "case": "B3",
+      "role": "actual",
+      "loci": [
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "401051272",
+          36,
+          38,
+          38,
+          "للعاملين"
+        ],
+        [
+          "BH00568",
+          "401051275",
+          21,
+          23,
+          23,
+          "گردد"
+        ]
+      ],
+      "text": "العظيم للعاملين گردد",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "The Great One is for the workers. The Persian become follows a self-contained Arabic clause."
+        ],
+        [
+          3,
+          1,
+          2,
+          "The Great One is for the workers. The trailing Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "E4B38B": {
+      "batch": "endings",
+      "case": "I4",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00053",
+          "526940699",
+          71,
+          81,
+          81,
+          "نشوند"
+        ],
+        [
+          "BH00053",
+          "526940698",
+          23,
+          27,
+          27,
+          "كل"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          95,
+          105,
+          105,
+          "للعاملين"
+        ]
+      ],
+      "text": "نشوند كل للعاملين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "All are for the workers. The preceding negative Persian become lies outside this Arabic nominal clause."
+        ],
+        [
+          3,
+          2,
+          3,
+          "Everything is for the workers. The leading Persian verb stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "5C32A2": {
+      "batch": "endings",
+      "case": "B10",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "879464076",
+          26,
+          29,
+          29,
+          "حكيم"
+        ],
+        [
+          "BH00568",
+          "879464075",
+          18,
+          19,
+          19,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "879464078",
+          37,
+          40,
+          40,
+          "العميم"
+        ]
+      ],
+      "text": "حكيم العظيم العميم",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "A sage of the Great, All-Encompassing One. The two definite epithets belong together under the genitive."
+        ],
+        [
+          2,
+          1,
+          3,
+          "Sage of the Great, All-Encompassing One."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "F255F4": {
+      "batch": "endings",
+      "case": "B1",
+      "role": "permuted",
+      "loci": [
+        [
+          "BH00568",
+          "756968390",
+          33,
+          36,
+          36,
+          "العالمين"
+        ],
+        [
+          "BH00568",
+          "401051271",
+          66,
+          72,
+          72,
+          "العظيم"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          36,
+          36,
+          37,
+          "والارضين"
+        ]
+      ],
+      "text": "العالمين العظيم والارضين",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The worlds, the Great One, and the lands. Great fails to agree with worlds as its adjective."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The worlds, the Great One, and the lands form a loose series."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

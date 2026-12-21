@@ -1,0 +1,83 @@
+{
+  "alignment": {
+    "both_focal": 3,
+    "counts": {
+      "span150_changed": 9311,
+      "span150_changed_blocks": 1084,
+      "span150_reverse": 2042,
+      "span150_reverse_blocks": 213,
+      "span150_same": 4478,
+      "span150_same_blocks": 682,
+      "span40_changed": 2037,
+      "span40_changed_blocks": 603,
+      "span40_reverse": 378,
+      "span40_reverse_blocks": 130,
+      "span40_same": 1453,
+      "span40_same_blocks": 423
+    },
+    "distinct_types": {
+      "BB": 1158,
+      "BH": 657
+    },
+    "shared_names": 376
+  },
+  "pair_counts": {
+    "all_BB": {
+      "allows_interior": 9,
+      "different_types": 1973,
+      "interior_only": 8,
+      "occurrences": 3424,
+      "occurrences_interior": 11,
+      "occurrences_one_letter": 15,
+      "one_letter_types": 13,
+      "shared_reverse_types": 9,
+      "shared_same_types": 96,
+      "types": 2021
+    },
+    "all_BH": {
+      "allows_interior": 6,
+      "different_types": 1761,
+      "interior_only": 6,
+      "occurrences": 4319,
+      "occurrences_interior": 14,
+      "occurrences_one_letter": 16,
+      "one_letter_types": 8,
+      "types": 1773
+    },
+    "suffix_BB": {
+      "allows_interior": 1,
+      "different_types": 27,
+      "interior_only": 1,
+      "occurrences": 27,
+      "occurrences_interior": 1,
+      "occurrences_one_letter": 2,
+      "one_letter_types": 2,
+      "shared_reverse_types": 1,
+      "shared_same_types": 2,
+      "types": 27
+    },
+    "suffix_BH": {
+      "allows_interior": 1,
+      "different_types": 18,
+      "interior_only": 1,
+      "occurrences": 18,
+      "occurrences_interior": 1,
+      "occurrences_one_letter": 1,
+      "one_letter_types": 1,
+      "types": 18
+    }
+  },
+  "sums": {
+    "السر": 291,
+    "السرين": 351,
+    "السطر": 300,
+    "السطرين": 360,
+    "بالسرين": 353,
+    "سر": 260,
+    "سرين": 320,
+    "سطر": 269,
+    "سطرين": 329,
+    "ط": 9,
+    "في": 90
+  }
+}

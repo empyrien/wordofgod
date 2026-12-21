@@ -1,0 +1,7300 @@
+{
+  "records": {
+    "AB": 10902,
+    "BB": 651,
+    "BH": 11677,
+    "BRL": 14,
+    "ET": 164,
+    "INBA": 27,
+    "SA": 150,
+    "SK": 149
+  },
+  "results": {
+    "AB": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "ledgers": {
+          "none": 39
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "n": 39,
+        "near": {
+          "contexts": 2,
+          "n": 20,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 2,
+            "win": 0
+          },
+          "right": 2,
+          "works": 20
+        },
+        "outside_hit": {
+          "loss": 3,
+          "p": 0.65625,
+          "right": 3,
+          "win": 3
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "sun_only": {
+          "اشرقت": 1,
+          "انتهي": 1,
+          "بزغت": 1,
+          "فديت": 1,
+          "كورت": 2
+        },
+        "table": {
+          "+ ادرك": 1,
+          "+ ارسل": 3,
+          "+ اشرقت": 2,
+          "+ ان": 1,
+          "+ انتهي": 1,
+          "+ بزغت": 1,
+          "+ سطعت": 3,
+          "+ فتح": 1,
+          "+ فديت": 1,
+          "+ كورت": 3,
+          "- استشرق": 1,
+          "- اشتد": 1,
+          "- اشرق": 1,
+          "- اطلعت": 1,
+          "- انتشر": 1,
+          "- ثارت": 1,
+          "- جائهم": 1,
+          "- حسن": 1,
+          "- خسف": 1,
+          "- خضعت": 1,
+          "- ساح": 1,
+          "- سمعت": 2,
+          "- شهد": 1,
+          "- صعد": 1,
+          "- طووا": 1,
+          "- عاد": 1,
+          "- عبدت": 1,
+          "- قال": 1,
+          "- هاج": 1,
+          "- هوي": 1,
+          "- وصل": 1
+        },
+        "works": 39
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1
+        },
+        "works": 1
+      }
+    },
+    "BB": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 69
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 69,
+        "near": {
+          "contexts": 0,
+          "n": 48,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 48
+        },
+        "outside_hit": {
+          "loss": 1,
+          "p": 0.75,
+          "right": 1,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1,
+          "اضاء": 1,
+          "خلقها": 1,
+          "رفعت": 1,
+          "طلعت": 4,
+          "ظهورها": 1,
+          "غربت": 2,
+          "لو": 1,
+          "ما": 1,
+          "و": 1
+        },
+        "table": {
+          "+ اتصل": 1,
+          "+ اشار": 1,
+          "+ اشرقت": 1,
+          "+ اضاء": 1,
+          "+ اقبلت": 1,
+          "+ اودعت": 1,
+          "+ حارب": 1,
+          "+ خلقها": 1,
+          "+ ذلك": 1,
+          "+ رفعت": 1,
+          "+ طلعت": 4,
+          "+ ظهرت": 2,
+          "+ ظهورها": 1,
+          "+ عرفو": 1,
+          "+ غربت": 2,
+          "+ قد": 1,
+          "+ قرئها": 1,
+          "+ كان": 1,
+          "+ كنت": 1,
+          "+ لو": 1,
+          "+ ما": 1,
+          "+ نزل": 2,
+          "+ نزلت": 3,
+          "+ نزلناها": 1,
+          "+ نسوا": 1,
+          "+ و": 1,
+          "- اجملته": 1,
+          "- احاط": 1,
+          "- احتجب": 1,
+          "- احصيته": 1,
+          "- احطت": 1,
+          "- استقرت": 1,
+          "- اشرقته": 1,
+          "- افل": 1,
+          "- بدئنا": 1,
+          "- تجلت": 1,
+          "- تجلي": 1,
+          "- تحقق": 1,
+          "- تعظمت": 1,
+          "- تغني": 1,
+          "- تلك": 1,
+          "- جعل": 1,
+          "- حمل": 1,
+          "- خلق": 1,
+          "- خلقت": 1,
+          "- خلقته": 2,
+          "- خلقه": 1,
+          "- ذلك": 1,
+          "- شابه": 1,
+          "- ظهرت": 1,
+          "- علم": 1,
+          "- كل": 1,
+          "- كنت": 1,
+          "- لايقدر": 1,
+          "- مننت": 1,
+          "- نفس": 1,
+          "- هوي": 1,
+          "- وصف": 2,
+          "- وصفت": 1
+        },
+        "works": 69
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      }
+    },
+    "BH": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 33,
+        "inside_hit": {
+          "loss": 2,
+          "p": 0.019287109375,
+          "right": 25,
+          "win": 10
+        },
+        "ledgers": {
+          "horizon": 5,
+          "horizon ranks_main ranks_spacing": 2,
+          "horizon ranks_spacing": 1,
+          "none": 22,
+          "predictions": 2,
+          "predictions ranks_spacing": 2,
+          "ranks_main": 1,
+          "ranks_main ranks_spacing": 2,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 2,
+          "p": 0.01123046875,
+          "right": 24,
+          "win": 11
+        },
+        "minus": {
+          "loss": 2,
+          "p": 0.00020122528076171875,
+          "right": 17,
+          "win": 18
+        },
+        "n": 41,
+        "near": {
+          "contexts": 19,
+          "n": 24,
+          "near_hit": {
+            "loss": 2,
+            "p": 0.6875,
+            "right": 19,
+            "win": 2
+          },
+          "right": 19,
+          "works": 24
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 2.384185791015625e-07,
+          "right": 11,
+          "win": 22
+        },
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 18,
+          "win": 15
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 33,
+        "sun_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 33,
+          "win": 2
+        },
+        "sun_only": {
+          "اشرقت": 16
+        },
+        "table": {
+          "+ اشرق": 2,
+          "+ اشرقت": 18,
+          "- اشرق": 15,
+          "- اشرقناه": 1,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1,
+          "- غاب": 1,
+          "- كان": 1
+        },
+        "works": 41
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 33,
+        "inside_hit": {
+          "loss": 2,
+          "p": 0.019287109375,
+          "right": 25,
+          "win": 10
+        },
+        "ledgers": {
+          "horizon": 5,
+          "horizon ranks_main ranks_spacing": 2,
+          "horizon ranks_spacing": 1,
+          "none": 22,
+          "predictions": 2,
+          "predictions ranks_spacing": 2,
+          "ranks_main": 1,
+          "ranks_main ranks_spacing": 2,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 2,
+          "p": 0.01123046875,
+          "right": 24,
+          "win": 11
+        },
+        "minus": {
+          "loss": 2,
+          "p": 0.00020122528076171875,
+          "right": 17,
+          "win": 18
+        },
+        "n": 41,
+        "near": {
+          "contexts": 19,
+          "n": 24,
+          "near_hit": {
+            "loss": 2,
+            "p": 0.6875,
+            "right": 19,
+            "win": 2
+          },
+          "right": 19,
+          "works": 24
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 2.384185791015625e-07,
+          "right": 11,
+          "win": 22
+        },
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 18,
+          "win": 15
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 33,
+        "sun_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 33,
+          "win": 2
+        },
+        "sun_only": {
+          "اشرقت": 16
+        },
+        "table": {
+          "+ اشرق": 2,
+          "+ اشرقت": 18,
+          "- اشرق": 15,
+          "- اشرقناه": 1,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1,
+          "- غاب": 1,
+          "- كان": 1
+        },
+        "works": 41
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 19,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 14,
+          "win": 5
+        },
+        "ledgers": {
+          "none": 22
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 10,
+          "win": 9
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.000244140625,
+          "right": 7,
+          "win": 12
+        },
+        "n": 22,
+        "near": {
+          "contexts": 12,
+          "n": 14,
+          "near_hit": {
+            "loss": 0,
+            "p": 0.5,
+            "right": 11,
+            "win": 1
+          },
+          "right": 12,
+          "works": 14
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.000244140625,
+          "right": 7,
+          "win": 12
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 12,
+          "win": 7
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 19,
+        "sun_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 18,
+          "win": 1
+        },
+        "sun_only": {
+          "اشرقت": 11
+        },
+        "table": {
+          "+ اشرقت": 12,
+          "- اشرق": 7,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1
+        },
+        "works": 22
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 17,
+        "inside_hit": {
+          "loss": 2,
+          "p": 0.0546875,
+          "right": 11,
+          "win": 8
+        },
+        "ledgers": {
+          "horizon": 4,
+          "horizon ranks_main ranks_spacing": 1,
+          "horizon ranks_spacing": 1,
+          "none": 11,
+          "predictions": 2,
+          "predictions ranks_spacing": 1,
+          "ranks_main": 1,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 17,
+          "win": 2
+        },
+        "minus": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 17,
+          "win": 2
+        },
+        "n": 25,
+        "near": {
+          "contexts": 10,
+          "n": 15,
+          "near_hit": {
+            "loss": 2,
+            "p": 0.6875,
+            "right": 10,
+            "win": 2
+          },
+          "right": 10,
+          "works": 15
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 1,
+          "win": 16
+        },
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 2,
+          "win": 15
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 17,
+        "sun_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 17,
+          "win": 2
+        },
+        "sun_only": {},
+        "table": {
+          "+ اشرق": 2,
+          "+ اشرقت": 2,
+          "- اشرق": 15,
+          "- اشرقناه": 1,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1,
+          "- غاب": 1,
+          "- كان": 1
+        },
+        "works": 25
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 33,
+        "inside_hit": {
+          "loss": 2,
+          "p": 0.019287109375,
+          "right": 25,
+          "win": 10
+        },
+        "ledgers": {
+          "horizon": 5,
+          "horizon ranks_main ranks_spacing": 2,
+          "horizon ranks_spacing": 1,
+          "none": 22,
+          "predictions": 2,
+          "predictions ranks_spacing": 2,
+          "ranks_main": 1,
+          "ranks_main ranks_spacing": 2,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 2,
+          "p": 0.01123046875,
+          "right": 24,
+          "win": 11
+        },
+        "minus": {
+          "loss": 2,
+          "p": 0.00020122528076171875,
+          "right": 17,
+          "win": 18
+        },
+        "n": 41,
+        "near": {
+          "contexts": 19,
+          "n": 24,
+          "near_hit": {
+            "loss": 2,
+            "p": 0.6875,
+            "right": 19,
+            "win": 2
+          },
+          "right": 19,
+          "works": 24
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 2.384185791015625e-07,
+          "right": 11,
+          "win": 22
+        },
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 18,
+          "win": 15
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 33,
+        "sun_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 33,
+          "win": 2
+        },
+        "sun_only": {
+          "اشرقت": 16
+        },
+        "table": {
+          "+ اشرق": 2,
+          "+ اشرقت": 18,
+          "- اشرق": 15,
+          "- اشرقناه": 1,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1,
+          "- غاب": 1,
+          "- كان": 1
+        },
+        "works": 41
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {
+          "none": 2
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 2,
+        "near": {
+          "contexts": 0,
+          "n": 2,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 2
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اتي": 2
+        },
+        "works": 2
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 16,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 14,
+          "win": 2
+        },
+        "ledgers": {
+          "horizon": 1,
+          "horizon ranks_main ranks_spacing": 1,
+          "none": 11,
+          "predictions ranks_spacing": 1,
+          "ranks_main ranks_spacing": 2
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.001953125,
+          "right": 7,
+          "win": 9
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "win": 16
+        },
+        "n": 16,
+        "near": {
+          "contexts": 9,
+          "n": 9,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 9,
+            "win": 0
+          },
+          "right": 9,
+          "works": 9
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 10,
+          "win": 6
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 16,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 16,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 16,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 16
+        },
+        "table": {
+          "+ اشرقت": 16
+        },
+        "works": 16
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 51,
+        "inside_hit": {
+          "loss": 7,
+          "p": 0.03195732831954956,
+          "right": 41,
+          "win": 17
+        },
+        "ledgers": {
+          "horizon": 4,
+          "horizon ranks_main ranks_spacing": 2,
+          "horizon ranks_spacing": 1,
+          "none": 457,
+          "predictions": 1,
+          "predictions ranks_spacing": 2,
+          "ranks_main": 1,
+          "ranks_main ranks_spacing": 2,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 7,
+          "p": 0.03195732831954956,
+          "right": 41,
+          "win": 17
+        },
+        "minus": {
+          "loss": 7,
+          "p": 0.00015627557877451181,
+          "right": 29,
+          "win": 29
+        },
+        "n": 474,
+        "near": {
+          "contexts": 30,
+          "n": 315,
+          "near_hit": {
+            "loss": 3,
+            "p": 0.65625,
+            "right": 30,
+            "win": 3
+          },
+          "right": 30,
+          "works": 315
+        },
+        "outside_hit": {
+          "loss": 109,
+          "p": 0.9999999999928079,
+          "right": 128,
+          "win": 32
+        },
+        "plus": {
+          "loss": 6,
+          "p": 0.0018595829606056213,
+          "right": 35,
+          "win": 22
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 51,
+        "sun_hit": {
+          "loss": 7,
+          "p": 0.9453125,
+          "right": 55,
+          "win": 3
+        },
+        "sun_only": {
+          "ارتفعت": 1,
+          "استضائت": 1,
+          "اشرقت": 26,
+          "خلقها": 1,
+          "رقم": 2,
+          "طلعت": 2,
+          "ظهرا": 1,
+          "ظهرت": 1,
+          "غابت": 6,
+          "فزت": 2,
+          "قام": 1
+        },
+        "table": {
+          "+ اتي": 22,
+          "+ احاطت": 1,
+          "+ اخذت": 1,
+          "+ اخذهم": 1,
+          "+ ارتفعت": 1,
+          "+ استضائت": 1,
+          "+ اشرق": 7,
+          "+ اشرقت": 29,
+          "+ اعرض": 4,
+          "+ اقبل": 1,
+          "+ اقبلت": 1,
+          "+ الذي": 1,
+          "+ انار": 4,
+          "+ انصعق": 1,
+          "+ انفضوا": 1,
+          "+ انفقت": 1,
+          "+ بلغ": 1,
+          "+ تجلت": 1,
+          "+ تم": 1,
+          "+ توجه": 1,
+          "+ حضر": 1,
+          "+ خسروا": 1,
+          "+ خلقتم": 1,
+          "+ خلقها": 1,
+          "+ دخلت": 2,
+          "+ ذكر": 1,
+          "+ راي": 1,
+          "+ رقم": 3,
+          "+ سمعنا": 1,
+          "+ صعد": 1,
+          "+ طلعت": 2,
+          "+ ظهر": 12,
+          "+ ظهرا": 1,
+          "+ ظهرت": 1,
+          "+ عرفنا": 1,
+          "+ علمناك": 1,
+          "+ غابت": 6,
+          "+ فاح": 1,
+          "+ فاستقم": 1,
+          "+ فتح": 1,
+          "+ فزت": 4,
+          "+ قام": 1,
+          "+ كان": 4,
+          "+ كانوا": 1,
+          "+ ما": 1,
+          "+ مرت": 1,
+          "+ ناحت": 1,
+          "+ نزلت": 1,
+          "+ نسخ": 1,
+          "+ نكرر": 1,
+          "+ وجدت": 2,
+          "+ ورد": 1,
+          "+ يرون": 1,
+          "+ يمشي": 1,
+          "- ابتلي": 1,
+          "- اتاكم": 1,
+          "- اتت": 1,
+          "- اتخذ": 1,
+          "- اتي": 8,
+          "- احاطت": 1,
+          "- احاطتنا": 1,
+          "- احاطته": 4,
+          "- احمر": 1,
+          "- احيا": 1,
+          "- اخبركم": 1,
+          "- اختارها": 1,
+          "- اخذت": 1,
+          "- اخذتكم": 1,
+          "- اخذته": 1,
+          "- اخذهم": 1,
+          "- اخرج": 1,
+          "- اذناك": 2,
+          "- ارتد": 1,
+          "- ارتفع": 2,
+          "- ارسل": 1,
+          "- ارسلنا": 1,
+          "- استكبر": 1,
+          "- استوي": 2,
+          "- اسمعني": 1,
+          "- اشتعلت": 1,
+          "- اشرق": 22,
+          "- اشرقت": 6,
+          "- اشرقناه": 1,
+          "- اظلم": 1,
+          "- اعرض": 27,
+          "- اعرضوا": 1,
+          "- الذي": 9,
+          "- الغفلة": 1,
+          "- ان": 1,
+          "- انار": 1,
+          "- انتهي": 1,
+          "- انزلنا": 1,
+          "- انس": 1,
+          "- انشد": 1,
+          "- انصعق": 1,
+          "- اهتدي": 1,
+          "- اهتز": 2,
+          "- بدا": 1,
+          "- بدل": 1,
+          "- بزغ": 1,
+          "- بشر": 1,
+          "- بعث": 1,
+          "- بعثناكم": 1,
+          "- بلغ": 1,
+          "- تجلي": 1,
+          "- تحركت": 1,
+          "- تحسب": 1,
+          "- تشرفا": 1,
+          "- تضعون": 1,
+          "- تضوع": 1,
+          "- تغير": 1,
+          "- تكلم": 1,
+          "- تم": 6,
+          "- تموج": 1,
+          "- توجه": 1,
+          "- جاء": 3,
+          "- جائكم": 1,
+          "- جري": 1,
+          "- حزنا": 1,
+          "- حضر": 10,
+          "- حضرت": 2,
+          "- حضور": 1,
+          "- خسر": 1,
+          "- خسف": 2,
+          "- خلقهم": 1,
+          "- دارت": 1,
+          "- دخل": 1,
+          "- ذكر": 2,
+          "- ذكرت": 1,
+          "- ذكرنا": 1,
+          "- ذكرناك": 1,
+          "- ذكرناه": 1,
+          "- ذكرناهم": 1,
+          "- رايت": 1,
+          "- ربح": 1,
+          "- رقم": 4,
+          "- رقمت": 1,
+          "- ركب": 1,
+          "- سطع": 1,
+          "- سمع": 1,
+          "- سمعت": 1,
+          "- سمعنا": 8,
+          "- شربت": 3,
+          "- شق": 1,
+          "- شقت": 1,
+          "- شهد": 1,
+          "- شهدت": 1,
+          "- طلع": 4,
+          "- ظهر": 27,
+          "- ظهرت": 2,
+          "- عرضت": 3,
+          "- عرضته": 2,
+          "- عرفت": 1,
+          "- عملتم": 1,
+          "- غفرهما": 1,
+          "- غفلة": 2,
+          "- فاحت": 1,
+          "- فارجع": 1,
+          "- فازت": 1,
+          "- فاض": 1,
+          "- فاعرفوا": 2,
+          "- فتحت": 1,
+          "- فديت": 1,
+          "- فزت": 4,
+          "- فزتم": 1,
+          "- قال": 1,
+          "- قام": 1,
+          "- قبل": 1,
+          "- قبلناه": 1,
+          "- قرء": 1,
+          "- قرئت": 2,
+          "- قرات": 2,
+          "- قصصنا": 1,
+          "- كان": 20,
+          "- كانوا": 1,
+          "- كتب": 1,
+          "- كشف": 1,
+          "- كفر": 1,
+          "- لاح": 1,
+          "- لن": 1,
+          "- ماج": 1,
+          "- منع": 1,
+          "- نزل": 1,
+          "- نزلت": 3,
+          "- نطق": 21,
+          "- هاج": 1,
+          "- هو": 1,
+          "- واحسرتا": 1,
+          "- وجد": 1,
+          "- وجدتها": 1,
+          "- وجدنا": 1,
+          "- ورد": 1,
+          "- ورود": 1,
+          "- وصل": 1,
+          "- وصلت": 1,
+          "- وقف": 1,
+          "- يتحرك": 1,
+          "- يشاورون": 2,
+          "- يضرب": 1
+        },
+        "works": 474
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 33,
+        "inside_hit": {
+          "loss": 2,
+          "p": 0.019287109375,
+          "right": 25,
+          "win": 10
+        },
+        "ledgers": {
+          "horizon": 5,
+          "horizon ranks_main ranks_spacing": 2,
+          "horizon ranks_spacing": 1,
+          "none": 22,
+          "predictions": 2,
+          "predictions ranks_spacing": 2,
+          "ranks_main": 1,
+          "ranks_main ranks_spacing": 2,
+          "ranks_spacing": 4
+        },
+        "literal_hit": {
+          "loss": 2,
+          "p": 0.01123046875,
+          "right": 24,
+          "win": 11
+        },
+        "minus": {
+          "loss": 2,
+          "p": 0.00020122528076171875,
+          "right": 17,
+          "win": 18
+        },
+        "n": 41,
+        "near": {
+          "contexts": 19,
+          "n": 24,
+          "near_hit": {
+            "loss": 2,
+            "p": 0.6875,
+            "right": 19,
+            "win": 2
+          },
+          "right": 19,
+          "works": 24
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 2.384185791015625e-07,
+          "right": 11,
+          "win": 22
+        },
+        "plus": {
+          "loss": 0,
+          "p": 3.0517578125e-05,
+          "right": 18,
+          "win": 15
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 33,
+        "sun_hit": {
+          "loss": 2,
+          "p": 0.6875,
+          "right": 33,
+          "win": 2
+        },
+        "sun_only": {
+          "اشرقت": 16
+        },
+        "table": {
+          "+ اشرق": 2,
+          "+ اشرقت": 18,
+          "- اشرق": 15,
+          "- اشرقناه": 1,
+          "- بزغ": 1,
+          "- جائكم": 1,
+          "- ظهر": 1,
+          "- غاب": 1,
+          "- كان": 1
+        },
+        "works": 41
+      }
+    },
+    "BRL": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 1,
+          "p": 0.5,
+          "right": 2,
+          "wins": 1
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 3
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "n": 3,
+        "near": {
+          "contexts": 1,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 4,
+          "ordinary": 2,
+          "p": 0.25,
+          "right": 4,
+          "wins": 2
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1
+        },
+        "table": {
+          "+ اشرقت": 1,
+          "- اشرق": 2
+        },
+        "works": 3
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 1,
+          "p": 0.5,
+          "right": 2,
+          "wins": 1
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 3
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "n": 3,
+        "near": {
+          "contexts": 1,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 4,
+          "ordinary": 2,
+          "p": 0.25,
+          "right": 4,
+          "wins": 2
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1
+        },
+        "table": {
+          "+ اشرقت": 1,
+          "- اشرق": 2
+        },
+        "works": 3
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 3
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "n": 3,
+        "near": {
+          "contexts": 1,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 0,
+          "win": 3
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 3
+        },
+        "works": 3
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 1,
+        "near": {
+          "contexts": 1,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.5,
+          "right": 3,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1
+        },
+        "table": {
+          "+ اشرقت": 1
+        },
+        "works": 1
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 1,
+          "p": 0.5,
+          "right": 2,
+          "wins": 1
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 12
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "n": 12,
+        "near": {
+          "contexts": 1,
+          "n": 5,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 5
+        },
+        "outside_hit": {
+          "loss": 3,
+          "p": 0.9375,
+          "right": 5,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 4,
+          "ordinary": 2,
+          "p": 0.25,
+          "right": 4,
+          "wins": 2
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "sun_only": {
+          "ارتفعت": 1,
+          "اشرقت": 1,
+          "طلعت": 1
+        },
+        "table": {
+          "+ احاطت": 1,
+          "+ ارتفعت": 1,
+          "+ اشرقت": 1,
+          "+ بلغ": 1,
+          "+ طلعت": 1,
+          "- اشرق": 2,
+          "- انزل": 1,
+          "- اهتدي": 1,
+          "- اهتز": 1,
+          "- رايت": 1,
+          "- يشاورون": 1
+        },
+        "works": 12
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 1,
+          "p": 0.5,
+          "right": 2,
+          "wins": 1
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "contexts": 3,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 3
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "n": 3,
+        "near": {
+          "contexts": 1,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 2,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 1,
+          "win": 2
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 4,
+          "ordinary": 2,
+          "p": 0.25,
+          "right": 4,
+          "wins": 2
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 3,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 3,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1
+        },
+        "table": {
+          "+ اشرقت": 1,
+          "- اشرق": 2
+        },
+        "works": 3
+      }
+    },
+    "ET": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {
+          "none": 160
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 160,
+        "near": {
+          "contexts": 0,
+          "n": 115,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 115
+        },
+        "outside_hit": {
+          "loss": 34,
+          "p": 1.0,
+          "right": 34,
+          "win": 0
+        },
+        "plus": {
+          "loss": 1,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {
+          "ارتفعت": 1,
+          "استوت": 1,
+          "استوي": 1,
+          "تحن": 1,
+          "تراء": 1,
+          "تزيغ": 1,
+          "تشرق": 1,
+          "حميت": 1,
+          "سترها": 1,
+          "طلعت": 3,
+          "غابت": 2,
+          "غربت": 1,
+          "في": 1,
+          "كانت": 1,
+          "كسفت": 1,
+          "ورد": 1,
+          "وصل": 1
+        },
+        "table": {
+          "+ اجتمعت": 1,
+          "+ احسوا": 1,
+          "+ احيي": 1,
+          "+ ادبرت": 1,
+          "+ اديرت": 1,
+          "+ ارتفعت": 1,
+          "+ ارسل": 2,
+          "+ استوت": 1,
+          "+ استوي": 1,
+          "+ اضاءت": 2,
+          "+ ان": 1,
+          "+ انزلت": 1,
+          "+ انزلنا": 1,
+          "+ اهديت": 1,
+          "+ تحن": 1,
+          "+ تراء": 1,
+          "+ تزيغ": 1,
+          "+ تشرق": 1,
+          "+ تقدم": 1,
+          "+ تقدمها": 1,
+          "+ توفي": 1,
+          "+ حدثنا": 2,
+          "+ حضره": 1,
+          "+ حفر": 1,
+          "+ حميت": 1,
+          "+ ذكر": 1,
+          "+ ذكره": 1,
+          "+ ذهب": 1,
+          "+ رجع": 1,
+          "+ سترها": 1,
+          "+ طلعت": 4,
+          "+ ظاهرها": 1,
+          "+ عرضت": 2,
+          "+ غابت": 2,
+          "+ غربت": 1,
+          "+ في": 1,
+          "+ قاتلتنا": 1,
+          "+ قبض": 1,
+          "+ قراتها": 1,
+          "+ كان": 9,
+          "+ كانت": 2,
+          "+ كثرت": 1,
+          "+ كسفت": 1,
+          "+ لم": 1,
+          "+ لو": 1,
+          "+ مر": 1,
+          "+ نزلت": 3,
+          "+ نسوا": 1,
+          "+ وافي": 1,
+          "+ ورد": 2,
+          "+ وصل": 1,
+          "+ يئسوا": 1,
+          "+ يبقي": 1,
+          "+ يسالونها": 1,
+          "- ابو": 1,
+          "- اتسق": 1,
+          "- اتفق": 1,
+          "- اخرج": 1,
+          "- ادخلت": 1,
+          "- اراد": 2,
+          "- اشرقت": 1,
+          "- اصبح": 3,
+          "- اصبحنا": 1,
+          "- الابيض": 1,
+          "- الظاهر": 1,
+          "- امر": 1,
+          "- ان": 6,
+          "- انبثت": 1,
+          "- انزل": 1,
+          "- انصرف": 1,
+          "- انطفئ": 1,
+          "- انه": 1,
+          "- بالتشديد": 1,
+          "- بعث": 1,
+          "- به": 1,
+          "- تبسم": 1,
+          "- تجلي": 1,
+          "- تري": 1,
+          "- تريحون": 3,
+          "- تقول": 2,
+          "- جعل": 1,
+          "- خرج": 1,
+          "- خلق": 1,
+          "- خلقه": 1,
+          "- ذكرت": 1,
+          "- راوا": 1,
+          "- راي": 1,
+          "- رجع": 1,
+          "- سبق": 1,
+          "- سطع": 2,
+          "- سلم": 1,
+          "- سمعنا": 1,
+          "- سمعوا": 1,
+          "- شرطه": 1,
+          "- صرح": 1,
+          "- طاب": 1,
+          "- طلعا": 1,
+          "- عرفت": 1,
+          "- فرغ": 1,
+          "- فرق": 1,
+          "- قال": 2,
+          "- قالوا": 1,
+          "- قام": 1,
+          "- قرب": 1,
+          "- قصد": 1,
+          "- كان": 5,
+          "- لا": 1,
+          "- لم": 1,
+          "- هم": 1,
+          "- هو": 2,
+          "- هوي": 5,
+          "- وضع": 1,
+          "- وقع": 1,
+          "- يبلغكم": 1,
+          "- يذكره": 1,
+          "- يزائل": 1,
+          "- يقال": 1,
+          "- يقول": 1
+        },
+        "works": 160
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      }
+    },
+    "INBA": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 6,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 2,
+          "win": 4
+        },
+        "ledgers": {
+          "none": 6
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 3,
+          "win": 3
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "n": 6,
+        "near": {
+          "contexts": 3,
+          "n": 3,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 3,
+            "win": 0
+          },
+          "right": 3,
+          "works": 3
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 5,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "right": 6,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 6
+        },
+        "table": {
+          "+ اشرقت": 6
+        },
+        "works": 6
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 6,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 2,
+          "win": 4
+        },
+        "ledgers": {
+          "none": 6
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 3,
+          "win": 3
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "n": 6,
+        "near": {
+          "contexts": 3,
+          "n": 3,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 3,
+            "win": 0
+          },
+          "right": 3,
+          "works": 3
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 5,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "right": 6,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 6
+        },
+        "table": {
+          "+ اشرقت": 6
+        },
+        "works": 6
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 1,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 2
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "n": 2,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 3,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 2,
+          "ordinary": 0,
+          "p": 0.5,
+          "right": 1,
+          "wins": 1
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اشرق": 1,
+          "- كان": 1
+        },
+        "works": 2
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 5,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 2,
+          "win": 3
+        },
+        "ledgers": {
+          "none": 5
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 3,
+          "win": 2
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.03125,
+          "right": 0,
+          "win": 5
+        },
+        "n": 5,
+        "near": {
+          "contexts": 2,
+          "n": 2,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 2,
+            "win": 0
+          },
+          "right": 2,
+          "works": 2
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 3,
+          "win": 2
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 5,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "right": 5,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 5,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 5
+        },
+        "table": {
+          "+ اشرقت": 5
+        },
+        "works": 5
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {
+          "none": 1
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 1,
+        "near": {
+          "contexts": 0,
+          "n": 1,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 1
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {
+          "- اتي": 1
+        },
+        "works": 1
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 1,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 6,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 2,
+          "win": 4
+        },
+        "ledgers": {
+          "none": 6
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 3,
+          "win": 3
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "n": 6,
+        "near": {
+          "contexts": 3,
+          "n": 3,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 3,
+            "win": 0
+          },
+          "right": 3,
+          "works": 3
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 2,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 2,
+          "p": 1.0,
+          "right": 1,
+          "wins": 0
+        },
+        "right": 6,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 6
+        },
+        "table": {
+          "+ اشرقت": 6
+        },
+        "works": 6
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 1,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "ledgers": {
+          "none": 24
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 0,
+          "win": 1
+        },
+        "n": 24,
+        "near": {
+          "contexts": 1,
+          "n": 14,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 1,
+            "win": 0
+          },
+          "right": 1,
+          "works": 14
+        },
+        "outside_hit": {
+          "loss": 4,
+          "p": 0.96875,
+          "right": 4,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 5,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "right": 1,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 1,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 1,
+          "غابت": 2,
+          "كنت": 1
+        },
+        "table": {
+          "+ اشرقت": 1,
+          "+ تجلت": 1,
+          "+ علمناك": 1,
+          "+ غابت": 2,
+          "+ كنت": 1,
+          "- ابتلي": 1,
+          "- اعرض": 1,
+          "- تحركت": 1,
+          "- جاء": 1,
+          "- جري": 1,
+          "- حملت": 1,
+          "- سطع": 1,
+          "- سمعنا": 2,
+          "- طالت": 1,
+          "- ظهر": 1,
+          "- ظهرت": 1,
+          "- نزلت": 2,
+          "- نطق": 1,
+          "- يتحرك": 1,
+          "- يضرب": 1,
+          "- يقول": 1
+        },
+        "works": 24
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 1,
+          "n": 2,
+          "ordinary": 1,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 6,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.0625,
+          "right": 2,
+          "win": 4
+        },
+        "ledgers": {
+          "none": 6
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.125,
+          "right": 3,
+          "win": 3
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 0,
+          "win": 6
+        },
+        "n": 6,
+        "near": {
+          "contexts": 3,
+          "n": 3,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 3,
+            "win": 0
+          },
+          "right": 3,
+          "works": 3
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 4,
+          "win": 2
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 1,
+          "n": 5,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "relaxed_word_first": {
+          "losses": 1,
+          "n": 3,
+          "ordinary": 2,
+          "p": 0.75,
+          "right": 2,
+          "wins": 1
+        },
+        "right": 6,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 6
+        },
+        "table": {
+          "+ اشرقت": 6
+        },
+        "works": 6
+      }
+    },
+    "SA": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 6,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.0078125,
+          "right": 0,
+          "win": 7
+        },
+        "ledgers": {
+          "none": 48
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 1,
+          "win": 6
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.015625,
+          "right": 1,
+          "win": 6
+        },
+        "n": 48,
+        "near": {
+          "contexts": 6,
+          "n": 43,
+          "near_hit": {
+            "loss": 0,
+            "p": 0.5,
+            "right": 6,
+            "win": 1
+          },
+          "right": 7,
+          "works": 43
+        },
+        "outside_hit": {
+          "loss": 2,
+          "p": 0.875,
+          "right": 8,
+          "win": 1
+        },
+        "plus": {
+          "loss": 0,
+          "p": 0.5,
+          "right": 6,
+          "win": 1
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 7,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 7,
+          "win": 0
+        },
+        "sun_only": {
+          "اشرقت": 6,
+          "انكسفت": 2,
+          "طلعت": 1,
+          "غربت": 1,
+          "غيبها": 3,
+          "كانت": 1,
+          "لم": 1
+        },
+        "table": {
+          "+ اشرقت": 6,
+          "+ انكسفت": 2,
+          "+ خلق": 1,
+          "+ صرنا": 1,
+          "+ طلعت": 1,
+          "+ غربت": 1,
+          "+ غيبها": 3,
+          "+ في": 1,
+          "+ كانت": 1,
+          "+ لم": 1,
+          "+ لو": 1,
+          "+ ليس": 1,
+          "+ ما": 1,
+          "+ مات": 1,
+          "+ هو": 2,
+          "+ وردت": 1,
+          "- استجن": 1,
+          "- اشار": 1,
+          "- اشرق": 1,
+          "- اعطته": 1,
+          "- انها": 1,
+          "- تاتي": 1,
+          "- تقدم": 1,
+          "- تقول": 1,
+          "- دلت": 1,
+          "- روي": 2,
+          "- ظهر": 1,
+          "- في": 1,
+          "- قال": 3,
+          "- قربت": 1,
+          "- مر": 1,
+          "- نظرت": 1,
+          "- هوي": 2,
+          "- يطلق": 1,
+          "- يظهر": 1
+        },
+        "works": 48
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      }
+    },
+    "SK": {
+      "all": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "new_frame": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_ledger": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "no_sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "novel": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "other": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "sun": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      },
+      "time": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 2,
+        "inside_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "ledgers": {
+          "none": 64
+        },
+        "literal_hit": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "minus": {
+          "loss": 0,
+          "p": 0.25,
+          "right": 0,
+          "win": 2
+        },
+        "n": 64,
+        "near": {
+          "contexts": 2,
+          "n": 52,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 2,
+            "win": 0
+          },
+          "right": 2,
+          "works": 52
+        },
+        "outside_hit": {
+          "loss": 4,
+          "p": 1.0,
+          "right": 6,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 2,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 2,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 2,
+          "win": 0
+        },
+        "sun_only": {
+          "اختلفوا": 1,
+          "استرها": 1,
+          "اشرقت": 2,
+          "جلله": 2,
+          "جللها": 1,
+          "سترها": 1,
+          "سلمت": 1,
+          "سنوضح": 1,
+          "غربت": 1,
+          "غيبها": 1,
+          "لم": 1,
+          "نظرت": 1,
+          "يقابله": 1
+        },
+        "table": {
+          "+ اختلفوا": 1,
+          "+ استرها": 1,
+          "+ اشرقت": 2,
+          "+ تزينت": 1,
+          "+ جلله": 2,
+          "+ جللها": 1,
+          "+ ذكرنا": 2,
+          "+ سترها": 1,
+          "+ سلمت": 1,
+          "+ سنوضح": 1,
+          "+ غربت": 1,
+          "+ غيبها": 1,
+          "+ فرغ": 1,
+          "+ كان": 1,
+          "+ لم": 1,
+          "+ نظرت": 1,
+          "+ يتكلم": 1,
+          "+ يجب": 1,
+          "+ يقابله": 1,
+          "- اذا": 1,
+          "- ارادوا": 1,
+          "- اشعل": 1,
+          "- الجماع": 1,
+          "- الخاص": 1,
+          "- ان": 2,
+          "- انصبغ": 1,
+          "- انقض": 1,
+          "- تحقق": 1,
+          "- تخصص": 1,
+          "- تخلف": 1,
+          "- تشعب": 1,
+          "- تعلق": 1,
+          "- دعائك": 1,
+          "- ذكر": 1,
+          "- ذكرنا": 2,
+          "- راها": 1,
+          "- ساوته": 1,
+          "- سمع": 1,
+          "- سمينا": 1,
+          "- صعدت": 1,
+          "- ظهر": 1,
+          "- فرض": 1,
+          "- فصلنا": 1,
+          "- في": 2,
+          "- فيه": 1,
+          "- قابلتها": 1,
+          "- قال": 4,
+          "- قطع": 1,
+          "- كان": 1,
+          "- كثر": 1,
+          "- كملت": 1,
+          "- مثلنا": 1,
+          "- نشاهد": 1,
+          "- هو": 2
+        },
+        "works": 64
+      },
+      "unique": {
+        "adjacent_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "adjacent_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "contexts": 0,
+        "inside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "ledgers": {},
+        "literal_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "minus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "n": 0,
+        "near": {
+          "contexts": 0,
+          "n": 0,
+          "near_hit": {
+            "loss": 0,
+            "p": 1.0,
+            "right": 0,
+            "win": 0
+          },
+          "right": 0,
+          "works": 0
+        },
+        "outside_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "plus": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "relaxed_word_all": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "relaxed_word_first": {
+          "losses": 0,
+          "n": 0,
+          "ordinary": 0,
+          "p": 1.0,
+          "right": 0,
+          "wins": 0
+        },
+        "right": 0,
+        "sun_hit": {
+          "loss": 0,
+          "p": 1.0,
+          "right": 0,
+          "win": 0
+        },
+        "sun_only": {},
+        "table": {},
+        "works": 0
+      }
+    }
+  }
+}

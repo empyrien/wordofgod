@@ -1,0 +1,203 @@
+{
+  "texts": {
+    "AB": 2409,
+    "BB": 104,
+    "BH": 2991
+  },
+  "pairs": {
+    "AB": 23,
+    "BB": 71,
+    "BH": 22
+  },
+  "matched": {
+    "AB_AB": {
+      "total": 6
+    },
+    "AB_BH": {
+      "total": 7
+    },
+    "AB_BH_19": {
+      "total": 1
+    },
+    "AB_BB": {
+      "total": 19
+    },
+    "AB_BB_19": {
+      "total": 2
+    },
+    "BH_BB": {
+      "total": 31,
+      "both": 1,
+      "shift": 1
+    },
+    "BH_BB_19": {
+      "total": 2,
+      "both": 1,
+      "shift": 1
+    },
+    "BH_BH": {
+      "total": 9,
+      "both": 1,
+      "shift": 1
+    },
+    "BH_AB": {
+      "total": 5
+    },
+    "BH_BH_19": {
+      "total": 1,
+      "both": 1,
+      "shift": 1
+    }
+  },
+  "both": [
+    [
+      [
+        "BH02611",
+        4,
+        18
+      ],
+      [
+        "BB00032",
+        76,
+        8,
+        19,
+        19
+      ],
+      187,
+      1274
+    ],
+    [
+      [
+        "BH02611",
+        4,
+        18
+      ],
+      [
+        "BH00075",
+        40,
+        21,
+        19,
+        19
+      ],
+      187,
+      1274
+    ]
+  ],
+  "calibration": {
+    "seed": 1274187,
+    "draws": 99999,
+    "zero_upper95": 2.995717358666994e-05,
+    "counts": {
+      "fixed": {
+        "left": 1,
+        "right": 1,
+        "successes": {
+          "total": 12,
+          "any_cut": 0,
+          "same_index": 0,
+          "two_words": 0,
+          "two_shift11": 0
+        },
+        "fraction_plus_one": {
+          "total": 0.00013,
+          "any_cut": 1e-05,
+          "same_index": 1e-05,
+          "two_words": 1e-05,
+          "two_shift11": 1e-05
+        }
+      },
+      "move_ends": {
+        "left": 49,
+        "right": 1,
+        "successes": {
+          "total": 452,
+          "any_cut": 4,
+          "same_index": 1,
+          "two_words": 0,
+          "two_shift11": 0
+        },
+        "fraction_plus_one": {
+          "total": 0.00453,
+          "any_cut": 5e-05,
+          "same_index": 2e-05,
+          "two_words": 1e-05,
+          "two_shift11": 1e-05
+        }
+      },
+      "other_pairs": {
+        "left": 1,
+        "right": 114,
+        "successes": {
+          "total": 1492,
+          "any_cut": 12,
+          "same_index": 4,
+          "two_words": 0,
+          "two_shift11": 0
+        },
+        "fraction_plus_one": {
+          "total": 0.01493,
+          "any_cut": 0.00013,
+          "same_index": 5e-05,
+          "two_words": 1e-05,
+          "two_shift11": 1e-05
+        }
+      },
+      "both_changes": {
+        "left": 49,
+        "right": 114,
+        "successes": {
+          "total": 39502,
+          "any_cut": 539,
+          "same_index": 193,
+          "two_words": 18,
+          "two_shift11": 0
+        },
+        "fraction_plus_one": {
+          "total": 0.39503,
+          "any_cut": 0.0054,
+          "same_index": 0.00194,
+          "two_words": 0.00019,
+          "two_shift11": 1e-05
+        }
+      },
+      "paragraph": {
+        "left": 64,
+        "right": 1,
+        "successes": {
+          "total": 752,
+          "any_cut": 7,
+          "same_index": 0,
+          "two_words": 0,
+          "two_shift11": 0
+        },
+        "fraction_plus_one": {
+          "total": 0.00753,
+          "any_cut": 8e-05,
+          "same_index": 1e-05,
+          "two_words": 1e-05,
+          "two_shift11": 1e-05
+        }
+      }
+    },
+    "initial_cuts": [
+      [
+        110,
+        187,
+        297,
+        601,
+        787,
+        1104
+      ],
+      [
+        121,
+        187,
+        353,
+        450,
+        610,
+        727,
+        893
+      ]
+    ],
+    "first_word_diff": 11
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "negated": {
+    "elsewhere": {
+      "BB": {
+        "consecutive": {
+          "12345": 7,
+          "15234": 1
+        },
+        "gaps": {
+          "12345": 7
+        }
+      },
+      "BH": {
+        "consecutive": {},
+        "gaps": {}
+      },
+      "BRL": {
+        "consecutive": {},
+        "gaps": {}
+      },
+      "SA": {
+        "consecutive": {},
+        "gaps": {}
+      },
+      "SK": {
+        "consecutive": {},
+        "gaps": {}
+      }
+    },
+    "openings": [
+      {
+        "all5": 83,
+        "first": 81,
+        "mode": 1,
+        "n": 112,
+        "next": [
+          [
+            "12345",
+            81
+          ],
+          [
+            "12435",
+            1
+          ],
+          [
+            "13425",
+            1
+          ]
+        ],
+        "other_first": 79,
+        "sub": 81,
+        "sub_other": 79
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 2,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 3,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 4,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      }
+    ]
+  },
+  "praise": {
+    "elsewhere": {
+      "BB": {
+        "consecutive": {
+          "12345": 3,
+          "12354": 1
+        },
+        "gaps": {
+          "12345": 3
+        }
+      },
+      "BH": {
+        "consecutive": {
+          "24513": 1
+        },
+        "gaps": {}
+      },
+      "BRL": {
+        "consecutive": {
+          "24513": 1
+        },
+        "gaps": {}
+      },
+      "SA": {
+        "consecutive": {},
+        "gaps": {}
+      },
+      "SK": {
+        "consecutive": {},
+        "gaps": {}
+      }
+    },
+    "openings": [
+      {
+        "all5": 67,
+        "first": 55,
+        "mode": 1,
+        "n": 112,
+        "next": [
+          [
+            "12345",
+            55
+          ],
+          [
+            "12354",
+            12
+          ]
+        ],
+        "other_first": 53,
+        "sub": 58,
+        "sub_other": 56
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 2,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 3,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 4,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      }
+    ]
+  },
+  "realms": {
+    "elsewhere": {
+      "BB": {
+        "consecutive": {
+          "12345": 47,
+          "12354": 1,
+          "12453": 1,
+          "23451": 2,
+          "32145": 2,
+          "32154": 3,
+          "34512": 1,
+          "45123": 1,
+          "51234": 1
+        },
+        "gaps": {
+          "12345": 47
+        }
+      },
+      "BH": {
+        "consecutive": {
+          "32451": 1
+        },
+        "gaps": {}
+      },
+      "BRL": {
+        "consecutive": {
+          "32451": 1
+        },
+        "gaps": {}
+      },
+      "SA": {
+        "consecutive": {},
+        "gaps": {}
+      },
+      "SK": {
+        "consecutive": {
+          "54321": 1
+        },
+        "gaps": {
+          "54321": 1
+        }
+      }
+    },
+    "openings": [
+      {
+        "all5": 87,
+        "first": 86,
+        "mode": 1,
+        "n": 112,
+        "next": [
+          [
+            "12345",
+            86
+          ],
+          [
+            "12435",
+            1
+          ]
+        ],
+        "other_first": 81,
+        "sub": 87,
+        "sub_other": 82
+      },
+      {
+        "all5": 92,
+        "first": 92,
+        "mode": 2,
+        "n": 112,
+        "next": [
+          [
+            "12345",
+            92
+          ]
+        ],
+        "other_first": 92,
+        "sub": 92,
+        "sub_other": 92
+      },
+      {
+        "all5": 1,
+        "first": 1,
+        "mode": 3,
+        "n": 112,
+        "next": [
+          [
+            "12345",
+            1
+          ]
+        ],
+        "other_first": 1,
+        "sub": 1,
+        "sub_other": 1
+      },
+      {
+        "all5": 0,
+        "first": 0,
+        "mode": 4,
+        "n": 112,
+        "next": [],
+        "other_first": 0,
+        "sub": 0,
+        "sub_other": 0
+      }
+    ]
+  }
+}

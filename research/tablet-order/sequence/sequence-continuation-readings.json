@@ -1,0 +1,4370 @@
+{
+  "results": {
+    "four": {
+      "total": 48,
+      "full1": 6,
+      "full2": 6,
+      "full_both": 6,
+      "one_short_both": 14,
+      "minimum_2_each_side": 6
+    },
+    "six": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "intact": {
+      "total": 10,
+      "full1": 3,
+      "full2": 4,
+      "full_both": 3,
+      "one_short_both": 2,
+      "minimum_2_each_side": 4
+    },
+    "mixed": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "E035D6": {
+      "batch": "continuation",
+      "case": "short-2314",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "الاصباح العظيم وانكر العالمين",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the worlds. The great daybreak is a separate noun phrase."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the worlds.” The great daybreak is a separate noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "1807FE": {
+      "batch": "continuation",
+      "case": "long-after",
+      "role": "six",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم الحميد ونيستند الانظار",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And he denied the great, auspicious daybreak. The Persian negative verb and the gazes do not enter the Arabic clause."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And he denied the great, praiseworthy daybreak.” The Persian verb and trailing Arabic noun do not attach."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "3DEE93": {
+      "batch": "continuation",
+      "case": "long-4123",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الحميد وانكر الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the mighty daybreak. The leading Praiseworthy One is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the great daybreak.” The initial Praiseworthy One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "FC9C4F": {
+      "batch": "continuation",
+      "case": "short-2413",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الاصباح العالمين وانكر العظيم",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Great One. Daybreak and worlds precede the clause without a clear link."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Great One.” The two initial nouns stand apart."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "B77D62": {
+      "batch": "continuation",
+      "case": "short-1432",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر العالمين العظيم الاصباح",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "And he denied the worlds. The singular great cannot modify the plural worlds, and daybreak has no role."
+        ],
+        [
+          3,
+          1,
+          3,
+          "“And the Great One denied the worlds.” The marked object precedes the subject. The final daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "2D35D2": {
+      "batch": "continuation",
+      "case": "I6",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00053",
+          "526940695",
+          43,
+          46,
+          47,
+          "واسايش"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          44,
+          48,
+          48,
+          "اهل"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          45,
+          49,
+          49,
+          "عالم"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          46,
+          50,
+          50,
+          "چه"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          47,
+          51,
+          51,
+          "كه"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          48,
+          52,
+          52,
+          "خشية"
+        ]
+      ],
+      "text": "واسايش اهل عالم چه كه خشية",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "And the comfort of the people of the world. Because fear opens an unfinished explanation."
+        ],
+        [
+          2,
+          1,
+          3,
+          "“And the well-being of the people of the world.” The following words do not finish a reason clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "9DE615": {
+      "batch": "continuation",
+      "case": "long-2143",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الاصباح وانكر الحميد العظيم",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the Great, Praiseworthy One. The initial daybreak is outside the clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the praiseworthy, great one.” The initial daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "489F36": {
+      "batch": "continuation",
+      "case": "short-3124",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "العظيم وانكر الاصباح العالمين",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he denied the daybreak. The epithet before the verb and the oblique plural after its object are unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "“And he denied the daybreak.” The two remaining nominals have no clear roles here."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "1ACCB5": {
+      "batch": "continuation",
+      "case": "long-4321",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الحميد العظيم الاصباح وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "The Great, Praiseworthy One. The following daybreak and trailing denied do not connect."
+        ],
+        [
+          2,
+          1,
+          2,
+          "“The Praiseworthy, the Great” is a noun with a matching epithet. The remaining words do not attach."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "AFB77C": {
+      "batch": "continuation",
+      "case": "long-4132",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "الحميد وانكر العظيم الاصباح",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And the Great One denied the daybreak. The initial Praiseworthy One is left outside the clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And the Great One denied the daybreak.” The initial Praiseworthy One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "9A9D39": {
+      "batch": "continuation",
+      "case": "short-after",
+      "role": "mixed",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ]
+      ],
+      "text": "ونيستند العالمين الاصباح وانكر العظيم الانظار",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "And the Great One rejected the views. The opening Persian verb, worlds and daybreak do not join that clause."
+        ],
+        [
+          3,
+          4,
+          5,
+          "“And he denied the Great One.” The preceding words and trailing gazes do not attach."
+        ]
+      ],
+      "overlap": [
+        4,
+        5
+      ]
+    },
+    "70AF0B": {
+      "batch": "continuation",
+      "case": "J4",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          33,
+          36,
+          36,
+          "غيب"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          34,
+          37,
+          37,
+          "مكنون"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          35,
+          38,
+          39,
+          "وسر"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          36,
+          40,
+          40,
+          "مخزون"
+        ]
+      ],
+      "text": "غيب مكنون وسر مخزون",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "A hidden unseen realm and a secret kept in store. Two coordinated noun phrases, each with an agreeing modifier."
+        ],
+        [
+          2,
+          1,
+          4,
+          "“A concealed unseen thing and a hidden secret.” A coordinated noun phrase."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "2682FC": {
+      "batch": "continuation",
+      "case": "K6",
+      "role": "intact",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          48,
+          52,
+          52,
+          "را"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          49,
+          53,
+          53,
+          "از"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          50,
+          54,
+          54,
+          "انچه"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          51,
+          55,
+          55,
+          "شايسته"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          52,
+          56,
+          57,
+          "ولايق"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          53,
+          58,
+          58,
+          "نيست"
+        ]
+      ],
+      "text": "را از انچه شايسته ولايق نيست",
+      "judgments": [
+        [
+          2,
+          2,
+          6,
+          "From what is neither becoming nor fitting. The initial object marker lacks its governing noun phrase on the left."
+        ],
+        [
+          2,
+          2,
+          6,
+          "“From that which is unsuitable and unworthy.” The initial object marker needs a preceding noun phrase."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "5F6802": {
+      "batch": "continuation",
+      "case": "short-4123",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "العالمين وانكر الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the mighty daybreak. The initial worlds is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the great daybreak.” The worlds are unattached at the start."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "752DD8": {
+      "batch": "continuation",
+      "case": "short-4312",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العالمين العظيم وانكر الاصباح",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the daybreak. The initial worlds and great disagree as noun and adjective."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the daybreak.” The initial singular adjective does not agree with worlds."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "1A9C43": {
+      "batch": "continuation",
+      "case": "short-1423",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر العالمين الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "And he denied the worlds. The great daybreak is a separate noun phrase."
+        ],
+        [
+          3,
+          1,
+          2,
+          "“And he denied the worlds.” The following great daybreak is unattached in this reading."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "A512B8": {
+      "batch": "continuation",
+      "case": "B6",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00568",
+          "756968399",
+          31,
+          31,
+          31,
+          "الفضل"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          32,
+          32,
+          32,
+          "علي"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          33,
+          33,
+          33,
+          "من"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          34,
+          34,
+          34,
+          "في"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          35,
+          35,
+          35,
+          "السموات"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          36,
+          36,
+          37,
+          "والارضين"
+        ]
+      ],
+      "text": "الفضل علي من في السموات والارضين",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "Favor is upon those in the heavens and the earths. The prepositional phrase can serve as the nominal predicate."
+        ],
+        [
+          3,
+          1,
+          6,
+          "“Favor rests upon those in the heavens and the earths.” The prepositional phrase serves as predicate."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "838CE3": {
+      "batch": "continuation",
+      "case": "long-1432",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر الحميد العظيم الاصباح",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And the Great, Praiseworthy One denied the daybreak. The two epithets belong to one subject."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And the praiseworthy, great one denied the daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "39D5C7": {
+      "batch": "continuation",
+      "case": "short-both",
+      "role": "six",
+      "loci": [
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ]
+      ],
+      "text": "وبنگارد وانكر الاصباح العظيم العالمين ونيستند",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the mighty daybreak. The Persian verbs and the worlds do not enter the clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the great daybreak.” The Persian verbs and the worlds do not attach."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "B4DB51": {
+      "batch": "continuation",
+      "case": "short-2341",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الاصباح العظيم العالمين وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "The mighty daybreak. The intervening worlds and the final denied do not enter the noun phrase."
+        ],
+        [
+          2,
+          1,
+          2,
+          "“The great daybreak.” The worlds and final denial verb do not attach."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "78771A": {
+      "batch": "continuation",
+      "case": "long-2134",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "الاصباح وانكر العظيم الحميد",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the Praiseworthy Great One. The opening daybreak is left outside the clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the great, praiseworthy one.” The initial daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "43CC61": {
+      "batch": "continuation",
+      "case": "short-4321",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العالمين العظيم الاصباح وانكر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The oblique plural worlds does not agree with the singular adjective. The dawn and a trailing denied have no clear relation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Worlds lacks agreement with the singular Great One. The remaining noun and verb have no clear link."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6A74F8": {
+      "batch": "continuation",
+      "case": "K4",
+      "role": "intact",
+      "loci": [
+        [
+          "Kalimát",
+          "505189451",
+          38,
+          41,
+          41,
+          "براي"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          39,
+          42,
+          42,
+          "صيانت"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          40,
+          43,
+          43,
+          "وري"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          41,
+          44,
+          44,
+          "بلي"
+        ]
+      ],
+      "text": "براي صيانت وري بلي",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "For the protection of humankind. The closing yes begins a separate utterance."
+        ],
+        [
+          2,
+          1,
+          2,
+          "“For protection.” The rest supplies no complement or predicate."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "52BC85": {
+      "batch": "continuation",
+      "case": "long-1423",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر الحميد الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And the Praiseworthy One denied the mighty daybreak. The final adjective agrees with daybreak."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And the Praiseworthy One denied the great daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "1FC091": {
+      "batch": "continuation",
+      "case": "long-3214",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "العظيم الاصباح وانكر الحميد",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Praiseworthy One. The preceding epithet and daybreak are unattached."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Praiseworthy One.” The initial pair has no clear link."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "1CF6D8": {
+      "batch": "continuation",
+      "case": "long-3241",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العظيم الاصباح الحميد وانكر",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The auspicious daybreak. The initial epithet and a final bare denied have no clear role."
+        ],
+        [
+          2,
+          2,
+          3,
+          "“The praiseworthy daybreak.” The initial Great One and final verb stand apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "052614": {
+      "batch": "continuation",
+      "case": "long-2341",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الاصباح العظيم الحميد وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The great, auspicious daybreak. The trailing denied opens an incomplete clause."
+        ],
+        [
+          2,
+          1,
+          3,
+          "“The great, praiseworthy daybreak.” The trailing denial verb has no expressed object."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "56E51A": {
+      "batch": "continuation",
+      "case": "short-4231",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العالمين الاصباح العظيم وانكر",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The mighty daybreak. The initial worlds and the trailing denied are unattached."
+        ],
+        [
+          2,
+          2,
+          3,
+          "“The great daybreak.” The worlds and final denial verb do not attach."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "D6F247": {
+      "batch": "continuation",
+      "case": "long-before",
+      "role": "six",
+      "loci": [
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "594739026",
+          17,
+          18,
+          18,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "است العالمين وانكر الاصباح العظيم الحميد",
+      "judgments": [
+        [
+          3,
+          3,
+          6,
+          "And he denied the great, auspicious daybreak. The opening Persian copula and worlds are unattached."
+        ],
+        [
+          3,
+          3,
+          6,
+          "“And he denied the great, praiseworthy daybreak.” The initial copula and worlds stand apart."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "882D7E": {
+      "batch": "continuation",
+      "case": "short-2143",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الاصباح وانكر العالمين العظيم",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he denied the worlds. The final singular adjective cannot describe the worlds, and the opening daybreak is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And the Great One denied the worlds.” The marked object precedes the subject. The initial daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "3D504C": {
+      "batch": "continuation",
+      "case": "long-before",
+      "role": "mixed",
+      "loci": [
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "594739026",
+          17,
+          18,
+          18,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "است العالمين العظيم وانكر الحميد الاصباح",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "And the Praiseworthy One denied the daybreak. The initial Persian copula and Arabic nominals do not join it."
+        ],
+        [
+          3,
+          4,
+          6,
+          "“And the Praiseworthy One denied the daybreak.” The initial copula and nouns stand apart."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "CEDFC4": {
+      "batch": "continuation",
+      "case": "short-before",
+      "role": "mixed",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر وبنگارد العالمين العظيم است الاصباح",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Denied, may he write, the worlds, the Great One, is and daybreak lack a clear join. The worlds and Great One disagree as noun and adjective."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Arabic denial verb and Persian writing verb stand loose. The nouns and Persian copula do not yield a clear proposition."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "765C56": {
+      "batch": "continuation",
+      "case": "long-3142",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العظيم وانكر الحميد الاصباح",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And the Praiseworthy One denied the daybreak. The initial Great One is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And the Praiseworthy One denied the daybreak.” The initial Great One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "121B19": {
+      "batch": "continuation",
+      "case": "long-4213",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الحميد الاصباح وانكر العظيم",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Great One. The two preceding definite nouns are unattached."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Great One.” The initial pair has no clear link."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "FFC7AC": {
+      "batch": "continuation",
+      "case": "short-1324",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "وانكر العظيم الاصباح العالمين",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And the Great One denied the daybreak. The final worlds is an extra oblique noun."
+        ],
+        [
+          3,
+          1,
+          3,
+          "“And the Great One denied the daybreak.” The worlds remain unattached."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "4902B6": {
+      "batch": "continuation",
+      "case": "long-4312",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "الحميد العظيم وانكر الاصباح",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the daybreak. The opening pair of epithets is a separate phrase."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the daybreak.” The praiseworthy, great one is a separate noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "913FFD": {
+      "batch": "continuation",
+      "case": "short-3214",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "العظيم الاصباح وانكر العالمين",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the worlds. The preceding Great One and daybreak do not join the clause."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the worlds.” The initial pair has no clear link."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "4D0C51": {
+      "batch": "continuation",
+      "case": "long-both",
+      "role": "mixed",
+      "loci": [
+        [
+          "BH00308",
+          "594739026",
+          17,
+          18,
+          18,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ]
+      ],
+      "text": "العالمين الحميد الاصباح وانكر العظيم ونيستند",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "And he denied the Great One. The preceding titles and nouns and the trailing Persian negative verb do not enter the clause."
+        ],
+        [
+          3,
+          4,
+          5,
+          "“And he denied the Great One.” The initial nouns and final Persian verb stand apart."
+        ]
+      ],
+      "overlap": [
+        4,
+        5
+      ]
+    },
+    "C11680": {
+      "batch": "continuation",
+      "case": "J6",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          43,
+          48,
+          49,
+          "وبثنايش"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          44,
+          50,
+          50,
+          "ناطق"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          45,
+          51,
+          51,
+          "به"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          46,
+          52,
+          52,
+          "نصب"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          47,
+          53,
+          53,
+          "علم"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          48,
+          54,
+          54,
+          "العلم"
+        ]
+      ],
+      "text": "وبثنايش ناطق به نصب علم العلم",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "For raising the banner of knowledge. The opening and speaking his praise is another fragment without a clear link to this one."
+        ],
+        [
+          2,
+          1,
+          6,
+          "“And giving voice to his praise by raising the banner of knowledge.” The participial phrase has an instrumental adjunct and no finite predicate."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "334127": {
+      "batch": "continuation",
+      "case": "long-1324",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "وانكر العظيم الاصباح الحميد",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And the Great One denied the auspicious daybreak. The final adjective can modify daybreak."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And the Great One denied the praiseworthy daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "3098C7": {
+      "batch": "continuation",
+      "case": "B4",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00568",
+          "756968399",
+          33,
+          33,
+          33,
+          "من"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          34,
+          34,
+          34,
+          "في"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          35,
+          35,
+          35,
+          "السموات"
+        ],
+        [
+          "BH00568",
+          "756968399",
+          36,
+          36,
+          37,
+          "والارضين"
+        ]
+      ],
+      "text": "من في السموات والارضين",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "Those who are in the heavens and the earths. The relative expression has an overt locative complement."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“Who is in the heavens and the earths?” The same words can also be read as the relative phrase “whoever is in the heavens and the earths.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "2FA64D": {
+      "batch": "continuation",
+      "case": "long-both",
+      "role": "six",
+      "loci": [
+        [
+          "BH00308",
+          "594739026",
+          17,
+          18,
+          18,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ]
+      ],
+      "text": "العالمين وانكر الاصباح العظيم الحميد ونيستند",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "And he denied the great, auspicious daybreak. The preceding worlds and the trailing Persian and they are not are outside this clause."
+        ],
+        [
+          3,
+          2,
+          5,
+          "“And he denied the great, praiseworthy daybreak.” The initial worlds and the final Persian verb stand apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        5
+      ]
+    },
+    "D8BF66": {
+      "batch": "continuation",
+      "case": "short-after",
+      "role": "six",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم العالمين ونيستند الانظار",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And he denied the mighty daybreak. The worlds, Persian negative verb and gazes are outside the clause."
+        ],
+        [
+          3,
+          1,
+          3,
+          "“And he denied the great daybreak.” The worlds and the mixed-language tail stand apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "8F6EDA": {
+      "batch": "continuation",
+      "case": "short-2134",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "الاصباح وانكر العظيم العالمين",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And the Great One denied the worlds. The leading daybreak is outside the clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And the Great One denied the worlds.” The initial daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "B99BB7": {
+      "batch": "continuation",
+      "case": "long-1243",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر الاصباح الحميد العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And he denied the auspicious, mighty daybreak. Both modifiers agree with daybreak."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And he denied the praiseworthy, great daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "379002": {
+      "batch": "continuation",
+      "case": "short-1342",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر العظيم العالمين الاصباح",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And the Great One denied the worlds. The last noun daybreak is superfluous to that clause."
+        ],
+        [
+          3,
+          1,
+          3,
+          "“And the Great One denied the worlds.” The final daybreak stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "3A162A": {
+      "batch": "continuation",
+      "case": "long-3412",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العظيم الحميد وانكر الاصباح",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the daybreak. The opening pair of epithets is a separate phrase without a syntactic link to the clause."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the daybreak.” The great, praiseworthy one is a separate noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "D00B22": {
+      "batch": "continuation",
+      "case": "short-3142",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العظيم وانكر العالمين الاصباح",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "And he denied the worlds. The initial epithet and final daybreak are unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "“And he denied the worlds.” The initial Great One and trailing daybreak have no clear roles here."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "2226E1": {
+      "batch": "continuation",
+      "case": "I4",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00053",
+          "526940695",
+          33,
+          35,
+          35,
+          "نمايند"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          34,
+          36,
+          36,
+          "دين"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          35,
+          37,
+          37,
+          "نوريست"
+        ],
+        [
+          "BH00053",
+          "526940695",
+          36,
+          38,
+          38,
+          "مبين"
+        ]
+      ],
+      "text": "نمايند دين نوريست مبين",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "Religion is a manifest light. The opening they do or show belongs to a different clause."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“Religion is a manifest light.” The preceding verb “they do/show” stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "238FFD": {
+      "batch": "continuation",
+      "case": "T6",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00308",
+          "219009226",
+          43,
+          53,
+          53,
+          "اهل"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          44,
+          54,
+          54,
+          "خرد"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          45,
+          55,
+          55,
+          "ممدوح"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          46,
+          56,
+          57,
+          "ومقبولست"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          47,
+          58,
+          58,
+          "مخصوص"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          48,
+          59,
+          59,
+          "عبادي"
+        ]
+      ],
+      "text": "اهل خرد ممدوح ومقبولست مخصوص عبادي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "The people of understanding are praised and accepted. The singular copula can construe the people collectively. Reserved for My servants is left loose."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“People of understanding are commended and approved.” The final words have no clear attachment."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "222E1B": {
+      "batch": "continuation",
+      "case": "long-2314",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "الاصباح العظيم وانكر الحميد",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Praiseworthy One. The initial mighty daybreak is a separate noun phrase."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Praiseworthy One.” The great daybreak is a separate noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "81EF81": {
+      "batch": "continuation",
+      "case": "long-3124",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "العظيم وانكر الاصباح الحميد",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And he denied the auspicious daybreak. The leading Great One is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And he denied the praiseworthy daybreak.” The initial Great One stands apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "44EA21": {
+      "batch": "continuation",
+      "case": "long-3421",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العظيم الحميد الاصباح وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "The Praiseworthy Great One. Daybreak and the trailing denied do not join the epithets."
+        ],
+        [
+          2,
+          1,
+          2,
+          "“The Great, the Praiseworthy” is a noun with a matching epithet. The daybreak and final verb stand apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "EC2F58": {
+      "batch": "continuation",
+      "case": "short-1234",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم العالمين",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "And he denied the mighty daybreak. The final worlds has no clear function in that reading."
+        ],
+        [
+          3,
+          1,
+          3,
+          "“And he denied the great daybreak.” The worlds remain unattached in this reading."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "11121E": {
+      "batch": "continuation",
+      "case": "short-3421",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العظيم العالمين الاصباح وانكر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Great One, worlds, daybreak and denied give no convincing contiguous phrase or clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Great One, the worlds, and daybreak lack a clear link. The final verb stands alone."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B207E1": {
+      "batch": "continuation",
+      "case": "short-4132",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العالمين وانكر العظيم الاصباح",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "And the Great One denied the daybreak. The leading worlds is unattached."
+        ],
+        [
+          3,
+          2,
+          4,
+          "“And the Great One denied the daybreak.” The initial worlds stand apart."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "EFB407": {
+      "batch": "continuation",
+      "case": "long-after",
+      "role": "mixed",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "Kalimát",
+          "505189452",
+          79,
+          92,
+          92,
+          "الانظار"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "الاصباح الانظار العظيم ونيستند وانكر الحميد",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "And he denied the Praiseworthy One. The leading nouns and Persian negative verb are outside the clause."
+        ],
+        [
+          3,
+          5,
+          6,
+          "“And he denied the Praiseworthy One.” The preceding mixed sequence does not attach."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "C37142": {
+      "batch": "continuation",
+      "case": "short-1243",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر الاصباح العالمين العظيم",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "And he denied the daybreak. The residual worlds and great disagree in number."
+        ],
+        [
+          3,
+          1,
+          2,
+          "“And he denied the daybreak.” The remaining singular adjective does not agree with worlds."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "5C4AC2": {
+      "batch": "continuation",
+      "case": "long-1234",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم الحميد",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And he denied the great, auspicious daybreak. Both singular adjectives can modify daybreak."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And he denied the great, praiseworthy daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "CE08E4": {
+      "batch": "continuation",
+      "case": "short-before",
+      "role": "six",
+      "loci": [
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ]
+      ],
+      "text": "است وبنگارد وانكر الاصباح العظيم العالمين",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "And he denied the mighty daybreak. The Persian verbs and the extra oblique noun worlds are unattached."
+        ],
+        [
+          3,
+          3,
+          5,
+          "“And he denied the great daybreak.” The initial Persian verbs and trailing worlds stand apart."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "8C80DF": {
+      "batch": "continuation",
+      "case": "T4",
+      "role": "intact",
+      "loci": [
+        [
+          "BH00308",
+          "219009226",
+          33,
+          41,
+          41,
+          "لازم"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          34,
+          42,
+          43,
+          "واين"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          35,
+          44,
+          44,
+          "ثروت"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          36,
+          45,
+          45,
+          "اگر"
+        ]
+      ],
+      "text": "لازم واين ثروت اگر",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "And this wealth. Necessary is stranded on the left, and if introduces a condition with no predicate."
+        ],
+        [
+          2,
+          2,
+          3,
+          "“And this wealth.” The initial “necessary” stands loose and the final “if” awaits a clause."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "FBC381": {
+      "batch": "continuation",
+      "case": "short-3412",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "العظيم العالمين وانكر الاصباح",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the daybreak. The preceding epithet and worlds do not make an agreeing phrase."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the daybreak.” The two initial words do not form an agreeing noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "802A2F": {
+      "batch": "continuation",
+      "case": "long-1342",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وانكر العظيم الحميد الاصباح",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And the Praiseworthy Great One denied the daybreak. Both epithets belong to one subject."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And the great, praiseworthy one denied the daybreak.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "0656FE": {
+      "batch": "continuation",
+      "case": "short-2431",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الاصباح العالمين العظيم وانكر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Daybreak, worlds, great and denied do not provide a clear join. Great is singular and fails to modify worlds."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Daybreak, the worlds, and the Great One stand loose. The singular adjective does not agree with worlds and the final verb has no expressed object."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "039CE8": {
+      "batch": "continuation",
+      "case": "long-2413",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "الاصباح الحميد وانكر العظيم",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Great One. The preceding auspicious daybreak is a separate noun phrase."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Great One.” The praiseworthy daybreak is a separate noun phrase."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "DC091C": {
+      "batch": "continuation",
+      "case": "long-4231",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الحميد الاصباح العظيم وانكر",
+      "judgments": [
+        [
+          2,
+          2,
+          3,
+          "The great daybreak. The initial Praiseworthy One and the trailing denied do not join the noun phrase."
+        ],
+        [
+          2,
+          2,
+          3,
+          "“The great daybreak.” The initial Praiseworthy One and final verb do not attach."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "52C647": {
+      "batch": "continuation",
+      "case": "short-both",
+      "role": "mixed",
+      "loci": [
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "Kalimát",
+          "505189451",
+          74,
+          81,
+          82,
+          "ونيستند"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ]
+      ],
+      "text": "وبنگارد العالمين وانكر ونيستند العظيم الاصباح",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "May he write, the worlds, denied, they are not, the Great One and daybreak do not connect convincingly."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Writing, denying, and being absent occur as isolated verbs. The surrounding nouns yield no clear connected reading."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "446C77": {
+      "batch": "continuation",
+      "case": "long-2431",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "812657191",
+          17,
+          19,
+          19,
+          "الحميد"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "الاصباح الحميد العظيم وانكر",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "The auspicious, mighty daybreak. The trailing denied opens a separate incomplete clause."
+        ],
+        [
+          2,
+          1,
+          3,
+          "“The praiseworthy, great daybreak.” The final denial verb stands apart."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "19CDF4": {
+      "batch": "continuation",
+      "case": "short-4213",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "العالمين الاصباح وانكر العظيم",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "And he denied the Great One. The initial worlds and daybreak are unattached."
+        ],
+        [
+          3,
+          3,
+          4,
+          "“And he denied the Great One.” The preceding nouns stand apart."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "DFFD90": {
+      "batch": "continuation",
+      "case": "short-3241",
+      "role": "four",
+      "loci": [
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821560",
+          32,
+          35,
+          35,
+          "العالمين"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ]
+      ],
+      "text": "العظيم الاصباح العالمين وانكر",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Great One, daybreak, worlds and denied do not give a clear contiguous phrase. The adjective is before daybreak and the final verb lacks an object."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Great One, daybreak, and the worlds stand loose before the denial verb."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

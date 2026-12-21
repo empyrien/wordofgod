@@ -1,0 +1,245 @@
+{
+  "directions": {
+    "lower": {
+      "direct": 0,
+      "expected": 114,
+      "present": 108,
+      "reverse": 87
+    },
+    "upper": {
+      "direct": 45,
+      "expected": 95,
+      "present": 95,
+      "reverse": 48
+    }
+  },
+  "scores": {
+    "ideal_first_words": {
+      "adjacent": 18,
+      "adjacent_row_pairs": 9,
+      "both": 55,
+      "both_adjacent": 14,
+      "both_adjacent_row_pairs": 7,
+      "distinct_row_pairs": 63,
+      "matches": 119,
+      "pairs": 122,
+      "seeds": [
+        28,
+        58,
+        32,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "ideal_pi": {
+      "adjacent": 18,
+      "adjacent_row_pairs": 9,
+      "both": 50,
+      "both_adjacent": 14,
+      "both_adjacent_row_pairs": 7,
+      "distinct_row_pairs": 63,
+      "matches": 116,
+      "pairs": 122,
+      "seeds": [
+        28,
+        58,
+        32,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "ideal_printed": {
+      "adjacent": 15,
+      "adjacent_row_pairs": 10,
+      "both": 39,
+      "both_adjacent": 11,
+      "both_adjacent_row_pairs": 6,
+      "distinct_row_pairs": 64,
+      "matches": 102,
+      "pairs": 102,
+      "seeds": [
+        28,
+        58,
+        33,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "interleaved": {
+      "adjacent": 16,
+      "adjacent_row_pairs": 9,
+      "both": 66,
+      "both_adjacent": 15,
+      "both_adjacent_row_pairs": 9,
+      "distinct_row_pairs": 51,
+      "matches": 165,
+      "pairs": 77,
+      "seeds": [
+        28,
+        58,
+        33,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "pi_direct": {
+      "adjacent": 16,
+      "adjacent_row_pairs": 9,
+      "both": 4,
+      "both_adjacent": 0,
+      "both_adjacent_row_pairs": 0,
+      "distinct_row_pairs": 47,
+      "matches": 45,
+      "pairs": 72,
+      "seeds": [
+        36,
+        40,
+        32,
+        58,
+        28,
+        108,
+        96,
+        84,
+        72,
+        60,
+        48
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          5
+        ]
+      ]
+    },
+    "pi_mixed": {
+      "adjacent": 16,
+      "adjacent_row_pairs": 9,
+      "both": 62,
+      "both_adjacent": 15,
+      "both_adjacent_row_pairs": 9,
+      "distinct_row_pairs": 47,
+      "matches": 163,
+      "pairs": 72,
+      "seeds": [
+        28,
+        58,
+        32,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "pi_reverse": {
+      "adjacent": 16,
+      "adjacent_row_pairs": 9,
+      "both": 47,
+      "both_adjacent": 15,
+      "both_adjacent_row_pairs": 9,
+      "distinct_row_pairs": 47,
+      "matches": 135,
+      "pairs": 72,
+      "seeds": [
+        28,
+        58,
+        32,
+        40,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108
+      ],
+      "target": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    }
+  }
+}

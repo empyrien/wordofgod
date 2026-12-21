@@ -1,0 +1,1526 @@
+{
+  "results": {
+    "ordered": {
+      "total": 5,
+      "full1": 4,
+      "full2": 2,
+      "full_both": 2,
+      "one_short_both": 1,
+      "minimum_2_each_side": 3
+    },
+    "prose": {
+      "total": 5,
+      "full1": 2,
+      "full2": 5,
+      "full_both": 2,
+      "one_short_both": 2,
+      "minimum_2_each_side": 4
+    },
+    "shuffled": {
+      "total": 5,
+      "full1": 2,
+      "full2": 3,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 2
+    },
+    "neighbor": {
+      "total": 4,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 1
+    },
+    "reversed": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "6E0841": {
+      "batch": "vread",
+      "case": "prayers/1",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH03506",
+          1,
+          3,
+          3,
+          3,
+          "المتعالي"
+        ],
+        [
+          "BH02693",
+          1,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "BH08263",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "BH05716",
+          1,
+          4,
+          4,
+          4,
+          "الاقدس"
+        ],
+        [
+          "BH09854",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH09401",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ]
+      ],
+      "text": "المتعالي العلي الاعلي الاقدس الابهي الابهي",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“The Exalted, the High, the Most High, the Most Holy, the Most Glorious, the Most Glorious.” Substantivized first epithet with definite modifiers. The repeated final title can be emphatic."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Exalted, the High, the Most High, the Most Holy, the Most Glorious, the Most Glorious. A series of epithets with no clear predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "AA9BFC": {
+      "batch": "vread",
+      "case": "aqa/1",
+      "role": "prose",
+      "loci": [
+        [
+          "BH01962",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH01962",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH01962",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH01962",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH01962",
+          1,
+          5,
+          5,
+          5,
+          "طوبي"
+        ],
+        [
+          "BH01962",
+          1,
+          6,
+          6,
+          6,
+          "لك"
+        ]
+      ],
+      "text": "بسم الله الاقدس الابهي طوبي لك",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "“In the name of God, the Most Holy, the Most Glorious.” Conventional invocation and longest connected phrase. Words five and six give the separate complete clause “Blessed are you,” literally “blessedness to you,” with a nominal subject and prepositional predicate."
+        ],
+        [
+          3,
+          1,
+          6,
+          "In the name of God, the Most Holy, the Most Glorious. Blessedness is yours. The invocation and ṭūbā laka are conventional expressions."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "E17CA3": {
+      "batch": "vread",
+      "case": "prayers/1",
+      "role": "prose",
+      "loci": [
+        [
+          "BH02693",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH02693",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH02693",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH02693",
+          1,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "BH02693",
+          1,
+          5,
+          5,
+          5,
+          "الاعلي"
+        ],
+        [
+          "BH02693",
+          1,
+          6,
+          6,
+          6,
+          "سبحانك"
+        ]
+      ],
+      "text": "بسم الله الاقدس العلي الاعلي سبحانك",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“In the name of God, the Most Holy, the Exalted, the Most High.” Conventional invocation, a prepositional phrase with three epithets of God. “Glory be to You” starts a separate formula."
+        ],
+        [
+          3,
+          1,
+          6,
+          "In the name of God, the Most Holy, the High, the Most High. Glory be to You. The opening invocation and closing subḥānaka are conventional expressions."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "DCA10D": {
+      "batch": "vread",
+      "case": "aqa/1",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01847",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH04054",
+          1,
+          4,
+          4,
+          4,
+          "بلا"
+        ],
+        [
+          "BH02865",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH01924",
+          1,
+          4,
+          4,
+          4,
+          "الرحيم"
+        ],
+        [
+          "BH03252",
+          1,
+          4,
+          4,
+          4,
+          "الاعز"
+        ],
+        [
+          "BH01962",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ]
+      ],
+      "text": "الابهي بلا الابهي الرحيم الاعز الابهي",
+      "judgments": [
+        [
+          2,
+          2,
+          6,
+          "“Without the Most Glorious, the Merciful, the Dearest, the Most Glorious.” The preposition can govern a substantivized epithet with definite modifiers, though the repeated title is odd. Connecting the first word would produce “the Most Glorious without the Most Glorious,” with no clear sense."
+        ],
+        [
+          2,
+          1,
+          6,
+          "The Most Glorious without the Most Glorious, the Merciful, the Dearest, the Most Glorious. The words after “without” can qualify one referent. The repeated title on both sides makes the sense obscure."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "88C777": {
+      "batch": "vread",
+      "case": "official/1",
+      "role": "neighbor",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          72,
+          72,
+          72,
+          "المتسخر"
+        ],
+        [
+          "DA-952614586",
+          1,
+          5,
+          5,
+          5,
+          "الجبار"
+        ],
+        [
+          "DA-749970396",
+          2,
+          5,
+          5,
+          5,
+          "الجبار"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-212503503",
+          2,
+          5,
+          5,
+          5,
+          "الاعلي"
+        ]
+      ],
+      "text": "المتسخر الجبار الجبار ربنا ربنا الاعلي",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "“The Compeller, the Compeller, is our Lord, our Lord Most High.” Nominal identity clause, with each immediate repetition readable as emphasis and the final epithet modifying “our Lord.” The first title may mean “the one made subject,” which sits uneasily with “the Compeller.”"
+        ],
+        [
+          3,
+          2,
+          6,
+          "The Compeller, the Compeller, is our Lord, our Lord the Most High. A nominal clause with emphatic repetition on both sides. The preceding word can mean “the one subjected” or “the one who mocks,” depending on vocalization, and its attachment here is doubtful."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "DE92E9": {
+      "batch": "vread",
+      "case": "prayers/-1",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08263",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH03506",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH09854",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH02693",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH09401",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH05716",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ]
+      ],
+      "text": "الله هو الله الله هو الله",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "“God, He is God,” a topic with a resumptive pronoun in a nominal clause. Words four through six repeat the whole clause as a separate acclamation."
+        ],
+        [
+          3,
+          1,
+          6,
+          "God, He is God. God, He is God. Two identical nominal clauses, each with an initial topic resumed by “He.”"
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "D05AC9": {
+      "batch": "vread",
+      "case": "official/1",
+      "role": "ordered",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-952614586",
+          1,
+          4,
+          4,
+          4,
+          "الحي"
+        ],
+        [
+          "DA-749970396",
+          2,
+          4,
+          4,
+          4,
+          "المقتدر"
+        ],
+        [
+          "DA-719902134",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-021125915",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-212503503",
+          2,
+          4,
+          4,
+          4,
+          "العلي"
+        ]
+      ],
+      "text": "المتعظم الحي المقتدر الاعلي الاعلي العلي",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“The Self-magnifying, the Living, the Mighty, the Most High, the Most High, the Exalted.” A substantivized first epithet followed by definite modifiers, with immediate repetition possible as emphasis."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The One Who Shows Greatness, the Living, the Omnipotent, the Most High, the Most High, the High. A series of epithets with no clear predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "87764B": {
+      "batch": "vread",
+      "case": "prayers/-1",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH03506",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH02693",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH08263",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH05716",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH09854",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH09401",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "هو الله الله الله الله هو",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "“He is God, God, God, God.” Conventional “He is God” with the name repeated as verbal emphasis. The final pronoun may begin another clause."
+        ],
+        [
+          3,
+          1,
+          5,
+          "He is God, God, God, God. A nominal clause with repeated predicate. The last “He” most readily begins a clipped fresh clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "569C07": {
+      "batch": "vread",
+      "case": "official/-1",
+      "role": "prose",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          66,
+          66,
+          66,
+          "لا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          67,
+          67,
+          67,
+          "اله"
+        ],
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-925141755",
+          3,
+          70,
+          70,
+          70,
+          "المتعالي"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ]
+      ],
+      "text": "لا اله الا انت المتعالي المتعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“There is no deity except You, the Exalted, the Self-magnifying.” Conventional declaration of divine unity in direct address, followed by two epithets identifying the addressee."
+        ],
+        [
+          3,
+          1,
+          6,
+          "There is no deity except You, the Exalted, the One Who Shows Greatness. The last two words are titles in apposition to “You.” Conventional profession of divine unity in direct address."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "EA5C44": {
+      "batch": "vread",
+      "case": "official/-1",
+      "role": "ordered",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-952614586",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-749970396",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-212503503",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ]
+      ],
+      "text": "انت الله الله ربنا ربنا الله",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“You are God, God, our Lord, our Lord, God.” A nominal clause with “God” and “our Lord” as predicative identifications, each immediately repeated for emphasis. The final “God” can be a resumed predicate or in apposition to “our Lord.”"
+        ],
+        [
+          3,
+          1,
+          6,
+          "You are God. God is our Lord. Our Lord is God. Three adjacent nominal clauses, with the predicate of each of the first two repeated as the next subject."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "3C7F55": {
+      "batch": "vread",
+      "case": "prayers/1",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08263",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "BH03506",
+          1,
+          3,
+          3,
+          3,
+          "المتعالي"
+        ],
+        [
+          "BH09854",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH02693",
+          1,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "BH09401",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ],
+        [
+          "BH05716",
+          1,
+          4,
+          4,
+          4,
+          "الاقدس"
+        ]
+      ],
+      "text": "الاعلي المتعالي الابهي العلي الابهي الاقدس",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“The Most High, the Exalted, the Most Glorious, the High, the Most Glorious, the Most Holy.” Possible definite noun phrase headed by the first epithet. The recurrence of “Most Glorious” makes a litany another reading."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Most High, the Exalted, the Most Glorious, the High, the Most Glorious, the Most Holy. A series of epithets with no clear predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "A187FE": {
+      "batch": "vread",
+      "case": "official/-1",
+      "role": "shuffled",
+      "loci": [
+        [
+          "DA-749970396",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-021125915",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "DA-952614586",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-212503503",
+          2,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "DA-719902134",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ]
+      ],
+      "text": "الله انت ربنا الله الله ربنا",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "“You are our Lord, God, God,” with God in apposition and then repeated for emphasis. The first God can be a separate invocation, and the last “our Lord” could separately echo the predicate."
+        ],
+        [
+          3,
+          1,
+          6,
+          "O God, You are our Lord God. God is our Lord. This takes the first “God” as direct address with the particle implicit and the second as apposition to “our Lord.”"
+        ]
+      ],
+      "overlap": [
+        2,
+        5
+      ]
+    },
+    "DBE0F3": {
+      "batch": "vread",
+      "case": "official/1",
+      "role": "prose",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-925141755",
+          3,
+          69,
+          69,
+          69,
+          "انت"
+        ],
+        [
+          "DA-925141755",
+          3,
+          70,
+          70,
+          70,
+          "المتعالي"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-925141755",
+          3,
+          72,
+          72,
+          72,
+          "المتسخر"
+        ],
+        [
+          "DA-925141755",
+          3,
+          73,
+          73,
+          73,
+          "العزيز"
+        ]
+      ],
+      "text": "الا انت المتعالي المتعظم المتسخر العزيز",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“Except You, the Exalted, the Self-magnifying, the one made subject, the Mighty.” The opening is a clipped exception formula, and the titles can identify its addressee. “The one made subject” is a doubtful fit among these epithets."
+        ],
+        [
+          2,
+          1,
+          6,
+          "Except You, the Exalted, the One Who Shows Greatness, the One Subjected, the Mighty. The exclusion and epithets work as a fragment clipped after an implicit preceding negation. The third epithet is awkward in context and has alternative vocalizations."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "21F6A8": {
+      "batch": "vread",
+      "case": "prayers/1",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH03506",
+          1,
+          4,
+          4,
+          4,
+          "العليم"
+        ],
+        [
+          "BH02693",
+          1,
+          5,
+          5,
+          5,
+          "الاعلي"
+        ],
+        [
+          "BH08263",
+          1,
+          5,
+          5,
+          5,
+          "سبحانك"
+        ],
+        [
+          "BH05716",
+          1,
+          5,
+          5,
+          5,
+          "الابهي"
+        ],
+        [
+          "BH09854",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH09401",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "العليم الاعلي سبحانك الابهي الله هو",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "“God is He.” A possible nominal identity clause with a definite pronoun as predicate. “Glory be to You” is a separate conventional acclamation, and the intervening “Most Glorious” has no secure attachment."
+        ],
+        [
+          2,
+          3,
+          4,
+          "Your most glorious glorification. The conventional exclamation “Glory be to You” can take the next word as a superlative modifying “glorification,” though that extension is uncertain. The opening titles and the ending “God, He …” lack a clear attachment."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "BCF5AE": {
+      "batch": "vread",
+      "case": "prayers/-1",
+      "role": "prose",
+      "loci": [
+        [
+          "BH02693",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH02693",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH02693",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH02693",
+          1,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "BH02693",
+          1,
+          5,
+          5,
+          5,
+          "الاعلي"
+        ],
+        [
+          "BH02693",
+          1,
+          6,
+          6,
+          6,
+          "سبحانك"
+        ]
+      ],
+      "text": "بسم الله الاقدس العلي الاعلي سبحانك",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“In the name of God, the Most Holy, the Exalted, the Most High.” Conventional invocation, a prepositional phrase with three epithets of God. “Glory be to You” starts a separate formula."
+        ],
+        [
+          3,
+          1,
+          6,
+          "In the name of God, the Most Holy, the High, the Most High. Glory be to You. The opening invocation and closing subḥānaka are conventional expressions."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "1F3B9A": {
+      "batch": "vread",
+      "case": "official/-1",
+      "role": "neighbor",
+      "loci": [
+        [
+          "DA-925141755",
+          3,
+          68,
+          68,
+          68,
+          "الا"
+        ],
+        [
+          "DA-952614586",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "DA-749970396",
+          2,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "DA-719902134",
+          1,
+          1,
+          1,
+          1,
+          "باسم"
+        ],
+        [
+          "DA-021125915",
+          1,
+          1,
+          1,
+          1,
+          "باسم"
+        ],
+        [
+          "DA-212503503",
+          2,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "الا هو بسم باسم باسم بسم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "First two words give “except Him,” the conventional ending of a declaration of divine unity. The other four repeat “in the name” with two spellings and supply no clear complement."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Except He, in the name, in a name, in a name, in the name. The opening is a conventional fragment of the profession of divine unity. Four successive invocatory prepositional forms lack a clear complement and connection."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "5807A4": {
+      "batch": "vread",
+      "case": "aqa/1",
+      "role": "reversed",
+      "loci": [
+        [
+          "BH03252",
+          1,
+          4,
+          4,
+          4,
+          "الاعز"
+        ],
+        [
+          "BH02865",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH01962",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH01847",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH01924",
+          1,
+          4,
+          4,
+          4,
+          "الرحيم"
+        ],
+        [
+          "BH04054",
+          1,
+          4,
+          4,
+          4,
+          "بلا"
+        ]
+      ],
+      "text": "الاعز الابهي الابهي الابهي الرحيم بلا",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“The Dearest, the Most Glorious, the Most Glorious, the Most Glorious, the Merciful.” A definite head with successive epithets and possible recitational emphasis. The last “without” lacks an object and has no secure attachment."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Dearest, the Most Glorious, the Most Glorious, the Most Glorious, the Merciful, without … . An epithet list with a stranded preposition."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2ADEA0": {
+      "batch": "vread",
+      "case": "official/1",
+      "role": "shuffled",
+      "loci": [
+        [
+          "DA-749970396",
+          2,
+          4,
+          4,
+          4,
+          "المقتدر"
+        ],
+        [
+          "DA-925141755",
+          3,
+          71,
+          71,
+          71,
+          "المتعظم"
+        ],
+        [
+          "DA-021125915",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "DA-952614586",
+          1,
+          4,
+          4,
+          4,
+          "الحي"
+        ],
+        [
+          "DA-212503503",
+          2,
+          4,
+          4,
+          4,
+          "العلي"
+        ],
+        [
+          "DA-719902134",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ]
+      ],
+      "text": "المقتدر المتعظم الاعلي الحي العلي الاعلي",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“The Mighty, the Self-magnifying, the Most High, the Living, the Exalted, the Most High.” A substantivized epithet can carry the other definite epithets as modifiers. The repetition of “Most High” is unusual, and the string can also be read as a litany."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Omnipotent, the One Who Shows Greatness, the Most High, the Living, the High, the Most High. A series of divine epithets with no clear predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "FEF834": {
+      "batch": "vread",
+      "case": "aqa/1",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH04054",
+          1,
+          4,
+          4,
+          4,
+          "بلا"
+        ],
+        [
+          "BH01924",
+          1,
+          4,
+          4,
+          4,
+          "الرحيم"
+        ],
+        [
+          "BH01847",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH01962",
+          1,
+          4,
+          4,
+          4,
+          "الابهي"
+        ],
+        [
+          "BH02865",
+          1,
+          2,
+          2,
+          2,
+          "الابهي"
+        ],
+        [
+          "BH03252",
+          1,
+          4,
+          4,
+          4,
+          "الاعز"
+        ]
+      ],
+      "text": "بلا الرحيم الابهي الابهي الابهي الاعز",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“Without the Merciful, the Most Glorious, the Most Glorious, the Most Glorious, the Dearest.” The preposition can govern the first epithet and all the modifiers. The threefold repetition is possible in recitation and awkward in prose."
+        ],
+        [
+          2,
+          1,
+          6,
+          "Without the Merciful, the Most Glorious, the Most Glorious, the Most Glorious, the Dearest. “Without” governs the first title, followed by additional epithets of the same referent. The repetition is unusual."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "8C0254": {
+      "batch": "vread",
+      "case": "prayers/-1",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH03506",
+          1,
+          3,
+          3,
+          3,
+          "المتعالي"
+        ],
+        [
+          "BH02693",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH08263",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH05716",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH09854",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH09401",
+          1,
+          3,
+          3,
+          3,
+          "الابهي"
+        ]
+      ],
+      "text": "المتعالي بسم بسم بسم بسم الابهي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“In the name of the Most Glorious.” Conventional invocation structure with the title as the genitive complement. The earlier occurrences of “in the name” have no clear complement of their own."
+        ],
+        [
+          1,
+          0,
+          0,
+          "The Exalted, in the name, in the name, in the name, in the name of the Most Glorious. Only the final conventional invocatory pair has a straightforward connection."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "articles": {
+      "br": 233,
+      "one_pair": 202,
+      "rb": 233,
+      "three": 606,
+      "three_pairs_with_three_connectors": 624,
+      "witr": 637
+    },
+    "articles_doubled": {
+      "br": 433,
+      "one_pair": 252,
+      "rb": 235,
+      "three": 756,
+      "three_pairs_with_three_connectors": 774,
+      "witr": 637
+    },
+    "bare": {
+      "br": 202,
+      "one_pair": 202,
+      "rb": 202,
+      "three": 606,
+      "three_pairs_with_three_connectors": 624,
+      "witr": 606
+    },
+    "bare_doubled": {
+      "br": 402,
+      "one_pair": 252,
+      "rb": 204,
+      "three": 756,
+      "three_pairs_with_three_connectors": 774,
+      "witr": 606
+    }
+  },
+  "directions_at_fixed_total": [
+    "AM AM MA",
+    "AM MA AM",
+    "MA AM AM"
+  ],
+  "seven_times": {
+    "الحمد": 581,
+    "الرب": 1631,
+    "حمد": 364,
+    "رب": 1414
+  },
+  "values": {
+    "البر": 233,
+    "البسم": 133,
+    "الحمد": 83,
+    "الرب": 233,
+    "القدر": 335,
+    "الله": 66,
+    "الملك": 121,
+    "الوتر": 637,
+    "بر": 202,
+    "بسم": 102,
+    "حسين": 128,
+    "حمد": 52,
+    "رب": 202,
+    "علي": 110,
+    "علي محمد": 202,
+    "قدر": 304,
+    "محمد": 92,
+    "محمد علي": 202,
+    "ملك": 90,
+    "نبيل": 92,
+    "هو": 11,
+    "و": 6,
+    "وتر": 606
+  }
+}

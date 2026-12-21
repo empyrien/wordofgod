@@ -1,0 +1,615 @@
+{
+  "option_labels": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ],
+  "panels": {
+    "ar1": {
+      "intact": {
+        "base_decline": 294,
+        "retained_decline": 294,
+        "n": 300,
+        "contested": 57,
+        "tied": 1,
+        "unchanged_top": 167,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 6,
+        "retained_mistake": 6,
+        "retained_correct": 0
+      },
+      "insert": {
+        "base_decline": 275,
+        "retained_decline": 275,
+        "n": 300,
+        "contested": 67,
+        "tied": 0,
+        "unchanged_top": 87,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 22,
+        "retained_correct": 22,
+        "base_mistake": 3,
+        "retained_mistake": 3
+      },
+      "matched": {
+        "base_decline": 281,
+        "retained_decline": 281,
+        "n": 300,
+        "contested": 70,
+        "tied": 1,
+        "unchanged_top": 86,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 19,
+        "retained_correct": 19,
+        "retained_mistake": 0
+      },
+      "exchange": {
+        "base_decline": 298,
+        "retained_decline": 298,
+        "n": 300,
+        "contested": 95,
+        "tied": 0,
+        "unchanged_top": 69,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 1,
+        "retained_correct": 1,
+        "base_mistake": 1,
+        "retained_mistake": 1
+      },
+      "scramble": {
+        "base_decline": 299,
+        "retained_decline": 299,
+        "n": 300,
+        "contested": 132,
+        "tied": 1,
+        "unchanged_top": 42,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 1,
+        "retained_mistake": 1,
+        "retained_correct": 0
+      },
+      "neighbor": {
+        "base_decline": 272,
+        "retained_decline": 285,
+        "n": 300,
+        "contested": 151,
+        "tied": 0,
+        "unchanged_top": 27,
+        "best_contested": 13,
+        "unchanged_contests_deletion": 0,
+        "no_change": 1,
+        "original_among": 200,
+        "original_only": 200,
+        "unique_location": 199,
+        "base_mistake": 28,
+        "base_moved": 25,
+        "proposed_no_change": 0,
+        "blocked_no_change": 0,
+        "proposed_original_among": 26,
+        "blocked_original_among": 13,
+        "proposed_original_only": 26,
+        "blocked_original_only": 13,
+        "proposed_unique_location": 26,
+        "blocked_unique_location": 13,
+        "retained_mistake": 15,
+        "retained_moved": 12,
+        "retained_correct": 0
+      }
+    },
+    "ar3": {
+      "intact": {
+        "base_decline": 293,
+        "retained_decline": 293,
+        "n": 300,
+        "contested": 72,
+        "tied": 6,
+        "unchanged_top": 148,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 7,
+        "retained_mistake": 7,
+        "retained_correct": 0
+      },
+      "insert": {
+        "base_decline": 275,
+        "retained_decline": 275,
+        "n": 300,
+        "contested": 57,
+        "tied": 4,
+        "unchanged_top": 76,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 22,
+        "retained_correct": 22,
+        "base_mistake": 3,
+        "retained_mistake": 3
+      },
+      "matched": {
+        "base_correct": 16,
+        "retained_correct": 16,
+        "n": 300,
+        "contested": 64,
+        "tied": 6,
+        "unchanged_top": 99,
+        "best_contested": 1,
+        "unchanged_contests_deletion": 0,
+        "base_decline": 281,
+        "retained_decline": 282,
+        "base_mistake": 3,
+        "retained_mistake": 2
+      },
+      "exchange": {
+        "base_decline": 297,
+        "retained_decline": 297,
+        "n": 300,
+        "contested": 104,
+        "tied": 3,
+        "unchanged_top": 52,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 3,
+        "retained_correct": 3,
+        "retained_mistake": 0
+      },
+      "scramble": {
+        "base_decline": 297,
+        "retained_decline": 297,
+        "n": 300,
+        "contested": 125,
+        "tied": 4,
+        "unchanged_top": 45,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 3,
+        "retained_mistake": 3,
+        "retained_correct": 0
+      },
+      "neighbor": {
+        "base_mistake": 19,
+        "base_moved": 18,
+        "retained_decline": 288,
+        "n": 300,
+        "contested": 131,
+        "tied": 4,
+        "unchanged_top": 35,
+        "best_contested": 7,
+        "unchanged_contests_deletion": 0,
+        "no_change": 0,
+        "proposed_no_change": 0,
+        "blocked_no_change": 0,
+        "original_among": 188,
+        "proposed_original_among": 18,
+        "blocked_original_among": 7,
+        "original_only": 185,
+        "proposed_original_only": 18,
+        "blocked_original_only": 7,
+        "unique_location": 185,
+        "proposed_unique_location": 18,
+        "blocked_unique_location": 7,
+        "base_decline": 281,
+        "retained_mistake": 12,
+        "retained_moved": 12,
+        "retained_correct": 0
+      }
+    },
+    "fa1": {
+      "intact": {
+        "base_decline": 295,
+        "retained_decline": 295,
+        "n": 300,
+        "contested": 52,
+        "tied": 0,
+        "unchanged_top": 208,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 5,
+        "retained_mistake": 5,
+        "retained_correct": 0
+      },
+      "insert": {
+        "base_decline": 254,
+        "retained_decline": 256,
+        "n": 300,
+        "contested": 37,
+        "tied": 0,
+        "unchanged_top": 102,
+        "best_contested": 2,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 41,
+        "retained_correct": 39,
+        "base_mistake": 5,
+        "retained_mistake": 5
+      },
+      "matched": {
+        "base_decline": 263,
+        "retained_decline": 265,
+        "n": 300,
+        "contested": 40,
+        "tied": 0,
+        "unchanged_top": 92,
+        "best_contested": 2,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 36,
+        "retained_correct": 34,
+        "base_mistake": 1,
+        "retained_mistake": 1
+      },
+      "exchange": {
+        "base_decline": 290,
+        "retained_decline": 293,
+        "n": 300,
+        "contested": 93,
+        "tied": 0,
+        "unchanged_top": 71,
+        "best_contested": 3,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 6,
+        "retained_mistake": 6,
+        "base_correct": 4,
+        "retained_correct": 1
+      },
+      "scramble": {
+        "base_decline": 292,
+        "retained_decline": 294,
+        "n": 300,
+        "contested": 141,
+        "tied": 0,
+        "unchanged_top": 35,
+        "best_contested": 2,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 8,
+        "retained_mistake": 6,
+        "retained_correct": 0
+      },
+      "neighbor": {
+        "base_decline": 234,
+        "retained_decline": 265,
+        "n": 300,
+        "contested": 149,
+        "tied": 0,
+        "unchanged_top": 19,
+        "best_contested": 31,
+        "unchanged_contests_deletion": 0,
+        "no_change": 0,
+        "original_among": 229,
+        "original_only": 229,
+        "unique_location": 229,
+        "base_mistake": 66,
+        "base_moved": 64,
+        "retained_mistake": 35,
+        "retained_moved": 33,
+        "proposed_no_change": 0,
+        "proposed_original_among": 58,
+        "proposed_original_only": 58,
+        "proposed_unique_location": 58,
+        "blocked_no_change": 0,
+        "blocked_original_among": 30,
+        "blocked_original_only": 30,
+        "blocked_unique_location": 30,
+        "retained_correct": 0
+      }
+    },
+    "fa3": {
+      "intact": {
+        "base_decline": 299,
+        "retained_decline": 299,
+        "n": 300,
+        "contested": 44,
+        "tied": 1,
+        "unchanged_top": 213,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 1,
+        "retained_mistake": 1,
+        "retained_correct": 0
+      },
+      "insert": {
+        "base_decline": 267,
+        "retained_decline": 267,
+        "n": 300,
+        "contested": 41,
+        "tied": 1,
+        "unchanged_top": 89,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 32,
+        "retained_correct": 32,
+        "base_mistake": 1,
+        "retained_mistake": 1
+      },
+      "matched": {
+        "base_decline": 262,
+        "retained_decline": 264,
+        "n": 300,
+        "contested": 50,
+        "tied": 1,
+        "unchanged_top": 90,
+        "best_contested": 2,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 37,
+        "retained_correct": 36,
+        "base_mistake": 1,
+        "retained_mistake": 0
+      },
+      "exchange": {
+        "base_decline": 298,
+        "retained_decline": 298,
+        "n": 300,
+        "contested": 100,
+        "tied": 0,
+        "unchanged_top": 60,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_correct": 2,
+        "retained_correct": 2,
+        "retained_mistake": 0
+      },
+      "scramble": {
+        "base_decline": 295,
+        "retained_decline": 295,
+        "n": 300,
+        "contested": 125,
+        "tied": 0,
+        "unchanged_top": 39,
+        "best_contested": 0,
+        "unchanged_contests_deletion": 0,
+        "base_mistake": 5,
+        "retained_mistake": 5,
+        "retained_correct": 0
+      },
+      "neighbor": {
+        "base_mistake": 33,
+        "retained_mistake": 28,
+        "n": 300,
+        "contested": 144,
+        "tied": 0,
+        "unchanged_top": 20,
+        "best_contested": 5,
+        "unchanged_contests_deletion": 0,
+        "no_change": 0,
+        "proposed_no_change": 0,
+        "original_among": 227,
+        "proposed_original_among": 28,
+        "original_only": 227,
+        "proposed_original_only": 28,
+        "unique_location": 227,
+        "proposed_unique_location": 28,
+        "base_decline": 267,
+        "retained_decline": 272,
+        "base_moved": 31,
+        "retained_moved": 26,
+        "blocked_no_change": 0,
+        "blocked_original_among": 5,
+        "blocked_original_only": 5,
+        "blocked_unique_location": 5,
+        "retained_correct": 0
+      }
+    }
+  },
+  "previous": [
+    {
+      "pin": "BH00009",
+      "options": {
+        "scores": [
+          -25487,
+          -23285,
+          -23285,
+          -25487,
+          -25487
+        ],
+        "excluded": [
+          5
+        ],
+        "highest": [
+          2,
+          3
+        ],
+        "best": -23285,
+        "after": -16609,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 0,
+        "ar3": 0,
+        "fa1": 0,
+        "fa3": 0
+      },
+      "retained": {
+        "ar1": 0,
+        "ar3": 0,
+        "fa1": 0,
+        "fa3": 0
+      }
+    },
+    {
+      "pin": "BH00004",
+      "options": {
+        "scores": [
+          38158,
+          -44673,
+          -96897,
+          58386,
+          73755
+        ],
+        "excluded": [],
+        "highest": [
+          5
+        ],
+        "best": 73755,
+        "after": 84212,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 5,
+        "ar3": 5,
+        "fa1": 5,
+        "fa3": 5
+      },
+      "retained": {
+        "ar1": 5,
+        "ar3": 5,
+        "fa1": 5,
+        "fa3": 5
+      }
+    },
+    {
+      "pin": "BH00006",
+      "options": {
+        "scores": [
+          32662,
+          32662,
+          11147,
+          -66598,
+          72730
+        ],
+        "excluded": [],
+        "highest": [
+          5
+        ],
+        "best": 72730,
+        "after": 70607,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 5,
+        "ar3": 5,
+        "fa1": 5,
+        "fa3": 5
+      },
+      "retained": {
+        "ar1": 5,
+        "ar3": 5,
+        "fa1": 5,
+        "fa3": 5
+      }
+    },
+    {
+      "pin": "BB00003",
+      "options": {
+        "scores": [
+          51695,
+          73972,
+          43193,
+          -9935,
+          -44884
+        ],
+        "excluded": [],
+        "highest": [
+          2
+        ],
+        "best": 73972,
+        "after": 80184,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 2,
+        "ar3": 2
+      },
+      "retained": {
+        "ar1": 2,
+        "ar3": 2
+      }
+    },
+    {
+      "pin": "BB00002",
+      "options": {
+        "scores": [
+          -161453,
+          -197715,
+          -161453,
+          -161453,
+          -214254
+        ],
+        "excluded": [],
+        "highest": [
+          0,
+          3,
+          4
+        ],
+        "best": -161453,
+        "after": -109088,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 0,
+        "ar3": 0
+      },
+      "retained": {
+        "ar1": 0,
+        "ar3": 0
+      }
+    },
+    {
+      "pin": "BB00005",
+      "options": {
+        "scores": [
+          112014,
+          -90429,
+          -31318,
+          23153,
+          46396
+        ],
+        "excluded": [],
+        "highest": [
+          0
+        ],
+        "best": 112014,
+        "after": 79480,
+        "contested": true,
+        "unchanged_contests": true
+      },
+      "base": {
+        "ar1": 0,
+        "ar3": 0,
+        "fa1": 0,
+        "fa3": 0
+      },
+      "retained": {
+        "ar1": 0,
+        "ar3": 0,
+        "fa1": 0,
+        "fa3": 0
+      }
+    },
+    {
+      "pin": "BB00007",
+      "options": {
+        "scores": [
+          48354,
+          26970,
+          74144,
+          -24015,
+          -93239
+        ],
+        "excluded": [],
+        "highest": [
+          3
+        ],
+        "best": 74144,
+        "after": 76881,
+        "contested": false,
+        "unchanged_contests": false
+      },
+      "base": {
+        "ar1": 3,
+        "ar3": 3
+      },
+      "retained": {
+        "ar1": 3,
+        "ar3": 3
+      }
+    }
+  ]
+}

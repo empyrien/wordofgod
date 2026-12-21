@@ -1,0 +1,566 @@
+{
+  "writing": [
+    {
+      "panel": "BH",
+      "ta_marbuta": 5,
+      "types": 1581,
+      "assessed": 1577,
+      "matched": 3,
+      "mirrored": 1,
+      "new": [
+        [
+          "السماء",
+          "بين",
+          "الارض",
+          "القدس",
+          133,
+          62,
+          195,
+          "",
+          "BH02427:2.11 BH03812:2.19"
+        ]
+      ]
+    },
+    {
+      "panel": "BB",
+      "ta_marbuta": 5,
+      "types": 449,
+      "assessed": 449,
+      "matched": 0,
+      "mirrored": 0,
+      "new": []
+    },
+    {
+      "panel": "AB",
+      "ta_marbuta": 5,
+      "types": 608,
+      "assessed": 607,
+      "matched": 2,
+      "mirrored": 0,
+      "new": []
+    },
+    {
+      "panel": "BRL",
+      "ta_marbuta": 5,
+      "types": 449,
+      "assessed": 448,
+      "matched": 0,
+      "mirrored": 0,
+      "new": []
+    },
+    {
+      "panel": "BH",
+      "ta_marbuta": 400,
+      "types": 1581,
+      "assessed": 1577,
+      "matched": 3,
+      "mirrored": 1,
+      "new": [
+        [
+          "السماء",
+          "بين",
+          "الارض",
+          "القدس",
+          133,
+          62,
+          195,
+          "",
+          "BH02427:2.11 BH03812:2.19"
+        ]
+      ]
+    },
+    {
+      "panel": "BB",
+      "ta_marbuta": 400,
+      "types": 449,
+      "assessed": 449,
+      "matched": 0,
+      "mirrored": 0,
+      "new": []
+    },
+    {
+      "panel": "AB",
+      "ta_marbuta": 400,
+      "types": 608,
+      "assessed": 607,
+      "matched": 2,
+      "mirrored": 0,
+      "new": []
+    },
+    {
+      "panel": "BRL",
+      "ta_marbuta": 400,
+      "types": 449,
+      "assessed": 448,
+      "matched": 0,
+      "mirrored": 0,
+      "new": []
+    }
+  ],
+  "outcomes": {
+    "BH": {
+      "add": {
+        "close": 146,
+        "address": 6,
+        "contains_sun": 10,
+        "شمس": [
+          87,
+          10
+        ],
+        "قمر": [
+          3,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          35,
+          2
+        ],
+        "بحر": [
+          133,
+          1
+        ],
+        "سماء": [
+          171,
+          3
+        ],
+        "افق": [
+          279,
+          2
+        ],
+        "other_bases": [
+          {
+            "panel": "BH",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 11833,
+            "correct": 0,
+            "first": 1656,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "BH",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 553,
+            "correct": 0,
+            "first": 410,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      },
+      "drop": {
+        "close": 6,
+        "address": 1,
+        "contains_sun": 1,
+        "شمس": [
+          3,
+          1
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          3,
+          0
+        ],
+        "بحر": [
+          2,
+          0
+        ],
+        "سماء": [
+          5,
+          0
+        ],
+        "افق": [
+          6,
+          1
+        ],
+        "other_bases": [
+          {
+            "panel": "BH",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 400,
+            "correct": 1,
+            "first": 323,
+            "first_correct": 1,
+            "different_bases": 1
+          },
+          {
+            "panel": "BH",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 264,
+            "correct": 1,
+            "first": 227,
+            "first_correct": 1,
+            "different_bases": 1
+          }
+        ]
+      }
+    },
+    "BB": {
+      "add": {
+        "close": 33,
+        "address": 2,
+        "contains_sun": 0,
+        "شمس": [
+          15,
+          0
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          5,
+          0
+        ],
+        "بحر": [
+          10,
+          0
+        ],
+        "سماء": [
+          0,
+          0
+        ],
+        "افق": [
+          3,
+          0
+        ],
+        "other_bases": [
+          {
+            "panel": "BB",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 3194,
+            "correct": 0,
+            "first": 109,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "BB",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 121,
+            "correct": 0,
+            "first": 31,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      },
+      "drop": {
+        "close": 9,
+        "address": 0,
+        "contains_sun": 0,
+        "شمس": [
+          0,
+          0
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          0,
+          0
+        ],
+        "بحر": [
+          0,
+          0
+        ],
+        "سماء": [
+          0,
+          0
+        ],
+        "افق": [
+          0,
+          0
+        ],
+        "other_bases": [
+          {
+            "panel": "BB",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 111,
+            "correct": 0,
+            "first": 27,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "BB",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 49,
+            "correct": 0,
+            "first": 18,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      }
+    },
+    "AB": {
+      "add": {
+        "close": 82,
+        "address": 6,
+        "contains_sun": 0,
+        "شمس": [
+          5,
+          0
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          11,
+          0
+        ],
+        "بحر": [
+          2,
+          0
+        ],
+        "سماء": [
+          4,
+          0
+        ],
+        "افق": [
+          2,
+          0
+        ],
+        "other_bases": [
+          {
+            "panel": "AB",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 5983,
+            "correct": 0,
+            "first": 929,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "AB",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 240,
+            "correct": 0,
+            "first": 180,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      },
+      "drop": {
+        "close": 11,
+        "address": 2,
+        "contains_sun": 0,
+        "شمس": [
+          0,
+          0
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          1,
+          0
+        ],
+        "بحر": [
+          2,
+          0
+        ],
+        "سماء": [
+          0,
+          0
+        ],
+        "افق": [
+          0,
+          0
+        ],
+        "other_bases": [
+          {
+            "panel": "AB",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 139,
+            "correct": 2,
+            "first": 111,
+            "first_correct": 1,
+            "different_bases": 1
+          },
+          {
+            "panel": "AB",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 57,
+            "correct": 2,
+            "first": 47,
+            "first_correct": 2,
+            "different_bases": 1
+          }
+        ]
+      }
+    },
+    "BRL": {
+      "add": {
+        "close": 41,
+        "address": 2,
+        "contains_sun": 3,
+        "شمس": [
+          29,
+          3
+        ],
+        "قمر": [
+          2,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          9,
+          1
+        ],
+        "بحر": [
+          27,
+          0
+        ],
+        "سماء": [
+          43,
+          1
+        ],
+        "افق": [
+          63,
+          1
+        ],
+        "other_bases": [
+          {
+            "panel": "BRL",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 3870,
+            "correct": 0,
+            "first": 14,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "BRL",
+            "mode": "add",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 126,
+            "correct": 0,
+            "first": 12,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      },
+      "drop": {
+        "close": 3,
+        "address": 0,
+        "contains_sun": 0,
+        "شمس": [
+          0,
+          0
+        ],
+        "قمر": [
+          0,
+          0
+        ],
+        "نجم": [
+          0,
+          0
+        ],
+        "نور": [
+          0,
+          0
+        ],
+        "بحر": [
+          1,
+          0
+        ],
+        "سماء": [
+          4,
+          0
+        ],
+        "افق": [
+          5,
+          1
+        ],
+        "other_bases": [
+          {
+            "panel": "BRL",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "all",
+            "sites": 104,
+            "correct": 0,
+            "first": 11,
+            "first_correct": 0,
+            "different_bases": 0
+          },
+          {
+            "panel": "BRL",
+            "mode": "drop",
+            "letter": "ت",
+            "screen": "vocabulary",
+            "sites": 42,
+            "correct": 0,
+            "first": 9,
+            "first_correct": 0,
+            "different_bases": 0
+          }
+        ]
+      }
+    }
+  }
+}

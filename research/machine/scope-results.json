@@ -1,0 +1,613 @@
+{
+  "calibration": {
+    "strict": [
+      "الوحيد",
+      "الجزل",
+      "الاله",
+      "الميم والحاء",
+      "السين",
+      "الوازع",
+      "الملوك",
+      "اسم الحق"
+    ],
+    "tolerant": [
+      [
+        1417,
+        69,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "وحيد",
+          "form": "الوحيد",
+          "end": 70,
+          "restricted": true,
+          "modes": {
+            "scope": 28,
+            "raw": 59,
+            "word": 28,
+            "single": 28,
+            "two": 1130,
+            "article": 59,
+            "middle": 19,
+            "small": 1,
+            "retrospective": 28
+          }
+        }
+      ],
+      [
+        1417,
+        76,
+        "عد",
+        {
+          "kind": "word",
+          "operand": "محبوب",
+          "form": "المحبوب",
+          "end": 77,
+          "restricted": false,
+          "modes": {
+            "scope": 58,
+            "raw": 89,
+            "word": 58,
+            "single": 58,
+            "two": 700,
+            "article": 89,
+            "middle": 22,
+            "small": 4,
+            "retrospective": 58
+          }
+        }
+      ],
+      [
+        1418,
+        71,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "جزل",
+          "form": "الجزل",
+          "end": 72,
+          "restricted": false,
+          "modes": {
+            "scope": 40,
+            "raw": 71,
+            "word": 40,
+            "single": 40,
+            "two": 805,
+            "article": 71,
+            "middle": 13,
+            "small": 4,
+            "retrospective": 40
+          }
+        }
+      ],
+      [
+        1418,
+        78,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "اله",
+          "form": "الاله",
+          "end": 79,
+          "restricted": false,
+          "modes": {
+            "scope": 36,
+            "raw": 67,
+            "word": 36,
+            "single": 36,
+            "two": 126,
+            "article": 67,
+            "middle": 9,
+            "small": 9,
+            "retrospective": 36
+          }
+        }
+      ],
+      [
+        1419,
+        24,
+        "عدد",
+        {
+          "kind": "letter",
+          "operand": "مح",
+          "form": "الميم والحاء",
+          "end": 26,
+          "restricted": true,
+          "modes": {
+            "scope": 48,
+            "raw": 121,
+            "word": 90,
+            "single": 40,
+            "two": 137,
+            "article": 48,
+            "middle": 12,
+            "small": 3,
+            "retrospective": 48
+          }
+        }
+      ],
+      [
+        1419,
+        37,
+        "عدد",
+        {
+          "kind": "letter",
+          "operand": "س",
+          "form": "السين",
+          "end": 38,
+          "restricted": true,
+          "modes": {
+            "scope": 60,
+            "raw": 151,
+            "word": 120,
+            "single": 60,
+            "two": 210,
+            "article": 60,
+            "middle": 6,
+            "small": 6,
+            "retrospective": 60
+          }
+        }
+      ],
+      [
+        1419,
+        50,
+        "عددي",
+        {
+          "kind": "word",
+          "operand": "باسط",
+          "form": "الباسط",
+          "end": 51,
+          "restricted": false,
+          "modes": {
+            "scope": 72,
+            "raw": 103,
+            "word": 72,
+            "single": 72,
+            "two": 162,
+            "article": 103,
+            "middle": 18,
+            "small": 9,
+            "retrospective": 72
+          }
+        }
+      ],
+      [
+        1419,
+        63,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "وازع",
+          "form": "الوازع",
+          "end": 64,
+          "restricted": false,
+          "modes": {
+            "scope": 84,
+            "raw": 115,
+            "word": 84,
+            "single": 84,
+            "two": 849,
+            "article": 115,
+            "middle": 21,
+            "small": 3,
+            "retrospective": 84
+          }
+        }
+      ],
+      [
+        1419,
+        75,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "ملوك",
+          "form": "الملوك",
+          "end": 76,
+          "restricted": false,
+          "modes": {
+            "scope": 96,
+            "raw": 127,
+            "word": 96,
+            "single": 96,
+            "two": 891,
+            "article": 127,
+            "middle": 15,
+            "small": 6,
+            "retrospective": 96
+          }
+        }
+      ],
+      [
+        1419,
+        87,
+        "عدد",
+        {
+          "kind": "word",
+          "operand": "حق",
+          "form": "اسم الحق",
+          "end": 89,
+          "restricted": true,
+          "modes": {
+            "scope": 108,
+            "raw": 101,
+            "word": 108,
+            "single": 108,
+            "two": 198,
+            "article": 139,
+            "middle": 9,
+            "small": 9,
+            "retrospective": 108
+          }
+        }
+      ]
+    ],
+    "expected": [
+      28,
+      58,
+      32,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "comparison": [
+      [
+        "وحيد",
+        "وحيد",
+        28,
+        "same"
+      ],
+      [
+        "محبوب",
+        "محبوب",
+        58,
+        "same"
+      ],
+      [
+        null,
+        "بيدوي",
+        32,
+        "cardinal"
+      ],
+      [
+        "جزل",
+        "جزل",
+        40,
+        "same"
+      ],
+      [
+        "اله",
+        "اله",
+        36,
+        "same"
+      ],
+      [
+        "مح",
+        "ليوب",
+        48,
+        "sum_only"
+      ],
+      [
+        "س",
+        "دويم",
+        60,
+        "sum_only"
+      ],
+      [
+        "باسط",
+        "بساط",
+        72,
+        "anagram"
+      ],
+      [
+        "وازع",
+        "عزز",
+        84,
+        "sum_only"
+      ],
+      [
+        "ملوك",
+        "ملوك",
+        96,
+        "same"
+      ],
+      [
+        "حق",
+        "حق",
+        108,
+        "same"
+      ]
+    ],
+    "score": {
+      "scope": 10,
+      "raw": 0,
+      "word": 8,
+      "single": 9,
+      "two": 0,
+      "article": 2,
+      "middle": 0,
+      "small": 0,
+      "retrospective": 10
+    }
+  },
+  "results": {
+    "BB": {
+      "count": 766,
+      "letters": {
+        "count": 129,
+        "works": 19,
+        "left": {
+          "scope": 2,
+          "word": 1,
+          "single": 1
+        },
+        "right": {
+          "scope": 2,
+          "word": 2,
+          "single": 2
+        }
+      },
+      "chain": {
+        "count": 21,
+        "works": 7,
+        "left": {
+          "scope": 1,
+          "word": 1,
+          "single": 0
+        },
+        "right": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        }
+      },
+      "digits_left": {
+        "n": 9,
+        "works": 7,
+        "hits": {
+          "scope": 2,
+          "raw": 1,
+          "word": 2,
+          "single": 2,
+          "two": 0,
+          "article": 2,
+          "middle": 0,
+          "small": 0,
+          "retrospective": 2
+        }
+      },
+      "digits_right": {
+        "n": 5,
+        "works": 5,
+        "hits": {
+          "scope": 0,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 0,
+          "middle": 1,
+          "small": 0,
+          "retrospective": 0
+        }
+      },
+      "spelled_left": {
+        "n": 24,
+        "works": 11,
+        "hits": {
+          "scope": 11,
+          "raw": 1,
+          "word": 9,
+          "single": 10,
+          "two": 0,
+          "article": 3,
+          "middle": 11,
+          "small": 2,
+          "retrospective": 11
+        }
+      },
+      "spelled_right": {
+        "n": 12,
+        "works": 7,
+        "hits": {
+          "scope": 7,
+          "raw": 0,
+          "word": 5,
+          "single": 7,
+          "two": 0,
+          "article": 2,
+          "middle": 6,
+          "small": 1,
+          "retrospective": 7
+        }
+      }
+    },
+    "BH": {
+      "count": 174,
+      "letters": {
+        "count": 23,
+        "works": 16,
+        "left": {
+          "scope": 0,
+          "word": 2,
+          "single": 0
+        },
+        "right": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        }
+      },
+      "chain": {
+        "count": 10,
+        "works": 5,
+        "left": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        },
+        "right": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        }
+      },
+      "digits_left": {
+        "n": 5,
+        "works": 4,
+        "hits": {
+          "scope": 0,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 0,
+          "middle": 1,
+          "small": 0,
+          "retrospective": 1
+        }
+      },
+      "digits_right": {
+        "n": 5,
+        "works": 5,
+        "hits": {
+          "scope": 1,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 1,
+          "middle": 1,
+          "small": 1,
+          "retrospective": 1
+        }
+      },
+      "spelled_left": {
+        "n": 9,
+        "works": 6,
+        "hits": {
+          "scope": 3,
+          "raw": 2,
+          "word": 3,
+          "single": 3,
+          "two": 0,
+          "article": 2,
+          "middle": 3,
+          "small": 0,
+          "retrospective": 3
+        }
+      },
+      "spelled_right": {
+        "n": 5,
+        "works": 3,
+        "hits": {
+          "scope": 1,
+          "raw": 1,
+          "word": 1,
+          "single": 1,
+          "two": 0,
+          "article": 1,
+          "middle": 1,
+          "small": 0,
+          "retrospective": 1
+        }
+      }
+    },
+    "BH_old": {
+      "count": 18,
+      "letters": {
+        "count": 0,
+        "works": 0,
+        "left": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        },
+        "right": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        }
+      },
+      "chain": {
+        "count": 0,
+        "works": 0,
+        "left": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        },
+        "right": {
+          "scope": 0,
+          "word": 0,
+          "single": 0
+        }
+      },
+      "digits_left": {
+        "n": 0,
+        "works": 0,
+        "hits": {
+          "scope": 0,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 0,
+          "middle": 0,
+          "small": 0,
+          "retrospective": 0
+        }
+      },
+      "digits_right": {
+        "n": 15,
+        "works": 15,
+        "hits": {
+          "scope": 7,
+          "raw": 5,
+          "word": 7,
+          "single": 7,
+          "two": 7,
+          "article": 7,
+          "middle": 7,
+          "small": 0,
+          "retrospective": 15
+        }
+      },
+      "spelled_left": {
+        "n": 1,
+        "works": 1,
+        "hits": {
+          "scope": 0,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 0,
+          "middle": 0,
+          "small": 0,
+          "retrospective": 0
+        }
+      },
+      "spelled_right": {
+        "n": 1,
+        "works": 1,
+        "hits": {
+          "scope": 0,
+          "raw": 0,
+          "word": 0,
+          "single": 0,
+          "two": 0,
+          "article": 0,
+          "middle": 0,
+          "small": 0,
+          "retrospective": 0
+        }
+      }
+    }
+  }
+}

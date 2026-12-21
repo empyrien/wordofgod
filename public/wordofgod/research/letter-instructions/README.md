@@ -1,5 +1,7 @@
 # Does either author tell a reader to take letters out of a text?
 
+**Manuscript follow-up.** [Two copies confirm the written 228. A second passage may have a singular mirror](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md). The original checks below retain their original readings. A separate [comparison of the instruction to make the first last](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/README.md) gives a worked example of changing the order of one list.
+
 The [study of hidden things](../hidden-claims/README.md) found that the Báb and Bahá’u’lláh often say that their words hold mysteries, and almost never that these are found by letters or numbers. It asked for a wider search. This one collects places where a reader is told, invited or shown how to *do* something with letters: take, count, add, drop, multiply or reorder them.
 
 **Result: the Báb does this often and openly. None of the instructions found gives a usable rule for drawing new words out of an ordinary passage.**

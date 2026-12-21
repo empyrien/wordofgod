@@ -1,0 +1,2090 @@
+{
+  "cue": {
+    "all": {
+      "ask_long": 34,
+      "asked_short": 84,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.11328125,
+          "right": 104,
+          "won": 8
+        },
+        "long": {
+          "lost": 0,
+          "p": 5.169878828456423e-26,
+          "right": 25,
+          "won": 84
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.004520592745393515,
+          "right": 93,
+          "won": 25
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.004520592745393515,
+          "right": 93,
+          "won": 25
+        }
+      },
+      "conditional_p": "5797/2885488918650416152263",
+      "exact": 109,
+      "n": 118,
+      "other": 0,
+      "p": 2.0090182854388984e-18,
+      "truth_long": 25,
+      "truth_short": 93,
+      "works": 108
+    },
+    "first": {
+      "ask_long": 32,
+      "asked_short": 76,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.171875,
+          "right": 95,
+          "won": 7
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.3234889800848443e-23,
+          "right": 23,
+          "won": 76
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.010030803503468633,
+          "right": 85,
+          "won": 23
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.010030803503468633,
+          "right": 85,
+          "won": 23
+        }
+      },
+      "conditional_p": "10/64846546144821567",
+      "exact": 99,
+      "n": 108,
+      "other": 0,
+      "p": 1.542102177295154e-16,
+      "truth_long": 23,
+      "truth_short": 85,
+      "works": 108
+    },
+    "unique": {
+      "ask_long": 34,
+      "asked_short": 83,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.11328125,
+          "right": 103,
+          "won": 8
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0339757656912846e-25,
+          "right": 25,
+          "won": 83
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.004520592745393515,
+          "right": 92,
+          "won": 25
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.004520592745393515,
+          "right": 92,
+          "won": 25
+        }
+      },
+      "conditional_p": "374/146719775524597431471",
+      "exact": 108,
+      "n": 117,
+      "other": 0,
+      "p": 2.5490769643203226e-18,
+      "truth_long": 25,
+      "truth_short": 92,
+      "works": 107
+    }
+  },
+  "cue_unmarked": {
+    "all": {
+      "ask_long": 26,
+      "asked_short": 67,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.109375,
+          "right": 82,
+          "won": 5
+        },
+        "long": {
+          "lost": 0,
+          "p": 6.776263578034403e-21,
+          "right": 19,
+          "won": 67
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.014479637145996094,
+          "right": 74,
+          "won": 19
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.014479637145996094,
+          "right": 74,
+          "won": 19
+        }
+      },
+      "conditional_p": "4/174811097141289",
+      "exact": 86,
+      "n": 93,
+      "other": 0,
+      "p": 2.2881842545539585e-14,
+      "truth_long": 19,
+      "truth_short": 74,
+      "works": 86
+    },
+    "first": {
+      "ask_long": 24,
+      "asked_short": 62,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.1875,
+          "right": 76,
+          "won": 4
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.168404344971009e-19,
+          "right": 17,
+          "won": 62
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 69,
+          "won": 17
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 69,
+          "won": 17
+        }
+      },
+      "conditional_p": "1012/1163857292882025",
+      "exact": 79,
+      "n": 86,
+      "other": 0,
+      "p": 8.69522411544129e-13,
+      "truth_long": 17,
+      "truth_short": 69,
+      "works": 86
+    },
+    "unique": {
+      "ask_long": 26,
+      "asked_short": 66,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.109375,
+          "right": 81,
+          "won": 5
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.3552527156068805e-20,
+          "right": 19,
+          "won": 66
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.014479637145996094,
+          "right": 73,
+          "won": 19
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.014479637145996094,
+          "right": 73,
+          "won": 19
+        }
+      },
+      "conditional_p": "2/69548501013201",
+      "exact": 85,
+      "n": 92,
+      "other": 0,
+      "p": 2.87569102261511e-14,
+      "truth_long": 19,
+      "truth_short": 73,
+      "works": 85
+    }
+  },
+  "narrow": {
+    "all": {
+      "ask_long": 6,
+      "asked_short": 19,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 21,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 4,
+          "won": 17
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 4.76837158203125e-07,
+          "right": 0,
+          "won": 21
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0625,
+          "right": 17,
+          "won": 4
+        }
+      },
+      "conditional_p": "3/88550",
+      "exact": 21,
+      "n": 25,
+      "other": 4,
+      "p": 3.387916431394692e-05,
+      "truth_long": 4,
+      "truth_short": 17,
+      "works": 25
+    },
+    "first": {
+      "ask_long": 6,
+      "asked_short": 19,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 21,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 4,
+          "won": 17
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 4.76837158203125e-07,
+          "right": 0,
+          "won": 21
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0625,
+          "right": 17,
+          "won": 4
+        }
+      },
+      "conditional_p": "3/88550",
+      "exact": 21,
+      "n": 25,
+      "other": 4,
+      "p": 3.387916431394692e-05,
+      "truth_long": 4,
+      "truth_short": 17,
+      "works": 25
+    },
+    "unique": {
+      "ask_long": 6,
+      "asked_short": 18,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 20,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.52587890625e-05,
+          "right": 4,
+          "won": 16
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 9.5367431640625e-07,
+          "right": 0,
+          "won": 20
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0625,
+          "right": 16,
+          "won": 4
+        }
+      },
+      "conditional_p": "3/67298",
+      "exact": 20,
+      "n": 24,
+      "other": 4,
+      "p": 4.457784778150911e-05,
+      "truth_long": 4,
+      "truth_short": 16,
+      "works": 24
+    }
+  },
+  "narrow_unmarked": {
+    "all": {
+      "ask_long": 5,
+      "asked_short": 14,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 17,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 6.103515625e-05,
+          "right": 3,
+          "won": 14
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 0,
+          "won": 17
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.125,
+          "right": 14,
+          "won": 3
+        }
+      },
+      "conditional_p": "1/11628",
+      "exact": 17,
+      "n": 19,
+      "other": 2,
+      "p": 8.599931200550395e-05,
+      "truth_long": 3,
+      "truth_short": 14,
+      "works": 19
+    },
+    "first": {
+      "ask_long": 5,
+      "asked_short": 14,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 17,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 6.103515625e-05,
+          "right": 3,
+          "won": 14
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 0,
+          "won": 17
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.125,
+          "right": 14,
+          "won": 3
+        }
+      },
+      "conditional_p": "1/11628",
+      "exact": 17,
+      "n": 19,
+      "other": 2,
+      "p": 8.599931200550395e-05,
+      "truth_long": 3,
+      "truth_short": 14,
+      "works": 19
+    },
+    "unique": {
+      "ask_long": 5,
+      "asked_short": 13,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 16,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 3,
+          "won": 13
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 1.52587890625e-05,
+          "right": 0,
+          "won": 16
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.125,
+          "right": 13,
+          "won": 3
+        }
+      },
+      "conditional_p": "1/8568",
+      "exact": 16,
+      "n": 18,
+      "other": 2,
+      "p": 0.00011671335200746966,
+      "truth_long": 3,
+      "truth_short": 13,
+      "works": 18
+    }
+  },
+  "other_cue": {
+    "all": {
+      "ask_long": 19,
+      "asked_short": 10,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.11328125,
+          "right": 15,
+          "won": 8
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.0009765625,
+          "right": 10,
+          "won": 10
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.5,
+          "right": 19,
+          "won": 10
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.5,
+          "right": 19,
+          "won": 10
+        }
+      },
+      "conditional_p": "323/70035",
+      "exact": 20,
+      "n": 29,
+      "other": 0,
+      "p": 0.0046119797244235025,
+      "truth_long": 10,
+      "truth_short": 19,
+      "works": 27
+    },
+    "first": {
+      "ask_long": 18,
+      "asked_short": 9,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.171875,
+          "right": 14,
+          "won": 7
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.001953125,
+          "right": 9,
+          "won": 9
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.5927352905273438,
+          "right": 18,
+          "won": 9
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.5927352905273438,
+          "right": 18,
+          "won": 9
+        }
+      },
+      "conditional_p": "68/6555",
+      "exact": 18,
+      "n": 27,
+      "other": 0,
+      "p": 0.010373760488176963,
+      "truth_long": 9,
+      "truth_short": 18,
+      "works": 27
+    },
+    "unique": {
+      "ask_long": 19,
+      "asked_short": 10,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.11328125,
+          "right": 15,
+          "won": 8
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.0009765625,
+          "right": 10,
+          "won": 10
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.5,
+          "right": 19,
+          "won": 10
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.5,
+          "right": 19,
+          "won": 10
+        }
+      },
+      "conditional_p": "323/70035",
+      "exact": 20,
+      "n": 29,
+      "other": 0,
+      "p": 0.0046119797244235025,
+      "truth_long": 10,
+      "truth_short": 19,
+      "works": 27
+    }
+  },
+  "other_cue_unmarked": {
+    "all": {
+      "ask_long": 13,
+      "asked_short": 9,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.109375,
+          "right": 11,
+          "won": 5
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.001953125,
+          "right": 6,
+          "won": 9
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.70947265625,
+          "right": 16,
+          "won": 6
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.70947265625,
+          "right": 16,
+          "won": 6
+        }
+      },
+      "conditional_p": "52/2261",
+      "exact": 15,
+      "n": 22,
+      "other": 0,
+      "p": 0.022998673153471916,
+      "truth_long": 6,
+      "truth_short": 16,
+      "works": 20
+    },
+    "first": {
+      "ask_long": 12,
+      "asked_short": 8,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.1875,
+          "right": 10,
+          "won": 4
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.00390625,
+          "right": 5,
+          "won": 8
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.80615234375,
+          "right": 15,
+          "won": 5
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.80615234375,
+          "right": 15,
+          "won": 5
+        }
+      },
+      "conditional_p": "33/646",
+      "exact": 13,
+      "n": 20,
+      "other": 0,
+      "p": 0.05108359133126935,
+      "truth_long": 5,
+      "truth_short": 15,
+      "works": 20
+    },
+    "unique": {
+      "ask_long": 13,
+      "asked_short": 9,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.109375,
+          "right": 11,
+          "won": 5
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.001953125,
+          "right": 6,
+          "won": 9
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.70947265625,
+          "right": 16,
+          "won": 6
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.70947265625,
+          "right": 16,
+          "won": 6
+        }
+      },
+      "conditional_p": "52/2261",
+      "exact": 15,
+      "n": 22,
+      "other": 0,
+      "p": 0.022998673153471916,
+      "truth_long": 6,
+      "truth_short": 16,
+      "works": 20
+    }
+  },
+  "path": {
+    "all": {
+      "ask_long": 812,
+      "asked_short": 253,
+      "comparisons": {
+        "learned": {
+          "lost": 35,
+          "p": 0.9999872757006756,
+          "right": 35,
+          "won": 9
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.015625,
+          "right": 3,
+          "won": 6
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.5927352905273438,
+          "right": 9,
+          "won": 9
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.9453125,
+          "right": 13,
+          "won": 3
+        }
+      },
+      "conditional_p": "838546689314038564052531815/23132245914605457449205994684",
+      "exact": 9,
+      "n": 1065,
+      "other": 1049,
+      "p": 0.03625011995850299,
+      "truth_long": 3,
+      "truth_short": 13,
+      "works": 813
+    },
+    "first": {
+      "ask_long": 632,
+      "asked_short": 181,
+      "comparisons": {
+        "learned": {
+          "lost": 26,
+          "p": 0.9999434628989547,
+          "right": 26,
+          "won": 6
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.0625,
+          "right": 2,
+          "won": 4
+        },
+        "ordinary": {
+          "lost": 6,
+          "p": 0.61279296875,
+          "right": 6,
+          "won": 6
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.98046875,
+          "right": 11,
+          "won": 2
+        }
+      },
+      "conditional_p": "25034913453085312167944768/160444851431999952997758033",
+      "exact": 6,
+      "n": 813,
+      "other": 800,
+      "p": 0.15603438333884873,
+      "truth_long": 2,
+      "truth_short": 11,
+      "works": 813
+    },
+    "unique": {
+      "ask_long": 788,
+      "asked_short": 248,
+      "comparisons": {
+        "learned": {
+          "lost": 33,
+          "p": 0.9999656144425444,
+          "right": 33,
+          "won": 9
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.015625,
+          "right": 3,
+          "won": 6
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.5927352905273438,
+          "right": 9,
+          "won": 9
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.9453125,
+          "right": 13,
+          "won": 3
+        }
+      },
+      "conditional_p": "5972109553868558733838377/159878081778862180684776560",
+      "exact": 9,
+      "n": 1036,
+      "other": 1020,
+      "p": 0.03735414815727508,
+      "truth_long": 3,
+      "truth_short": 13,
+      "works": 803
+    }
+  },
+  "path_strict": {
+    "all": {
+      "ask_long": 10,
+      "asked_short": 5,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 15,
+      "other": 15,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 15
+    },
+    "first": {
+      "ask_long": 10,
+      "asked_short": 5,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 15,
+      "other": 15,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 15
+    },
+    "unique": {
+      "ask_long": 10,
+      "asked_short": 5,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 15,
+      "other": 15,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 15
+    }
+  },
+  "path_unmarked": {
+    "all": {
+      "ask_long": 651,
+      "asked_short": 199,
+      "comparisons": {
+        "learned": {
+          "lost": 29,
+          "p": 0.9999888192396611,
+          "right": 29,
+          "won": 6
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.03125,
+          "right": 1,
+          "won": 5
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.84912109375,
+          "right": 9,
+          "won": 6
+        },
+        "short": {
+          "lost": 6,
+          "p": 0.9921875,
+          "right": 11,
+          "won": 1
+        }
+      },
+      "conditional_p": "5279733551396353468517/71020711611302829473240",
+      "exact": 6,
+      "n": 850,
+      "other": 838,
+      "p": 0.07434075823250541,
+      "truth_long": 1,
+      "truth_short": 11,
+      "works": 639
+    },
+    "first": {
+      "ask_long": 503,
+      "asked_short": 136,
+      "comparisons": {
+        "learned": {
+          "lost": 21,
+          "p": 0.9999820590019226,
+          "right": 21,
+          "won": 3
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.125,
+          "right": 0,
+          "won": 3
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.9453125,
+          "right": 7,
+          "won": 3
+        },
+        "short": {
+          "lost": 6,
+          "p": 1.0,
+          "right": 9,
+          "won": 0
+        }
+      },
+      "conditional_p": "192558462367392687/651493120325584537",
+      "exact": 3,
+      "n": 639,
+      "other": 630,
+      "p": 0.2955648438331342,
+      "truth_long": 0,
+      "truth_short": 9,
+      "works": 639
+    },
+    "unique": {
+      "ask_long": 634,
+      "asked_short": 196,
+      "comparisons": {
+        "learned": {
+          "lost": 27,
+          "p": 0.999966906150803,
+          "right": 27,
+          "won": 6
+        },
+        "long": {
+          "lost": 0,
+          "p": 0.03125,
+          "right": 1,
+          "won": 5
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.84912109375,
+          "right": 9,
+          "won": 6
+        },
+        "short": {
+          "lost": 6,
+          "p": 0.9921875,
+          "right": 11,
+          "won": 1
+        }
+      },
+      "conditional_p": "57816555626389757212344/754644879769812919992725",
+      "exact": 6,
+      "n": 830,
+      "other": 818,
+      "p": 0.07661425549461803,
+      "truth_long": 1,
+      "truth_short": 11,
+      "works": 629
+    }
+  },
+  "possessive": {
+    "all": {
+      "ask_long": 31,
+      "asked_short": 84,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.171875,
+          "right": 102,
+          "won": 7
+        },
+        "long": {
+          "lost": 0,
+          "p": 5.169878828456423e-26,
+          "right": 22,
+          "won": 84
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.014724686741828918,
+          "right": 93,
+          "won": 22
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.014724686741828918,
+          "right": 93,
+          "won": 22
+        }
+      },
+      "conditional_p": "11687/130417578244086605752",
+      "exact": 106,
+      "n": 115,
+      "other": 0,
+      "p": 8.961215318786915e-17,
+      "truth_long": 22,
+      "truth_short": 93,
+      "works": 105
+    },
+    "first": {
+      "ask_long": 29,
+      "asked_short": 76,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.25390625,
+          "right": 93,
+          "won": 6
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.3234889800848443e-23,
+          "right": 20,
+          "won": 76
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.03071417286992073,
+          "right": 85,
+          "won": 20
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.03071417286992073,
+          "right": 85,
+          "won": 20
+        }
+      },
+      "conditional_p": "1/157545636120572",
+      "exact": 96,
+      "n": 105,
+      "other": 0,
+      "p": 6.3473671795941415e-15,
+      "truth_long": 20,
+      "truth_short": 85,
+      "works": 105
+    },
+    "unique": {
+      "ask_long": 31,
+      "asked_short": 83,
+      "comparisons": {
+        "learned": {
+          "lost": 3,
+          "p": 0.171875,
+          "right": 101,
+          "won": 7
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0339757656912846e-25,
+          "right": 22,
+          "won": 83
+        },
+        "ordinary": {
+          "lost": 9,
+          "p": 0.014724686741828918,
+          "right": 92,
+          "won": 22
+        },
+        "short": {
+          "lost": 9,
+          "p": 0.014724686741828918,
+          "right": 92,
+          "won": 22
+        }
+      },
+      "conditional_p": "43355/391252734732259817256",
+      "exact": 105,
+      "n": 114,
+      "other": 0,
+      "p": 1.1081072706026831e-16,
+      "truth_long": 22,
+      "truth_short": 92,
+      "works": 104
+    }
+  },
+  "possessive_unmarked": {
+    "all": {
+      "ask_long": 24,
+      "asked_short": 67,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.1875,
+          "right": 81,
+          "won": 4
+        },
+        "long": {
+          "lost": 0,
+          "p": 6.776263578034403e-21,
+          "right": 17,
+          "won": 67
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 74,
+          "won": 17
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 74,
+          "won": 17
+        }
+      },
+      "conditional_p": "184/610898995386225",
+      "exact": 84,
+      "n": 91,
+      "other": 0,
+      "p": 3.0119545356867185e-13,
+      "truth_long": 17,
+      "truth_short": 74,
+      "works": 84
+    },
+    "first": {
+      "ask_long": 22,
+      "asked_short": 62,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.3125,
+          "right": 75,
+          "won": 3
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.168404344971009e-19,
+          "right": 15,
+          "won": 62
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.06690025329589844,
+          "right": 69,
+          "won": 15
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.06690025329589844,
+          "right": 69,
+          "won": 15
+        }
+      },
+      "conditional_p": "187/16239869203005",
+      "exact": 77,
+      "n": 84,
+      "other": 0,
+      "p": 1.1514871065919534e-11,
+      "truth_long": 15,
+      "truth_short": 69,
+      "works": 84
+    },
+    "unique": {
+      "ask_long": 24,
+      "asked_short": 66,
+      "comparisons": {
+        "learned": {
+          "lost": 1,
+          "p": 0.1875,
+          "right": 80,
+          "won": 4
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.3552527156068805e-20,
+          "right": 17,
+          "won": 66
+        },
+        "ordinary": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 73,
+          "won": 17
+        },
+        "short": {
+          "lost": 7,
+          "p": 0.03195732831954956,
+          "right": 73,
+          "won": 17
+        }
+      },
+      "conditional_p": "92/248387503618575",
+      "exact": 83,
+      "n": 90,
+      "other": 0,
+      "p": 3.7038900371282616e-13,
+      "truth_long": 17,
+      "truth_short": 73,
+      "works": 83
+    }
+  },
+  "self": {
+    "all": {
+      "ask_long": 3587,
+      "asked_short": 1684,
+      "comparisons": {
+        "learned": {
+          "lost": 1423,
+          "p": 1.0,
+          "right": 1423,
+          "won": 82
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.710505431213761e-20,
+          "right": 17,
+          "won": 65
+        },
+        "ordinary": {
+          "lost": 224,
+          "p": 1.0,
+          "right": 224,
+          "won": 82
+        },
+        "short": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 65,
+          "won": 17
+        }
+      },
+      "conditional_p": "853751035982939348170637670902264864282761720012643560982338357615149257257076261546170621870614585235944941248/185667326722162112310210407401418634316903421301756910899053700990898835581825951412113893806234978349223492815777887104567551697368586499652848437",
+      "exact": 82,
+      "n": 5271,
+      "other": 5189,
+      "p": 4.5982836671123984e-36,
+      "truth_long": 17,
+      "truth_short": 65,
+      "works": 2554
+    },
+    "first": {
+      "ask_long": 1702,
+      "asked_short": 852,
+      "comparisons": {
+        "learned": {
+          "lost": 706,
+          "p": 1.0,
+          "right": 706,
+          "won": 47
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.8189894035458565e-12,
+          "right": 8,
+          "won": 39
+        },
+        "ordinary": {
+          "lost": 117,
+          "p": 0.9999999912078349,
+          "right": 117,
+          "won": 47
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.00390625,
+          "right": 39,
+          "won": 8
+        }
+      },
+      "conditional_p": "700430291765899077475043952242161217372883139657800/113676965865568245494044685670235263304465919322308649568878977688061861",
+      "exact": 47,
+      "n": 2554,
+      "other": 2507,
+      "p": 6.161585035566588e-21,
+      "truth_long": 8,
+      "truth_short": 39,
+      "works": 2554
+    },
+    "unique": {
+      "ask_long": 3517,
+      "asked_short": 1651,
+      "comparisons": {
+        "learned": {
+          "lost": 1405,
+          "p": 1.0,
+          "right": 1405,
+          "won": 81
+        },
+        "long": {
+          "lost": 0,
+          "p": 5.421010862427522e-20,
+          "right": 17,
+          "won": 64
+        },
+        "ordinary": {
+          "lost": 219,
+          "p": 0.9999999999999999,
+          "right": 219,
+          "won": 81
+        },
+        "short": {
+          "lost": 0,
+          "p": 7.62939453125e-06,
+          "right": 64,
+          "won": 17
+        }
+      },
+      "conditional_p": "2980985206060094603132795724488319902154384627643328570901630906084924871622398127589401076274740187151135814432139769/205636826165696940570733582430416483353072832021137774511959332039986620289186644374433323037428987062526451088402133225399663575625595200578349698635264",
+      "exact": 81,
+      "n": 5168,
+      "other": 5087,
+      "p": 1.4496358758513867e-35,
+      "truth_long": 17,
+      "truth_short": 64,
+      "works": 2528
+    }
+  },
+  "self_cue": {
+    "all": {
+      "ask_long": 15,
+      "asked_short": 74,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 89,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 5.293955920339377e-23,
+          "right": 15,
+          "won": 74
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 74,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 74,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/38163061637050680",
+      "exact": 89,
+      "n": 89,
+      "other": 0,
+      "p": 2.62033483977383e-17,
+      "truth_long": 15,
+      "truth_short": 74,
+      "works": 84
+    },
+    "first": {
+      "ask_long": 15,
+      "asked_short": 69,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 84,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.6940658945086007e-21,
+          "right": 15,
+          "won": 69
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 69,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 69,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/14810760713140560",
+      "exact": 84,
+      "n": 84,
+      "other": 0,
+      "p": 6.751847655689754e-17,
+      "truth_long": 15,
+      "truth_short": 69,
+      "works": 84
+    },
+    "unique": {
+      "ask_long": 15,
+      "asked_short": 73,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 88,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0587911840678754e-22,
+          "right": 15,
+          "won": 73
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 73,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 73,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/31731084956648880",
+      "exact": 88,
+      "n": 88,
+      "other": 0,
+      "p": 3.151483793782039e-17,
+      "truth_long": 15,
+      "truth_short": 73,
+      "works": 83
+    }
+  },
+  "self_cue_unmarked": {
+    "all": {
+      "ask_long": 13,
+      "asked_short": 58,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 71,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 3.469446951953614e-18,
+          "right": 13,
+          "won": 58
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 58,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 58,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/58104729088840",
+      "exact": 71,
+      "n": 71,
+      "other": 0,
+      "p": 1.7210303114416672e-14,
+      "truth_long": 13,
+      "truth_short": 58,
+      "works": 68
+    },
+    "first": {
+      "ask_long": 13,
+      "asked_short": 55,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 68,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.7755575615628914e-17,
+          "right": 13,
+          "won": 55
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 55,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 55,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/31368725759168",
+      "exact": 68,
+      "n": 68,
+      "other": 0,
+      "p": 3.1878884965792225e-14,
+      "truth_long": 13,
+      "truth_short": 55,
+      "works": 68
+    },
+    "unique": {
+      "ask_long": 13,
+      "asked_short": 57,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 70,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 6.938893903907228e-18,
+          "right": 13,
+          "won": 57
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 57,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 57,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/47465835030320",
+      "exact": 70,
+      "n": 70,
+      "other": 0,
+      "p": 2.106778484695834e-14,
+      "truth_long": 13,
+      "truth_short": 57,
+      "works": 67
+    }
+  },
+  "self_next": {
+    "all": {
+      "ask_long": 15,
+      "asked_short": 65,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 80,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.710505431213761e-20,
+          "right": 15,
+          "won": 65
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 65,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 65,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/6635869816740560",
+      "exact": 80,
+      "n": 80,
+      "other": 0,
+      "p": 1.5069614498422832e-16,
+      "truth_long": 15,
+      "truth_short": 65,
+      "works": 75
+    },
+    "first": {
+      "ask_long": 15,
+      "asked_short": 60,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 75,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 8.673617379884035e-19,
+          "right": 15,
+          "won": 60
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 60,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 60,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/2280012686716080",
+      "exact": 75,
+      "n": 75,
+      "other": 0,
+      "p": 4.385940507376333e-16,
+      "truth_long": 15,
+      "truth_short": 60,
+      "works": 75
+    },
+    "unique": {
+      "ask_long": 15,
+      "asked_short": 64,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 79,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 5.421010862427522e-20,
+          "right": 15,
+          "won": 64
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 64,
+          "won": 15
+        },
+        "short": {
+          "lost": 0,
+          "p": 3.0517578125e-05,
+          "right": 64,
+          "won": 15
+        }
+      },
+      "conditional_p": "1/5391644226101705",
+      "exact": 79,
+      "n": 79,
+      "other": 0,
+      "p": 1.8547217844212715e-16,
+      "truth_long": 15,
+      "truth_short": 64,
+      "works": 74
+    }
+  },
+  "self_next_unmarked": {
+    "all": {
+      "ask_long": 13,
+      "asked_short": 52,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 65,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.220446049250313e-16,
+          "right": 13,
+          "won": 52
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 52,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 52,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/16421073515280",
+      "exact": 65,
+      "n": 65,
+      "other": 0,
+      "p": 6.089735845037709e-14,
+      "truth_long": 13,
+      "truth_short": 52,
+      "works": 62
+    },
+    "first": {
+      "ask_long": 13,
+      "asked_short": 49,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 62,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.7763568394002505e-15,
+          "right": 13,
+          "won": 49
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 49,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 49,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/8308281242850",
+      "exact": 62,
+      "n": 62,
+      "other": 0,
+      "p": 1.2036183787839237e-13,
+      "truth_long": 13,
+      "truth_short": 49,
+      "works": 62
+    },
+    "unique": {
+      "ask_long": 13,
+      "asked_short": 51,
+      "comparisons": {
+        "learned": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 64,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 4.440892098500626e-16,
+          "right": 13,
+          "won": 51
+        },
+        "ordinary": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 51,
+          "won": 13
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.0001220703125,
+          "right": 51,
+          "won": 13
+        }
+      },
+      "conditional_p": "1/13136858812224",
+      "exact": 64,
+      "n": 64,
+      "other": 0,
+      "p": 7.612169806297136e-14,
+      "truth_long": 13,
+      "truth_short": 51,
+      "works": 61
+    }
+  },
+  "self_strict": {
+    "all": {
+      "ask_long": 53,
+      "asked_short": 12,
+      "comparisons": {
+        "learned": {
+          "lost": 24,
+          "p": 1.0,
+          "right": 24,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 1,
+          "p": 1.0,
+          "right": 1,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 65,
+      "other": 65,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 62
+    },
+    "first": {
+      "ask_long": 50,
+      "asked_short": 12,
+      "comparisons": {
+        "learned": {
+          "lost": 24,
+          "p": 1.0,
+          "right": 24,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 1,
+          "p": 1.0,
+          "right": 1,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 62,
+      "other": 62,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 62
+    },
+    "unique": {
+      "ask_long": 53,
+      "asked_short": 12,
+      "comparisons": {
+        "learned": {
+          "lost": 24,
+          "p": 1.0,
+          "right": 24,
+          "won": 0
+        },
+        "long": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        },
+        "ordinary": {
+          "lost": 1,
+          "p": 1.0,
+          "right": 1,
+          "won": 0
+        },
+        "short": {
+          "lost": 0,
+          "p": 1.0,
+          "right": 0,
+          "won": 0
+        }
+      },
+      "conditional_p": "1",
+      "exact": 0,
+      "n": 65,
+      "other": 65,
+      "p": 1.0,
+      "truth_long": 0,
+      "truth_short": 0,
+      "works": 62
+    }
+  },
+  "self_unmarked": {
+    "all": {
+      "ask_long": 3110,
+      "asked_short": 1341,
+      "comparisons": {
+        "learned": {
+          "lost": 1226,
+          "p": 1.0,
+          "right": 1226,
+          "won": 66
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.220446049250313e-16,
+          "right": 14,
+          "won": 52
+        },
+        "ordinary": {
+          "lost": 181,
+          "p": 0.9999999999999738,
+          "right": 181,
+          "won": 66
+        },
+        "short": {
+          "lost": 0,
+          "p": 6.103515625e-05,
+          "right": 52,
+          "won": 14
+        }
+      },
+      "conditional_p": "9824160340931770189258092171325489512061281643911095980922131727131097889431310903290632815/3184167902419939169657968905973343129819522967998341634282006572268849187930220660032678931267343019912763035574990819444",
+      "exact": 66,
+      "n": 4451,
+      "other": 4385,
+      "p": 3.085314795575163e-30,
+      "truth_long": 14,
+      "truth_short": 52,
+      "works": 2134
+    },
+    "first": {
+      "ask_long": 1473,
+      "asked_short": 661,
+      "comparisons": {
+        "learned": {
+          "lost": 598,
+          "p": 1.0,
+          "right": 598,
+          "won": 38
+        },
+        "long": {
+          "lost": 0,
+          "p": 2.3283064365386963e-10,
+          "right": 6,
+          "won": 32
+        },
+        "ordinary": {
+          "lost": 95,
+          "p": 0.9999998403021217,
+          "right": 95,
+          "won": 38
+        },
+        "short": {
+          "lost": 0,
+          "p": 0.015625,
+          "right": 32,
+          "won": 6
+        }
+      },
+      "conditional_p": "276542559937617113176766186036234308179923264/77123909005989453176975522572253368322488140544333226007458385",
+      "exact": 38,
+      "n": 2134,
+      "other": 2096,
+      "p": 3.585691694078172e-18,
+      "truth_long": 6,
+      "truth_short": 32,
+      "works": 2134
+    },
+    "unique": {
+      "ask_long": 3051,
+      "asked_short": 1314,
+      "comparisons": {
+        "learned": {
+          "lost": 1212,
+          "p": 1.0,
+          "right": 1212,
+          "won": 65
+        },
+        "long": {
+          "lost": 0,
+          "p": 4.440892098500626e-16,
+          "right": 14,
+          "won": 51
+        },
+        "ordinary": {
+          "lost": 177,
+          "p": 0.9999999999999344,
+          "right": 177,
+          "won": 65
+        },
+        "short": {
+          "lost": 0,
+          "p": 6.103515625e-05,
+          "right": 51,
+          "won": 14
+        }
+      },
+      "conditional_p": "2080105732867470236449840036004644244986554974920101486812228108519862560323607478480/208167405288791653718709895335986592324731053708372466819119686513628790097776534127128741533516701904931831458367",
+      "exact": 65,
+      "n": 4365,
+      "other": 4300,
+      "p": 9.992466063463343e-30,
+      "truth_long": 14,
+      "truth_short": 51,
+      "works": 2113
+    }
+  }
+}

@@ -1,8 +1,14 @@
 # Word of God
 
+**Contributing research?** [Start here](START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
+
 Word of God investigates letter patterns, numerical values, and manuscript layouts in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. It tests whether a reading rule drawn from the Báb’s Writings can uncover an additional passage in Bahá’u’lláh’s.
 
 **The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
+
+[**What we have learned, ranked**](research/landscape/README.md) · [One takeaway per research series](research/landscape/map.md) · [How the findings were checked](research/landscape/review.md) · [Study plans and related files](research/landscape/plans.md)
+
+[**Review of PRs 5–10**](research/review-december/README.md) · [A reversal in the Báb’s own words](research/reading-checks/README.md) · [What word endings can recover](research/voice-order/README.md) · [A numerical reading to check](research/aminah/README.md)
 
 **How to test an unknown reading.** Fix the method and leave the wording open. Can readers independently make sense of the Arabic or Persian in the order recovered, even when it is only part of a longer sentence? [Standing reading protocol](READING.md)
 
@@ -29,14 +35,16 @@ The [first open hypothesis](https://github.com/empyrien/wordofgod/issues/1) reco
 
 ## Evidence and reproducibility
 
-The [research directory](research/) contains source citations, tested hypotheses, methods, measurements, and scripts. Follow the [reproduction instructions](research/Reproduce.md) to rerun the textual experiments and manuscript checks. The [machine-readable catalogue](https://www.empyrien.com/wordofgod/records/index.json) indexes the published data, and the [downloadable archive](https://www.empyrien.com/wordofgod/research.zip) packages the study files.
+The [research directory](research/) contains source citations, tested hypotheses, methods, measurements, and scripts. Follow the [reproduction instructions](research/Reproduce.md) to rerun the textual experiments and manuscript checks. The [machine-readable catalogue](https://www.empyrien.com/wordofgod/records/index.json) indexes the published data, and the [downloadable archive](https://www.empyrien.com/wordofgod/research.zip) packages the published selection. Use the [working index](research/landscape/map.md) for the full register.
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s method, assessment, outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces the project, links to original sources and reports the current research status. Keep detailed exploratory readings, test results and transcription corrections in the register. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s method, assessment, outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), update [the series summaries](research/landscape/series.json), then rebuild the repository register and map. The [public homepage](public/wordofgod/index.html) introduces the project, links to original sources and reports the current research status. Keep detailed exploratory readings, test results and transcription corrections in the register. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_register.py
+python3 -B research/landscape/build.py
+python3 -B scripts/check_research.py
 python3 scripts/build_research.py
 python3 scripts/check_site.py
 python3 -m http.server 8000 --directory public

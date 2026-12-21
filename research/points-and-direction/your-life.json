@@ -1,0 +1,175 @@
+{
+  "alignment": {
+    "agreement": 0.9919571045576407,
+    "changes": [
+      [
+        "replace",
+        "13.92",
+        "6.4",
+        "حيوتك",
+        "حياتك"
+      ],
+      [
+        "replace",
+        "14.37",
+        "7.37",
+        "بان",
+        "ان"
+      ],
+      [
+        "replace",
+        "14.85",
+        "8.22",
+        "بان",
+        "ان"
+      ]
+    ],
+    "lengths": [
+      373,
+      373
+    ],
+    "longest": [
+      63,
+      1039,
+      2
+    ],
+    "overlap": [
+      [
+        "الاعلي",
+        "2.10",
+        "12.43",
+        0,
+        0
+      ],
+      [
+        "ربك",
+        "4.19",
+        "13.12",
+        0,
+        0
+      ],
+      [
+        "حيوتك",
+        "4.23",
+        "13.92",
+        1,
+        0
+      ],
+      [
+        "ربك",
+        "4.53",
+        "13.110",
+        0,
+        0
+      ],
+      [
+        "الاعلي",
+        "4.54",
+        "14.44",
+        0,
+        0
+      ],
+      [
+        "الاعلي",
+        "2.10",
+        "12.56",
+        0,
+        0
+      ],
+      [
+        "ربك",
+        "4.19",
+        "13.12",
+        0,
+        0
+      ],
+      [
+        "حيوتك",
+        "4.23",
+        "13.92",
+        1,
+        0
+      ],
+      [
+        "ربك",
+        "4.53",
+        "13.110",
+        0,
+        0
+      ],
+      [
+        "الاعلي",
+        "4.54",
+        "14.44",
+        0,
+        0
+      ]
+    ]
+  },
+  "counts": {
+    "BB/after": {
+      "all": 150,
+      "mention": 7
+    },
+    "BB/literal": {
+      "records_with_frame": 2
+    },
+    "BB/prefix": {
+      "records_with_frame": 2
+    },
+    "BH/after": {
+      "all": 135,
+      "mention": 39
+    },
+    "BH/literal": {
+      "records_with_frame": 229
+    },
+    "BH/prefix": {
+      "records_with_frame": 229
+    },
+    "BRL/after": {
+      "all": 74,
+      "mention": 7
+    },
+    "BRL/literal": {
+      "records_with_frame": 1
+    },
+    "BRL/prefix": {
+      "records_with_frame": 1
+    },
+    "literal/exposure": {
+      "any": 718748,
+      "any/inside": 3093,
+      "free": 19926,
+      "inside": 20153,
+      "k": 57955,
+      "k/inside": 378,
+      "protected": 1450,
+      "tk": 7954,
+      "tk/inside": 34,
+      "total": 4516307
+    },
+    "prefix/exposure": {
+      "any": 718748,
+      "any/inside": 3093,
+      "free": 19926,
+      "inside": 20153,
+      "k": 57955,
+      "k/inside": 378,
+      "protected": 1450,
+      "tk": 7954,
+      "tk/inside": 34,
+      "total": 4516307
+    },
+    "typed/after": {
+      "all": 58,
+      "mention": 18
+    },
+    "typed/literal": {
+      "records_with_frame": 4
+    },
+    "typed/prefix": {
+      "records_with_frame": 4
+    }
+  }
+}

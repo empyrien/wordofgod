@@ -1,0 +1,1672 @@
+{
+  "note": "Rows use zero-based indices in overlap.json for each flank. Start is the one-based first predicted word in a separate PI record. Ends are token counts to the rightmost repeated ending in the shorter text. Before and after count additional consecutive matching words, excluding the endpoint. Hashes are SHA256 of normalized tokens with spaces. No choice between tied spellings. Different catalogue records may be the same work. BH09735 already examined.",
+  "items": [
+    {
+      "flank": 8,
+      "row": 0,
+      "pin": "BH00235",
+      "longer": "PI",
+      "n": 17,
+      "width": 2,
+      "ends": [
+        1622
+      ],
+      "clue": "شود واين",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 8,
+      "row": 1,
+      "pin": "BH09735",
+      "longer": "PI",
+      "n": 12,
+      "width": 2,
+      "ends": [
+        30
+      ],
+      "clue": "عن دونك",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        }
+      },
+      "unknown": {
+        "n": 6,
+        "documents": 6,
+        "strings": 6,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 6
+        }
+      }
+    },
+    {
+      "flank": 8,
+      "row": 3,
+      "pin": "BH00287",
+      "longer": "PI",
+      "n": 34,
+      "width": 2,
+      "ends": [
+        1791
+      ],
+      "clue": "پس بنويسيد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 8,
+      "row": 14,
+      "pin": "BH00015",
+      "longer": "PI",
+      "n": 17,
+      "width": 1,
+      "ends": [
+        2538
+      ],
+      "clue": "بود",
+      "length": {
+        "n": 29,
+        "documents": 28,
+        "strings": 28,
+        "context": {
+          "score": 0,
+          "tied": 28
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00014",
+          "start": 3278,
+          "n": 17,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "4de8be1279fb76a41ad42fca28efadd64f9c244200e690841d1aeb81ef55d83b",
+          "first3": "f8ce78106dbe22ac8dffbcea9f8eb65f5ee41c1605d98b40a291ff8b7ef15498",
+          "body": "96a0db95ff9e5cbb3707aea08820409bcc1993834132168f2cb62e2cd24f1330"
+        }
+      },
+      "unknown": {
+        "n": 1303,
+        "documents": 551,
+        "strings": 1285,
+        "context": {
+          "score": 1,
+          "tied": 14
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 18
+        }
+      }
+    },
+    {
+      "flank": 5,
+      "row": 0,
+      "pin": "BH00235",
+      "longer": "PI",
+      "n": 17,
+      "width": 2,
+      "ends": [
+        1622
+      ],
+      "clue": "شود واين",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 5,
+      "row": 2,
+      "pin": "BH09735",
+      "longer": "PI",
+      "n": 12,
+      "width": 2,
+      "ends": [
+        30
+      ],
+      "clue": "عن دونك",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        }
+      },
+      "unknown": {
+        "n": 6,
+        "documents": 6,
+        "strings": 6,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 6
+        }
+      }
+    },
+    {
+      "flank": 5,
+      "row": 6,
+      "pin": "BH00287",
+      "longer": "PI",
+      "n": 34,
+      "width": 2,
+      "ends": [
+        1791
+      ],
+      "clue": "پس بنويسيد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 5,
+      "row": 7,
+      "pin": "BH00287",
+      "longer": "BRL",
+      "n": 17,
+      "width": 2,
+      "ends": [
+        828
+      ],
+      "clue": "السموات والارض",
+      "length": {
+        "n": 2,
+        "documents": 2,
+        "strings": 2,
+        "context": {
+          "score": 3,
+          "tied": 1,
+          "id": "BH00604",
+          "start": 379,
+          "n": 17,
+          "before": 3,
+          "after": 0,
+          "count": 1,
+          "sequence": "6d160aaa13e50833b538e84ee3a150bf75558ead7156530bbebcac4d582131ed",
+          "first3": "4ad1cb32239e5d530f400b474ad2bfbf71783ffd865d7c95db3016bb7b4b036a",
+          "body": "d32f2371a488173103b9859593350c82efbbd0e7eccbb0df2325fa3de3c2ef53"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 2
+        }
+      },
+      "unknown": {
+        "n": 118,
+        "documents": 83,
+        "strings": 117,
+        "context": {
+          "score": 4,
+          "tied": 1,
+          "id": "BH02441",
+          "start": 43,
+          "n": 36,
+          "before": 4,
+          "after": 0,
+          "count": 1,
+          "sequence": "6e62d1a6f778a07ff097343ebff24083b284f06f0b9fd46d37fbcf2f6fefc1d6",
+          "first3": "8c260791fb3ae821a28dbe365950e6dd967c8be7248657bddd3f808bf94a28c6",
+          "body": "a60cb9da6cb26077178d8d49a2a7748c03716ad1b346b3502ab31ade72dde1e7"
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH02265",
+          "start": 205,
+          "n": 44,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "9069194330865dbe087f2b172a7c29f45a9b88583c66a5a7ac431debf8913fae",
+          "first3": "5b1fc7de58f3e82d8124fdbbdc1f5bb9f63cd36d02d1772c760d23f9462a1b28",
+          "body": "503010446c2e908d5ef9966ea932642489cb25b81ece1f5c1d306e30e7b2990b"
+        }
+      }
+    },
+    {
+      "flank": 5,
+      "row": 9,
+      "pin": "BH00287",
+      "longer": "BRL",
+      "n": 33,
+      "width": 2,
+      "ends": [
+        1772
+      ],
+      "clue": "پس بنويسيد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 5,
+      "row": 20,
+      "pin": "BH00067",
+      "longer": "BRL",
+      "n": 6,
+      "width": 1,
+      "ends": [
+        1102
+      ],
+      "clue": "نه",
+      "length": {
+        "n": 37,
+        "documents": 36,
+        "strings": 37,
+        "context": {
+          "score": 7,
+          "tied": 1,
+          "id": "BH00981",
+          "start": 553,
+          "n": 6,
+          "before": 0,
+          "after": 7,
+          "count": 1,
+          "sequence": "888679f52e6bcb2be686d781fcaed11a06247d7dc3dbb1feb37dc03e9112e25a",
+          "first3": "239f81afc02290555ec7cfddae614fa952d72ce7ac2c6e62373ee21ade034c7f",
+          "body": "2fa10a186a3cf01a34bf167489e52ba1eba26eb25aadd14dbd167b7afbee84b3"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 37
+        }
+      },
+      "unknown": {
+        "n": 519,
+        "documents": 247,
+        "strings": 515,
+        "context": {
+          "score": 7,
+          "tied": 1,
+          "id": "BH00981",
+          "start": 553,
+          "n": 6,
+          "before": 0,
+          "after": 7,
+          "count": 1,
+          "sequence": "888679f52e6bcb2be686d781fcaed11a06247d7dc3dbb1feb37dc03e9112e25a",
+          "first3": "239f81afc02290555ec7cfddae614fa952d72ce7ac2c6e62373ee21ade034c7f",
+          "body": "2fa10a186a3cf01a34bf167489e52ba1eba26eb25aadd14dbd167b7afbee84b3"
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 4
+        }
+      }
+    },
+    {
+      "flank": 5,
+      "row": 22,
+      "pin": "BH03230",
+      "longer": "PI",
+      "n": 7,
+      "width": 1,
+      "ends": [
+        152
+      ],
+      "clue": "ميريزد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 5,
+      "row": 25,
+      "pin": "BH00015",
+      "longer": "PI",
+      "n": 17,
+      "width": 1,
+      "ends": [
+        2538
+      ],
+      "clue": "بود",
+      "length": {
+        "n": 29,
+        "documents": 28,
+        "strings": 28,
+        "context": {
+          "score": 0,
+          "tied": 28
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00014",
+          "start": 3278,
+          "n": 17,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "4de8be1279fb76a41ad42fca28efadd64f9c244200e690841d1aeb81ef55d83b",
+          "first3": "f8ce78106dbe22ac8dffbcea9f8eb65f5ee41c1605d98b40a291ff8b7ef15498",
+          "body": "96a0db95ff9e5cbb3707aea08820409bcc1993834132168f2cb62e2cd24f1330"
+        }
+      },
+      "unknown": {
+        "n": 1303,
+        "documents": 551,
+        "strings": 1285,
+        "context": {
+          "score": 1,
+          "tied": 14
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 18
+        }
+      }
+    },
+    {
+      "flank": 5,
+      "row": 30,
+      "pin": "BH00335",
+      "longer": "PI",
+      "n": 5,
+      "width": 2,
+      "ends": [
+        367
+      ],
+      "clue": "قل اهيه",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 0,
+      "pin": "BH00713",
+      "longer": "PI",
+      "n": 59,
+      "width": 2,
+      "ends": [
+        167
+      ],
+      "clue": "از امورات",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 1,
+      "pin": "BH00602",
+      "longer": "PI",
+      "n": 40,
+      "width": 2,
+      "ends": [
+        971
+      ],
+      "clue": "اياكم ان",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00268",
+          "start": 578,
+          "n": 40,
+          "before": 0,
+          "after": 2,
+          "count": 1,
+          "sequence": "5f5aee515bbb62c7a2134e0c15834b5d5ef1fc442a7285d2f76754c1f6050f3f",
+          "first3": "1235982419b4a5ef99be4b858e68f06e7aa24d67bd8b0d25f4e80ccc0b3f9815",
+          "body": "271a23a1dbe757a97e46818fb776b3f5a898fa2a9c9f79d9f99f43cdcafeaab3"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH00268",
+          "start": 578,
+          "n": 40,
+          "before": 0,
+          "after": 2,
+          "count": 1,
+          "sequence": "5f5aee515bbb62c7a2134e0c15834b5d5ef1fc442a7285d2f76754c1f6050f3f",
+          "first3": "1235982419b4a5ef99be4b858e68f06e7aa24d67bd8b0d25f4e80ccc0b3f9815",
+          "body": "271a23a1dbe757a97e46818fb776b3f5a898fa2a9c9f79d9f99f43cdcafeaab3"
+        }
+      },
+      "unknown": {
+        "n": 85,
+        "documents": 73,
+        "strings": 84,
+        "context": {
+          "score": 2,
+          "tied": 4
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00773",
+          "start": 228,
+          "n": 37,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "13bac128dbbd8e0c7ed1a6be98873faff2e0c4c474577999326462513c754ea3",
+          "first3": "4b983961991fe9ae39acce6de4ed8602740a149b3270c8760b7260796617d0a7",
+          "body": "6f2df35a3cbba6854ef30bc89918f60d0a3d7c0f10809ad6dd63fc29ea0f567e"
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 2,
+      "pin": "BH00602",
+      "longer": "BRL",
+      "n": 48,
+      "width": 2,
+      "ends": [
+        170
+      ],
+      "clue": "اسمعوا ندائي",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 3,
+      "pin": "BH00602",
+      "longer": "BRL",
+      "n": 38,
+      "width": 2,
+      "ends": [
+        922
+      ],
+      "clue": "نشهد انكم",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 0,
+          "tied": 1,
+          "id": "BH01222",
+          "start": 436,
+          "n": 50,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "77eee5fb1a6b31337f5a5552f2f26f622b2ca9ff55cd9491ab370abc16622db0",
+          "first3": "cf9d9859deacb080f068ad54d9c0ec4d98b50fa5b479ac9f6a071b060cc7a983",
+          "body": "3ff727c6a2716b37843d60420d749d4e0868d2a534698a6d6c1c06cb501a4924"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH01222",
+          "start": 436,
+          "n": 50,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "77eee5fb1a6b31337f5a5552f2f26f622b2ca9ff55cd9491ab370abc16622db0",
+          "first3": "cf9d9859deacb080f068ad54d9c0ec4d98b50fa5b479ac9f6a071b060cc7a983",
+          "body": "3ff727c6a2716b37843d60420d749d4e0868d2a534698a6d6c1c06cb501a4924"
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 8,
+      "pin": "BH00235",
+      "longer": "PI",
+      "n": 17,
+      "width": 2,
+      "ends": [
+        1622
+      ],
+      "clue": "شود واين",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 11,
+      "pin": "BH09735",
+      "longer": "PI",
+      "n": 12,
+      "width": 2,
+      "ends": [
+        30
+      ],
+      "clue": "عن دونك",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        }
+      },
+      "unknown": {
+        "n": 6,
+        "documents": 6,
+        "strings": 6,
+        "context": {
+          "score": 47,
+          "tied": 1,
+          "id": "BH09736",
+          "start": 32,
+          "n": 12,
+          "before": 11,
+          "after": 36,
+          "count": 1,
+          "sequence": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "first3": "48736e3537b9f1c3b01d75d34b995ded607a1d320a273f660cd94096f8e814b4",
+          "body": "b0a8996da76e13e70430a16e59ea1993f553fe1f9c6a8f3da20ef5222f475c77"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 6
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 15,
+      "pin": "BH00811",
+      "longer": "BRL",
+      "n": 7,
+      "width": 1,
+      "ends": [
+        847
+      ],
+      "clue": "كه",
+      "length": {
+        "n": 665,
+        "documents": 400,
+        "strings": 649,
+        "context": {
+          "score": 30,
+          "tied": 1,
+          "id": "BH08110",
+          "start": 844,
+          "n": 7,
+          "before": 2,
+          "after": 28,
+          "count": 1,
+          "sequence": "749a20447f2f9985c00836ae5eb1d78af644deb7855fdbcda6d63014c911ba05",
+          "first3": "8975e4d8d1f9c3537ebafd82730d980e1e4cf35178209f4d63080167491477db",
+          "body": "5a6bd50b1d56a50dc418f919d8094185bba0731ca15872ddf703a9aa08f2fd4e"
+        },
+        "frequency": {
+          "score": 4,
+          "tied": 1,
+          "id": "BH00004",
+          "start": 2583,
+          "n": 7,
+          "before": 0,
+          "after": 0,
+          "count": 4,
+          "sequence": "dfb02051d2587ca9ad2248da246e39fae811d2ce9b4f15d6c2c80a5d855ccd86",
+          "first3": "3d269fdfa89b27afd89a490de671177993374343b697f0af1c57ff2eb0195835",
+          "body": "100bf129557bfa134e7583edbfa446692eb9f5d1969d5343919a47784a132f66"
+        }
+      },
+      "unknown": {
+        "n": 42721,
+        "documents": 3007,
+        "strings": 42449,
+        "context": {
+          "score": 30,
+          "tied": 1,
+          "id": "BH08110",
+          "start": 844,
+          "n": 7,
+          "before": 2,
+          "after": 28,
+          "count": 1,
+          "sequence": "749a20447f2f9985c00836ae5eb1d78af644deb7855fdbcda6d63014c911ba05",
+          "first3": "8975e4d8d1f9c3537ebafd82730d980e1e4cf35178209f4d63080167491477db",
+          "body": "5a6bd50b1d56a50dc418f919d8094185bba0731ca15872ddf703a9aa08f2fd4e"
+        },
+        "frequency": {
+          "score": 4,
+          "tied": 3
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 19,
+      "pin": "BH00009",
+      "longer": "PI",
+      "n": 33,
+      "width": 2,
+      "ends": [
+        11794
+      ],
+      "clue": "مرقوم داشتند",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 32,
+        "documents": 22,
+        "strings": 32,
+        "context": {
+          "score": 3,
+          "tied": 5
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 32
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 22,
+      "pin": "BH00287",
+      "longer": "PI",
+      "n": 34,
+      "width": 2,
+      "ends": [
+        1791
+      ],
+      "clue": "پس بنويسيد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 23,
+      "pin": "BH00287",
+      "longer": "BRL",
+      "n": 17,
+      "width": 2,
+      "ends": [
+        828
+      ],
+      "clue": "السموات والارض",
+      "length": {
+        "n": 2,
+        "documents": 2,
+        "strings": 2,
+        "context": {
+          "score": 3,
+          "tied": 1,
+          "id": "BH00604",
+          "start": 379,
+          "n": 17,
+          "before": 3,
+          "after": 0,
+          "count": 1,
+          "sequence": "6d160aaa13e50833b538e84ee3a150bf75558ead7156530bbebcac4d582131ed",
+          "first3": "4ad1cb32239e5d530f400b474ad2bfbf71783ffd865d7c95db3016bb7b4b036a",
+          "body": "d32f2371a488173103b9859593350c82efbbd0e7eccbb0df2325fa3de3c2ef53"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 2
+        }
+      },
+      "unknown": {
+        "n": 118,
+        "documents": 83,
+        "strings": 117,
+        "context": {
+          "score": 4,
+          "tied": 1,
+          "id": "BH02441",
+          "start": 43,
+          "n": 36,
+          "before": 4,
+          "after": 0,
+          "count": 1,
+          "sequence": "6e62d1a6f778a07ff097343ebff24083b284f06f0b9fd46d37fbcf2f6fefc1d6",
+          "first3": "8c260791fb3ae821a28dbe365950e6dd967c8be7248657bddd3f808bf94a28c6",
+          "body": "a60cb9da6cb26077178d8d49a2a7748c03716ad1b346b3502ab31ade72dde1e7"
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH02265",
+          "start": 205,
+          "n": 44,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "9069194330865dbe087f2b172a7c29f45a9b88583c66a5a7ac431debf8913fae",
+          "first3": "5b1fc7de58f3e82d8124fdbbdc1f5bb9f63cd36d02d1772c760d23f9462a1b28",
+          "body": "503010446c2e908d5ef9966ea932642489cb25b81ece1f5c1d306e30e7b2990b"
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 26,
+      "pin": "BH00287",
+      "longer": "BRL",
+      "n": 33,
+      "width": 2,
+      "ends": [
+        1772
+      ],
+      "clue": "پس بنويسيد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 35,
+      "pin": "BH11587",
+      "longer": "BRL",
+      "n": 59,
+      "width": 2,
+      "ends": [
+        159
+      ],
+      "clue": "تو ما",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 0,
+          "tied": 1,
+          "id": "BH00059",
+          "start": 3626,
+          "n": 59,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "ef3dba74d3bd0a3d0911db7ea5cd8d910d46b7d05f89a3b628263f3968592264",
+          "first3": "c2591f100044011f54351a1318f18efc7df8a3364ba9c0869ebe31431896419d",
+          "body": "d55e7d01d6a484dd79a876f5389b701e6fb838d2a75ffe336075fd968da478e6"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH00059",
+          "start": 3626,
+          "n": 59,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "ef3dba74d3bd0a3d0911db7ea5cd8d910d46b7d05f89a3b628263f3968592264",
+          "first3": "c2591f100044011f54351a1318f18efc7df8a3364ba9c0869ebe31431896419d",
+          "body": "d55e7d01d6a484dd79a876f5389b701e6fb838d2a75ffe336075fd968da478e6"
+        }
+      },
+      "unknown": {
+        "n": 9,
+        "documents": 1,
+        "strings": 9,
+        "context": {
+          "score": 0,
+          "tied": 9
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 9
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 36,
+      "pin": "BH00108",
+      "longer": "BRL",
+      "n": 42,
+      "width": 2,
+      "ends": [
+        527
+      ],
+      "clue": "بهاران را",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 37,
+      "pin": "BH00510",
+      "longer": "BRL",
+      "n": 18,
+      "width": 3,
+      "ends": [
+        346
+      ],
+      "clue": "عرض كنم",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 42,
+      "pin": "BH00262",
+      "longer": "PI",
+      "n": 7,
+      "width": 2,
+      "ends": [
+        721
+      ],
+      "clue": "من ذي",
+      "length": {
+        "n": 14,
+        "documents": 11,
+        "strings": 14,
+        "context": {
+          "score": 2,
+          "tied": 2
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 14
+        }
+      },
+      "unknown": {
+        "n": 91,
+        "documents": 42,
+        "strings": 91,
+        "context": {
+          "score": 2,
+          "tied": 10
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 91
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 46,
+      "pin": "BH01911",
+      "longer": "PI",
+      "n": 53,
+      "width": 1,
+      "ends": [
+        175
+      ],
+      "clue": "حين",
+      "length": {
+        "n": 5,
+        "documents": 5,
+        "strings": 5,
+        "context": {
+          "score": 0,
+          "tied": 5
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 5
+        }
+      },
+      "unknown": {
+        "n": 420,
+        "documents": 273,
+        "strings": 417,
+        "context": {
+          "score": 2,
+          "tied": 24
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 3
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 47,
+      "pin": "BH09331",
+      "longer": "PI",
+      "n": 27,
+      "width": 2,
+      "ends": [
+        578
+      ],
+      "clue": "مع انكه",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 18,
+        "documents": 16,
+        "strings": 18,
+        "context": {
+          "score": 0,
+          "tied": 18
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 18
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 50,
+      "pin": "BH00485",
+      "longer": "BRL",
+      "n": 34,
+      "width": 2,
+      "ends": [
+        1258
+      ],
+      "clue": "عليه بهاء",
+      "length": {
+        "n": 9,
+        "documents": 8,
+        "strings": 9,
+        "context": {
+          "score": 1,
+          "tied": 9
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 9
+        }
+      },
+      "unknown": {
+        "n": 778,
+        "documents": 308,
+        "strings": 778,
+        "context": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00062",
+          "start": 2385,
+          "n": 21,
+          "before": 0,
+          "after": 2,
+          "count": 1,
+          "sequence": "5f76a2280ca67f5849316cd0cdd14d5d7d5add31974f34eff8206292ae900821",
+          "first3": "cfd5db1d7196945a879585a61543e4e90337b6fb6401d72eae5d7f7c5949008f",
+          "body": "60d4344eff6ffc78e62c872d80c9fd2841c21579250c6dfedcca33a6c474a906"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 778
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 51,
+      "pin": "BH00529",
+      "longer": "PI",
+      "n": 15,
+      "width": 2,
+      "ends": [
+        833
+      ],
+      "clue": "اعظم از",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 2,
+        "documents": 2,
+        "strings": 2,
+        "context": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH02238",
+          "start": 135,
+          "n": 7,
+          "before": 0,
+          "after": 1,
+          "count": 1,
+          "sequence": "d9eb772d4ca12018f3ad3fe65c5c1d7cabd13a51124ed78049480f6dc00dab97",
+          "first3": "c4a0847b5835f3f73ce61e9e4a7c0b8a63c8245db051037d288a5766a137baf8",
+          "body": "48b722b370dcfa81dde797739ebafb701b8b2bee3f83f4305477634c59ddf236"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 2
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 52,
+      "pin": "BH00067",
+      "longer": "PI",
+      "n": 46,
+      "width": 2,
+      "ends": [
+        1338
+      ],
+      "clue": "في مقام",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 14,
+        "documents": 8,
+        "strings": 14,
+        "context": {
+          "score": 0,
+          "tied": 14
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 14
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 53,
+      "pin": "BH00067",
+      "longer": "BRL",
+      "n": 6,
+      "width": 1,
+      "ends": [
+        1102
+      ],
+      "clue": "نه",
+      "length": {
+        "n": 37,
+        "documents": 36,
+        "strings": 37,
+        "context": {
+          "score": 7,
+          "tied": 1,
+          "id": "BH00981",
+          "start": 553,
+          "n": 6,
+          "before": 0,
+          "after": 7,
+          "count": 1,
+          "sequence": "888679f52e6bcb2be686d781fcaed11a06247d7dc3dbb1feb37dc03e9112e25a",
+          "first3": "239f81afc02290555ec7cfddae614fa952d72ce7ac2c6e62373ee21ade034c7f",
+          "body": "2fa10a186a3cf01a34bf167489e52ba1eba26eb25aadd14dbd167b7afbee84b3"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 37
+        }
+      },
+      "unknown": {
+        "n": 519,
+        "documents": 247,
+        "strings": 515,
+        "context": {
+          "score": 7,
+          "tied": 1,
+          "id": "BH00981",
+          "start": 553,
+          "n": 6,
+          "before": 0,
+          "after": 7,
+          "count": 1,
+          "sequence": "888679f52e6bcb2be686d781fcaed11a06247d7dc3dbb1feb37dc03e9112e25a",
+          "first3": "239f81afc02290555ec7cfddae614fa952d72ce7ac2c6e62373ee21ade034c7f",
+          "body": "2fa10a186a3cf01a34bf167489e52ba1eba26eb25aadd14dbd167b7afbee84b3"
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 4
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 57,
+      "pin": "BH00651",
+      "longer": "BRL",
+      "n": 60,
+      "width": 2,
+      "ends": [
+        584
+      ],
+      "clue": "بعليا مخدره",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 60,
+      "pin": "BH03230",
+      "longer": "PI",
+      "n": 7,
+      "width": 1,
+      "ends": [
+        152
+      ],
+      "clue": "ميريزد",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 66,
+      "pin": "BH00024",
+      "longer": "PI",
+      "n": 54,
+      "width": 1,
+      "ends": [
+        2543
+      ],
+      "clue": "فاني",
+      "length": {
+        "n": 4,
+        "documents": 4,
+        "strings": 4,
+        "context": {
+          "score": 2,
+          "tied": 2
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 4
+        }
+      },
+      "unknown": {
+        "n": 176,
+        "documents": 118,
+        "strings": 176,
+        "context": {
+          "score": 3,
+          "tied": 6
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 176
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 68,
+      "pin": "BH00015",
+      "longer": "PI",
+      "n": 17,
+      "width": 1,
+      "ends": [
+        2538
+      ],
+      "clue": "بود",
+      "length": {
+        "n": 29,
+        "documents": 28,
+        "strings": 28,
+        "context": {
+          "score": 0,
+          "tied": 28
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00014",
+          "start": 3278,
+          "n": 17,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "4de8be1279fb76a41ad42fca28efadd64f9c244200e690841d1aeb81ef55d83b",
+          "first3": "f8ce78106dbe22ac8dffbcea9f8eb65f5ee41c1605d98b40a291ff8b7ef15498",
+          "body": "96a0db95ff9e5cbb3707aea08820409bcc1993834132168f2cb62e2cd24f1330"
+        }
+      },
+      "unknown": {
+        "n": 1303,
+        "documents": 551,
+        "strings": 1285,
+        "context": {
+          "score": 1,
+          "tied": 14
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 18
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 73,
+      "pin": "BH00015",
+      "longer": "BRL",
+      "n": 30,
+      "width": 2,
+      "ends": [
+        2372
+      ],
+      "clue": "از لسان",
+      "length": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 0,
+          "tied": 1,
+          "id": "BH00030",
+          "start": 5936,
+          "n": 30,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "15bbf2d2317bf740bc138252f8209ed017d11aaf08c8fc771ceabb1aa109e139",
+          "first3": "6790e8b4914e1001e99d93d40a812e09b8613e571dd0be2c6eb52fdfd817bc35",
+          "body": "4f741f2d62a85a2d26c4af8431cd474b6add523dd03840cf251d806ec53d334b"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH00030",
+          "start": 5936,
+          "n": 30,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "15bbf2d2317bf740bc138252f8209ed017d11aaf08c8fc771ceabb1aa109e139",
+          "first3": "6790e8b4914e1001e99d93d40a812e09b8613e571dd0be2c6eb52fdfd817bc35",
+          "body": "4f741f2d62a85a2d26c4af8431cd474b6add523dd03840cf251d806ec53d334b"
+        }
+      },
+      "unknown": {
+        "n": 24,
+        "documents": 20,
+        "strings": 24,
+        "context": {
+          "score": 5,
+          "tied": 1,
+          "id": "BH00956",
+          "start": 602,
+          "n": 31,
+          "before": 1,
+          "after": 4,
+          "count": 1,
+          "sequence": "4de9f1095cc2d755daa0a821695931e561c8103b89157b23aa1aaa523b798c5b",
+          "first3": "77442fc3d4241cfa9dd5dbd651eb3d0e2f0c2d77037eba81220ca9e74d0b2609",
+          "body": "9f0c8735809e3870ce8ce73331cb8160f2cd375c68a6dfbe480cb850b499f122"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 24
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 74,
+      "pin": "BH00015",
+      "longer": "BRL",
+      "n": 45,
+      "width": 1,
+      "ends": [
+        3106
+      ],
+      "clue": "نازل",
+      "length": {
+        "n": 21,
+        "documents": 21,
+        "strings": 21,
+        "context": {
+          "score": 0,
+          "tied": 21
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 21
+        }
+      },
+      "unknown": {
+        "n": 974,
+        "documents": 408,
+        "strings": 967,
+        "context": {
+          "score": 2,
+          "tied": 2
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 7
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 78,
+      "pin": "BH00015",
+      "longer": "BRL",
+      "n": 21,
+      "width": 2,
+      "ends": [
+        8280
+      ],
+      "clue": "وبعضي گفتهاند",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 89,
+      "pin": "BH11872",
+      "longer": "BRL",
+      "n": 34,
+      "width": 2,
+      "ends": [
+        924
+      ],
+      "clue": "روح ما",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 11,
+        "documents": 10,
+        "strings": 11,
+        "context": {
+          "score": 4,
+          "tied": 1,
+          "id": "BH00046",
+          "start": 2698,
+          "n": 9,
+          "before": 2,
+          "after": 2,
+          "count": 1,
+          "sequence": "ba36975ccdf7ec930ab87e90bf9b7bfbdfc6d0fd133f27b466057ef369b7c289",
+          "first3": "40e4ae3fe6a1cb220a0767674504db74880a21614307b5e5a46eb4e4c75eb9ec",
+          "body": "7a84e03cc7a8a1deef0c9b3e8d99d5ee2a7bd0e9cb7938fa45bb29472440d602"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 11
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 91,
+      "pin": "BH01525",
+      "longer": "BRL",
+      "n": 46,
+      "width": 2,
+      "ends": [
+        193
+      ],
+      "clue": "امر الله",
+      "length": {
+        "n": 3,
+        "documents": 3,
+        "strings": 3,
+        "context": {
+          "score": 0,
+          "tied": 3
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 3
+        }
+      },
+      "unknown": {
+        "n": 154,
+        "documents": 118,
+        "strings": 153,
+        "context": {
+          "score": 1,
+          "tied": 6
+        },
+        "frequency": {
+          "score": 2,
+          "tied": 1,
+          "id": "BH00213",
+          "start": 933,
+          "n": 16,
+          "before": 0,
+          "after": 0,
+          "count": 2,
+          "sequence": "d953e6fbbf3a1bd89e833e7649af77874f6a932bf29b457a92da554bd40b4288",
+          "first3": "7ca049177d12634e61000b7d703fd6d5766d50c7e3dbd191da50f51862809ad9",
+          "body": "60bf8c29735adc8ccf74324bf012ccec388393df11c34674089c215dc627d814"
+        }
+      }
+    },
+    {
+      "flank": 3,
+      "row": 95,
+      "pin": "BH00335",
+      "longer": "PI",
+      "n": 5,
+      "width": 2,
+      "ends": [
+        367
+      ],
+      "clue": "قل اهيه",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 106,
+      "pin": "BH01026",
+      "longer": "PI",
+      "n": 9,
+      "width": 3,
+      "ends": [
+        306
+      ],
+      "clue": "ربي الابهي",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 0
+      }
+    },
+    {
+      "flank": 3,
+      "row": 108,
+      "pin": "BH01141",
+      "longer": "PI",
+      "n": 13,
+      "width": 2,
+      "ends": [
+        327
+      ],
+      "clue": "في فراقك",
+      "length": {
+        "n": 0
+      },
+      "unknown": {
+        "n": 1,
+        "documents": 1,
+        "strings": 1,
+        "context": {
+          "score": 0,
+          "tied": 1,
+          "id": "BH01698",
+          "start": 44,
+          "n": 27,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "eb8901e4d20db92ab8c4ab4d99199af24c52a2f548f3be18992860e146ceb757",
+          "first3": "c931b81f2cc4555664c9c6fe699600ae3adea3de40398c15863133e170c0c5b7",
+          "body": "622cf1a6c8b74b46ece78326bfecc49a79b4d5a14949120218aedbfb6dc4df13"
+        },
+        "frequency": {
+          "score": 1,
+          "tied": 1,
+          "id": "BH01698",
+          "start": 44,
+          "n": 27,
+          "before": 0,
+          "after": 0,
+          "count": 1,
+          "sequence": "eb8901e4d20db92ab8c4ab4d99199af24c52a2f548f3be18992860e146ceb757",
+          "first3": "c931b81f2cc4555664c9c6fe699600ae3adea3de40398c15863133e170c0c5b7",
+          "body": "622cf1a6c8b74b46ece78326bfecc49a79b4d5a14949120218aedbfb6dc4df13"
+        }
+      }
+    }
+  ]
+}

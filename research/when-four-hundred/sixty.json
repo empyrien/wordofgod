@@ -1,0 +1,2545 @@
+{
+  "lengths": {
+    "BB": {
+      "104": 0,
+      "q2": 6,
+      "q23": 1,
+      "q23_104": 0,
+      "q23_104_equal": 0,
+      "q23_equal": 0,
+      "q2_104": 0,
+      "works": 651
+    },
+    "added": {
+      "104": 0,
+      "works": 19
+    },
+    "base": {
+      "104": 48,
+      "q2": 472,
+      "q23": 26,
+      "q23_104": 0,
+      "q23_104_equal": 0,
+      "q23_equal": 0,
+      "q2_104": 2,
+      "works": 7792
+    },
+    "exposed": {
+      "104": 11,
+      "q2": 245,
+      "q23": 23,
+      "q23_104": 0,
+      "q23_104_equal": 0,
+      "q23_equal": 0,
+      "q2_104": 1,
+      "works": 3865
+    },
+    "source": {
+      "104": 1,
+      "q2": 1,
+      "q23": 1,
+      "q23_104": 1,
+      "q23_104_equal": 1,
+      "q23_equal": 1,
+      "q2_104": 1,
+      "works": 1
+    }
+  },
+  "results": {
+    "BB": {
+      "broad": {
+        "adjacent": 53,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 67,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 9,
+              "-": 58
+            },
+            "works": 32
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 32,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 2,
+              "-": 30
+            },
+            "works": 32
+          }
+        },
+        "be": 9,
+        "be_works": 9,
+        "both": 0,
+        "both15": 0,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 80,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 12,
+              "-": 68
+            },
+            "works": 35
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 35,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 2,
+              "-": 33
+            },
+            "works": 35
+          }
+        },
+        "n": 224,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 9,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 9
+            },
+            "works": 9
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 9,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 9
+            },
+            "works": 9
+          }
+        },
+        "same_difference": 8,
+        "say": 0,
+        "say_works": 0,
+        "works": 71
+      },
+      "full": {
+        "adjacent": 0,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 67,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 9,
+              "-": 58
+            },
+            "works": 32
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 32,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 2,
+              "-": 30
+            },
+            "works": 32
+          }
+        },
+        "be": 0,
+        "be_works": 0,
+        "both": 0,
+        "both15": 0,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 80,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 12,
+              "-": 68
+            },
+            "works": 35
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 35,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 2,
+              "-": 33
+            },
+            "works": 35
+          }
+        },
+        "n": 3,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "same_difference": 0,
+        "say": 0,
+        "say_works": 0,
+        "works": 3
+      },
+      "lines": {
+        "equal": 0,
+        "equal_first": 0,
+        "lengths": {},
+        "n": 12,
+        "works": 6
+      }
+    },
+    "added": {
+      "broad": {
+        "adjacent": 0,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "be": 0,
+        "be_works": 0,
+        "both": 0,
+        "both15": 0,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "n": 0,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "same_difference": 0,
+        "say": 0,
+        "say_works": 0,
+        "works": 0
+      },
+      "full": {
+        "adjacent": 0,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "be": 0,
+        "be_works": 0,
+        "both": 0,
+        "both15": 0,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "n": 0,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 0,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {},
+            "works": 0
+          }
+        },
+        "same_difference": 0,
+        "say": 0,
+        "say_works": 0,
+        "works": 0
+      },
+      "lines": {
+        "equal": 0,
+        "equal_first": 0,
+        "lengths": {},
+        "n": 0,
+        "works": 0
+      }
+    },
+    "base": {
+      "broad": {
+        "adjacent": 20,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 15,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 14
+            },
+            "works": 15
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 15,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 14
+            },
+            "works": 15
+          }
+        },
+        "be": 342,
+        "be_works": 326,
+        "both": 0,
+        "both15": 7,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 53,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 6,
+              "-": 47
+            },
+            "works": 48
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 48,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 44
+            },
+            "works": 48
+          }
+        },
+        "n": 430,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 13,
+            "baseline": {
+              "correct": 7,
+              "loss": 7,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 7,
+              "loss": 7,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 342,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 342
+            },
+            "works": 326
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 13,
+            "baseline": {
+              "correct": 7,
+              "loss": 7,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 7,
+              "loss": 7,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 326,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 326
+            },
+            "works": 326
+          }
+        },
+        "same_difference": 7,
+        "say": 0,
+        "say_works": 0,
+        "works": 398
+      },
+      "full": {
+        "adjacent": 1,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 15,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 14
+            },
+            "works": 15
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 15,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 14
+            },
+            "works": 15
+          }
+        },
+        "be": 92,
+        "be_works": 91,
+        "both": 0,
+        "both15": 1,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 53,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 6,
+              "-": 47
+            },
+            "works": 48
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 48,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 44
+            },
+            "works": 48
+          }
+        },
+        "n": 100,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 92,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 92
+            },
+            "works": 91
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 91,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 91
+            },
+            "works": 91
+          }
+        },
+        "same_difference": 1,
+        "say": 0,
+        "say_works": 0,
+        "works": 98
+      },
+      "lines": {
+        "equal": 1,
+        "equal_first": 1,
+        "lengths": {
+          "28": 1
+        },
+        "n": 53,
+        "works": 50
+      }
+    },
+    "exposed": {
+      "broad": {
+        "adjacent": 40,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 46,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 42
+            },
+            "works": 39
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 39,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 35
+            },
+            "works": 39
+          }
+        },
+        "be": 503,
+        "be_works": 390,
+        "both": 0,
+        "both15": 14,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 135,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 27,
+              "-": 108
+            },
+            "works": 76
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 76,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 7,
+              "-": 69
+            },
+            "works": 76
+          }
+        },
+        "n": 684,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 17,
+            "baseline": {
+              "correct": 14,
+              "loss": 14,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 14,
+              "loss": 14,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 503,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 503
+            },
+            "works": 390
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 14,
+            "baseline": {
+              "correct": 11,
+              "loss": 11,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 11,
+              "loss": 11,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 390,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 390
+            },
+            "works": 390
+          }
+        },
+        "same_difference": 14,
+        "say": 0,
+        "say_works": 0,
+        "works": 489
+      },
+      "full": {
+        "adjacent": 0,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 46,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 42
+            },
+            "works": 39
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 39,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 4,
+              "-": 35
+            },
+            "works": 39
+          }
+        },
+        "be": 114,
+        "be_works": 108,
+        "both": 0,
+        "both15": 0,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 135,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 27,
+              "-": 108
+            },
+            "works": 76
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 76,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 7,
+              "-": 69
+            },
+            "works": 76
+          }
+        },
+        "n": 128,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 114,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 114
+            },
+            "works": 108
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 108,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 108
+            },
+            "works": 108
+          }
+        },
+        "same_difference": 0,
+        "say": 0,
+        "say_works": 0,
+        "works": 119
+      },
+      "lines": {
+        "equal": 8,
+        "equal_first": 2,
+        "lengths": {
+          "11": 2,
+          "13": 4,
+          "15": 1,
+          "30": 1
+        },
+        "n": 81,
+        "works": 52
+      }
+    },
+    "other_BH": {
+      "broad": {
+        "adjacent": 60,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 61,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 5,
+              "-": 56
+            },
+            "works": 54
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 54,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 5,
+              "-": 49
+            },
+            "works": 54
+          }
+        },
+        "be": 845,
+        "be_works": 716,
+        "both": 0,
+        "both15": 21,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 188,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 33,
+              "-": 155
+            },
+            "works": 124
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 124,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 11,
+              "-": 113
+            },
+            "works": 124
+          }
+        },
+        "n": 1114,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 30,
+            "baseline": {
+              "correct": 21,
+              "loss": 21,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 21,
+              "loss": 21,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 845,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 845
+            },
+            "works": 716
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 27,
+            "baseline": {
+              "correct": 18,
+              "loss": 18,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 18,
+              "loss": 18,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 716,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 716
+            },
+            "works": 716
+          }
+        },
+        "same_difference": 21,
+        "say": 0,
+        "say_works": 0,
+        "works": 887
+      },
+      "full": {
+        "adjacent": 1,
+        "article": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 61,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 5,
+              "-": 56
+            },
+            "works": 54
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 54,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 5,
+              "-": 49
+            },
+            "works": 54
+          }
+        },
+        "be": 206,
+        "be_works": 199,
+        "both": 0,
+        "both15": 1,
+        "distinct_same": 0,
+        "either": {
+          "all": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 188,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 33,
+              "-": 155
+            },
+            "works": 124
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 0,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 124,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 11,
+              "-": 113
+            },
+            "works": 124
+          }
+        },
+        "n": 228,
+        "phrase": {
+          "all": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 206,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 206
+            },
+            "works": 199
+          },
+          "first": {
+            "anywhere": 0,
+            "available": 1,
+            "baseline": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "be": {
+              "correct": 1,
+              "loss": 1,
+              "tail": 1.0,
+              "win": 0
+            },
+            "delta": 0,
+            "hits": 0,
+            "n": 199,
+            "offsets": 0,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 199
+            },
+            "works": 199
+          }
+        },
+        "same_difference": 1,
+        "say": 0,
+        "say_works": 0,
+        "works": 217
+      },
+      "lines": {
+        "equal": 9,
+        "equal_first": 3,
+        "lengths": {
+          "11": 2,
+          "13": 4,
+          "15": 1,
+          "28": 1,
+          "30": 1
+        },
+        "n": 134,
+        "works": 102
+      }
+    },
+    "source": {
+      "broad": {
+        "adjacent": 1,
+        "article": {
+          "all": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "be": 1,
+        "be_works": 1,
+        "both": 1,
+        "both15": 1,
+        "distinct_same": 1,
+        "either": {
+          "all": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "n": 2,
+        "phrase": {
+          "all": {
+            "anywhere": 2,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 2,
+            "offsets": 0,
+            "say": {
+              "correct": 1,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 0,
+            "say": {
+              "correct": 1,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "same_difference": 1,
+        "say": 1,
+        "say_works": 1,
+        "works": 1
+      },
+      "full": {
+        "adjacent": 1,
+        "article": {
+          "all": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "be": 1,
+        "be_works": 1,
+        "both": 1,
+        "both15": 1,
+        "distinct_same": 1,
+        "either": {
+          "all": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 1,
+            "say": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "n": 2,
+        "phrase": {
+          "all": {
+            "anywhere": 2,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 2,
+            "offsets": 0,
+            "say": {
+              "correct": 1,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1,
+              "-": 1
+            },
+            "works": 1
+          },
+          "first": {
+            "anywhere": 1,
+            "available": 1,
+            "baseline": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "be": {
+              "correct": 0,
+              "loss": 0,
+              "tail": 0.5,
+              "win": 1
+            },
+            "delta": 1,
+            "hits": 1,
+            "n": 1,
+            "offsets": 0,
+            "say": {
+              "correct": 1,
+              "loss": 0,
+              "tail": 1.0,
+              "win": 0
+            },
+            "signs": {
+              "+": 1
+            },
+            "works": 1
+          }
+        },
+        "same_difference": 1,
+        "say": 1,
+        "say_works": 1,
+        "works": 1
+      },
+      "lines": {
+        "equal": 1,
+        "equal_first": 1,
+        "lengths": {
+          "43": 1
+        },
+        "n": 1,
+        "works": 1
+      }
+    }
+  },
+  "source": {
+    "attached": [
+      4,
+      41,
+      43,
+      14
+    ],
+    "letters": [
+      17,
+      169,
+      161,
+      59
+    ],
+    "plain": [
+      4,
+      43,
+      43,
+      14
+    ],
+    "refrains": [
+      0,
+      3,
+      3,
+      0
+    ],
+    "split": [
+      5,
+      47,
+      45,
+      15
+    ]
+  }
+}

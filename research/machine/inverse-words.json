@@ -1,0 +1,2901 @@
+{
+ "exact": {
+  "counts": {
+   "BB علمك": {
+    "all": 570,
+    "right": 29,
+    "with_wakull": 1,
+    "with_wakull_and_right": 1
+   },
+   "BB علم": {
+    "all": 1516
+   },
+   "BB العمل": {
+    "all": 101
+   },
+   "BB العلم": {
+    "all": 674,
+    "right": 1
+   },
+   "BB عمل": {
+    "all": 375
+   },
+   "BB عملك": {
+    "all": 26,
+    "right": 1,
+    "with_wakull": 1,
+    "with_wakull_and_right": 1
+   },
+   "BH العمل": {
+    "all": 259
+   },
+   "BH علم": {
+    "all": 2268
+   },
+   "BH عمل": {
+    "all": 2334
+   },
+   "BH العلم": {
+    "all": 881
+   },
+   "BH علمك": {
+    "all": 771
+   },
+   "BH عملك": {
+    "all": 61
+   }
+  },
+  "examples": {
+   "BB علمك": [
+    [
+     "BB00005",
+     165,
+     52,
+     "ارضاه ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     331,
+     23,
+     "اقربها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     407,
+     64,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     421,
+     43,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     424,
+     54,
+     "وعلي علمها من علمك انفذه"
+    ],
+    [
+     "BB00005",
+     503,
+     59,
+     "افخره ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     626,
+     59,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     875,
+     46,
+     "قدرها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00005",
+     1003,
+     105,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00395",
+     3,
+     78,
+     "احسنه و من علمك انفذه"
+    ],
+    [
+     "BB00660",
+     6,
+     45,
+     "مشيتك امضاها وكل علمك انفذه"
+    ],
+    [
+     "BB00125",
+     5,
+     102,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00211",
+     6,
+     76,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00250",
+     2,
+     78,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00096",
+     12,
+     87,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00058",
+     13,
+     104,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00246",
+     4,
+     71,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00258",
+     5,
+     100,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00095",
+     24,
+     69,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00267",
+     4,
+     64,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00003",
+     1866,
+     158,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00003",
+     3667,
+     60,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00003",
+     4832,
+     63,
+     "و من كل علمك انفذه"
+    ],
+    [
+     "BB00435",
+     5,
+     81,
+     "بابداعك و من علمك انفذه"
+    ],
+    [
+     "BB00011",
+     22,
+     72,
+     "اقدسها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00011",
+     284,
+     71,
+     "غنائك اغناه ومن علمك انفذه"
+    ],
+    [
+     "BB00060",
+     27,
+     57,
+     "امضاها و كل علمك انفذه"
+    ],
+    [
+     "BB00139",
+     12,
+     57,
+     "امضاها ومن كل علمك انفذه"
+    ],
+    [
+     "BB00680",
+     7,
+     49,
+     "امضاها ومن كل علمك انفذه"
+    ]
+   ],
+   "BB عملك": [
+    [
+     "BB00660",
+     1,
+     41,
+     "مشيتك امضاها وكل عملك انفذه"
+    ]
+   ],
+   "BB العلم": [
+    [
+     "BB00058",
+     16,
+     72,
+     "المشية الماضية و العلم الانفذ"
+    ]
+   ]
+  }
+ },
+ "pairs_tested": 520,
+ "retained": [
+  [
+   "ابسط",
+   "باسط"
+  ],
+  [
+   "اذكر",
+   "ذاكر"
+  ],
+  [
+   "ارزق",
+   "رازق"
+  ],
+  [
+   "اسخط",
+   "ساخط"
+  ],
+  [
+   "اصدق",
+   "صادق"
+  ],
+  [
+   "اقتل",
+   "قاتل"
+  ],
+  [
+   "اله",
+   "اهل"
+  ],
+  [
+   "اله",
+   "لاه"
+  ],
+  [
+   "انزع",
+   "نازع"
+  ],
+  [
+   "انظر",
+   "ناظر"
+  ],
+  [
+   "اهلك",
+   "هالك"
+  ],
+  [
+   "باسط",
+   "بساط"
+  ],
+  [
+   "بخير",
+   "خبير"
+  ],
+  [
+   "بعث",
+   "عبث"
+  ],
+  [
+   "بكير",
+   "كبير"
+  ],
+  [
+   "حسبي",
+   "حسيب"
+  ],
+  [
+   "حنيئذ",
+   "حينئذ"
+  ],
+  [
+   "حيئنذ",
+   "حينئذ"
+  ],
+  [
+   "خبري",
+   "خبير"
+  ],
+  [
+   "خسر",
+   "سخر"
+  ],
+  [
+   "دني",
+   "دين"
+  ],
+  [
+   "ذكرو",
+   "ذكور"
+  ],
+  [
+   "رازق",
+   "رزاق"
+  ],
+  [
+   "ركد",
+   "كرد"
+  ],
+  [
+   "شرك",
+   "شكر"
+  ],
+  [
+   "صرف",
+   "صفر"
+  ],
+  [
+   "علم",
+   "عمل"
+  ],
+  [
+   "فاجر",
+   "فجار"
+  ],
+  [
+   "فارق",
+   "فراق"
+  ],
+  [
+   "قاتل",
+   "قالت"
+  ],
+  [
+   "قاتل",
+   "قتال"
+  ],
+  [
+   "قمت",
+   "مقت"
+  ],
+  [
+   "كبري",
+   "كبير"
+  ],
+  [
+   "كدر",
+   "كرد"
+  ],
+  [
+   "مخلص",
+   "ملخص"
+  ],
+  [
+   "مكني",
+   "مكين"
+  ],
+  [
+   "منفي",
+   "منيف"
+  ],
+  [
+   "نازع",
+   "نزاع"
+  ],
+  [
+   "ناظر",
+   "نظار"
+  ],
+  [
+   "نظري",
+   "نظير"
+  ],
+  [
+   "هالك",
+   "هلاك"
+  ],
+  [
+   "وحدي",
+   "وحيد"
+  ]
+ ],
+ "by_pair": {
+  "ابسط باسط": {
+   "bb_families": [
+    9,
+    5
+   ],
+   "bh_families": [
+    8,
+    0
+   ],
+   "total": {
+    "eligible": 7
+   },
+   "directions": {
+    "ابسط": {
+     "eligible": 7
+    }
+   }
+  },
+  "الابسط الباسط": {
+   "bb_families": [
+    0,
+    4
+   ],
+   "bh_families": [
+    0,
+    3
+   ],
+   "total": {
+    "eligible": 2
+   },
+   "directions": {
+    "الباسط": {
+     "eligible": 2
+    }
+   }
+  },
+  "اذكر ذاكر": {
+   "bb_families": [
+    97,
+    16
+   ],
+   "bh_families": [
+    891,
+    369
+   ],
+   "total": {
+    "eligible": 1378,
+    "predicted": 262,
+    "right": 256,
+    "base_right": 252,
+    "base_tie": 0
+   },
+   "directions": {
+    "اذكر": {
+     "eligible": 1015,
+     "predicted": 252,
+     "right": 247,
+     "base_right": 252,
+     "base_tie": 0
+    },
+    "ذاكر": {
+     "eligible": 363,
+     "predicted": 10,
+     "right": 9,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "الاذكر الذاكر": {
+   "bb_families": [
+    2,
+    8
+   ],
+   "bh_families": [
+    0,
+    384
+   ],
+   "total": {
+    "eligible": 161,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "directions": {
+    "الذاكر": {
+     "eligible": 161,
+     "predicted": 1,
+     "right": 1,
+     "base_right": 1,
+     "base_tie": 0
+    }
+   }
+  },
+  "ارزق رازق": {
+   "bb_families": [
+    3,
+    17
+   ],
+   "bh_families": [
+    4,
+    6
+   ],
+   "total": {
+    "eligible": 8,
+    "predicted": 4,
+    "right": 4,
+    "base_right": 4,
+    "base_tie": 0
+   },
+   "directions": {
+    "ارزق": {
+     "eligible": 2
+    },
+    "رازق": {
+     "eligible": 6,
+     "predicted": 4,
+     "right": 4,
+     "base_right": 4,
+     "base_tie": 0
+    }
+   }
+  },
+  "الارزق الرازق": {
+   "bb_families": [
+    2,
+    5
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "اسخط ساخط": {
+   "bb_families": [
+    3,
+    1
+   ],
+   "bh_families": [
+    2,
+    1
+   ],
+   "total": {
+    "eligible": 2
+   },
+   "directions": {
+    "اسخط": {
+     "eligible": 1
+    },
+    "ساخط": {
+     "eligible": 1
+    }
+   }
+  },
+  "الاسخط الساخط": {
+   "bb_families": [
+    0,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "اصدق صادق": {
+   "bb_families": [
+    15,
+    16
+   ],
+   "bh_families": [
+    51,
+    329
+   ],
+   "total": {
+    "eligible": 448,
+    "predicted": 7,
+    "right": 6,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "directions": {
+    "اصدق": {
+     "eligible": 55,
+     "predicted": 2,
+     "right": 2,
+     "base_right": 0,
+     "base_tie": 0
+    },
+    "صادق": {
+     "eligible": 393,
+     "predicted": 5,
+     "right": 4,
+     "base_right": 5,
+     "base_tie": 0
+    }
+   }
+  },
+  "الاصدق الصادق": {
+   "bb_families": [
+    1,
+    40
+   ],
+   "bh_families": [
+    72,
+    169
+   ],
+   "total": {
+    "eligible": 179
+   },
+   "directions": {
+    "الاصدق": {
+     "eligible": 85
+    },
+    "الصادق": {
+     "eligible": 94
+    }
+   }
+  },
+  "اقتل قاتل": {
+   "bb_families": [
+    2,
+    8
+   ],
+   "bh_families": [
+    3,
+    20
+   ],
+   "total": {
+    "eligible": 26
+   },
+   "directions": {
+    "اقتل": {
+     "eligible": 3
+    },
+    "قاتل": {
+     "eligible": 23
+    }
+   }
+  },
+  "الاقتل القاتل": {
+   "bb_families": [
+    0,
+    5
+   ],
+   "bh_families": [
+    0,
+    1
+   ],
+   "total": {
+    "eligible": 1
+   },
+   "directions": {
+    "القاتل": {
+     "eligible": 1
+    }
+   }
+  },
+  "اله اهل": {
+   "bb_families": [
+    423,
+    221
+   ],
+   "bh_families": [
+    4581,
+    3615
+   ],
+   "total": {
+    "eligible": 15535,
+    "predicted": 8165,
+    "right": 7835,
+    "base_right": 7234,
+    "base_tie": 0
+   },
+   "directions": {
+    "اله": {
+     "eligible": 7905,
+     "predicted": 7234,
+     "right": 6960,
+     "base_right": 7234,
+     "base_tie": 0
+    },
+    "اهل": {
+     "eligible": 7630,
+     "predicted": 931,
+     "right": 875,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "الاله الاهل": {
+   "bb_families": [
+    12,
+    1
+   ],
+   "bh_families": [
+    6,
+    0
+   ],
+   "total": {
+    "eligible": 7
+   },
+   "directions": {
+    "الاله": {
+     "eligible": 7
+    }
+   }
+  },
+  "اله لاه": {
+   "bb_families": [
+    423,
+    1
+   ],
+   "bh_families": [
+    4581,
+    16
+   ],
+   "total": {
+    "eligible": 7923,
+    "predicted": 6960,
+    "right": 6960,
+    "base_right": 6960,
+    "base_tie": 0
+   },
+   "directions": {
+    "اله": {
+     "eligible": 7905,
+     "predicted": 6960,
+     "right": 6960,
+     "base_right": 6960,
+     "base_tie": 0
+    },
+    "لاه": {
+     "eligible": 18
+    }
+   }
+  },
+  "الاله اللاه": {
+   "bb_families": [
+    12,
+    0
+   ],
+   "bh_families": [
+    6,
+    0
+   ],
+   "total": {
+    "eligible": 7
+   },
+   "directions": {
+    "الاله": {
+     "eligible": 7
+    }
+   }
+  },
+  "انزع نازع": {
+   "bb_families": [
+    1,
+    2
+   ],
+   "bh_families": [
+    2,
+    3
+   ],
+   "total": {
+    "eligible": 5
+   },
+   "directions": {
+    "انزع": {
+     "eligible": 2
+    },
+    "نازع": {
+     "eligible": 3
+    }
+   }
+  },
+  "الانزع النازع": {
+   "bb_families": [
+    0,
+    2
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "انظر ناظر": {
+   "bb_families": [
+    64,
+    26
+   ],
+   "bh_families": [
+    306,
+    1038
+   ],
+   "total": {
+    "eligible": 1714,
+    "predicted": 48,
+    "right": 45,
+    "base_right": 43,
+    "base_tie": 0
+   },
+   "directions": {
+    "انظر": {
+     "eligible": 318,
+     "predicted": 43,
+     "right": 43,
+     "base_right": 43,
+     "base_tie": 0
+    },
+    "ناظر": {
+     "eligible": 1396,
+     "predicted": 5,
+     "right": 2,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "الانظر الناظر": {
+   "bb_families": [
+    2,
+    33
+   ],
+   "bh_families": [
+    1,
+    613
+   ],
+   "total": {
+    "eligible": 275,
+    "predicted": 200,
+    "right": 200,
+    "base_right": 200,
+    "base_tie": 0
+   },
+   "directions": {
+    "الانظر": {
+     "eligible": 1
+    },
+    "الناظر": {
+     "eligible": 274,
+     "predicted": 200,
+     "right": 200,
+     "base_right": 200,
+     "base_tie": 0
+    }
+   }
+  },
+  "اهلك هالك": {
+   "bb_families": [
+    10,
+    17
+   ],
+   "bh_families": [
+    153,
+    30
+   ],
+   "total": {
+    "eligible": 176,
+    "predicted": 79,
+    "right": 79,
+    "base_right": 19,
+    "base_tie": 0
+   },
+   "directions": {
+    "اهلك": {
+     "eligible": 143,
+     "predicted": 60,
+     "right": 60,
+     "base_right": 0,
+     "base_tie": 0
+    },
+    "هالك": {
+     "eligible": 33,
+     "predicted": 19,
+     "right": 19,
+     "base_right": 19,
+     "base_tie": 0
+    }
+   }
+  },
+  "الاهلك الهالك": {
+   "bb_families": [
+    1,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "باسط بساط": {
+   "bb_families": [
+    5,
+    60
+   ],
+   "bh_families": [
+    0,
+    396
+   ],
+   "total": {
+    "eligible": 446,
+    "predicted": 27,
+    "right": 27,
+    "base_right": 27,
+    "base_tie": 0
+   },
+   "directions": {
+    "بساط": {
+     "eligible": 446,
+     "predicted": 27,
+     "right": 27,
+     "base_right": 27,
+     "base_tie": 0
+    }
+   }
+  },
+  "الباسط البساط": {
+   "bb_families": [
+    4,
+    8
+   ],
+   "bh_families": [
+    3,
+    13
+   ],
+   "total": {
+    "eligible": 16
+   },
+   "directions": {
+    "الباسط": {
+     "eligible": 2
+    },
+    "البساط": {
+     "eligible": 14
+    }
+   }
+  },
+  "بخير خبير": {
+   "bb_families": [
+    8,
+    32
+   ],
+   "bh_families": [
+    24,
+    313
+   ],
+   "total": {
+    "eligible": 241,
+    "predicted": 23,
+    "right": 23,
+    "base_right": 23,
+    "base_tie": 0
+   },
+   "directions": {
+    "بخير": {
+     "eligible": 23
+    },
+    "خبير": {
+     "eligible": 218,
+     "predicted": 23,
+     "right": 23,
+     "base_right": 23,
+     "base_tie": 0
+    }
+   }
+  },
+  "البخير الخبير": {
+   "bb_families": [
+    0,
+    53
+   ],
+   "bh_families": [
+    0,
+    2274
+   ],
+   "total": {
+    "eligible": 1499,
+    "predicted": 2,
+    "right": 2,
+    "base_right": 2,
+    "base_tie": 0
+   },
+   "directions": {
+    "الخبير": {
+     "eligible": 1499,
+     "predicted": 2,
+     "right": 2,
+     "base_right": 2,
+     "base_tie": 0
+    }
+   }
+  },
+  "بعث عبث": {
+   "bb_families": [
+    35,
+    2
+   ],
+   "bh_families": [
+    74,
+    1
+   ],
+   "total": {
+    "eligible": 90,
+    "predicted": 10,
+    "right": 10,
+    "base_right": 10,
+    "base_tie": 0
+   },
+   "directions": {
+    "بعث": {
+     "eligible": 89,
+     "predicted": 10,
+     "right": 10,
+     "base_right": 10,
+     "base_tie": 0
+    },
+    "عبث": {
+     "eligible": 1
+    }
+   }
+  },
+  "البعث العبث": {
+   "bb_families": [
+    14,
+    0
+   ],
+   "bh_families": [
+    4,
+    0
+   ],
+   "total": {
+    "eligible": 6
+   },
+   "directions": {
+    "البعث": {
+     "eligible": 6
+    }
+   }
+  },
+  "بكير كبير": {
+   "bb_families": [
+    1,
+    22
+   ],
+   "bh_families": [
+    1,
+    306
+   ],
+   "total": {
+    "eligible": 273
+   },
+   "directions": {
+    "بكير": {
+     "eligible": 1
+    },
+    "كبير": {
+     "eligible": 272
+    }
+   }
+  },
+  "البكير الكبير": {
+   "bb_families": [
+    0,
+    62
+   ],
+   "bh_families": [
+    0,
+    70
+   ],
+   "total": {
+    "eligible": 50,
+    "predicted": 7,
+    "right": 7,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "directions": {
+    "الكبير": {
+     "eligible": 50,
+     "predicted": 7,
+     "right": 7,
+     "base_right": 7,
+     "base_tie": 0
+    }
+   }
+  },
+  "حسبي حسيب": {
+   "bb_families": [
+    41,
+    6
+   ],
+   "bh_families": [
+    8,
+    1
+   ],
+   "total": {
+    "eligible": 8,
+    "predicted": 7,
+    "right": 7,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "directions": {
+    "حسبي": {
+     "eligible": 8,
+     "predicted": 7,
+     "right": 7,
+     "base_right": 7,
+     "base_tie": 0
+    }
+   }
+  },
+  "الحسبي الحسيب": {
+   "bb_families": [
+    0,
+    2
+   ],
+   "bh_families": [
+    0,
+    1
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "حنيئذ حينئذ": {
+   "bb_families": [
+    1,
+    124
+   ],
+   "bh_families": [
+    1,
+    319
+   ],
+   "total": {
+    "eligible": 498,
+    "predicted": 39,
+    "right": 39,
+    "base_right": 39,
+    "base_tie": 0
+   },
+   "directions": {
+    "حنيئذ": {
+     "eligible": 1
+    },
+    "حينئذ": {
+     "eligible": 497,
+     "predicted": 39,
+     "right": 39,
+     "base_right": 39,
+     "base_tie": 0
+    }
+   }
+  },
+  "الحنيئذ الحينئذ": {
+   "bb_families": [
+    0,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "حيئنذ حينئذ": {
+   "bb_families": [
+    4,
+    124
+   ],
+   "bh_families": [
+    2,
+    319
+   ],
+   "total": {
+    "eligible": 499,
+    "predicted": 41,
+    "right": 39,
+    "base_right": 41,
+    "base_tie": 0
+   },
+   "directions": {
+    "حيئنذ": {
+     "eligible": 2
+    },
+    "حينئذ": {
+     "eligible": 497,
+     "predicted": 41,
+     "right": 39,
+     "base_right": 41,
+     "base_tie": 0
+    }
+   }
+  },
+  "الحيئنذ الحينئذ": {
+   "bb_families": [
+    0,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "خبري خبير": {
+   "bb_families": [
+    3,
+    32
+   ],
+   "bh_families": [
+    72,
+    313
+   ],
+   "total": {
+    "eligible": 289,
+    "predicted": 23,
+    "right": 23,
+    "base_right": 23,
+    "base_tie": 0
+   },
+   "directions": {
+    "خبري": {
+     "eligible": 71
+    },
+    "خبير": {
+     "eligible": 218,
+     "predicted": 23,
+     "right": 23,
+     "base_right": 23,
+     "base_tie": 0
+    }
+   }
+  },
+  "الخبري الخبير": {
+   "bb_families": [
+    0,
+    53
+   ],
+   "bh_families": [
+    0,
+    2274
+   ],
+   "total": {
+    "eligible": 1499,
+    "predicted": 2,
+    "right": 2,
+    "base_right": 2,
+    "base_tie": 0
+   },
+   "directions": {
+    "الخبير": {
+     "eligible": 1499,
+     "predicted": 2,
+     "right": 2,
+     "base_right": 2,
+     "base_tie": 0
+    }
+   }
+  },
+  "خسر سخر": {
+   "bb_families": [
+    4,
+    17
+   ],
+   "bh_families": [
+    108,
+    92
+   ],
+   "total": {
+    "eligible": 189,
+    "predicted": 3,
+    "right": 2,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "directions": {
+    "خسر": {
+     "eligible": 102,
+     "predicted": 3,
+     "right": 2,
+     "base_right": 0,
+     "base_tie": 0
+    },
+    "سخر": {
+     "eligible": 87
+    }
+   }
+  },
+  "الخسر السخر": {
+   "bb_families": [
+    0,
+    1
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "دني دين": {
+   "bb_families": [
+    8,
+    115
+   ],
+   "bh_families": [
+    7,
+    222
+   ],
+   "total": {
+    "eligible": 286,
+    "predicted": 75,
+    "right": 74,
+    "base_right": 74,
+    "base_tie": 0
+   },
+   "directions": {
+    "دني": {
+     "eligible": 6,
+     "predicted": 1,
+     "right": 0,
+     "base_right": 0,
+     "base_tie": 0
+    },
+    "دين": {
+     "eligible": 280,
+     "predicted": 74,
+     "right": 74,
+     "base_right": 74,
+     "base_tie": 0
+    }
+   }
+  },
+  "الدني الدين": {
+   "bb_families": [
+    1,
+    126
+   ],
+   "bh_families": [
+    0,
+    453
+   ],
+   "total": {
+    "eligible": 363,
+    "predicted": 56,
+    "right": 56,
+    "base_right": 56,
+    "base_tie": 0
+   },
+   "directions": {
+    "الدين": {
+     "eligible": 363,
+     "predicted": 56,
+     "right": 56,
+     "base_right": 56,
+     "base_tie": 0
+    }
+   }
+  },
+  "ذكرو ذكور": {
+   "bb_families": [
+    1,
+    3
+   ],
+   "bh_families": [
+    1,
+    131
+   ],
+   "total": {
+    "eligible": 125
+   },
+   "directions": {
+    "ذكرو": {
+     "eligible": 1
+    },
+    "ذكور": {
+     "eligible": 124
+    }
+   }
+  },
+  "الذكرو الذكور": {
+   "bb_families": [
+    0,
+    0
+   ],
+   "bh_families": [
+    0,
+    32
+   ],
+   "total": {
+    "eligible": 28
+   },
+   "directions": {
+    "الذكور": {
+     "eligible": 28
+    }
+   }
+  },
+  "رازق رزاق": {
+   "bb_families": [
+    17,
+    2
+   ],
+   "bh_families": [
+    6,
+    5
+   ],
+   "total": {
+    "eligible": 9,
+    "predicted": 4,
+    "right": 4,
+    "base_right": 4,
+    "base_tie": 0
+   },
+   "directions": {
+    "رازق": {
+     "eligible": 6,
+     "predicted": 4,
+     "right": 4,
+     "base_right": 4,
+     "base_tie": 0
+    },
+    "رزاق": {
+     "eligible": 3
+    }
+   }
+  },
+  "الرازق الرزاق": {
+   "bb_families": [
+    5,
+    3
+   ],
+   "bh_families": [
+    0,
+    6
+   ],
+   "total": {
+    "eligible": 5
+   },
+   "directions": {
+    "الرزاق": {
+     "eligible": 5
+    }
+   }
+  },
+  "ركد كرد": {
+   "bb_families": [
+    1,
+    6
+   ],
+   "bh_families": [
+    1,
+    196
+   ],
+   "total": {
+    "eligible": 213
+   },
+   "directions": {
+    "ركد": {
+     "eligible": 1
+    },
+    "كرد": {
+     "eligible": 212
+    }
+   }
+  },
+  "الركد الكرد": {
+   "bb_families": [
+    0,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "شرك شكر": {
+   "bb_families": [
+    22,
+    22
+   ],
+   "bh_families": [
+    90,
+    396
+   ],
+   "total": {
+    "eligible": 536,
+    "predicted": 27,
+    "right": 21,
+    "base_right": 0,
+    "base_tie": 27
+   },
+   "directions": {
+    "شرك": {
+     "eligible": 97,
+     "predicted": 4,
+     "right": 1,
+     "base_right": 0,
+     "base_tie": 4
+    },
+    "شكر": {
+     "eligible": 439,
+     "predicted": 23,
+     "right": 20,
+     "base_right": 0,
+     "base_tie": 23
+    }
+   }
+  },
+  "الشرك الشكر": {
+   "bb_families": [
+    32,
+    19
+   ],
+   "bh_families": [
+    103,
+    201
+   ],
+   "total": {
+    "eligible": 310,
+    "predicted": 86,
+    "right": 84,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "directions": {
+    "الشرك": {
+     "eligible": 106,
+     "predicted": 7,
+     "right": 6,
+     "base_right": 7,
+     "base_tie": 0
+    },
+    "الشكر": {
+     "eligible": 204,
+     "predicted": 79,
+     "right": 78,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "صرف صفر": {
+   "bb_families": [
+    45,
+    13
+   ],
+   "bh_families": [
+    249,
+    83
+   ],
+   "total": {
+    "eligible": 335,
+    "predicted": 29,
+    "right": 29,
+    "base_right": 27,
+    "base_tie": 0
+   },
+   "directions": {
+    "صرف": {
+     "eligible": 300,
+     "predicted": 27,
+     "right": 27,
+     "base_right": 27,
+     "base_tie": 0
+    },
+    "صفر": {
+     "eligible": 35,
+     "predicted": 2,
+     "right": 2,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "الصرف الصفر": {
+   "bb_families": [
+    32,
+    6
+   ],
+   "bh_families": [
+    6,
+    10
+   ],
+   "total": {
+    "eligible": 16
+   },
+   "directions": {
+    "الصرف": {
+     "eligible": 6
+    },
+    "الصفر": {
+     "eligible": 10
+    }
+   }
+  },
+  "علم عمل": {
+   "bb_families": [
+    240,
+    83
+   ],
+   "bh_families": [
+    1375,
+    1319
+   ],
+   "total": {
+    "eligible": 4396,
+    "predicted": 505,
+    "right": 406,
+    "base_right": 359,
+    "base_tie": 0
+   },
+   "directions": {
+    "علم": {
+     "eligible": 2176,
+     "predicted": 359,
+     "right": 338,
+     "base_right": 359,
+     "base_tie": 0
+    },
+    "عمل": {
+     "eligible": 2220,
+     "predicted": 146,
+     "right": 68,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "العلم العمل": {
+   "bb_families": [
+    133,
+    46
+   ],
+   "bh_families": [
+    624,
+    231
+   ],
+   "total": {
+    "eligible": 1092,
+    "predicted": 221,
+    "right": 216,
+    "base_right": 144,
+    "base_tie": 0
+   },
+   "directions": {
+    "العلم": {
+     "eligible": 837,
+     "predicted": 144,
+     "right": 144,
+     "base_right": 144,
+     "base_tie": 0
+    },
+    "العمل": {
+     "eligible": 255,
+     "predicted": 77,
+     "right": 72,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "فاجر فجار": {
+   "bb_families": [
+    9,
+    1
+   ],
+   "bh_families": [
+    85,
+    18
+   ],
+   "total": {
+    "eligible": 86
+   },
+   "directions": {
+    "فاجر": {
+     "eligible": 69
+    },
+    "فجار": {
+     "eligible": 17
+    }
+   }
+  },
+  "الفاجر الفجار": {
+   "bb_families": [
+    1,
+    7
+   ],
+   "bh_families": [
+    2,
+    226
+   ],
+   "total": {
+    "eligible": 217,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "directions": {
+    "الفاجر": {
+     "eligible": 2
+    },
+    "الفجار": {
+     "eligible": 215,
+     "predicted": 1,
+     "right": 1,
+     "base_right": 1,
+     "base_tie": 0
+    }
+   }
+  },
+  "فارق فراق": {
+   "bb_families": [
+    7,
+    4
+   ],
+   "bh_families": [
+    15,
+    175
+   ],
+   "total": {
+    "eligible": 220
+   },
+   "directions": {
+    "فارق": {
+     "eligible": 16
+    },
+    "فراق": {
+     "eligible": 204
+    }
+   }
+  },
+  "الفارق الفراق": {
+   "bb_families": [
+    1,
+    6
+   ],
+   "bh_families": [
+    0,
+    160
+   ],
+   "total": {
+    "eligible": 198,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "directions": {
+    "الفراق": {
+     "eligible": 198,
+     "predicted": 1,
+     "right": 1,
+     "base_right": 1,
+     "base_tie": 0
+    }
+   }
+  },
+  "قاتل قالت": {
+   "bb_families": [
+    8,
+    27
+   ],
+   "bh_families": [
+    20,
+    77
+   ],
+   "total": {
+    "eligible": 109,
+    "predicted": 5,
+    "right": 5,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "directions": {
+    "قاتل": {
+     "eligible": 23
+    },
+    "قالت": {
+     "eligible": 86,
+     "predicted": 5,
+     "right": 5,
+     "base_right": 5,
+     "base_tie": 0
+    }
+   }
+  },
+  "القاتل القالت": {
+   "bb_families": [
+    5,
+    0
+   ],
+   "bh_families": [
+    1,
+    0
+   ],
+   "total": {
+    "eligible": 1
+   },
+   "directions": {
+    "القاتل": {
+     "eligible": 1
+    }
+   }
+  },
+  "قاتل قتال": {
+   "bb_families": [
+    8,
+    0
+   ],
+   "bh_families": [
+    20,
+    8
+   ],
+   "total": {
+    "eligible": 30
+   },
+   "directions": {
+    "قاتل": {
+     "eligible": 23
+    },
+    "قتال": {
+     "eligible": 7
+    }
+   }
+  },
+  "القاتل القتال": {
+   "bb_families": [
+    5,
+    3
+   ],
+   "bh_families": [
+    1,
+    4
+   ],
+   "total": {
+    "eligible": 5
+   },
+   "directions": {
+    "القاتل": {
+     "eligible": 1
+    },
+    "القتال": {
+     "eligible": 4
+    }
+   }
+  },
+  "قمت مقت": {
+   "bb_families": [
+    11,
+    3
+   ],
+   "bh_families": [
+    145,
+    3
+   ],
+   "total": {
+    "eligible": 155,
+    "predicted": 32,
+    "right": 32,
+    "base_right": 32,
+    "base_tie": 0
+   },
+   "directions": {
+    "قمت": {
+     "eligible": 152,
+     "predicted": 32,
+     "right": 32,
+     "base_right": 32,
+     "base_tie": 0
+    },
+    "مقت": {
+     "eligible": 3
+    }
+   }
+  },
+  "القمت المقت": {
+   "bb_families": [
+    0,
+    4
+   ],
+   "bh_families": [
+    0,
+    1
+   ],
+   "total": {
+    "eligible": 1
+   },
+   "directions": {
+    "المقت": {
+     "eligible": 1
+    }
+   }
+  },
+  "كبري كبير": {
+   "bb_families": [
+    18,
+    22
+   ],
+   "bh_families": [
+    738,
+    306
+   ],
+   "total": {
+    "eligible": 1184
+   },
+   "directions": {
+    "كبري": {
+     "eligible": 912
+    },
+    "كبير": {
+     "eligible": 272
+    }
+   }
+  },
+  "الكبري الكبير": {
+   "bb_families": [
+    91,
+    62
+   ],
+   "bh_families": [
+    952,
+    70
+   ],
+   "total": {
+    "eligible": 1152,
+    "predicted": 180,
+    "right": 180,
+    "base_right": 173,
+    "base_tie": 0
+   },
+   "directions": {
+    "الكبري": {
+     "eligible": 1102,
+     "predicted": 173,
+     "right": 173,
+     "base_right": 173,
+     "base_tie": 0
+    },
+    "الكبير": {
+     "eligible": 50,
+     "predicted": 7,
+     "right": 7,
+     "base_right": 0,
+     "base_tie": 0
+    }
+   }
+  },
+  "كدر كرد": {
+   "bb_families": [
+    1,
+    6
+   ],
+   "bh_families": [
+    3,
+    196
+   ],
+   "total": {
+    "eligible": 214
+   },
+   "directions": {
+    "كدر": {
+     "eligible": 2
+    },
+    "كرد": {
+     "eligible": 212
+    }
+   }
+  },
+  "الكدر الكرد": {
+   "bb_families": [
+    2,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "مخلص ملخص": {
+   "bb_families": [
+    8,
+    1
+   ],
+   "bh_families": [
+    9,
+    2
+   ],
+   "total": {
+    "eligible": 10
+   },
+   "directions": {
+    "مخلص": {
+     "eligible": 9
+    },
+    "ملخص": {
+     "eligible": 1
+    }
+   }
+  },
+  "المخلص الملخص": {
+   "bb_families": [
+    1,
+    0
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "مكني مكين": {
+   "bb_families": [
+    2,
+    3
+   ],
+   "bh_families": [
+    1,
+    20
+   ],
+   "total": {
+    "eligible": 18
+   },
+   "directions": {
+    "مكني": {
+     "eligible": 1
+    },
+    "مكين": {
+     "eligible": 17
+    }
+   }
+  },
+  "المكني المكين": {
+   "bb_families": [
+    1,
+    5
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "منفي منيف": {
+   "bb_families": [
+    12,
+    3
+   ],
+   "bh_families": [
+    2,
+    3
+   ],
+   "total": {
+    "eligible": 5
+   },
+   "directions": {
+    "منفي": {
+     "eligible": 2
+    },
+    "منيف": {
+     "eligible": 3
+    }
+   }
+  },
+  "المنفي المنيف": {
+   "bb_families": [
+    3,
+    1
+   ],
+   "bh_families": [
+    1,
+    14
+   ],
+   "total": {
+    "eligible": 13
+   },
+   "directions": {
+    "المنفي": {
+     "eligible": 1
+    },
+    "المنيف": {
+     "eligible": 12
+    }
+   }
+  },
+  "نازع نزاع": {
+   "bb_families": [
+    2,
+    1
+   ],
+   "bh_families": [
+    3,
+    202
+   ],
+   "total": {
+    "eligible": 244
+   },
+   "directions": {
+    "نازع": {
+     "eligible": 3
+    },
+    "نزاع": {
+     "eligible": 241
+    }
+   }
+  },
+  "النازع النزاع": {
+   "bb_families": [
+    2,
+    0
+   ],
+   "bh_families": [
+    0,
+    13
+   ],
+   "total": {
+    "eligible": 13
+   },
+   "directions": {
+    "النزاع": {
+     "eligible": 13
+    }
+   }
+  },
+  "ناظر نظار": {
+   "bb_families": [
+    26,
+    0
+   ],
+   "bh_families": [
+    1038,
+    1
+   ],
+   "total": {
+    "eligible": 1396,
+    "predicted": 5,
+    "right": 5,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "directions": {
+    "ناظر": {
+     "eligible": 1396,
+     "predicted": 5,
+     "right": 5,
+     "base_right": 5,
+     "base_tie": 0
+    }
+   }
+  },
+  "الناظر النظار": {
+   "bb_families": [
+    33,
+    3
+   ],
+   "bh_families": [
+    613,
+    0
+   ],
+   "total": {
+    "eligible": 274,
+    "predicted": 200,
+    "right": 200,
+    "base_right": 200,
+    "base_tie": 0
+   },
+   "directions": {
+    "الناظر": {
+     "eligible": 274,
+     "predicted": 200,
+     "right": 200,
+     "base_right": 200,
+     "base_tie": 0
+    }
+   }
+  },
+  "نظري نظير": {
+   "bb_families": [
+    7,
+    8
+   ],
+   "bh_families": [
+    4,
+    82
+   ],
+   "total": {
+    "eligible": 83,
+    "predicted": 6,
+    "right": 6,
+    "base_right": 6,
+    "base_tie": 0
+   },
+   "directions": {
+    "نظري": {
+     "eligible": 4
+    },
+    "نظير": {
+     "eligible": 79,
+     "predicted": 6,
+     "right": 6,
+     "base_right": 6,
+     "base_tie": 0
+    }
+   }
+  },
+  "النظري النظير": {
+   "bb_families": [
+    1,
+    1
+   ],
+   "bh_families": [
+    0,
+    0
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "هالك هلاك": {
+   "bb_families": [
+    17,
+    4
+   ],
+   "bh_families": [
+    30,
+    55
+   ],
+   "total": {
+    "eligible": 92,
+    "predicted": 19,
+    "right": 19,
+    "base_right": 19,
+    "base_tie": 0
+   },
+   "directions": {
+    "هالك": {
+     "eligible": 33,
+     "predicted": 19,
+     "right": 19,
+     "base_right": 19,
+     "base_tie": 0
+    },
+    "هلاك": {
+     "eligible": 59
+    }
+   }
+  },
+  "الهالك الهلاك": {
+   "bb_families": [
+    0,
+    4
+   ],
+   "bh_families": [
+    0,
+    1
+   ],
+   "total": {},
+   "directions": {}
+  },
+  "وحدي وحيد": {
+   "bb_families": [
+    2,
+    12
+   ],
+   "bh_families": [
+    1,
+    10
+   ],
+   "total": {
+    "eligible": 11
+   },
+   "directions": {
+    "وحدي": {
+     "eligible": 1
+    },
+    "وحيد": {
+     "eligible": 10
+    }
+   }
+  },
+  "الوحدي الوحيد": {
+   "bb_families": [
+    0,
+    13
+   ],
+   "bh_families": [
+    0,
+    19
+   ],
+   "total": {
+    "eligible": 23
+   },
+   "directions": {
+    "الوحيد": {
+     "eligible": 23
+    }
+   }
+  }
+ },
+ "occurrences": {
+  "total": {
+   "eligible": 46925,
+   "predicted": 17362,
+   "right": 16906,
+   "base_right": 16012,
+   "base_tie": 27
+  },
+  "directions": {
+   "ابسط": {
+    "eligible": 7
+   },
+   "الباسط": {
+    "eligible": 4
+   },
+   "اذكر": {
+    "eligible": 1015,
+    "predicted": 252,
+    "right": 247,
+    "base_right": 252,
+    "base_tie": 0
+   },
+   "ذاكر": {
+    "eligible": 363,
+    "predicted": 10,
+    "right": 9,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "الذاكر": {
+    "eligible": 161,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "ارزق": {
+    "eligible": 2
+   },
+   "رازق": {
+    "eligible": 12,
+    "predicted": 8,
+    "right": 8,
+    "base_right": 8,
+    "base_tie": 0
+   },
+   "اسخط": {
+    "eligible": 1
+   },
+   "ساخط": {
+    "eligible": 1
+   },
+   "اصدق": {
+    "eligible": 55,
+    "predicted": 2,
+    "right": 2,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "صادق": {
+    "eligible": 393,
+    "predicted": 5,
+    "right": 4,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "الاصدق": {
+    "eligible": 85
+   },
+   "الصادق": {
+    "eligible": 94
+   },
+   "اقتل": {
+    "eligible": 3
+   },
+   "قاتل": {
+    "eligible": 69
+   },
+   "القاتل": {
+    "eligible": 3
+   },
+   "اله": {
+    "eligible": 15810,
+    "predicted": 14194,
+    "right": 13920,
+    "base_right": 14194,
+    "base_tie": 0
+   },
+   "اهل": {
+    "eligible": 7630,
+    "predicted": 931,
+    "right": 875,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "الاله": {
+    "eligible": 14
+   },
+   "لاه": {
+    "eligible": 18
+   },
+   "انزع": {
+    "eligible": 2
+   },
+   "نازع": {
+    "eligible": 6
+   },
+   "انظر": {
+    "eligible": 318,
+    "predicted": 43,
+    "right": 43,
+    "base_right": 43,
+    "base_tie": 0
+   },
+   "ناظر": {
+    "eligible": 2792,
+    "predicted": 10,
+    "right": 7,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "الانظر": {
+    "eligible": 1
+   },
+   "الناظر": {
+    "eligible": 548,
+    "predicted": 400,
+    "right": 400,
+    "base_right": 400,
+    "base_tie": 0
+   },
+   "اهلك": {
+    "eligible": 143,
+    "predicted": 60,
+    "right": 60,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "هالك": {
+    "eligible": 66,
+    "predicted": 38,
+    "right": 38,
+    "base_right": 38,
+    "base_tie": 0
+   },
+   "بساط": {
+    "eligible": 446,
+    "predicted": 27,
+    "right": 27,
+    "base_right": 27,
+    "base_tie": 0
+   },
+   "البساط": {
+    "eligible": 14
+   },
+   "بخير": {
+    "eligible": 23
+   },
+   "خبير": {
+    "eligible": 436,
+    "predicted": 46,
+    "right": 46,
+    "base_right": 46,
+    "base_tie": 0
+   },
+   "الخبير": {
+    "eligible": 2998,
+    "predicted": 4,
+    "right": 4,
+    "base_right": 4,
+    "base_tie": 0
+   },
+   "بعث": {
+    "eligible": 89,
+    "predicted": 10,
+    "right": 10,
+    "base_right": 10,
+    "base_tie": 0
+   },
+   "عبث": {
+    "eligible": 1
+   },
+   "البعث": {
+    "eligible": 6
+   },
+   "بكير": {
+    "eligible": 1
+   },
+   "كبير": {
+    "eligible": 544
+   },
+   "الكبير": {
+    "eligible": 100,
+    "predicted": 14,
+    "right": 14,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "حسبي": {
+    "eligible": 8,
+    "predicted": 7,
+    "right": 7,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "حنيئذ": {
+    "eligible": 1
+   },
+   "حينئذ": {
+    "eligible": 994,
+    "predicted": 80,
+    "right": 78,
+    "base_right": 80,
+    "base_tie": 0
+   },
+   "حيئنذ": {
+    "eligible": 2
+   },
+   "خبري": {
+    "eligible": 71
+   },
+   "خسر": {
+    "eligible": 102,
+    "predicted": 3,
+    "right": 2,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "سخر": {
+    "eligible": 87
+   },
+   "دني": {
+    "eligible": 6,
+    "predicted": 1,
+    "right": 0,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "دين": {
+    "eligible": 280,
+    "predicted": 74,
+    "right": 74,
+    "base_right": 74,
+    "base_tie": 0
+   },
+   "الدين": {
+    "eligible": 363,
+    "predicted": 56,
+    "right": 56,
+    "base_right": 56,
+    "base_tie": 0
+   },
+   "ذكرو": {
+    "eligible": 1
+   },
+   "ذكور": {
+    "eligible": 124
+   },
+   "الذكور": {
+    "eligible": 28
+   },
+   "رزاق": {
+    "eligible": 3
+   },
+   "الرزاق": {
+    "eligible": 5
+   },
+   "ركد": {
+    "eligible": 1
+   },
+   "كرد": {
+    "eligible": 424
+   },
+   "شرك": {
+    "eligible": 97,
+    "predicted": 4,
+    "right": 1,
+    "base_right": 0,
+    "base_tie": 4
+   },
+   "شكر": {
+    "eligible": 439,
+    "predicted": 23,
+    "right": 20,
+    "base_right": 0,
+    "base_tie": 23
+   },
+   "الشرك": {
+    "eligible": 106,
+    "predicted": 7,
+    "right": 6,
+    "base_right": 7,
+    "base_tie": 0
+   },
+   "الشكر": {
+    "eligible": 204,
+    "predicted": 79,
+    "right": 78,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "صرف": {
+    "eligible": 300,
+    "predicted": 27,
+    "right": 27,
+    "base_right": 27,
+    "base_tie": 0
+   },
+   "صفر": {
+    "eligible": 35,
+    "predicted": 2,
+    "right": 2,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "الصرف": {
+    "eligible": 6
+   },
+   "الصفر": {
+    "eligible": 10
+   },
+   "علم": {
+    "eligible": 2176,
+    "predicted": 359,
+    "right": 338,
+    "base_right": 359,
+    "base_tie": 0
+   },
+   "عمل": {
+    "eligible": 2220,
+    "predicted": 146,
+    "right": 68,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "العلم": {
+    "eligible": 837,
+    "predicted": 144,
+    "right": 144,
+    "base_right": 144,
+    "base_tie": 0
+   },
+   "العمل": {
+    "eligible": 255,
+    "predicted": 77,
+    "right": 72,
+    "base_right": 0,
+    "base_tie": 0
+   },
+   "فاجر": {
+    "eligible": 69
+   },
+   "فجار": {
+    "eligible": 17
+   },
+   "الفاجر": {
+    "eligible": 2
+   },
+   "الفجار": {
+    "eligible": 215,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "فارق": {
+    "eligible": 16
+   },
+   "فراق": {
+    "eligible": 204
+   },
+   "الفراق": {
+    "eligible": 198,
+    "predicted": 1,
+    "right": 1,
+    "base_right": 1,
+    "base_tie": 0
+   },
+   "قالت": {
+    "eligible": 86,
+    "predicted": 5,
+    "right": 5,
+    "base_right": 5,
+    "base_tie": 0
+   },
+   "قتال": {
+    "eligible": 7
+   },
+   "القتال": {
+    "eligible": 4
+   },
+   "قمت": {
+    "eligible": 152,
+    "predicted": 32,
+    "right": 32,
+    "base_right": 32,
+    "base_tie": 0
+   },
+   "مقت": {
+    "eligible": 3
+   },
+   "المقت": {
+    "eligible": 1
+   },
+   "كبري": {
+    "eligible": 912
+   },
+   "الكبري": {
+    "eligible": 1102,
+    "predicted": 173,
+    "right": 173,
+    "base_right": 173,
+    "base_tie": 0
+   },
+   "كدر": {
+    "eligible": 2
+   },
+   "مخلص": {
+    "eligible": 9
+   },
+   "ملخص": {
+    "eligible": 1
+   },
+   "مكني": {
+    "eligible": 1
+   },
+   "مكين": {
+    "eligible": 17
+   },
+   "منفي": {
+    "eligible": 2
+   },
+   "منيف": {
+    "eligible": 3
+   },
+   "المنفي": {
+    "eligible": 1
+   },
+   "المنيف": {
+    "eligible": 12
+   },
+   "نزاع": {
+    "eligible": 241
+   },
+   "النزاع": {
+    "eligible": 13
+   },
+   "نظري": {
+    "eligible": 4
+   },
+   "نظير": {
+    "eligible": 79,
+    "predicted": 6,
+    "right": 6,
+    "base_right": 6,
+    "base_tie": 0
+   },
+   "هلاك": {
+    "eligible": 59
+   },
+   "وحدي": {
+    "eligible": 1
+   },
+   "وحيد": {
+    "eligible": 10
+   },
+   "الوحيد": {
+    "eligible": 23
+   }
+  }
+ },
+ "families": 8497,
+ "attempted_families": 5107,
+ "contexts": {
+  "eligible": 16929.0,
+  "predicted": 482.236993,
+  "right": 440.73092,
+  "base_right": 296.666596,
+  "base_tie": 3.954545
+ },
+ "contexts_center": {
+  "eligible": 16997.0,
+  "predicted": 508.063149,
+  "right": 452.063149,
+  "base_right": 309.755556,
+  "base_tie": 4.947368
+ },
+ "ambiguous_contexts": 68,
+ "decisions_sha256": "a63a61f369ff64d0db94e5d063e0f805c1854064e2b47768908528a40f414417",
+ "excluding_common": {
+  "eligible": 33740,
+  "predicted": 4177,
+  "right": 3722,
+  "base_right": 2828,
+  "base_tie": 27,
+  "base_loses": 1177,
+  "base_wins": 304
+ },
+ "difficult": {
+  "eligible": 760,
+  "predicted": 430,
+  "right": 305,
+  "base_right": 218,
+  "base_tie": 21,
+  "base_loses": 124,
+  "base_wins": 55
+ },
+ "contexts_with_a_vote": 487,
+ "centers_with_a_vote": 513,
+ "difficult_by_center": {
+  "eligible": 136.0,
+  "predicted": 51.447368,
+  "right": 25.447368,
+  "base_right": 25.0,
+  "base_tie": 1.947368
+ },
+ "examples": [
+  [
+   "اذكر ذاكر",
+   "BH00125",
+   24,
+   61,
+   [
+    "ان",
+    "من"
+   ],
+   "اذكر",
+   "اذكر",
+   [
+    2,
+    0
+   ],
+   0
+  ],
+  [
+   "اذكر ذاكر",
+   "BH00125",
+   25,
+   110,
+   [
+    "ان",
+    "من"
+   ],
+   "اذكر",
+   "اذكر",
+   [
+    2,
+    0
+   ],
+   0
+  ],
+  [
+   "اذكر ذاكر",
+   "BH00671",
+   10,
+   5,
+   [
+    "ان",
+    "من"
+   ],
+   "اذكر",
+   "اذكر",
+   [
+    2,
+    0
+   ],
+   0
+  ]
+ ]
+}

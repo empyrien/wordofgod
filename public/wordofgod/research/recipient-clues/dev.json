@@ -1,0 +1,84 @@
+{
+ "half": "dev",
+ "rule": "first call within the first 100 words",
+ "seed": 20261218,
+ "shuffles": 10000,
+ "tablets": 3350,
+ "all": {
+  "predictions": 844,
+  "coverage": 0.2519,
+  "exact": {
+   "observed": 663,
+   "shuffled_mean": 21.91,
+   "shuffled_max": 41,
+   "precision": 0.7855,
+   "shuffled_precision": 0.026,
+   "p": 9.999000099990002e-05
+  },
+  "partial": {
+   "observed": 802,
+   "shuffled_mean": 77.4,
+   "shuffled_max": 106,
+   "precision": 0.9502,
+   "shuffled_precision": 0.0917,
+   "p": 9.999000099990002e-05
+  }
+ },
+ "high": {
+  "predictions": 130,
+  "coverage": 0.0388,
+  "exact": {
+   "observed": 124,
+   "shuffled_mean": 12.27,
+   "shuffled_max": 25,
+   "precision": 0.9538,
+   "shuffled_precision": 0.0944,
+   "p": 9.999000099990002e-05
+  },
+  "partial": {
+   "observed": 129,
+   "shuffled_mean": 73.99,
+   "shuffled_max": 92,
+   "precision": 0.9923,
+   "shuffled_precision": 0.5691,
+   "p": 9.999000099990002e-05
+  }
+ },
+ "by_cue": {
+  "one name": {
+   "predictions": 714,
+   "exact": 539,
+   "partial": 673
+  },
+  "two names": {
+   "predictions": 22,
+   "exact": 17,
+   "partial": 22
+  },
+  "code": {
+   "predictions": 108,
+   "exact": 107,
+   "partial": 107
+  }
+ },
+ "by_language": {
+  "Ara": {
+   "tablets": 1736,
+   "predictions": 407,
+   "exact": 326,
+   "partial": 390
+  },
+  "Per": {
+   "tablets": 182,
+   "predictions": 49,
+   "exact": 43,
+   "partial": 46
+  },
+  "mixed": {
+   "tablets": 1432,
+   "predictions": 388,
+   "exact": 294,
+   "partial": 366
+  }
+ }
+}

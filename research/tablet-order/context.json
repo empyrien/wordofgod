@@ -1,0 +1,2046 @@
+{
+  "aqa/full/all": {
+    "volumes": {
+      "AQA1": {
+        "count": 211,
+        "eligible": 208,
+        "observed": 67.22376214253441,
+        "expected": 67.7444303469365
+      },
+      "AQA2": {
+        "count": 64,
+        "eligible": 58,
+        "observed": 16.63907318492159,
+        "expected": 16.862473156209113
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 22,
+        "observed": 10.510873187552138,
+        "expected": 10.465873984457822
+      },
+      "AQA5": {
+        "count": 162,
+        "eligible": 152,
+        "observed": 33.20396932172116,
+        "expected": 27.54313799198492
+      },
+      "AQA6": {
+        "count": 134,
+        "eligible": 119,
+        "observed": 31.130947910018616,
+        "expected": 27.282175594437415
+      },
+      "AQA7": {
+        "count": 172,
+        "eligible": 147,
+        "observed": 35.819695908461114,
+        "expected": 30.156037035476594
+      }
+    },
+    "total": {
+      "count": 775,
+      "eligible": 706,
+      "observed": 194.52832165520903,
+      "expected": 180.05412810950236
+    },
+    "test": {
+      "observed": 194.52832165520903,
+      "null": 180.05196286838645,
+      "sd": 2.9545043873283974,
+      "p": 0.0001,
+      "ties": 0
+    }
+  },
+  "aqa/full/local": {
+    "volumes": {
+      "AQA1": {
+        "count": 211,
+        "eligible": 207,
+        "observed": 66.8237621425344,
+        "expected": 68.38471591853406
+      },
+      "AQA2": {
+        "count": 64,
+        "eligible": 58,
+        "observed": 16.63907318492159,
+        "expected": 16.62678735804508
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 16,
+        "observed": 7.778664366167127,
+        "expected": 8.041232097990907
+      },
+      "AQA5": {
+        "count": 162,
+        "eligible": 120,
+        "observed": 26.3199665509931,
+        "expected": 25.35622122305456
+      },
+      "AQA6": {
+        "count": 134,
+        "eligible": 100,
+        "observed": 27.345878640635007,
+        "expected": 26.37216207458765
+      },
+      "AQA7": {
+        "count": 172,
+        "eligible": 104,
+        "observed": 25.324559193439317,
+        "expected": 23.74732682376142
+      }
+    },
+    "total": {
+      "count": 775,
+      "eligible": 605,
+      "observed": 170.23190407869055,
+      "expected": 168.52844549597367
+    },
+    "test": {
+      "observed": 170.23190407869055,
+      "null": 168.53641950303614,
+      "sd": 2.4414561427646606,
+      "p": 0.2456,
+      "ties": 0
+    }
+  },
+  "aqa/mid/all": {
+    "volumes": {
+      "AQA1": {
+        "count": 208,
+        "eligible": 203,
+        "observed": 56.31044886830881,
+        "expected": 56.491024673930184
+      },
+      "AQA2": {
+        "count": 64,
+        "eligible": 60,
+        "observed": 17.22655965148529,
+        "expected": 15.113001696759392
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 22,
+        "observed": 10.255625608120974,
+        "expected": 10.18650301948785
+      },
+      "AQA5": {
+        "count": 145,
+        "eligible": 123,
+        "observed": 17.81260055495277,
+        "expected": 18.770282655182854
+      },
+      "AQA6": {
+        "count": 124,
+        "eligible": 103,
+        "observed": 17.689849029565202,
+        "expected": 19.178922428463224
+      },
+      "AQA7": {
+        "count": 154,
+        "eligible": 124,
+        "observed": 21.636684266265863,
+        "expected": 21.45067159381724
+      }
+    },
+    "total": {
+      "count": 727,
+      "eligible": 635,
+      "observed": 140.9317679786989,
+      "expected": 141.19040606764074
+    },
+    "test": {
+      "observed": 140.9317679786989,
+      "null": 141.23120095305086,
+      "sd": 3.1221081604392444,
+      "p": 0.5348,
+      "ties": 0
+    }
+  },
+  "aqa/mid/local": {
+    "volumes": {
+      "AQA1": {
+        "count": 208,
+        "eligible": 202,
+        "observed": 55.88187743973738,
+        "expected": 55.640489992598305
+      },
+      "AQA2": {
+        "count": 64,
+        "eligible": 60,
+        "observed": 17.22655965148529,
+        "expected": 15.580332559845791
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 18,
+        "observed": 8.545570798066164,
+        "expected": 8.834750140165989
+      },
+      "AQA5": {
+        "count": 145,
+        "eligible": 83,
+        "observed": 13.355681101856854,
+        "expected": 13.699369159419138
+      },
+      "AQA6": {
+        "count": 124,
+        "eligible": 72,
+        "observed": 11.25420849390361,
+        "expected": 11.452813438869885
+      },
+      "AQA7": {
+        "count": 154,
+        "eligible": 93,
+        "observed": 16.426255232073373,
+        "expected": 17.048844450435798
+      }
+    },
+    "total": {
+      "count": 727,
+      "eligible": 528,
+      "observed": 122.69015271712267,
+      "expected": 122.25659974133491
+    },
+    "test": {
+      "observed": 122.69015271712267,
+      "null": 122.26988810213635,
+      "sd": 2.524732079600257,
+      "p": 0.4312,
+      "ties": 0
+    }
+  },
+  "aqa/alone/all": {
+    "volumes": {
+      "AQA1": {
+        "count": 204,
+        "eligible": 195,
+        "observed": 52.18091910669306,
+        "expected": 50.60080634092651
+      },
+      "AQA2": {
+        "count": 59,
+        "eligible": 51,
+        "observed": 13.644985088524217,
+        "expected": 10.334681240957282
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 23,
+        "observed": 9.507288588085656,
+        "expected": 9.007388030462149
+      },
+      "AQA5": {
+        "count": 130,
+        "eligible": 100,
+        "observed": 12.206149406149407,
+        "expected": 13.204273466007752
+      },
+      "AQA6": {
+        "count": 117,
+        "eligible": 94,
+        "observed": 16.908230532281763,
+        "expected": 16.02133580392355
+      },
+      "AQA7": {
+        "count": 140,
+        "eligible": 102,
+        "observed": 15.622495512369655,
+        "expected": 16.03816634876707
+      }
+    },
+    "total": {
+      "count": 682,
+      "eligible": 565,
+      "observed": 120.07006823410376,
+      "expected": 115.20665123104432
+    },
+    "test": {
+      "observed": 120.07006823410376,
+      "null": 115.19528014563008,
+      "sd": 3.8985461068665854,
+      "p": 0.1095,
+      "ties": 0
+    }
+  },
+  "aqa/alone/local": {
+    "volumes": {
+      "AQA1": {
+        "count": 204,
+        "eligible": 194,
+        "observed": 51.895204820978776,
+        "expected": 49.939093471343035
+      },
+      "AQA2": {
+        "count": 59,
+        "eligible": 51,
+        "observed": 13.644985088524217,
+        "expected": 10.63279412134289
+      },
+      "AQA3": {
+        "count": 4,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "AQA4": {
+        "count": 28,
+        "eligible": 18,
+        "observed": 7.705784828687158,
+        "expected": 7.3713957388474505
+      },
+      "AQA5": {
+        "count": 130,
+        "eligible": 71,
+        "observed": 9.199655899655896,
+        "expected": 8.99801766316472
+      },
+      "AQA6": {
+        "count": 117,
+        "eligible": 69,
+        "observed": 13.857181828291887,
+        "expected": 11.932721250743073
+      },
+      "AQA7": {
+        "count": 140,
+        "eligible": 77,
+        "observed": 11.305540245414386,
+        "expected": 13.023039074601533
+      }
+    },
+    "total": {
+      "count": 682,
+      "eligible": 480,
+      "observed": 107.60835271155233,
+      "expected": 101.8970613200427
+    },
+    "test": {
+      "observed": 107.60835271155233,
+      "null": 101.95435707026539,
+      "sd": 3.0993841948969028,
+      "p": 0.0364,
+      "ties": 0
+    }
+  },
+  "aqa/run/all": {
+    "volumes": {
+      "AQA1": {
+        "count": 109,
+        "eligible": 50,
+        "observed": 10.85714285714286,
+        "expected": 9.826240431470708
+      },
+      "AQA2": {
+        "count": 44,
+        "eligible": 25,
+        "observed": 5.408524743230625,
+        "expected": 4.885261226295091
+      },
+      "AQA4": {
+        "count": 19,
+        "eligible": 11,
+        "observed": 2.577409369171383,
+        "expected": 2.3786057048304965
+      },
+      "AQA5": {
+        "count": 100,
+        "eligible": 56,
+        "observed": 12.231567778626601,
+        "expected": 7.72919297810175
+      },
+      "AQA6": {
+        "count": 88,
+        "eligible": 51,
+        "observed": 7.065194831207737,
+        "expected": 9.177373304164563
+      },
+      "AQA7": {
+        "count": 126,
+        "eligible": 86,
+        "observed": 21.842246523642352,
+        "expected": 12.266888739619986
+      }
+    },
+    "total": {
+      "count": 486,
+      "eligible": 279,
+      "observed": 59.98208610302156,
+      "expected": 46.2635623844826
+    },
+    "test": {
+      "observed": 59.98208610302156,
+      "null": 46.27183252265799,
+      "sd": 3.13899668420225,
+      "p": 0.0003,
+      "ties": 0
+    }
+  },
+  "aqa/run/local": {
+    "volumes": {
+      "AQA1": {
+        "count": 109,
+        "eligible": 50,
+        "observed": 10.85714285714286,
+        "expected": 9.246837003384623
+      },
+      "AQA2": {
+        "count": 44,
+        "eligible": 25,
+        "observed": 5.408524743230625,
+        "expected": 4.524584929173216
+      },
+      "AQA4": {
+        "count": 19,
+        "eligible": 4,
+        "observed": 1.0299145299145298,
+        "expected": 1.0191241084623437
+      },
+      "AQA5": {
+        "count": 100,
+        "eligible": 44,
+        "observed": 10.759434682964095,
+        "expected": 8.935468833998245
+      },
+      "AQA6": {
+        "count": 88,
+        "eligible": 37,
+        "observed": 4.795531093700197,
+        "expected": 6.411919699657503
+      },
+      "AQA7": {
+        "count": 126,
+        "eligible": 68,
+        "observed": 18.01073426823052,
+        "expected": 14.268260153318515
+      }
+    },
+    "total": {
+      "count": 486,
+      "eligible": 228,
+      "observed": 50.86128217518283,
+      "expected": 44.406194727994446
+    },
+    "test": {
+      "observed": 50.86128217518282,
+      "null": 44.4360588973483,
+      "sd": 2.7359812312286316,
+      "p": 0.0089,
+      "ties": 0
+    }
+  },
+  "aqa/content": {
+    "n": 638,
+    "lexical": 0.03853070726162713,
+    "alternative_lexical": 0.03766842651301435,
+    "match": 0.27567230595904135,
+    "alternative_match": 0.25156370247267423,
+    "wins": 328,
+    "losses": 242
+  },
+  "prayers/full/all": {
+    "volumes": {
+      "NFR": {
+        "count": 132,
+        "eligible": 121,
+        "observed": 32.98846209061916,
+        "expected": 33.96437180447218
+      },
+      "ADM1": {
+        "count": 35,
+        "eligible": 17,
+        "observed": 4.235947087865245,
+        "expected": 3.1928435590854645
+      },
+      "ADM2": {
+        "count": 39,
+        "eligible": 25,
+        "observed": 5.893554647966412,
+        "expected": 4.946219817359211
+      },
+      "ADM3": {
+        "count": 59,
+        "eligible": 41,
+        "observed": 22.540369449802082,
+        "expected": 19.18361466838958
+      },
+      "PMP": {
+        "count": 115,
+        "eligible": 86,
+        "observed": 23.762087554232693,
+        "expected": 22.075486951495954
+      }
+    },
+    "total": {
+      "count": 380,
+      "eligible": 290,
+      "observed": 89.4204208304856,
+      "expected": 83.36253680080239
+    },
+    "test": {
+      "observed": 89.4204208304856,
+      "null": 83.37523502395416,
+      "sd": 2.368521214255589,
+      "p": 0.006,
+      "ties": 0
+    }
+  },
+  "prayers/full/local": {
+    "volumes": {
+      "NFR": {
+        "count": 132,
+        "eligible": 121,
+        "observed": 32.98846209061916,
+        "expected": 34.62027942276741
+      },
+      "ADM1": {
+        "count": 35,
+        "eligible": 17,
+        "observed": 4.235947087865245,
+        "expected": 3.645187275190472
+      },
+      "ADM2": {
+        "count": 39,
+        "eligible": 25,
+        "observed": 5.893554647966412,
+        "expected": 5.691603581460393
+      },
+      "ADM3": {
+        "count": 59,
+        "eligible": 38,
+        "observed": 21.765369449802083,
+        "expected": 20.9001894433227
+      },
+      "PMP": {
+        "count": 115,
+        "eligible": 82,
+        "observed": 22.365367575918786,
+        "expected": 21.83040071692639
+      }
+    },
+    "total": {
+      "count": 380,
+      "eligible": 283,
+      "observed": 87.24870085217168,
+      "expected": 86.68766043966737
+    },
+    "test": {
+      "observed": 87.24870085217168,
+      "null": 86.6984714035867,
+      "sd": 2.019051099853474,
+      "p": 0.3932,
+      "ties": 0
+    }
+  },
+  "prayers/mid/all": {
+    "volumes": {
+      "NFR": {
+        "count": 101,
+        "eligible": 70,
+        "observed": 12.492478393639384,
+        "expected": 10.305278202122649
+      },
+      "ADM1": {
+        "count": 28,
+        "eligible": 12,
+        "observed": 2.3,
+        "expected": 1.626931756829716
+      },
+      "ADM2": {
+        "count": 35,
+        "eligible": 19,
+        "observed": 2.388045288045288,
+        "expected": 3.1151466126466127
+      },
+      "ADM3": {
+        "count": 51,
+        "eligible": 30,
+        "observed": 5.4804057054057065,
+        "expected": 3.570162924705987
+      },
+      "PMP": {
+        "count": 87,
+        "eligible": 53,
+        "observed": 6.740801662024072,
+        "expected": 7.635304622725263
+      }
+    },
+    "total": {
+      "count": 302,
+      "eligible": 184,
+      "observed": 29.401731049114453,
+      "expected": 26.252824119030226
+    },
+    "test": {
+      "observed": 29.40173104911445,
+      "null": 26.253379193327316,
+      "sd": 2.5028113869808397,
+      "p": 0.1105,
+      "ties": 0
+    }
+  },
+  "prayers/mid/local": {
+    "volumes": {
+      "NFR": {
+        "count": 101,
+        "eligible": 70,
+        "observed": 12.492478393639384,
+        "expected": 10.786640930668039
+      },
+      "ADM1": {
+        "count": 28,
+        "eligible": 10,
+        "observed": 1.7999999999999998,
+        "expected": 1.3839285714285714
+      },
+      "ADM2": {
+        "count": 35,
+        "eligible": 19,
+        "observed": 2.388045288045288,
+        "expected": 3.6557782495282494
+      },
+      "ADM3": {
+        "count": 51,
+        "eligible": 22,
+        "observed": 4.305405705405707,
+        "expected": 3.2476865726865727
+      },
+      "PMP": {
+        "count": 87,
+        "eligible": 46,
+        "observed": 5.623088023088023,
+        "expected": 6.688372183372183
+      }
+    },
+    "total": {
+      "count": 302,
+      "eligible": 167,
+      "observed": 26.609017410178403,
+      "expected": 25.762406507683615
+    },
+    "test": {
+      "observed": 26.609017410178403,
+      "null": 25.77475387182035,
+      "sd": 2.137292956720675,
+      "p": 0.3443,
+      "ties": 0
+    }
+  },
+  "prayers/alone/all": {
+    "volumes": {
+      "NFR": {
+        "count": 93,
+        "eligible": 59,
+        "observed": 8.763492063492066,
+        "expected": 8.066464379689016
+      },
+      "ADM1": {
+        "count": 25,
+        "eligible": 9,
+        "observed": 1.0833333333333333,
+        "expected": 1.6358355379188714
+      },
+      "ADM2": {
+        "count": 32,
+        "eligible": 15,
+        "observed": 1.25,
+        "expected": 2.1811904761904763
+      },
+      "ADM3": {
+        "count": 48,
+        "eligible": 27,
+        "observed": 4.922294372294372,
+        "expected": 3.1794337276480134
+      },
+      "PMP": {
+        "count": 79,
+        "eligible": 37,
+        "observed": 3.972527472527472,
+        "expected": 4.959368455618456
+      }
+    },
+    "total": {
+      "count": 277,
+      "eligible": 147,
+      "observed": 19.991647241647243,
+      "expected": 20.02229257706483
+    },
+    "test": {
+      "observed": 19.991647241647243,
+      "null": 20.00264835341343,
+      "sd": 2.600167346770933,
+      "p": 0.4895,
+      "ties": 0
+    }
+  },
+  "prayers/alone/local": {
+    "volumes": {
+      "NFR": {
+        "count": 93,
+        "eligible": 59,
+        "observed": 8.763492063492066,
+        "expected": 9.380425762509095
+      },
+      "ADM1": {
+        "count": 25,
+        "eligible": 6,
+        "observed": 1.0833333333333333,
+        "expected": 1.4055555555555554
+      },
+      "ADM2": {
+        "count": 32,
+        "eligible": 13,
+        "observed": 1.25,
+        "expected": 2.069444444444444
+      },
+      "ADM3": {
+        "count": 48,
+        "eligible": 21,
+        "observed": 4.350865800865801,
+        "expected": 2.4468686868686866
+      },
+      "PMP": {
+        "count": 79,
+        "eligible": 34,
+        "observed": 3.972527472527472,
+        "expected": 5.282448107448107
+      }
+    },
+    "total": {
+      "count": 277,
+      "eligible": 133,
+      "observed": 19.420218670218674,
+      "expected": 20.584742556825887
+    },
+    "test": {
+      "observed": 19.420218670218674,
+      "null": 20.604041177233494,
+      "sd": 2.2359841429452123,
+      "p": 0.6947,
+      "ties": 0
+    }
+  },
+  "prayers/run/all": {
+    "volumes": {
+      "NFR": {
+        "count": 127,
+        "eligible": 112,
+        "observed": 24.537842712842707,
+        "expected": 27.46409526171769
+      },
+      "ADM1": {
+        "count": 33,
+        "eligible": 15,
+        "observed": 2.079365079365079,
+        "expected": 1.927227527374586
+      },
+      "ADM2": {
+        "count": 38,
+        "eligible": 23,
+        "observed": 5.998484848484848,
+        "expected": 4.459958815503191
+      },
+      "ADM3": {
+        "count": 50,
+        "eligible": 30,
+        "observed": 7.031279831279832,
+        "expected": 5.382776470443138
+      },
+      "PMP": {
+        "count": 102,
+        "eligible": 67,
+        "observed": 18.704007104007108,
+        "expected": 16.570505227475913
+      }
+    },
+    "total": {
+      "count": 350,
+      "eligible": 247,
+      "observed": 58.35097957597957,
+      "expected": 55.80456330251452
+    },
+    "test": {
+      "observed": 58.35097957597958,
+      "null": 55.7996900777707,
+      "sd": 3.2262644777179625,
+      "p": 0.213,
+      "ties": 0
+    }
+  },
+  "prayers/run/local": {
+    "volumes": {
+      "NFR": {
+        "count": 127,
+        "eligible": 112,
+        "observed": 24.537842712842707,
+        "expected": 27.890103273550245
+      },
+      "ADM1": {
+        "count": 33,
+        "eligible": 14,
+        "observed": 2.079365079365079,
+        "expected": 2.288956228956229
+      },
+      "ADM2": {
+        "count": 38,
+        "eligible": 23,
+        "observed": 5.998484848484848,
+        "expected": 5.209425204425204
+      },
+      "ADM3": {
+        "count": 50,
+        "eligible": 30,
+        "observed": 7.031279831279832,
+        "expected": 5.937121775931299
+      },
+      "PMP": {
+        "count": 102,
+        "eligible": 63,
+        "observed": 17.82774447774448,
+        "expected": 16.39676927375457
+      }
+    },
+    "total": {
+      "count": 350,
+      "eligible": 242,
+      "observed": 57.47471694971695,
+      "expected": 57.722375756617545
+    },
+    "test": {
+      "observed": 57.47471694971695,
+      "null": 57.69045587661609,
+      "sd": 2.9717729774024866,
+      "p": 0.5233,
+      "ties": 0
+    }
+  },
+  "prayers/content": {
+    "n": 265,
+    "lexical": 0.036165918993353884,
+    "alternative_lexical": 0.034798847154065074,
+    "match": 0.3090417850762116,
+    "alternative_match": 0.27127559720677713,
+    "wins": 133,
+    "losses": 104
+  },
+  "official/full/all": {
+    "volumes": {
+      "DA": {
+        "count": 718,
+        "eligible": 600,
+        "observed": 154.83277557422397,
+        "expected": 144.29720764061338
+      }
+    },
+    "total": {
+      "count": 718,
+      "eligible": 600,
+      "observed": 154.83277557422397,
+      "expected": 144.29720764061338
+    },
+    "test": {
+      "observed": 154.83277557422397,
+      "null": 144.28089909900143,
+      "sd": 2.366050231315416,
+      "p": 0.0001,
+      "ties": 0
+    }
+  },
+  "official/full/local": {
+    "volumes": {
+      "DA": {
+        "count": 718,
+        "eligible": 397,
+        "observed": 110.48554906865314,
+        "expected": 108.3476942440657
+      }
+    },
+    "total": {
+      "count": 718,
+      "eligible": 397,
+      "observed": 110.48554906865314,
+      "expected": 108.3476942440657
+    },
+    "test": {
+      "observed": 110.48554906865314,
+      "null": 108.34947276775088,
+      "sd": 1.3223230853049759,
+      "p": 0.0548,
+      "ties": 0
+    }
+  },
+  "official/mid/all": {
+    "volumes": {
+      "DA": {
+        "count": 656,
+        "eligible": 517,
+        "observed": 125.02028412783116,
+        "expected": 118.11005845534628
+      }
+    },
+    "total": {
+      "count": 656,
+      "eligible": 517,
+      "observed": 125.02028412783116,
+      "expected": 118.11005845534628
+    },
+    "test": {
+      "observed": 125.02028412783116,
+      "null": 118.09537356621199,
+      "sd": 2.1839583172888934,
+      "p": 0.0005,
+      "ties": 0
+    }
+  },
+  "official/mid/local": {
+    "volumes": {
+      "DA": {
+        "count": 656,
+        "eligible": 334,
+        "observed": 91.97350033247406,
+        "expected": 90.03497747696557
+      }
+    },
+    "total": {
+      "count": 656,
+      "eligible": 334,
+      "observed": 91.97350033247406,
+      "expected": 90.03497747696557
+    },
+    "test": {
+      "observed": 91.97350033247406,
+      "null": 90.03086775160047,
+      "sd": 1.1830042865973316,
+      "p": 0.0495,
+      "ties": 0
+    }
+  },
+  "official/alone/all": {
+    "volumes": {
+      "DA": {
+        "count": 616,
+        "eligible": 461,
+        "observed": 103.22239011533713,
+        "expected": 99.52582394745055
+      }
+    },
+    "total": {
+      "count": 616,
+      "eligible": 461,
+      "observed": 103.22239011533713,
+      "expected": 99.52582394745055
+    },
+    "test": {
+      "observed": 103.22239011533713,
+      "null": 99.53721833367825,
+      "sd": 2.6432860772452016,
+      "p": 0.0817,
+      "ties": 0
+    }
+  },
+  "official/alone/local": {
+    "volumes": {
+      "DA": {
+        "count": 616,
+        "eligible": 304,
+        "observed": 73.97846735258014,
+        "expected": 72.87058870261791
+      }
+    },
+    "total": {
+      "count": 616,
+      "eligible": 304,
+      "observed": 73.97846735258014,
+      "expected": 72.87058870261791
+    },
+    "test": {
+      "observed": 73.97846735258014,
+      "null": 72.85518061148262,
+      "sd": 1.467946051171035,
+      "p": 0.2224,
+      "ties": 0
+    }
+  },
+  "official/run/all": {
+    "volumes": {
+      "DA": {
+        "count": 491,
+        "eligible": 294,
+        "observed": 58.88927166803803,
+        "expected": 53.88810681512318
+      }
+    },
+    "total": {
+      "count": 491,
+      "eligible": 294,
+      "observed": 58.88927166803803,
+      "expected": 53.88810681512318
+    },
+    "test": {
+      "observed": 58.88927166803803,
+      "null": 53.92260815221916,
+      "sd": 2.473581076231059,
+      "p": 0.024,
+      "ties": 0
+    }
+  },
+  "official/run/local": {
+    "volumes": {
+      "DA": {
+        "count": 491,
+        "eligible": 153,
+        "observed": 31.819454297275477,
+        "expected": 31.884334762751447
+      }
+    },
+    "total": {
+      "count": 491,
+      "eligible": 153,
+      "observed": 31.819454297275477,
+      "expected": 31.884334762751447
+    },
+    "test": {
+      "observed": 31.819454297275477,
+      "null": 31.894092299724118,
+      "sd": 1.5032460018605578,
+      "p": 0.5209,
+      "ties": 0
+    }
+  },
+  "official/content": {
+    "n": 567,
+    "lexical": 0.04081907628607237,
+    "alternative_lexical": 0.03911947974129409,
+    "match": 0.25823655580262755,
+    "alternative_match": 0.25180216496942065,
+    "wins": 269,
+    "losses": 232
+  },
+  "archive/full/all": {
+    "volumes": {
+      "INBA15": {
+        "count": 173,
+        "eligible": 130,
+        "observed": 28.79165472781189,
+        "expected": 27.36359223341137
+      },
+      "INBA18": {
+        "count": 203,
+        "eligible": 154,
+        "observed": 32.5481617723995,
+        "expected": 28.47791068952992
+      },
+      "INBA19": {
+        "count": 232,
+        "eligible": 180,
+        "observed": 37.492691413474574,
+        "expected": 35.48444477880103
+      },
+      "INBA23": {
+        "count": 206,
+        "eligible": 152,
+        "observed": 32.03468552483973,
+        "expected": 28.693875255328386
+      },
+      "INBA27": {
+        "count": 114,
+        "eligible": 75,
+        "observed": 12.912860091820638,
+        "expected": 13.334109104545952
+      },
+      "INBA28": {
+        "count": 80,
+        "eligible": 51,
+        "observed": 10.705096813571354,
+        "expected": 10.937081905393752
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 70,
+        "eligible": 46,
+        "observed": 10.132994124874154,
+        "expected": 9.15464672108312
+      },
+      "INBA36": {
+        "count": 157,
+        "eligible": 118,
+        "observed": 32.78368091264823,
+        "expected": 30.26611972029493
+      },
+      "INBA38": {
+        "count": 46,
+        "eligible": 24,
+        "observed": 3.113211233211233,
+        "expected": 2.7946497018197447
+      },
+      "INBA41": {
+        "count": 161,
+        "eligible": 115,
+        "observed": 26.382348340695177,
+        "expected": 23.040564458883697
+      },
+      "INBA44": {
+        "count": 88,
+        "eligible": 55,
+        "observed": 11.069128165276755,
+        "expected": 10.542702662701231
+      },
+      "INBA48": {
+        "count": 51,
+        "eligible": 18,
+        "observed": 5.937092147618462,
+        "expected": 4.774702452286416
+      },
+      "INBA49": {
+        "count": 38,
+        "eligible": 19,
+        "observed": 4.89305288744648,
+        "expected": 4.466782459521391
+      },
+      "INBA51": {
+        "count": 469,
+        "eligible": 357,
+        "observed": 67.52624203020068,
+        "expected": 61.88060474410287
+      },
+      "INBA71": {
+        "count": 110,
+        "eligible": 89,
+        "observed": 24.979804543581622,
+        "expected": 23.182519326320566
+      },
+      "INBA84": {
+        "count": 96,
+        "eligible": 74,
+        "observed": 12.481825635988377,
+        "expected": 12.17966123558002
+      },
+      "INBA92": {
+        "count": 80,
+        "eligible": 37,
+        "observed": 12.372161172161169,
+        "expected": 9.037872057995898
+      }
+    },
+    "total": {
+      "count": 2376,
+      "eligible": 1694,
+      "observed": 366.15669153762,
+      "expected": 335.6118395076003
+    },
+    "test": {
+      "observed": 366.1566915376201,
+      "null": 335.56476909095693,
+      "sd": 5.157080367855879,
+      "p": 0.0001,
+      "ties": 0
+    }
+  },
+  "archive/full/local": {
+    "volumes": {
+      "INBA15": {
+        "count": 173,
+        "eligible": 107,
+        "observed": 23.227708642874763,
+        "expected": 22.189922786913314
+      },
+      "INBA18": {
+        "count": 203,
+        "eligible": 113,
+        "observed": 25.278929792721733,
+        "expected": 23.155352915071926
+      },
+      "INBA19": {
+        "count": 232,
+        "eligible": 149,
+        "observed": 31.86853733748846,
+        "expected": 30.679107612529325
+      },
+      "INBA23": {
+        "count": 206,
+        "eligible": 130,
+        "observed": 28.5751459705349,
+        "expected": 27.490990679420378
+      },
+      "INBA27": {
+        "count": 114,
+        "eligible": 50,
+        "observed": 9.162954264680923,
+        "expected": 9.661337524976366
+      },
+      "INBA28": {
+        "count": 80,
+        "eligible": 44,
+        "observed": 10.135573004047544,
+        "expected": 9.674146953138658
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 70,
+        "eligible": 28,
+        "observed": 7.198643980427661,
+        "expected": 6.272456977684373
+      },
+      "INBA36": {
+        "count": 157,
+        "eligible": 98,
+        "observed": 25.68011670976716,
+        "expected": 25.377048079849843
+      },
+      "INBA38": {
+        "count": 46,
+        "eligible": 13,
+        "observed": 1.968888888888889,
+        "expected": 2.149072039072039
+      },
+      "INBA41": {
+        "count": 161,
+        "eligible": 88,
+        "observed": 21.57571199326936,
+        "expected": 20.652083113750898
+      },
+      "INBA44": {
+        "count": 88,
+        "eligible": 47,
+        "observed": 9.651361791865222,
+        "expected": 9.287263223474362
+      },
+      "INBA48": {
+        "count": 51,
+        "eligible": 17,
+        "observed": 5.937092147618462,
+        "expected": 4.500403566656393
+      },
+      "INBA49": {
+        "count": 38,
+        "eligible": 15,
+        "observed": 3.070830665224258,
+        "expected": 2.975117811756884
+      },
+      "INBA51": {
+        "count": 469,
+        "eligible": 262,
+        "observed": 50.191023666106815,
+        "expected": 49.3237139573089
+      },
+      "INBA71": {
+        "count": 110,
+        "eligible": 78,
+        "observed": 22.40960869196163,
+        "expected": 21.98216800063625
+      },
+      "INBA84": {
+        "count": 96,
+        "eligible": 55,
+        "observed": 9.912743929492484,
+        "expected": 9.219623009674386
+      },
+      "INBA92": {
+        "count": 80,
+        "eligible": 34,
+        "observed": 11.938827838827835,
+        "expected": 9.434888315206942
+      }
+    },
+    "total": {
+      "count": 2376,
+      "eligible": 1328,
+      "observed": 297.7836993157981,
+      "expected": 284.0246965671212
+    },
+    "test": {
+      "observed": 297.7836993157981,
+      "null": 284.0038082842659,
+      "sd": 3.6170347640572618,
+      "p": 0.0001,
+      "ties": 0
+    }
+  },
+  "archive/mid/all": {
+    "volumes": {
+      "INBA15": {
+        "count": 163,
+        "eligible": 116,
+        "observed": 19.47596515963887,
+        "expected": 18.29224507434612
+      },
+      "INBA18": {
+        "count": 174,
+        "eligible": 110,
+        "observed": 18.55924217213018,
+        "expected": 18.17708463523494
+      },
+      "INBA19": {
+        "count": 207,
+        "eligible": 144,
+        "observed": 26.53495094682237,
+        "expected": 25.324617091769078
+      },
+      "INBA23": {
+        "count": 180,
+        "eligible": 116,
+        "observed": 21.130497701786545,
+        "expected": 18.338642676607634
+      },
+      "INBA27": {
+        "count": 99,
+        "eligible": 55,
+        "observed": 8.048919649105953,
+        "expected": 9.343343324584426
+      },
+      "INBA28": {
+        "count": 74,
+        "eligible": 40,
+        "observed": 9.035125926560944,
+        "expected": 8.641683844709036
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 57,
+        "eligible": 30,
+        "observed": 4.790972238049601,
+        "expected": 5.467775150433772
+      },
+      "INBA36": {
+        "count": 125,
+        "eligible": 78,
+        "observed": 14.615854562587774,
+        "expected": 14.689655973168184
+      },
+      "INBA38": {
+        "count": 34,
+        "eligible": 11,
+        "observed": 1.075036075036075,
+        "expected": 0.9061656942091725
+      },
+      "INBA41": {
+        "count": 149,
+        "eligible": 101,
+        "observed": 17.410445621373558,
+        "expected": 15.738515497646828
+      },
+      "INBA44": {
+        "count": 83,
+        "eligible": 48,
+        "observed": 7.525360741695928,
+        "expected": 7.8782958447651925
+      },
+      "INBA48": {
+        "count": 42,
+        "eligible": 10,
+        "observed": 2.0454545454545454,
+        "expected": 2.0486681466681467
+      },
+      "INBA49": {
+        "count": 33,
+        "eligible": 15,
+        "observed": 2.9321225928471293,
+        "expected": 2.4865032168725025
+      },
+      "INBA51": {
+        "count": 414,
+        "eligible": 278,
+        "observed": 41.21993523460736,
+        "expected": 40.1612969749752
+      },
+      "INBA71": {
+        "count": 90,
+        "eligible": 61,
+        "observed": 13.073071811229706,
+        "expected": 11.132756341643994
+      },
+      "INBA84": {
+        "count": 86,
+        "eligible": 63,
+        "observed": 7.64181647060904,
+        "expected": 7.334515585634085
+      },
+      "INBA92": {
+        "count": 59,
+        "eligible": 20,
+        "observed": 5.557703081232493,
+        "expected": 3.489405162738496
+      }
+    },
+    "total": {
+      "count": 2071,
+      "eligible": 1296,
+      "observed": 220.67247453076808,
+      "expected": 209.45117023600682
+    },
+    "test": {
+      "observed": 220.67247453076806,
+      "null": 209.40124570243,
+      "sd": 4.783125995361874,
+      "p": 0.0093,
+      "ties": 0
+    }
+  },
+  "archive/mid/local": {
+    "volumes": {
+      "INBA15": {
+        "count": 163,
+        "eligible": 89,
+        "observed": 16.854553335595476,
+        "expected": 16.880622880215682
+      },
+      "INBA18": {
+        "count": 174,
+        "eligible": 80,
+        "observed": 13.200091824315141,
+        "expected": 13.588725599939716
+      },
+      "INBA19": {
+        "count": 207,
+        "eligible": 125,
+        "observed": 23.665504161919205,
+        "expected": 22.71637335764516
+      },
+      "INBA23": {
+        "count": 180,
+        "eligible": 83,
+        "observed": 15.684295317924324,
+        "expected": 13.74811089439285
+      },
+      "INBA27": {
+        "count": 99,
+        "eligible": 42,
+        "observed": 6.017336214816905,
+        "expected": 7.099312639486685
+      },
+      "INBA28": {
+        "count": 74,
+        "eligible": 35,
+        "observed": 7.575379579717823,
+        "expected": 6.824177922656006
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 57,
+        "eligible": 22,
+        "observed": 3.885113652191015,
+        "expected": 3.8123202194594707
+      },
+      "INBA36": {
+        "count": 125,
+        "eligible": 67,
+        "observed": 13.205059191807885,
+        "expected": 13.237602042153833
+      },
+      "INBA38": {
+        "count": 34,
+        "eligible": 9,
+        "observed": 0.9083694083694084,
+        "expected": 0.8387602735428823
+      },
+      "INBA41": {
+        "count": 149,
+        "eligible": 58,
+        "observed": 9.420458608660251,
+        "expected": 10.295725929007904
+      },
+      "INBA44": {
+        "count": 83,
+        "eligible": 41,
+        "observed": 6.046875862355739,
+        "expected": 5.998230928455769
+      },
+      "INBA48": {
+        "count": 42,
+        "eligible": 10,
+        "observed": 2.0454545454545454,
+        "expected": 2.213908313908314
+      },
+      "INBA49": {
+        "count": 33,
+        "eligible": 10,
+        "observed": 1.489434845811556,
+        "expected": 1.502510717548668
+      },
+      "INBA51": {
+        "count": 414,
+        "eligible": 189,
+        "observed": 29.286795494788496,
+        "expected": 29.8668021136267
+      },
+      "INBA71": {
+        "count": 90,
+        "eligible": 50,
+        "observed": 11.846756021756024,
+        "expected": 11.561959592145996
+      },
+      "INBA84": {
+        "count": 86,
+        "eligible": 46,
+        "observed": 6.1185258723184415,
+        "expected": 6.28647546019063
+      },
+      "INBA92": {
+        "count": 59,
+        "eligible": 15,
+        "observed": 3.986274509803921,
+        "expected": 3.135994397759103
+      }
+    },
+    "total": {
+      "count": 2071,
+      "eligible": 971,
+      "observed": 171.23627844760617,
+      "expected": 169.60761328213536
+    },
+    "test": {
+      "observed": 171.23627844760617,
+      "null": 169.62417860665946,
+      "sd": 3.38133314447912,
+      "p": 0.3149,
+      "ties": 0
+    }
+  },
+  "archive/alone/all": {
+    "volumes": {
+      "INBA15": {
+        "count": 150,
+        "eligible": 101,
+        "observed": 15.388700678406565,
+        "expected": 14.397544694065779
+      },
+      "INBA18": {
+        "count": 160,
+        "eligible": 92,
+        "observed": 14.456487544103641,
+        "expected": 13.468822306929958
+      },
+      "INBA19": {
+        "count": 194,
+        "eligible": 129,
+        "observed": 19.369308469308475,
+        "expected": 19.430199544336837
+      },
+      "INBA23": {
+        "count": 166,
+        "eligible": 99,
+        "observed": 17.950927830339598,
+        "expected": 14.386199684225605
+      },
+      "INBA27": {
+        "count": 94,
+        "eligible": 49,
+        "observed": 7.716220621483779,
+        "expected": 8.603005767073402
+      },
+      "INBA28": {
+        "count": 72,
+        "eligible": 38,
+        "observed": 9.163708513708514,
+        "expected": 8.451074305088863
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 51,
+        "eligible": 28,
+        "observed": 2.417290921638748,
+        "expected": 4.064441295129027
+      },
+      "INBA36": {
+        "count": 112,
+        "eligible": 64,
+        "observed": 10.006349206349205,
+        "expected": 10.832563574077952
+      },
+      "INBA38": {
+        "count": 33,
+        "eligible": 12,
+        "observed": 0.9722222222222222,
+        "expected": 1.0592592592592593
+      },
+      "INBA41": {
+        "count": 136,
+        "eligible": 79,
+        "observed": 14.061720209614949,
+        "expected": 12.758663573482812
+      },
+      "INBA44": {
+        "count": 79,
+        "eligible": 44,
+        "observed": 8.655987433619014,
+        "expected": 8.41150891606573
+      },
+      "INBA48": {
+        "count": 39,
+        "eligible": 8,
+        "observed": 2.5,
+        "expected": 2.126161616161616
+      },
+      "INBA49": {
+        "count": 32,
+        "eligible": 15,
+        "observed": 3.488888888888889,
+        "expected": 2.329172309172309
+      },
+      "INBA51": {
+        "count": 378,
+        "eligible": 227,
+        "observed": 31.807073482073452,
+        "expected": 31.694919475700747
+      },
+      "INBA71": {
+        "count": 80,
+        "eligible": 50,
+        "observed": 12.295238095238096,
+        "expected": 9.74001177449094
+      },
+      "INBA84": {
+        "count": 78,
+        "eligible": 52,
+        "observed": 8.132683982683984,
+        "expected": 6.964889982617045
+      },
+      "INBA92": {
+        "count": 54,
+        "eligible": 13,
+        "observed": 2.7333333333333334,
+        "expected": 1.7683055040197897
+      }
+    },
+    "total": {
+      "count": 1910,
+      "eligible": 1100,
+      "observed": 181.11614143301247,
+      "expected": 170.48674358189766
+    },
+    "test": {
+      "observed": 181.11614143301244,
+      "null": 170.4374361673651,
+      "sd": 5.7885973238455595,
+      "p": 0.0336,
+      "ties": 0
+    }
+  },
+  "archive/alone/local": {
+    "volumes": {
+      "INBA15": {
+        "count": 150,
+        "eligible": 81,
+        "observed": 13.172034011739896,
+        "expected": 12.72860585873412
+      },
+      "INBA18": {
+        "count": 160,
+        "eligible": 71,
+        "observed": 12.177893915510015,
+        "expected": 12.086637472243767
+      },
+      "INBA19": {
+        "count": 194,
+        "eligible": 104,
+        "observed": 15.594055944055942,
+        "expected": 14.010575127773269
+      },
+      "INBA23": {
+        "count": 166,
+        "eligible": 72,
+        "observed": 14.204580060462416,
+        "expected": 12.620590048114558
+      },
+      "INBA27": {
+        "count": 94,
+        "eligible": 31,
+        "observed": 4.506993006993007,
+        "expected": 5.028455495122161
+      },
+      "INBA28": {
+        "count": 72,
+        "eligible": 34,
+        "observed": 8.426334776334777,
+        "expected": 7.590135481802148
+      },
+      "INBA32": {
+        "count": 2,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA35": {
+        "count": 51,
+        "eligible": 19,
+        "observed": 1.750624254972081,
+        "expected": 1.7393934171068821
+      },
+      "INBA36": {
+        "count": 112,
+        "eligible": 51,
+        "observed": 7.765079365079365,
+        "expected": 8.1904329004329
+      },
+      "INBA38": {
+        "count": 33,
+        "eligible": 10,
+        "observed": 0.75,
+        "expected": 0.8333333333333334
+      },
+      "INBA41": {
+        "count": 136,
+        "eligible": 62,
+        "observed": 11.281645021645023,
+        "expected": 13.332639757043783
+      },
+      "INBA44": {
+        "count": 79,
+        "eligible": 36,
+        "observed": 6.85342333105491,
+        "expected": 6.892833667164163
+      },
+      "INBA48": {
+        "count": 39,
+        "eligible": 8,
+        "observed": 2.5,
+        "expected": 2.7222222222222223
+      },
+      "INBA49": {
+        "count": 32,
+        "eligible": 12,
+        "observed": 2.238888888888889,
+        "expected": 2.102651515151515
+      },
+      "INBA51": {
+        "count": 378,
+        "eligible": 175,
+        "observed": 25.654778554778538,
+        "expected": 26.177809042809045
+      },
+      "INBA71": {
+        "count": 80,
+        "eligible": 45,
+        "observed": 12.00952380952381,
+        "expected": 8.808531746031745
+      },
+      "INBA84": {
+        "count": 78,
+        "eligible": 38,
+        "observed": 6.376190476190476,
+        "expected": 5.9991666666666665
+      },
+      "INBA92": {
+        "count": 54,
+        "eligible": 12,
+        "observed": 2.7333333333333334,
+        "expected": 2.3666666666666667
+      }
+    },
+    "total": {
+      "count": 1910,
+      "eligible": 861,
+      "observed": 147.99537875056248,
+      "expected": 143.23068041841896
+    },
+    "test": {
+      "observed": 147.99537875056248,
+      "null": 143.22363079400535,
+      "sd": 4.24401389586152,
+      "p": 0.13,
+      "ties": 0
+    }
+  },
+  "archive/run/all": {
+    "volumes": {
+      "INBA15": {
+        "count": 124,
+        "eligible": 68,
+        "observed": 9.052517657780816,
+        "expected": 9.850559295318103
+      },
+      "INBA18": {
+        "count": 139,
+        "eligible": 71,
+        "observed": 11.867612387612388,
+        "expected": 10.185233929429183
+      },
+      "INBA19": {
+        "count": 152,
+        "eligible": 83,
+        "observed": 12.434293484293482,
+        "expected": 10.501652177980949
+      },
+      "INBA23": {
+        "count": 120,
+        "eligible": 62,
+        "observed": 6.749631740808211,
+        "expected": 7.8405865170084414
+      },
+      "INBA27": {
+        "count": 75,
+        "eligible": 28,
+        "observed": 3.875,
+        "expected": 3.8835609347854216
+      },
+      "INBA28": {
+        "count": 61,
+        "eligible": 29,
+        "observed": 4.814541014541015,
+        "expected": 4.343832191937013
+      },
+      "INBA35": {
+        "count": 46,
+        "eligible": 20,
+        "observed": 5.007936507936508,
+        "expected": 3.837282547699214
+      },
+      "INBA36": {
+        "count": 88,
+        "eligible": 51,
+        "observed": 15.640485331661806,
+        "expected": 15.84041332403424
+      },
+      "INBA38": {
+        "count": 16,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA41": {
+        "count": 107,
+        "eligible": 51,
+        "observed": 8.742532055148153,
+        "expected": 8.540442012889493
+      },
+      "INBA44": {
+        "count": 47,
+        "eligible": 13,
+        "observed": 1.2222222222222223,
+        "expected": 1.4545451817090473
+      },
+      "INBA48": {
+        "count": 46,
+        "eligible": 14,
+        "observed": 5.301587301587301,
+        "expected": 4.4224529637029635
+      },
+      "INBA49": {
+        "count": 23,
+        "eligible": 9,
+        "observed": 1.238095238095238,
+        "expected": 1.4261463844797175
+      },
+      "INBA51": {
+        "count": 316,
+        "eligible": 167,
+        "observed": 27.79379558350146,
+        "expected": 22.076137830913602
+      },
+      "INBA71": {
+        "count": 49,
+        "eligible": 15,
+        "observed": 3.78015873015873,
+        "expected": 2.9957462109422894
+      },
+      "INBA84": {
+        "count": 62,
+        "eligible": 25,
+        "observed": 3.3949938949938954,
+        "expected": 2.8590354839164362
+      },
+      "INBA92": {
+        "count": 63,
+        "eligible": 23,
+        "observed": 6.889105339105339,
+        "expected": 5.715746443087607
+      }
+    },
+    "total": {
+      "count": 1534,
+      "eligible": 729,
+      "observed": 127.80450848944656,
+      "expected": 115.77337342983373
+    },
+    "test": {
+      "observed": 127.80450848944658,
+      "null": 115.82809173116352,
+      "sd": 4.8418300421129645,
+      "p": 0.0089,
+      "ties": 0
+    }
+  },
+  "archive/run/local": {
+    "volumes": {
+      "INBA15": {
+        "count": 124,
+        "eligible": 48,
+        "observed": 6.194436849700008,
+        "expected": 7.986598094887569
+      },
+      "INBA18": {
+        "count": 139,
+        "eligible": 47,
+        "observed": 8.757575757575758,
+        "expected": 8.170630839748487
+      },
+      "INBA19": {
+        "count": 152,
+        "eligible": 64,
+        "observed": 9.431912531912532,
+        "expected": 9.316179376179376
+      },
+      "INBA23": {
+        "count": 120,
+        "eligible": 40,
+        "observed": 5.125028566205037,
+        "expected": 5.259490183019595
+      },
+      "INBA27": {
+        "count": 75,
+        "eligible": 19,
+        "observed": 2.986111111111111,
+        "expected": 3.30123758995276
+      },
+      "INBA28": {
+        "count": 61,
+        "eligible": 25,
+        "observed": 4.814541014541015,
+        "expected": 4.493014393014392
+      },
+      "INBA35": {
+        "count": 46,
+        "eligible": 13,
+        "observed": 1.7222222222222223,
+        "expected": 2.7075396825396827
+      },
+      "INBA36": {
+        "count": 88,
+        "eligible": 47,
+        "observed": 14.46612635730283,
+        "expected": 15.229164356884946
+      },
+      "INBA38": {
+        "count": 16,
+        "eligible": 0,
+        "observed": 0.0,
+        "expected": 0.0
+      },
+      "INBA41": {
+        "count": 107,
+        "eligible": 31,
+        "observed": 4.241697191697192,
+        "expected": 4.628177371375901
+      },
+      "INBA44": {
+        "count": 47,
+        "eligible": 10,
+        "observed": 1.0,
+        "expected": 1.0833333333333333
+      },
+      "INBA48": {
+        "count": 46,
+        "eligible": 14,
+        "observed": 5.301587301587301,
+        "expected": 4.951841491841492
+      },
+      "INBA49": {
+        "count": 23,
+        "eligible": 7,
+        "observed": 0.9047619047619047,
+        "expected": 1.418095238095238
+      },
+      "INBA51": {
+        "count": 316,
+        "eligible": 125,
+        "observed": 20.95792263292263,
+        "expected": 18.61631055181107
+      },
+      "INBA71": {
+        "count": 49,
+        "eligible": 11,
+        "observed": 3.196825396825397,
+        "expected": 3.1607142857142856
+      },
+      "INBA84": {
+        "count": 62,
+        "eligible": 20,
+        "observed": 3.087301587301587,
+        "expected": 2.9050264550264546
+      },
+      "INBA92": {
+        "count": 63,
+        "eligible": 20,
+        "observed": 5.51031746031746,
+        "expected": 4.892159692159693
+      }
+    },
+    "total": {
+      "count": 1534,
+      "eligible": 541,
+      "observed": 97.69836788598398,
+      "expected": 98.11951293558427
+    },
+    "test": {
+      "observed": 97.69836788598398,
+      "null": 98.16021704508205,
+      "sd": 3.4467095696403747,
+      "p": 0.5502,
+      "ties": 0
+    }
+  },
+  "archive/content": {
+    "n": 1498,
+    "lexical": 0.03441446565762244,
+    "alternative_lexical": 0.033101402395970626,
+    "match": 0.21619053680252057,
+    "alternative_match": 0.20156042446534758,
+    "wins": 660,
+    "losses": 571
+  }
+}

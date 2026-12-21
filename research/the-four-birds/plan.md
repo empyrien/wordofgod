@@ -1,0 +1,26 @@
+# Is the end followed by the beginning?
+
+A [search for Abraham’s birds](https://github.com/empyrien/wordofgod/blob/e438e232448f6150b139c15ec4b7bb3f562f1ff8/research/every-mountain/README.md) brought us to [BH04736 ¶¶2–3](https://portlandiator.github.io/PI_browser/?id=BH04736&paragraph=2&lang=original). This is an extract. The printed witness in Vahid Rafati’s [Nasím-i-Saḥarí, pp. 134–135](https://adibmasumian.files.wordpress.com/2021/02/nss.pdf#page=132) prints both paragraphs together. It identifies the ending of Siyyid Káẓim’s [commentary on the ode](https://oceanoflights.org/sayyid-kazim-rashti-006-ar/). Immediately after that reference the four birds act in the order of his introduction, then comes the Point of the opening praise. The Báb explicitly quotes from the opening, the body and the end in [BB00012 ¶¶249–256](https://portlandiator.github.io/PI_browser/?id=BB00012&paragraph=249&lang=original). Their middle passages differ.
+
+We have read these examples. The numbers from this source must be described as **retrospective**. The [earlier comparison](../twenty-eight-relations/upright.md) already identified the opening. We know of related Tablets, ‘Abdu’l-Bahá’s exposition, other bird images in Siyyid Káẓim, and the printed sources. We have yet to run the broad count or the following search for a second work.
+
+## Locating the four passages
+
+Use the 299 [existing Shaykhí editions](../points-and-direction/school-sources.json) and the pinned Arabic and Persian collection with one representative per family. Keep the [separate comparison](../order-clues/commentary.py) under ‘Abdu’l-Bahá. In all the texts look for four preselected expressions. Use the normal inventory folding, treat ة and ه alike for this comparison and ignore spaces. Search within paragraphs for the complete expressions, allowing the two common spellings of peacock and either word for the last bird. Search the final phrase over a paragraph boundary as the Báb’s transcription has a break there.
+
+* **Point.** النقطة البارز عنها الهاء بالألف بلا إشباع ولا انشقاق
+* **Birds.** صاح الديك ونعق الغراب وانتشرت أجنحة الطاوس وهدرت الحمامة. Allow الطاووس and الورقاء. Count the four actions individually as well as in the given order. Ask whether they all occur in the same paragraph in any order.
+* **Gate.** باب الله لا يعرف إلا بذكر الله عنده
+* **Close.** الخفي followed by الأخفى within 10 words, then ختامه مسك within 38 more words. Retain the full coordinates and check partial hits. The two words alone are a weaker check. Their Qur’anic precedent is a reason not to count them as sufficient identification.
+
+Record the order of all hits. Check the edition against pages when possible. Distinguish a quotation from an allusion, the original conditional from reported fulfillment, and the order of a printed excerpt from the order of a whole Tablet.
+
+## A fresh, harder test
+
+Do **other** works cite both ends of a book in the opposite order? This test concerns literal reuse. It can miss an explicit but paraphrased reference such as the one in the opening example. Run it without adjusting the threshold to recover the example.
+
+1. Use each of the 299 earlier works in the [frozen list](../points-and-direction/school-sources.json). Use original document paragraphs after the four metadata positions. Normalize as in the inventory and join a standalone و to its following word within the paragraph. Keep the other letters, including alifs. Define the beginning and end by the first and last **10%** of words, rounded down and capped at **800 words** per end. Where the same file contains several works, these are the file boundaries.
+2. Take every six-word string **wholly in one end and one paragraph**, with at least 22 letters and exactly one occurrence across all paragraphs in all 299 editions. Discard strings also found in the Qur’an under the same normalization. Record counts by edition. A unique occurrence here does not imply the earlier writer originated a phrase.
+3. Look for these strings in the other three collections, using the same normalization. For each pair of source and later work log matches from both ends when the two strings do not overlap and their starts are within **250 words** in the later text. Permit intervening paragraphs, never a work boundary. Use 500 as a sensitivity check. Count one source and later work combination once, logging whether the order is forward, reversed or both. Preserve single-ended matches so the ability of the test to recover quotations can be assessed. A second implementation or explicit coordinate replay should check the counts.
+4. For a **new reverse reading**, require a different source from this commentary, a work of Bahá’u’lláh other than BH04736, BH00388 and BH00550, the main window, and explicit evidence after inspection that the two matches are to the same work, beyond standard prayers, citations of a third source, headings or editorial matter. Separately report any in which the Báb cites the same source forwards elsewhere, excluding BB00012. Do not pool ‘Abdu’l-Bahá into this test.
+5. No inference about numbers, intent, a direction to read other material, or new language follows from a matching order alone. If no case survives, report it. A later search with different rules must be labeled separately.

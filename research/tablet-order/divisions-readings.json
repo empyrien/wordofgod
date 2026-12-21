@@ -1,0 +1,638 @@
+{
+  "results": {
+    "ordered": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "neighbor": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 2,
+      "full1": 1,
+      "full2": 2,
+      "full_both": 1,
+      "one_short_both": 1,
+      "minimum_2_each_side": 2
+    },
+    "shuffled": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "reversed": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "1C97F3": {
+      "batch": "divisions",
+      "case": "ar/1/multiple/BH06424",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06424",
+          3,
+          15,
+          15,
+          15,
+          "المقام"
+        ],
+        [
+          "BH01710",
+          3,
+          49,
+          51,
+          52,
+          "وعن"
+        ],
+        [
+          "BH07576",
+          2,
+          15,
+          16,
+          16,
+          "الحكيم"
+        ],
+        [
+          "BH11278",
+          3,
+          56,
+          60,
+          60,
+          "القيوم"
+        ],
+        [
+          "BH02122",
+          4,
+          6,
+          6,
+          6,
+          "لله"
+        ],
+        [
+          "BH02879",
+          3,
+          11,
+          12,
+          12,
+          "الحميد"
+        ]
+      ],
+      "text": "المقام وعن الحكيم القيوم لله الحميد",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "“And from [or concerning] the Wise, the Self-Subsisting.” The preposition governs a sequence of two familiar titles that can describe one referent, so this fragment crosses the middle. Initial “the station” has no clear role. Final “to God, the Praiseworthy” makes a separate prepositional phrase with no secure join."
+        ],
+        [
+          2,
+          2,
+          4,
+          "“And from/about the Wise, the Self-Subsisting.” The second divine epithet can qualify or stand in apposition to the first across 3–4. “The station” precedes the conjunction without an evident attachment, while “to God, the Praiseworthy” can stand as a separate prepositional phrase."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "F0B502": {
+      "batch": "divisions",
+      "case": "ar/-1/multiple/BH06424",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06424",
+          3,
+          13,
+          13,
+          13,
+          "الافق"
+        ],
+        [
+          "BH01710",
+          3,
+          47,
+          49,
+          49,
+          "القلم"
+        ],
+        [
+          "BH07576",
+          2,
+          13,
+          14,
+          14,
+          "المهيمن"
+        ],
+        [
+          "BH11278",
+          3,
+          54,
+          58,
+          58,
+          "هو"
+        ],
+        [
+          "BH02122",
+          4,
+          4,
+          4,
+          4,
+          "الامر"
+        ],
+        [
+          "BH02879",
+          3,
+          9,
+          10,
+          10,
+          "الله"
+        ]
+      ],
+      "text": "الافق القلم المهيمن هو الامر الله",
+      "judgments": [
+        [
+          3,
+          2,
+          5,
+          "“The Overseer Pen is the Command,” or “The Guardian Pen is the Matter.” The epithet qualifies “Pen,” and huwa links the subject to the definite predicate, carrying the clause across the middle. “The Horizon” and final “God” have no secure attachment. With the written definite article, “the Command God” has no ordinary possessive reading."
+        ],
+        [
+          3,
+          2,
+          5,
+          "“The sovereign Pen is the command.” “Sovereign” can qualify the Pen, and “it” links that subject to “the command” or “the matter” across 3–4. “The horizon” is left open. Final “God” does not complete “the command of God,” since “the command” already has the article."
+        ]
+      ],
+      "overlap": [
+        2,
+        5
+      ]
+    },
+    "27AABA": {
+      "batch": "divisions",
+      "case": "ar/-1/multiple/BH06424",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH06424",
+          3,
+          12,
+          12,
+          12,
+          "الي"
+        ],
+        [
+          "BH01710",
+          3,
+          46,
+          48,
+          48,
+          "من"
+        ],
+        [
+          "BH07576",
+          2,
+          12,
+          13,
+          13,
+          "المقتدر"
+        ],
+        [
+          "BH11278",
+          3,
+          53,
+          57,
+          57,
+          "الا"
+        ],
+        [
+          "BH02122",
+          4,
+          3,
+          3,
+          3,
+          "اتي"
+        ],
+        [
+          "BH02879",
+          3,
+          8,
+          9,
+          9,
+          "الي"
+        ]
+      ],
+      "text": "الي من المقتدر الا اتي الي",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "“Behold, I come to …” or “Do I not come to …?” if الا is read as alā and اتي as ātī. If illā is intended, the exception has no secure host. Initial “to whom” has no governing verb here, and “the Almighty” is a familiar title whose role is unresolved. The defensible fragment begins after the middle."
+        ],
+        [
+          2,
+          4,
+          6,
+          "“Except [that] he came to me” is possible if the last two words are vocalized as a past verb and “to me.” They can also begin “I come to …” with an open endpoint. The initial “to whom” or “to [one] who” and “the Almighty” lack a secure link to “except,” so the thought does not carry across 3–4."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "B12060": {
+      "batch": "divisions",
+      "case": "ar/1/multiple/BH06424",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06424",
+          3,
+          12,
+          12,
+          12,
+          "الي"
+        ],
+        [
+          "BH06424",
+          3,
+          13,
+          13,
+          13,
+          "الافق"
+        ],
+        [
+          "BH06424",
+          3,
+          14,
+          14,
+          14,
+          "الاعلي"
+        ],
+        [
+          "BH06424",
+          3,
+          15,
+          15,
+          15,
+          "المقام"
+        ],
+        [
+          "BH06424",
+          3,
+          16,
+          16,
+          16,
+          "الذي"
+        ],
+        [
+          "BH06424",
+          3,
+          17,
+          17,
+          17,
+          "منه"
+        ]
+      ],
+      "text": "الي الافق الاعلي المقام الذي منه",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“Toward the highest horizon, the station from which …” The ordinary adjective phrase modifies “horizon.” “The station” can rename that destination and introduce the relative clause with “from which” awaiting completion. The possible apposition carries the thought across the middle."
+        ],
+        [
+          2,
+          1,
+          6,
+          "“Toward the highest horizon, the station from which …” “Highest” qualifies “horizon,” and “the station” can stand in apposition across 3–4. “Which, from it” has the usual Arabic relative and resumptive pronoun, with the rest of the relative clause still open."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "76E21F": {
+      "batch": "divisions",
+      "case": "ar/1/multiple/BH06424",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH07576",
+          2,
+          15,
+          16,
+          16,
+          "الحكيم"
+        ],
+        [
+          "BH06424",
+          3,
+          15,
+          15,
+          15,
+          "المقام"
+        ],
+        [
+          "BH02122",
+          4,
+          6,
+          6,
+          6,
+          "لله"
+        ],
+        [
+          "BH01710",
+          3,
+          49,
+          51,
+          52,
+          "وعن"
+        ],
+        [
+          "BH02879",
+          3,
+          11,
+          12,
+          12,
+          "الحميد"
+        ],
+        [
+          "BH11278",
+          3,
+          56,
+          60,
+          60,
+          "القيوم"
+        ]
+      ],
+      "text": "الحكيم المقام لله وعن الحميد القيوم",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "“And from [or concerning] the Praiseworthy, the Self-Subsisting.” The last two items can be titles of one referent governed by “from.” The adjacent “the station belongs to God” works as its own short clause. “The Wise” is left at the start, and it is unclear what the conjunction coordinates. No secure join across the middle."
+        ],
+        [
+          3,
+          2,
+          6,
+          "“The station belongs to God and [comes] from the Praiseworthy, the Self-Subsisting.” The first prepositional predicate is complete, and “and from” can coordinate a second one across 3–4 if “from” marks source. If it means “about,” that link is uncertain and the clause ends at 3. The opening “the Wise” remains unattached."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "ADA025": {
+      "batch": "divisions",
+      "case": "ar/-1/multiple/BH06424",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06424",
+          3,
+          10,
+          10,
+          10,
+          "اقبلوا"
+        ],
+        [
+          "BH06424",
+          3,
+          11,
+          11,
+          11,
+          "بقلوبكم"
+        ],
+        [
+          "BH06424",
+          3,
+          12,
+          12,
+          12,
+          "الي"
+        ],
+        [
+          "BH06424",
+          3,
+          13,
+          13,
+          13,
+          "الافق"
+        ],
+        [
+          "BH06424",
+          3,
+          14,
+          14,
+          14,
+          "الاعلي"
+        ],
+        [
+          "BH06424",
+          3,
+          15,
+          15,
+          15,
+          "المقام"
+        ]
+      ],
+      "text": "اقبلوا بقلوبكم الي الافق الاعلي المقام",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "“Turn with your hearts toward the highest horizon.” The imperative takes “with your hearts” as manner and “toward the highest horizon” as direction. The definite adjective modifies “horizon” in an ordinary construction. “The station” might rename the horizon, though its attachment is left open. The directive crosses the middle."
+        ],
+        [
+          3,
+          1,
+          6,
+          "“Turn with your hearts toward the highest horizon, the station.” The plural imperative takes “with your hearts,” and “toward” leads across 3–4 to the destination. The adjective qualifies “horizon,” and “the station” can name the same destination in apposition, although it could also start another unit."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "D62363": {
+      "batch": "divisions",
+      "case": "ar/1/multiple/BH06424",
+      "role": "reversed",
+      "loci": [
+        [
+          "BH02879",
+          3,
+          11,
+          12,
+          12,
+          "الحميد"
+        ],
+        [
+          "BH02122",
+          4,
+          6,
+          6,
+          6,
+          "لله"
+        ],
+        [
+          "BH11278",
+          3,
+          56,
+          60,
+          60,
+          "القيوم"
+        ],
+        [
+          "BH07576",
+          2,
+          15,
+          16,
+          16,
+          "الحكيم"
+        ],
+        [
+          "BH01710",
+          3,
+          49,
+          51,
+          52,
+          "وعن"
+        ],
+        [
+          "BH06424",
+          3,
+          15,
+          15,
+          15,
+          "المقام"
+        ]
+      ],
+      "text": "الحميد لله القيوم الحكيم وعن المقام",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "“To God, the Self-Subsisting, the Wise.” Both familiar epithets can modify “God,” carrying the phrase across the middle. Reading the preceding “the Praiseworthy” as subject is grammatically possible but leaves a strained predication. “And from [or about] the station” is another prepositional phrase whose attachment is open."
+        ],
+        [
+          2,
+          2,
+          4,
+          "“To God, the Self-Subsisting, the Wise.” The latter two words can be epithets of God inside the prepositional phrase, so the sense crosses 3–4. “The All-Praiseworthy” at the start remains unattached, and “and from/about the station” starts a second prepositional phrase with no secure link."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "9A828B": {
+      "batch": "divisions",
+      "case": "ar/-1/multiple/BH06424",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH07576",
+          2,
+          13,
+          14,
+          14,
+          "المهيمن"
+        ],
+        [
+          "BH06424",
+          3,
+          13,
+          13,
+          13,
+          "الافق"
+        ],
+        [
+          "BH02122",
+          4,
+          4,
+          4,
+          4,
+          "الامر"
+        ],
+        [
+          "BH01710",
+          3,
+          47,
+          49,
+          49,
+          "القلم"
+        ],
+        [
+          "BH02879",
+          3,
+          9,
+          10,
+          10,
+          "الله"
+        ],
+        [
+          "BH11278",
+          3,
+          54,
+          58,
+          58,
+          "هو"
+        ]
+      ],
+      "text": "المهيمن الافق الامر القلم الله هو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“The Overseer, the Horizon, the Command or Matter, the Pen, God, He.” One can posit short nominal equations such as “the Horizon is the Command,” and “God, He …” could introduce a predicate. The familiar titles and pronoun give no clear connection through the middle."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“The Guardian,” “the horizon,” “the command,” “the pen,” “God,” and “He.” The titles and nouns are familiar, and the final pronoun can resume “God” in an open phrase. No secure relation carries the sense across 3–4, where the articles also preclude “the command of the pen” as a construct phrase."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}

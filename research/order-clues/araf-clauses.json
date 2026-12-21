@@ -1,0 +1,1403 @@
+{
+  "first": {
+    "INBA": {
+      "length": 44,
+      "order": "ACD",
+      "at": [
+        3,
+        18,
+        33
+      ],
+      "gaps": [
+        15,
+        15
+      ]
+    },
+    "C": {
+      "length": 60,
+      "order": "ACBD",
+      "at": [
+        3,
+        18,
+        33,
+        48
+      ],
+      "gaps": [
+        15,
+        15,
+        15
+      ]
+    },
+    "C_alt": {
+      "length": 60,
+      "order": "ACBD",
+      "at": [
+        3,
+        18,
+        33,
+        48
+      ],
+      "gaps": [
+        15,
+        15,
+        15
+      ]
+    },
+    "H_min_raised": {
+      "length": 75,
+      "order": "ACBED",
+      "at": [
+        3,
+        18,
+        33,
+        48,
+        63
+      ],
+      "gaps": [
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    "H_min_no_raised": {
+      "length": 74,
+      "order": "ACBED",
+      "at": [
+        3,
+        18,
+        33,
+        48,
+        62
+      ],
+      "gaps": [
+        15,
+        15,
+        15,
+        14
+      ]
+    },
+    "H_no_min_raised": {
+      "length": 74,
+      "order": "ACBED",
+      "at": [
+        3,
+        18,
+        33,
+        48,
+        63
+      ],
+      "gaps": [
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    "H_no_min_no_raised": {
+      "length": 73,
+      "order": "ACBED",
+      "at": [
+        3,
+        18,
+        33,
+        48,
+        62
+      ],
+      "gaps": [
+        15,
+        15,
+        15,
+        14
+      ]
+    }
+  },
+  "fourth": {
+    "INBA": {
+      "length": 25,
+      "order": "ABCDE",
+      "at": [
+        1,
+        7,
+        13,
+        19,
+        25
+      ],
+      "gaps": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "H": {
+      "length": 25,
+      "order": "ABCDE",
+      "at": [
+        1,
+        7,
+        13,
+        19,
+        25
+      ],
+      "gaps": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "C": {
+      "length": 13,
+      "order": "ABE",
+      "at": [
+        1,
+        7,
+        13
+      ],
+      "gaps": [
+        6,
+        6
+      ]
+    },
+    "C_alt": {
+      "length": 13,
+      "order": "ABE",
+      "at": [
+        1,
+        7,
+        13
+      ],
+      "gaps": [
+        6,
+        6
+      ]
+    }
+  },
+  "scores": {
+    "I/H_min_raised/INBA": {
+      "lengths": [
+        75,
+        44
+      ],
+      "gap": 30,
+      "trials": 46,
+      "ordinary_distance": 31,
+      "other_edits": 1,
+      "possible_starts": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 6,
+      "histogram": {
+        "6": 3,
+        "5": 6,
+        "4": 14,
+        "3": 8,
+        "2": 8,
+        "1": 7
+      },
+      "example_edits": [
+        [
+          "drop",
+          34,
+          "عند"
+        ]
+      ]
+    },
+    "I/H_min_raised/INBA/length": {
+      "lengths": [
+        75,
+        44
+      ],
+      "gap": 31,
+      "trials": 45,
+      "ordinary_distance": 31,
+      "other_edits": 2,
+      "possible_starts": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        33,
+        34
+      ],
+      "distinct_shorter": 10,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "7": 2,
+        "6": 5,
+        "5": 14,
+        "4": 6,
+        "3": 8,
+        "2": 10
+      },
+      "example_edits": [
+        [
+          "add",
+          23,
+          "يحب"
+        ],
+        [
+          "drop",
+          33,
+          "عند"
+        ]
+      ]
+    },
+    "I/H_min_raised/C": {
+      "lengths": [
+        75,
+        60
+      ],
+      "gap": 15,
+      "trials": 61,
+      "ordinary_distance": 15,
+      "other_edits": 0,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "9": 3,
+        "8": 5,
+        "7": 7,
+        "6": 3,
+        "5": 5,
+        "4": 7,
+        "3": 4,
+        "2": 12,
+        "1": 12,
+        "0": 3
+      },
+      "example_edits": []
+    },
+    "I/H_min_raised/C_alt": {
+      "lengths": [
+        75,
+        60
+      ],
+      "gap": 15,
+      "trials": 61,
+      "ordinary_distance": 16,
+      "other_edits": 1,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "9": 3,
+        "8": 5,
+        "7": 7,
+        "6": 3,
+        "5": 5,
+        "4": 8,
+        "3": 10,
+        "2": 17,
+        "1": 3
+      },
+      "example_edits": [
+        [
+          "replace",
+          38,
+          "يوصف",
+          38,
+          "يصف"
+        ]
+      ]
+    },
+    "I/H_min_no_raised/INBA": {
+      "lengths": [
+        74,
+        44
+      ],
+      "gap": 30,
+      "trials": 45,
+      "ordinary_distance": 30,
+      "other_edits": 2,
+      "possible_starts": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        33,
+        34
+      ],
+      "distinct_shorter": 10,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "7": 3,
+        "6": 5,
+        "5": 14,
+        "4": 6,
+        "3": 7,
+        "2": 10
+      },
+      "example_edits": [
+        [
+          "add",
+          23,
+          "يحب"
+        ],
+        [
+          "drop",
+          33,
+          "عند"
+        ]
+      ]
+    },
+    "I/H_min_no_raised/C": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 15,
+      "trials": 60,
+      "ordinary_distance": 14,
+      "other_edits": 1,
+      "possible_starts": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 4,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 3,
+        "6": 5,
+        "5": 7,
+        "4": 4,
+        "3": 11,
+        "2": 11,
+        "1": 4
+      },
+      "example_edits": [
+        [
+          "add",
+          45,
+          "ذاكرون"
+        ]
+      ]
+    },
+    "I/H_min_no_raised/C/length": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 14,
+      "trials": 61,
+      "ordinary_distance": 14,
+      "other_edits": 0,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 7,
+        "5": 3,
+        "4": 8,
+        "3": 4,
+        "2": 5,
+        "1": 8,
+        "0": 3
+      },
+      "example_edits": []
+    },
+    "I/H_min_no_raised/C_alt": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 15,
+      "trials": 60,
+      "ordinary_distance": 15,
+      "other_edits": 2,
+      "possible_starts": [
+        38,
+        45,
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 5,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 3,
+        "6": 5,
+        "5": 8,
+        "4": 10,
+        "3": 14,
+        "2": 5
+      },
+      "example_edits": [
+        [
+          "add",
+          38,
+          "يصف"
+        ],
+        [
+          "replace",
+          44,
+          "ساجدون",
+          45,
+          "ذاكرون"
+        ]
+      ]
+    },
+    "I/H_min_no_raised/C_alt/length": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 14,
+      "trials": 61,
+      "ordinary_distance": 15,
+      "other_edits": 1,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 8,
+        "5": 9,
+        "4": 4,
+        "3": 2,
+        "2": 12,
+        "1": 3
+      },
+      "example_edits": [
+        [
+          "replace",
+          38,
+          "يوصف",
+          38,
+          "يصف"
+        ]
+      ]
+    },
+    "I/H_no_min_raised/INBA": {
+      "lengths": [
+        74,
+        44
+      ],
+      "gap": 30,
+      "trials": 45,
+      "ordinary_distance": 32,
+      "other_edits": 2,
+      "possible_starts": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 6,
+      "histogram": {
+        "7": 3,
+        "6": 5,
+        "5": 14,
+        "4": 8,
+        "3": 8,
+        "2": 7
+      },
+      "example_edits": [
+        [
+          "drop",
+          34,
+          "عند"
+        ],
+        [
+          "add",
+          38,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_raised/C": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 15,
+      "trials": 60,
+      "ordinary_distance": 16,
+      "other_edits": 1,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 3,
+        "6": 5,
+        "5": 7,
+        "4": 3,
+        "3": 12,
+        "2": 12,
+        "1": 3
+      },
+      "example_edits": [
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_raised/C/length": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 14,
+      "trials": 61,
+      "ordinary_distance": 16,
+      "other_edits": 2,
+      "possible_starts": [
+        46,
+        47,
+        48,
+        49,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "distinct_shorter": 5,
+      "max_repeated_adjacent": 5,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 7,
+        "5": 3,
+        "4": 5,
+        "3": 13,
+        "2": 10
+      },
+      "example_edits": [
+        [
+          "drop",
+          46,
+          "ساجدون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_raised/C_alt": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 15,
+      "trials": 60,
+      "ordinary_distance": 17,
+      "other_edits": 2,
+      "possible_starts": [
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 3,
+        "6": 5,
+        "5": 7,
+        "4": 10,
+        "3": 17,
+        "2": 3
+      },
+      "example_edits": [
+        [
+          "replace",
+          38,
+          "يوصف",
+          38,
+          "يصف"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_raised/C_alt/length": {
+      "lengths": [
+        74,
+        60
+      ],
+      "gap": 14,
+      "trials": 61,
+      "ordinary_distance": 17,
+      "other_edits": 3,
+      "possible_starts": [
+        46,
+        47,
+        48,
+        49,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "distinct_shorter": 5,
+      "max_repeated_adjacent": 5,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 7,
+        "5": 3,
+        "4": 18,
+        "3": 10
+      },
+      "example_edits": [
+        [
+          "replace",
+          38,
+          "يوصف",
+          38,
+          "يصف"
+        ],
+        [
+          "drop",
+          46,
+          "ساجدون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/INBA": {
+      "lengths": [
+        73,
+        44
+      ],
+      "gap": 30,
+      "trials": 44,
+      "ordinary_distance": 31,
+      "other_edits": 3,
+      "possible_starts": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        33,
+        34
+      ],
+      "distinct_shorter": 10,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "8": 3,
+        "7": 5,
+        "6": 13,
+        "5": 6,
+        "4": 7,
+        "3": 10
+      },
+      "example_edits": [
+        [
+          "add",
+          23,
+          "يحب"
+        ],
+        [
+          "drop",
+          33,
+          "عند"
+        ],
+        [
+          "add",
+          38,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/INBA/length": {
+      "lengths": [
+        73,
+        44
+      ],
+      "gap": 29,
+      "trials": 45,
+      "ordinary_distance": 31,
+      "other_edits": 2,
+      "possible_starts": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 6,
+      "histogram": {
+        "9": 3,
+        "8": 5,
+        "7": 7,
+        "6": 2,
+        "5": 8,
+        "4": 6,
+        "3": 7,
+        "2": 7
+      },
+      "example_edits": [
+        [
+          "drop",
+          34,
+          "عند"
+        ],
+        [
+          "add",
+          38,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/C": {
+      "lengths": [
+        73,
+        60
+      ],
+      "gap": 15,
+      "trials": 59,
+      "ordinary_distance": 15,
+      "other_edits": 2,
+      "possible_starts": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 4,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 7,
+        "5": 3,
+        "4": 11,
+        "3": 11,
+        "2": 4
+      },
+      "example_edits": [
+        [
+          "add",
+          45,
+          "ذاكرون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/C/length": {
+      "lengths": [
+        73,
+        60
+      ],
+      "gap": 13,
+      "trials": 61,
+      "ordinary_distance": 15,
+      "other_edits": 2,
+      "possible_starts": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "distinct_shorter": 4,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "13": 3,
+        "12": 5,
+        "11": 7,
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 2,
+        "6": 1,
+        "5": 4,
+        "4": 12,
+        "3": 8,
+        "2": 4
+      },
+      "example_edits": [
+        [
+          "drop",
+          46,
+          "ساجدون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/C_alt": {
+      "lengths": [
+        73,
+        60
+      ],
+      "gap": 15,
+      "trials": 59,
+      "ordinary_distance": 16,
+      "other_edits": 3,
+      "possible_starts": [
+        38,
+        45,
+        46,
+        47,
+        48
+      ],
+      "distinct_shorter": 5,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "11": 3,
+        "10": 5,
+        "9": 7,
+        "8": 3,
+        "7": 5,
+        "6": 7,
+        "5": 10,
+        "4": 14,
+        "3": 5
+      },
+      "example_edits": [
+        [
+          "add",
+          38,
+          "يصف"
+        ],
+        [
+          "replace",
+          44,
+          "ساجدون",
+          45,
+          "ذاكرون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/H_no_min_no_raised/C_alt/length": {
+      "lengths": [
+        73,
+        60
+      ],
+      "gap": 13,
+      "trials": 61,
+      "ordinary_distance": 16,
+      "other_edits": 3,
+      "possible_starts": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "distinct_shorter": 4,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "13": 3,
+        "12": 5,
+        "11": 7,
+        "10": 3,
+        "9": 5,
+        "8": 7,
+        "7": 2,
+        "6": 4,
+        "5": 9,
+        "4": 12,
+        "3": 4
+      },
+      "example_edits": [
+        [
+          "replace",
+          38,
+          "يوصف",
+          38,
+          "يصف"
+        ],
+        [
+          "drop",
+          46,
+          "ساجدون"
+        ],
+        [
+          "add",
+          54,
+          "من"
+        ]
+      ]
+    },
+    "I/C/INBA": {
+      "lengths": [
+        60,
+        44
+      ],
+      "gap": 15,
+      "trials": 46,
+      "ordinary_distance": 17,
+      "other_edits": 2,
+      "possible_starts": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "distinct_shorter": 2,
+      "max_repeated_adjacent": 6,
+      "histogram": {
+        "7": 3,
+        "6": 5,
+        "5": 8,
+        "4": 10,
+        "3": 10,
+        "2": 10
+      },
+      "example_edits": [
+        [
+          "replace",
+          30,
+          "ذاكرون",
+          30,
+          "ساجدون"
+        ],
+        [
+          "drop",
+          34,
+          "عند"
+        ]
+      ]
+    },
+    "I/C/INBA/length": {
+      "lengths": [
+        60,
+        44
+      ],
+      "gap": 16,
+      "trials": 45,
+      "ordinary_distance": 17,
+      "other_edits": 2,
+      "possible_starts": [
+        30,
+        33,
+        34
+      ],
+      "distinct_shorter": 3,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "8": 2,
+        "7": 5,
+        "6": 7,
+        "5": 10,
+        "4": 8,
+        "3": 10,
+        "2": 3
+      },
+      "example_edits": [
+        [
+          "add",
+          30,
+          "ساجدون"
+        ],
+        [
+          "drop",
+          33,
+          "عند"
+        ]
+      ]
+    },
+    "I/C_alt/INBA": {
+      "lengths": [
+        60,
+        44
+      ],
+      "gap": 15,
+      "trials": 46,
+      "ordinary_distance": 17,
+      "other_edits": 2,
+      "possible_starts": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "distinct_shorter": 2,
+      "max_repeated_adjacent": 6,
+      "histogram": {
+        "7": 3,
+        "6": 5,
+        "5": 8,
+        "4": 10,
+        "3": 10,
+        "2": 10
+      },
+      "example_edits": [
+        [
+          "replace",
+          30,
+          "ذاكرون",
+          30,
+          "ساجدون"
+        ],
+        [
+          "drop",
+          34,
+          "عند"
+        ]
+      ]
+    },
+    "I/C_alt/INBA/length": {
+      "lengths": [
+        60,
+        44
+      ],
+      "gap": 16,
+      "trials": 45,
+      "ordinary_distance": 17,
+      "other_edits": 2,
+      "possible_starts": [
+        30,
+        33,
+        34
+      ],
+      "distinct_shorter": 3,
+      "max_repeated_adjacent": 0,
+      "histogram": {
+        "8": 2,
+        "7": 5,
+        "6": 7,
+        "5": 10,
+        "4": 8,
+        "3": 10,
+        "2": 3
+      },
+      "example_edits": [
+        [
+          "add",
+          30,
+          "ساجدون"
+        ],
+        [
+          "drop",
+          33,
+          "عند"
+        ]
+      ]
+    },
+    "IV/INBA/C": {
+      "lengths": [
+        25,
+        13
+      ],
+      "gap": 12,
+      "trials": 14,
+      "ordinary_distance": 13,
+      "other_edits": 1,
+      "possible_starts": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "distinct_shorter": 2,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "6": 1,
+        "5": 2,
+        "4": 1,
+        "3": 2,
+        "2": 4,
+        "1": 4
+      },
+      "example_edits": [
+        [
+          "replace",
+          10,
+          "علي",
+          10,
+          "اعلي"
+        ]
+      ]
+    },
+    "IV/INBA/C_alt": {
+      "lengths": [
+        25,
+        13
+      ],
+      "gap": 12,
+      "trials": 14,
+      "ordinary_distance": 14,
+      "other_edits": 2,
+      "possible_starts": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "distinct_shorter": 3,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "7": 1,
+        "6": 2,
+        "5": 1,
+        "4": 1,
+        "3": 3,
+        "2": 6
+      },
+      "example_edits": [
+        [
+          "replace",
+          10,
+          "علي",
+          10,
+          "اعلي"
+        ],
+        [
+          "replace",
+          11,
+          "ارتفاعه",
+          11,
+          "ارتقاء"
+        ]
+      ]
+    },
+    "IV/H/C": {
+      "lengths": [
+        25,
+        13
+      ],
+      "gap": 12,
+      "trials": 14,
+      "ordinary_distance": 12,
+      "other_edits": 0,
+      "possible_starts": [
+        8,
+        9,
+        10
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "5": 1,
+        "4": 2,
+        "3": 2,
+        "2": 3,
+        "1": 3,
+        "0": 3
+      },
+      "example_edits": []
+    },
+    "IV/H/C_alt": {
+      "lengths": [
+        25,
+        13
+      ],
+      "gap": 12,
+      "trials": 14,
+      "ordinary_distance": 13,
+      "other_edits": 1,
+      "possible_starts": [
+        8,
+        9,
+        10
+      ],
+      "distinct_shorter": 1,
+      "max_repeated_adjacent": 2,
+      "histogram": {
+        "6": 1,
+        "5": 2,
+        "4": 1,
+        "3": 2,
+        "2": 5,
+        "1": 3
+      },
+      "example_edits": [
+        [
+          "replace",
+          11,
+          "ارتفاعه",
+          11,
+          "ارتقاء"
+        ]
+      ]
+    }
+  },
+  "completions": {
+    "ACD": {
+      "unrestricted": [
+        "ABCDE",
+        "ABCED",
+        "ABECD",
+        "ACBDE",
+        "ACBED",
+        "ACDBE",
+        "ACDEB",
+        "ACEBD",
+        "ACEDB",
+        "AEBCD",
+        "AECBD",
+        "AECDB",
+        "BACDE",
+        "BACED",
+        "BAECD",
+        "BEACD",
+        "EABCD",
+        "EACBD",
+        "EACDB",
+        "EBACD"
+      ],
+      "first_fixed": [
+        "ABCDE",
+        "ABCED",
+        "ABECD",
+        "ACBDE",
+        "ACBED",
+        "ACDBE",
+        "ACDEB",
+        "ACEBD",
+        "ACEDB",
+        "AEBCD",
+        "AECBD",
+        "AECDB"
+      ],
+      "pairs_fixed": [
+        "ABCDE",
+        "ABCED",
+        "ACBDE",
+        "ACBED"
+      ]
+    },
+    "ACBD": {
+      "unrestricted": [
+        "ACBDE",
+        "ACBED",
+        "ACEBD",
+        "AECBD",
+        "EACBD"
+      ],
+      "first_fixed": [
+        "ACBDE",
+        "ACBED",
+        "ACEBD",
+        "AECBD"
+      ],
+      "pairs_fixed": [
+        "ACBDE",
+        "ACBED"
+      ]
+    },
+    "ACBED": {
+      "unrestricted": [
+        "ACBED"
+      ],
+      "first_fixed": [
+        "ACBED"
+      ],
+      "pairs_fixed": [
+        "ACBED"
+      ]
+    }
+  }
+}

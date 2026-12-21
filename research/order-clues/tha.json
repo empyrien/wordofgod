@@ -1,0 +1,1323 @@
+{
+  "pin": "BH00181",
+  "paragraph": 22,
+  "source_sha256": "ad5163d5a00115b4495425aabd5cb2b7c0896895bde4ebd6ac47e9be69ab15df",
+  "paragraph_sha256": "26d0ca789e618a9bb485eb9400043f0f21f73206dfc22a04cc2bd1952853a0b5",
+  "word": "الثاء",
+  "original": "الثّآء",
+  "word_location": 142,
+  "codepoints": [
+    {
+      "character": "ا",
+      "point": "U+0627",
+      "unicode": "ARABIC LETTER ALEF"
+    },
+    {
+      "character": "ل",
+      "point": "U+0644",
+      "unicode": "ARABIC LETTER LAM"
+    },
+    {
+      "character": "ث",
+      "point": "U+062B",
+      "unicode": "ARABIC LETTER THEH"
+    },
+    {
+      "character": "ّ",
+      "point": "U+0651",
+      "unicode": "ARABIC SHADDA"
+    },
+    {
+      "character": "آ",
+      "point": "U+0622",
+      "unicode": "ARABIC LETTER ALEF WITH MADDA ABOVE"
+    },
+    {
+      "character": "ء",
+      "point": "U+0621",
+      "unicode": "ARABIC LETTER HAMZA"
+    }
+  ],
+  "terms": [
+    [
+      "ا",
+      1
+    ],
+    [
+      "ل",
+      30
+    ],
+    [
+      "ث",
+      500
+    ],
+    [
+      "ا",
+      1
+    ],
+    [
+      "ء",
+      1
+    ]
+  ],
+  "base_rows": [
+    {
+      "row": 1,
+      "first": 1,
+      "last": 6,
+      "parts": [
+        3,
+        2,
+        4,
+        7,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استرفف",
+      "digest": "74e820c7c3942a944b8553bb47d78004316d9d43d15e959d4366c56bdf36ad24"
+    },
+    {
+      "row": 2,
+      "first": 7,
+      "last": 12,
+      "parts": [
+        3,
+        2,
+        4,
+        7,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 3,
+      "predicate": "استرفع",
+      "digest": "0ef05d11fb8777aa2b24552c2bac10db8df4d8cd1da300e121767c0c3fa556f9"
+    },
+    {
+      "row": 3,
+      "first": 13,
+      "last": 18,
+      "parts": [
+        3,
+        2,
+        3,
+        5,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 21,
+      "normalized": 21,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استطحح",
+      "digest": "7cf9e272e7e05b32a0708ddca2ff34c299ba47f4442bcb158ee481959fabbbd3"
+    },
+    {
+      "row": 4,
+      "first": 19,
+      "last": 24,
+      "parts": [
+        3,
+        2,
+        3,
+        5,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 21,
+      "normalized": 21,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استبذخ",
+      "digest": "5b58f17b39718b085e9e182eba754e1a38ab4b5f3dacaa2ca541d6a352a6bad5"
+    },
+    {
+      "row": 5,
+      "first": 25,
+      "last": 30,
+      "parts": [
+        3,
+        2,
+        3,
+        5,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 21,
+      "normalized": 21,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استنجح",
+      "digest": "cb8049ee2a2c23326c28d4c485395f89186b379ca7c22635b85820ee59d19e1a"
+    },
+    {
+      "row": 6,
+      "first": 31,
+      "last": 36,
+      "parts": [
+        3,
+        2,
+        4,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 23,
+      "normalized": 23,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استلوح",
+      "digest": "8a3bbe9c7fdca450c605a9eaedcc07aaa5540b52d6bd7ac7bd0efa217327f878"
+    },
+    {
+      "row": 7,
+      "first": 37,
+      "last": 42,
+      "parts": [
+        3,
+        2,
+        4,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 23,
+      "normalized": 23,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استغيب",
+      "digest": "fba4f4a28c1519c64c9bfe67a9dc4c2d038ef911245976e5223b159013c35999"
+    },
+    {
+      "row": 8,
+      "first": 43,
+      "last": 48,
+      "parts": [
+        3,
+        2,
+        5,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 2,
+      "predicate": "استنعر",
+      "digest": "afe4433cb53395588d6a03f44ffa6ab0642704badfbbe8c644b24b305e990409"
+    },
+    {
+      "row": 9,
+      "first": 49,
+      "last": 54,
+      "parts": [
+        3,
+        2,
+        5,
+        7,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 25,
+      "normalized": 25,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استغرد",
+      "digest": "7a9534678b8afe498ec40d857cf4ed73a2a4c9be7c04c90bca676adf85057f4c"
+    },
+    {
+      "row": 10,
+      "first": 55,
+      "last": 60,
+      "parts": [
+        3,
+        2,
+        3,
+        5,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 21,
+      "normalized": 21,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استزين",
+      "digest": "935a9f5ffac46992692757af071bc3d3ed62e72b7adae6ed54e0ff8b174b7508"
+    },
+    {
+      "row": 11,
+      "first": 61,
+      "last": 66,
+      "parts": [
+        3,
+        2,
+        4,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 23,
+      "normalized": 23,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 2,
+      "predicate": "استكشف",
+      "digest": "4f4f5246b96a2ddf416cb3aa0c46497936bdee004f94432adbee90397837711a"
+    },
+    {
+      "row": 12,
+      "first": 67,
+      "last": 72,
+      "parts": [
+        3,
+        2,
+        4,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 23,
+      "normalized": 23,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 1,
+      "predicate": "استبلغ",
+      "digest": "809ff541f098488d5721048d86101d47c52a1d00a52690fd8b0d791c526675c6"
+    },
+    {
+      "row": 13,
+      "first": 73,
+      "last": 78,
+      "parts": [
+        3,
+        2,
+        4,
+        7,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 1,
+      "predicate": "استطرز",
+      "digest": "757af8b5f0b9dbd7495d9eae92628eb82d8b531c8174c3ee3105db124990335c"
+    },
+    {
+      "row": 14,
+      "first": 79,
+      "last": 84,
+      "parts": [
+        3,
+        2,
+        4,
+        5,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 22,
+      "normalized": 22,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استجهر",
+      "digest": "cbc442535e458c5dcc8db2af212d15661b415de068b368f30bd37a6e9047d02b"
+    },
+    {
+      "row": 15,
+      "first": 85,
+      "last": 90,
+      "parts": [
+        3,
+        2,
+        5,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استكفف",
+      "digest": "8940a8381a867e915e29d8d4aa86b4d1ec74caee532a51565c01e96c220e1bfb"
+    },
+    {
+      "row": 16,
+      "first": 91,
+      "last": 96,
+      "parts": [
+        3,
+        2,
+        5,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استدفف",
+      "digest": "1f742ed7d212705899c7178daec7ab3bcdc649127d5348ad7c61798132252d70"
+    },
+    {
+      "row": 17,
+      "first": 97,
+      "last": 102,
+      "parts": [
+        3,
+        2,
+        4,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 23,
+      "normalized": 23,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 1,
+      "predicate": "استحدق",
+      "digest": "a3687c6ed1c4e2e945736575c9f15e7ddb707fbfa8a539fb89bac3f61e2697ee"
+    },
+    {
+      "row": 18,
+      "first": 103,
+      "last": 108,
+      "parts": [
+        3,
+        2,
+        5,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 3,
+      "predicate": "استشهق",
+      "digest": "e9057dc300b90f3149b2425eb1a7510db3942f8b08f3f3c34a77fc04f56c9902"
+    },
+    {
+      "row": 19,
+      "first": 109,
+      "last": 114,
+      "parts": [
+        3,
+        2,
+        5,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 24,
+      "normalized": 24,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 2,
+      "predicate": "استنطق",
+      "digest": "0e3e57dbae30ea40a5494999123cfc95d3320acfd77952b1d49719480347c812"
+    },
+    {
+      "row": 20,
+      "first": 115,
+      "last": 120,
+      "parts": [
+        3,
+        2,
+        3,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 22,
+      "normalized": 22,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 1,
+      "predicate": "استشرق",
+      "digest": "d09a9361222d756eb95bb8c3c4853e470a1f6b414f4be276639027caca767f40"
+    },
+    {
+      "row": 21,
+      "first": 121,
+      "last": 126,
+      "parts": [
+        3,
+        2,
+        3,
+        6,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 22,
+      "normalized": 22,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 2,
+      "predicate": "استشقق",
+      "digest": "71ca4b056706829d38b4907b548f3a6677ef84370aeaf857c8009cf793116ce6"
+    },
+    {
+      "row": 22,
+      "first": 127,
+      "last": 132,
+      "parts": [
+        3,
+        2,
+        5,
+        8,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 26,
+      "normalized": 26,
+      "standalone": 0,
+      "on_ya": 1,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استفرغ",
+      "digest": "c656250b83e3728c100a1720ea5206481a2314c6393783364bfb45886fefd79f"
+    },
+    {
+      "row": 23,
+      "first": 133,
+      "last": 138,
+      "parts": [
+        3,
+        2,
+        4,
+        8,
+        2,
+        6
+      ],
+      "tokens": 6,
+      "raw_letters": 25,
+      "normalized": 25,
+      "standalone": 0,
+      "on_ya": 0,
+      "madda": 0,
+      "shadda": 1,
+      "predicate": "استدمع",
+      "digest": "3e2a6a421cd7c479249c8dd0190f4588c7179f48969335ac2889049d09cf40df"
+    },
+    {
+      "row": 24,
+      "first": 139,
+      "last": 146,
+      "parts": [
+        3,
+        2,
+        5,
+        5,
+        5,
+        5,
+        2,
+        6
+      ],
+      "tokens": 8,
+      "raw_letters": 33,
+      "normalized": 33,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 2,
+      "shadda": 2,
+      "predicate": "استنقر",
+      "digest": "82add7e1d6081b7c61be3b7e0b2e10d434579b5f1b95283f47e4357398f6afe3"
+    }
+  ],
+  "calculation": {
+    "core": {
+      "tokens": 138,
+      "raw_letters": 533,
+      "normalized": 533,
+      "standalone": 8,
+      "on_ya": 1,
+      "madda": 8,
+      "shadda": 38
+    },
+    "exception": {
+      "tokens": 8,
+      "raw_letters": 33,
+      "normalized": 33,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 2,
+      "shadda": 2
+    },
+    "word": {
+      "tokens": 1,
+      "raw_letters": 5,
+      "normalized": 5,
+      "standalone": 1,
+      "on_ya": 0,
+      "madda": 1,
+      "shadda": 1
+    },
+    "options": {
+      "primary": {
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      "hamza_worth_zero_count_written": {
+        "body": 533,
+        "closing": 33,
+        "value": 532,
+        "difference": 500,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": true,
+        "joint": false
+      },
+      "omit_standalone_hamza_everywhere": {
+        "body": 525,
+        "closing": 32,
+        "value": 532,
+        "difference": 493,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "omit_standalone_in_count_only": {
+        "body": 525,
+        "closing": 32,
+        "value": 533,
+        "difference": 493,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "madda_count_twice": {
+        "body": 541,
+        "closing": 35,
+        "value": 533,
+        "difference": 506,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "madda_count_and_value_twice": {
+        "body": 541,
+        "closing": 35,
+        "value": 534,
+        "difference": 506,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "shadda_count_twice": {
+        "body": 571,
+        "closing": 35,
+        "value": 533,
+        "difference": 536,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "shadda_count_and_value_twice": {
+        "body": 571,
+        "closing": 35,
+        "value": 1033,
+        "difference": 536,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "hamza_on_ya_as_two": {
+        "body": 534,
+        "closing": 33,
+        "value": 533,
+        "difference": 501,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      "target_without_article": {
+        "body": 533,
+        "closing": 33,
+        "value": 502,
+        "difference": 500,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": true,
+        "joint": false
+      },
+      "target_letter_only": {
+        "body": 533,
+        "closing": 33,
+        "value": 500,
+        "difference": 500,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": true,
+        "joint": false
+      }
+    }
+  },
+  "comparisons": {
+    "move_extra": [
+      {
+        "row": 1,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 2,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 3,
+        "body": 535,
+        "closing": 31,
+        "value": 533,
+        "difference": 504,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 4,
+        "body": 535,
+        "closing": 31,
+        "value": 533,
+        "difference": 504,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 5,
+        "body": 535,
+        "closing": 31,
+        "value": 533,
+        "difference": 504,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 6,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "row": 7,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "row": 8,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 9,
+        "body": 531,
+        "closing": 35,
+        "value": 533,
+        "difference": 496,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 10,
+        "body": 535,
+        "closing": 31,
+        "value": 533,
+        "difference": 504,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 11,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "row": 12,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "row": 13,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 14,
+        "body": 534,
+        "closing": 32,
+        "value": 533,
+        "difference": 502,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 15,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 16,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 17,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "row": 18,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 19,
+        "body": 532,
+        "closing": 34,
+        "value": 533,
+        "difference": 498,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 20,
+        "body": 534,
+        "closing": 32,
+        "value": 533,
+        "difference": 502,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 21,
+        "body": 534,
+        "closing": 32,
+        "value": 533,
+        "difference": 502,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 22,
+        "body": 530,
+        "closing": 36,
+        "value": 533,
+        "difference": 494,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 23,
+        "body": 531,
+        "closing": 35,
+        "value": 533,
+        "difference": 496,
+        "unit": 500,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "row": 24,
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      }
+    ],
+    "replace_name": [
+      {
+        "name": "الالف",
+        "body": 533,
+        "closing": 33,
+        "value": 142,
+        "difference": 500,
+        "unit": 1,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الباء",
+        "body": 533,
+        "closing": 33,
+        "value": 35,
+        "difference": 500,
+        "unit": 2,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الجيم",
+        "body": 533,
+        "closing": 33,
+        "value": 84,
+        "difference": 500,
+        "unit": 3,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الدال",
+        "body": 533,
+        "closing": 33,
+        "value": 66,
+        "difference": 500,
+        "unit": 4,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الهاء",
+        "body": 533,
+        "closing": 33,
+        "value": 38,
+        "difference": 500,
+        "unit": 5,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الواو",
+        "body": 533,
+        "closing": 33,
+        "value": 44,
+        "difference": 500,
+        "unit": 6,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الزاي",
+        "body": 533,
+        "closing": 33,
+        "value": 49,
+        "difference": 500,
+        "unit": 7,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الحاء",
+        "body": 533,
+        "closing": 33,
+        "value": 41,
+        "difference": 500,
+        "unit": 8,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الطاء",
+        "body": 533,
+        "closing": 33,
+        "value": 42,
+        "difference": 500,
+        "unit": 9,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الياء",
+        "body": 533,
+        "closing": 33,
+        "value": 43,
+        "difference": 500,
+        "unit": 10,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الكاف",
+        "body": 533,
+        "closing": 33,
+        "value": 132,
+        "difference": 500,
+        "unit": 20,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "اللام",
+        "body": 533,
+        "closing": 33,
+        "value": 102,
+        "difference": 500,
+        "unit": 30,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الميم",
+        "body": 533,
+        "closing": 33,
+        "value": 121,
+        "difference": 500,
+        "unit": 40,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "النون",
+        "body": 533,
+        "closing": 33,
+        "value": 137,
+        "difference": 500,
+        "unit": 50,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "السين",
+        "body": 533,
+        "closing": 33,
+        "value": 151,
+        "difference": 500,
+        "unit": 60,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "العين",
+        "body": 533,
+        "closing": 33,
+        "value": 161,
+        "difference": 500,
+        "unit": 70,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الفاء",
+        "body": 533,
+        "closing": 33,
+        "value": 113,
+        "difference": 500,
+        "unit": 80,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الصاد",
+        "body": 533,
+        "closing": 33,
+        "value": 126,
+        "difference": 500,
+        "unit": 90,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "القاف",
+        "body": 533,
+        "closing": 33,
+        "value": 212,
+        "difference": 500,
+        "unit": 100,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الراء",
+        "body": 533,
+        "closing": 33,
+        "value": 233,
+        "difference": 500,
+        "unit": 200,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الشين",
+        "body": 533,
+        "closing": 33,
+        "value": 391,
+        "difference": 500,
+        "unit": 300,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "التاء",
+        "body": 533,
+        "closing": 33,
+        "value": 433,
+        "difference": 500,
+        "unit": 400,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الثاء",
+        "body": 533,
+        "closing": 33,
+        "value": 533,
+        "difference": 500,
+        "unit": 500,
+        "body_match": true,
+        "difference_match": true,
+        "joint": true
+      },
+      {
+        "name": "الخاء",
+        "body": 533,
+        "closing": 33,
+        "value": 633,
+        "difference": 500,
+        "unit": 600,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الذال",
+        "body": 533,
+        "closing": 33,
+        "value": 762,
+        "difference": 500,
+        "unit": 700,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الضاد",
+        "body": 533,
+        "closing": 33,
+        "value": 836,
+        "difference": 500,
+        "unit": 800,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الظاء",
+        "body": 533,
+        "closing": 33,
+        "value": 933,
+        "difference": 500,
+        "unit": 900,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      },
+      {
+        "name": "الغين",
+        "body": 533,
+        "closing": 33,
+        "value": 1091,
+        "difference": 500,
+        "unit": 1000,
+        "body_match": false,
+        "difference_match": false,
+        "joint": false
+      }
+    ],
+    "values": [
+      {
+        "index": 142,
+        "value": 533,
+        "word": "الثاء",
+        "where": "exception"
+      }
+    ]
+  },
+  "note": "The two blocks are fixed by the first departure from a recurrent six-word formula and the next six-letter predicate. In the archival spelling count Unicode Lo Arabic letters, and separately count normalized inventory characters with marks and spaces removed. The 24 alternative endings keep the target name fixed as a numerical reference while relocating the two-word insertion. The 28 substitutions change both the name and the length of its clause. Neither is a probability sample. The end of the full paragraph is not used as a boundary."
+}

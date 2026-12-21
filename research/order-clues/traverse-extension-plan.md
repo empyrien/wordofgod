@@ -1,0 +1,15 @@
+# A second eight words and a search for a single sustained reading
+
+17 December 2026 · [Original plan](traverse-plan.md)
+
+The initial adjacency comparisons are complete. None passed. No second blocks have yet been ranked or read as continuations. Coordinates and lengths were fixed at the outset. The underlying records have been studied before. A later word could even have appeared in another first block or a control.
+
+**Continuation.** Keep all linked examples with six shared words irrespective of meaning, and take the best near miss among those with all 16 words. Order near misses by shared length, then first score, then original case number. Also take the highest first score among all continuable routes in each rule, ties by existing row order. Give incomplete six-word candidates any remaining output for inspection, without padding. They cannot meet the full test. Use each distinct 16-position reading only once.
+
+**Separate exploratory search.** A single sustained passage would be interesting even if most routes fail. Score all distinct complete outputs, taking the minimum of the three adjacency scores over positions 1–8, 5–12 and 9–16 to discourage a lone good stretch. Add the strongest by this measure from each rule, ties by row order. Mark these as selected with knowledge of the continuation score. Use the maximum of the minimum scores across the whole search as one statistic. Require room for all 19 shifts for this comparison only. Keep the same shift across all paths in one destination record and calculate the best over all paths in each of 9,999 simulated searches, independent uniform phases 0–19 by sorted record, NumPy default_rng(361172). Count ties and the observed search. This conditional comparison requires approximate exchangeability of nearby phases and need not distinguish parallel passages or reused wording.
+
+**Readings.** In selection order, rotate linked, reordered and consecutive versions across three masked sheets. Reorder each eight as before. The consecutive control starts at the first word selected. Obtain two fresh AI readings per sheet. Ask for a continuous grammatical connection including words 8 and 9. Require both spans to include 5 through 12 and compatible meaning, including the earlier connection where available. Require at least half of consecutive controls to pass the span screen. Count every span separately from the semantic check. No retuning if neither group succeeds.
+
+### Supplemental check on short records
+
+At unmasking of the first eight, cases 6 and 17 alone shared five words. They have only 12 and 11 outputs respectively. Before inspecting their tails, include these two truncated strings too, flagged separately. Rotate them across the same three sheets along with their consecutive controls and their order controls, using the original permutation restricted to the remaining indices in block two. For diagnosis, ask if the connection lasts from word 5 to word 12, or to word 11 where the work ends. Do not promote either into a completed 16-word test.

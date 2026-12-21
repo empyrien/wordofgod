@@ -1,0 +1,462 @@
+{
+  "intact/bounded": {
+    "sequences": 11237,
+    "works": 5481,
+    "3": {
+      "signatures": 4085,
+      "overlap": 1392,
+      "pairs": 709165,
+      "non_anagram": 13190,
+      "plus_anchor": 13190
+    },
+    "4": {
+      "signatures": 2721,
+      "overlap": 520,
+      "pairs": 141783,
+      "non_anagram": 92,
+      "plus_anchor": 92
+    },
+    "5": {
+      "signatures": 890,
+      "overlap": 70,
+      "pairs": 1192,
+      "non_anagram": 17,
+      "plus_anchor": 17
+    },
+    "6": {
+      "signatures": 211,
+      "overlap": 3,
+      "pairs": 3
+    },
+    "longest_any": 6,
+    "longest_eligible": 0
+  },
+  "pronoun/bounded": {
+    "sequences": 5495,
+    "works": 4672,
+    "3": {
+      "signatures": 7377,
+      "overlap": 2644,
+      "pairs": 328798,
+      "non_anagram": 8757,
+      "plus_anchor": 8757,
+      "two_changes": 2
+    },
+    "4": {
+      "signatures": 11174,
+      "overlap": 2142,
+      "pairs": 52066,
+      "non_anagram": 799,
+      "plus_anchor": 799,
+      "two_changes": 5,
+      "two_values": 1,
+      "eligible": 1
+    },
+    "5": {
+      "signatures": 11733,
+      "overlap": 978,
+      "pairs": 4288,
+      "non_anagram": 160,
+      "plus_anchor": 160,
+      "two_changes": 3,
+      "two_values": 1,
+      "eligible": 1
+    },
+    "6": {
+      "signatures": 10077,
+      "overlap": 287,
+      "pairs": 605,
+      "non_anagram": 21,
+      "plus_anchor": 21,
+      "two_changes": 2
+    },
+    "7": {
+      "signatures": 8087,
+      "overlap": 42,
+      "pairs": 55
+    },
+    "8": {
+      "signatures": 6475,
+      "overlap": 7,
+      "pairs": 9
+    },
+    "9": {
+      "signatures": 5199,
+      "overlap": 2,
+      "pairs": 2
+    },
+    "longest_any": 9,
+    "longest_eligible": 5
+  },
+  "all/bounded": {
+    "sequences": 11830,
+    "works": 9673,
+    "3": {
+      "signatures": 45654,
+      "overlap": 16335,
+      "pairs": 2045354,
+      "non_anagram": 46941,
+      "plus_anchor": 46940,
+      "two_changes": 126,
+      "two_values": 65,
+      "eligible": 65
+    },
+    "4": {
+      "signatures": 91483,
+      "overlap": 14462,
+      "pairs": 266781,
+      "non_anagram": 3788,
+      "plus_anchor": 3788,
+      "two_changes": 42,
+      "two_values": 8,
+      "eligible": 8
+    },
+    "5": {
+      "signatures": 107697,
+      "overlap": 4754,
+      "pairs": 19205,
+      "non_anagram": 408,
+      "plus_anchor": 408,
+      "two_changes": 3
+    },
+    "6": {
+      "signatures": 103808,
+      "overlap": 958,
+      "pairs": 1983,
+      "non_anagram": 42,
+      "plus_anchor": 42
+    },
+    "7": {
+      "signatures": 95652,
+      "overlap": 191,
+      "pairs": 316,
+      "non_anagram": 7,
+      "plus_anchor": 7
+    },
+    "8": {
+      "signatures": 87501,
+      "overlap": 67,
+      "pairs": 104,
+      "non_anagram": 1,
+      "plus_anchor": 1
+    },
+    "9": {
+      "signatures": 80088,
+      "overlap": 44,
+      "pairs": 64
+    },
+    "10": {
+      "signatures": 73467,
+      "overlap": 34,
+      "pairs": 52
+    },
+    "11": {
+      "signatures": 67580,
+      "overlap": 28,
+      "pairs": 44
+    },
+    "12": {
+      "signatures": 62328,
+      "overlap": 24,
+      "pairs": 38
+    },
+    "13": {
+      "signatures": 57663,
+      "overlap": 20,
+      "pairs": 32
+    },
+    "14": {
+      "signatures": 53522,
+      "overlap": 17,
+      "pairs": 27
+    },
+    "15": {
+      "signatures": 49823,
+      "overlap": 15,
+      "pairs": 23
+    },
+    "16": {
+      "signatures": 46540,
+      "overlap": 13,
+      "pairs": 19
+    },
+    "17": {
+      "signatures": 43609,
+      "overlap": 11,
+      "pairs": 15
+    },
+    "18": {
+      "signatures": 40985,
+      "overlap": 9,
+      "pairs": 11
+    },
+    "19": {
+      "signatures": 38659,
+      "overlap": 7,
+      "pairs": 7
+    },
+    "20": {
+      "signatures": 36546,
+      "overlap": 6,
+      "pairs": 6
+    },
+    "21": {
+      "signatures": 34606,
+      "overlap": 5,
+      "pairs": 5
+    },
+    "22": {
+      "signatures": 32836,
+      "overlap": 4,
+      "pairs": 4
+    },
+    "23": {
+      "signatures": 31214,
+      "overlap": 3,
+      "pairs": 3
+    },
+    "24": {
+      "signatures": 29721,
+      "overlap": 2,
+      "pairs": 2
+    },
+    "25": {
+      "signatures": 28347,
+      "overlap": 1,
+      "pairs": 1
+    },
+    "longest_any": 25,
+    "longest_eligible": 4
+  },
+  "intact/whole": {
+    "sequences": 11237,
+    "works": 5481,
+    "3": {
+      "signatures": 4085,
+      "overlap": 1392,
+      "pairs": 709165,
+      "non_anagram": 13190,
+      "plus_anchor": 13190
+    },
+    "4": {
+      "signatures": 2721,
+      "overlap": 520,
+      "pairs": 141783,
+      "non_anagram": 92,
+      "plus_anchor": 92
+    },
+    "5": {
+      "signatures": 890,
+      "overlap": 70,
+      "pairs": 1192,
+      "non_anagram": 17,
+      "plus_anchor": 17
+    },
+    "6": {
+      "signatures": 211,
+      "overlap": 3,
+      "pairs": 3
+    },
+    "longest_any": 6,
+    "longest_eligible": 0
+  },
+  "pronoun/whole": {
+    "sequences": 4712,
+    "works": 4712,
+    "3": {
+      "signatures": 8078,
+      "overlap": 2924,
+      "pairs": 375142,
+      "non_anagram": 9583,
+      "plus_anchor": 9583,
+      "two_changes": 5,
+      "two_values": 1,
+      "eligible": 1
+    },
+    "4": {
+      "signatures": 13311,
+      "overlap": 2591,
+      "pairs": 63033,
+      "non_anagram": 1027,
+      "plus_anchor": 1027,
+      "two_changes": 7,
+      "two_values": 1,
+      "eligible": 1
+    },
+    "5": {
+      "signatures": 15299,
+      "overlap": 1334,
+      "pairs": 5787,
+      "non_anagram": 205,
+      "plus_anchor": 205,
+      "two_changes": 3,
+      "two_values": 1,
+      "eligible": 1
+    },
+    "6": {
+      "signatures": 14424,
+      "overlap": 444,
+      "pairs": 926,
+      "non_anagram": 28,
+      "plus_anchor": 28,
+      "two_changes": 2
+    },
+    "7": {
+      "signatures": 12795,
+      "overlap": 86,
+      "pairs": 105
+    },
+    "8": {
+      "signatures": 11269,
+      "overlap": 17,
+      "pairs": 19
+    },
+    "9": {
+      "signatures": 9972,
+      "overlap": 5,
+      "pairs": 5
+    },
+    "longest_any": 9,
+    "longest_eligible": 5
+  },
+  "all/whole": {
+    "sequences": 9685,
+    "works": 9685,
+    "3": {
+      "signatures": 47139,
+      "overlap": 16925,
+      "pairs": 2118025,
+      "non_anagram": 48522,
+      "plus_anchor": 48521,
+      "two_changes": 129,
+      "two_values": 67,
+      "eligible": 67
+    },
+    "4": {
+      "signatures": 96663,
+      "overlap": 15322,
+      "pairs": 274913,
+      "non_anagram": 4025,
+      "plus_anchor": 4025,
+      "two_changes": 43,
+      "two_values": 9,
+      "eligible": 9
+    },
+    "5": {
+      "signatures": 116290,
+      "overlap": 5127,
+      "pairs": 20183,
+      "non_anagram": 451,
+      "plus_anchor": 451,
+      "two_changes": 3
+    },
+    "6": {
+      "signatures": 114483,
+      "overlap": 1038,
+      "pairs": 2102,
+      "non_anagram": 49,
+      "plus_anchor": 49
+    },
+    "7": {
+      "signatures": 107816,
+      "overlap": 198,
+      "pairs": 327,
+      "non_anagram": 8,
+      "plus_anchor": 8
+    },
+    "8": {
+      "signatures": 100894,
+      "overlap": 70,
+      "pairs": 107,
+      "non_anagram": 2,
+      "plus_anchor": 2
+    },
+    "9": {
+      "signatures": 94527,
+      "overlap": 44,
+      "pairs": 64
+    },
+    "10": {
+      "signatures": 88792,
+      "overlap": 34,
+      "pairs": 52
+    },
+    "11": {
+      "signatures": 83669,
+      "overlap": 28,
+      "pairs": 44
+    },
+    "12": {
+      "signatures": 79049,
+      "overlap": 24,
+      "pairs": 38
+    },
+    "13": {
+      "signatures": 74909,
+      "overlap": 20,
+      "pairs": 32
+    },
+    "14": {
+      "signatures": 71206,
+      "overlap": 17,
+      "pairs": 27
+    },
+    "15": {
+      "signatures": 67866,
+      "overlap": 15,
+      "pairs": 23
+    },
+    "16": {
+      "signatures": 64853,
+      "overlap": 13,
+      "pairs": 19
+    },
+    "17": {
+      "signatures": 62142,
+      "overlap": 11,
+      "pairs": 15
+    },
+    "18": {
+      "signatures": 59676,
+      "overlap": 9,
+      "pairs": 11
+    },
+    "19": {
+      "signatures": 57465,
+      "overlap": 7,
+      "pairs": 7
+    },
+    "20": {
+      "signatures": 55433,
+      "overlap": 6,
+      "pairs": 6
+    },
+    "21": {
+      "signatures": 53544,
+      "overlap": 5,
+      "pairs": 5
+    },
+    "22": {
+      "signatures": 51784,
+      "overlap": 4,
+      "pairs": 4
+    },
+    "23": {
+      "signatures": 50157,
+      "overlap": 3,
+      "pairs": 3
+    },
+    "24": {
+      "signatures": 48637,
+      "overlap": 2,
+      "pairs": 2
+    },
+    "25": {
+      "signatures": 47215,
+      "overlap": 1,
+      "pairs": 1
+    },
+    "longest_any": 25,
+    "longest_eligible": 4
+  }
+}

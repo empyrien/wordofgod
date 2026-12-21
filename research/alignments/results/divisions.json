@@ -1,0 +1,222 @@
+{
+  "results": {
+    "0CCBE9A": {
+      "group": "alternative",
+      "part": "opening",
+      "midpoint": [
+        0,
+        30,
+        1
+      ],
+      "accepted": false
+    },
+    "15604EB": {
+      "group": "ordinary",
+      "part": "opening",
+      "midpoint": [
+        11,
+        30,
+        5
+      ],
+      "accepted": true
+    },
+    "1ABF180": {
+      "group": "main",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "1C7B62B": {
+      "group": "alternative",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "23BD59E": {
+      "group": "main",
+      "part": "next",
+      "midpoint": [
+        0,
+        30,
+        1
+      ],
+      "accepted": false
+    },
+    "2617483": {
+      "group": "ordinary",
+      "part": "opening",
+      "midpoint": [
+        11,
+        25,
+        3
+      ],
+      "accepted": false
+    },
+    "26F9581": {
+      "group": "main",
+      "part": "next",
+      "midpoint": null,
+      "accepted": false
+    },
+    "2C30ACD": {
+      "group": "ordinary",
+      "part": "opening",
+      "midpoint": [
+        0,
+        30,
+        9
+      ],
+      "accepted": true
+    },
+    "3E898D8": {
+      "group": "alternative",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "438D45A": {
+      "group": "alternative",
+      "part": "next",
+      "midpoint": null,
+      "accepted": false
+    },
+    "468DB09": {
+      "group": "same_letters",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "4F85C53": {
+      "group": "alternative",
+      "part": "next",
+      "midpoint": null,
+      "accepted": false
+    },
+    "5A8CEAA": {
+      "group": "same_letters",
+      "part": "next",
+      "midpoint": [
+        0,
+        30,
+        1
+      ],
+      "accepted": false
+    },
+    "6D7DBF3": {
+      "group": "ordinary",
+      "part": "next",
+      "midpoint": [
+        0,
+        30,
+        7
+      ],
+      "accepted": true
+    },
+    "8A7A16A": {
+      "group": "same_letters",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "B633321": {
+      "group": "alternative",
+      "part": "next",
+      "midpoint": null,
+      "accepted": false
+    },
+    "BEF1791": {
+      "group": "alternative",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "C1A0D4B": {
+      "group": "main",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "C43CC11": {
+      "group": "alternative",
+      "part": "next",
+      "midpoint": null,
+      "accepted": false
+    },
+    "C44FA24": {
+      "group": "same_letters",
+      "part": "opening",
+      "midpoint": [
+        0,
+        30,
+        1
+      ],
+      "accepted": false
+    },
+    "CBC874E": {
+      "group": "main",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    },
+    "D26A05F": {
+      "group": "ordinary",
+      "part": "next",
+      "midpoint": [
+        0,
+        30,
+        7
+      ],
+      "accepted": true
+    },
+    "F2960F0": {
+      "group": "ordinary",
+      "part": "opening",
+      "midpoint": [
+        11,
+        30,
+        5
+      ],
+      "accepted": true
+    },
+    "F65A640": {
+      "group": "main",
+      "part": "opening",
+      "midpoint": null,
+      "accepted": false
+    }
+  },
+  "counts": {
+    "alternative": {
+      "total": 8,
+      "opening": 4,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "next": 4
+    },
+    "ordinary": {
+      "total": 6,
+      "opening": 4,
+      "first": 5,
+      "second": 5,
+      "both": 5,
+      "next": 2
+    },
+    "main": {
+      "total": 6,
+      "opening": 4,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "next": 2
+    },
+    "same_letters": {
+      "total": 4,
+      "opening": 3,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "next": 1
+    }
+  }
+}
