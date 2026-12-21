@@ -154,3 +154,11 @@ The code was frozen in commit `d71dee06`. While the null copies ran, copies 1 to
 Since then `scan.c` says: when a key's steps read three words running, the language model itself counts as a dull explanation at that word. This touches only the group K in words. No real stream had been scored since the freeze, and none of folds 1 to 4 at any time. Two versions were compared on copies 2 to 4 and on plants. The one kept raised the share of planted passages found at 40 words from 51% to 65%, because the threshold falls.
 
 The null copies already made keep their rows for the other seven groups. The K rows of all 30 copies were made again with the new code.
+
+## Addendum C, 21 December 2026: a second change made on null copies only
+
+In all of the first ten null copies the highest word-skip score came from one text, BB00395 at every second word. It is a litany of nouns in ـك, joined by a separately typed و. The و kept it out of the class List.
+
+Since then `scan.c` counts endings without the separately typed و: a stretch is a List if at least 55% of its other words end in the same letter. The longest rules are now started first, which changes no score. The W, P and K rows of copies 1 to 10 were made again with the new code, and copies 11 to 30 were made with it alone. The class can also touch the group G in words. Whether it does in copies 1 to 10 is checked and reported in the README. Still no real stream had been scored since the freeze.
+
+This is the last change to the score.

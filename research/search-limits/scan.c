@@ -470,8 +470,9 @@ static void classify(Hit *best, int unit, const Txt *t, const Stream *s) {
                 for (int j = a; j < b; j++) { const u8 *q = spell + spellat[s->w[j]]; int lq = spellat[s->w[j] + 1] - spellat[s->w[j]]; c += lp > 1 && lq > 1 && p[0] == q[0] && p[1] == q[1] && p[lp - 1] == q[lq - 1]; }
                 if (c > most) most = c;
             }
-            int ends[A] = {0}, same = 0; for (int i = a; i < b; i++) { int e = ++ends[spell[spellat[s->w[i] + 1] - 1]]; if (e > same) same = e; }
-            if (2 * distinct < len) best->cls = REFRAIN; else if (most >= .5 * len || same >= .55 * len) best->cls = LIST;
+            int ends[A] = {0}, same = 0, full = 0;      /* endings of the words, a separately typed waw left out */
+            for (int i = a; i < b; i++) { const int v = s->w[i], last = spell[spellat[v + 1] - 1]; if (spellat[v + 1] - spellat[v] == 1 && last == 5) continue; full++; int e = ++ends[last]; if (e > same) same = e; }
+            if (2 * distinct < len) best->cls = REFRAIN; else if (most >= .5 * len || (full >= 4 && same >= .55 * full)) best->cls = LIST;
         }
     }
 }
@@ -806,7 +807,7 @@ static int nextrule = 0;
 static void *work(void *arg) {
     (void)arg; Th *th = xcalloc(1, sizeof(Th)); th->tmp = xcalloc(nv, 4); th->best = xcalloc((size_t)NFAM * nt, sizeof(Best)); i32 *cut = malloc(4L * (np_ + nvs + 4));
     for (;;) {
-        pthread_mutex_lock(&lock); int ri = nextrule++; pthread_mutex_unlock(&lock); if (ri >= nr) break;
+        pthread_mutex_lock(&lock); int ri = nr - 1 - nextrule++; pthread_mutex_unlock(&lock); if (ri < 0) break;      /* the longest rules first */
         const Rule *r = &rules[ri]; Null z = {{0}, 0, 0}; PNull pz = {0};
         if (r->kind == 2) null_units(r, &z, &pz, th); else if (!r->unit) null_letters(r, &z);
         if (plants) plant_rule(th, ri, &z, &pz);
