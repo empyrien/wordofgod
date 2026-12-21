@@ -1,0 +1,2770 @@
+{
+  "coverage_and_paragraph_controls": {
+    "BH": {
+      "records": 11417,
+      "paragraphs": 75729,
+      "words": 4275829,
+      "seven_letter_gap2_opportunities": 12322,
+      "forward_sixth_gap2": 0,
+      "either_sixth_gap2": 0,
+      "either_any_position_gap2": 0,
+      "any_substitution_gap2": 66
+    },
+    "BB": {
+      "records": 617,
+      "paragraphs": 27613,
+      "words": 1611548,
+      "seven_letter_gap2_opportunities": 5963,
+      "forward_sixth_gap2": 1,
+      "either_sixth_gap2": 1,
+      "either_any_position_gap2": 3,
+      "any_substitution_gap2": 108
+    },
+    "AB": {
+      "records": 10908,
+      "paragraphs": 41645,
+      "words": 2104844,
+      "seven_letter_gap2_opportunities": 5495,
+      "forward_sixth_gap2": 0,
+      "either_sixth_gap2": 0,
+      "either_any_position_gap2": 0,
+      "any_substitution_gap2": 99
+    },
+    "SA": {
+      "records": 150,
+      "paragraphs": 8824,
+      "words": 1953272,
+      "seven_letter_gap2_opportunities": 14568,
+      "forward_sixth_gap2": 0,
+      "either_sixth_gap2": 0,
+      "either_any_position_gap2": 1,
+      "any_substitution_gap2": 183
+    },
+    "SK": {
+      "records": 149,
+      "paragraphs": 13518,
+      "words": 2431170,
+      "seven_letter_gap2_opportunities": 21599,
+      "forward_sixth_gap2": 0,
+      "either_sixth_gap2": 1,
+      "either_any_position_gap2": 1,
+      "any_substitution_gap2": 336
+    },
+    "QU": {
+      "records": 114,
+      "paragraphs": 6236,
+      "words": 77429,
+      "seven_letter_gap2_opportunities": 197,
+      "forward_sixth_gap2": 0,
+      "either_sixth_gap2": 0,
+      "either_any_position_gap2": 0,
+      "any_substitution_gap2": 1
+    }
+  },
+  "cue_counts_all_spellings": {
+    "BH": {
+      "3": 5,
+      "4": 0,
+      "5": 1,
+      "6": 4,
+      "7": 2,
+      "8": 3,
+      "9": 0,
+      "10": 0
+    },
+    "BB": {
+      "3": 12,
+      "4": 13,
+      "5": 2,
+      "6": 1,
+      "7": 237,
+      "8": 25,
+      "9": 11,
+      "10": 34
+    },
+    "AB": {
+      "3": 1,
+      "4": 2,
+      "5": 1,
+      "6": 0,
+      "7": 3,
+      "8": 1,
+      "9": 3,
+      "10": 0
+    },
+    "SA": {
+      "3": 12,
+      "4": 6,
+      "5": 5,
+      "6": 5,
+      "7": 5,
+      "8": 3,
+      "9": 5,
+      "10": 14
+    },
+    "SK": {
+      "3": 44,
+      "4": 36,
+      "5": 16,
+      "6": 2,
+      "7": 3,
+      "8": 28,
+      "9": 5,
+      "10": 25
+    },
+    "QU": {
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    }
+  },
+  "cue_scopes": [
+    {
+      "panel": "AB",
+      "N": 3,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "AB",
+      "N": 4,
+      "scope": "literal_bare",
+      "cues": 2
+    },
+    {
+      "panel": "AB",
+      "N": 5,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "AB",
+      "N": 7,
+      "scope": "article_only",
+      "cues": 2
+    },
+    {
+      "panel": "AB",
+      "N": 7,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "AB",
+      "N": 8,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "AB",
+      "N": 9,
+      "scope": "literal_bare",
+      "cues": 3
+    },
+    {
+      "panel": "BB",
+      "N": 3,
+      "scope": "article_only",
+      "cues": 4
+    },
+    {
+      "panel": "BB",
+      "N": 3,
+      "scope": "bound_conjunction",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 3,
+      "scope": "literal_bare",
+      "cues": 7
+    },
+    {
+      "panel": "BB",
+      "N": 4,
+      "scope": "article_only",
+      "cues": 9
+    },
+    {
+      "panel": "BB",
+      "N": 4,
+      "scope": "detached_between",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 4,
+      "scope": "literal_bare",
+      "cues": 3
+    },
+    {
+      "panel": "BB",
+      "N": 5,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 5,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 6,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 7,
+      "scope": "article_only",
+      "cues": 218
+    },
+    {
+      "panel": "BB",
+      "N": 7,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 7,
+      "scope": "literal_bare",
+      "cues": 18
+    },
+    {
+      "panel": "BB",
+      "N": 8,
+      "scope": "article_only",
+      "cues": 15
+    },
+    {
+      "panel": "BB",
+      "N": 8,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "BB",
+      "N": 8,
+      "scope": "literal_bare",
+      "cues": 9
+    },
+    {
+      "panel": "BB",
+      "N": 9,
+      "scope": "article_only",
+      "cues": 3
+    },
+    {
+      "panel": "BB",
+      "N": 9,
+      "scope": "literal_bare",
+      "cues": 8
+    },
+    {
+      "panel": "BB",
+      "N": 10,
+      "scope": "article_only",
+      "cues": 6
+    },
+    {
+      "panel": "BB",
+      "N": 10,
+      "scope": "literal_bare",
+      "cues": 28
+    },
+    {
+      "panel": "BH",
+      "N": 3,
+      "scope": "literal_bare",
+      "cues": 5
+    },
+    {
+      "panel": "BH",
+      "N": 5,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "BH",
+      "N": 6,
+      "scope": "literal_bare",
+      "cues": 4
+    },
+    {
+      "panel": "BH",
+      "N": 7,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "BH",
+      "N": 7,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "BH",
+      "N": 8,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "BH",
+      "N": 8,
+      "scope": "literal_bare",
+      "cues": 2
+    },
+    {
+      "panel": "SA",
+      "N": 3,
+      "scope": "article_only",
+      "cues": 3
+    },
+    {
+      "panel": "SA",
+      "N": 3,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 3,
+      "scope": "literal_bare",
+      "cues": 8
+    },
+    {
+      "panel": "SA",
+      "N": 4,
+      "scope": "article_only",
+      "cues": 4
+    },
+    {
+      "panel": "SA",
+      "N": 4,
+      "scope": "literal_bare",
+      "cues": 2
+    },
+    {
+      "panel": "SA",
+      "N": 5,
+      "scope": "literal_bare",
+      "cues": 5
+    },
+    {
+      "panel": "SA",
+      "N": 6,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 6,
+      "scope": "literal_bare",
+      "cues": 4
+    },
+    {
+      "panel": "SA",
+      "N": 7,
+      "scope": "article_only",
+      "cues": 4
+    },
+    {
+      "panel": "SA",
+      "N": 7,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 8,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 8,
+      "scope": "bound_conjunction",
+      "cues": 2
+    },
+    {
+      "panel": "SA",
+      "N": 9,
+      "scope": "article_only",
+      "cues": 3
+    },
+    {
+      "panel": "SA",
+      "N": 9,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 9,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "SA",
+      "N": 10,
+      "scope": "literal_bare",
+      "cues": 14
+    },
+    {
+      "panel": "SK",
+      "N": 3,
+      "scope": "article_only",
+      "cues": 10
+    },
+    {
+      "panel": "SK",
+      "N": 3,
+      "scope": "bound_conjunction",
+      "cues": 3
+    },
+    {
+      "panel": "SK",
+      "N": 3,
+      "scope": "bound_preposition",
+      "cues": 3
+    },
+    {
+      "panel": "SK",
+      "N": 3,
+      "scope": "literal_bare",
+      "cues": 28
+    },
+    {
+      "panel": "SK",
+      "N": 4,
+      "scope": "article_only",
+      "cues": 5
+    },
+    {
+      "panel": "SK",
+      "N": 4,
+      "scope": "bound_conjunction",
+      "cues": 2
+    },
+    {
+      "panel": "SK",
+      "N": 4,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 4,
+      "scope": "literal_bare",
+      "cues": 28
+    },
+    {
+      "panel": "SK",
+      "N": 5,
+      "scope": "article_only",
+      "cues": 5
+    },
+    {
+      "panel": "SK",
+      "N": 5,
+      "scope": "bound_conjunction",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 5,
+      "scope": "bound_preposition",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 5,
+      "scope": "literal_bare",
+      "cues": 9
+    },
+    {
+      "panel": "SK",
+      "N": 6,
+      "scope": "bound_preposition",
+      "cues": 2
+    },
+    {
+      "panel": "SK",
+      "N": 7,
+      "scope": "article_only",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 7,
+      "scope": "literal_bare",
+      "cues": 2
+    },
+    {
+      "panel": "SK",
+      "N": 8,
+      "scope": "article_only",
+      "cues": 18
+    },
+    {
+      "panel": "SK",
+      "N": 8,
+      "scope": "bound_conjunction",
+      "cues": 3
+    },
+    {
+      "panel": "SK",
+      "N": 8,
+      "scope": "bound_preposition",
+      "cues": 3
+    },
+    {
+      "panel": "SK",
+      "N": 8,
+      "scope": "literal_bare",
+      "cues": 4
+    },
+    {
+      "panel": "SK",
+      "N": 9,
+      "scope": "article_only",
+      "cues": 4
+    },
+    {
+      "panel": "SK",
+      "N": 9,
+      "scope": "literal_bare",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 10,
+      "scope": "bound_conjunction",
+      "cues": 1
+    },
+    {
+      "panel": "SK",
+      "N": 10,
+      "scope": "literal_bare",
+      "cues": 24
+    }
+  ],
+  "after_seven_sensitivities": [
+    {
+      "panel": "AB",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "all_spellings",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "all_spellings",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "all_spellings",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "AB",
+      "stratum": "two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "all_spellings",
+      "rule": "either_any_position_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "all_spellings",
+      "rule": "either_sixth_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "all_spellings",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 148,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_gap2",
+      "cue_count": 148,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_any_position_gap2",
+      "cue_count": 148,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_sixth_gap2",
+      "cue_count": 148,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 148,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 219,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 219,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 219,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 219,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 219,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 235,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 12,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_gap2",
+      "cue_count": 12,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_any_position_gap2",
+      "cue_count": 12,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_sixth_gap2",
+      "cue_count": 12,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_context_screened_without_title",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 12,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 236,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 236,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 220,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 220,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 220,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 220,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 220,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BB",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BB",
+      "stratum": "two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 237,
+      "cue_with_hit": 1,
+      "hit_pairs": 1
+    },
+    {
+      "panel": "BH",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "all_spellings",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "all_spellings",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "all_spellings",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_any_position_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "BH",
+      "stratum": "two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "all_spellings",
+      "rule": "either_any_position_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "all_spellings",
+      "rule": "either_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "all_spellings",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_any_position_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_any_position_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_context_screened_without_title",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 4,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SA",
+      "stratum": "two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 5,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "all_spellings",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "all_spellings",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "all_spellings",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "all_spellings",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_bare_or_article",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_bare_or_article",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_bare_or_article",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_bare_or_article",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_both_full16",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_without_title",
+      "rule": "any_substitution_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_any_position_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_without_title",
+      "rule": "either_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_context_screened_without_title",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 2,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "any_substitution_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_any_position_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "either_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "new_two_written_words_no_repeat_flag",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 1,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_any_distance",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "two_written_words",
+      "rule": "any_substitution_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "two_written_words",
+      "rule": "either_any_position_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "two_written_words",
+      "rule": "either_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    },
+    {
+      "panel": "SK",
+      "stratum": "two_written_words",
+      "rule": "forward_sixth_gap2",
+      "cue_count": 3,
+      "cue_with_hit": 0,
+      "hit_pairs": 0
+    }
+  ],
+  "seven_cue_readings": {
+    "BH": {
+      "seven_letter_title": 1,
+      "excluded": 1
+    },
+    "BB": {
+      "seven_letter_title": 223,
+      "letter_count": 13,
+      "overlap": 1
+    },
+    "AB": {
+      "letter_count": 3
+    },
+    "SA": {
+      "letter_count": 4,
+      "excluded": 1
+    },
+    "SK": {
+      "letter_count": 2,
+      "excluded": 1
+    },
+    "QU": {}
+  },
+  "repeated_cues": {
+    "BH": {
+      "duplicate_exact": 0,
+      "duplicate_side": 5,
+      "reviewed_repeat_group": 8
+    },
+    "BB": {
+      "duplicate_exact": 0,
+      "duplicate_side": 21,
+      "reviewed_repeat_group": 1
+    },
+    "AB": {
+      "duplicate_exact": 0,
+      "duplicate_side": 0,
+      "reviewed_repeat_group": 0
+    },
+    "SA": {
+      "duplicate_exact": 16,
+      "duplicate_side": 18,
+      "reviewed_repeat_group": 2
+    },
+    "SK": {
+      "duplicate_exact": 0,
+      "duplicate_side": 10,
+      "reviewed_repeat_group": 2
+    },
+    "QU": {
+      "duplicate_exact": 0,
+      "duplicate_side": 0,
+      "reviewed_repeat_group": 0
+    }
+  },
+  "noun_occurrences": {
+    "BH": {
+      "النيرين": 6,
+      "النيران": 51
+    },
+    "BB": {
+      "النيران": 31,
+      "النيرين": 11
+    },
+    "AB": {
+      "النيران": 38,
+      "النيرين": 1
+    },
+    "SA": {
+      "النيران": 101,
+      "النيرين": 5
+    },
+    "SK": {
+      "النيران": 55,
+      "النيرين": 2
+    },
+    "QU": {}
+  },
+  "noun_pairs": {
+    "BH": {},
+    "BB": {
+      "bare": 1
+    },
+    "AB": {},
+    "SA": {},
+    "SK": {},
+    "QU": {}
+  }
+}
