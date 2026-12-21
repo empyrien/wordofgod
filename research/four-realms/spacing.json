@@ -1,0 +1,308 @@
+{
+  "diagnostic": {
+    "pooled": {
+      "BB": {
+        "hits": 45,
+        "n": 388
+      },
+      "BH": {
+        "hits": 6,
+        "n": 11
+      },
+      "eligible": true,
+      "one_sided": 0.0009199990101350621
+    },
+    "pooled_without_book": {
+      "BB": {
+        "hits": 45,
+        "n": 111
+      },
+      "BH": {
+        "hits": 6,
+        "n": 11
+      },
+      "eligible": true,
+      "one_sided": 0.27926238629738664
+    },
+    "primary_without_book": {
+      "BB": {
+        "hits": 20,
+        "n": 67
+      },
+      "BH": {
+        "hits": 6,
+        "n": 11
+      },
+      "eligible": true,
+      "one_sided": 0.10482431211129283
+    }
+  },
+  "exact": {
+    "BB": {
+      "L": {
+        "correct": 2,
+        "n": 5,
+        "no_ruby": 5,
+        "no_ruby_right": 2
+      },
+      "M": {
+        "both": 6,
+        "correct": 21,
+        "inner_ruby": 21,
+        "n": 21,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 6
+      },
+      "actual": {
+        "L": 20,
+        "M": 27,
+        "other": 3
+      },
+      "called": 26,
+      "fixed_L": 2,
+      "fixed_M": 24,
+      "lexical_all": 41,
+      "lexical_called": 23,
+      "losses": 0,
+      "one_away": 3,
+      "ruby_present": 28,
+      "spacing_right": 23,
+      "windows": 50,
+      "wins": 0
+    },
+    "BH": {
+      "L": {
+        "correct": 4,
+        "n": 5,
+        "no_ruby": 5,
+        "no_ruby_right": 4
+      },
+      "M": {
+        "both": 0,
+        "correct": 0,
+        "inner_ruby": 0,
+        "n": 0,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 0
+      },
+      "actual": {
+        "L": 6,
+        "M": 1,
+        "other": 4
+      },
+      "called": 5,
+      "fixed_L": 4,
+      "fixed_M": 0,
+      "lexical_all": 6,
+      "lexical_called": 4,
+      "losses": 0,
+      "one_away": 0,
+      "ruby_present": 1,
+      "spacing_right": 4,
+      "windows": 11,
+      "wins": 0
+    }
+  },
+  "later": {
+    "BB": {
+      "L": {
+        "correct": 1,
+        "n": 7,
+        "no_ruby": 7,
+        "no_ruby_right": 1
+      },
+      "M": {
+        "both": 0,
+        "correct": 223,
+        "inner_ruby": 221,
+        "n": 223,
+        "no_ruby": 2,
+        "no_ruby_right": 2,
+        "power": 0
+      },
+      "actual": {
+        "L": 25,
+        "M": 261,
+        "other": 34
+      },
+      "called": 230,
+      "fixed_L": 1,
+      "fixed_M": 229,
+      "lexical_all": 271,
+      "lexical_called": 222,
+      "losses": 0,
+      "one_away": 24,
+      "ruby_present": 277,
+      "spacing_right": 224,
+      "windows": 320,
+      "wins": 2
+    },
+    "BH": {
+      "L": {
+        "correct": 0,
+        "n": 0,
+        "no_ruby": 0,
+        "no_ruby_right": 0
+      },
+      "M": {
+        "both": 0,
+        "correct": 0,
+        "inner_ruby": 0,
+        "n": 0,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 0
+      },
+      "actual": {},
+      "called": 0,
+      "fixed_L": 0,
+      "fixed_M": 0,
+      "lexical_all": 0,
+      "lexical_called": 0,
+      "losses": 0,
+      "one_away": 0,
+      "ruby_present": 0,
+      "spacing_right": 0,
+      "windows": 0,
+      "wins": 0
+    }
+  },
+  "primary": {
+    "BB": {
+      "L": {
+        "correct": 2,
+        "n": 5,
+        "no_ruby": 5,
+        "no_ruby_right": 2
+      },
+      "M": {
+        "both": 13,
+        "correct": 39,
+        "inner_ruby": 39,
+        "n": 39,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 13
+      },
+      "actual": {
+        "L": 20,
+        "M": 45,
+        "other": 3
+      },
+      "called": 44,
+      "fixed_L": 2,
+      "fixed_M": 42,
+      "lexical_all": 59,
+      "lexical_called": 41,
+      "losses": 0,
+      "one_away": 3,
+      "ruby_present": 46,
+      "spacing_right": 41,
+      "windows": 68,
+      "wins": 0
+    },
+    "BH": {
+      "L": {
+        "correct": 4,
+        "n": 5,
+        "no_ruby": 5,
+        "no_ruby_right": 4
+      },
+      "M": {
+        "both": 0,
+        "correct": 0,
+        "inner_ruby": 0,
+        "n": 0,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 0
+      },
+      "actual": {
+        "L": 6,
+        "M": 1,
+        "other": 4
+      },
+      "called": 5,
+      "fixed_L": 4,
+      "fixed_M": 0,
+      "lexical_all": 6,
+      "lexical_called": 4,
+      "losses": 0,
+      "one_away": 0,
+      "ruby_present": 1,
+      "spacing_right": 4,
+      "windows": 11,
+      "wins": 0
+    }
+  },
+  "seven": {
+    "BB": {
+      "L": {
+        "correct": 2,
+        "n": 4,
+        "no_ruby": 4,
+        "no_ruby_right": 2
+      },
+      "M": {
+        "both": 3,
+        "correct": 9,
+        "inner_ruby": 9,
+        "n": 9,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 3
+      },
+      "actual": {
+        "L": 19,
+        "M": 12,
+        "other": 3
+      },
+      "called": 13,
+      "fixed_L": 2,
+      "fixed_M": 11,
+      "lexical_all": 27,
+      "lexical_called": 11,
+      "losses": 0,
+      "one_away": 1,
+      "ruby_present": 13,
+      "spacing_right": 11,
+      "windows": 34,
+      "wins": 0
+    },
+    "BH": {
+      "L": {
+        "correct": 4,
+        "n": 5,
+        "no_ruby": 5,
+        "no_ruby_right": 4
+      },
+      "M": {
+        "both": 0,
+        "correct": 0,
+        "inner_ruby": 0,
+        "n": 0,
+        "no_ruby": 0,
+        "no_ruby_right": 0,
+        "power": 0
+      },
+      "actual": {
+        "L": 6,
+        "M": 1,
+        "other": 4
+      },
+      "called": 5,
+      "fixed_L": 4,
+      "fixed_M": 0,
+      "lexical_all": 6,
+      "lexical_called": 4,
+      "losses": 0,
+      "one_away": 0,
+      "ruby_present": 1,
+      "spacing_right": 4,
+      "windows": 11,
+      "wins": 0
+    }
+  }
+}
