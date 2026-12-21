@@ -1,0 +1,57 @@
+{
+  "changes": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    3,
+    2,
+    0,
+    0
+  ],
+  "counts": {
+    "marked/filler": {
+      "N": 20,
+      "O": 1,
+      "U": 18,
+      "V": 21
+    },
+    "marked/madda": {
+      "N": 1
+    },
+    "marked/test": {
+      "V": 30
+    },
+    "plain/filler": {
+      "N": 20,
+      "U": 22,
+      "V": 18
+    },
+    "plain/madda": {
+      "N": 1
+    },
+    "plain/test": {
+      "U": 7,
+      "V": 23
+    }
+  },
+  "criterion_met": false,
+  "cross_tab_marked_then_plain": {
+    "VU": 7,
+    "VV": 23
+  },
+  "difference": 7,
+  "null": {
+    "-1": 128,
+    "-3": 256,
+    "-7": 128,
+    "1": 128,
+    "3": 256,
+    "7": 128
+  },
+  "p": 0.125,
+  "tail": 128,
+  "total": 1024
+}
