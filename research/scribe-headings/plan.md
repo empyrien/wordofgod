@@ -86,3 +86,11 @@ If prediction 3 fails, the headings of the silent tablets in this volume are not
 One language model reads each page once. A name in a heading says who the scribe believed the tablet was for. It does not identify the person among others of the same name. A second blind reader is needed for every naming heading: `kit-2.json` will hold those places and as many others, shuffled, without any reading.
 
 Later changes go in dated addenda below. Nothing above is rewritten.
+
+## Addendum, 21 December 2026, after 67 of the 164 places, before the key was opened
+
+- **Finding the place by the leaf number.** INBA 92 photographs two manuscript leaves on each scan, and each leaf has its number written above it. The catalogue's shelfmark gives the same number: INBA92:127a is the first text on leaf 127. The linked scan holds that leaf or is one short of it up to leaf 146. From about leaf 176 the links are two scans too high. I therefore go to the scan with the leaf number of the shelfmark. If the opening is not there, I look one scan before and one after it, as planned.
+- **Heading that the typed copy also has.** A few typed texts begin with a line about the person, such as «للّتی نسبت الی ابابصیر». By the rule above that is part of the text. If the manuscript has it, I copy it, give it a class and mark it `in_typed`. The results give the count with and without these.
+- **Blank space.** In at least two places the scribe left a line empty above the text. This is recorded in the note. It counts as **none**.
+- **End marks.** The number ۱۵۲ after the last word of many prayers belongs to the prayer before and is not a heading. The end of a long word that the scribe wrote above the end of the first line is not a heading either.
+- **Text that begins at the top of a scan.** The end of the scan before is looked at only if the text begins without an invocation.
