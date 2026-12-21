@@ -1,0 +1,316 @@
+{
+  "Ara": {
+    "by_arm": {
+      "end": {
+        "jointly": 0,
+        "n": 16,
+        "same_reading": 0,
+        "votes": {
+          "C": 2,
+          "L": 6,
+          "X": 24
+        }
+      },
+      "mixed": {
+        "jointly": 0,
+        "n": 16,
+        "same_reading": 0,
+        "votes": {
+          "L": 5,
+          "X": 27
+        }
+      },
+      "near": {
+        "jointly": 2,
+        "n": 16,
+        "same_reading": 2,
+        "votes": {
+          "C": 2,
+          "F": 3,
+          "L": 4,
+          "X": 23
+        }
+      },
+      "plain": {
+        "jointly": 7,
+        "n": 8,
+        "same_reading": 5,
+        "votes": {
+          "C": 4,
+          "F": 10,
+          "X": 2
+        }
+      }
+    },
+    "distinguishable": 16,
+    "eligible_families": 16,
+    "nearby": {
+      "losses": 2,
+      "n": 16,
+      "same_text": 0,
+      "tail": 1.0,
+      "ties": 14,
+      "wins": 0
+    },
+    "reordered": {
+      "losses": 0,
+      "n": 16,
+      "same_text": 0,
+      "tail": 1.0,
+      "ties": 16,
+      "wins": 0
+    }
+  },
+  "Per": {
+    "by_arm": {
+      "end": {
+        "jointly": 3,
+        "n": 16,
+        "same_reading": 2,
+        "votes": {
+          "C": 2,
+          "F": 4,
+          "L": 5,
+          "X": 21
+        }
+      },
+      "mixed": {
+        "jointly": 1,
+        "n": 16,
+        "same_reading": 0,
+        "votes": {
+          "C": 1,
+          "F": 4,
+          "L": 8,
+          "X": 19
+        }
+      },
+      "near": {
+        "jointly": 3,
+        "n": 16,
+        "same_reading": 1,
+        "votes": {
+          "C": 1,
+          "F": 7,
+          "L": 5,
+          "X": 19
+        }
+      },
+      "plain": {
+        "jointly": 4,
+        "n": 8,
+        "same_reading": 2,
+        "votes": {
+          "C": 3,
+          "F": 9,
+          "L": 1,
+          "X": 3
+        }
+      }
+    },
+    "distinguishable": 16,
+    "eligible_families": 16,
+    "nearby": {
+      "losses": 1,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.5,
+      "ties": 13,
+      "wins": 2
+    },
+    "reordered": {
+      "losses": 0,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.25,
+      "ties": 14,
+      "wins": 2
+    }
+  },
+  "all": {
+    "by_arm": {
+      "end": {
+        "jointly": 3,
+        "n": 32,
+        "same_reading": 2,
+        "votes": {
+          "C": 4,
+          "F": 4,
+          "L": 11,
+          "X": 45
+        }
+      },
+      "mixed": {
+        "jointly": 1,
+        "n": 32,
+        "same_reading": 0,
+        "votes": {
+          "C": 1,
+          "F": 4,
+          "L": 13,
+          "X": 46
+        }
+      },
+      "near": {
+        "jointly": 5,
+        "n": 32,
+        "same_reading": 3,
+        "votes": {
+          "C": 3,
+          "F": 10,
+          "L": 9,
+          "X": 42
+        }
+      },
+      "plain": {
+        "jointly": 11,
+        "n": 16,
+        "same_reading": 7,
+        "votes": {
+          "C": 7,
+          "F": 19,
+          "L": 1,
+          "X": 5
+        }
+      }
+    },
+    "distinguishable": 32,
+    "eligible_families": 32,
+    "nearby": {
+      "losses": 3,
+      "n": 32,
+      "same_text": 0,
+      "tail": 0.8125,
+      "ties": 27,
+      "wins": 2
+    },
+    "reordered": {
+      "losses": 0,
+      "n": 32,
+      "same_text": 0,
+      "tail": 0.25,
+      "ties": 30,
+      "wins": 2
+    }
+  },
+  "first": {
+    "by_arm": {
+      "end": {
+        "jointly": 1,
+        "n": 16,
+        "same_reading": 1,
+        "votes": {
+          "C": 2,
+          "L": 7,
+          "X": 23
+        }
+      },
+      "mixed": {
+        "jointly": 1,
+        "n": 16,
+        "same_reading": 0,
+        "votes": {
+          "C": 1,
+          "F": 3,
+          "L": 6,
+          "X": 22
+        }
+      },
+      "near": {
+        "jointly": 2,
+        "n": 16,
+        "same_reading": 1,
+        "votes": {
+          "C": 2,
+          "F": 3,
+          "L": 5,
+          "X": 22
+        }
+      },
+      "plain": {
+        "jointly": 0,
+        "n": 0,
+        "same_reading": 0,
+        "votes": {}
+      }
+    },
+    "distinguishable": 16,
+    "eligible_families": 16,
+    "nearby": {
+      "losses": 1,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.75,
+      "ties": 14,
+      "wins": 1
+    },
+    "reordered": {
+      "losses": 0,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.5,
+      "ties": 15,
+      "wins": 1
+    }
+  },
+  "reserve": {
+    "by_arm": {
+      "end": {
+        "jointly": 2,
+        "n": 16,
+        "same_reading": 1,
+        "votes": {
+          "C": 2,
+          "F": 4,
+          "L": 4,
+          "X": 22
+        }
+      },
+      "mixed": {
+        "jointly": 0,
+        "n": 16,
+        "same_reading": 0,
+        "votes": {
+          "F": 1,
+          "L": 7,
+          "X": 24
+        }
+      },
+      "near": {
+        "jointly": 3,
+        "n": 16,
+        "same_reading": 2,
+        "votes": {
+          "C": 1,
+          "F": 7,
+          "L": 4,
+          "X": 20
+        }
+      },
+      "plain": {
+        "jointly": 0,
+        "n": 0,
+        "same_reading": 0,
+        "votes": {}
+      }
+    },
+    "distinguishable": 16,
+    "eligible_families": 16,
+    "nearby": {
+      "losses": 2,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.875,
+      "ties": 13,
+      "wins": 1
+    },
+    "reordered": {
+      "losses": 0,
+      "n": 16,
+      "same_text": 0,
+      "tail": 0.5,
+      "ties": 15,
+      "wins": 1
+    }
+  }
+}
