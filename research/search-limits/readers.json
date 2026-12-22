@@ -1,0 +1,1247 @@
+{
+ "judgements_0_to_3_by_kind": {
+  "genuine prose": {
+   "items": 8,
+   "judged": [
+    [
+     0,
+     0,
+     1,
+     7
+    ],
+    [
+     0,
+     0,
+     0,
+     8
+    ]
+   ]
+  },
+  "planted": {
+   "items": 16,
+   "judged": [
+    [
+     0,
+     0,
+     0,
+     16
+    ],
+    [
+     0,
+     0,
+     0,
+     16
+    ]
+   ]
+  },
+  "hit": {
+   "items": 2,
+   "judged": [
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "below the threshold": {
+   "items": 24,
+   "judged": [
+    [
+     1,
+     7,
+     9,
+     7
+    ],
+    [
+     0,
+     10,
+     11,
+     3
+    ]
+   ]
+  },
+  "null copy": {
+   "items": 26,
+   "judged": [
+    [
+     0,
+     13,
+     12,
+     1
+    ],
+    [
+     0,
+     16,
+     8,
+     2
+    ]
+   ]
+  }
+ },
+ "agreement": {
+  "same": 59,
+  "within_one": 75,
+  "items": 76
+ },
+ "divisions_that_changed_the_string": [
+  [],
+  []
+ ],
+ "passing": {
+  "genuine prose": "6 of 8",
+  "planted": "12 of 16",
+  "hit": "0 of 2",
+  "below the threshold": "1 of 24",
+  "null copy": "0 of 26"
+ },
+ "items": [
+  {
+   "item": 1,
+   "kind": "null copy",
+   "group": "Gl",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "السلطنه الاعظم",
+   "passes": false
+  },
+  {
+   "item": 2,
+   "kind": "null copy",
+   "group": "Kw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "من",
+   "passes": false
+  },
+  {
+   "item": 3,
+   "kind": "null copy",
+   "group": "Gw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "بذلك يثبت ان يمتنع عن كل المثل",
+   "passes": false
+  },
+  {
+   "item": 4,
+   "kind": "below the threshold",
+   "group": "Gl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "ما بينهما",
+   "passes": false
+  },
+  {
+   "item": 5,
+   "kind": "below the threshold",
+   "group": "W",
+   "judged": [
+    3,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "هذا من ملك من يظهره الله افلا تستمتهون قل ان الله",
+   "passes": true
+  },
+  {
+   "item": 6,
+   "kind": "below the threshold",
+   "group": "Pl",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 7,
+   "kind": "null copy",
+   "group": "Kw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "حمدا علي حمدي وكلما اشكرنك يلزمني الشكر علي",
+   "passes": false
+  },
+  {
+   "item": 8,
+   "kind": "null copy",
+   "group": "Pl",
+   "judged": [
+    2,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "فوق كل ذا طي",
+   "passes": false
+  },
+  {
+   "item": 9,
+   "kind": "below the threshold",
+   "group": "Gw",
+   "judged": [
+    3,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "لا تزول فيها افيدتكم حيث لا ينزل الا",
+   "passes": false
+  },
+  {
+   "item": 10,
+   "kind": "genuine prose",
+   "group": "Kl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "اكون راضيا بما قضي علي",
+   "passes": true
+  },
+  {
+   "item": 11,
+   "kind": "planted",
+   "group": "Gl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "لا تخف من الذينهم ظلمو",
+   "passes": true
+  },
+  {
+   "item": 12,
+   "kind": "null copy",
+   "group": "Pl",
+   "judged": [
+    2,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "استقامه من يد",
+   "passes": false
+  },
+  {
+   "item": 13,
+   "kind": "planted",
+   "group": "Pw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "ما اخبر به الله في كتب المرسلين طوبي لمن عرف و وجد عرف العرفان و",
+   "passes": true
+  },
+  {
+   "item": 14,
+   "kind": "below the threshold",
+   "group": "Kl",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "صافيه",
+   "passes": false
+  },
+  {
+   "item": 15,
+   "kind": "null copy",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 16,
+   "kind": "null copy",
+   "group": "Gl",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "رب العالم من عدهم عدو",
+   "passes": false
+  },
+  {
+   "item": 17,
+   "kind": "planted",
+   "group": "Pw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "حسب الامر اين ايات عظيمه منيعه را بر ايشان القا نماييد و از قبل",
+   "passes": true
+  },
+  {
+   "item": 18,
+   "kind": "planted",
+   "group": "L",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "بالامر علا",
+   "passes": false
+  },
+  {
+   "item": 19,
+   "kind": "planted",
+   "group": "W",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "اكرجه دست تغيير و تبديل الهي محيط و مشغول است ولكن انا احتجبنا الناس بوهم عظيم فطوبي للخارقين اين توقيع را مستور دارند جه كه ذكر قفا در اوست الي ان يظهر ما بطن",
+   "passes": true
+  },
+  {
+   "item": 20,
+   "kind": "null copy",
+   "group": "Pw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "والثاني والثالث والرابع والخامس والسادس",
+   "passes": false
+  },
+  {
+   "item": 21,
+   "kind": "below the threshold",
+   "group": "Pl",
+   "judged": [
+    2,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "كان ب",
+   "passes": false
+  },
+  {
+   "item": 22,
+   "kind": "below the threshold",
+   "group": "Pw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "سبحان الذي له ملك السموات والارض وما بينهما وكل",
+   "passes": false
+  },
+  {
+   "item": 23,
+   "kind": "null copy",
+   "group": "Kw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 24,
+   "kind": "planted",
+   "group": "Kl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "امن بالله العزيز ال",
+   "passes": true
+  },
+  {
+   "item": 25,
+   "kind": "below the threshold",
+   "group": "L",
+   "judged": [
+    3,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "لله",
+   "passes": false
+  },
+  {
+   "item": 26,
+   "kind": "hit",
+   "group": "W",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "انك كنت منانا كريما اللهم اني اسيلك بديموميتك التي",
+   "passes": false
+  },
+  {
+   "item": 27,
+   "kind": "below the threshold",
+   "group": "L",
+   "judged": [
+    3,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "اي رب تري",
+   "passes": false
+  },
+  {
+   "item": 28,
+   "kind": "planted",
+   "group": "Kw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "بكل شيون اينعالم از معراج و مقامات منصوصه در ان و احكامي كه ورا ان فرض است در كل مقامات مثل اعتقاد بتوحيد واجب است و اعتقاد بمعراج ان حضرت بجسمه و لباسه و نعليه فرض و محقق است و اعتقاد بحديث و اراده از حميرا هم در اين مقام فرض است كه ساعت",
+   "passes": true
+  },
+  {
+   "item": 29,
+   "kind": "planted",
+   "group": "Pl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "زار و دويست سنه باين",
+   "passes": false
+  },
+  {
+   "item": 30,
+   "kind": "planted",
+   "group": "Gw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "الذينهم كانوا في ارضك هناك ليسرن في انفسهم بما حرك علي اسمايهم",
+   "passes": true
+  },
+  {
+   "item": 31,
+   "kind": "below the threshold",
+   "group": "Pw",
+   "judged": [
+    1,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "والثاني والثالث والرابع والخامس والسادس والسابع",
+   "passes": false
+  },
+  {
+   "item": 32,
+   "kind": "null copy",
+   "group": "L",
+   "judged": [
+    2,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "اين مظل",
+   "passes": false
+  },
+  {
+   "item": 33,
+   "kind": "null copy",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "بظهوره و ببطونه",
+   "passes": false
+  },
+  {
+   "item": 34,
+   "kind": "planted",
+   "group": "Kl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "و دعاي دوستان حق جل جلاله",
+   "passes": true
+  },
+  {
+   "item": 35,
+   "kind": "null copy",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "ومن كل",
+   "passes": false
+  },
+  {
+   "item": 36,
+   "kind": "null copy",
+   "group": "Pl",
+   "judged": [
+    3,
+    2
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "ما من نفس ت",
+   "passes": false
+  },
+  {
+   "item": 37,
+   "kind": "null copy",
+   "group": "L",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "له شريك في الع",
+   "passes": false
+  },
+  {
+   "item": 38,
+   "kind": "below the threshold",
+   "group": "Gw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "الحمد لله الذي",
+   "passes": false
+  },
+  {
+   "item": 39,
+   "kind": "below the threshold",
+   "group": "Kw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "من قوتك وعظمتك ورفعتك وديموميتك وسبوحيتك وقدوسيتك وما شهدت من اسمايك وامثالك",
+   "passes": false
+  },
+  {
+   "item": 40,
+   "kind": "below the threshold",
+   "group": "Pw",
+   "judged": [
+    0,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 41,
+   "kind": "null copy",
+   "group": "Gw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "من يظهره الله يبدل النار في",
+   "passes": false
+  },
+  {
+   "item": 42,
+   "kind": "genuine prose",
+   "group": "Gw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "وصل اليك هذا اللوح ان كنت جالسا قم و ان كنت راقدا فاستيقظ و ان كنت ماشيا",
+   "passes": true
+  },
+  {
+   "item": 43,
+   "kind": "below the threshold",
+   "group": "Kw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "علي الله وشهدا لله",
+   "passes": false
+  },
+  {
+   "item": 44,
+   "kind": "planted",
+   "group": "Gw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "الله و مظاهر امره و مطالع حكمه و مخازن وحيه و معادن علمه و تكون من الذين ما",
+   "passes": true
+  },
+  {
+   "item": 45,
+   "kind": "below the threshold",
+   "group": "Kl",
+   "judged": [
+    2,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "يصفها",
+   "passes": false
+  },
+  {
+   "item": 46,
+   "kind": "null copy",
+   "group": "L",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 47,
+   "kind": "null copy",
+   "group": "W",
+   "judged": [
+    2,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "فانا نقول ذوقوا من ذكرالله",
+   "passes": false
+  },
+  {
+   "item": 48,
+   "kind": "below the threshold",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "اله الا انا",
+   "passes": false
+  },
+  {
+   "item": 49,
+   "kind": "below the threshold",
+   "group": "W",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "لك الولايه و الابتهاج و لك العزه و الاجلال و لك القوه و الفضال و لك العطله و الناسوت و لك القدره و",
+   "passes": false
+  },
+  {
+   "item": 50,
+   "kind": "genuine prose",
+   "group": "L",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "و تسنيم",
+   "passes": false
+  },
+  {
+   "item": 51,
+   "kind": "planted",
+   "group": "Gl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "الي نفسك",
+   "passes": false
+  },
+  {
+   "item": 52,
+   "kind": "genuine prose",
+   "group": "W",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "بان يويدك في كل الاحوال و يقدر لك خير الدنيا و الاخره انه كان بعباده بصيرا انما البها عليك و علي من معك من الذينهم اقبلوا الي الوجه و كانوا باسم",
+   "passes": true
+  },
+  {
+   "item": 53,
+   "kind": "null copy",
+   "group": "Kl",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "ذلك ارسلنا فيه",
+   "passes": false
+  },
+  {
+   "item": 54,
+   "kind": "null copy",
+   "group": "Pw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "اشهد الله انه لا اله الا انا",
+   "passes": false
+  },
+  {
+   "item": 55,
+   "kind": "genuine prose",
+   "group": "Pw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "اجمعين فجزاك الله منا احسن الجزا و يعطيك ما يرضي به",
+   "passes": true
+  },
+  {
+   "item": 56,
+   "kind": "null copy",
+   "group": "Kl",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "في دين",
+   "passes": false
+  },
+  {
+   "item": 57,
+   "kind": "null copy",
+   "group": "Gl",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "في كل حين",
+   "passes": false
+  },
+  {
+   "item": 58,
+   "kind": "planted",
+   "group": "Pl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "عظم محروم ساخته ان",
+   "passes": false
+  },
+  {
+   "item": 59,
+   "kind": "below the threshold",
+   "group": "Gl",
+   "judged": [
+    2,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "جناب استاد",
+   "passes": false
+  },
+  {
+   "item": 60,
+   "kind": "genuine prose",
+   "group": "Pl",
+   "judged": [
+    2,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "ها الله",
+   "passes": false
+  },
+  {
+   "item": 61,
+   "kind": "null copy",
+   "group": "Gw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 62,
+   "kind": "below the threshold",
+   "group": "Kl",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "في دين",
+   "passes": false
+  },
+  {
+   "item": 63,
+   "kind": "null copy",
+   "group": "Kl",
+   "judged": [
+    2,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "حكيم قام",
+   "passes": false
+  },
+  {
+   "item": 64,
+   "kind": "below the threshold",
+   "group": "Pl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    3,
+    3
+   ],
+   "shared_run": "د الله ضايع ن",
+   "passes": false
+  },
+  {
+   "item": 65,
+   "kind": "below the threshold",
+   "group": "Gl",
+   "judged": [
+    3,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "علي عهد حضر لدي ال",
+   "passes": false
+  },
+  {
+   "item": 66,
+   "kind": "null copy",
+   "group": "Pw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 67,
+   "kind": "below the threshold",
+   "group": "L",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "ان المقصود لايه و بما ور",
+   "passes": false
+  },
+  {
+   "item": 68,
+   "kind": "hit",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "الله الرحمن الرحيم الملك القدوس السلام المومن المهيمن العزيز الجبار المتكبر",
+   "passes": false
+  },
+  {
+   "item": 69,
+   "kind": "genuine prose",
+   "group": "Kw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "علي من في الارضين و السموات سبحانك يا الهي تري ورقتي تمسكت بسدره ربوبيتك و نطقت بثنايك و اقبلت اليك اذ سمعت ندايك و ارسلت اليك كتابا فيه اعترفت بسلطانك و قدرتك و علوك و اقتدارك و سموك و استعلايك اسيلك يا",
+   "passes": true
+  },
+  {
+   "item": 70,
+   "kind": "null copy",
+   "group": "W",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "ومن",
+   "passes": false
+  },
+  {
+   "item": 71,
+   "kind": "genuine prose",
+   "group": "Gl",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "نه المهيمن علي من في ا",
+   "passes": true
+  },
+  {
+   "item": 72,
+   "kind": "below the threshold",
+   "group": "Kw",
+   "judged": [
+    2,
+    2
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "قرت عيناك بطرف المشرقه من شموس العصمه التي لاحت عن صبح هيكل التوحيد",
+   "passes": false
+  },
+  {
+   "item": 73,
+   "kind": "planted",
+   "group": "Kw",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "قد ابدعت كل ما يمكن ان تبدع بمشيتك لا من شي والا ليلزمنني فوادي بالاقرار للتعطيل عن مواقع امرك والتحويل عن مظاهر بدعك فسبحانك سبحانك علي ما كنت مقرا بوحدانيتك موقن بخلقك ومملكتك لكن لا اقترن بك لانه في صقع",
+   "passes": true
+  },
+  {
+   "item": 74,
+   "kind": "planted",
+   "group": "L",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "نقطه اولي روح ما سواه فد",
+   "passes": true
+  },
+  {
+   "item": 75,
+   "kind": "below the threshold",
+   "group": "Gw",
+   "judged": [
+    1,
+    1
+   ],
+   "highest_null_of_group": [
+    2,
+    2
+   ],
+   "shared_run": "",
+   "passes": false
+  },
+  {
+   "item": 76,
+   "kind": "planted",
+   "group": "W",
+   "judged": [
+    3,
+    3
+   ],
+   "highest_null_of_group": [
+    2,
+    1
+   ],
+   "shared_run": "انا بشرنا الكل بيوم الله و لقايه و اذا اتي اليوم و ظهر ما هو المستور",
+   "passes": true
+  }
+ ]
+}

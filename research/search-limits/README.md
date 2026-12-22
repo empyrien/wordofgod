@@ -2,11 +2,11 @@
 
 Suppose a readable passage were hidden in one of the texts of the Báb or Bahá’u’lláh under a simple rule of position: every seventh letter, every thirtieth word, the third word of each paragraph. Would we have found it? This study tried 1,424 such rules on all 12,309 texts in the collection. It first measured what the search can find, by planting real passages and looking for them.
 
-**Result: no hidden passage has been shown. Out of 1.5 billion streams, two stretches passed the threshold. Both read the changing words of a formula that a prayer of the Báb repeats in the open. In an exactly typed text, a passage of 40 to 65 letters would have been found 95 times in 100 under every letter rule. Word rules need 30 to 60 words, and some need more.**
+**Result: no hidden passage has been shown. Out of 1.5 billion streams, two stretches passed the threshold. Both follow a formula that a prayer of the Báb repeats in the open, and neither passed the test with two blind readers. The only connected words in them are the formula itself. In an exactly typed text, a passage of 38 to 66 letters, depending on author, language and rule, would have been found 95 times in 100 under each family of letter rules. Word rules need 30 to 60 words, and some need more.**
 
 - **The limits depend on exact copying.** If one letter in a thousand of the text was dropped or added, a passage at wide letter skips would mostly be missed.
 - **Most texts are too short for the wider rules.** A passage of 51 letters at every hundredth letter fits in 734 of the 12,309 texts.
-- **Blind readers have not yet judged the two stretches.** The [kit](blind-kit.csv) for them is ready.
+- **The readers were language models.** Both were the same model, so they can share a mistake. No person has read the stretches.
 
 ## What the search can find
 
@@ -29,14 +29,14 @@ The longest passages planted had 100 letters or 60 words. Where that was not eno
 
 | Rule | Exact | One unit in ten wrong | Slips in copying |
 | --- | ---: | ---: | ---: |
-| Every k-th letter | 99% | 88% | 36% |
+| Every k-th letter | 99% | 88% | 35% |
 | Every k-th word | 96% | 89% | 31% |
 | Paragraphs, letters | 99% | 89% | not tested |
-| Paragraphs, words | 84% | 62% | not tested |
+| Paragraphs, words | 84% | 63% | not tested |
 | Key word, letters | 99% | 89% | 97% |
 | Key word, words | 85% | 64% | 41% |
 | Growing steps, letters | 99% | 86% | 52% |
-| Growing steps, words | 96% | 89% | 26% |
+| Growing steps, words | 96% | 89% | 27% |
 
 “Slips” means that one letter in 1,000, or one word in 200, was dropped or added in the whole text. Each slip moves everything after it. At every 2nd to 10th letter 99% are still found, at every 151st to 400th only 12%. The true rate of slips in these typed texts is not known.
 
@@ -65,7 +65,7 @@ All curves are in [`power.csv`](power.csv) and [`limits.json`](limits.json).
 | Growing steps, letters | 284,418,686 | 28.53 | 21.52 | 0 | none |
 | Growing steps, words | 82,946,636 | 27.92 | 17.78 | 0 | none |
 
-A stream is one rule, in one direction, from one starting place, in one text. “Open” means that the program did not class the stretch as a refrain, an alphabet or a list. Every refrain or list over a threshold is in a text of the Báb. [`stretches.csv`](stretches.csv) has every stretch with a score of 14 or more.
+A stream is one path that a rule can take through a text, in one direction. Two starting places on the same path count once, since the best stretch anywhere on it is taken. “Open” means that the program did not class the stretch as a refrain, an alphabet or a list. Every refrain or list over a threshold is in a text of the Báb. [`stretches.csv`](stretches.csv) has every stretch with a score of 14 or more.
 
 ### The two stretches
 
@@ -81,7 +81,7 @@ A stream is one rule, in one direction, from one starting place, in one text. �
 - **BB00011.** The paragraph repeats «وحدك لا اله الا انت وانت …», “You alone, there is no god but You, and You are …”. The formula has seven words, and the seventh is a new name of God each time. Every seventh word gives the list of names. The list is what the prayer says openly. Part of it, from «الملك القدوس السلام» to «المتكبر», follows the order of Qur’án 59:23.
 - **BB00161.** The prayer repeats a formula of 30 or 31 words. At every 30th word, read backward, the rule first walks through the formula, one word further each time. It crosses other sentences. Then it stays at one place of the formula, where an adjective changes.
 
-The last two rows of the table were worked out after the stretches had been seen. They describe, and they removed nothing. Both stretches are in the kit. [`candidates.csv`](candidates.csv) has the words as written and the place of each one.
+The last two rows of the table were worked out after the stretches had been seen. They describe, and they removed nothing. [`candidates.csv`](candidates.csv) has the words as written and the place of each one.
 
 ### Real order against copies
 
@@ -114,9 +114,26 @@ The [plan](plan.md) was committed before any real stream was scored (`ce6142f4`)
 - **Growing steps** were followed for at most 120 letters or 60 words from each start.
 - **Manuscripts.** No page was looked at. Work and wording are by a language model. No person has checked them.
 
-## For the readers
+## Blind reading
 
-[`blind-kit.csv`](blind-kit.csv) has 76 strings in random order: the 2 hits, 24 stretches below the threshold, 26 from null copies, 16 planted passages as the program recovered them, and 8 pieces of genuine prose. The [instructions](reader-instructions.md) go with it. The [key](blind-kit-key.json) is separate and should stay closed until the answers are in. The plan says what would count as a passage.
+[`blind-kit.csv`](blind-kit.csv) has 76 strings in random order: the 2 hits, 24 stretches below the threshold, 26 from null copies, 16 planted passages as the program recovered them, and 8 pieces of genuine prose. Two readers (Claude Opus, each in a fresh session) had only the kit and the [instructions](reader-instructions.md). They judged every string from 0 (nothing) to 3 (a connected phrase or sentence). The way of scoring them, [`readers.py`](readers.py), was committed before any answer existed (`f8fcd850`). The answers are in [`reader-a.csv`](reader-a.csv) and [`reader-b.csv`](reader-b.csv), the scores in [`readers.json`](readers.json).
+
+| Kind | Strings | Judged 3 by A / B | Judged 2 by A / B | Pass the plan's rule |
+| --- | ---: | ---: | ---: | ---: |
+| Genuine prose | 8 | 7 / 8 | 1 / 0 | 6 |
+| Planted passages | 16 | 16 / 16 | 0 / 0 | 12 |
+| **The two hits** | 2 | 0 / 0 | 1 / 1 | **0** |
+| Below the threshold | 24 | 7 / 3 | 9 / 11 | 1 |
+| Null copies | 26 | 1 / 2 | 12 / 8 | 0 |
+
+The rule: both readers must write out the same run of four words, or three when they divide letters themselves, and each must judge the string higher than every null stretch of its group.
+
+- **BB00011** was judged 1 by both, as a list of divine names.
+- **BB00161** was judged 2 by both. They wrote out the same run, «انك كنت منانا كريما اللهم اني اسيلك بديموميتك التي», “You are bounteous, generous. O God, I ask You by Your permanence, which …”. It is the formula itself: the rule reads it one word further at each repetition. This one failed narrowly, because reader A gave 2 to a null stretch of the group as well.
+- **One stretch below the threshold passed.** It is BB00003 at every 29th word, backward (score 22.23 against 27.26). By the plan it cannot become a hit. It reads well for a plain reason. The text repeats «قل ان كل … ما خلق و يخلق من … من يظهره الله افلا …» with a new subject each time, in about 30 words. A step of 29 falls one word further on in the next repetition, and so spells the open sentence again.
+- **Short strings read easily.** The readers gave 2 or 3 to 13 and 10 of the 26 null stretches. A readable string of about 15 letters is therefore no evidence of anything.
+- **The rule is strict.** It also turned away four planted passages and two pieces of prose, though the readers gave them 3 in all cases but one.
+- **What the readers knew.** Both said that the project's own notes, loaded with every session, mention comparing readings with shuffled words and genuine prose. Both recognised the style as Bábí and Bahá’í. Neither traced a string to a text.
 
 ## Rerun
 
@@ -136,6 +153,7 @@ python3 -B analyse.py WORK hits
 python3 -B kit.py WORK
 python3 -B after.py WORK
 python3 -B check.py WORK real.tsv
+python3 -B readers.py reader-a.csv reader-b.csv
 ```
 
 `check.py` tests in Python that the stretches stand where their rules say. All 7,202 that it can test do. It does not test diagonals and verses. [`frozen.sha256`](frozen.sha256) has the hashes of the code before the real run.

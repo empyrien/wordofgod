@@ -184,3 +184,9 @@ The real streams of all folds were scored once, with the code of commit `731ecc9
 - [`after.py`](after.py) measures how far a stretch of words fills the changing place of a repeated formula. It decides nothing. Both hits stay hits and are in the kit.
 - **What the comparison missed.** The null copies cut texts into phrases of 2 to 12 words and move them. That breaks a formula whose one changing word recurs at an exact distance. The control rules did not show the gap, because they begin at every 121st word and such formulas are shorter. So the rate of false alarms of .01 is not met for word skips in litanies.
 - Copies 1 to 10 kept their G rows from the code before Addendum C. Copy 1 was run again in full with the final code. All its stretches of 14 or more are the same. Scores of G in words differ in class for 227 texts, none above 11.1. Of the 896 open G stretches in words of the ten copies, 3 would now be lists. The highest is 16.03, so the threshold of that group could move by a small fraction of a point.
+
+## Addendum F, 21 December 2026: the blind readings
+
+The scoring of the readings, [`readers.py`](readers.py), was committed as `f8fcd850` before any answer existed. It sets in numbers what the plan says in words: both readers' longest runs must share four words in a row, or three for letters, and each reader must judge the string higher than every null stretch of its group.
+
+Two readers (Claude Opus, fresh sessions, one of them working from the last string to the first) had copies of the kit and the instructions, and nothing else from this study. Neither hit passed. BB00161 failed on one point only: reader A gave it 2, and gave 2 to a null stretch as well. The plan foresaw that stretches below the threshold cannot become hits. One of them, BB00003 at every 29th word, passed the readers' rule. Its place in the text was looked at afterwards, and the README says why it reads well.
