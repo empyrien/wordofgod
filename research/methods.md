@@ -1,12 +1,12 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1704 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 4 | 49 | 11 | 7 | 0 | 6 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
-| Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
+| Letter skips, paragraph endings and repeating keys | 15 | 70 | 2 | 4 | 0 | 37 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 30 | 9 | 43 | 13 | 0 | 101 |
 | Abjad totals, divisibility and periodicity | 19 | 53 | 24 | 6 | 0 | 68 |
@@ -693,6 +693,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **No reliable support.** [Does an independent word pair require the same interval and route?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/command.md) No confirming extension. A second passage supports twenty as kāf but supplies no independent pair for the full procedure. Descriptive comparison. Zero established new pairs.
 
 - **No reliable support.** [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) 107 correct against 109. The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies. No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
+
+- **No reliable support.** [Do letters at fixed skips, set places in paragraphs, key-word steps or growing steps spell a hidden passage in any text?](https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md) No stretch passed in 12,309 texts. Planted passages of 38 to 66 letters are found 95 times in 100 if the text is typed exactly. If one letter in 1,000 is dropped or added, 100 letters at a fixed skip are found 35 times in 100. No open stretch over the threshold in the four letter groups. Planned false-alarm rate .00125 a group. 1.34 billion letter streams. Thresholds from 20 rearranged copies of every text, checked on 10 more copies and on rules nobody would propose. Letter skips of 2 to 400. Room for 51 letters at every 100th letter in 734 texts.
+
+- **No reliable support.** [Do words at fixed skips, set places in paragraphs, key-word steps or growing steps give a hidden passage in any text?](https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md) Two stretches passed the threshold, neither passed the blind readers. BB00011 at every 7th word gives the changing name in «وحدك لا اله الا انت وانت …». BB00161 at every 30th word, backward, follows a formula of 30 or 31 words. Scores 43.94 and 28.53 against 27.26. The copies break such formulas, so the planned false-alarm rate does not hold for word skips in litanies. 182 million word streams, word skips of 2 to 120. Every k-th word: 95 in 100 found from 28 words (Bahá’u’lláh, Arabic), 90 in 100 at 60 words (the Báb, Arabic). Two readings of 76 strings by the same model: both hits 0 of 2, planted passages 12 of 16, rearranged copies 0 of 26.
 
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 

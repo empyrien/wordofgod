@@ -22452,5 +22452,35 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "How long a hidden passage must be to escape a search of every text",
+    "note": "A null result covers these rules in these typed texts, for passages of the stated length or longer. It does not cover other rules, a changed alphabet, or the lines and pages of manuscripts.",
+    "rows": [
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Do letters at fixed skips, set places in paragraphs, key-word steps or growing steps spell a hidden passage in any text?",
+        "outcome": "No stretch passed in 12,309 texts",
+        "observation": "Planted passages of 38 to 66 letters are found 95 times in 100 if the text is typed exactly. If one letter in 1,000 is dropped or added, 100 letters at a fixed skip are found 35 times in 100.",
+        "significance": "No open stretch over the threshold in the four letter groups. Planned false-alarm rate .00125 a group",
+        "statistic": "1.34 billion letter streams. Thresholds from 20 rearranged copies of every text, checked on 10 more copies and on rules nobody would propose. Letter skips of 2 to 400. Room for 51 letters at every 100th letter in 734 texts.",
+        "prior": "Rules, folds and threshold formula fixed before any real stream was scored. Two later changes to the score used rearranged copies only.",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Do words at fixed skips, set places in paragraphs, key-word steps or growing steps give a hidden passage in any text?",
+        "outcome": "Two stretches passed the threshold, neither passed the blind readers",
+        "observation": "BB00011 at every 7th word gives the changing name in «وحدك لا اله الا انت وانت …». BB00161 at every 30th word, backward, follows a formula of 30 or 31 words.",
+        "significance": "Scores 43.94 and 28.53 against 27.26. The copies break such formulas, so the planned false-alarm rate does not hold for word skips in litanies",
+        "statistic": "182 million word streams, word skips of 2 to 120. Every k-th word: 95 in 100 found from 28 words (Bahá’u’lláh, Arabic), 90 in 100 at 60 words (the Báb, Arabic). Two readings of 76 strings by the same model: both hits 0 of 2, planted passages 12 of 16, rearranged copies 0 of 26.",
+        "prior": "Rules, folds, threshold formula and the readers’ test fixed beforehand. The measure of repeated formulas was added after the hits were seen.",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md"
+      }
+    ]
   }
 ]
