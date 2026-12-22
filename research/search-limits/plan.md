@@ -162,3 +162,17 @@ In all of the first ten null copies the highest word-skip score came from one te
 Since then `scan.c` counts endings without the separately typed و: a stretch is a List if at least 55% of its other words end in the same letter. The longest rules are now started first, which changes no score. The W, P and K rows of copies 1 to 10 were made again with the new code, and copies 11 to 30 were made with it alone. The class can also touch the group G in words. Whether it does in copies 1 to 10 is checked and reported in the README. Still no real stream had been scored since the freeze.
 
 This is the last change to the score.
+
+## Addendum D, 21 December 2026: thresholds, calibration and power, before the real streams
+
+Made from the null copies, the control rules and the plants, with the code of commit `cfef944b`: [`thresholds.json`](thresholds.json), [`calibration.json`](calibration.json), [`power.csv`](power.csv), [`limits.json`](limits.json), [`room.json`](room.json).
+
+| Group | L | W | P letters | P words | K letters | K words | G letters | G words |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Threshold | 27.33 | 27.26 | 24.23 | 32.92 | 26.73 | 38.77 | 28.53 | 27.92 |
+
+**Calibration.** In the ten held-out copies, the number of texts at the three looser scores is close to the number predicted in every group. Under the control rules, in the real order, no text passes a threshold in any group. In the held-out copies one text does, in the group P in words: BB00016 on the diagonal, 33.70 against 32.92. It also passes the text's own bar. The whole search should give .1 such texts in ten copies, so one has probability about .1. The plan calls a group failed at more than one. None failed, but a hit in P in words would deserve more doubt than the others.
+
+**Added.** [`check.py`](check.py) tests, apart from `scan.c`, that the stretches of an output file stand at the places their rules select. It changes nothing.
+
+The real streams of all folds are scored next, once, with `run.py … real`.
