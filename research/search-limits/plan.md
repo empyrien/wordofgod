@@ -176,3 +176,11 @@ Made from the null copies, the control rules and the plants, with the code of co
 **Added.** [`check.py`](check.py) tests, apart from `scan.c`, that the stretches of an output file stand at the places their rules select. It changes nothing.
 
 The real streams of all folds are scored next, once, with `run.py … real`.
+
+## Addendum E, 21 December 2026: after the real streams
+
+The real streams of all folds were scored once, with the code of commit `731ecc94`. Two stretches passed, both in the group W. Written after they were seen, and marked so:
+
+- [`after.py`](after.py) measures how far a stretch of words fills the changing place of a repeated formula. It decides nothing. Both hits stay hits and are in the kit.
+- **What the comparison missed.** The null copies cut texts into phrases of 2 to 12 words and move them. That breaks a formula whose one changing word recurs at an exact distance. The control rules did not show the gap, because they begin at every 121st word and such formulas are shorter. So the rate of false alarms of .01 is not met for word skips in litanies.
+- Copies 1 to 10 kept their G rows from the code before Addendum C. Copy 1 was run again in full with the final code. All its stretches of 14 or more are the same. Scores of G in words differ in class for 227 texts, none above 11.1. Of the 896 open G stretches in words of the ten copies, 3 would now be lists. The highest is 16.03, so the threshold of that group could move by a small fraction of a point.
