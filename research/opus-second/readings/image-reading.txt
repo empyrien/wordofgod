@@ -1,0 +1,12 @@
+Independently inspect nine small manuscript details in Arabic script. This is a visual collation of point placement. Please read all nine numbered PNG files below using Read with the filenames shown. Do not use any other file or method, and do not change files. For each, examine the indicated ع / غ form in the main word of that image. If two words are partly visible, use the form type shown: initial = the character at the beginning (right edge) of the specified word group, middle = that character joined from the preceding letter. Report a visible upper letter point as ghayn, no upper point as ayn, and an ambiguous, clipped, or unidentifiable case as unclear. Judge ink only. Distinguish a point belonging to the adjacent word or another line, a shadda, and any other detached mark. Do not correct or complete the text from customary wording. Do not assume any distribution of answers. In case of doubt use unclear. Return only plain TSV text with no fences, one row per item in order. Use this exact header and a short observation about location in each reason field:
+id	reading	reason
+Use only ghayn, ayn or unclear for reading. These are the nine files:
+150a884.png middle
+2aba26a.png initial
+47bec15.png middle
+719e715.png initial
+7d226a7.png middle
+b64e564.png initial
+d73a2a1.png middle
+d9c6f07.png middle
+e97974f.png middle
