@@ -1,0 +1,1185 @@
+{
+  "predictions": {
+    "proposed": 114,
+    "seen": 196,
+    "differences": {
+      "19": 177,
+      "95": 101,
+      "100": 96,
+      "114": 82
+    },
+    "matches": 0
+  },
+  "chambers": [
+    {
+      "region": "I",
+      "location": "head",
+      "name": "الله",
+      "marks": 2,
+      "predicted": 12,
+      "types": 7,
+      "occurrences": 32,
+      "difference": 20,
+      "earth": 49,
+      "sky": 49,
+      "area": 234774.78,
+      "proportional": 30.0261
+    },
+    {
+      "region": "II",
+      "location": "center",
+      "name": "محمد",
+      "marks": 3,
+      "predicted": 18,
+      "types": 2,
+      "occurrences": 60,
+      "difference": 42,
+      "earth": 60,
+      "sky": 60,
+      "area": 435837.111,
+      "proportional": 55.7406
+    },
+    {
+      "region": "III",
+      "location": "right",
+      "name": "علي",
+      "marks": 3,
+      "predicted": 18,
+      "types": 8,
+      "occurrences": 13,
+      "difference": -5,
+      "earth": 13,
+      "sky": 13,
+      "area": 101562.854,
+      "proportional": 12.9892
+    },
+    {
+      "region": "IV",
+      "location": "left",
+      "name": "فاطمة",
+      "marks": 3,
+      "predicted": 18,
+      "types": 2,
+      "occurrences": 11,
+      "difference": -7,
+      "earth": 11,
+      "sky": 11,
+      "area": 105282.707,
+      "proportional": 13.4649
+    },
+    {
+      "region": "V",
+      "location": "lower right",
+      "name": "حسن",
+      "marks": 4,
+      "predicted": 24,
+      "types": 2,
+      "occurrences": 39,
+      "difference": 15,
+      "earth": 39,
+      "sky": 39,
+      "area": 330927.645,
+      "proportional": 42.3234
+    },
+    {
+      "region": "VI",
+      "location": "lower left",
+      "name": "حسين",
+      "marks": 4,
+      "predicted": 24,
+      "types": 1,
+      "occurrences": 41,
+      "difference": 17,
+      "earth": 41,
+      "sky": 41,
+      "area": 324142.793,
+      "proportional": 41.4557
+    }
+  ],
+  "vertical": [
+    52,
+    92,
+    52
+  ],
+  "crossed": [
+    50,
+    92,
+    54
+  ],
+  "labels": {
+    "head": 66,
+    "center": 92,
+    "right": 110,
+    "left": 135,
+    "lower right": 118,
+    "lower left": 128
+  },
+  "names_after_deletion": [
+    {
+      "name": "الله",
+      "position": 1,
+      "removed": "ا",
+      "remaining": "لله",
+      "target": [
+        65,
+        66,
+        65
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "الله",
+      "position": 2,
+      "removed": "ل",
+      "remaining": "اله",
+      "target": [
+        36,
+        66,
+        36
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "الله",
+      "position": 3,
+      "removed": "ل",
+      "remaining": "اله",
+      "target": [
+        36,
+        66,
+        36
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "الله",
+      "position": 4,
+      "removed": "ه",
+      "remaining": "الل",
+      "target": [
+        61,
+        66,
+        61
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "محمد",
+      "position": 1,
+      "removed": "م",
+      "remaining": "حمد",
+      "target": [
+        52,
+        92,
+        52
+      ],
+      "observed": true,
+      "among_720": 16
+    },
+    {
+      "name": "محمد",
+      "position": 2,
+      "removed": "ح",
+      "remaining": "ممد",
+      "target": [
+        84,
+        92,
+        84
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "محمد",
+      "position": 3,
+      "removed": "م",
+      "remaining": "محد",
+      "target": [
+        52,
+        92,
+        52
+      ],
+      "observed": true,
+      "among_720": 16
+    },
+    {
+      "name": "محمد",
+      "position": 4,
+      "removed": "د",
+      "remaining": "محم",
+      "target": [
+        88,
+        92,
+        88
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "علي",
+      "position": 1,
+      "removed": "ع",
+      "remaining": "لي",
+      "target": [
+        40,
+        110,
+        40
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "علي",
+      "position": 2,
+      "removed": "ل",
+      "remaining": "عي",
+      "target": [
+        80,
+        110,
+        80
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "علي",
+      "position": 3,
+      "removed": "ي",
+      "remaining": "عل",
+      "target": [
+        100,
+        110,
+        100
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "فاطمة",
+      "position": 1,
+      "removed": "ف",
+      "remaining": "اطمة",
+      "target": [
+        55,
+        135,
+        55
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "فاطمة",
+      "position": 2,
+      "removed": "ا",
+      "remaining": "فطمة",
+      "target": [
+        134,
+        135,
+        134
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "فاطمة",
+      "position": 3,
+      "removed": "ط",
+      "remaining": "فامة",
+      "target": [
+        126,
+        135,
+        126
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "فاطمة",
+      "position": 4,
+      "removed": "م",
+      "remaining": "فاطة",
+      "target": [
+        95,
+        135,
+        95
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "فاطمة",
+      "position": 5,
+      "removed": "ة",
+      "remaining": "فاطم",
+      "target": [
+        130,
+        135,
+        130
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسن",
+      "position": 1,
+      "removed": "ح",
+      "remaining": "سن",
+      "target": [
+        110,
+        118,
+        110
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسن",
+      "position": 2,
+      "removed": "س",
+      "remaining": "حن",
+      "target": [
+        58,
+        118,
+        58
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسن",
+      "position": 3,
+      "removed": "ن",
+      "remaining": "حس",
+      "target": [
+        68,
+        118,
+        68
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسين",
+      "position": 1,
+      "removed": "ح",
+      "remaining": "سين",
+      "target": [
+        120,
+        128,
+        120
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسين",
+      "position": 2,
+      "removed": "س",
+      "remaining": "حين",
+      "target": [
+        68,
+        128,
+        68
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسين",
+      "position": 3,
+      "removed": "ي",
+      "remaining": "حسن",
+      "target": [
+        118,
+        128,
+        118
+      ],
+      "observed": false,
+      "among_720": 0
+    },
+    {
+      "name": "حسين",
+      "position": 4,
+      "removed": "ن",
+      "remaining": "حسي",
+      "target": [
+        78,
+        128,
+        78
+      ],
+      "observed": false,
+      "among_720": 0
+    }
+  ],
+  "pairings": [
+    {
+      "pairs": [
+        [
+          "I",
+          "II"
+        ],
+        [
+          "III",
+          "IV"
+        ],
+        [
+          "V",
+          "VI"
+        ]
+      ],
+      "sums": [
+        92,
+        24,
+        80
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "II"
+        ],
+        [
+          "III",
+          "V"
+        ],
+        [
+          "IV",
+          "VI"
+        ]
+      ],
+      "sums": [
+        92,
+        52,
+        52
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "II"
+        ],
+        [
+          "III",
+          "VI"
+        ],
+        [
+          "IV",
+          "V"
+        ]
+      ],
+      "sums": [
+        92,
+        54,
+        50
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "III"
+        ],
+        [
+          "II",
+          "IV"
+        ],
+        [
+          "V",
+          "VI"
+        ]
+      ],
+      "sums": [
+        45,
+        71,
+        80
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "III"
+        ],
+        [
+          "II",
+          "V"
+        ],
+        [
+          "IV",
+          "VI"
+        ]
+      ],
+      "sums": [
+        45,
+        99,
+        52
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "III"
+        ],
+        [
+          "II",
+          "VI"
+        ],
+        [
+          "IV",
+          "V"
+        ]
+      ],
+      "sums": [
+        45,
+        101,
+        50
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "II",
+          "III"
+        ],
+        [
+          "V",
+          "VI"
+        ]
+      ],
+      "sums": [
+        43,
+        73,
+        80
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "II",
+          "V"
+        ],
+        [
+          "III",
+          "VI"
+        ]
+      ],
+      "sums": [
+        43,
+        99,
+        54
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "II",
+          "VI"
+        ],
+        [
+          "III",
+          "V"
+        ]
+      ],
+      "sums": [
+        43,
+        101,
+        52
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "V"
+        ],
+        [
+          "II",
+          "III"
+        ],
+        [
+          "IV",
+          "VI"
+        ]
+      ],
+      "sums": [
+        71,
+        73,
+        52
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "V"
+        ],
+        [
+          "II",
+          "IV"
+        ],
+        [
+          "III",
+          "VI"
+        ]
+      ],
+      "sums": [
+        71,
+        71,
+        54
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "V"
+        ],
+        [
+          "II",
+          "VI"
+        ],
+        [
+          "III",
+          "IV"
+        ]
+      ],
+      "sums": [
+        71,
+        101,
+        24
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "VI"
+        ],
+        [
+          "II",
+          "III"
+        ],
+        [
+          "IV",
+          "V"
+        ]
+      ],
+      "sums": [
+        73,
+        73,
+        50
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "VI"
+        ],
+        [
+          "II",
+          "IV"
+        ],
+        [
+          "III",
+          "V"
+        ]
+      ],
+      "sums": [
+        73,
+        71,
+        52
+      ]
+    },
+    {
+      "pairs": [
+        [
+          "I",
+          "VI"
+        ],
+        [
+          "II",
+          "V"
+        ],
+        [
+          "III",
+          "IV"
+        ]
+      ],
+      "sums": [
+        73,
+        99,
+        24
+      ]
+    }
+  ],
+  "occurrences_in_15": 1,
+  "permutations_named": 16,
+  "equal_sides": 48,
+  "possible_fixed_pairs": [
+    [
+      52,
+      92,
+      52
+    ],
+    [
+      50,
+      92,
+      54
+    ],
+    [
+      54,
+      92,
+      50
+    ],
+    [
+      52,
+      92,
+      52
+    ]
+  ],
+  "left_share_by_area": [
+    0.508991863,
+    0.494821281
+  ],
+  "tie_references": {
+    "equal": 0.078051172,
+    "by_area": 0.077997662,
+    "balanced_equal": 0.201080642,
+    "balanced_area": 0.201319732
+  },
+  "shifts": [
+    {
+      "sector": "I",
+      "change": -1,
+      "sums": [
+        52,
+        91,
+        52
+      ]
+    },
+    {
+      "sector": "I",
+      "change": 1,
+      "sums": [
+        52,
+        93,
+        52
+      ]
+    },
+    {
+      "sector": "II",
+      "change": -1,
+      "sums": [
+        52,
+        91,
+        52
+      ]
+    },
+    {
+      "sector": "II",
+      "change": 1,
+      "sums": [
+        52,
+        93,
+        52
+      ]
+    },
+    {
+      "sector": "III",
+      "change": -1,
+      "sums": [
+        52,
+        92,
+        51
+      ]
+    },
+    {
+      "sector": "III",
+      "change": 1,
+      "sums": [
+        52,
+        92,
+        53
+      ]
+    },
+    {
+      "sector": "IV",
+      "change": -1,
+      "sums": [
+        51,
+        92,
+        52
+      ]
+    },
+    {
+      "sector": "IV",
+      "change": 1,
+      "sums": [
+        53,
+        92,
+        52
+      ]
+    },
+    {
+      "sector": "V",
+      "change": -1,
+      "sums": [
+        52,
+        92,
+        51
+      ]
+    },
+    {
+      "sector": "V",
+      "change": 1,
+      "sums": [
+        52,
+        92,
+        53
+      ]
+    },
+    {
+      "sector": "VI",
+      "change": -1,
+      "sums": [
+        51,
+        92,
+        52
+      ]
+    },
+    {
+      "sector": "VI",
+      "change": 1,
+      "sums": [
+        53,
+        92,
+        52
+      ]
+    }
+  ],
+  "reassignments": [
+    {
+      "origin": "I",
+      "destination": "II",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "I",
+      "destination": "III",
+      "sums": [
+        52,
+        91,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "I",
+      "destination": "IV",
+      "sums": [
+        53,
+        91,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "I",
+      "destination": "V",
+      "sums": [
+        52,
+        91,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "I",
+      "destination": "VI",
+      "sums": [
+        53,
+        91,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "II",
+      "destination": "I",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "II",
+      "destination": "III",
+      "sums": [
+        52,
+        91,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "II",
+      "destination": "IV",
+      "sums": [
+        53,
+        91,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "II",
+      "destination": "V",
+      "sums": [
+        52,
+        91,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "II",
+      "destination": "VI",
+      "sums": [
+        53,
+        91,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "III",
+      "destination": "I",
+      "sums": [
+        52,
+        93,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "III",
+      "destination": "II",
+      "sums": [
+        52,
+        93,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "III",
+      "destination": "IV",
+      "sums": [
+        53,
+        92,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "III",
+      "destination": "V",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "III",
+      "destination": "VI",
+      "sums": [
+        53,
+        92,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "IV",
+      "destination": "I",
+      "sums": [
+        51,
+        93,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "IV",
+      "destination": "II",
+      "sums": [
+        51,
+        93,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "IV",
+      "destination": "III",
+      "sums": [
+        51,
+        92,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "IV",
+      "destination": "V",
+      "sums": [
+        51,
+        92,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "IV",
+      "destination": "VI",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "V",
+      "destination": "I",
+      "sums": [
+        52,
+        93,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "V",
+      "destination": "II",
+      "sums": [
+        52,
+        93,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "V",
+      "destination": "III",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "V",
+      "destination": "IV",
+      "sums": [
+        53,
+        92,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "V",
+      "destination": "VI",
+      "sums": [
+        53,
+        92,
+        51
+      ],
+      "balance": false
+    },
+    {
+      "origin": "VI",
+      "destination": "I",
+      "sums": [
+        51,
+        93,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "VI",
+      "destination": "II",
+      "sums": [
+        51,
+        93,
+        52
+      ],
+      "balance": false
+    },
+    {
+      "origin": "VI",
+      "destination": "III",
+      "sums": [
+        51,
+        92,
+        53
+      ],
+      "balance": false
+    },
+    {
+      "origin": "VI",
+      "destination": "IV",
+      "sums": [
+        52,
+        92,
+        52
+      ],
+      "balance": true
+    },
+    {
+      "origin": "VI",
+      "destination": "V",
+      "sums": [
+        51,
+        92,
+        53
+      ],
+      "balance": false
+    }
+  ],
+  "surviving_moves": 6,
+  "surviving_shifts": 0,
+  "surviving_swaps": 3
+}
