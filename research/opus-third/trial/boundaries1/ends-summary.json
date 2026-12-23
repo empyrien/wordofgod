@@ -1,0 +1,237 @@
+{
+ "additional": [
+  {
+   "all_ten": 0,
+   "any_prefix": 1,
+   "endpoints": 1,
+   "full_both": 1,
+   "in_place": 9,
+   "queries": 1,
+   "records": 1,
+   "source": [
+    "ab",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 9
+  },
+  {
+   "all_ten": 8,
+   "any_prefix": 12,
+   "endpoints": 13,
+   "full_both": 13,
+   "in_place": 105,
+   "queries": 10,
+   "records": 9,
+   "source": [
+    "primary",
+    "held",
+    "constituent"
+   ],
+   "sum_prefix": 103
+  },
+  {
+   "all_ten": 3,
+   "any_prefix": 10,
+   "endpoints": 11,
+   "full_both": 11,
+   "in_place": 84,
+   "queries": 8,
+   "records": 9,
+   "source": [
+    "primary",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 81
+  },
+  {
+   "all_ten": 1,
+   "any_prefix": 3,
+   "endpoints": 3,
+   "full_both": 3,
+   "in_place": 20,
+   "queries": 3,
+   "records": 3,
+   "source": [
+    "primary",
+    "held",
+    "supports overlap"
+   ],
+   "sum_prefix": 19
+  }
+ ],
+ "assured": [
+  {
+   "all_ten": 1,
+   "any_prefix": 2,
+   "endpoints": 2,
+   "full_both": 2,
+   "in_place": 19,
+   "queries": 2,
+   "records": 1,
+   "source": [
+    "ab",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 19
+  },
+  {
+   "all_ten": 9,
+   "any_prefix": 17,
+   "endpoints": 18,
+   "full_both": 18,
+   "in_place": 141,
+   "queries": 10,
+   "records": 10,
+   "source": [
+    "primary",
+    "held",
+    "constituent"
+   ],
+   "sum_prefix": 136
+  },
+  {
+   "all_ten": 3,
+   "any_prefix": 10,
+   "endpoints": 11,
+   "full_both": 11,
+   "in_place": 84,
+   "queries": 8,
+   "records": 9,
+   "source": [
+    "primary",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 81
+  },
+  {
+   "all_ten": 3,
+   "any_prefix": 11,
+   "endpoints": 12,
+   "full_both": 12,
+   "in_place": 92,
+   "queries": 7,
+   "records": 11,
+   "source": [
+    "primary",
+    "held",
+    "supports overlap"
+   ],
+   "sum_prefix": 83
+  }
+ ],
+ "direct": [
+  {
+   "all_ten": 1,
+   "any_prefix": 1,
+   "endpoints": 1,
+   "full_both": 1,
+   "in_place": 10,
+   "queries": 1,
+   "records": 1,
+   "source": [
+    "ab",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 10
+  },
+  {
+   "all_ten": 1,
+   "any_prefix": 5,
+   "endpoints": 5,
+   "full_both": 5,
+   "in_place": 36,
+   "queries": 1,
+   "records": 2,
+   "source": [
+    "primary",
+    "held",
+    "constituent"
+   ],
+   "sum_prefix": 33
+  },
+  {
+   "all_ten": 2,
+   "any_prefix": 8,
+   "endpoints": 9,
+   "full_both": 9,
+   "in_place": 72,
+   "queries": 4,
+   "records": 9,
+   "source": [
+    "primary",
+    "held",
+    "supports overlap"
+   ],
+   "sum_prefix": 64
+  }
+ ],
+ "distinct_spans": 83,
+ "spelling": [
+  {
+   "all_ten": 1,
+   "any_prefix": 1,
+   "endpoints": 2,
+   "full_both": 2,
+   "in_place": 18,
+   "queries": 1,
+   "records": 2,
+   "source": [
+    "ab",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 10
+  },
+  {
+   "all_ten": 17,
+   "any_prefix": 23,
+   "endpoints": 29,
+   "full_both": 29,
+   "in_place": 215,
+   "queries": 8,
+   "records": 13,
+   "source": [
+    "primary",
+    "held",
+    "constituent"
+   ],
+   "sum_prefix": 205
+  },
+  {
+   "all_ten": 6,
+   "any_prefix": 7,
+   "endpoints": 9,
+   "full_both": 9,
+   "in_place": 69,
+   "queries": 6,
+   "records": 6,
+   "source": [
+    "primary",
+    "held",
+    "outside recorded families"
+   ],
+   "sum_prefix": 69
+  },
+  {
+   "all_ten": 4,
+   "any_prefix": 11,
+   "endpoints": 19,
+   "full_both": 19,
+   "in_place": 107,
+   "queries": 5,
+   "records": 11,
+   "source": [
+    "primary",
+    "held",
+    "supports overlap"
+   ],
+   "sum_prefix": 92
+  }
+ ],
+ "total_rows": 183
+}
