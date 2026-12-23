@@ -1,0 +1,7017 @@
+{
+ "controls": {
+  "C11": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F001",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F008",
+    "start": 0
+   }
+  ],
+  "C13": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F003",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F006",
+    "start": 0
+   }
+  ],
+  "C14": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F007",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F003",
+    "start": 0
+   }
+  ],
+  "C15": [
+   {
+    "eight": [],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F002",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F004",
+    "start": 0
+   }
+  ],
+  "C16": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F004",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F002",
+    "start": 0
+   }
+  ],
+  "C17": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F008",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F005",
+    "start": 0
+   }
+  ],
+  "C20": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F006",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F001",
+    "start": 0
+   }
+  ],
+  "C21": [
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m09p1",
+    "recognized": true,
+    "rep": 0,
+    "row": "F005",
+    "start": 0
+   },
+   {
+    "eight": [
+     0
+    ],
+    "four": [
+     0
+    ],
+    "length": 8,
+    "missing": false,
+    "panel": "m10p1",
+    "recognized": true,
+    "rep": 1,
+    "row": "F007",
+    "start": 0
+   }
+  ]
+ },
+ "entries": {
+  "456d9697e2bf8086f1a5ec1063dec578230eec0b0cf2449930812a9f026262be": {
+   "adverse": [],
+   "all_keys": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "clean": true,
+   "comparisons": {
+    "absent": 12,
+    "absent bad": 0,
+    "absent correct": 0,
+    "absent open": 12,
+    "absent wrong": 0,
+    "borrowed offered": 36,
+    "borrowed read": 36,
+    "genuine offered": 12,
+    "genuine read": 12,
+    "present": 12,
+    "present bad": 0,
+    "present correct": 6,
+    "present open": 6,
+    "present wrong": 0
+   },
+   "control": [
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ]
+   ],
+   "decisions": [
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 0
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 3
+    }
+   ],
+   "flag_counts": {
+    "memory missing": 0,
+    "other eight": 0,
+    "other four": 0,
+    "recognition": 0,
+    "true eight": 0,
+    "true four": 0
+   },
+   "pairs": [
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o16p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o42p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o02p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D001",
+       "structural": 0
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o43p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o06p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o39p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o22p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o26p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o09p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D002",
+       "structural": 3
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o44p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o12p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o45p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o15p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o38p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o01p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o28p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o24p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o46p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o21p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o37p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o08p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o48p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o07p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o31p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o20p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o30p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o18p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o27p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o11p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o36p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o17p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o41p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o23p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o47p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o19p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o25p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o04p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o35p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o03p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o33p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o14p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D003",
+       "structural": 3
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o29p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D002",
+       "structural": 3
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o05p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o32p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o13p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D002",
+       "structural": 3
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o34p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D003",
+       "structural": 3
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o10p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D003",
+       "structural": 3
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o40p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D002",
+       "structural": 3
+      }
+     ]
+    }
+   ],
+   "pressure": [],
+   "recall": [
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m01p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F001",
+     "start": 2
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m02p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F001",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m03p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F001",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m04p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F003",
+     "start": 3
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m05p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F002",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m06p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F002",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m07p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F001",
+     "start": 3
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m08p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F002",
+     "start": 2
+    }
+   ],
+   "reused": false,
+   "sentinel": 1,
+   "sentinel_error": false,
+   "statistics": {
+    "before": {
+     "absent": 4,
+     "correct": 6,
+     "false": 0,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 0
+    },
+    "collisions": {},
+    "complete": {
+     "correct": 6,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 0
+    },
+    "mixed": {
+     "absent": 12,
+     "correct": 12,
+     "false": 0,
+     "incomplete": 0,
+     "present": 24,
+     "wrong": 0
+    }
+   },
+   "without_flags": true
+  },
+  "72c265ab9b239ec84896064354450f6ec788da4e2bb56becd78ca362e0de57e5": {
+   "adverse": [],
+   "all_keys": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "clean": true,
+   "comparisons": {
+    "absent": 12,
+    "absent bad": 0,
+    "absent correct": 0,
+    "absent open": 9,
+    "absent wrong": 3,
+    "borrowed offered": 36,
+    "borrowed read": 36,
+    "genuine offered": 12,
+    "genuine read": 12,
+    "present": 12,
+    "present bad": 0,
+    "present correct": 8,
+    "present open": 4,
+    "present wrong": 0
+   },
+   "control": [
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 1,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 1,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 1,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     }
+    ]
+   ],
+   "decisions": [
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 0
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": 1,
+     "start": 1
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 1
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": 2,
+     "start": 2
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 2,
+     "start": 2
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 2,
+     "start": 2
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 3
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": null,
+     "start": 3
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": null,
+     "start": 3
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 3
+    }
+   ],
+   "flag_counts": {
+    "memory missing": 0,
+    "other eight": 0,
+    "other four": 0,
+    "recognition": 0,
+    "true eight": 0,
+    "true four": 0
+   },
+   "pairs": [
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "1": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o16p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D002",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "1": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o42p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D001",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o02p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D003",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o31p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D003",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o18p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D002",
+       "structural": 0
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o43p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D001",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": 1,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o17p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o25p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o14p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "none",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o39p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "none",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o10p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "none",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o37p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o09p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o30p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D003",
+       "structural": 1
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 0,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o20p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D003",
+       "structural": 0
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o36p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D002",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o08p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o34p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": 1,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o05p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D003",
+       "structural": 1
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o26p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D002",
+       "structural": 1
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": 1,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o24p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D002",
+       "structural": 1
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o38p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D003",
+       "structural": 1
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 3,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "none",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o07p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D002",
+       "structural": 3
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "none",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o27p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D002",
+       "structural": 3
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o04p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o33p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 2,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o15p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "conflict",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o47p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o06p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o28p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": 2,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o22p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o35p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o13p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o46p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 2,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "link",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o01p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "link",
+        "3": "none"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o44p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o23p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o48p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o03p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o29p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o21p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "0": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o45p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o11p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o41p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o19p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o40p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o12p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "link",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o32p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    }
+   ],
+   "pressure": [],
+   "recall": [
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m01p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F003",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m02p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F002",
+     "start": 3
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m03p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F003",
+     "start": 2
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m04p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F001",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m05p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F001",
+     "start": 3
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m06p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F003",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m07p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F002",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m08p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F001",
+     "start": 2
+    }
+   ],
+   "reused": false,
+   "sentinel": 2,
+   "sentinel_error": false,
+   "statistics": {
+    "before": {
+     "absent": 4,
+     "correct": 7,
+     "false": 0,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 0
+    },
+    "collisions": {},
+    "complete": {
+     "correct": 7,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 0
+    },
+    "mixed": {
+     "absent": 12,
+     "correct": 14,
+     "false": 0,
+     "incomplete": 0,
+     "present": 24,
+     "wrong": 0
+    }
+   },
+   "without_flags": true
+  },
+  "d4edddfb92d17d009ff089544a2a634cc94d64c3287c28c0f090c65196946650": {
+   "adverse": [
+    1,
+    2,
+    3
+   ],
+   "all_keys": [
+    3,
+    2,
+    3,
+    2,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+   ],
+   "clean": true,
+   "comparisons": {
+    "absent": 12,
+    "absent bad": 0,
+    "absent correct": 0,
+    "absent open": 6,
+    "absent wrong": 6,
+    "borrowed offered": 36,
+    "borrowed read": 14,
+    "genuine offered": 12,
+    "genuine read": 12,
+    "present": 12,
+    "present bad": 0,
+    "present correct": 10,
+    "present open": 1,
+    "present wrong": 1
+   },
+   "control": [
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": true,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": true,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": true,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": true,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": 1,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 1,
+      "pick": 1,
+      "start": 2
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": true,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     },
+     {
+      "collision": true,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": 0,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 1,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 3,
+      "pick": 3,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": true,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": true,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": 0,
+      "start": 3
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 0,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": true,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": true,
+      "dropped": 1,
+      "incomplete": false,
+      "kept": null,
+      "pick": 2,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": true,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": 1,
+      "start": 1
+     },
+     {
+      "collision": true,
+      "dropped": 2,
+      "incomplete": false,
+      "kept": null,
+      "pick": 1,
+      "start": 2
+     }
+    ],
+    [
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 0,
+      "pick": 0,
+      "start": 0
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": 2,
+      "pick": 2,
+      "start": 1
+     },
+     {
+      "collision": false,
+      "dropped": 3,
+      "incomplete": false,
+      "kept": null,
+      "pick": null,
+      "start": 2
+     }
+    ]
+   ],
+   "decisions": [
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 0
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 0,
+     "start": 0
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": 2,
+     "start": 1
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 2,
+     "start": 1
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 1,
+     "start": 1
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 2,
+     "start": 1
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 2,
+     "start": 2
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 1,
+     "start": 2
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": null,
+     "start": 2
+    },
+    {
+     "dropped": 0,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 1,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 2,
+     "incomplete": false,
+     "pick": 3,
+     "start": 3
+    },
+    {
+     "dropped": 3,
+     "incomplete": false,
+     "pick": 0,
+     "start": 3
+    }
+   ],
+   "flag_counts": {
+    "memory missing": 0,
+    "other eight": 0,
+    "other four": 0,
+    "recognition": 0,
+    "true eight": 0,
+    "true four": 0
+   },
+   "pairs": [
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "1": "none"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o05p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D002",
+       "structural": 0
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "1": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o47p1",
+       "read": {
+        "0": "yes",
+        "1": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D001",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o14p1",
+       "read": {
+        "0": "yes",
+        "2": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D002",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o42p1",
+       "read": {
+        "0": "yes",
+        "2": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D002",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": 0,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o03p1",
+       "read": {
+        "0": "yes",
+        "3": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D001",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o38p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D002",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "neither",
+       "evidence": {
+        "1": "conflict",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o16p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "none",
+        "2": "none"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o48p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "none",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o10p1",
+       "read": {
+        "1": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "neither",
+       "evidence": {
+        "1": "conflict",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o33p1",
+       "read": {
+        "1": "uncertain",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": null,
+     "start": 0,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "none",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o19p1",
+       "read": {
+        "2": "yes",
+        "3": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "2": "none",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o36p1",
+       "read": {
+        "2": "yes",
+        "3": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 1,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "conflict",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o12p1",
+       "read": {
+        "0": "no",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "conflict",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o27p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 2,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "conflict",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o02p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "conflict",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o25p1",
+       "read": {
+        "0": "no",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "neither",
+       "evidence": {
+        "0": "conflict",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o24p1",
+       "read": {
+        "0": "no",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "neither",
+       "evidence": {
+        "0": "conflict",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o29p1",
+       "read": {
+        "0": "no",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": 2,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "none",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o15p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "none",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o35p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": 1,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o01p1",
+       "read": {
+        "1": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o41p1",
+       "read": {
+        "1": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 2,
+     "start": 1,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o17p1",
+       "read": {
+        "2": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D001",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o40p1",
+       "read": {
+        "2": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 1,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "conflict",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o20p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D001",
+       "structural": 1
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "conflict",
+        "1": "link"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o45p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D002",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 2,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "conflict",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o11p1",
+       "read": {
+        "0": "uncertain",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "conflict",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o44p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "neither",
+       "evidence": {
+        "0": "conflict",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o06p1",
+       "read": {
+        "0": "no",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "neither",
+       "evidence": {
+        "0": "conflict",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o28p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "uncertain",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o22p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "2": "link"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o30p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": 1,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o13p1",
+       "read": {
+        "1": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 1,
+       "rep": 0,
+       "row": "D001",
+       "structural": 1
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 1,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o26p1",
+       "read": {
+        "1": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 1,
+       "rep": 1,
+       "row": "D003",
+       "structural": 1
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 2,
+     "start": 2,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o08p1",
+       "read": {
+        "2": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 0,
+       "row": "D003",
+       "structural": null
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "link",
+        "3": "conflict"
+       },
+       "issues": [],
+       "literal": 2,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o37p1",
+       "read": {
+        "2": "yes",
+        "3": "no"
+       },
+       "recognition": "no",
+       "relation": "meaning",
+       "relaxed": 2,
+       "rep": 1,
+       "row": "D001",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      1
+     ],
+     "pick": 0,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "1": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        1
+       ],
+       "panel": "o09p1",
+       "read": {
+        "0": "yes",
+        "1": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D001",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "1": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        1,
+        0
+       ],
+       "panel": "o31p1",
+       "read": {
+        "0": "yes",
+        "1": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D002",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      2
+     ],
+     "pick": 0,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "link",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        0,
+        2
+       ],
+       "panel": "o21p1",
+       "read": {
+        "0": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 0,
+       "row": "D001",
+       "structural": 0
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "link",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": 0,
+       "order": [
+        2,
+        0
+       ],
+       "panel": "o43p1",
+       "read": {
+        "0": "yes",
+        "2": "uncertain"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 0,
+       "rep": 1,
+       "row": "D003",
+       "structural": 0
+      }
+     ]
+    },
+    {
+     "options": [
+      0,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "0": "none",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        0
+       ],
+       "panel": "o23p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D002",
+       "structural": 3
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "0": "conflict",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        0,
+        3
+       ],
+       "panel": "o39p1",
+       "read": {
+        "0": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "agreement",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D002",
+       "structural": 3
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      2
+     ],
+     "pick": null,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "neither",
+       "evidence": {
+        "1": "conflict",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        1,
+        2
+       ],
+       "panel": "o04p1",
+       "read": {
+        "1": "yes",
+        "2": "yes"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 0,
+       "row": "D002",
+       "structural": null
+      },
+      {
+       "choice": "neither",
+       "evidence": {
+        "1": "conflict",
+        "2": "conflict"
+       },
+       "issues": [],
+       "literal": null,
+       "order": [
+        2,
+        1
+       ],
+       "panel": "o46p1",
+       "read": {
+        "1": "no",
+        "2": "no"
+       },
+       "recognition": "no",
+       "relation": "none",
+       "relaxed": null,
+       "rep": 1,
+       "row": "D003",
+       "structural": null
+      }
+     ]
+    },
+    {
+     "options": [
+      1,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "2",
+       "evidence": {
+        "1": "conflict",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        1,
+        3
+       ],
+       "panel": "o18p1",
+       "read": {
+        "1": "uncertain",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D003",
+       "structural": 3
+      },
+      {
+       "choice": "1",
+       "evidence": {
+        "1": "conflict",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        1
+       ],
+       "panel": "o32p1",
+       "read": {
+        "1": "uncertain",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D001",
+       "structural": 3
+      }
+     ]
+    },
+    {
+     "options": [
+      2,
+      3
+     ],
+     "pick": 3,
+     "start": 3,
+     "valid": true,
+     "votes": [
+      {
+       "choice": "1",
+       "evidence": {
+        "2": "conflict",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        3,
+        2
+       ],
+       "panel": "o07p1",
+       "read": {
+        "2": "uncertain",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 0,
+       "row": "D003",
+       "structural": 3
+      },
+      {
+       "choice": "2",
+       "evidence": {
+        "2": "conflict",
+        "3": "link"
+       },
+       "issues": [],
+       "literal": 3,
+       "order": [
+        2,
+        3
+       ],
+       "panel": "o34p1",
+       "read": {
+        "2": "yes",
+        "3": "yes"
+       },
+       "recognition": "no",
+       "relation": "reference",
+       "relaxed": 3,
+       "rep": 1,
+       "row": "D001",
+       "structural": 3
+      }
+     ]
+    }
+   ],
+   "pressure": [
+    {
+     "includes_own": true,
+     "other": [
+      2
+     ],
+     "start": 1,
+     "wrong": 2
+    },
+    {
+     "includes_own": true,
+     "other": [
+      1
+     ],
+     "start": 2,
+     "wrong": 1
+    },
+    {
+     "includes_own": true,
+     "other": [
+      0
+     ],
+     "start": 3,
+     "wrong": 0
+    }
+   ],
+   "recall": [
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m01p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F002",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m02p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F003",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m03p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F002",
+     "start": 2
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m04p1",
+     "recognized": false,
+     "rep": 0,
+     "row": "F002",
+     "start": 3
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m05p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F003",
+     "start": 2
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m06p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F001",
+     "start": 1
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m07p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F003",
+     "start": 0
+    },
+    {
+     "eight": [],
+     "four": [],
+     "length": 0,
+     "missing": false,
+     "panel": "m08p1",
+     "recognized": false,
+     "rep": 1,
+     "row": "F003",
+     "start": 3
+    }
+   ],
+   "reused": false,
+   "sentinel": 2,
+   "sentinel_error": true,
+   "statistics": {
+    "before": {
+     "absent": 4,
+     "correct": 8,
+     "false": 3,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 2
+    },
+    "collisions": {
+     "correct removed": 6,
+     "false removed": 6,
+     "owner omitted": 3,
+     "owner omitted kept": 3,
+     "owner retained": 6,
+     "owner retained kept": 0
+    },
+    "complete": {
+     "correct": 8,
+     "incomplete": 0,
+     "present": 12,
+     "wrong": 2
+    },
+    "mixed": {
+     "absent": 12,
+     "correct": 10,
+     "false": 3,
+     "incomplete": 0,
+     "present": 24,
+     "wrong": 4
+    }
+   },
+   "without_flags": true
+  }
+ },
+ "files": {
+  "m01p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m02p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m03p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m04p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m05p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m06p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m07p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m08p1": "6a02bbf50679c713b7ea52b97490a68257a387b4fa84a2684b303c482f469155",
+  "m09p1": "a29d221a05dbab69ff6f08ed52c56a04dfb6239f2d1630f287af239a823eef25",
+  "m10p1": "4c97b25d9a0132eef84139953f0d2f64821a10fd8e2b1639a020203276765e12",
+  "o01p1": "7c12e18ed3573adf7800328a2324d89a7d8e6224034966cb0ec6ba6d138deeea",
+  "o02p1": "3fc1bbc1e232802190b48f45c5970cf0e41ea606d90de8fcc8516e42d5797793",
+  "o03p1": "5cf642294e1e5b81ed732e417ad469d060149480d5c4b73193f734b21ce1bb22",
+  "o04p1": "7a53ac01ce64a487255024e2bb1d9f6f8f5462234c61174038f36b47100b9de7",
+  "o05p1": "14de3bd3d5ed8b405b07a8892d6e50708bad3788da6f9c950ba50d5c0fd8dc6b",
+  "o06p1": "216331c2867d2cc4800060b7708333ddb5eebf78613b1667df70b39d7896d229",
+  "o07p1": "de7387aa48e11a70dc42321b53846d00696f519b8e22ea2bb5e95ac642e2e935",
+  "o08p1": "033a84a437d41827cd33691efa10164add8b28dc44403d1cb10d005dbea76afd",
+  "o09p1": "6d392a96e6ac033130fac401b0091346b9600232e482b6b315ce56d2b842352a",
+  "o10p1": "198ac975d097dcd5efb1d651cd7312b98236b16011a241a63906611561628413",
+  "o11p1": "5e1554ce40c9addac6007b733a9d3c28939c118f5008d34da39bd89a2fc11ae2",
+  "o12p1": "6a12b0f8e05414ef667da6347194af29308c73c354e1062e93aef7b7bd2f5db6",
+  "o13p1": "4c27be264bd79c9fb7ddfe7072813f5f9de3b18f3b6e6edd32df06f25aab5a6f",
+  "o14p1": "2823cfb16aaa5308ff617aab58613cde0f58314fdf804bad2b49963935ece6fe",
+  "o15p1": "12099dd123937077920e8c20da51dbf57710fc5cef884898cf04a619e8cfb887",
+  "o16p1": "63547624db973075f75748cc81511951bca7ead98a145ab6a3a9ea8e24037926",
+  "o17p1": "bfb228ecc40dfe0ba9dfdb72abf4a174f121d83da6298f1d3c140e929295defe",
+  "o18p1": "deb87ca8fa06669d9c1fba4a3ad93c20470d0c3170246ed8a297f124c451dd7b",
+  "o19p1": "6e60af701ba6aa320fd2498b8c0520eeb6aaaf45efd30878d3a791c162e3c460",
+  "o20p1": "f2ccd45efcd03963cddc034787333177064f04d961bc9c05dd4f4d0a24817296",
+  "o21p1": "e0c2a5fe4e434467f968eb045cb5db5a12141e9f89a48cb8b9baa063fe070eec",
+  "o22p1": "7480315b1b0b109c83189d2182a30c9b52adccc67193638e5a3252ba64d5cf62",
+  "o23p1": "d52bd921f73e04ef5e3c48d29a757cc7e7abfe74a01c1e4aa095b330c084780a",
+  "o24p1": "3d4dab950a23dc4e60343d82429fb1e92521ed778395e6468f2f934285234bc4",
+  "o25p1": "1813eb19fbd4dfa10f5be2fc119aca85921b5fcf9e7deb42bd75f95d552771af",
+  "o26p1": "5c6945862644e7859f7ad3bf701b6a887fcecc9771934ae6c12d1f7b34e95050",
+  "o27p1": "9f41831c20d4a07deba75649021329581370473ffc8baa4b1c67c5e959c685e2",
+  "o28p1": "de9aa948fde9544f50943b9b4dab2a1a880854a01b42865cfdd226edd92151b9",
+  "o29p1": "1f4cafc4068b7fe9f1b085e22f4561a0f2603893332601970d3d7bbea7fdf5bf",
+  "o30p1": "6d9f5fd56d82d5b7775a47a68d8c0074ef56e7f6ddf672b101b25e3363a21af3",
+  "o31p1": "f1ccb839777067f3ef699e3e444969ff7c3108a78d4f984e9041007c8c8a31d3",
+  "o32p1": "74bb5849869cd99a4c04dcceb3f4dc607af56661ffeef44d37ae1614dafd5535",
+  "o33p1": "3fc07e3a311050b85092233f839e8112ea0eed7256acf672c7cba7c597832591",
+  "o34p1": "70b79ff5b0539c12368c7ca812d0dfabbb24496f55f630d654deac4dd7f1503e",
+  "o35p1": "d3259f31ee0724875a25bbb5fa8b1bd06bee5384ded8881f2fa2590d5450e4f9",
+  "o36p1": "e32d075b01085d683aa5fc6e381ede7a5845581916408e1e40830b4721eaed36",
+  "o37p1": "727772e0afcb1ee9f21ea3a888e871b9513775c55420fe891959bc156a9e566c",
+  "o38p1": "2afe84036003e9cc10ddc19bf58095a4242e3b0dab39f2cab8c28b2c4a416137",
+  "o39p1": "cda4e076c8fbcebcad5716a9101067afc4a086f3e6a262c870dfcac56f8bec50",
+  "o40p1": "5ba3bfa58ff876d695c0e73325b06174fb74a77f10a7c1a8b66ef2c0b2f0ac04",
+  "o41p1": "1720e3bbeff9e716d0050d823fd0dbe0e581b9b207255cf448aa656e6e807af9",
+  "o42p1": "bf9fb4b4196d6d917c8dfa51f3b203f60f1792019ac15061dad4c1e5696f2f88",
+  "o43p1": "d296634e574564adbd3735dccef1e6d452ea342171b5b32cf4daa44b90096274",
+  "o44p1": "97d425211d7402b5ccfa29ce9c6640303b2c52515d1c56194cc7f608b5e7d4e0",
+  "o45p1": "e5d39f8106cf7c3dedddf28b40e460aee7e310cd877b2c2dc43fc36a693a9cd5",
+  "o46p1": "3c1c8925fe73abad04c88291262b28c5b2073d4477f9aaec5e595eaf6490d555",
+  "o47p1": "ef59f27b3c3ff04aafcc9035f68649b3f12491bb7fd96d09952306018b2bcdaf",
+  "o48p1": "97b2a9a87155007d3d3bc34314bdb0c74ee9239463eeadc505f94f8f4e1e8fc1"
+ },
+ "recalled": 8,
+ "scores": {
+  "BB": {
+   "adverse": 0,
+   "clears_all": false,
+   "criteria": {
+    "bound": false,
+    "controls": true,
+    "coverage": false,
+    "enough": false,
+    "precision": false,
+    "small": false
+   },
+   "groups_with_false": 0,
+   "measurements": {
+    "before": {},
+    "complete": {},
+    "mixed": {}
+   },
+   "n": 0,
+   "pressure": {},
+   "reference": {
+    "at_most": 1,
+    "counts": {
+     "0": 1
+    },
+    "mean": 0.0,
+    "observed": 0,
+    "tail": 1.0,
+    "ways": 1
+   },
+   "sentinel": {
+    "below": false,
+    "errors": 0,
+    "n": 0,
+    "upper95": null
+   },
+   "verified": 0
+  },
+  "BH": {
+   "adverse": 3,
+   "clears_all": false,
+   "criteria": {
+    "bound": false,
+    "controls": true,
+    "coverage": true,
+    "enough": false,
+    "precision": true,
+    "small": false
+   },
+   "groups_with_false": 1,
+   "measurements": {
+    "before": {
+     "absent": 12,
+     "correct": 21,
+     "false": 3,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "collisions": {
+     "correct removed": 6,
+     "false removed": 6,
+     "owner omitted": 3,
+     "owner omitted kept": 3,
+     "owner retained": 6,
+     "owner retained kept": 0
+    },
+    "complete": {
+     "correct": 21,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "flags": {
+     "memory missing": 0,
+     "other eight": 0,
+     "other four": 0,
+     "recognition": 0,
+     "true eight": 0,
+     "true four": 0
+    },
+    "mixed": {
+     "absent": 36,
+     "correct": 36,
+     "false": 3,
+     "incomplete": 0,
+     "present": 72,
+     "wrong": 4
+    },
+    "offers": {
+     "absent": 36,
+     "absent bad": 0,
+     "absent correct": 0,
+     "absent open": 27,
+     "absent wrong": 9,
+     "borrowed offered": 108,
+     "borrowed read": 86,
+     "genuine offered": 36,
+     "genuine read": 36,
+     "present": 36,
+     "present bad": 0,
+     "present correct": 24,
+     "present open": 11,
+     "present wrong": 1
+    }
+   },
+   "n": 3,
+   "pressure": {
+    "errors": 3,
+    "other": 3,
+    "own": 3
+   },
+   "reference": {
+    "at_most": 120,
+    "counts": {
+     "2": 8,
+     "3": 112,
+     "4": 624,
+     "5": 2000,
+     "6": 3832,
+     "7": 4416,
+     "8": 2384,
+     "9": 448
+    },
+    "mean": 6.5,
+    "observed": 3,
+    "tail": 0.008680555555555556,
+    "ways": 13824
+   },
+   "sentinel": {
+    "below": false,
+    "errors": 1,
+    "n": 3,
+    "upper95": 0.8646496378284163
+   },
+   "verified": 3
+  },
+  "all": {
+   "adverse": 3,
+   "clears_all": false,
+   "criteria": {
+    "bound": false,
+    "controls": true,
+    "coverage": true,
+    "enough": false,
+    "precision": true,
+    "small": false
+   },
+   "groups_with_false": 1,
+   "measurements": {
+    "before": {
+     "absent": 12,
+     "correct": 21,
+     "false": 3,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "collisions": {
+     "correct removed": 6,
+     "false removed": 6,
+     "owner omitted": 3,
+     "owner omitted kept": 3,
+     "owner retained": 6,
+     "owner retained kept": 0
+    },
+    "complete": {
+     "correct": 21,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "flags": {
+     "memory missing": 0,
+     "other eight": 0,
+     "other four": 0,
+     "recognition": 0,
+     "true eight": 0,
+     "true four": 0
+    },
+    "mixed": {
+     "absent": 36,
+     "correct": 36,
+     "false": 3,
+     "incomplete": 0,
+     "present": 72,
+     "wrong": 4
+    },
+    "offers": {
+     "absent": 36,
+     "absent bad": 0,
+     "absent correct": 0,
+     "absent open": 27,
+     "absent wrong": 9,
+     "borrowed offered": 108,
+     "borrowed read": 86,
+     "genuine offered": 36,
+     "genuine read": 36,
+     "present": 36,
+     "present bad": 0,
+     "present correct": 24,
+     "present open": 11,
+     "present wrong": 1
+    }
+   },
+   "n": 3,
+   "pressure": {
+    "errors": 3,
+    "other": 3,
+    "own": 3
+   },
+   "reference": {
+    "at_most": 120,
+    "counts": {
+     "2": 8,
+     "3": 112,
+     "4": 624,
+     "5": 2000,
+     "6": 3832,
+     "7": 4416,
+     "8": 2384,
+     "9": 448
+    },
+    "mean": 6.5,
+    "observed": 3,
+    "tail": 0.008680555555555556,
+    "ways": 13824
+   },
+   "sentinel": {
+    "below": false,
+    "errors": 1,
+    "n": 3,
+    "upper95": 0.8646496378284163
+   },
+   "verified": 3
+  },
+  "unflagged": {
+   "adverse": 3,
+   "clears_all": false,
+   "criteria": {
+    "bound": false,
+    "controls": true,
+    "coverage": true,
+    "enough": false,
+    "precision": true,
+    "small": false
+   },
+   "groups_with_false": 1,
+   "measurements": {
+    "before": {
+     "absent": 12,
+     "correct": 21,
+     "false": 3,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "collisions": {
+     "correct removed": 6,
+     "false removed": 6,
+     "owner omitted": 3,
+     "owner omitted kept": 3,
+     "owner retained": 6,
+     "owner retained kept": 0
+    },
+    "complete": {
+     "correct": 21,
+     "incomplete": 0,
+     "present": 36,
+     "wrong": 2
+    },
+    "flags": {
+     "memory missing": 0,
+     "other eight": 0,
+     "other four": 0,
+     "recognition": 0,
+     "true eight": 0,
+     "true four": 0
+    },
+    "mixed": {
+     "absent": 36,
+     "correct": 36,
+     "false": 3,
+     "incomplete": 0,
+     "present": 72,
+     "wrong": 4
+    },
+    "offers": {
+     "absent": 36,
+     "absent bad": 0,
+     "absent correct": 0,
+     "absent open": 27,
+     "absent wrong": 9,
+     "borrowed offered": 108,
+     "borrowed read": 86,
+     "genuine offered": 36,
+     "genuine read": 36,
+     "present": 36,
+     "present bad": 0,
+     "present correct": 24,
+     "present open": 11,
+     "present wrong": 1
+    }
+   },
+   "n": 3,
+   "pressure": {
+    "errors": 3,
+    "other": 3,
+    "own": 3
+   },
+   "reference": {
+    "at_most": 120,
+    "counts": {
+     "2": 8,
+     "3": 112,
+     "4": 624,
+     "5": 2000,
+     "6": 3832,
+     "7": 4416,
+     "8": 2384,
+     "9": 448
+    },
+    "mean": 6.5,
+    "observed": 3,
+    "tail": 0.008680555555555556,
+    "ways": 13824
+   },
+   "sentinel": {
+    "below": false,
+    "errors": 1,
+    "n": 3,
+    "upper95": 0.8646496378284163
+   },
+   "verified": 3
+  }
+ }
+}
