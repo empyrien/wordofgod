@@ -1,0 +1,48 @@
+# What the checks establish
+
+[Original plan](plan.md) · [Pre-run decisions](review-plan.md) · [Independent checks fixed in advance](verification-plan.md) · [Reading procedure](readings/protocol.md) · [Secondary sample](followup.md)
+
+## Which material entered the test?
+
+The discovery portion has 8,213 Báb and Bahá’u’lláh catalogue records in 8,041 families of related texts. [Checking the archive offsets](review/alignment.json) gave 4,200,625 normalized tokens before filtering and 3,794,081 for the analysis, including 18,837 with a joined و separated. There were no position or underlying-word mismatches. Family exclusion leaves related material out of word and transition counts within a test. Other decisions, including the control maps, use the full discovery panel. A continuation has not determined the selection of its own earlier crossing, but it is from this same panel.
+
+The [comparison](review/comparison.json) clarifies why the earlier [tally](../orders-of-being/counts.md) differs. Of 10,908 available records attributed to ‘Abdu’l-Bahá, six gave no normalized Arabic or Persian letters. Of the 2,104,844 words including numbers, 711 are number tokens. We kept 1,845,076 of the 2,104,133 remaining tokens after filtering. This is insufficient for the planned comparison of maxima with equal numbers of opportunities. None of these records established the vocabulary used to judge them. A difference in genre, date, subject or vocabulary could distinguish these panels.
+
+## What changes the apparent excess?
+
+**Three invented alphabets contributed 344 of 483 control passages.** These three yielded 139, 105 and 100. None of the other 96 yielded more than nine. The arithmetic mean under 99 groupings, about 4.88, hides this variation. The 75 real crossings are fourth in a ranking that includes the real pairing. The diagnostic rank is .04 before and .16 after adjustment. These are comparisons with designed alternative groupings. There was no random draw of the real alphabet, and we learned the threshold from the same alternatives.
+
+**The passages cluster.** The Báb contributed 66 crossings in 27 records and 21 families. Bahá’u’lláh contributed nine in nine records and nine families. BB00003 alone contributed 37, and other records in that family four more. Removing the three largest families left 27. The Báb contributed 42 of the 43 instances where the score rose over the next eight positions. The Bahá’u’lláh portion had the required next words in just two of nine cases, and only one of the two scores rose. Only 50 of the 75 gave a continuation at all. The procedure optimizes the eight words jointly, so an increase alone does not show that anyone could read them.
+
+**Another interpretation of the four-word condition loses the highest result.** Steps 5 and 6 of the plan admit different readings. The [pre-run program](study.py) required four different lexical replacements before a path could win. If a paragraph is instead dropped when its unconstrained best run uses too few different replacements, 12 real crossings remain. The main maximum is then in a discarded paragraph. This issue is distinct from removing grammatical replacements.
+
+**The real groupings enjoy a specific grammatical advantage.** Changing an initial ي, ت or ن can change the person of a verb. The invented maps were explicitly forbidden to group these three letters. The plan matched lexical opportunities, leaving this grammatical option unbalanced.
+
+| First crossings only | Real groupings | All 99 invented groupings combined |
+|---|---:|---:|
+| Words left alone | 1,044 | 12,489 |
+| Substitutions classified as lexical | 317 | 4,449 |
+| Substitutions classified as grammatical | 465 | 1,927 |
+| Grammatical share of substitutions | 59.5% | 30.2% |
+
+The [independent recount](review/paths.json) also includes 20,765 scored joins from the full set of proposals, exclusions, maxima and continuations. The [prespecified restriction](review/lexical.json) removed grammatical substitutions on both sides, kept the original threshold, and recomputed the optimum. The real count fell to **one**, and 61 of the 99 invented groupings equalled or exceeded it. The remaining reading comes from an already represented paragraph, with a different sequence. The highest score fell from 107.605552 to 57.155416, which 17 of 99 controls equalled or beat. The restriction also removes possible routes through real words. It shows dependence on the option but does not identify a unique cause. The affix rule is a mechanical approximation to grammar.
+
+## Do similar shapes occur close together?
+
+The [second calculation](neighbors.py) reconstructed the distances without using the search's pair counting. It agreed on every participating family under all 100 groupings. The [coordinates](review/pair-positions.csv) give an example for each family, word pair and distance class.
+
+| Definition | Near | Far | Controls with a ratio at least this high |
+|---|---:|---:|---:|
+| Planned count by family | 870 | 4,433 | 75 / 99 |
+| Each word pair once in the corpus per distance class | 237 | 645 | 33 / 99 |
+| Only differences inside words of five or more letters, preserving two letters at each edge | 237 | 355 | 7 / 99 |
+
+The last two are [sensitivity checks](review/proximity.json). They give no additional opportunities for a statistical pass. The last one could be affected by the middle letters of ordinary related roots.
+
+## What reproduced?
+
+The two numerical runs agreed byte for byte on 745 files through the four tests. The five files from the alignment, word-join, proximity and restricted-search checks also agreed. File comparisons exclude timestamps. The programs in [verify.py](verify.py) and [neighbors.py](neighbors.py) implement separate calculations. Rerunning the original code tests reproducibility, while comparing a different implementation tests more of the arithmetic.
+
+The original ambiguity calculation for a long invented passage exceeded an execution limit. The separate [two-path implementation](two_paths.py) prunes prefixes only within a common state at one fixed position. Two higher-ranked prefixes already meeting the distinct-word requirement can use any continuation of a third one. They retain their advantage after adding the same suffix, even under the tie rules. The same argument applies to a prefix with the same set of lexical changes. Pruning affects only the comparison with an alternative reading of an interval already selected. The implementation gave the same two paths as the initial calculation on 3,000 synthetic cases. [A second implementation](rivals.py) asks independently for the best path that differs from the chosen one anywhere.
+
+The [parallel-text check](printed.py) searches normalized discovery paragraphs. It reconstructs the 44,877 shape matches of length four or more. The added check compares whole readings and their sources to other places, allowing one substitution, insertion or deletion of a token, including in related families. It excludes overlapping pieces of the original occurrence. The first or second half must be untouched by any single edit, so the program checks every start up to one place from the four-word anchors in both halves. This is a check on typed parallels. A phrase can recur independently and a different printing need not be a separate manuscript.
