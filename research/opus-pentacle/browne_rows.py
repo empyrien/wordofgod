@@ -2,7 +2,6 @@
 import sys, json
 from pathlib import Path
 from collections import Counter
-from math import hypot
 
 import body_rows as br
 from body_rows import sha, CHECKS, TYPES
@@ -11,9 +10,9 @@ SPOTS=[(1694,615),(1060,2547),(2268,1128),(1095,1116),(2231,2560)]
 LONG=("hazel","beech","rowan")
 SHORT=("ash","willow","linden")
 # Head, central area, viewer's left and right hands, then left and right feet.
-BOXES=[(1634,836,1714,1030),(1639,1135,1708,1261),
-       (1268,1142,1379,1258),(2015,1151,2098,1268),
-       (1441,1878,1559,2032),(1852,1930,1950,2053)]
+BOXES=[(1622,818,1725,1030),(1628,1124,1720,1261),
+       (1254,1123,1395,1258),(2001,1134,2110,1268),
+       (1427,1868,1568,2032),(1835,1922,1958,2063)]
 
 
 def upright(plates):
