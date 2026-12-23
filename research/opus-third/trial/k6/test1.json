@@ -1,0 +1,230 @@
+{
+ "breakdown": {
+  "authors": {
+   "false, BB to BB": [
+    0,
+    4
+   ],
+   "false, BB to BH": [
+    0,
+    1
+   ],
+   "false, BH to BB": [
+    0,
+    1
+   ],
+   "false, BH to BH": [
+    0,
+    2
+   ],
+   "new, BB to BB": [
+    0,
+    4
+   ],
+   "new, BH to BH": [
+    0,
+    4
+   ]
+  },
+  "finer language": {
+   "false, Arabic": [
+    0,
+    6
+   ],
+   "false, Persian": [
+    0,
+    1
+   ],
+   "false, only bih": [
+    0,
+    1
+   ],
+   "new, Arabic": [
+    0,
+    6
+   ],
+   "new, Persian": [
+    0,
+    1
+   ],
+   "new, only bih": [
+    0,
+    1
+   ]
+  },
+  "how a known join was made": {
+   "false, from the whole build": [
+    0,
+    8
+   ],
+   "new, from the whole build": [
+    0,
+    8
+   ]
+  },
+  "language": {
+   "false, Arabic": [
+    0,
+    6
+   ],
+   "false, Persian": [
+    0,
+    2
+   ],
+   "new, Arabic": [
+    0,
+    6
+   ],
+   "new, Persian": [
+    0,
+    2
+   ]
+  },
+  "round": {
+   "false, 0": [
+    0,
+    4
+   ],
+   "false, 1": [
+    0,
+    1
+   ],
+   "false, 2": [
+    0,
+    3
+   ],
+   "new, 0": [
+    0,
+    2
+   ],
+   "new, 1": [
+    0,
+    4
+   ],
+   "new, 2": [
+    0,
+    2
+   ]
+  }
+ },
+ "caution": "Joins share families, passages and wording. They are not independent, and p only applies the plan's threshold.",
+ "families that support at least one join": {
+  "false": 54,
+  "known": 0,
+  "new": 39
+ },
+ "found of all": {
+  "false": [
+   0,
+   8
+  ],
+  "known": [
+   0,
+   0
+  ],
+  "new": [
+   0,
+   8
+  ]
+ },
+ "found with all words in a row, anywhere in a text": {
+  "false": [
+   0,
+   8
+  ],
+  "known": [
+   0,
+   0
+  ],
+  "new": [
+   0,
+   8
+  ]
+ },
+ "frozen.json": "73e4a733a40eb5469b3d3131f4a816975b21e55f7f42d320f6a2fcb1b5a23b88",
+ "groups of joins that share eight words": {
+  "false": [
+   0,
+   7
+  ],
+  "known": [
+   0,
+   0
+  ],
+  "new": [
+   0,
+   8
+  ]
+ },
+ "matched": {
+  "false found": 0,
+  "new found": 0,
+  "of": 5,
+  "only the false one found": 0,
+  "only the new one found": 0,
+  "p": 1.0,
+  "pairs": [
+   [
+    "1ce4afcfd94caf824ef64cd515fc639f92e108c44dc3e61cd7d51cabc7fecd67",
+    "413589c85eef2c4cf0b58dd5e06a0a3005851551e8c22da23f0a05c1489eb1b9",
+    2,
+    0
+   ],
+   [
+    "2f84394d3c93b938f9fcd4010171b454a1beed1b2c6f6194a12c31cec14e3bb7",
+    "7aa6a444814904364588963ce007bdd4712554a106e50d20d5052b6d9780ff94",
+    3,
+    1
+   ],
+   [
+    "942ab1590f1e9687110420d36ea4c91aff222d907ac92319a59cadacf851cdab",
+    "d3c18437f45ca420c76fa2ab5ad2c1b6d1a3c50f33aab84c6e38c89a11a06b5c",
+    29,
+    27
+   ],
+   [
+    "9f7770e57c706d1a9f7f97307b0aa099ffb1ccb6c3342fc483d3e2a44f5ac854",
+    "2a7fc1f8b1aa82ba3c10b334e39167b3f74e9d2a4e7162047c9c6e0092f9eeee",
+    12,
+    4
+   ],
+   [
+    "a9f39fd38b5bd27e3ea98fbb5efd66f5af49f69d90a885c71c5d1d3df582ce6d",
+    "b20a006216ec8fad0c04efae5b34c887301bff03a36cf0fa4f27157cff3c9db0",
+    19,
+    3
+   ]
+  ]
+ },
+ "p": 1.0,
+ "seed": 20261222,
+ "seen before in fragments.csv, not counted": {
+  "false": [
+   0,
+   0
+  ],
+  "known": [
+   0,
+   0
+  ],
+  "new": [
+   0,
+   0
+  ]
+ },
+ "unseen families that have at least one join, and the most joins in one of them": {
+  "false": [
+   0,
+   0
+  ],
+  "known": [
+   0,
+   0
+  ],
+  "new": [
+   0,
+   0
+  ]
+ },
+ "verdict": "decides nothing: fewer than ten known joins are found"
+}

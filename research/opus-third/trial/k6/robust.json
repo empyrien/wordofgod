@@ -1,0 +1,704 @@
+{
+  "assignment": {
+    "changes_kind": 0,
+    "combinations": {
+      "0:false": 3,
+      "0:false 1:false": 1,
+      "0:false 2:false": 1,
+      "0:new": 2,
+      "0:new 1:new": 1,
+      "1:new": 3,
+      "2:false": 3,
+      "2:new": 2
+    },
+    "multiplicity": {
+      "1": 13,
+      "2": 3
+    },
+    "tie_policy": "lower SHA-256 of opus-third/round/<ID>/<round> wins"
+  },
+  "by_round_and_authors": [
+    {
+      "authors": "BB + BB",
+      "held_out": 0,
+      "identical_keys": 0,
+      "kind": "false",
+      "n": 4,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BH",
+      "held_out": 1,
+      "identical_keys": 0,
+      "kind": "false",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BB + BH",
+      "held_out": 2,
+      "identical_keys": 0,
+      "kind": "false",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BB",
+      "held_out": 2,
+      "identical_keys": 0,
+      "kind": "false",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BH",
+      "held_out": 2,
+      "identical_keys": 0,
+      "kind": "false",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BB + BB",
+      "held_out": 0,
+      "identical_keys": 0,
+      "kind": "new",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BH",
+      "held_out": 0,
+      "identical_keys": 0,
+      "kind": "new",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BB + BB",
+      "held_out": 1,
+      "identical_keys": 0,
+      "kind": "new",
+      "n": 3,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BH",
+      "held_out": 1,
+      "identical_keys": 0,
+      "kind": "new",
+      "n": 1,
+      "positive": 0
+    },
+    {
+      "authors": "BH + BH",
+      "held_out": 2,
+      "identical_keys": 0,
+      "kind": "new",
+      "n": 2,
+      "positive": 0
+    }
+  ],
+  "counts": {
+    "false": [
+      0,
+      8
+    ],
+    "known": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      8
+    ]
+  },
+  "exact_counts": {
+    "false": [
+      0,
+      8
+    ],
+    "known": [
+      0,
+      0
+    ],
+    "new": [
+      0,
+      8
+    ]
+  },
+  "exact_fisher": 1.0,
+  "only_round_zero": {
+    "by_round_and_authors": [
+      {
+        "authors": "BB + BB",
+        "held_out": 0,
+        "identical_keys": 0,
+        "kind": "false",
+        "n": 4,
+        "positive": 0
+      },
+      {
+        "authors": "BH + BH",
+        "held_out": 0,
+        "identical_keys": 0,
+        "kind": "false",
+        "n": 1,
+        "positive": 0
+      },
+      {
+        "authors": "BB + BB",
+        "held_out": 0,
+        "identical_keys": 0,
+        "kind": "new",
+        "n": 2,
+        "positive": 0
+      },
+      {
+        "authors": "BH + BH",
+        "held_out": 0,
+        "identical_keys": 0,
+        "kind": "new",
+        "n": 1,
+        "positive": 0
+      }
+    ],
+    "counts": {
+      "false": [
+        0,
+        5
+      ],
+      "known": [
+        0,
+        0
+      ],
+      "new": [
+        0,
+        3
+      ]
+    },
+    "exact_counts": {
+      "false": [
+        0,
+        5
+      ],
+      "known": [
+        0,
+        0
+      ],
+      "new": [
+        0,
+        3
+      ]
+    },
+    "exact_fisher": 1.0,
+    "paired": {
+      "different_controls": 3,
+      "distances": {
+        "3": 2,
+        "5": 1
+      },
+      "first_of_control": {
+        "difference": 0,
+        "p": 1.0,
+        "tie_probability": 1.0,
+        "units": 3,
+        "zero": 3
+      },
+      "individual": {
+        "difference": 0,
+        "p": 1.0,
+        "tie_probability": 1.0,
+        "units": 3,
+        "zero": 3
+      },
+      "joint": {
+        "difference": 0,
+        "p": 1.0,
+        "tie_probability": 1.0,
+        "units": 1,
+        "zero": 1
+      },
+      "new_by_control": {
+        "00": 3,
+        "01": 0,
+        "10": 0,
+        "11": 0
+      },
+      "pairs": 3,
+      "sizes": {
+        "3": 1
+      }
+    },
+    "use_by_family": {
+      "false": {
+        "all_overlap": {
+          "distinct": 33,
+          "largest": 4,
+          "top_families": [
+            [
+              "BB00003",
+              4
+            ],
+            [
+              "BB00005",
+              2
+            ],
+            [
+              "BB00044",
+              2
+            ],
+            [
+              "BB00060",
+              2
+            ],
+            [
+              "BB00110",
+              2
+            ],
+            [
+              "BB00298",
+              2
+            ],
+            [
+              "BB00312",
+              2
+            ],
+            [
+              "BB00454",
+              2
+            ],
+            [
+              "BB00482",
+              2
+            ],
+            [
+              "BB00506",
+              2
+            ]
+          ],
+          "uses": 50
+        },
+        "positive": {
+          "distinct": 0,
+          "largest": 0,
+          "top_families": [],
+          "uses": 0
+        },
+        "wings": {
+          "distinct": 9,
+          "largest": 2,
+          "top_families": [
+            [
+              "BB00482",
+              2
+            ],
+            [
+              "BB00005",
+              1
+            ],
+            [
+              "BB00086",
+              1
+            ],
+            [
+              "BB00110",
+              1
+            ],
+            [
+              "BB00335",
+              1
+            ],
+            [
+              "BB00454",
+              1
+            ],
+            [
+              "BB00566",
+              1
+            ],
+            [
+              "BH00027",
+              1
+            ],
+            [
+              "BH00069",
+              1
+            ]
+          ],
+          "uses": 10
+        }
+      },
+      "known": {
+        "all_overlap": {
+          "distinct": 0,
+          "largest": 0,
+          "top_families": [],
+          "uses": 0
+        },
+        "positive": {
+          "distinct": 0,
+          "largest": 0,
+          "top_families": [],
+          "uses": 0
+        },
+        "wings": {
+          "distinct": 0,
+          "largest": 0,
+          "top_families": [],
+          "uses": 0
+        }
+      },
+      "new": {
+        "all_overlap": {
+          "distinct": 19,
+          "largest": 2,
+          "top_families": [
+            [
+              "BB00003",
+              2
+            ],
+            [
+              "BB00005",
+              2
+            ],
+            [
+              "BB00004",
+              1
+            ],
+            [
+              "BB00024",
+              1
+            ],
+            [
+              "BB00028",
+              1
+            ],
+            [
+              "BB00046",
+              1
+            ],
+            [
+              "BB00053",
+              1
+            ],
+            [
+              "BB00060",
+              1
+            ],
+            [
+              "BB00110",
+              1
+            ],
+            [
+              "BB00184",
+              1
+            ]
+          ],
+          "uses": 21
+        },
+        "positive": {
+          "distinct": 0,
+          "largest": 0,
+          "top_families": [],
+          "uses": 0
+        },
+        "wings": {
+          "distinct": 5,
+          "largest": 2,
+          "top_families": [
+            [
+              "BB00005",
+              2
+            ],
+            [
+              "BB00028",
+              1
+            ],
+            [
+              "BB00060",
+              1
+            ],
+            [
+              "BB00110",
+              1
+            ],
+            [
+              "BH00140",
+              1
+            ]
+          ],
+          "uses": 6
+        }
+      }
+    }
+  },
+  "paired": {
+    "different_controls": 5,
+    "distances": {
+      "2": 1,
+      "3": 1,
+      "12": 1,
+      "19": 1,
+      "29": 1
+    },
+    "first_of_control": {
+      "difference": 0,
+      "p": 1.0,
+      "tie_probability": 1.0,
+      "units": 5,
+      "zero": 5
+    },
+    "individual": {
+      "difference": 0,
+      "p": 1.0,
+      "tie_probability": 1.0,
+      "units": 5,
+      "zero": 5
+    },
+    "joint": {
+      "difference": 0,
+      "p": 1.0,
+      "tie_probability": 1.0,
+      "units": 4,
+      "zero": 4
+    },
+    "new_by_control": {
+      "00": 5,
+      "01": 0,
+      "10": 0,
+      "11": 0
+    },
+    "pairs": 5,
+    "sizes": {
+      "1": 3,
+      "2": 1
+    }
+  },
+  "use_by_family": {
+    "false": {
+      "all_overlap": {
+        "distinct": 54,
+        "largest": 6,
+        "top_families": [
+          [
+            "BB00003",
+            6
+          ],
+          [
+            "BB00002",
+            2
+          ],
+          [
+            "BB00005",
+            2
+          ],
+          [
+            "BB00007",
+            2
+          ],
+          [
+            "BB00044",
+            2
+          ],
+          [
+            "BB00085",
+            2
+          ],
+          [
+            "BB00094",
+            2
+          ],
+          [
+            "BB00095",
+            2
+          ],
+          [
+            "BB00110",
+            2
+          ],
+          [
+            "BB00118",
+            2
+          ]
+        ],
+        "uses": 89
+      },
+      "positive": {
+        "distinct": 0,
+        "largest": 0,
+        "top_families": [],
+        "uses": 0
+      },
+      "wings": {
+        "distinct": 14,
+        "largest": 2,
+        "top_families": [
+          [
+            "BB00482",
+            2
+          ],
+          [
+            "BH00042",
+            2
+          ],
+          [
+            "BB00003",
+            1
+          ],
+          [
+            "BB00005",
+            1
+          ],
+          [
+            "BB00085",
+            1
+          ],
+          [
+            "BB00086",
+            1
+          ],
+          [
+            "BB00110",
+            1
+          ],
+          [
+            "BB00335",
+            1
+          ],
+          [
+            "BB00454",
+            1
+          ],
+          [
+            "BB00566",
+            1
+          ]
+        ],
+        "uses": 16
+      }
+    },
+    "known": {
+      "all_overlap": {
+        "distinct": 0,
+        "largest": 0,
+        "top_families": [],
+        "uses": 0
+      },
+      "positive": {
+        "distinct": 0,
+        "largest": 0,
+        "top_families": [],
+        "uses": 0
+      },
+      "wings": {
+        "distinct": 0,
+        "largest": 0,
+        "top_families": [],
+        "uses": 0
+      }
+    },
+    "new": {
+      "all_overlap": {
+        "distinct": 39,
+        "largest": 2,
+        "top_families": [
+          [
+            "BB00004",
+            2
+          ],
+          [
+            "BB00005",
+            2
+          ],
+          [
+            "BB00003",
+            1
+          ],
+          [
+            "BB00012",
+            1
+          ],
+          [
+            "BB00014",
+            1
+          ],
+          [
+            "BB00024",
+            1
+          ],
+          [
+            "BB00028",
+            1
+          ],
+          [
+            "BB00046",
+            1
+          ],
+          [
+            "BB00053",
+            1
+          ],
+          [
+            "BB00060",
+            1
+          ]
+        ],
+        "uses": 41
+      },
+      "positive": {
+        "distinct": 0,
+        "largest": 0,
+        "top_families": [],
+        "uses": 0
+      },
+      "wings": {
+        "distinct": 15,
+        "largest": 2,
+        "top_families": [
+          [
+            "BB00005",
+            2
+          ],
+          [
+            "BB00012",
+            1
+          ],
+          [
+            "BB00028",
+            1
+          ],
+          [
+            "BB00060",
+            1
+          ],
+          [
+            "BB00110",
+            1
+          ],
+          [
+            "BB00168",
+            1
+          ],
+          [
+            "BB00230",
+            1
+          ],
+          [
+            "BB00441",
+            1
+          ],
+          [
+            "BH00016",
+            1
+          ],
+          [
+            "BH00037",
+            1
+          ]
+        ],
+        "uses": 16
+      }
+    }
+  }
+}
