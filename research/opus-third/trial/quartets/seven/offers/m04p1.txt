@@ -1,0 +1,29 @@
+# Previously published words
+
+For each of these 4 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏علي ذكرك و ثنائك بين امائك انك انت القوي القدير و الفرد الواحد السامع المجيب و بعد نامه‌هاي آنمخدره رسيد و از هر يك نعمت ايمان و عرفان مشهود الحمد لله فائزيد بذكر و ثناي حق جل جلاله و
+
+## F002
+
+‏اراده و علم فرمود اوست آنكلمه‌ئي كه كتب در او مستور و زبر در او مكنون جنود اوامر و نواهي الهي كه سبب نظم عالم و راحت و آسايش امم و علت الفت و اتحاد و محبت و وداد
+
+## F003
+
+‏فأت بها لا وعمري ليس لكم اليوم من محيص ان استمع ندآء من يدعوك لوجه الله ضع ما عندك و خذ ما امرت به من لدي الله العزيز الحميد قسم بآفتاب حقيقت كه از افق سجن طالع است اگر
+
+## F004
+
+‏و ذكر آن ارض را نموده و مخصوص جناب ملا باقر از قبل و بعد آيات الهي نازل و ارسال شد انشآءالله از بحر بيان رحمن بياشامند و از ما سوي الله خود را فارغ و آزاد مشاهده كنند
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,

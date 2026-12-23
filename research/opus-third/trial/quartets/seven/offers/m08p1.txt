@@ -1,0 +1,29 @@
+# Previously published words
+
+For each of these 4 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏في الأرض و اينكه جناب مذكور اذن حضور طلبيدند بعد از عرض آفتاب اذن مشرق و لائح هنيئا لجنابه نامهٴ جناب شمس عليه سلام الله حاضر الحمد لله چون نامه مزين بود بذكر و ثناي حق جل جلاله و
+
+## F002
+
+‏بامر الله بود في‌الحقيقه بهجت آورد و بر انبساط افزود از حق مقتدر قدير سائل و آمليم كه اين انبساط را ببساط تبديل نمايد و جميع اوليا و اصفيا را با كمال الفت و اتحاد و محبت و وداد
+
+## F003
+
+‏اين الواح مباركه سبب و علت اشتعال نفوس ساكنه گردد و جميع را از بحر معاني قسمت عطا فرمايد يا حبيبي اگر اهل عالم في‌الجمله در اين ظهور اعظم تفكر نمايند جميع خود را فارغ و آزاد مشاهده كنند
+
+## F004
+
+‏را از سلسبيل بيان الهي تازه و زنده نمائي تا كل از درياي دانائي محروم نمانند اي كاش بنير اعظم كه از افق عالم اشراق نموده آگاه ميشدند قسم بآفتاب علم الهي كه از افق سجن طالع است اگر
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,

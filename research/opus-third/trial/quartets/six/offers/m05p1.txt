@@ -1,0 +1,24 @@
+# Previously published words
+
+For each of these 3 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏انفسهم از حق ميطلبيم كل را تأئيد فرمايد تا از آثار قلم اعلي بوقار و سكون و صبر و اصطبار و صلاح و ما ينبغي للانسان مزين گردند مقصود اينمظلوم لازال اين بوده و خواهد بود كه شايد
+
+## F002
+
+‏يا آل جمال نداي الهي را بلسان پارسي از سدرهٴ معنوي بشنويد هر نفسيكه اليوم باصغاي نداي حق فائز شد از اشارات خلق و ما عندهم فارغ و منزه و آزاد گشت حمد كنيد محبوب عالميان را كه
+
+## F003
+
+‏بغضا بيرون آمده قصد آفتاب حقيقت نمودند كذلك سولت لهم انفسهم لعمري انهم لا يفقهون هزار و دويست سنه حزب قبل باسماء متشبث و بر اصنام هوي عاكف و در يوم جزا ظاهر شد از ايشان آنچه كه
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,

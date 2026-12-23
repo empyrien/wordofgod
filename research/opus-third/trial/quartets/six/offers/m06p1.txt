@@ -1,0 +1,24 @@
+# Previously published words
+
+For each of these 3 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏افق عالم بأنوار ظهور فائز شد علماي عصر بكمال اعراض و اعتراض قيام نمودند و بسفك دم مطهرش فتوي دادند ليس هذا اول امر ظهر في الامكان در جميع قرون و اعصار ظاهر شد از ايشان آنچه كه
+
+## F002
+
+‏و اخذ نموده بياشاميد رغما للذين يقرؤون البيان و يكفرون بمن انزله و ارسله كذلك يأمركم ربكم العليم الحكيم جميع احباي آن ارض را از قبل اين مظلوم تكبير منيع برسان بگو حمد كنيد محبوب عالميان را كه
+
+## F003
+
+‏منقلب خواهد شد بشأنيكه اين في‌الجمله راحتي كه بزعم ناس مشهود است آنهم تغيير خواهد يافت و مع علمنا بما القيناك نكون علي سرور و فرح عظيم آنچه ذكر ميشود حبا لنفسك بوده و خواهد بود كه شايد
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,

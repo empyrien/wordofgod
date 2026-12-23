@@ -1,0 +1,24 @@
+# Previously published words
+
+For each of these 3 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏است ظاهر شد از شما در سبيل حق آنچه از اكثر رجال ظاهر نشده چه كه استقامت از اعظم مراتب بوده و در الواح الهي عظمت اينمقام از قبل و بعد نازل حمد كنيد محبوب عالميان را كه
+
+## F002
+
+‏ما عليها مقصود حق نه بلكه عندالله مفقود و غير موجود و لم‌يزل باو اعتنائي نبوده و نخواهد بود و باهلش گذاشته شده و آنچه عندالله محبوب بوده قلوب صافيهٴ عباد او بوده و خواهد بود كه شايد
+
+## F003
+
+‏و ايام شكر نمائيم حق جل جلاله را كه دوستانشرا بصبر و تسليم و رضا مزين فرمود چنانچه در ارض يا مع اشتعال نار ضغينه و بغضا احدي بر دفاع قيام ننمود ظاهر شد از ايشان آنچه كه
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,

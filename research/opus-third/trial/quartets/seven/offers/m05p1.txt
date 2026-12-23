@@ -1,0 +1,29 @@
+# Previously published words
+
+For each of these 4 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏فأت بها لا وعمري ليس لكم اليوم من محيص ان استمع ندآء من يدعوك لوجه الله ضع ما عندك و خذ ما امرت به من لدي الله العزيز الحميد قسم بآفتاب حقيقت كه از افق سجن طالع است اگر
+
+## F002
+
+‏و ايام مع بلاياي لاتحصي اهل ارض را بافق اعلي دعوت فرمود كه شايد قلوب را از شبهات و اشارات تقليديه و تقييديه و اوهام و ظنون طاهر و مقدس نمايند تا خود را فارغ و آزاد مشاهده كنند
+
+## F003
+
+‏امام وجوه ظاهر و ساطع و مشرق ولكن اعمي را حظي نه و قسمتي نه اينمظلوم در ليالي و ايام به نصايح مشفقانه و مواعظ حكيمانه نطق مينمايد و مقصودي جز ظهور الفت و اتحاد و محبت و وداد
+
+## F004
+
+‏و در كتب الهي بيوم الله ناميده شده طوبي از براي نفسيكه عرف رحمن را يافت و بر خدمت امرش قيام نمود هر نفسي اليوم بمحبت تمام بافق اعلي اقبال نمايد و بذكر و ثناي حق جل جلاله و
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
