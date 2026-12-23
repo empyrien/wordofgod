@@ -69,7 +69,8 @@ class Runs:
             self.next_said[p] = last
         self._number()
         self._number_long()
-        self.memo, self.counts, self.versions = {}, {}, []
+        self.places_of, self.counts, self.versions = {}, {}, []
+        self.memo = {"open": {}, "further": {}, "loose": {}}
         self.touched = bytearray(len(t.form))      # words that lie in some run shared with another work
         for p, g in enumerate(self.group):
             if g:
@@ -241,12 +242,22 @@ class Runs:
 
     def _shared(self, w):
         """Places of a work whose seven words stand in another work."""
-        if w not in self.memo:
+        if w not in self.places_of:
             out, group = array("I"), self.group
             for r in self.s.members[w]:
                 out.extend([p for p in range(self.start[r], self.start[r + 1]) if group[p]])
-            self.memo[w] = out
-        return self.memo[w]
+            self.places_of[w] = out
+        return self.places_of[w]
+
+    def _once(self, kind, name, make, most):
+        """Remember an answer about two works, but never more than `most` of a kind at a time."""
+        memo = self.memo[kind]
+        if name not in memo:
+            value = make()
+            if len(memo) >= most:
+                memo.clear()
+            memo[name] = value
+        return memo[name]
 
     def partners(self, p, w):
         """Places in work w with the same seven words as p."""
@@ -270,10 +281,8 @@ class Runs:
 
     def unannounced(self, w1, w2):
         """Do two works share a run of seven words that no word of saying introduces in either of them? (test 3)"""
-        name = ("open", min(w1, w2), max(w1, w2))
-        if name not in self.memo:
-            self.memo[name] = any(self.open_blocks(blocks) for blocks in self.between(*name[1:]))
-        return self.memo[name]
+        name = (min(w1, w2), max(w1, w2))
+        return self._once("open", name, lambda: any(self.open_blocks(blocks) for blocks in self.between(*name)), 300000)
 
     def further(self, w1, w2):
         """The same for a further run (test 2, versions of one text).
@@ -281,17 +290,19 @@ class Runs:
         A run is no further run as far as its words, in either work, belong to something that a word of saying
         introduces between the same two works. So a writer may quote a sentence and then repeat part of it.
         """
-        name = ("further", min(w1, w2), max(w1, w2))
-        if name not in self.memo:
+        name = (min(w1, w2), max(w1, w2))
+
+        def make():
             free, said = [], (set(), set())
-            for blocks in self.between(*name[1:]):
+            for blocks in self.between(*name):
                 free += self.open_blocks(blocks)
                 part = self.said_part(blocks)
                 if part:
                     for held, (first, last) in zip(said, part):
                         held.update(range(first, last + 1))
-            self.memo[name] = any(self._uncovered(block, said) >= SHORT for block in free)
-        return self.memo[name]
+            return any(self._uncovered(block, said) >= SHORT for block in free)
+
+        return self._once("further", name, make, 300000)
 
     @staticmethod
     def _uncovered(block, said):
@@ -314,17 +325,16 @@ class Runs:
 
     def loosely(self, w1, w2):
         """The words of w1 that lie in a followed run shared with w2, as sorted stretches of places in the texts."""
-        name = ("loose", w1, w2)
-        if name not in self.memo:
-            out = sorted((self.token[b[0][0]], self.token[b[-1][0] + b[-1][2] - 1]) for b in self.between(w1, w2))
+        def make():
             merged = []
-            for first, last in out:
+            for first, last in sorted((self.token[b[0][0]], self.token[b[-1][0] + b[-1][2] - 1]) for b in self.between(w1, w2)):
                 if merged and first <= merged[-1][1]:
                     merged[-1][1] = max(merged[-1][1], last)
                 else:
                     merged.append([first, last])
-            self.memo[name] = merged
-        return self.memo[name]
+            return merged
+
+        return self._once("loose", (w1, w2), make, 20000)
 
     # Quotations
 
