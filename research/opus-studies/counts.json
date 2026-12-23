@@ -1,0 +1,45 @@
+{
+ "records": 12312,
+ "words_kept": 5620732,
+ "different_words": 122490,
+ "records_in_debug_families": 5,
+ "hosts": {
+  "BB Per": 35,
+  "BB mixed": 18,
+  "BH Per": 866,
+  "BH mixed": 4477
+ },
+ "pieces": {
+  "BB": 1254,
+  "BH": 26316
+ },
+ "joins": {
+  "repeat": {
+   "BB": 9,
+   "BH": 1118
+  },
+  "known": {
+   "BB": 59,
+   "BH": 1813
+  },
+  "single": {
+   "BB": 8,
+   "BH": 1236
+  },
+  "tested": {
+   "BB": 669,
+   "BH": 12402
+  }
+ },
+ "groups": 3241,
+ "group_sizes": {
+  "2": 702,
+  "3": 460,
+  "4": 283,
+  "5": 1621,
+  "6": 175
+ },
+ "hosts_tested": 1828,
+ "host_families_tested": 1805,
+ "groups_with_room_for_controls": 3241
+}

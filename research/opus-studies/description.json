@@ -1,0 +1,238 @@
+{
+ "status": "description made after the result, no test",
+ "tested_joins": 13071,
+ "sensitivity": {
+  "D_again": -0.004339,
+  "D_to_beat": 0.024808,
+  "standard_deviation_of_shuffled_D": 0.010668
+ },
+ "common_last_words": [
+  [
+   "يا",
+   574
+  ],
+  [
+   "الله",
+   376
+  ],
+  [
+   "الحكيم",
+   343
+  ],
+  [
+   "الكريم",
+   325
+  ],
+  [
+   "العالمين",
+   289
+  ],
+  [
+   "العظيم",
+   233
+  ],
+  [
+   "القدير",
+   225
+  ],
+  [
+   "الخبير",
+   206
+  ],
+  [
+   "كل",
+   171
+  ],
+  [
+   "الابهي",
+   167
+  ],
+  [
+   "عليك",
+   138
+  ],
+  [
+   "القيوم",
+   134
+  ]
+ ],
+ "common_first_words": [
+  [
+   "انه",
+   765
+  ],
+  [
+   "الله",
+   728
+  ],
+  [
+   "ان",
+   708
+  ],
+  [
+   "طوبي",
+   545
+  ],
+  [
+   "يا",
+   370
+  ],
+  [
+   "ما",
+   354
+  ],
+  [
+   "قد",
+   354
+  ],
+  [
+   "لا",
+   329
+  ],
+  [
+   "هذا",
+   322
+  ],
+  [
+   "قل",
+   318
+  ],
+  [
+   "من",
+   317
+  ],
+  [
+   "انا",
+   285
+  ]
+ ],
+ "pieces_ending_on_an_open_word": {
+  "joins": 1328,
+  "words": "اذا الا التي الذي الذين الي ان او بما ثم عما عن في قد كل كما لا لم لن لو ما مع مما من يا"
+ },
+ "edges_that_lost_و": {
+  "last": 68,
+  "first": 96,
+  "common_forms": [
+   [
+    "والا",
+    38
+   ],
+   [
+    "والله",
+    24
+   ],
+   [
+    "واحد",
+    13
+   ],
+   [
+    "وجهي",
+    8
+   ],
+   [
+    "وجهه",
+    7
+   ],
+   [
+    "ونفسه",
+    6
+   ],
+   [
+    "وحده",
+    5
+   ],
+   [
+    "وجوه",
+    5
+   ],
+   [
+    "واحدا",
+    4
+   ],
+   [
+    "ورقة",
+    3
+   ],
+   [
+    "ولكنه",
+    3
+   ],
+   [
+    "وليا",
+    3
+   ],
+   [
+    "ورائه",
+    3
+   ],
+   [
+    "وامتناع",
+    2
+   ],
+   [
+    "وجدنا",
+    2
+   ]
+  ]
+ },
+ "neighboring_joins": {
+  "pairs": 8113,
+  "both_score_2_or_more": 28,
+  "expected_if_independent": 23.7
+ },
+ "why_the_runs_in_the_pack_ended": {
+  "no further piece": 2,
+  "the gap broke the rule": 1,
+  "the next join scored under 2": 8,
+  "the next join was known": 1
+ },
+ "audit_of_40_joins": {
+  "end_edge": {
+   "right": 32,
+   "wrong": 8
+  },
+  "start_edge": {
+   "doubtful": 1,
+   "right": 25,
+   "wrong": 14
+  },
+  "both_right": 20,
+  "arabic_finished_by": {
+   "Persian": 5,
+   "itself": 35
+  }
+ },
+ "known_joins_by_number_of_other_records": {
+  "1": 852,
+  "2-5": 686,
+  "6-20": 256,
+  "over 20": 78
+ },
+ "plantings": {
+  "5%": {
+   "found": 20,
+   "of": 20,
+   "lowest_D": 0.051325,
+   "highest_D": 0.115384,
+   "joins_planted": 13433,
+   "joins_with_both_edges_exact": 8838
+  },
+  "10%": {
+   "found": 20,
+   "of": 20,
+   "lowest_D": 0.115848,
+   "highest_D": 0.205005,
+   "joins_planted": 25995,
+   "joins_with_both_edges_exact": 17113
+  },
+  "20%": {
+   "found": 20,
+   "of": 20,
+   "lowest_D": 0.251835,
+   "highest_D": 0.371986,
+   "joins_planted": 51703,
+   "joins_with_both_edges_exact": 33799
+  }
+ }
+}

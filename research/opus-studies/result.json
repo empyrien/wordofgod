@@ -1,0 +1,66 @@
+{
+ "D": -0.004339,
+ "p": 0.65803,
+ "shuffles": 99999,
+ "joins": 13071,
+ "controls": {
+  "joins_with_room": 13071,
+  "D": -0.004339,
+  "above": 11,
+  "of": 99,
+  "lowest": -0.014183,
+  "mean": 0.005801,
+  "highest": 0.031207
+ },
+ "without_three_largest": {
+  "joins": 11964,
+  "D": -0.01141,
+  "left_out": [
+   [
+    "BH00004",
+    509
+   ],
+   [
+    "BB00001",
+    404
+   ],
+   [
+    "BH00006",
+    194
+   ]
+  ]
+ },
+ "plantings_found": {
+  "5%": 20,
+  "10%": 20,
+  "20%": 20
+ },
+ "conditions": {
+  "p_at_most_.01": false,
+  "above_95_controls": false,
+  "positive_without_three_largest": false
+ },
+ "enough_to_judge": {
+  "joins_300": true,
+  "families_100": true,
+  "found_16_of_20": true
+ },
+ "verdict": "no support for this rule",
+ "description_only": {
+  "by_author": {
+   "BB": {
+    "joins": 669,
+    "D": 0.084682
+   },
+   "BH": {
+    "joins": 12402,
+    "D": -0.009141
+   }
+  },
+  "pairs": {
+   "joins": 13071,
+   "side_by_side_in_counts": 5936,
+   "expected_over_pairings": 5995.27
+  }
+ }
+}
