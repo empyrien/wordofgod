@@ -1,0 +1,9800 @@
+{
+ "best": {
+  "counts": {
+   "broken": 0,
+   "crossed": 120,
+   "original": 128
+  },
+  "gain": 7,
+  "loss": 0,
+  "p": 0.015625,
+  "sensitive": true,
+  "specific": false
+ },
+ "hashes": {
+  "d01p1": "d419fd4ac6103ce374f1ea58c62e02577d8b402ee1623f9fc8e8ee0d91062431",
+  "d01p2": "6e298e315bd9ebe37b365d14067683ffde37102d9b0b42c7c2390cdc131fc073",
+  "d01p3": "a946a4b327dfa2f8d15e4e3a1a293e173b397c75de5f0bd5259a05ee95557904",
+  "d01p4": "96e9233193892080c81db204a41efa8da02ed1ad3c5111c306ba4db9f010ca61",
+  "d01p5": "848af952ed7ad47f8f3614fe1aadf1ce0d93eee07c5998fcd1ed5cb87b14a09b",
+  "d01p6": "a36f67897ca2abeb2c7a04fc38f9fe07d3e12e1b7915cd288b77887b1b7423da",
+  "d01p7": "f03f4a32abdb0ac45c3e338e0dfd40bbe451a44140d3d8150bc0478eee450d0b",
+  "d01p8": "37eaae025cff2139b5af7adbbdcf5abf92437010eba7da60a5add4c83d4b6a2d",
+  "d02p1": "c38af5b920000270dcd60304b8b77e8a620c3945e928a52c3b590e6db5d56e47",
+  "d02p2": "215f1770b954b260a240279940785672503dd54b2bfb6f3d935750d1619c5aff",
+  "d02p3": "5bc02c9571e653191b5eb43908782f24d30573398c7b541c43b92d4ef8aadb5f",
+  "d02p4": "4d3b3801e2ed32cc459a4fb306feccea3eb978bae76a44fcebc222bcfe17b0a8",
+  "d02p5": "b877960550e8645285cf5eee6def644e45bd3542835c971afa6355ae2fecc389",
+  "d02p6": "2b9b64e2312d284680a14e9dd886a6919ed86713605aee6c4963a2c614b3e5f2",
+  "d02p7": "091c14d20340983c28d447270b21b1ce30edf0c2995fd36d3c1087492f87f77e",
+  "d02p8": "8277dd474a705c1f8818029f7e47d6c3a36d3c851ec1705caa3de8726eb58ea5",
+  "d03p1": "a0b77352d51e4f4271eeec431c1d24b037a223c34acdacac059405cc11d364c3",
+  "d03p2": "35285e15972d2a485bc4c00128bad34d73a158f2fa672eeefa28fb9648c0a31b",
+  "d03p3": "804a2b647a2faf55dff23115f18ce228211662b4b345fce2e27e8c69fe585fb8",
+  "d03p4": "efe859762e9e799477d8063e9879d02ef8d87a3df4efad6c151ef52e6e746263",
+  "d03p5": "446343db29fadfaa83f598cec413003bbebbeda94ce6e67f1408a12bf2ca897b",
+  "d03p6": "6cfc665f5bb3129ccaa957ab7faaa0ad4caeed83d5136edcb5be11817a51dcce",
+  "d03p7": "f994b2dca1845c3c113aeea38f867829a6bb27232d1e2f4aa91286471b3d39e0",
+  "d03p8": "cab232adb1590d7fceb04512af095167a7982e4e877eea7c7c001ee1e3cf9176",
+  "d04p1": "91a287d584df207c2859fa65635788024643e6e229ea6d6a3a0d3b6b9fca96f1",
+  "d04p2": "f463aa6e6dabfaeeee52437d599a898872a9f117913089bd60d2bfe21ea27f8f",
+  "d04p3": "c4168edb2459f7a50f19665ab71cf9b522f1d7a6c73f86b68bd8977a68b027e7",
+  "d04p4": "8a6585cb870af4abbd504513d5f7a219536efe418eadc080f4f1812efed07c7c",
+  "d04p5": "c48b4d2e36bbd0a36ab3722dcee5f251df702f7c0d3dcfae3c8a006b44878e9f",
+  "d04p6": "8ec11b2be4aa380c1d67cf74b4348874a740a3041239b8e7bfcb70ded1f386f0",
+  "d04p7": "93a67623251cd6ef01b48201749ffe2c34e58c3228efe82fe42e601f7c6ea74d",
+  "d04p8": "550df3bd7f116550ee37f91e6243f669ca34efed6c3642d07e51450310a9ed11",
+  "d05p1": "a00fad20b0494bf65ce17fb9a20390efbc14c62fb80dc3007445ce85b2816d66",
+  "d05p2": "b9fa8b5b0650b1df53b05e0da627b865bb43686249609df96f0cb40c4dc2de05",
+  "d05p3": "2416b52fbd1955d8679d9c47116678a2d6abc6b233c015c3867b05ffc665c3e0",
+  "d05p4": "9e71ae58ceb1547b3e48207a6f04a39472638631ca598b765c93a6104f8f7176",
+  "d05p5": "4712548dcfc2a37ce973727c1e61e47e530ca54bf636f55c42b2f3c386e3e972",
+  "d05p6": "a95b6cf73a6a97efe70af82c4697d32df34f60d06e0e313dc6887788e23ff171",
+  "d05p7": "b6403fdc164ac00994a117e40def099241e2903e3004fc967a131bc0ed506125",
+  "d05p8": "b6151b34075e6b4f6ec21cf7c1a98ac0efc55951f8dd4524cb9d10e048d68cb1",
+  "d06p1": "188b335c5405bb3e339250bca2d181fecab50e372bf839893b7ccd63e9b779b8",
+  "d06p2": "18cfcddfff94157f90f70057603a915f5ee6f98f06483bb4504edafeb25060d6",
+  "d06p3": "d6977cfbf62256878db46ca570accae7fb11e4ebeb3759da428093a99ad8769d",
+  "d06p4": "f00bdc4d5182a070eb7562e54d7e381ff295478bb26cb1ff1750ecda40d11499",
+  "d06p5": "8131c57d14c6568482d8fd2d9b66abab47317e115f0c724e718c7520d7b417b3",
+  "d06p6": "e66e8ac10a7e199da2ef9d0b34ea3912f06145ade95ac1406463ab57d778aa30",
+  "d06p7": "45019c639c3d915f5224219980217586824165751b4495ac67ac432fe4cc0c4e",
+  "d06p8": "ce598d4d0d2b7ee74648fe704c8eafc0875c7b8f4cab794703e97d677d0e488d",
+  "d07p1": "2ce8d6fb30bea1d9ea35aff0b155566b2fe5f9979235c196f826bdf37f1b8fd8",
+  "d07p2": "47c8dc61bac5fb618eca00596bd49c898b24e5692bda9cd4f824883c2518c64d",
+  "d07p3": "756bc989b8bc0731ae862a8631c3bef074be07361965ff2d30d56cd953e77b5f",
+  "d07p4": "4c756e712b51438eb973ca4828d354e62792d1cbba00f7e70e2a4492d0f066e6",
+  "d07p5": "4fb2afa4df6aabe283ff050a0a112ef1c7e9e1aeb70ed5dc732be1204195a622",
+  "d07p6": "78ae45b7b74467224b69e789e38f2200bb746bf0336c2cffe7e9f9d07b0c1fed",
+  "d07p7": "b4a1bad01a4b0fd2dac9db4314948f0c64801a6ae76da3752900efd6284c1d16",
+  "d07p8": "c16da60ed38777757caba91cad73969d64660e32f5cbb8fd6f6d5245ab9d1b17",
+  "d08p1": "42d2567db0a161bcecd7d67e01ef0861eb4109f770f9f53d16ab07f2d7bcfc33",
+  "d08p2": "0ba5c91f517466e1a537f3a9bd9d39d8fffa73048ee25092a529dc1a3ecae9b2",
+  "d08p3": "b7ea475175e7e5e7cbfcfc78d48298744d0388c8d94f86881f978a9f77a8a957",
+  "d08p4": "123f7b23ec2d66775c2ac248269c510362a9e5f400f8802912ecb3ea6a4809eb",
+  "d08p5": "898c217278f77fabb4fbc18a17b251b243c2a941d57c136745ab8cc90a4e5cd5",
+  "d08p6": "f6651c911406335e76a6b8f9889fd3d5d737637f8447e6448fdbcb13043c0c93",
+  "d08p7": "e2e319e7b7217101134b6c76ea2f43263edc8e0c2f3f37c8f80148ddab4c9c9a",
+  "d08p8": "a76ec695bf41bcb7ea14a31ac11249a98c528deeaa0e171d070e067262a31af4",
+  "d09p1": "61d5193f620bbc2068c770c08c60e78e49cbe0191c17f5ef35d1c462041470ac",
+  "d09p2": "a567715e0146774a4378ca061900693dfd24d1ee25abe27f7e4d79bff9c1eb75",
+  "d09p3": "d90bd6d90511b462a5307749c57a09a9c660bddcfa69d81618c02c5d47428298",
+  "d09p4": "d80eccd46ec7b3404621e40690732006b1f46de1a97e7de69f65c99ca2c46284",
+  "d09p5": "58a704f632ec7fef75b2bada3a74b98ea1ddf89b7ae9721561d39d9ff265d49a",
+  "d09p6": "762766391b7af3cfdeb7dfbc3afc2a1133d6bc0e76b98ba7ceea4eb14f45af24",
+  "d09p7": "0176c34b2d9e484184dbe3d8233b6e6700a9c9a07d901f9bbe4b9f2709389753",
+  "d09p8": "153bc84d7e53a1fc04e12a728496303cff3effbe443b40b90c8f45401ae07e9a",
+  "d10p1": "104cd37ed0df3f8d5729f18e5a9847466c9b1a36f67d7365be67753f9ac97db4",
+  "d10p2": "318d7e65c59a64c81a0139e0e7a7007ae59c25204d57b27d13d1ba1e5354be83",
+  "d10p3": "97d63fde792cdc0f3d87660ff8969ec1dbe437b064d30ab6491715c04073a4ff",
+  "d10p4": "ea205afa09972a8a1b93ab663b25d56a238026a59cce44e1db150b8065526b6b",
+  "d10p5": "759b2e013e960093ba6c81988ef5f840a68bb1a419ce62e61e84130a55830e38",
+  "d10p6": "b20236b8b1f4926c15ec3dae36495ff3e126deee70e15867e8099560996bc633",
+  "d10p7": "5462ecc774b73eeae983ca456cd4a370dbccb83eac91ce7183ec50414c8c8af5",
+  "d10p8": "65152a921bace5b87f2cfb651e0f2b14005420adf743e57bfe1a616e7ecdcc81",
+  "d11p1": "6f4216fbdfcab013875e72ed9eaafa401e87753a8fc22a88c2fe6e1d70f1b5d6",
+  "d11p2": "248568aa818d13cb5f738fcad96ba5cbe8bfba5386c37da34309d6a7855ab182",
+  "d11p3": "9f7b4ed62b17003bd505c983e01a01706c56dd317efb3ed23e4a2dd75c438d16",
+  "d11p4": "de2a1ede6328c49566c7e0566c36709169a09cb9e0089052b7a64194f76ea63a",
+  "d11p5": "929891c1431500d3815fa1d95513bd5552436ca0706c25797a1be9517a378c35",
+  "d11p6": "8c3904b8e537117201a5d87ef1c836395d6878698af8df0250e3ca1d7bb3e764",
+  "d11p7": "f5db0a2786e3ee926439ea2d9d62f29bfcc6b53d97e3398d32b62e011bdd0860",
+  "d11p8": "53c9881233c639fc8ff3835888a3cb1abcff656b5af982d67f629fa79794658f",
+  "d12p1": "7be2a6129c60938d3a6e2d447583a298d428ceff44a9d813dee00f0dbe02a72f",
+  "d12p2": "417d16fe158924a0999d6299adb7cd4c09605cc1cc6d5dbb7a6e2783d7d08923",
+  "d12p3": "456cd8649f2f27a2a2c348a98b44a27a126cd9f74e68406889735139fb0cda2d",
+  "d12p4": "81218aa7cc9c5d6f12e595a7f80d625b21d2b07b04461c1e0e363e80207c7829",
+  "d12p5": "9889de6459470f10dc07ece6cc47c72718ed861a279452722a3b156f7166177b",
+  "d12p6": "6ce21e52d24d629314301fef15838ac2d6dffd75055f924e0e748750c280fb59",
+  "d12p7": "eaadf5fb90a747bd6b43e0acda3356f3c0a4d8601cecb29d3e749efc7421ac7c",
+  "d12p8": "f2218384dee8122894b48ae0bddd4583ef3223a1d715db32255eb01170fdd314"
+ },
+ "invalid_point": 0,
+ "rows": {
+  "00065dbd8bb3b16867e2eab00ab2cfdbc53d3c828be5192265ae79e2d434d768": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d03p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d07p6",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00066d849477a9bf389c8aad034cb068cdf3b47495ee429e1ef64d7879f25ea4": {
+   "author": "BH",
+   "paired": "abstention",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0007e738019e9848cd7c30cbfae125f52495b42603c287d9f7674ba624d3c31c": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d01p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "000f4109b2f743210fd0cf2dadce87bc7aecde55150a42c484735512b50f05c4": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d10p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00147da389b5f77a2fe720f5a40c2facf79dfae6e2d1394ecc4830454eb9b2d9": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d01p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d09p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "001498337ef54a571a8d1187702f20a7570a84848addd854514e8e2083d648c8": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00171df39f6fffdd641e01811cb5b69ac69697b222e4f6471715387c259c6af2": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d07p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0017316b2d191648936cc219bc944f676795514bd1b30a2ba12f5a8033fd3457": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d04p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "9",
+       "recognition": "yes",
+       "sheet": "d05p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "60",
+       "recognition": "yes",
+       "sheet": "d07p6",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d02p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00291211cdcafa327a58ed66f02ef6bcb211174cbbe54e75fcca7d53df189514": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d03p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0031c0cc69c37268d21c9e5cd2879ca09f8371edb1a117ef9ee10e323aa21278": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "26",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "003bd10bb3a66547e3776b2226bedb9f8ff2116ab540c8d357428d06b5e68a2a": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "64",
+       "recognition": "yes",
+       "sheet": "d01p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "64",
+       "recognition": "yes",
+       "sheet": "d07p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "003cb02bfb5bf3dc5afea35dd45583ec13aa412f3a3d9ff2e5734737eecb8140": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00400e327a2b7e3afa18e3485b16fb484588d0059807c8f46db87e440c8d1fbc": {
+   "author": "BH",
+   "paired": "crossed",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d08p6",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00438ff4e68253a16cd9e8ad9cf039ba5f49cbd444a5a15bd81e972a9e7ddaa8": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d04p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d06p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d07p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "64",
+       "recognition": "yes",
+       "sheet": "d01p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00452b8e65b0fcdaf0d4cc2c17cde1a55bbbec2e0deb8576e234949bb1c76ea9": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d11p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "005d98a69b158f13c3da7ccb60c36b7a967e2901446dc6800acc2ee2cfaa47af": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "10",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "006006525844de5afb53e650a02b29dea91da6ff1f9118680b5955673dc6c154": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "33",
+       "recognition": "yes",
+       "sheet": "d02p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "33",
+       "recognition": "yes",
+       "sheet": "d08p6",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00683dbc72e155dfa4dae3f135f159106a696db1de001876382e5c40d0822f29": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "006979e051560ae95211da8b08f77d20034b3ebef1f82ae5bb301a0ab75a43d6": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d04p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d05p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "007e1893e9b9e43ef00051c9e61af2de45dc8a9404a1d526e0e253ce2f9bf022": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d09p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "007f8fb0acc27aad467e7f4145ad32453aa7f34196ed69448c3c4e0f7a5c771b": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d06p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00810adb97e9709825ec447f93e7966548f5a6e0abf40853739100fdc5bde633": {
+   "author": "BH",
+   "paired": "crossed",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d10p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0091ac9fedf5a815022c3abb2a2b0af0c12b359c0f176d087e49611be4510380": {
+   "author": "BH",
+   "paired": "crossed",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0094d46fca16b91c059350bebd9fa74436bc89b97794dd4c1cb96f0d3789f57e": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d04p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d10p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00980475503c80d3182cac147380e00d1f9c9b0fb40a5f10f6e93c2d131d51e8": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d06p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "009c0a94e5bac074c02aef49593c86ad26ad254e3dd7e0ff8f8d7f8040d27612": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "009d2c75c437e969ba768b83f880cfd097fc5d77986057a53af02cc979df6bc7": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00aaf41d80b22d58822258905a9822aba579ba6179fa1e277353b58ef75268d8": {
+   "author": "BB",
+   "paired": "crossed",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d12p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00ab2cc1187c04b814ec185dacdfcc2ba45184ddf92720b855b7656e1b66f402": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d03p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d11p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00b6eb85e935f455478257c75b748ded2a6cc75a05344e6c9afa5b5d3b273932": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d11p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d03p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "56",
+       "recognition": "yes",
+       "sheet": "d12p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00c30a21d83b2c2b2e79b979e8fd49bc937408d21a4f5957ed913a70c0744afe": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d03p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d11p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00cb97217ce8c3c209d1fd58b741030ee3e2b28e0d12cfe48b7240f24812dda3": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00e1fdb69918bbebf18ab90076bf35784f45cac100269190ace0aded79a8eefc": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "18",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00edc4624699507c886459973a55f8a45d692c912f9c2afe05f695ba05a51084": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "42",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "42",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d01p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "00f78b83f75c0c26ee2a7b6646d5e41c05c31765096d3a220310bd05bf45c399": {
+   "author": "BH",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d03p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "016ba4f84f628162aacc1c2acd8aeeff5c695d6779a57e7f2900f6d14d8a605b": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d11p5",
+       "vote": "uncertain"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d05p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d10p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "01b826a34ffe7edbc473d4d1ad8637e80dc0f3eb9f350b4426bae370a53b95a2": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "023218945391f6477250f2c5fbda5de61d564084ae3b9996475d963fbf60c0f4": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d02p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d12p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d05p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d08p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "44",
+       "recognition": "yes",
+       "sheet": "d03p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "44",
+       "recognition": "yes",
+       "sheet": "d11p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "030d68e5994e3fb09dc86d7fdb2243ece61cd8309aaf07dfacc7a57bc48d7269": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d06p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d09p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "41",
+       "recognition": "yes",
+       "sheet": "d04p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "5",
+       "recognition": "yes",
+       "sheet": "d02p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "5",
+       "recognition": "yes",
+       "sheet": "d10p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "60",
+       "recognition": "yes",
+       "sheet": "d08p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0353ac8ad3e8162794b2df90f34be72ba7cb5960d19f3fb737676f6c2e113231": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d02p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "65",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "05ab399c8b7b23c4cf812717d1d734ed866368ab9b785a7de09ed47ce1b4a431": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "44",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "06363e5ce4cc10e43f15d9342a2f2d35b54108653b927b5072c9ade19dedbf36": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "075994f26fa456452ad1bbe8f32f41479226cd6a51b2c90aff74dfafdc285f64": {
+   "author": "BB",
+   "paired": "disagreement",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "13",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d08p6",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "087f84772f6cec5b3ac3e99ccb5aad61b331fdbd7f7d273533c072610b1a3214": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d01p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "094d80526ef501fd31738e4c0ab1beeca35c3842ff26738765170f3122fddbab": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d12p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d06p7",
+       "vote": "uncertain"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "29",
+       "recognition": "yes",
+       "sheet": "d02p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "29",
+       "recognition": "yes",
+       "sheet": "d10p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "29",
+       "recognition": "yes",
+       "sheet": "d01p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "33",
+       "recognition": "yes",
+       "sheet": "d07p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "09aedd8a9315a4975d1db2e927494afd1621e4bc70e2e2f77e279018c685d2ec": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": false,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "32",
+       "recognition": "yes",
+       "sheet": "d04p6",
+       "vote": "uncertain"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "17",
+       "recognition": "yes",
+       "sheet": "d01p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "17",
+       "recognition": "yes",
+       "sheet": "d09p2",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d05p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "4",
+       "recognition": "no",
+       "sheet": "d12p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0a65a9fa852e037e871428feed0e16b968868061bfdeaac7359267a4ce59e5d8": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d04p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d11p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "58",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0b3cdb913ca5ef69e718fe77cab205def5e62166c291e1cd28ac2667cf595d68": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0c12bc06f7a5a6cfa4ff70e7b849ef6d9fae978314aa953aaa7926b4539d5867": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "21",
+       "recognition": "yes",
+       "sheet": "d08p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0d5d7d0d537123b5bd05f5820e3ca537b51ef4fde51fd9901ae9cb598d6d3101": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "13",
+       "recognition": "yes",
+       "sheet": "d01p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0e4a2425431e07e07fac4375197b284f12f7b44262d35e4c6a18b1815ffd4822": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d06p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d11p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "0ec91227f10271915375f5c5869d6992bc2b1785bca9534b19b2ef9af24b68bf": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d08p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "68",
+       "recognition": "no",
+       "sheet": "d11p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d04p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "9",
+       "recognition": "no",
+       "sheet": "d07p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "11a9574b207bdc0386a3404226cdd80593be9d83e9827962d8ba71532069d202": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d05p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d10p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d08p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "13c8f714fc5e46bbf08e32779483f76fdc8aeb444647408a1b8ca1c8e08eedee": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "60",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d01p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1523e7bd37ced2fbec2536c3101590ca207537c5016e31db9d4a4930cc8b7237": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d03p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d04p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d09p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d02p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d06p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "48",
+       "recognition": "yes",
+       "sheet": "d12p8",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "56",
+       "recognition": "yes",
+       "sheet": "d05p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "40",
+       "recognition": "yes",
+       "sheet": "d08p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "15be7491a8572cbeb480185f9acafbe431c5dcf9fcb2141270c4ff2c1c44f9a4": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d05p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "40",
+       "recognition": "no",
+       "sheet": "d08p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1669b7c0d97998602e339d80d1099df383d441f4f5579efecced0838945afd64": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d05p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d11p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "21",
+       "recognition": "yes",
+       "sheet": "d06p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "21",
+       "recognition": "yes",
+       "sheet": "d08p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d01p8",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "17d718334a730c717af92027f01f6677d500a29b36265da9686a7715cf37170c": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d01p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d06p8",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "yes",
+       "sheet": "d10p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "33",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d03p3",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "52",
+       "recognition": "yes",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "18caa7a29721583947d17a2f28d3965593430cd39173f751f45dba8d3b78453d": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d03p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d10p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "5",
+       "recognition": "no",
+       "sheet": "d08p8",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1b1de58eef241c2f254761e52155e5669ce56a31296229dd17ca75202b6e3a63": {
+   "author": "BB",
+   "paired": "crossed",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p5",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p3",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d11p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "21",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d09p4",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1c4a302a4f355e86b501494eb55aa49d877e4bea95198497fb0c794a0012e77a": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p3",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d05p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "25",
+       "recognition": "no",
+       "sheet": "d08p5",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d02p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d10p1",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1cad1a48bfeeeda5a039dd52e880b28fd7a6782d1657af99b7efe8a7b3c0a37d": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p4",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d09p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "52",
+       "recognition": "no",
+       "sheet": "d12p4",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "56",
+       "recognition": "no",
+       "sheet": "d11p3",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1cc7b2c84a75cf85825293935dfb45eac8026ec306389bad16f0a49198bd84fa": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": true,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d05p6",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p2",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p1",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d12p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d01p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "29",
+       "recognition": "no",
+       "sheet": "d02p7",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "29",
+       "recognition": "yes",
+       "sheet": "d07p7",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S004",
+       "point": "17",
+       "recognition": "no",
+       "sheet": "d03p1",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "17",
+       "recognition": "yes",
+       "sheet": "d09p2",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  },
+  "1db1f2f8671b25746309b3059fbf6cc56be80ea9780f1d1838e907b398d5d82f": {
+   "author": "BB",
+   "paired": "original",
+   "recognized": false,
+   "versions": {
+    "AX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d03p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S007",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d07p6",
+       "vote": "yes"
+      }
+     ]
+    },
+    "AY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S006",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d06p7",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d08p7",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BX": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S003",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d04p2",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d10p8",
+       "vote": "yes"
+      }
+     ]
+    },
+    "BY": {
+     "agree": true,
+     "could": true,
+     "pass": true,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d02p4",
+       "vote": "yes"
+      },
+      {
+       "format_ok": true,
+       "item": "S002",
+       "point": "",
+       "recognition": "no",
+       "sheet": "d11p1",
+       "vote": "yes"
+      }
+     ]
+    },
+    "swapA": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "16",
+       "recognition": "no",
+       "sheet": "d01p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S008",
+       "point": "64",
+       "recognition": "no",
+       "sheet": "d12p1",
+       "vote": "no"
+      }
+     ]
+    },
+    "swapB": {
+     "agree": true,
+     "could": false,
+     "pass": false,
+     "votes": [
+      {
+       "format_ok": true,
+       "item": "S001",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d05p5",
+       "vote": "no"
+      },
+      {
+       "format_ok": true,
+       "item": "S005",
+       "point": "48",
+       "recognition": "no",
+       "sheet": "d09p5",
+       "vote": "no"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "totals": {
+  "BB": {
+   "counts": {
+    "broken": {
+     "agreement": 64,
+     "both_yes": 0,
+     "optimistic": 0,
+     "presentations": 64
+    },
+    "crossed": {
+     "agreement": 60,
+     "both_yes": 59,
+     "optimistic": 59,
+     "presentations": 64
+    },
+    "original": {
+     "agreement": 64,
+     "both_yes": 64,
+     "optimistic": 64,
+     "presentations": 64
+    }
+   },
+   "matrix": {
+    "2": {
+     "0": 1,
+     "1": 3,
+     "2": 28
+    }
+   },
+   "pairs": 32,
+   "points": {
+    "broken": {
+     "13": 7,
+     "16": 1,
+     "17": 9,
+     "21": 8,
+     "25": 5,
+     "29": 14,
+     "33": 10,
+     "4": 1,
+     "40": 10,
+     "44": 4,
+     "48": 11,
+     "5": 9,
+     "52": 12,
+     "56": 5,
+     "58": 1,
+     "60": 5,
+     "64": 5,
+     "65": 1,
+     "68": 4,
+     "9": 6
+    },
+    "crossed": {
+     "32": 1,
+     "40": 4,
+     "41": 1
+    }
+   },
+   "previous": {
+    "crossed": {
+     "crossed_2": 2,
+     "original_2": 2,
+     "pairs": 2
+    },
+    "disagreement": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "original": {
+     "crossed_0": 1,
+     "crossed_1": 3,
+     "crossed_2": 25,
+     "original_2": 29,
+     "pairs": 29
+    }
+   },
+   "sign": {
+    "equal": 28,
+    "more": 4,
+    "p": 0.125
+   },
+   "votes": {
+    "broken": {
+     "no": 128
+    },
+    "crossed": {
+     "no": 3,
+     "uncertain": 3,
+     "yes": 122
+    },
+    "original": {
+     "yes": 128
+    }
+   }
+  },
+  "BH": {
+   "counts": {
+    "broken": {
+     "agreement": 64,
+     "both_yes": 0,
+     "optimistic": 0,
+     "presentations": 64
+    },
+    "crossed": {
+     "agreement": 62,
+     "both_yes": 61,
+     "optimistic": 61,
+     "presentations": 64
+    },
+    "original": {
+     "agreement": 64,
+     "both_yes": 64,
+     "optimistic": 64,
+     "presentations": 64
+    }
+   },
+   "matrix": {
+    "2": {
+     "1": 3,
+     "2": 29
+    }
+   },
+   "pairs": 32,
+   "points": {
+    "broken": {
+     "10": 1,
+     "13": 3,
+     "17": 11,
+     "18": 1,
+     "21": 6,
+     "25": 6,
+     "26": 1,
+     "29": 3,
+     "33": 15,
+     "40": 12,
+     "44": 6,
+     "48": 6,
+     "52": 12,
+     "56": 11,
+     "60": 5,
+     "64": 12,
+     "68": 6,
+     "9": 11
+    },
+    "crossed": {
+     "40": 1,
+     "42": 2,
+     "44": 1
+    }
+   },
+   "previous": {
+    "abstention": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "crossed": {
+     "crossed_2": 3,
+     "original_2": 3,
+     "pairs": 3
+    },
+    "original": {
+     "crossed_1": 3,
+     "crossed_2": 25,
+     "original_2": 28,
+     "pairs": 28
+    }
+   },
+   "sign": {
+    "equal": 29,
+    "more": 3,
+    "p": 0.25
+   },
+   "votes": {
+    "broken": {
+     "no": 128
+    },
+    "crossed": {
+     "no": 4,
+     "yes": 124
+    },
+    "original": {
+     "yes": 128
+    }
+   }
+  },
+  "all": {
+   "counts": {
+    "broken": {
+     "agreement": 128,
+     "both_yes": 0,
+     "optimistic": 0,
+     "presentations": 128
+    },
+    "crossed": {
+     "agreement": 122,
+     "both_yes": 120,
+     "optimistic": 120,
+     "presentations": 128
+    },
+    "original": {
+     "agreement": 128,
+     "both_yes": 128,
+     "optimistic": 128,
+     "presentations": 128
+    }
+   },
+   "matrix": {
+    "2": {
+     "0": 1,
+     "1": 6,
+     "2": 57
+    }
+   },
+   "pairs": 64,
+   "points": {
+    "broken": {
+     "10": 1,
+     "13": 10,
+     "16": 1,
+     "17": 20,
+     "18": 1,
+     "21": 14,
+     "25": 11,
+     "26": 1,
+     "29": 17,
+     "33": 25,
+     "4": 1,
+     "40": 22,
+     "44": 10,
+     "48": 17,
+     "5": 9,
+     "52": 24,
+     "56": 16,
+     "58": 1,
+     "60": 10,
+     "64": 17,
+     "65": 1,
+     "68": 10,
+     "9": 17
+    },
+    "crossed": {
+     "32": 1,
+     "40": 5,
+     "41": 1,
+     "42": 2,
+     "44": 1
+    }
+   },
+   "previous": {
+    "abstention": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "crossed": {
+     "crossed_2": 5,
+     "original_2": 5,
+     "pairs": 5
+    },
+    "disagreement": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "original": {
+     "crossed_0": 1,
+     "crossed_1": 6,
+     "crossed_2": 50,
+     "original_2": 57,
+     "pairs": 57
+    }
+   },
+   "sign": {
+    "equal": 57,
+    "more": 7,
+    "p": 0.015625
+   },
+   "votes": {
+    "broken": {
+     "no": 256
+    },
+    "crossed": {
+     "no": 7,
+     "uncertain": 3,
+     "yes": 246
+    },
+    "original": {
+     "yes": 256
+    }
+   }
+  },
+  "without recognition": {
+   "counts": {
+    "broken": {
+     "agreement": 74,
+     "both_yes": 0,
+     "optimistic": 0,
+     "presentations": 74
+    },
+    "crossed": {
+     "agreement": 72,
+     "both_yes": 71,
+     "optimistic": 71,
+     "presentations": 74
+    },
+    "original": {
+     "agreement": 74,
+     "both_yes": 74,
+     "optimistic": 74,
+     "presentations": 74
+    }
+   },
+   "matrix": {
+    "2": {
+     "1": 3,
+     "2": 34
+    }
+   },
+   "pairs": 37,
+   "points": {
+    "broken": {
+     "10": 1,
+     "13": 6,
+     "16": 1,
+     "17": 10,
+     "21": 10,
+     "25": 9,
+     "26": 1,
+     "29": 5,
+     "33": 19,
+     "40": 10,
+     "44": 8,
+     "48": 6,
+     "5": 3,
+     "52": 11,
+     "56": 12,
+     "60": 4,
+     "64": 11,
+     "65": 1,
+     "68": 8,
+     "9": 12
+    },
+    "crossed": {
+     "40": 1,
+     "42": 2,
+     "44": 1
+    }
+   },
+   "previous": {
+    "abstention": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "crossed": {
+     "crossed_2": 4,
+     "original_2": 4,
+     "pairs": 4
+    },
+    "disagreement": {
+     "crossed_2": 1,
+     "original_2": 1,
+     "pairs": 1
+    },
+    "original": {
+     "crossed_1": 3,
+     "crossed_2": 28,
+     "original_2": 31,
+     "pairs": 31
+    }
+   },
+   "sign": {
+    "equal": 34,
+    "more": 3,
+    "p": 0.25
+   },
+   "votes": {
+    "broken": {
+     "no": 148
+    },
+    "crossed": {
+     "no": 4,
+     "yes": 144
+    },
+    "original": {
+     "yes": 148
+    }
+   }
+  }
+ },
+ "worst": {
+  "counts": {
+   "broken": 0,
+   "crossed": 120,
+   "original": 128
+  },
+  "gain": 7,
+  "loss": 0,
+  "p": 0.015625,
+  "sensitive": true,
+  "specific": false
+ }
+}
