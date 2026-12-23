@@ -1,4 +1,4 @@
-"""The reading part of the fifth study, stage by stage. See plan.md and methods.md.
+"""The reading part of the fifth study, stage by stage. See plan.md, methods.md and audit.md.
 
     python3 -B research/opus-fifth/packet.py STAGE --run RUN [--collection COLLECTION] [--replies FOLDER]
 
@@ -41,6 +41,11 @@ FEW_GAPS = 10                    # with fewer known distances than this, one to 
 THOUGHT = 3                      # least rating of connected thought
 KINDS = ("unknown", "genuine", "false")
 ENDS = re.compile(r"[.!?؟؛:۔]")   # marks that end a sentence, as typed
+ALL, STRICT = "all items", "without items that may be known or quoted"
+AFTER = ", without those found outside afterwards"
+FLAGS = {"unanswered": "the question for its source was not answered",
+         "loose": "four of its words stand close together in both passages, so both may quote it loosely",
+         "familiar": "a reader of its own order called it familiar"}
 
 NO_ANSWER = """
 Answer with a single JSON object and nothing else, with every item once. If you cannot answer an item, write only
@@ -48,18 +53,19 @@ its id and "answered": false. The fields of an item are
   id"""
 
 SOURCES_TEXT = """Each item below is a row of words and short phrases in Arabic or Persian. “…” stands where words are missing. The
-pieces may belong to one sentence of a known text, for example scripture, a tradition, a prayer, a poem, a proverb
+words may belong to one sentence of a known text, for example scripture, a tradition, a prayer, a poem, a proverb
 or a story. They may also not belong together at all.
 
-Can you name a text in which at least four of the pieces stand close together, in this order or another? Judge
-every item by itself and from memory. Do not look anything up. Say yes only if you can name the text and give its
-words.
+Can you name a text in which at least four of the words stand close together, in this order or another? Small
+words do not count. Judge every item by itself and from memory. Do not look anything up. Say yes only if you can
+name the text and give its words.
 """ + NO_ANSWER + """
   known    yes or no
-  source   the name and place of the text, or ""
-  words    its words as you remember them, or ""
+  source   the name and place of the text, or "" if you say no
+  words    its words as you remember them, or "" if you say no
 """
-SOURCE_FIELDS = (Y.Field("known", choices=("yes", "no")), Y.Field("source", text=True), Y.Field("words", text=True))
+SOURCE_FIELDS = (Y.Field("known", choices=("yes", "no")), Y.Field("source", text=True), Y.Field("words", text=True),
+                 Y.Needs("known", "yes", "source", "words"))
 
 READ_TEXT = """Each item below is a row of words and short phrases from an Arabic or Persian text. “…” stands where words are
 missing, also before the first piece and after the last. Some rows may make no sense. Then say so.
@@ -76,18 +82,18 @@ For every item
 
 Judge every item by itself. Do not look anything up.
 """ + NO_ANSWER + """
-  translation    your literal translation
-  joins          the joins and their proof
+  translation    your literal translation, never empty
+  joins          the joins and their proof, or ""
   loose          the words that do not attach, or ""
   whole          statement, list, story or nothing
   familiar       yes or no
-  familiar_from  where from, or ""
+  familiar_from  where from, or "" if you say no
   thought        a whole number from 0 to 4
 """
-READ_FIELDS = (Y.Field("translation", text=True), Y.Field("joins", text=True), Y.Field("loose", text=True),
+READ_FIELDS = (Y.Field("translation", text=True, filled=True), Y.Field("joins", text=True), Y.Field("loose", text=True),
                Y.Field("whole", choices=("statement", "list", "story", "nothing")),
                Y.Field("familiar", choices=("yes", "no")), Y.Field("familiar_from", text=True),
-               Y.Field("thought", low=0, high=4))
+               Y.Field("thought", low=0, high=4), Y.Needs("familiar", "yes", "familiar_from"))
 
 NEXT_TEXT = """Each item below is a row of words and short phrases from an Arabic or Persian text, in their order. “…” stands
 where words are missing. The last piece has been taken out, and three pieces are offered for its place. Which of
@@ -112,7 +118,7 @@ different things get different numbers. Judge every item by itself.
 """
 COMPARE_FIELDS = tuple(Y.Field(x, low=0, high=4) for x in "ABCD") + (Y.Field("assertion", text=True),)
 
-STORY_TEXT = """Each item below is a passage from an Arabic or Persian text, typed without punctuation. It begins and ends in the
+PASSAGE_TEXT = """Each item below is a passage from an Arabic or Persian text, typed without punctuation. It begins and ends in the
 middle of the text. Some words stand in double brackets with a number, like ⟦1: … ⟧. Stretch 1 is the text between
 brackets 1 and 2, stretch 2 the text between brackets 2 and 3, and so on.
 
@@ -125,19 +131,19 @@ next member of a list. Judge every item by itself. Do not look anything up.
 """
 
 
-def story_fields(stretches):
+def passage_fields(stretches):
     return (Y.Field("stretches", many=("explains", "other", "unclear"), length=stretches), Y.Field("reason", text=True))
 
 
 # Which sequences are read
 
 def group(run):
-    """(sequences by id, ids of the unknown ones, ids of the false ones). Ids follow the SHA-256 of the words."""
+    """(sequences by id, their look-up, ids of the unknown ones, ids of the false ones). Ids follow the SHA-256."""
     sequences = {s["id"]: s for s in run.load("sets", "local/sequences.json")}
-    free = [r["id"] for r in run.load("lookup", "local/lookup.json")
-            if not r["known"] and len(sequences[r["id"]]["pieces"]) >= LEAST_PIECES]
+    looked = {r["id"]: r for r in run.load("lookup", "local/lookup.json")}
+    free = [i for i in sequences if not looked[i]["known"] and len(sequences[i]["pieces"]) >= LEAST_PIECES]
     unknown, false = ([i for i in free if sequences[i]["class"] == c] for c in ("in step", "neither"))
-    return sequences, unknown, false
+    return sequences, looked, unknown, false
 
 
 def twins(wanted, pool, sequences):
@@ -180,9 +186,13 @@ def by_item(key, replies):
     return out
 
 
+def expected(key, fields):
+    return {session: {code: fields for code in codes} for session, codes in key.items()}
+
+
 def sources(run, source, args):
     with run.stage("sources") as out:
-        sequences, unknown, false = group(run)
+        sequences, looked, unknown, false = group(run)
         shown = unknown + twins(unknown[:SPARE], false, sequences)
         shown.sort(key=lambda i: S.digest("sources", i))
         parts = [[(i, "", "all") for i in shown[n:n + SOURCES]] for n in range(0, len(shown), SOURCES)]
@@ -191,10 +201,15 @@ def sources(run, source, args):
         out.csv("index/unknown.csv", ("id", "class", "pieces", "record", "other record"),
                 [(i, sequences[i]["class"], len(sequences[i]["pieces"]), sequences[i]["a"], sequences[i]["b"])
                  for i in unknown + [i for i in false if i in shown]])
+        copied = [i for i in sequences if sequences[i]["class"] == "in step" and looked[i]["where"].startswith("a copy")]
         out.text("local/unknown.txt", "".join("{}\t{}\t{}\n".format(
-            i, " ".join(sequences[i]["words"]), row_of([p["text"] for p in sequences[i]["pieces"]])) for i in sorted(shown)))
+            i, " ".join(sequences[i]["all words"]), row_of([p["text"] for p in sequences[i]["pieces"]])) for i in sorted(shown)))
+        out.text("local/found_in_copies_only.txt", "".join("{}\t{}\t{} {}\n".format(
+            i, row_of([p["text"] for p in sequences[i]["pieces"]]), looked[i]["record"], looked[i]["first"]) for i in copied))
         run.say("{} unknown sequences and {} others for the session that names sources, in {} prompts.".format(
             len(unknown), len(shown) - len(unknown), len(parts)))
+        run.say("{} sequences were found only in another copy of a passage. They count as known and are listed in local/.".format(
+            len(copied)))
         run.say("Look the ids of local/unknown.txt up in the outside texts too (see 'search'), then run 'items'.")
 
 
@@ -205,7 +220,7 @@ def read_outside(path, ids):
     try:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError) as error:
-        raise X.Stop("The file of the outside look-up cannot be read: {}".format(error))
+        raise X.Stop("The file of the outside look-up cannot be read: {}".format(type(error).__name__))
     if not isinstance(data, dict) or not isinstance(data.get("searched"), list) or not data["searched"] \
             or not isinstance(data.get("found"), list):
         raise X.Stop("The outside look-up needs a list 'searched' that names the texts, and a list 'found'.")
@@ -260,21 +275,22 @@ def cut_up(data, r, first, last, lengths, gaps):
     return out
 
 
-def genuine_items(data, pool, wanted, gaps):
-    """For each wanted (id, author, language, works to avoid, lengths) a sentence that one work alone has.
+def genuine_items(data, pool, wanted, gaps, avoid):
+    """For each wanted (id, author, language, lengths) a sentence that one work alone has.
 
     The pieces have the number and length of the unknown item. Their distances are drawn from those that the
-    words of known sequences keep in the texts where they were found. No work serves twice.
+    words of known sequences keep in the texts where they were found. No work serves twice, and none that gave any
+    sequence of test 3, so that nothing used in the test comes back as its own control.
     """
-    out, used, touched, t = [], set(), data.runs.touched, data.texts
-    for name, author, language, avoid, lengths in wanted:
+    out, used, touched, t = [], set(avoid), data.runs.touched, data.texts
+    for name, author, language, lengths in wanted:
         if len(gaps) >= FEW_GAPS:
             steps = [gaps[int(S.digest("gap", name, n)[:8], 16) % len(gaps)] for n in range(len(lengths) - 1)]
         else:
             steps = [1 + int(S.digest("gap", name, n)[:8], 16) % 5 for n in range(len(lengths) - 1)]
         found = None
         for _, r, first, last in pool.get((author, language), ()):
-            if t.work[r] in used or t.work[r] in avoid:
+            if t.work[r] in used:
                 continue
             found = cut_up(data, r, first, last, lengths, steps)
             if found and not any(touched[found[0][0]:found[-1][1] + 1]) and passages_of(data, r, found):
@@ -344,11 +360,11 @@ def rival_order(n, joins, name):
 def items(run, source, args):
     with run.stage("items", source) as out:
         key = run.load("sources", "key/sources.json")
-        replies, raw = Y.read(args.replies, {s: set(k) for s, k in key.items()}, SOURCE_FIELDS)
-        Y.keep(out, raw)
-        sequences, unknown, false = group(run)
+        replies, table, raw = Y.collect(run, "items", args.replies, expected(key, SOURCE_FIELDS))
+        Y.keep(out, table, raw)
+        sequences, looked, unknown, false = group(run)
         answers = {i: x["all"][0] for i, x in by_item(key, replies).items()}
-        named = {i for i, a in answers.items() if a is None or a["known"] == "yes"}
+        named = {i for i, a in answers.items() if a is not None and a["known"] == "yes"}
         outside, searched = read_outside(args.outside, set(answers))
         out.json("local/outside.json", searched)
         gone = named | set(outside)
@@ -358,8 +374,7 @@ def items(run, source, args):
 
         data = C.Texts(source)
         t, study = data.texts, data.study
-        looked = run.load("lookup", "local/lookup.json")
-        gaps = [b - a - 1 for r in looked if r["known"] and r["agrees"] and r["class"] == "in step"
+        gaps = [b - a - 1 for i, r in looked.items() if r["known"] and r["agrees"] and sequences[i]["class"] == "in step"
                 for a, b in zip(r["at"], r["at"][1:]) if b - a > 1]
         built, wanted = [], []
         for kind, ids in (("unknown", chosen), ("false", beside)):
@@ -368,20 +383,21 @@ def items(run, source, args):
                 near, far = ("a", "b") if s["side"] == 1 else ("b", "a")
                 places = {x: [(data.place(s[x], p[x][0]), data.place(s[x], p[x][1])) for p in s["pieces"]] for x in "ab"}
                 windows = {x: (data.place(s[x], s["start_" + x]), data.place(s[x], s["start_" + x]) + T3.SIZE - 1) for x in "ab"}
-                works = {t.work[data.at[s[x]]] for x in "ab"}
                 built.append({"kind": kind, "id": i, "places": places[near], "passages": [windows[near], windows[far]],
-                              "taken": places["a"] + places["b"], "works": works,
-                              "words": [[data.words[w] for w in p["words"]] for p in s["pieces"]]})
+                              "taken": places["a"] + places["b"], "works": {t.work[data.at[s[x]]] for x in "ab"},
+                              "words": [[data.words[w] for w in p["words"]] for p in s["pieces"]],
+                              "unanswered": answers[i] is None, "loose": all(looked[i]["close in the passages"])})
                 if kind == "unknown":
                     r = data.at[s[near]]
-                    wanted.append((i, t.author[r], t.language[r], works, [b - a + 1 for a, b in places[near]]))
+                    wanted.append((i, t.author[r], t.language[r], [b - a + 1 for a, b in places[near]]))
         pool = sentences(source, data) if wanted else {}
-        for (name, author, *_), found in zip(wanted, genuine_items(data, pool, wanted, gaps)):
+        used = {t.work[data.at[s[x]]] for s in sequences.values() for x in "ab"}
+        for (name, *_), found in zip(wanted, genuine_items(data, pool, wanted, gaps, used)):
             if found:
                 r, places = found
                 telling = study.telling[t.author[r]]
                 built.append({"kind": "genuine", "id": "G" + name[1:], "places": places, "passages": passages_of(data, r, places),
-                              "taken": places, "works": {t.work[r]},
+                              "taken": places, "works": {t.work[r]}, "unanswered": False, "loose": False,
                               "words": [[c for c in study.cut[a:b + 1] if telling[c]] for a, b in places]})
         built.sort(key=lambda x: S.digest("item", x["id"]))
 
@@ -410,7 +426,8 @@ def items(run, source, args):
             for name, menu in menus.items():
                 seats = sorted(range(3), key=lambda k: S.digest("menu", x["id"], name, k))
                 offered[name] = {"menu": [menu[k] for k in seats], "right": "ABC"[seats.index(0)] if name == "with" else "none"}
-            rows[x["item"]] = {"kind": x["kind"], "id": x["id"], "pieces": pieces, "rival": list(x["rival"]), "menus": offered}
+            rows[x["item"]] = {"kind": x["kind"], "id": x["id"], "pieces": pieces, "rival": list(x["rival"]), "menus": offered,
+                               "unanswered": x["unanswered"], "loose": x["loose"]}
         out.json("local/items.json", rows)
 
         def show(item, display):
@@ -433,15 +450,19 @@ def items(run, source, args):
             return " ".join("{}-{}".format(data.offset(a), data.offset(b)) for a, b in places)
 
         out.csv("index/items.csv", ("item", "kind", "id", "record", "pieces", "places", "rival order",
-                                    "attested neighbours in the rival", "wrong pieces"),
+                                    "attested neighbours in the rival", "wrong pieces", "source question unanswered",
+                                    "close together in both passages"),
                 [(x["item"], x["kind"], x["id"], data.pin(t.record(x["places"][0][0])), len(x["places"]), spot(x["places"]),
                   " ".join(str(k + 1) for k in x["rival"]), x["attested"],
-                  " ".join("{}:{}".format(data.pin(t.record(p[0])), spot([p])) for p in x["wrong"])) for x in built])
-        fate = [(i, sequences[i]["class"], "no answer" if i in answers and answers[i] is None else
-                 "named by the session" if i in named else "found outside" if i in outside else
-                 "item" if i in chosen or i in beside else "not needed") for i in unknown + [i for i in false if i in answers]]
+                  " ".join("{}:{}".format(data.pin(t.record(p[0])), spot([p])) for p in x["wrong"]),
+                  "yes" if x["unanswered"] else "", "yes" if x["loose"] else "") for x in built])
+        fate = [(i, sequences[i]["class"], "named by the session" if i in named else "found outside" if i in outside else
+                 "read" if i in chosen or i in beside else "not needed") for i in unknown + [i for i in false if i in answers]]
         out.csv("index/fate.csv", ("id", "class", "what became of it"), fate)
-        numbers = {"unknown sequences": len(unknown), "still unknown": len(left), "known distances": len(gaps),
+        numbers = {"unknown sequences": len(unknown), "still unknown": len(left),
+                   "of these with an unanswered source question": sum(answers[i] is None for i in left),
+                   "distances of genuine pieces": "from {} distances in known sequences".format(len(gaps)) if len(gaps) >= FEW_GAPS
+                   else "fallback, one to five words, since known sequences give only {}".format(len(gaps)),
                    "fate": C.named(Counter((c, f) for _, c, f in fate)),
                    "items": {k: sum(x["kind"] == k for x in built) for k in KINDS},
                    "missing": {"genuine": len(chosen) - sum(x["kind"] == "genuine" for x in built),
@@ -453,29 +474,32 @@ def items(run, source, args):
 
 # After the first readers
 
-def expected(key, fields):
-    return {session: {code: fields for code in codes} for session, codes in key.items()}
-
-
 def compare(run, source, args):
     with run.stage("compare") as out:
         keys = {name: run.load("items", "key/{}.json".format(name)) for name in ("read", "next")}
-        replies, raw = Y.read(args.replies, {**expected(keys["read"], READ_FIELDS), **expected(keys["next"], NEXT_FIELDS)}, None)
-        Y.keep(out, raw)
+        replies, table, raw = Y.collect(run, "compare", args.replies,
+                                        {**expected(keys["read"], READ_FIELDS), **expected(keys["next"], NEXT_FIELDS)})
+        Y.keep(out, table, raw)
         read, rows = by_item(keys["read"], replies), {}
         right = {(e["item"], e["display"]): e["right"] for codes in keys["next"].values() for e in codes.values()}
         after = by_item(keys["next"], replies)
+
+        def good(a):
+            return a["whole"] == "statement" and a["thought"] >= THOUGHT
+
         for i, x in sorted(run.load("items", "local/items.json").items()):
             own, rival = read[i]["own"], read[i]["rival"]
             chose = {d: after[i][d][0] and after[i][d][0]["answer"] for d in ("with", "without")}
             rows[i] = {
-                "kind": x["kind"], "id": x["id"],
+                "kind": x["kind"], "id": x["id"], "unanswered": x["unanswered"], "loose": x["loose"],
                 "own": [a and {k: a[k] for k in ("whole", "thought", "familiar", "familiar_from")} for a in own],
                 "rival": [a and {k: a[k] for k in ("whole", "thought", "familiar", "familiar_from")} for a in rival],
+                "familiar": any(a is not None and a["familiar"] == "yes" for a in own),
                 "chose": chose, "right": {d: a == right[i, d] for d, a in chose.items()},
                 "goes_on": all(a == right[i, d] for d, a in chose.items()),
                 "complete": all(a is not None for a in own + rival),
-                "statement": all(a is not None and a["whole"] == "statement" and a["thought"] >= THOUGHT for a in own)}
+                "statement": all(a is not None and good(a) for a in own),
+                "open": all(a is None or good(a) for a in own)}      # nothing that was said rules a statement out
         out.json("held/readings.json", rows)
         able = [(i, x["kind"], "all") for i, x in rows.items() if x["statement"] and x["complete"]]
 
@@ -502,8 +526,8 @@ def agrees(answer, letters):
 def stories(run, source, args):
     with run.stage("stories", source) as out:
         key = run.load("compare", "key/compare.json")
-        replies, raw = Y.read(args.replies, expected(key, COMPARE_FIELDS), None)
-        Y.keep(out, raw)
+        replies, table, raw = Y.collect(run, "stories", args.replies, expected(key, COMPARE_FIELDS))
+        Y.keep(out, table, raw)
         rows = run.load("compare", "held/readings.json")
         verdict = {e["item"]: (agrees(replies[s][code], e["letters"]), replies[s][code] is not None)
                    for s, codes in key.items() for code, e in codes.items()}
@@ -511,6 +535,8 @@ def stories(run, source, args):
             x["compared"] = i in verdict
             x["further_answer"], x["agrees"] = (verdict[i][1], verdict[i][0]) if i in verdict else (None, False)
             x["reads"] = x["statement"] and x["complete"] and x["agrees"]
+            # Could it have read, if the answers that are missing had all been favourable?
+            x["might_read"] = x["reads"] or x["open"] and (not x["complete"] or x["compared"] and not x["further_answer"])
         out.json("held/readings.json", rows)
         sequences = {s["id"]: s for s in run.load("sets", "local/sequences.json")}
         passed = sorted(i for i, x in rows.items() if x["kind"] == "unknown" and x["reads"] and x["goes_on"])
@@ -529,7 +555,7 @@ def stories(run, source, args):
 
         # The two passages of an item go to two readers.
         sessions = Y.sessions([(i, "unknown", x) for i in passed for x in S.Draw("passages", rows[i]["id"]).shuffle(["a", "b"])])
-        write_packet(out, "stories", sessions, STORY_TEXT, story_fields(None), show)
+        write_packet(out, "passages", sessions, PASSAGE_TEXT, passage_fields(None), show)
         run.say("{} unknown items read and go on. Their passages are in {} prompts.".format(len(passed), len(sessions)))
 
 
@@ -541,7 +567,7 @@ def typed_copies(source, data, wanted):
     wanted: name -> (record, first word of the passage, places of the set's words in the order of the sequence).
     A place is found through the runs of seven words that hold it. A word that no such run holds counts as changed.
     """
-    study, token, size = data.study, data.runs.token, 7
+    study, size = data.study, 7
     grams, held = {}, {}
     for name, (r, start, places) in wanted.items():
         line = [i for i in range(start, start + T3.SIZE) if study.key[i]]
@@ -577,26 +603,45 @@ def typed_copies(source, data, wanted):
 
 
 def count(rows):
-    """The registered numbers of the reading."""
-    out = {k: {"items": 0, "read": 0} for k in KINDS}
-    for x in rows.values():
+    """The registered numbers of the reading, for some items.
+
+    An absent answer counts against its item. For a false item that would help the theory, so the comparison must
+    also hold if every false item with an absent answer that could have read had read.
+    """
+    out = {k: {"items": 0, "read": 0, "might have read": 0} for k in KINDS}
+    for x in rows:
         out[x["kind"]]["items"] += 1
         out[x["kind"]]["read"] += x["reads"]
-    u, g, f = (out[k] for k in KINDS)
-    for name, a in (("genuine against false", g), ("unknown against false", u)):
-        p = S.fisher(a["read"], a["items"], f["read"], f["items"]) if a["items"] and f["items"] else None
-        out[name] = {"p": p, "more": p is not None and p <= S.READING_ALPHA}
+        out[x["kind"]]["might have read"] += x["might_read"]
+    f = out["false"]
+    for name, a in (("genuine against false", out["genuine"]), ("unknown against false", out["unknown"])):
+        p = worst = None
+        if a["items"] and f["items"]:
+            p, worst = (S.fisher(a["read"], a["items"], n, f["items"]) for n in (f["read"], f["might have read"]))
+        out[name] = {"p": p, "p with absent answers against it": worst,
+                     "more": p is not None and max(p, worst) <= S.READING_ALPHA}
     out["valid"] = out["genuine against false"]["more"]
-    out["enough"] = u["items"] >= LEAST_ITEMS
+    out["enough"] = out["unknown"]["items"] >= LEAST_ITEMS
+    out["passed"] = sorted(x["id"] for x in rows if x.get("passes"))
+    return out
+
+
+def counts(rows, later=()):
+    """name -> count(): of all items, and without those that may be known or quoted loosely, before and after `later`."""
+    out = {ALL: count(rows), STRICT: count([x for x in rows if not any(x[f] for f in FLAGS)])}
+    if later:
+        rest = [x for x in rows if x["id"] not in later]
+        out[ALL + AFTER] = count(rest)
+        out[STRICT + AFTER] = count([x for x in rest if not any(x[f] for f in FLAGS)])
     return out
 
 
 def evaluate(run, source, args):
     with run.stage("evaluate", source) as out:
-        key = run.load("stories", "key/stories.json")
-        replies, raw = Y.read(args.replies, {s: {c: story_fields(e["stretches"]) for c, e in codes.items()}
-                                             for s, codes in key.items()}, None)
-        Y.keep(out, raw)
+        key = run.load("stories", "key/passages.json")
+        replies, table, raw = Y.collect(run, "evaluate", args.replies, {
+            s: {c: passage_fields(e["stretches"]) for c, e in codes.items()} for s, codes in key.items()})
+        Y.keep(out, table, raw)
         rows = run.load("stories", "held/readings.json")
         told = by_item(key, replies)
         for i, x in rows.items():
@@ -606,19 +651,21 @@ def evaluate(run, source, args):
                 x["explains"][side] = answer and [answer["stretches"].count("explains"), len(answer["stretches"])]
             x["explained"] = i in told and all(e is not None and 2 * e[0] >= e[1] for e in x["explains"].values())
             x["passes"] = x["kind"] == "unknown" and x["reads"] and x["goes_on"] and x["explained"]
-        result = count(rows)
+            x["absent"] = not x["complete"] or None in x["chose"].values() or x["further_answer"] is False \
+                or None in x["explains"].values()
+        result = {"counts": counts(list(rows.values())), "kinds": {}}
         for k in KINDS:
             mine = [x for x in rows.values() if x["kind"] == k]
-            result[k].update({
+            result["kinds"][k] = {
+                "items": len(mine), "read": sum(x["reads"] for x in mine),
                 "both call it one statement and rate it 3 or 4": sum(x["statement"] for x in mine),
                 "go on": sum(x["goes_on"] for x in mine),
                 "read and go on": sum(x["reads"] and x["goes_on"] for x in mine),
                 "right when the last piece was on offer": sum(x["right"]["with"] for x in mine),
                 "right when it was not": sum(x["right"]["without"] for x in mine),
-                "called familiar": sum(any(a and a["familiar"] == "yes" for a in x["own"]) for x in mine),
-                "items with an absent answer": sum(not x["complete"] or None in x["chose"].values()
-                                                   or x["further_answer"] is False for x in mine)})
-        result["passed"] = sorted(x["id"] for x in rows.values() if x["passes"])
+                "items with an absent answer": sum(x["absent"] for x in mine),
+                **{"flagged, " + f: sum(x[f] for x in mine) for f in FLAGS}}
+        result["passed"] = result["counts"][ALL]["passed"]
         out.json("index/result.json", result)
         out.json("local/readings.json", rows)
 
@@ -627,25 +674,22 @@ def evaluate(run, source, args):
 
         out.csv("index/readings.csv", ("item", "kind", "id", "own order, first", "own order, second", "rival, first",
                                        "rival, second", "further reader", "reads", "with the right piece",
-                                       "without it", "goes on", "first passage", "second passage", "passes"),
+                                       "without it", "goes on", "first passage", "second passage", "passes") + tuple(FLAGS),
                 [(i, x["kind"], x["id"]) + judged(x["own"]) + judged(x["rival"])
                  + ("not asked" if not x["compared"] else "none given" if not x["further_answer"] else
                     "agrees" if x["agrees"] else "does not agree", "yes" if x["reads"] else "no",
                     x["chose"]["with"] or "none given", x["chose"]["without"] or "none given", "yes" if x["goes_on"] else "no")
                  + tuple("" if side not in x["explains"] else "none given" if x["explains"][side] is None else
                          "{} of {} explain".format(*x["explains"][side]) for side in "ab")
-                 + ("yes" if x["passes"] else "no",) for i, x in sorted(rows.items())])
+                 + ("yes" if x["passes"] else "no",) + tuple("yes" if x[f] else "" for f in FLAGS) for i, x in sorted(rows.items())])
         copies = []
         if result["passed"]:
             data, wanted = C.Texts(source), {}
             sequences = {s["id"]: s for s in run.load("sets", "local/sequences.json")}
-            packed = {(s["a"], s["b"], s["start_a"], s["start_b"]): s for s in run.load("census", "held/sets.json")}
             for i in result["passed"]:
                 s = sequences[i]
-                words = packed[s["a"], s["b"], s["start_a"], s["start_b"]]["words"]
-                for x, k in (("a", 1), ("b", 2)):
-                    line = {w[0]: data.place(s[x], w[k]) for w in words}
-                    wanted[i + x] = (data.at[s[x]], data.place(s[x], s["start_" + x]), [line[w] for w in s["words"]])
+                for x in "ab":
+                    wanted[i + x] = (data.at[s[x]], data.place(s[x], s["start_" + x]), [data.place(s[x], n) for n in s["at"][x]])
             copies = typed_copies(source, data, wanted)
         out.csv("index/copies.csv", ("id", "passage", "copy in record", "texts", "words of the set", "found", "in order", "places"),
                 [(c["passage"][:-1], c["passage"][-1], c["record"], c["part"], c["words"], c["found"],
@@ -655,8 +699,35 @@ def evaluate(run, source, args):
 
 # The table of the plan
 
-def conclude(first, second, third, reading):
-    """(one word, sentences) from the decisions of tests 1 to 3 and the reading. Every case has an answer."""
+def judge(reading, identified):
+    """(one word, sentence) for one way of counting the items, if tests 1 and 3 have passed."""
+    if not reading["unknown"]["items"]:
+        if identified:
+            return "ordinary", ("Every sequence in step is known. The rule gives back known verses, sayings and lists. "
+                                "This is how commentaries are written.")
+        return "no verdict", "No unknown sequence is left to read, but not every sequence was identified."
+    if not reading["enough"]:
+        return "no verdict", "There are fewer than 24 unknown items. They are listed as leads."
+    if not reading["valid"]:
+        return "inconclusive", ("Genuine sentences do not read more often than false ones, so the reading cannot tell a "
+                                "sentence from loose words.")
+    if not reading["unknown"]["read"]:
+        return "ordinary", ("No unknown sequence reads. The rule gives back known verses, sayings and lists. This is how "
+                            "commentaries are written.")
+    if not reading["unknown against false"]["more"]:
+        return "inconclusive", "Some unknown sequences read, but not more often than false ones."
+    if not reading["passed"]:
+        return "inconclusive", ("Unknown sequences read more often than false ones, but none of them also goes on and is "
+                                "explained in both passages.")
+    return "supported", ("At least one unknown sequence reads, goes on and is explained in both passages. It may be a lost "
+                         "saying that two texts explain, and is a forecast for manuscripts and collections of sayings. It "
+                         "shows neither a hidden message nor what the authors intended.")
+
+
+def conclude(first, second, third, readings, identified=False):
+    """(one word, sentences) from the decisions of tests 1 to 3 and every way of counting the items.
+
+    The first way counts all items. The others can only take support away."""
     lines = []
     if first == "against":
         return "against", ["An explanation does not go through the words before it in their order.",
@@ -677,26 +748,14 @@ def conclude(first, second, third, reading):
     if third != "support":
         return "inconclusive", lines + ["Whether two explanations share more order than other passages is not decided. "
                                         "The reading is descriptive."]
-    if not reading["unknown"]["items"]:
-        return "ordinary", lines + ["No unknown sequence is left to read. The rule gives back known verses, sayings and "
-                                    "lists. This is how commentaries are written."]
-    if not reading["enough"]:
-        return "no verdict", lines + ["There are fewer than 24 unknown items. They are listed as leads."]
-    if not reading["valid"]:
-        return "inconclusive", lines + ["Genuine sentences do not read more often than false ones, so the reading "
-                                        "cannot tell a sentence from loose words."]
-    if not reading["unknown"]["read"]:
-        return "ordinary", lines + ["No unknown sequence reads. The rule gives back known verses, sayings and lists. "
-                                    "This is how commentaries are written."]
-    if not reading["unknown against false"]["more"]:
-        return "inconclusive", lines + ["Some unknown sequences read, but not more often than false ones."]
-    if not reading["passed"]:
-        return "inconclusive", lines + ["Unknown sequences read more often than false ones, but " + (
-            "all that passed were found in an outside text afterwards. They are known." if reading.get("later") else
-            "none of them also goes on and is explained in both passages.")]
-    return "supported", lines + ["At least one unknown sequence reads, goes on and is explained in both passages. It may "
-                                 "be a lost saying that two texts explain, and is a forecast for manuscripts and "
-                                 "collections of sayings. It shows neither a hidden message nor what the authors intended."]
+    said = {name: judge(reading, identified) for name, reading in readings.items()}
+    word, sentence = said[ALL]
+    if word == "supported":
+        other = [name for name, x in said.items() if x[0] != "supported"]
+        if other:
+            return "inconclusive", lines + ["Counting all items an unknown sequence would be supported, but not {}: {}".format(
+                "; ".join(other), said[other[-1]][1])]
+    return word, lines + [sentence]
 
 
 def report(run, source, args):
@@ -704,15 +763,17 @@ def report(run, source, args):
         load = {name: run.load(name, "index/result.json") for name in
                 ("places", "plant", "score", "sets", "lookup", "third", "items", "evaluate")}
         shown = {name: C.shown_result(x) for name, x in load.items()}
-        reading = load["evaluate"]
-        later = {}
+        rows, later = run.load("evaluate", "local/readings.json"), {}
         if args.outside:
-            later, searched = read_outside(args.outside, set(reading["passed"]))
+            later, searched = read_outside(args.outside, {x["id"] for x in rows.values() if x["kind"] != "genuine"})
             out.json("local/outside.json", searched)
-        remaining = dict(reading, passed=[i for i in reading["passed"] if i not in later], later=bool(later))
+        readings = counts(list(rows.values()), later)
+        look, fate = load["lookup"], load["items"]
+        identified = look["in step"] > 0 and look["found nowhere here"] == fate["unknown sequences"] and not fate["still unknown"]
         one, two = (load["score"][x]["decision"] for x in ("test 1", "test 2"))
         three = load["sets"]["decision"] if one == "support" else "not counted, test 1 has not passed"
-        word, lines = conclude(one, two, load["sets"]["decision"], remaining)
+        word, lines = conclude(one, two, load["sets"]["decision"], readings, identified)
+        before = conclude(one, two, load["sets"]["decision"], {k: v for k, v in readings.items() if AFTER not in k}, identified)
         t1, t2, t3 = shown["score"]["test 1"], shown["score"]["test 2"], shown["sets"]
 
         def line(form, *values):
@@ -721,59 +782,116 @@ def report(run, source, args):
         def decided(name, because):
             return name + (" ({})".format(because) if because else "")
 
+        def yes(value):
+            return "yes" if value else "no"
+
         body = ["# Does the explained sentence go on inside its explanation? Result", "",
-                "**{}.** {}".format(word[0].upper() + word[1:], " ".join(lines)), "", "| | Decision | Numbers |", "|---|---|---|",
-                line("| Test 1, order | {} | {} works, {} left out without a plain place and {} without an explained one, "
-                     "habit {} ({} to {}), p {} |", decided(t1["decision"], t1["because"]), t1["works"],
-                     t1["works_without_plain"], t1["works_without_explained"], t1["habit"], t1["low"], t1["high"], t1["adjusted"]),
-                line("| Test 2, reading on | {} | {} works with explained and {} with cited quotations, {} ({} to {}), p {} |",
-                     decided(t2["decision"], t2["because"]), t2["explained_works"], t2["cited_works"], t2["reading_on"],
-                     t2["low"], t2["high"], t2["adjusted"]),
-                line("| Test 3, two explanations | {} | in step {} of {}, in plain passages {} of {}, mirrored {}, ratio {} "
-                     "({} to {}), p {} |", decided(three, t3["because"]), t3["explained"]["in step"], t3["explained"]["sets"],
-                     t3["plain"]["in step"], t3["plain"]["sets"], t3["explained"]["mirrored"], t3["ratio"], t3["low"],
-                     t3["high"], t3["p"]), "",
-                "p is corrected for tests 1 and 2. In brackets stand 95% limits.", "",
-                "| Check | Passed | Numbers |", "|---|---|---|",
-                "| Places both readers must accept, 45 of 60 | {} | {} |".format(
-                    "yes" if load["places"]["passed"] else "no", ", ".join(str(n) for _, n in sorted(load["places"]["accepted"].items())))]
-        for name, what in (("test 1", "a habit of .15 found in 80 of 100 trials"), ("test 2", "10 words in 100 found in 80 of 100 trials"),
-                           ("test 3", "48 of 60 hidden sentences found")):
-            x = load["plant"][name]
-            numbers = "{} of {}".format(x["back"], x["planted"]) if "back" in x else ", ".join(
-                "{} at {} in 100".format(x["found"][k], k) for k in sorted(x["found"], key=int))
-            body.append("| Planted, {}: {} | {} | {} |".format(name, what, "yes" if x["passed"] else "no", numbers))
-        look, left = load["lookup"], load["items"]["fate"]
-        body += ["", "Of {} sequences in step, {} are known, {} of them in the same order. The other {}: {}.".format(
-                     look["in step"], look["known"], look["known, order agrees"], look["found nowhere here"],
-                     ", ".join("{} {}".format(n, {"item": "read"}.get(k[8:], k[8:])) for k, n in sorted(left.items())
-                               if k.startswith("in step ")) or "none"), "",
+                "**{}.** {}".format(word[0].upper() + word[1:], " ".join(lines)), ""]
+        if later:
+            body += ["Before the last look-up the result was: **{}**. Found afterwards: {}.".format(
+                before[0], ", ".join(sorted(later))), ""]
+        body += ["| | Decision | Numbers |", "|---|---|---|",
+                 line("| Test 1, order | {} | {} works, {} left out without a plain place and {} without an explained one, "
+                      "habit {} ({} to {}), p {} |", decided(t1["decision"], t1["because"]), t1["works"],
+                      t1["works_without_plain"], t1["works_without_explained"], t1["habit"], t1["low"], t1["high"], t1["adjusted"]),
+                 line("| Test 2, reading on, the plan's measure | {} | {} works with explained and {} with cited quotations, {} ({} to {}), p {} |",
+                      decided(t2["decision"], t2["because"]), t2["explained_works"], t2["cited_works"], t2["pooled"]["value"],
+                      t2["pooled"]["low"], t2["pooled"]["high"], t2["adjusted"]),
+                 line("| The same within works and authors | both must agree | {} ({} to {}) |", *(t2["dealt"][k] for k in ("value", "low", "high"))),
+                 line("| Test 3, two explanations | {} | in step {} of {}, in plain passages {} of {}, mirrored {}, ratio {} "
+                      "({} to {}), nominal p {} |", decided(three, t3["because"]), t3["explained"]["in step"], t3["explained"]["sets"],
+                      t3["plain"]["in step"], t3["plain"]["sets"], t3["explained"]["mirrored"], t3["ratio"], t3["low"],
+                      t3["high"], t3["p"]), "",
+                 "p is corrected for tests 1 and 2. In brackets stand the 2.5th and 97.5th percentiles. The p of test 3 takes "
+                 "sets for independent that share works, so it is no measure of certainty.", "",
+                 "| Test 2 by author | Works with both kinds | Explained only | Cited only | Difference within works | Between works |",
+                 "|---|---|---|---|---|---|"]
+        for author, x in t2["authors"].items():
+            body.append(line("| {} | {} | {} | {} | {} | {} |", author, x["works with both kinds"], x["works with explained only"],
+                             x["works with cited only"], x["their difference"], x["difference of these"]))
+        body += ["", "| Check | Passed | Numbers |", "|---|---|---|",
+                 "| Places both readers must accept, 45 of 60, and oftener than plain ones | {} | {}. Plain places: {} |".format(
+                     yes(load["places"]["passed"]), ", ".join(x for _, x in sorted(load["places"]["accepted"].items())) or "none",
+                     ", ".join(x for _, x in sorted(load["places"]["plain places accepted"].items())) or "none")]
+
+        def found(x):
+            return ", ".join("{} at {} in 100".format(x[k], k) for k in sorted(x, key=int))
+
+        p1, p2, p3 = (load["plant"]["test {}".format(n)] for n in (1, 2, 3))
+        body += ["| Planted, test 1: a habit of .15 found in 80 of 100 trials | {} | {} |".format(yes(p1["passed"]), found(p1["found"])),
+                 "| The same with whole works traded, deciding nothing | | {} |".format(found(p1["whole works, deciding nothing"]["found"])),
+                 "| Planted, test 2: 10 words in 100 added, found in 80 of 100 trials | {} | {} |".format(
+                     yes(p2["added"]["passed"]), found(p2["added"]["found"])),
+                 "| The same, every missing word tried with 10 in 100 | {} | {} |".format(yes(p2["tried"]["passed"]), found(p2["tried"]["found"])),
+                 "| Planted, test 3: 48 of 60 hidden sentences found | {} | {} of {} |".format(yes(p3["passed"]), p3["back"], p3["planted"]),
+                 "| Sets in random order that meet the plan's conditions | | {} of {} trials |".format(
+                     p3["sets in random order"]["conditions met"], p3["sets in random order"]["trials"])]
+        for name, good in load["sets"]["agree with support"].items():
+            x = t3["cross-checks"].get(name)
+            body.append(line("| Test 3, {} | {} | {} |", name, yes(good), "" if x is None else line(
+                "in step {} of {}, plain {} of {}, ratio {}", x["explained in step"], x["explained sets"], x["plain in step"],
+                x["plain sets"], x["ratio"])))
+        left = fate["fate"]
+        body += ["", "| Size of set | Explained, in step | mirrored | all | Plain, in step | mirrored | all |", "|---|---|---|---|---|---|---|"]
+        for size, x in t3["by size"].items():
+            body.append("| {} | {} |".format(size, " | ".join(str(x[k][v]) for k in T3.KINDS for v in ("in step", "mirrored", "sets"))))
+        body += ["", line("In random order {} explanation sets and {} plain ones would be in step.",
+                          *(t3["in step if order were random"]["expected " + k] for k in T3.KINDS)),
+                 "", "Of {} sequences in step, {} are known, {} of them in the same order and {} only through another copy of a passage. "
+                 "The other {}: {}.".format(
+                     look["in step"], look["known"], look["known, order agrees"], look["known only from a copy of a passage"],
+                     look["found nowhere here"], ", ".join("{} {}".format(n, k[8:]) for k, n in sorted(left.items())
+                                                           if k.startswith("in step ")) or "none"),
+                 "", "Genuine pieces: distances {}.".format(fate["distances of genuine pieces"]), "",
                  "| Items | Read | Go on | Read and go on | With an absent answer |", "|---|---|---|---|---|"]
         for k in KINDS:
-            x = reading[k]
+            x = load["evaluate"]["kinds"][k]
             body.append("| {} {} | {} | {} | {} | {} |".format(x["items"], k, x["read"], x["go on"], x["read and go on"],
                                                                x["items with an absent answer"]))
-        body += ["", line("Genuine against false: p {}. Unknown against false: p {}.",
-                          *[shown["evaluate"][x]["p"] for x in ("genuine against false", "unknown against false")]), "",
-                 "Passed: {}.".format(", ".join(reading["passed"]) or "none")]
-        body += ["Found outside afterwards: {}.".format(", ".join(sorted(later)))] if later else []
+        body += ["", "| Counted | Unknown | Genuine | False | Genuine against false, p | Unknown against false, p | Verdict |",
+                 "|---|---|---|---|---|---|---|"]
+        for name, x in readings.items():
+            y = C.shown_result(x)
+
+            def both(key):
+                return "–" if y[key]["p"] is None else y[key]["p"] if y[key]["p"] == y[key]["p with absent answers against it"] else \
+                    "{} ({} with absent answers against it)".format(y[key]["p"], y[key]["p with absent answers against it"])
+
+            body.append("| {} | {} | {} | {} | {} |".format(
+                name[0].upper() + name[1:], " | ".join("{} of {}".format(x[k]["read"], x[k]["items"]) for k in KINDS),
+                both("genuine against false"), both("unknown against false"), judge(x, identified)[0]))
+        body += ["", "Left out in the second way of counting: " + "; ".join("{} ({})".format(
+            FLAGS[f], ", ".join(sorted(x["id"] for x in rows.values() if x[f])) or "none") for f in FLAGS) + ".", "",
+                 "Passed: {}.".format(", ".join(readings[ALL]["passed"]) or "none")]
         body += ["", "Reported apart, deciding nothing:", ""]
         for name, x in list(shown["score"]["apart, deciding nothing"].items()) + [("‘Abdu’l-Bahá", shown["third"])]:
             body.append(line("- {}: {} works, habit {} ({} to {})", name, x["works"], x["habit"], x["low"], x["high"]))
+        for name in ("all telling words of each line", "with looser quotation blanked as well"):
+            x = shown["score"]["test 2 apart"][name]
+            body.append(line("- Test 2, {}: {} by the plan's measure, {} within works and authors", name, x["pooled"]["value"], x["dealt"]["value"]))
+        for key, x in shown["score"]["test 2 apart"]["without one source work, one after the other"].items():
+            if x:
+                body.append("- Test 2, {} measure without one of {} source works: from {} to {}".format(
+                    "the plan's" if key == "pooled" else "the dealt", x["sources"], x["low"], x["high"]))
         body += ["", "Places and catalogue numbers are in the index files of each stage. The typed texts are not checked "
                      "against manuscripts, and two sessions of one model are not two people."]
         out.text("index/report.md", "\n".join(body) + "\n")
         out.json("index/result.json", {"result": word, "sentences": lines, "test 1": one, "test 2": two, "test 3": three,
-                                       "passed": remaining["passed"], "found outside afterwards": sorted(later)})
+                                       "passed": readings[ALL + AFTER if later else ALL]["passed"],
+                                       "verdicts": {name: judge(x, identified)[0] for name, x in readings.items()},
+                                       "counts": readings, "result before the last look-up": before[0],
+                                       "found outside afterwards": sorted(later)})
         sequences = {s["id"]: s for s in run.load("sets", "local/sequences.json")}
-        rows = run.load("evaluate", "local/readings.json")
         leads = ["# Unknown sequences", ""]
         for i, x in sorted(rows.items()):
             if x["kind"] == "unknown":
                 s = sequences[x["id"]]
-                leads.append("- {}: {} ({} from word {}, {} from word {}). Reads: {}, goes on: {}, passes: {}.".format(
+                leads.append("- {}: {} ({} from word {}, {} from word {}). Reads: {}, goes on: {}, passes: {}.{}".format(
                     x["id"], row_of([p["text"] for p in s["pieces"]]), s["a"], s["start_a"], s["b"], s["start_b"],
-                    *("yes" if x[k] else "no" for k in ("reads", "goes_on", "passes"))))
+                    *(yes(x[k]) for k in ("reads", "goes_on", "passes")),
+                    "".join(" Note: {}{}.".format(FLAGS[f], ": " + " / ".join(
+                        a["familiar_from"] for a in x["own"] if a and a["familiar"] == "yes") if f == "familiar" else "")
+                            for f in FLAGS if x[f])))
         out.text("local/leads.md", "\n".join(leads) + "\n")
         run.say("\n".join(body))
 
@@ -781,15 +899,14 @@ def report(run, source, args):
 # Other texts
 
 def search(run, source, args):
-    """No stage. Which sequences have four words within 40 words of a plain-text file?"""
+    """No stage. Which sequences have four telling words within 40 words of a plain-text file?"""
     if not args.texts or not args.to:
         raise X.Stop("search needs --texts FILE [FILE ...] and --to outside.json")
     for name in ("debug", "sets", "sources"):
         run.verify(name)
-    if run.load("debug", "index/source.json") != source.identity:
-        raise X.Stop("These are not the texts that the run began with.")
+    run.same_texts(source)
     if Path(args.to).exists():
-        raise X.Stop("{} already exists.".format(args.to))
+        raise X.Stop("The file named by --to already exists.")
     ids = {e["item"] for codes in run.load("sources", "key/sources.json").values() for e in codes.values()}
     lexicon = W.Lexicon(X.Texts(source.records("counted")).form_counts())
     lines = {Path(f).name: Path(f).read_text(encoding="utf-8-sig").splitlines() for f in args.texts}
@@ -797,10 +914,12 @@ def search(run, source, args):
         raise X.Stop("Two of the files have the same name.")
     texts = X.Texts([(name, name, "other", list(enumerate(text, 1))) for name, text in lines.items()])
     rows = [s for s in run.load("sets", "local/sequences.json") if s["id"] in ids]
-    spots = C.spots_in(texts, lambda form: lexicon.cut(lexicon.match(form))[0], {w for s in rows for w in s["words"]})
+    spots = C.spots_in(texts, lexicon, {w for s in rows for w in s["all words"]})
     found = []
     for s in rows:
-        best = T3.best_stretch(texts, spots, s["words"])
+        best = None
+        for x in T3.stretches(texts, spots, s["all words"]):
+            best = T3.better(best, x)
         if best:
             name, _, line, word = texts.where(best["first"])
             words = [w for text in lines[name] for w in W.written(text)]
@@ -811,7 +930,8 @@ def search(run, source, args):
     searched = [{"name": Path(f).name, "sha256": Z.file_digest(f), "words": size[Path(f).name]} for f in args.texts]
     with open(args.to, "x", encoding="utf-8") as f:
         f.write(Z.dump({"searched": searched, "found": found}))
-    run.say("{} of {} sequences found. Add what was found by hand to {}.".format(len(found), len(rows), args.to))
+    run.log("search of {} files, {} of {} sequences found".format(len(args.texts), len(found), len(rows)))
+    run.say("{} of {} sequences found. Add what was found by hand to {}.".format(len(found), len(rows), Path(args.to).name))
 
 
 def main(argv=None):

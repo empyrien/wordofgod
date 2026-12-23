@@ -46,8 +46,9 @@ class Source:
                 raise Stop("A fixture must say that it is invented.")
             self.identity = {"kind": "fixture", "sha256": sha256(raw).hexdigest()}
         else:
-            snapshot = RESEARCH / "partial-inventory" / "snapshot.json"
-            self.identity = {"kind": "collection", "sha256": sha256(snapshot.read_bytes()).hexdigest()}
+            # The loader compares every archive with these checksums each time it is read.
+            raw = (RESEARCH / "partial-inventory" / "snapshot.json").read_bytes()
+            self.identity = {"kind": "collection", "sha256": sha256(raw).hexdigest(), "snapshot": json.loads(raw.decode("utf-8"))}
 
     def _inclusion(self):
         for name in ("all-records", "partial-inventory", "blind", "order-clues"):
@@ -159,6 +160,11 @@ class Texts:
         return [best[w][1] for w in range(len(self.works))]
 
 
+def compared(match):
+    """The letters by which runs are compared: the match form without a و at its head. A lone و is nothing."""
+    return match[1:] if match[:1] == "و" and len(match) >= 3 else "" if match == "و" else match
+
+
 class Study:
     """The texts with everything the tests need: cut forms, telling words, explanation words, words of saying."""
 
@@ -168,11 +174,9 @@ class Study:
         cut_ids, key_ids = {"": 0}, {"": 0}
         cut_of, key_of, self.joined_form, self.flag_form = [], [], bytearray(), []
         for name in t.names:
-            match = self.lexicon.match(name)
-            cut, joined = self.lexicon.cut(match)
-            key = match[1:] if match[:1] == "و" and len(match) >= 3 else "" if match == "و" else match
+            match, cut, joined = self.lexicon.parts(name)
             cut_of.append(cut_ids.setdefault(cut, len(cut_ids)))
-            key_of.append(key_ids.setdefault(key, len(key_ids)))
+            key_of.append(key_ids.setdefault(compared(match), len(key_ids)))
             self.joined_form.append(joined)
             self.flag_form.append(W.flags(name))
         self.cuts, self.keys = list(cut_ids), list(key_ids)
@@ -218,6 +222,7 @@ class Study:
         t, flag = self.t, self.flag_form
         form = t.form
         self.back, self.ahead, self.said = [], [], []     # (first, last) of phrases, last of words of saying
+        self.doubtful = set()                             # first words of those that look back only if a bare ان is آن
         self.near_said = bytearray(len(form))             # 1 if a word of saying is among the eight words before
 
         def at(i):
@@ -238,6 +243,8 @@ class Study:
                 found = W.explanation(at, i, hi, arabic)
                 if found:
                     (self.back if found[1] == "back" else self.ahead).append((i, found[0]))
+                    if found[1] == "back" and W.doubtful(at, i, hi):
+                        self.doubtful.add(i)
                     i = found[0] + 1
                 else:
                     i += 1

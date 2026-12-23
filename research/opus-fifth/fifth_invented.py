@@ -62,8 +62,8 @@ def write(path, records, aside=(), third=()):
 
 # A library in which every stage has something to do
 
-def library(works=70, short=48, ordered=True, seed="library"):
-    """(records, works set aside, third records).
+def library(works=70, short=48, ordered=True, carried=1, seed="library"):
+    """(records, works set aside, third records). carried: how many of four next-line words an explanation has.
 
     Every work explains a sentence of its own, and the words of the sentence come back. In a plain part another
     sentence comes back in any order. Every second work quotes a sentence of the next. Pairs of works explain the
@@ -109,7 +109,7 @@ def library(works=70, short=48, ordered=True, seed="library"):
         pages[k][1250:1265] = [SAID] + sentence
         if k % 8 < 4:
             pages[k][1265] = YANI
-            scatter(pages[k], new[4:5] if ordered else new[3:5], 1340, 30)   # one of four words, or one of each line
+            scatter(pages[k], new[4:4 + carried] if ordered else new[3:5], 1340, 30)   # or one word of each line
     shared = []
     for k in range(0, works - 3, 4):                     # two works explain one sentence and do not quote it
         shared.append(fresh(7))
