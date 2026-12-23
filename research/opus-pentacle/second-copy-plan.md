@@ -1,0 +1,7 @@
+# Independent readings of the second manuscript
+
+Follow [the copy check](reckoning-copies-plan.md). The visible text in MKI 4500 has already been compared by eye with the PI and Bayanic. I can see an apparent cancellation near the bottom of the first page, the line ending عظيما after مجد and the universal phrase with close spacing in the second. A second manuscript may descend from the same archetype. This is a new check of the legibility of the evidence, with no new probability of design.
+
+Four separate readers per page, same model, prompts, short controls, receipts and rules about uncertain marks as in [the other copy](strokes-plan.md). Compare certain readings, total starts and lengths, all the words with special interest in the five names and three reported variants, separating a canceled repetition from the text left standing. Use a minimum of three clear readings as evidence for a particular form, show every disagreement and recheck the photograph. Brackets do not get a vote for a particular spelling. Whitespace in a modern reading of a manuscript cannot decide word division alone.
+
+Generate the cards from the [public volume](http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4500.pdf#page=65) and [three known controls](body-method.md) with `python3 -B second_copy.py PLATES EMPTY_DEST NEW_MANIFEST`. The first page is on the left of the opening on file page 65, the second on the right on 66. No synthetic correction or alteration of the images.
