@@ -1,0 +1,41 @@
+a,b,kind,matched,right_place,different_place,expected,missing
+print,ink,head,14,14,0,19,4 6 7 14 17
+print,ink,both,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+print,ink,eighth,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+print,ink,sixth,15,15,0,19,4 6 14 21
+print,ink,new,9,9,0,19,4 5 6 8 9 10 12 14 17 21
+certain,ink,head,12,12,0,19,2 4 6 7 13 14 17
+certain,ink,both,6,6,0,19,1 2 4 5 6 8 9 10 12 13 14 17 21
+certain,ink,eighth,6,6,0,19,1 2 4 5 6 8 9 10 12 13 14 17 21
+certain,ink,sixth,12,12,0,19,2 4 6 9 13 14 21
+certain,ink,new,7,7,0,19,2 4 5 6 8 9 10 12 13 14 17 21
+PI,ink,head,14,14,0,19,4 6 7 11 14
+PI,ink,both,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+PI,ink,eighth,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+PI,ink,sixth,14,14,0,19,4 6 9 14 21
+PI,ink,new,9,9,0,19,4 5 6 8 9 10 12 14 17 21
+Ocean,ink,head,15,15,0,19,4 6 7 14
+Ocean,ink,both,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+Ocean,ink,eighth,8,8,0,19,1 4 5 6 8 9 10 12 14 17 21
+Ocean,ink,sixth,15,15,0,19,4 6 14 21
+Ocean,ink,new,9,9,0,19,4 5 6 8 9 10 12 14 17 21
+print,firm,head,13,13,0,19,4 6 7 12 14 17
+print,firm,both,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+print,firm,eighth,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+print,firm,sixth,14,14,0,19,4 6 12 14 21
+print,firm,new,6,6,0,19,4 5 6 8 9 10 12 13 14 17 18 20 21
+certain,firm,head,11,11,0,19,2 4 6 7 12 13 14 17
+certain,firm,both,4,4,0,19,1 2 4 5 6 8 9 10 12 13 14 17 18 20 21
+certain,firm,eighth,4,4,0,19,1 2 4 5 6 8 9 10 12 13 14 17 18 20 21
+certain,firm,sixth,11,11,0,19,2 4 6 9 12 13 14 21
+certain,firm,new,5,5,0,19,2 4 5 6 8 9 10 12 13 14 17 18 20 21
+PI,firm,head,12,12,0,19,4 6 7 11 12 14 17
+PI,firm,both,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+PI,firm,eighth,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+PI,firm,sixth,13,13,0,19,4 6 9 12 14 21
+PI,firm,new,6,6,0,19,4 5 6 8 9 10 12 13 14 17 18 20 21
+Ocean,firm,head,13,13,0,19,4 6 7 12 14 17
+Ocean,firm,both,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+Ocean,firm,eighth,5,5,0,19,1 4 5 6 8 9 10 12 13 14 17 18 20 21
+Ocean,firm,sixth,14,14,0,19,4 6 12 14 21
+Ocean,firm,new,6,6,0,19,4 5 6 8 9 10 12 13 14 17 18 20 21
