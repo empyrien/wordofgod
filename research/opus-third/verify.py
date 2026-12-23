@@ -177,8 +177,7 @@ def audit(folder,source,inputs=inventory):
                 assert row["family"]==truth[pin]["family"]
                 assert deal(row["family"])==n
                 assert not truth[pin]["unbroken"] or row["exact"]
-                if "exact_anywhere" in truth[pin]:
-                    assert bool(truth[pin]["exact_anywhere"])==bool(row["exact"])
+                assert sorted(truth[pin]["exact"])==sorted(row["exact"]),(key,pin)
                 positions.append({"round":n,"kind":k,"id":key,"pin":pin,"exposed":bool(r["exposed"]),**row})
     return {"audit":dict(sorted(tallies.items())),"positions":positions}
 

@@ -152,9 +152,12 @@ def review(rows,opened,test):
             shared.update(r["families"])
             group=counts_by_group[(kind,r["round"]," + ".join(r["authors"]))]
             group.update({"n":1,"positive":int(bool(holders)),"identical_keys":int(any(
-                 x.get("exact_anywhere",False) or x["unbroken"] for x in held[name]))})
+                 x["exact"] for x in held[name]))})
         concentration[kind]=dict(wings=exposure(wings),positive=exposure(witnesses),all_overlap=exposure(shared))
-    return dict(counts=counts, exact_fisher=p, paired=summary, use_by_family=concentration,
+    check={k:[sum(v["identical_keys"] for t,v in counts_by_group.items() if t[0]==k),counts[k][1]]
+           for k in TESTED}
+    assert check==test["found with all words in a row, anywhere in a text"]
+    return dict(counts=counts, exact_counts=check, exact_fisher=p, paired=summary, use_by_family=concentration,
                 by_round_and_authors=[dict(kind=k,held_out=h,authors=a,**v)
                                       for (k,h,a),v in sorted(counts_by_group.items())])
 

@@ -45,7 +45,10 @@ def exact_case():
     data=[("BH00019","BH00019",[(1," ".join(seq[1:-1])),(2,"… "+" ".join(seq))])]
     corpus=study.Corpus(data)
     res=study.look(corpus,[dict(words=seq,overlap=7,id="case")])
-    print("Exact full second occurrence exists.",[(q["from"],q["to"],q["unbroken"]) for q in res[0]["texts"]])
+    rows=res[0]["texts"]
+    assert len(rows)==1 and not rows[0]["unbroken"]
+    assert rows[0]["exact"]==[[[2,1],[2,len(seq)]]]
+    print("Earlier partial, later complete:",rows[0]["exact"])
 
 
 if __name__=="__main__":
