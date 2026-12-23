@@ -1,0 +1,793 @@
+{
+  "BB": {
+    "assignment_test": {
+      "controls": {
+        "add": 0,
+        "first": 0,
+        "reverse": 0
+      },
+      "distinct_subtrahends": 1,
+      "distribution": {
+        "1": 1
+      },
+      "exact": true,
+      "n": 1,
+      "observed": 1,
+      "permutations": 1,
+      "rate": 1.0
+    },
+    "bare": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "eligible_frame": {
+      "families": 123,
+      "pins": 124,
+      "tokens": 205,
+      "words": 124
+    },
+    "eligible_values": 116,
+    "hamza_bare": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "hamza_full": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "literal": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "outside_target": {
+      "1260": {
+        "families": 393,
+        "pins": 405,
+        "tokens": 449,
+        "words": 19
+      },
+      "1270": {
+        "families": 66,
+        "pins": 70,
+        "tokens": 73,
+        "words": 16
+      },
+      "1281": {
+        "families": 827,
+        "pins": 846,
+        "tokens": 1023,
+        "words": 26
+      }
+    },
+    "source_operator_counts": {
+      "primary": 2,
+      "secondary": 10
+    },
+    "target_words": {
+      "1249": [],
+      "1250": [],
+      "1259": [],
+      "1260": [],
+      "1261": [],
+      "1269": [],
+      "1270": [
+        "غريس"
+      ],
+      "1271": [],
+      "1280": [],
+      "1281": [],
+      "1282": [],
+      "1291": [],
+      "1292": []
+    }
+  },
+  "BH": {
+    "assignment_test": {
+      "n": 0,
+      "permutations": 0
+    },
+    "bare": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 2,
+        "pins": 2,
+        "tokens": 9,
+        "words": 2
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "eligible_frame": {
+      "families": 99,
+      "pins": 105,
+      "tokens": 848,
+      "words": 266
+    },
+    "eligible_values": 243,
+    "hamza_bare": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 2,
+        "pins": 2,
+        "tokens": 9,
+        "words": 2
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "hamza_full": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "literal": {
+      "1249": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1250": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1259": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1260": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1261": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1269": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1270": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1271": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1280": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1281": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1282": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      },
+      "1291": {
+        "families": 1,
+        "pins": 1,
+        "tokens": 1,
+        "words": 1
+      },
+      "1292": {
+        "families": 0,
+        "pins": 0,
+        "tokens": 0,
+        "words": 0
+      }
+    },
+    "outside_target": {
+      "1260": {
+        "families": 41,
+        "pins": 44,
+        "tokens": 133,
+        "words": 18
+      },
+      "1270": {
+        "families": 24,
+        "pins": 25,
+        "tokens": 66,
+        "words": 23
+      },
+      "1281": {
+        "families": 78,
+        "pins": 78,
+        "tokens": 158,
+        "words": 23
+      }
+    },
+    "source_operator_counts": {},
+    "target_words": {
+      "1249": [],
+      "1250": [],
+      "1259": [],
+      "1260": [
+        "غرس"
+      ],
+      "1261": [],
+      "1269": [],
+      "1270": [
+        "غريس"
+      ],
+      "1271": [],
+      "1280": [],
+      "1281": [],
+      "1282": [],
+      "1291": [
+        "الغرس"
+      ],
+      "1292": []
+    }
+  },
+  "coverage": {
+    "BB": {
+      "hamza_alone": 1260,
+      "hamza_words": 33586,
+      "records": 651,
+      "unvalued": 266,
+      "words": 1639628
+    },
+    "BH": {
+      "hamza_alone": 8,
+      "hamza_words": 88448,
+      "records": 11661,
+      "unvalued": 19939,
+      "words": 4512994
+    }
+  },
+  "unknown_letters": {
+    "BB": {
+      "ٴ": 116,
+      "ھ": 142,
+      "ہ": 4,
+      "ے": 4
+    },
+    "BH": {
+      "ٴ": 19930,
+      "ھ": 4,
+      "ہ": 2,
+      "ۃ": 3
+    }
+  }
+}
