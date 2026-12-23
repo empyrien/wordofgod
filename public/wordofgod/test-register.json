@@ -22452,5 +22452,59 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "Do successive pairs joined by و carry two readings?",
+    "note": "Fourth independent Opus study. Original-language pairing, sensitivity and masked sorting, with a second computation from the saved responses.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "Do consecutive pairs joined by و in Arabic and Persian form two ordered strands?",
+        "outcome": "The observed advantage was 0.59 percentage points",
+        "observation": "The order agreed with the frequencies in other works in 1,857 of 3,595 movable comparisons, against 1,835.893 expected. Arabic parsing and the sound check fell below the thresholds.",
+        "significance": "One-sided p = .1885. Interval from −0.46 to +1.64 points.",
+        "statistic": "9,999 reassignments of the same orders. The alternative cuts gave −0.09 and +0.36 points.",
+        "prior": "Literary pairing is known",
+        "attribution": "The proposed continuation extends a known device. BH00642 ¶5 was set aside as a motivating example.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can two masked sessions recognize which pairs belong together in Arabic and Persian?",
+        "outcome": "Both Arabic assessments fell below 85 of 100",
+        "observation": "Arabic scores were 79 and 79. Persian scores were 86 and 85. There were no missing answers.",
+        "significance": "Calibration against fixed thresholds",
+        "statistic": "20 first sheets including the checks on pair type. Both Arabic sessions gave the same judgments on proposed joins.",
+        "prior": "New calibration of a program",
+        "attribution": "Repeated sessions of one model share possible errors. Agreement alone cannot establish the correct division.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/limits.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can the test detect a planted order preference in a quarter of combinations?",
+        "outcome": "85 of 100 clear the p threshold alone, none clear all the safeguards",
+        "observation": "Of the same 100 trials, 54 met all three main conditions. With an assumption of one in three, only three trials met the full criteria.",
+        "significance": "Simulation under explicit assumptions",
+        "statistic": "Five levels of planting, 100 trials per level.",
+        "prior": "New sensitivity check",
+        "attribution": "A positive threshold this demanding leaves many true effects undetected. Failure gives little evidence of absence.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/trial/11-report/report.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "Do 96 original passages with pairs joined by و retain their written order in blinded sorting?",
+        "outcome": "The readers did not reach 65% on 24 artificial sets",
+        "observation": "The two scores on positive controls were 57% and 52%. The combined real result was 263 in 548 against 273.416 expected.",
+        "significance": "p = .8866. The separate memory comparison gave p = .1256.",
+        "statistic": "274 comparisons rated twice, 165 memory places also rated twice. The reserved records stayed closed.",
+        "prior": "New test of two readings",
+        "attribution": "Sorting failed to establish an order advantage. The planned test of continuous language did not open.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md"
+      }
+    ]
   }
 ]

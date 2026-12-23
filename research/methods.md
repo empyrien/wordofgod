@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1706 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ The register covers 1702 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 24 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
+| Quotation, vocabulary and passage retrieval | 74 | 148 | 58 | 24 | 0 | 211 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -2534,6 +2534,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Inconclusive.** [Do the bearer and letter screens identify the eight luminous letters?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/eight-bearers/counts.md) The candidate Name remains possible and unassigned. The conjecture counts the written characters of two words including hamza. The Kitáb-i-Badí‘ arithmetic takes one word and leaves out hamza. Other screened passages have different referents.
 
+- **Inconclusive.** [Do consecutive pairs joined by و in Arabic and Persian form two ordered strands?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md) The observed advantage was 0.59 percentage points. The order agreed with the frequencies in other works in 1,857 of 3,595 movable comparisons, against 1,835.893 expected. Arabic parsing and the sound check fell below the thresholds.
+
+- **Inconclusive.** [Do 96 original passages with pairs joined by و retain their written order in blinded sorting?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md) The readers did not reach 65% on 24 artificial sets. The two scores on positive controls were 57% and 52%. The combined real result was 263 in 548 against 273.416 expected.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
@@ -2999,6 +3003,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Is the order of jinn and angels stable across witnesses and works?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/orders-of-being/README.md) Different explicit passages use both orders. Hā and BB00098 give jinn before angels. BB00075 puts angels before believing jinn. First-occurrence matches can recognize earlier incidental words.
 
 - **Observed.** [Do the explicit turn markers occur with both title orders?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) The markers are found only in the Tablet to Hardegg. The visible turn describes recognition and rank. The letter-number discussion occurs later. The omitted BH05200 case lacks the pair and the opening.
+
+- **Observed.** [Can two masked sessions recognize which pairs belong together in Arabic and Persian?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/limits.md) Both Arabic assessments fell below 85 of 100. Arabic scores were 79 and 79. Persian scores were 86 and 85. There were no missing answers.
+
+- **Observed.** [Can the test detect a planted order preference in a quarter of combinations?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/trial/11-report/report.md) 85 of 100 clear the p threshold alone, none clear all the safeguards. Of the same 100 trials, 54 met all three main conditions. With an assumption of one in three, only three trials met the full criteria.
 
 ## Initials and personal identifications
 

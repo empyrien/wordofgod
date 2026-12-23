@@ -11143,3 +11143,31 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## Do successive pairs joined by و carry two readings?
+
+Fourth independent Opus study. Original-language pairing, sensitivity and masked sorting, with a second computation from the saved responses.
+
+### [Do consecutive pairs joined by و in Arabic and Persian form two ordered strands?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md)
+
+- **The observed advantage was 0.59 percentage points.** The order agreed with the frequencies in other works in 1,857 of 3,595 movable comparisons, against 1,835.893 expected. Arabic parsing and the sound check fell below the thresholds.
+- **Statistical significance** · One-sided p = .1885. Interval from −0.46 to +1.64 points.. 9,999 reassignments of the same orders. The alternative cuts gave −0.09 and +0.36 points.
+- **Previously known?** Literary pairing is known. The proposed continuation extends a known device. BH00642 ¶5 was set aside as a motivating example.
+
+### [Can two masked sessions recognize which pairs belong together in Arabic and Persian?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/limits.md)
+
+- **Both Arabic assessments fell below 85 of 100.** Arabic scores were 79 and 79. Persian scores were 86 and 85. There were no missing answers.
+- **Statistical significance** · Calibration against fixed thresholds. 20 first sheets including the checks on pair type. Both Arabic sessions gave the same judgments on proposed joins.
+- **Previously known?** New calibration of a program. Repeated sessions of one model share possible errors. Agreement alone cannot establish the correct division.
+
+### [Can the test detect a planted order preference in a quarter of combinations?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/trial/11-report/report.md)
+
+- **85 of 100 clear the p threshold alone, none clear all the safeguards.** Of the same 100 trials, 54 met all three main conditions. With an assumption of one in three, only three trials met the full criteria.
+- **Statistical significance** · Simulation under explicit assumptions. Five levels of planting, 100 trials per level.
+- **Previously known?** New sensitivity check. A positive threshold this demanding leaves many true effects undetected. Failure gives little evidence of absence.
+
+### [Do 96 original passages with pairs joined by و retain their written order in blinded sorting?](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md)
+
+- **The readers did not reach 65% on 24 artificial sets.** The two scores on positive controls were 57% and 52%. The combined real result was 263 in 548 against 273.416 expected.
+- **Statistical significance** · p = .8866. The separate memory comparison gave p = .1256.. 274 comparisons rated twice, 165 memory places also rated twice. The reserved records stayed closed.
+- **Previously known?** New test of two readings. Sorting failed to establish an order advantage. The planned test of continuous language did not open.
