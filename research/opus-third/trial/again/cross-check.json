@@ -1,0 +1,29 @@
+{
+ "audit": {
+  "baseline": {
+   "at_least": 111974400,
+   "groups_by_number": {
+    "0": 7,
+    "1": 4,
+    "2": 8,
+    "3": 4
+   },
+   "of": 789730223053602816,
+   "score": 31
+  },
+  "filtered": {
+   "at_least": 671846400,
+   "groups_by_number": {
+    "0": 8,
+    "1": 4,
+    "2": 8,
+    "3": 3
+   },
+   "of": 789730223053602816,
+   "score": 28
+  }
+ },
+ "families_with_previous": 141,
+ "groups": 23,
+ "votes": 828
+}
