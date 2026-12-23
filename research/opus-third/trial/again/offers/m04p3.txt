@@ -1,0 +1,44 @@
+# Previously published words
+
+For each of these 7 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏الديانة و الصدق و الصفآء بين الوري و يمدكم بجنود الحكمة و البيان انه هو العزيز المستعان و از او ميطلبيم بوجود شما امانت اهل حق و خيانت خائنين و كاذبين را ظاهر فرمايد انه علي كل شيء قدير
+
+## F002
+
+‏اوست بر كلشيء توانا و اينكه مرقوم داشتند حضرت افنان جناب آقا سيد علي عليه بهآء الله و عنايته اظهار عنايت فرمودند حق شاهد و گواهست لازال امام عين بوده و هستند از حق جل و علا سائل و
+
+## F003
+
+‏نوشته ارسال دارم و همچنين خود جواب عرض نمايم در اينصورت واضح و معلوم ميشود كه فرصت بمثابهٴ عنقاست و مانند صبر نزد عاشق يا ذهب نزد مفلس حق شاهد و گواهست حق منيع شاهد و گواهست كه در
+
+## F004
+
+‏مانده اوراق انجيل بوده و هست و حجت باقيهٴ حضرت خاتم كتاب فرقان كه فارق بين حق و باطل است سبحان‌الله حال معادل كتب سماوي از قبل و بعد نازل و مشهود ظاهر شد آنچه كه هر صاحب بصري
+
+## F005
+
+‏كلمتك و سلطانك بأن تجعلنا من الذين ما منعتهم الدنيا عن التوجه اليك اي رب فاجعلني من الذين جاهدوا في سبيلك بأموالهم و انفسهم ثم اكتب لي اجر هؤلآء في لوح قضائك ثم اجعل لي مقعد صدق عندك ثم
+
+## F006
+
+‏هو ترك القوم ورآئه ناطقا ذاكرا اوليآء الله و احبائه كذلك قضي الأمر من لدن آمر قديم طوبي لك بما شربت رحيق اللقآء من كأس العطآء ربك المشفق الرحيم اذا اخذك سكر بياني ول وجهك شطر السجن و قل
+
+## F007
+
+‏بآياته الي ان افتوا عليه بظلم مبين خدمت آقايان عظام عليهم من كل بهآء ابهاه كه در آن ارض تشريف دارند عرض فنا و نيستي معروض ميدارم چندي قبل اينعبد مكتوبي بجناب مخدوم مكرم جناب امين عليه بهآء الله
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
+F005,,
+F006,,
+F007,,

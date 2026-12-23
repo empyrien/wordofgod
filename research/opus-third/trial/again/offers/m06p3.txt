@@ -1,0 +1,44 @@
+# Previously published words
+
+For each of these 7 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏لوحي بجناب نبيل قبل علي از اهل ق نازل سواد آنرا بخواهيد بعضي از حكمتهاي الهيه در آن لوح مستور تا بيقين كامل بدانيد كه حق لم‌يزل و لايزال معطي و فياض بوده و خواهد بود و آنچه در
+
+## F002
+
+‏ابدي و بقاء سرمدي است اينمقام را خود آنحضرت ميدانند و بآن عارفند و اينعبد با حسرت لانهايه و اسف بي‌اندازه خدمت حبيب روحاني جناب آقا عليحيدر عليه بهآء الله و عنايته ذكر و ثنا و تكبير و بها
+
+## F003
+
+‏قبل از ورود ارض تا كه در سبيل مرقوم فرموده بودند مشرف شده و جواب بعضي مع جناب امين عليه بهآء الله عرض و ارسال شد و همچنين از شطر ارض ها از حق جل و علا سائل و
+
+## F004
+
+‏جاري و ديگر ملاحظه نما كه بسا ميشود كه انسان از خود غافل است ولكن احاطهٴ علميهٴ حق لازال محيط و اشراق تجلي شمس مجلي ظاهر و مشهود لذا البته او اقرب بوده و خواهد بود چه كه او
+
+## F005
+
+‏الله تعالي شأنه العظمة و الاقتدار الحمد لله الذي تفرد بالأحزان عمن في الامكان و توحد بالبلاء عما يطلق عليه اسم شيء في ملكوت الانشآء و كلما ازدادت البلايا ظهر بآيات كبري تعالي مالك الأسمآء و فاطر السمآء الذي
+
+## F006
+
+‏ننمايد و ما عندهم سد نكند مكتوبي از ارض خضرا از مخدوم مكرم جناب آقا محمد كاظم عليه بهآء الله و عنايته رسيد و ذكر آنحبيب روحاني را نموده بودند و همچنين مخدوم مكرم جناب امين عليه بهآء الله
+
+## F007
+
+‏و الخليل عن النيران و الكليم من الفرعون و الروح عن اليهود و محمدا من ابوجهل الزمان و باسمك الذي به هبت روائح جودك علي اجساد الممكنات و اشرقت شمس عنايتك علي كل من في الأرضين و السموات و
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
+F005,,
+F006,,
+F007,,

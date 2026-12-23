@@ -1,0 +1,44 @@
+# Previously published words
+
+For each of these 7 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏دعوت نمود نار ضغينه و بغضاي عالم او را منع ننمود و قدرت و شوكت فراعنهٴ ارض او را ضعيف نكرد لوجه الله ظاهر شد و في سبيل الله حمل شدائد نمود و وارد شد بر او آنچه كه
+
+## F002
+
+‏جد و جهد بر قطع سدرهٴ ربانيه افتاده‌اند مع آنكه ارذل كل ناس و احقر كل عندالله محسوبند حال مشاهده نمائيد اگر اين انفس مشركه بقدرة ظاهره ظاهر ميشدند چه وارد مي‌آوردند در كل حين پناه بخدا برده كه
+
+## F003
+
+‏غفرناه فضلا من لدنا و انا الغفور الرحيم يا فرج عليك بهائي ذكر شما لدي المظلوم مذكور قسم ببلاياي اينمظلوم هر نفسي اليوم بذكري از اذكار فائز شود او بكل خير فائز است از حق ميطلبيم ترا تأييد فرمايد
+
+## F004
+
+‏باهل زمين توجه نموده چه كه ارض مقر عرش اعظم واقع طوبي لمن عرف هذا المقام و تمسك بعناية ربه و تشبث بذيله الطويل المنير و اينكه ذكر خوانين را نموده‌اند انشآءالله بذكر حق جل جلاله مشغول باشند و
+
+## F005
+
+‏بحر توحيدك و عرفتني مطلع آياتك و مشرق افقك اسئلك يا فالق الأصباح و مسخر الأرياح بدموع عاشقيك في هجرك و فراقك و حنين مشتاقيك لبعدهم عن جوارك بأن تجعلني فيكل الأحوال ناطقا بذكرك و قائما علي خدمتك و
+
+## F006
+
+‏في الأرض و لا ما كان مودعا في المعادن و الجبال و كم من ايام فزتم بأثر قلمي الأعلي و ارتفع صريره في ذكركم علي شأن نطق اهل الفردوس و الجنة العليا تعالي مالك الأسمآء و فاطر السمآء الذي
+
+## F007
+
+‏صدر آن بخط ابهي از قلم قدس اعلي باين كلمات احلي مكتوب كه اي عباد ظهور حق لم‌يزل بدونش مشتبه نشده و لايزال باعمال و افعال و صفات مقدس از كل ممكنات بوده و خواهد بود چه كه او
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
+F005,,
+F006,,
+F007,,

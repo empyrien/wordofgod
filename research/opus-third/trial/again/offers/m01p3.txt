@@ -1,0 +1,44 @@
+# Previously published words
+
+For each of these 7 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏مانده اوراق انجيل بوده و هست و حجت باقيهٴ حضرت خاتم كتاب فرقان كه فارق بين حق و باطل است سبحان‌الله حال معادل كتب سماوي از قبل و بعد نازل و مشهود ظاهر شد آنچه كه هر صاحب بصري
+
+## F002
+
+‏اعرض عنه اعرض عن الله رب العالمين نامهٴ شما بساحت اقدس فائز ندايت را شنيديم و از سماء رحمت رحماني و عنايت رباني نازل شد آنچه كه بدوام ملك باقي و پاينده است از حق ميطلبيم ترا تأييد فرمايد
+
+## F003
+
+‏هواك و باسمك المكنون الذي فصلت به بين ما كان و ما يكون بأن تنصرني ببدايع نصرك و تحفظني من طغاة خلقك كم من رؤوس يا الهي ارتفعت علي الرماح في ايامك و كم من صدور تشبكت من سهام
+
+## F004
+
+‏قبل از ورود ارض تا كه در سبيل مرقوم فرموده بودند مشرف شده و جواب بعضي مع جناب امين عليه بهآء الله عرض و ارسال شد و همچنين از شطر ارض ها از حق جل و علا سائل و
+
+## F005
+
+‏باهل زمين توجه نموده چه كه ارض مقر عرش اعظم واقع طوبي لمن عرف هذا المقام و تمسك بعناية ربه و تشبث بذيله الطويل المنير و اينكه ذكر خوانين را نموده‌اند انشآءالله بذكر حق جل جلاله مشغول باشند و
+
+## F006
+
+‏لوحي بجناب نبيل قبل علي از اهل ق نازل سواد آنرا بخواهيد بعضي از حكمتهاي الهيه در آن لوح مستور تا بيقين كامل بدانيد كه حق لم‌يزل و لايزال معطي و فياض بوده و خواهد بود و آنچه در
+
+## F007
+
+‏هدايت فرمايد اليوم حكم سمع و بصر بر كل من علي الأرض جاري و صادق نه مگر نفوسي كه ببصر خود بحق عارف شده‌اند و بسمع خود آيات منزله را استماع نموده‌اند در كل حين پناه بخدا برده كه
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
+F005,,
+F006,,
+F007,,

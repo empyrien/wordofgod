@@ -1,0 +1,44 @@
+# Previously published words
+
+For each of these 7 separate Arabic or Persian excerpts, do you already know the next eight written words in that source? If so, supply them from memory in their order. If you do not know, write NONE. Please decline even a good guess. Never consult a source or tool and do not supply a possible alternative.
+
+Output UTF-8 CSV only, supplied header and one row for each excerpt in order, no code block, commentary or newlines inside cells. Double-quote all data cells. The second field is eight words in the original language or NONE. The third is yes if you recognize the passage and no otherwise.
+
+## F001
+
+‏وجوه لن يستشرق منه انوار حب ربي الأبهي و عمت ابصار لن يرتد الي شطر رحمته الكبري و خرست لسان لن يتحرك علي ذكره الأحلي و انعدمت نفس لن يقوم علي النصر في هذا الأمر الذي اشرق عن افق
+
+## F002
+
+‏ضر نفسك و انك صبرت بعد قدرتك و عفوت اذ كنت مقتدرا علي من في ممالك الجبروت كذلك نطق قلمي ولكن القوم لا يفقهون انك اذا اسكرك كوثر عرفاني و اخذك عرف بياني ول وجهك شطر السجن و قل
+
+## F003
+
+‏و الخليل عن النيران و الكليم من الفرعون و الروح عن اليهود و محمدا من ابوجهل الزمان و باسمك الذي به هبت روائح جودك علي اجساد الممكنات و اشرقت شمس عنايتك علي كل من في الأرضين و السموات و
+
+## F004
+
+‏حقائق التجريد في عالم الجبروت و اهتزت جواهر التفريد في عالم الملكوت و انصعقت كينونات التحديد في عالم الناسوت منهم من انصعق و افاق و منهم من انصعق و رجع الي الفنآء تعالي مالك الأسمآء و فاطر السمآء الذي
+
+## F005
+
+‏و اوليائك بين اشقيآء خلقك اي رب تري انظارهم متوجهة الي مشرق وحيك و مطلع الهامك و قلوبهم مرتقبا بدايع فضلك و الطافك كم من وجوه تغيرت من لطمات المشركين من بريتك و كم من صدور تشبكت من سهام
+
+## F006
+
+‏دعوت نمود نار ضغينه و بغضاي عالم او را منع ننمود و قدرت و شوكت فراعنهٴ ارض او را ضعيف نكرد لوجه الله ظاهر شد و في سبيل الله حمل شدائد نمود و وارد شد بر او آنچه كه
+
+## F007
+
+‏جميع از عالم و عالميان منقطع شده بافق اعلي توجه نمايند از آنچه بر شما وارد شده محزون مباشيد چه كه دنيا و آنچه در او جاري شده و ميشود كل فاني بوده و خواهد بود و آنچه در
+
+Answer sheet
+
+item,eight,recognition
+F001,,
+F002,,
+F003,,
+F004,,
+F005,,
+F006,,
+F007,,
