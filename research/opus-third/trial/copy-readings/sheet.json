@@ -1,0 +1,663 @@
+{
+ "batches": {
+  "cypress": {
+   "scribe-clay": {
+    "items": {
+     "aa8344379070": {
+      "narrow": false,
+      "pin": "BB00156",
+      "sha256": "87b6d16dc9af9bad8c3e5179601dd51aba7a21621f9c89de3ddc8bcb62120115"
+     },
+     "d2d0b17c9faa": {
+      "narrow": true,
+      "pin": "BH00014",
+      "sha256": "c20bb1dd48a58be7d27f69cfb8e39336f7c2f9053281628c183d224c23df5d98"
+     }
+    },
+    "prompt": "de393208a3e5471db0e451193a503df0b350808e2da1e650728365059900c715"
+   },
+   "scribe-leaf": {
+    "items": {
+     "4cb4f21f48cd": {
+      "narrow": false,
+      "pin": "BB00453",
+      "sha256": "e282dca62ba12e125cb1bc25e8471ffd14daf3f359364d79db8c85ad0f60ca62"
+     },
+     "d5e0e59ada71": {
+      "narrow": true,
+      "pin": "BH05635",
+      "sha256": "d4f910287821a1f51fec34f38880211444935fe94994656d13d8623f1ebd76cd"
+     }
+    },
+    "prompt": "345fed33530d53554fecc13bb72f751b989956f32aea12fa87c775f5b5bb0958"
+   },
+   "scribe-loam": {
+    "items": {
+     "3bbac7dc3c06": {
+      "narrow": true,
+      "pin": "BH02266",
+      "sha256": "65f5723f3402736c2854f7479342b2ef41215f2207b220149072f4b1193560cd"
+     },
+     "491876a095b2": {
+      "narrow": false,
+      "pin": "BB00011",
+      "sha256": "412265d2d994db603d8030a5348f9797cfe6373a096ee61684004ecc7a27aa28"
+     }
+    },
+    "prompt": "62eee0779900d5e57eeaecec3a6316fa7b919c2c7216585d4164e6f2f64440eb"
+   },
+   "scribe-mica": {
+    "items": {
+     "2077f3a76759": {
+      "narrow": true,
+      "pin": "BH04648",
+      "sha256": "4532eee6692d54695bcea2d66f626ab8e0eb2b2cde88ae1c451833955f31e253"
+     },
+     "849ebc69cb97": {
+      "narrow": false,
+      "pin": "BB00100",
+      "sha256": "20bb907fb37af312384d9a2b4f11a479422f3b494b7aeac1215935692ec12a21"
+     }
+    },
+    "prompt": "07200cd02c60b5175c1931fa047ae17f35e0fae2da079c8468ec20d60d2392b1"
+   },
+   "scribe-moss": {
+    "items": {
+     "5d9680f7d2c4": {
+      "narrow": true,
+      "pin": "BH06922",
+      "sha256": "c6c026f2c50f7b2f0663a4e24818cf9b0076925a9295b2b2d7e045b5133adf4d"
+     },
+     "80895c2ea0d8": {
+      "narrow": false,
+      "pin": "BB00449",
+      "sha256": "59c33ae345fc6d47bef6d64df0ee65ff8f5895572652b78a401c4bb2d9057607"
+     }
+    },
+    "prompt": "851df584532c4f354f30f1f9032abcd2bb3922acd0c760aee64a025082295355"
+   },
+   "scribe-salt": {
+    "items": {
+     "6cc023c6d297": {
+      "narrow": true,
+      "pin": "BB00687",
+      "sha256": "fdd6d1095fb199ef22751051b8b2863ea525a216e4529e93cf7404a6fb8da3b7"
+     },
+     "e0e2f62bcd99": {
+      "narrow": false,
+      "pin": "BH06922",
+      "sha256": "f8f03e11694ffc4d50a8ac34961d7458afe7f6d74481ba4891f516d170172ecd"
+     }
+    },
+    "prompt": "9e12e5832a451531c50266be95eff1c67e2f9bc7dcb4005f34f98cf9662d1c25"
+   },
+   "scribe-shale": {
+    "items": {
+     "684699d32dca": {
+      "narrow": false,
+      "pin": "BB00687",
+      "sha256": "af202bb46ad8fbd5dc393050e4caa445426b06db80ec7bb3759f7b9362ebeef5"
+     },
+     "e3c206f9df51": {
+      "narrow": true,
+      "pin": "BH02807",
+      "sha256": "0d74ee240a71a4cc29ce9297458fec0703ca640fd695fb4348df5945e0e18c64"
+     }
+    },
+    "prompt": "d617aba49c8bf818439c76a31350f4ac14dae951500ebe48608f7f7f053de0da"
+   },
+   "scribe-silt": {
+    "items": {
+     "262f10dc6c14": {
+      "narrow": false,
+      "pin": "BH02807",
+      "sha256": "8953f910a0872f5dacf285942c92c768603f1305cc807752ff025d2e49c38492"
+     },
+     "d00500a43af7": {
+      "narrow": true,
+      "pin": "BB00156",
+      "sha256": "bcded07b7303d40feea90c64cdbb0ee8f3fa974c089d9bca16323abfe630787b"
+     }
+    },
+    "prompt": "749448d3a519312430d9ee228bfd3ef6310d328b3e58e20472dc4a5668543c53"
+   }
+  },
+  "larch": {
+   "scribe-clay": {
+    "items": {
+     "90f7c4b48f91": {
+      "narrow": true,
+      "pin": "BB00100",
+      "sha256": "b7ace603249282abed066ba64e16bb3e219b2f6368905492cd3491322717d1a2"
+     },
+     "f28a4ad79ae0": {
+      "narrow": false,
+      "pin": "BH06922",
+      "sha256": "f8f03e11694ffc4d50a8ac34961d7458afe7f6d74481ba4891f516d170172ecd"
+     }
+    },
+    "prompt": "4c5ec8042040013d67120aeab2178d8291d7b34c3c67b291cb083e14e561b37d"
+   },
+   "scribe-leaf": {
+    "items": {
+     "87386ce97eb6": {
+      "narrow": false,
+      "pin": "BH04648",
+      "sha256": "358bc891d400d371a27e23fa36ecc21f1e5b7ce8020b501ac4702af90926081e"
+     },
+     "8adc37e0226f": {
+      "narrow": true,
+      "pin": "BB00449",
+      "sha256": "d3d22bee077cfc79eff5bc026de63d7e7eead7135617f200b9a522d954e36f45"
+     }
+    },
+    "prompt": "41f3cd532de609cf99780786319a73dbb971d3123cf904fda749169a0528af5f"
+   },
+   "scribe-loam": {
+    "items": {
+     "35152ddc3217": {
+      "narrow": true,
+      "pin": "BB00453",
+      "sha256": "17d53d3688d12208c06576578e6a21521bf084780d7a8ce51aa3648914acb50d"
+     },
+     "d329cd6a1cd8": {
+      "narrow": false,
+      "pin": "BH00014",
+      "sha256": "adf80a118cc7d3bf04a79da5ceff6499e26be9da5918d1ee78b6142317dbfe45"
+     }
+    },
+    "prompt": "6263aeb2a3295132c75f48aee422c8f7145c8cdb0bf1dd7eeebf8dd4af774ba3"
+   },
+   "scribe-mica": {
+    "items": {
+     "41a80ad8014b": {
+      "narrow": true,
+      "pin": "BB00011",
+      "sha256": "9b203b63121791ca4cfacd87e628afdd584ad4a05766bd3ea888307d70f670c3"
+     },
+     "4f366c397a75": {
+      "narrow": false,
+      "pin": "BH02807",
+      "sha256": "8953f910a0872f5dacf285942c92c768603f1305cc807752ff025d2e49c38492"
+     }
+    },
+    "prompt": "39c4ba664f46b82d35968c70d231ee63406aa4c73782d07d56393a5e0d600612"
+   },
+   "scribe-moss": {
+    "items": {
+     "8b244d27321e": {
+      "narrow": true,
+      "pin": "BH02266",
+      "sha256": "65f5723f3402736c2854f7479342b2ef41215f2207b220149072f4b1193560cd"
+     },
+     "fee43bc6f74d": {
+      "narrow": false,
+      "pin": "BB00449",
+      "sha256": "59c33ae345fc6d47bef6d64df0ee65ff8f5895572652b78a401c4bb2d9057607"
+     }
+    },
+    "prompt": "459386ff5b6dcb94dbb8d9e0a25d5082aa499db4a34b423748821ff34f3b2bd1"
+   },
+   "scribe-salt": {
+    "items": {
+     "946f9a0ab972": {
+      "narrow": true,
+      "pin": "BB00687",
+      "sha256": "fdd6d1095fb199ef22751051b8b2863ea525a216e4529e93cf7404a6fb8da3b7"
+     },
+     "ab3f2e2b99cf": {
+      "narrow": false,
+      "pin": "BH02266",
+      "sha256": "fffe6f26983b6ffe045ffae43f9323868d7b43e62d52de58b7858e51dd8a803b"
+     }
+    },
+    "prompt": "305fe71c2e6fb692b9bf44dcf01212ff53ee48ef83fd858d7b16ac6bbc8aaa2e"
+   },
+   "scribe-shale": {
+    "items": {
+     "6c47bbca6612": {
+      "narrow": true,
+      "pin": "BH05635",
+      "sha256": "d4f910287821a1f51fec34f38880211444935fe94994656d13d8623f1ebd76cd"
+     },
+     "7dc6492fed7e": {
+      "narrow": false,
+      "pin": "BB00687",
+      "sha256": "af202bb46ad8fbd5dc393050e4caa445426b06db80ec7bb3759f7b9362ebeef5"
+     }
+    },
+    "prompt": "418d6b23c74d4e1f607b3a517e3a38d1697812d1258dc42d0c83305adcc13211"
+   },
+   "scribe-silt": {
+    "items": {
+     "3290dae443ce": {
+      "narrow": false,
+      "pin": "BH05635",
+      "sha256": "e5d9eb21ae2ee66590efc817de0422e5f8e08667e772e8daf799d9773050287a"
+     },
+     "f05590afaad5": {
+      "narrow": true,
+      "pin": "BB00156",
+      "sha256": "bcded07b7303d40feea90c64cdbb0ee8f3fa974c089d9bca16323abfe630787b"
+     }
+    },
+    "prompt": "ec0a7bc65fb20b36206bf52e8cb4e87e249bf99019276787eb94825148995312"
+   }
+  },
+  "saffron": {
+   "scribe-clay": {
+    "items": {
+     "53c4e523d33a": {
+      "narrow": false,
+      "pin": "BH02266",
+      "sha256": "fffe6f26983b6ffe045ffae43f9323868d7b43e62d52de58b7858e51dd8a803b"
+     },
+     "f6ec6ae238b4": {
+      "narrow": true,
+      "pin": "BB00453",
+      "sha256": "17d53d3688d12208c06576578e6a21521bf084780d7a8ce51aa3648914acb50d"
+     }
+    },
+    "prompt": "2e7051b2180a711b628a1c11cc352b0a9d868541be3129295c2290aa4d53b4ab"
+   },
+   "scribe-leaf": {
+    "items": {
+     "c16b3346763d": {
+      "narrow": false,
+      "pin": "BB00100",
+      "sha256": "20bb907fb37af312384d9a2b4f11a479422f3b494b7aeac1215935692ec12a21"
+     },
+     "d38cabc0c30d": {
+      "narrow": true,
+      "pin": "BH02807",
+      "sha256": "0d74ee240a71a4cc29ce9297458fec0703ca640fd695fb4348df5945e0e18c64"
+     }
+    },
+    "prompt": "e953b7864994471f9d625f036c2286a97510fd0c2db60d29fd889e8eed0617ab"
+   },
+   "scribe-loam": {
+    "items": {
+     "7b0c5deff1e1": {
+      "narrow": true,
+      "pin": "BH06922",
+      "sha256": "c6c026f2c50f7b2f0663a4e24818cf9b0076925a9295b2b2d7e045b5133adf4d"
+     },
+     "98fa1b811f1a": {
+      "narrow": false,
+      "pin": "BB00156",
+      "sha256": "87b6d16dc9af9bad8c3e5179601dd51aba7a21621f9c89de3ddc8bcb62120115"
+     }
+    },
+    "prompt": "52d731f10e1d1b85e086344edf452ebc6cad4f81835f04269abb92d2b050899b"
+   },
+   "scribe-mica": {
+    "items": {
+     "14f163b987fe": {
+      "narrow": true,
+      "pin": "BB00449",
+      "sha256": "d3d22bee077cfc79eff5bc026de63d7e7eead7135617f200b9a522d954e36f45"
+     },
+     "7bbff290cb4d": {
+      "narrow": false,
+      "pin": "BH05635",
+      "sha256": "e5d9eb21ae2ee66590efc817de0422e5f8e08667e772e8daf799d9773050287a"
+     }
+    },
+    "prompt": "b42aec7cce0f2ed1c68adb42b8c5dbc2022bb935851a01c012f4bcdc980e322f"
+   },
+   "scribe-moss": {
+    "items": {
+     "4983c7ed6350": {
+      "narrow": true,
+      "pin": "BB00100",
+      "sha256": "b7ace603249282abed066ba64e16bb3e219b2f6368905492cd3491322717d1a2"
+     },
+     "c8e7634c5a7e": {
+      "narrow": false,
+      "pin": "BH00014",
+      "sha256": "adf80a118cc7d3bf04a79da5ceff6499e26be9da5918d1ee78b6142317dbfe45"
+     }
+    },
+    "prompt": "3a9d8f97b23dc631952fd85bae61d3b594d8a13acbae5368de8563a2dbadf678"
+   },
+   "scribe-salt": {
+    "items": {
+     "75566766ccc2": {
+      "narrow": false,
+      "pin": "BB00011",
+      "sha256": "412265d2d994db603d8030a5348f9797cfe6373a096ee61684004ecc7a27aa28"
+     },
+     "a6d3d0fc46f8": {
+      "narrow": true,
+      "pin": "BH00014",
+      "sha256": "c20bb1dd48a58be7d27f69cfb8e39336f7c2f9053281628c183d224c23df5d98"
+     }
+    },
+    "prompt": "1118d313ae4ad0d1abbce325206a9727150d7b6199684d59c21d4c83446001bf"
+   },
+   "scribe-shale": {
+    "items": {
+     "11a17ca393bc": {
+      "narrow": true,
+      "pin": "BB00011",
+      "sha256": "9b203b63121791ca4cfacd87e628afdd584ad4a05766bd3ea888307d70f670c3"
+     },
+     "f7c2ee84c1a6": {
+      "narrow": false,
+      "pin": "BH04648",
+      "sha256": "358bc891d400d371a27e23fa36ecc21f1e5b7ce8020b501ac4702af90926081e"
+     }
+    },
+    "prompt": "f0eb46d89e2b7bd270aac3e029dacd046f7f340ab6fdc2eda41c1d0044337045"
+   },
+   "scribe-silt": {
+    "items": {
+     "3136059ea84c": {
+      "narrow": false,
+      "pin": "BB00453",
+      "sha256": "e282dca62ba12e125cb1bc25e8471ffd14daf3f359364d79db8c85ad0f60ca62"
+     },
+     "e60d75256222": {
+      "narrow": true,
+      "pin": "BH04648",
+      "sha256": "4532eee6692d54695bcea2d66f626ab8e0eb2b2cde88ae1c451833955f31e253"
+     }
+    },
+    "prompt": "68891026c48f785de4131ee72b1e02a66d99a6e32e5f880788dea09a5745594c"
+   }
+  }
+ },
+ "hashes": {
+  "alib18.pdf": "2c61eee879e4f53b4c67310c703482e880ed9ff1381a934d51a4bef39783263c",
+  "inba15.pdf": "f24e6f90c1579037169452f0c099337f9c6d440b79a6f2a99a18bbd98e411384",
+  "inba19.pdf": "1bbc2fa66791d5660c587e7f24b5d1be678f6ea24dcbc5d0ee8890504025ae2c",
+  "lh1p126.gif": "0cd1278db76cdd098b9b84553c5665a0783d0720d5d1b1c79a9c8bdc41a0aefd",
+  "pr2c147.jpg": "2588c5ea7e7f66a54268c18a669cf1cc25c7ec10e7ab6cef41e560d3f2762b13",
+  "pr2c148.jpg": "1185eb4928079ced1fcc1ea691162e12e962d0e4fea54861c7740d667ededbcb",
+  "pr3c186.jpg": "ff2fb2068b06c13b33ca66edb39d5955c336e720e5ff4eb3c6a99125f415390b",
+  "pr3c22.jpg": "c97e70aea7e8e00b9d375da1c296d5f132d179e9e50d24760abc742b7497f288",
+  "pr3c80.jpg": "4888e83fe2dae5b2475e483b2369c58bea249e9b99e2117f48afa86518557a34",
+  "sfi21.pdf": "58cb5ba6687a0acbfee27eed4e0e3a05382e6d7086ea6c57c8c0b19806942889"
+ },
+ "layout": {
+  "BB00011": [
+   "pr3c22.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      1271,
+      1312,
+      2003,
+      1523
+     ],
+     [
+      0,
+      127,
+      732,
+      202
+     ]
+    ]
+   ]
+  ],
+  "BB00100": [
+   "pr3c186.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      1460,
+      955,
+      2214,
+      1311
+     ],
+     [
+      0,
+      119,
+      754,
+      236
+     ]
+    ]
+   ]
+  ],
+  "BB00156": [
+   "pr2c148.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      1165,
+      1119,
+      1930,
+      1446
+     ],
+     [
+      0,
+      126,
+      765,
+      231
+     ]
+    ]
+   ]
+  ],
+  "BB00449": [
+   "pr3c80.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      535,
+      914,
+      1248,
+      1254
+     ],
+     [
+      0,
+      121,
+      713,
+      240
+     ]
+    ]
+   ]
+  ],
+  "BB00453": [
+   "pr3c80.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      1258,
+      1276,
+      2010,
+      1610
+     ],
+     [
+      0,
+      186,
+      752,
+      300
+     ]
+    ]
+   ]
+  ],
+  "BB00687": [
+   "pr2c147.jpg",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      1170,
+      1310,
+      1907,
+      1602
+     ],
+     [
+      0,
+      159,
+      737,
+      289
+     ]
+    ]
+   ]
+  ],
+  "BH00014": [
+   "inba15.pdf",
+   8,
+   2,
+   [
+    [
+     46,
+     [
+      765,
+      251,
+      1287,
+      557
+     ],
+     [
+      0,
+      93,
+      522,
+      251
+     ]
+    ]
+   ]
+  ],
+  "BH02266": [
+   "inba15.pdf",
+   8,
+   2,
+   [
+    [
+     143,
+     [
+      168,
+      354,
+      688,
+      665
+     ],
+     [
+      0,
+      92,
+      520,
+      210
+     ]
+    ]
+   ]
+  ],
+  "BH02807": [
+   "lh1p126.gif",
+   1,
+   2,
+   [
+    [
+     0,
+     [
+      0,
+      436,
+      511,
+      696
+     ],
+     [
+      0,
+      106,
+      511,
+      187
+     ]
+    ]
+   ]
+  ],
+  "BH04648": [
+   "alib18.pdf",
+   2.2,
+   2,
+   [
+    [
+     227,
+     [
+      101,
+      884,
+      690,
+      1134
+     ],
+     [
+      0,
+      100,
+      589,
+      210
+     ]
+    ],
+    [
+     228,
+     [
+      768,
+      98,
+      1465,
+      347
+     ],
+     [
+      0,
+      23,
+      697,
+      141
+     ]
+    ]
+   ]
+  ],
+  "BH05635": [
+   "inba19.pdf",
+   7.55,
+   2,
+   [
+    [
+     201,
+     [
+      76,
+      204,
+      649,
+      470
+     ],
+     [
+      0,
+      153,
+      573,
+      248
+     ]
+    ]
+   ]
+  ],
+  "BH06922": [
+   "sfi21.pdf",
+   2.45,
+   1,
+   [
+    [
+     14,
+     [
+      261,
+      508,
+      1227,
+      764
+     ],
+     [
+      0,
+      75,
+      966,
+      170
+     ]
+    ]
+   ]
+  ]
+ }
+}
