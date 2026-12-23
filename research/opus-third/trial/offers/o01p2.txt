@@ -1,0 +1,137 @@
+# What, if anything, connects the two parts?
+
+Consider each of the 8 cases independently. There is a beginning A, then seven words M, and then two possible continuations 1 and 2. The recorded continuation may be 1, 2 or absent. Either choice may read well even if it is taken from elsewhere. Your job is to identify an ending only where the words provide a specific reason. You may decline a choice. All passages use Arabic or Persian in the order given. No outside sources, recognition aids or tools.
+
+First judge each complete sequence A M 1 and A M 2 for intelligibility. The outside edges may be fragments. Do not move, add or repair words. Is there a grammatical reading in this order with a connected sense? Say yes, no or uncertain separately.
+
+For each ending, look for concrete evidence connecting the BEGINNING A (words 1–32, excluding M) to the ending (words 1–32 on its own line). The seven words in M alone can never supply that evidence. A link can be agreement of form or address, a syntactic dependency, an antecedent and a pronoun, or the continuation of a definite matter. A shared theme, general plausibility or similar spelling is insufficient. A conflict is a specific incompatibility across these parts that the visible words cannot resolve. If there is a conflict report it in preference to a possible link. Otherwise give the strongest link, or none. For a link or conflict, identify one word in A and one word in the ending by their decimal word numbers and copy each exactly. State what the connection or difficulty is in brief English, even if you find none.
+
+Choose 1 or 2 only when that sequence is intelligible, has a link with no conflict, and the other option lacks that particular connection. Use neither if both have a concrete conflict. Use uncertain otherwise, including if both work equally well, if a better-sounding ending has no specific connection, or if recognition is your only reason.
+
+For a definite choice give the main relation. Use agreement for matching person, number or gender, dependency for a syntactic requirement, reference for an antecedent, and meaning for a specific semantic connection. Use none with neither or uncertain. Recognition is yes if you recognize the passage or either continuation, no otherwise.
+
+Return only UTF-8 CSV with the supplied header and one row per case in the given order. Double-quote every data cell, doubling any internal double quote. No code fences, newlines inside cells or additional commentary. For each option use yes, no or uncertain for readable, link, conflict or none for evidence. Leave the four number and word fields empty for none. The two explanation fields always need a brief reason.
+
+## D001
+
+A
+‏1 موسوم · 2 گشته · 3 جهد · 4 نمائيد · 5 شايد · 6 باثمارش · 7 فائز · 8 شويد · 9 هر · 10 نفسي · 11 بآن · 12 فائز · 13 شد · 14 بحيات · 15 ابدي · 16 و · 17 نعمت · 18 سرمدي · 19 فائز · 20 است · 21 يا · 22 امائي · 23 و · 24 اوراقي · 25 اميد · 26 آنكه · 27 بارياح · 28 ارادهٴ · 29 حق · 30 جل · 31 جلاله · 32 حركت
+
+M
+‏نمائيد و از دونش فارغ و آزاد
+
+Option 1
+‏1 معرضين · 2 و · 3 ناعقين · 4 قصد · 5 اضلال · 6 عباد · 7 نموده‌اند · 8 خود · 9 را · 10 باسم · 11 حق · 12 حفظ · 13 نمائيد · 14 بسا · 15 ميشود · 16 از · 17 اين · 18 ارض · 19 هم · 20 ناعقي · 21 پيدا · 22 شود · 23 از · 24 حق · 25 ميطلبيم · 26 اولياء · 27 آن · 28 ارض · 29 را · 30 بنار · 31 سدره · 32 مشتعل
+
+Option 2
+‏1 گرديد · 2 ايام · 3 اولين · 4 و · 5 آخرين · 6 باين · 7 يوم · 8 معادله · 9 ننمايد · 10 چه · 11 كه · 12 سلطان · 13 ظهور · 14 امام · 15 وجوه · 16 بر · 17 كرسي · 18 جود · 19 مستوي · 20 طوبي · 21 از · 22 براي · 23 طائفين · 24 و · 25 طائفات · 26 كه · 27 از · 28 اين · 29 فضل · 30 اكبر · 31 قسمت · 32 بردند
+
+## D002
+
+A
+‏1 الله · 2 برآيند · 3 بقسميكه · 4 ذكر · 5 شد · 6 و · 7 اين · 8 از · 9 فضل · 10 او · 11 است · 12 مخصوص · 13 احباي · 14 او · 15 تا · 16 كل · 17 بمقاميكه · 18 ميفرمايد · 19 من · 20 احيا · 21 نفسا · 22 فقد · 23 احيا · 24 الناس · 25 جميعا · 26 فائز · 27 شوند · 28 و · 29 غلبهٴ · 30 ظاهره · 31 تحت · 32 اينمقام
+
+M
+‏بوده و خواهد بود و از براي
+
+Option 1
+‏1 احدي · 2 مفري · 3 نه · 4 چه · 5 بسيار · 6 از · 7 نفوس · 8 كه · 9 در · 10 سنۀ · 11 قبل · 12 محتجب · 13 و · 14 معرض · 15 بودند · 16 و · 17 در · 18 اين · 19 سنه · 20 عرايضشان · 21 بساحت · 22 اقدس · 23 وارد · 24 و · 25 بحق · 26 راجع · 27 گشتند · 28 انه · 29 لهو · 30 التواب · 31 الرحيم · 32 ولكن
+
+Option 2
+‏1 او · 2 وقتي · 3 است · 4 معين · 5 در · 6 كتاب · 7 الهي · 8 انه · 9 يعلم · 10 و · 11 يظهر · 12 بسلطانه · 13 انه · 14 لهو · 15 القوي · 16 الغالب · 17 المقتدر · 18 العليم · 19 الحكيم · 20 و · 21 بايد · 22 نفوس · 23 مقدسه · 24 تفكر · 25 و · 26 تدبر · 27 نمايند · 28 در · 29 كيفيت · 30 تبليغ · 31 و · 32 از
+
+## D003
+
+A
+‏1 يوم · 2 اكبر · 3 بمراد · 4 الله · 5 فائز · 6 شد · 7 و · 8 از · 9 او · 10 امريكه · 11 سبب · 12 اصلاح · 13 عالم · 14 است · 15 ظاهر · 16 گشت · 17 لعمري · 18 جميع · 19 آنچه · 20 مشهود · 21 عنقريب · 22 مفقود · 23 و · 24 فاني · 25 خواهد · 26 شد · 27 و · 28 آنچه · 29 لحب · 30 الله · 31 ظاهر · 32 باقي
+
+M
+‏بوده و خواهد بود اكثري از ناس
+
+Option 1
+‏1 ضعيفند · 2 و · 3 حق · 4 جل · 5 و · 6 علا · 7 قوي · 8 و · 9 قادر · 10 ولكن · 11 اسم · 12 رحيمش · 13 را · 14 دوست · 15 داشته · 16 و · 17 باو · 18 ناظر · 19 است · 20 لذا · 21 كل · 22 را · 23 بحكمت · 24 و · 25 رأفت · 26 و · 27 شفقت · 28 امر · 29 فرموده · 30 والا · 31 كل · 32 را
+
+Option 2
+‏1 غافلند · 2 بايد · 3 كل · 4 را · 5 بشأني · 6 تربيت · 7 نمود · 8 كه · 9 از · 10 نعاق · 11 ناعقين · 12 از · 13 صراط · 14 مستقيم · 15 و · 16 سبيل · 17 مبين · 18 ممنوع · 19 نشوند · 20 آنچه · 21 در · 22 الواح · 23 از · 24 قبل · 25 و · 26 بعد · 27 مذكور · 28 بوده · 29 كل · 30 باين · 31 ظهور · 32 ابدع
+
+## D004
+
+A
+‏1 ذكره · 2 و · 3 ثنائه · 4 آنجناب · 5 انشآءالله · 6 از · 7 اين · 8 نفوس · 9 محسوب · 10 و · 11 مذكورند · 12 باري · 13 الأمر · 14 عظيم · 15 عظيم · 16 زود · 17 است · 18 كه · 19 انقلاب · 20 اكبر · 21 ظاهر · 22 فونفسه · 23 الحق · 24 كه · 25 تفصيل · 26 فرمايد · 27 مابين · 28 كل · 29 حتي · 30 بين · 31 طائفين · 32 حول
+
+M
+‏در كل حين پناه بحق برده كه
+
+Option 1
+‏1 بر · 2 صراط · 3 الله · 4 ثابت · 5 بماني · 6 چه · 7 كه · 8 ماكرين · 9 و · 10 خادعين · 11 در · 12 كل · 13 حين · 14 بتمام · 15 مكر · 16 و · 17 حيل · 18 مشغولند · 19 كه · 20 شايد · 21 ناس · 22 را · 23 از · 24 شريعهٴ · 25 قدس · 26 باقي · 27 منع · 28 نمايند · 29 و · 30 چون · 31 ذياب · 32 در
+
+Option 2
+‏1 شايد · 2 از · 3 شر · 4 شياطين · 5 انس · 6 محفوظ · 7 مانيد · 8 اهل · 9 بيان · 10 الي · 11 حين · 12 طنين · 13 ذباب · 14 و · 15 هدير · 16 ورقا · 17 را · 18 از · 19 هم · 20 تميز · 21 نداده‌اند · 22 ديگر · 23 ساير · 24 ملل · 25 معلوم · 26 كاش · 27 ناس · 28 در · 29 كلمات · 30 اول · 31 من · 32 اعرض
+
+## D005
+
+A
+‏1 توفقني · 2 فيكل · 3 الأحوال · 4 و · 5 الأحيان · 6 علي · 7 ذكرك · 8 و · 9 ثنائك · 10 و · 11 خدمة · 12 امرك · 13 في · 14 هذا · 15 اليوم · 16 الذي · 17 فيه · 18 ظهر · 19 السر · 20 المكنون · 21 و · 22 الرمز · 23 المخزون · 24 الذي · 25 نطق · 26 و · 27 ينطق · 28 انه · 29 لا · 30 اله · 31 الا · 32 انا
+
+M
+‏المقتدر القدير اي رب تراني مقبلا الي
+
+Option 1
+‏1 افقك · 2 الأعلي · 3 و · 4 متمسكا · 5 بالكلمة · 6 العليا · 7 التي · 8 بها · 9 وضع · 10 الصراط · 11 و · 12 نصب · 13 الميزان · 14 انت · 15 الذي · 16 يا · 17 الهي · 18 علمتني · 19 و · 20 عرفتني · 21 و · 22 هديتني · 23 الي · 24 بحر · 25 المشاهدة · 26 و · 27 اللقآء · 28 و · 29 سقيتني · 30 كوثر · 31 الوصال · 32 بأيادي
+
+Option 2
+‏1 كعبة · 2 ظهورك · 3 و · 4 قبلة · 5 اسمائك · 6 اسئلك · 7 بأن · 8 تكتب · 9 لي · 10 اجر · 11 لقائك · 12 و · 13 الورود · 14 في · 15 شاطئ · 16 بحر · 17 وصالك · 18 انك · 19 انت · 20 الذي · 21 نطقت · 22 الأشيآء · 23 بثنائك · 24 و · 25 شهدت · 26 الذرات · 27 بقدرتك · 28 و · 29 اقتدارك · 30 لا · 31 اله · 32 الا
+
+## D006
+
+A
+‏1 فرزند · 2 كنيز · 3 من · 4 بشنو · 5 ندايم · 6 را · 7 كه · 8 از · 9 شطر · 10 سجن · 11 اعظم · 12 مرتفع · 13 گشته · 14 قسم · 15 بجمالم · 16 انه · 17 يجذبك · 18 الي · 19 مقام · 20 ينطق · 21 فيه · 22 لسان · 23 العظمة · 24 الملك · 25 لله · 26 الواحد · 27 الفرد · 28 الخبير · 29 قسم · 30 بآفتاب · 31 حقيقت · 32 كه
+
+M
+‏جميع عالم معادله نمينمايد بكلمه‌ئي كه از
+
+Option 1
+‏1 فم · 2 مشيت · 3 الهي · 4 در · 5 بارهٴ · 6 دوستان · 7 ظاهر · 8 ميشود · 9 و · 10 اينمقامات · 11 اليوم · 12 از · 13 انظار · 14 مستور · 15 است · 16 چه · 17 اگر · 18 كشف · 19 ميشد · 20 و · 21 اهل · 22 عالم · 23 بر · 24 سر · 25 امر · 26 مطلع · 27 ميگشتند · 28 البته · 29 احدي · 30 توقف · 31 نمينمود · 32 تا
+
+Option 2
+‏1 نزد · 2 حق · 3 ظاهر · 4 شود · 5 چه · 6 كه · 7 عرف · 8 بقا · 9 از · 10 او · 11 متضوع · 12 و · 13 حوادث · 14 دنيا · 15 باو · 16 راه · 17 نيابد · 18 بايد · 19 آنجناب · 20 در · 21 ليالي · 22 و · 23 ايام · 24 بحفظ · 25 اينمقام · 26 اعظم · 27 ناظر · 28 باشند · 29 زود · 30 است · 31 شمس · 32 عدل
+
+## D007
+
+A
+‏1 و · 2 الروح · 3 و · 4 النور · 5 و · 6 العز · 7 و · 8 السنآء · 9 عليك · 10 و · 11 علي · 12 من · 13 معك · 14 من · 15 يومئذ · 16 الي · 17 يوم · 18 الدين · 19 جناب · 20 حسين · 21 في · 22 الصاد · 23 هو · 24 العزيز · 25 معلوم · 26 آنجناب · 27 بوده · 28 كه · 29 لم‌يزل · 30 مقصود · 31 از · 32 آفرينش
+
+M
+‏معرفت حق بوده و خواهد بود و
+
+Option 1
+‏1 بسي · 2 لائح · 3 و · 4 محقق · 5 است · 6 كه · 7 اين · 8 معرفت · 9 بوهم · 10 تمام · 11 نشود · 12 و · 13 بظن · 14 و · 15 لفظ · 16 اتمام · 17 نپذيرد · 18 زيرا · 19 كه · 20 در · 21 عالم · 22 الفاظ · 23 جميع · 24 فرق · 25 مختلفه · 26 شريكند · 27 چنانچه · 28 ملاحظه · 29 ميشود · 30 كه · 31 ساكنين · 32 ارض
+
+Option 2
+‏1 اين · 2 معرفت · 3 منوط · 4 بعرفان · 5 انفس · 6 عباد · 7 بوده · 8 كه · 9 ببصر · 10 و · 11 قلب · 12 و · 13 فطرت · 14 خود · 15 حق · 16 را · 17 ادراك · 18 نمايند · 19 چه · 20 كه · 21 تقليد · 22 كفايت · 23 ننمايد · 24 چه · 25 در · 26 اقبال · 27 و · 28 چه · 29 در · 30 اعراض · 31 اگر · 32 باين
+
+## D008
+
+A
+‏1 حزنت · 2 در · 3 سبيل · 4 الهي · 5 تلقاء · 6 عرش · 7 واضح · 8 و · 9 ظاهر · 10 است · 11 ولكن · 12 هر · 13 شدتي · 14 كه · 15 در · 16 سبيل · 17 دوست · 18 وارد · 19 شود · 20 البته · 21 محبوبست · 22 چه · 23 مقدار · 24 از · 25 نفوس · 26 عاليهٴ · 27 مقدسه · 28 كه · 29 در · 30 سبيل · 31 محبت · 32 رحمانيه
+
+M
+‏جان و مال و ننگ و نام
+
+Option 1
+‏1 انفاق · 2 نمودند · 3 و · 4 از · 5 همه · 6 گذشتند · 7 تالله · 8 يا · 9 امتي · 10 قد · 11 ربحت · 12 تجارتك · 13 في · 14 سبيل · 15 الله · 16 حق · 17 عالم · 18 و · 19 داناست · 20 كه · 21 ذره‌ئي · 22 از · 23 اعمال · 24 كه · 25 در · 26 سبيلش · 27 ظاهر · 28 ميشود · 29 محو · 30 نشده · 31 و · 32 نخواهد
+
+Option 2
+‏1 را · 2 در · 3 سبيل · 4 محبوب · 5 انفاق · 6 نموده‌اند · 7 در · 8 رتبهٴ · 9 اوليه · 10 مقصودي · 11 نداشته‌اند · 12 جز · 13 آنكه · 14 عباد · 15 را · 16 بشريعهٴ · 17 عرفان · 18 كشانند · 19 حال · 20 ملاحظه · 21 در · 22 انبيا · 23 نمائيد · 24 كه · 25 چه · 26 قدر · 27 بلاياي · 28 لايحصي · 29 حمل · 30 نموده‌اند · 31 كه · 32 شايد
+
+Answer sheet
+
+item,readable1,evidence1,number_in_A1,word_in_A1,number_in_end1,word_in_end1,explanation1,readable2,evidence2,number_in_A2,word_in_A2,number_in_end2,word_in_end2,explanation2,pick,relation,recognition
+D001,,,,,,,,,,,,,,,,,
+D002,,,,,,,,,,,,,,,,,
+D003,,,,,,,,,,,,,,,,,
+D004,,,,,,,,,,,,,,,,,
+D005,,,,,,,,,,,,,,,,,
+D006,,,,,,,,,,,,,,,,,
+D007,,,,,,,,,,,,,,,,,
+D008,,,,,,,,,,,,,,,,,
