@@ -134,7 +134,7 @@ def physical(seq,ends,cut):
 def conduct(root, path):
     raw=versions(root)
     loc=Path(__file__).parent/"body-readings"
-    assert json.loads((loc/"versions.json").read_text())==summary(raw)
+    assert json.loads((loc/"versions.json").read_text())==json.loads(json.dumps(summary(raw)))
     readers=panel(raw,loc)
     profiles={}
     with (path/"body-intervals.csv").open("x",encoding="utf8",newline="") as fp:
