@@ -22452,5 +22452,83 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "Does the Arabic read on across the Persian?",
+    "note": "Independent Claude Code study, reviewed against the same public source files. The reader check covers overlapping material and is not a second population.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Do inferred Arabic stretches across Persian gaps continue one another better in page order?",
+        "outcome": "No advantage over reassigning the next stretch nearby",
+        "observation": "The fixed test retained 13,071 joins in 1,828 host records from 1,805 text families. The embedding hypothesis requires more than a pair of words that often occur together.",
+        "significance": "One-sided randomization p = .65803 in 99,999 shuffles",
+        "statistic": "Mean advantage −0.004339, above 11 of 99 Arabic controls. Without the three largest hosts it was −0.011410. None of the three support conditions passed.",
+        "prior": "Test proposed by Claude Code Opus 5.6 on previously studied sources",
+        "attribution": "Persian Hidden Word 51 gives a known split quotation. The interrupted Arabic reading is an experimental rule. See the plan and source references.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can the test detect an artificial Arabic continuation distributed over multiple records?",
+        "outcome": "All 60 simulated datasets passed the detection threshold",
+        "observation": "In shuffled material, successive slices of ordinary Arabic were placed between the gaps in 5%, 10% or 20% of eligible hosts. The detection criterion concerns each dataset as a whole.",
+        "significance": "Calibration on artificial examples",
+        "statistic": "20 of 20 at each share. Exact detection of both endpoints at 59,750 of 91,131 planted joins (65.6%) before grouping.",
+        "prior": "Planned calibration",
+        "attribution": "This does not establish sensitivity to a single short or rare passage.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "How far does the order contrast move when a piece cannot follow itself?",
+        "outcome": "The sign changes and both differences remain close to zero",
+        "observation": "The independent recount reproduced the score in each group from the saved positions. Excluding assignments with self-joins leaves 552 groups with just the original order.",
+        "significance": "Descriptive sensitivity check specified before scoring",
+        "statistic": "The mean difference changes from −0.004339 to +0.002943. The 552 groups contain 1,104 of 13,071 joins and cannot discriminate between orders after the exclusion.",
+        "prior": "Supervisor check of the proposed shuffle",
+        "attribution": "This comparison leaves the original statistical decision intact.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Did blinded readings of the strongest Arabic runs yield a continuation?",
+        "outcome": "One initial preference failed the check with identical excerpts and the next piece",
+        "observation": "Both readers preferred the reading of BH01789 over two rearrangements. With the same words visible in all orders, one of two new readers put the page order first. Neither chose the actual continuation.",
+        "significance": "Descriptive follow-up on selected cases",
+        "statistic": "One of 12 met the first reader screen. Each initial reader rated 11 of 12 continuous controls at least 3 out of 4. The next join had already affected selection.",
+        "prior": "Secondary reader check of the planned packet",
+        "attribution": "Four masked AI sessions used the same model family. Human review and photographs of the two listed manuscripts remain open.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Did the language labels keep whole Arabic phrases at the two request boundaries in BH01789?",
+        "outcome": "The detector twice omitted the verb نسأل immediately before الله",
+        "observation": "In the inventory, paragraphs 2 and 5 both retain the verb. The earlier piece also splits the personal address یا علی حیدر after علی. No editorial repair is needed.",
+        "significance": "Direct audit after the reader screen",
+        "statistic": "The new Arabic piece starts at ¶2 word 62 and ¶5 word 76. In both cases the preceding word in the transcription is نسأل.",
+        "prior": "Post hoc check of a selected example",
+        "attribution": "This finding concerns automatic segmentation of the pinned text. It supplies no evidence about variants in the manuscripts.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "How well did the detector place the two boundaries in a sample of 40 other joins?",
+        "outcome": "One audit accepted both edges in 20 of 40 cases and a masked second reviewer in 12",
+        "observation": "Of 40 comparisons outside the reading packet, the auditor marked at least one incorrect edge in 19 and a doubtful edge in one. Boundary errors can weaken a real language test.",
+        "significance": "Descriptive audit of a digest-selected sample",
+        "statistic": "20 agreed at both ends, 16 disagreed at one end, three disagreed at both and one was uncertain.",
+        "prior": "Post hoc check of language labels",
+        "attribution": "The two AI assessments agree on 70 of 80 individual boundaries including one judged doubtful. Human adjudication remains open.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md"
+      }
+    ]
   }
 ]

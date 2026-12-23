@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1708 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ The register covers 1702 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 24 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
+| Quotation, vocabulary and passage retrieval | 74 | 150 | 57 | 24 | 0 | 212 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -2422,6 +2422,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do independent texts direct multiplication of mīm by ḥāʾ?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/operands.md) The closest instructions give five repetitions of ḥāʾ to produce mīm. Candidates included named and isolated letters, number words and digits. Three standalone 320s are the known figure entries. The additional word-form candidate is from a date. Finite lexical review at two widths. 23,519 records at 64 and 256 tokens. Zero eligible 320 windows and no verified independent 40 × 8 instruction.
 
+- **No reliable support.** [Do inferred Arabic stretches across Persian gaps continue one another better in page order?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md) No advantage over reassigning the next stretch nearby. The fixed test retained 13,071 joins in 1,828 host records from 1,805 text families. The embedding hypothesis requires more than a pair of words that often occur together. One-sided randomization p = .65803 in 99,999 shuffles. Mean advantage −0.004339, above 11 of 99 Arabic controls. Without the three largest hosts it was −0.011410. None of the three support conditions passed.
+
+- **No reliable support.** [Did blinded readings of the strongest Arabic runs yield a continuation?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md) One initial preference failed the check with identical excerpts and the next piece. Both readers preferred the reading of BH01789 over two rearrangements. With the same words visible in all orders, one of two new readers put the page order first. Neither chose the actual continuation. Descriptive follow-up on selected cases. One of 12 met the first reader screen. Each initial reader rated 11 of 12 continuous controls at least 3 out of 4. The next join had already affected selection.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2533,6 +2537,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Inconclusive.** [Do parallel letter explanations establish the missing gloss for nūn?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/third-word/README.md) Light is attested as a gloss, with no matching full sequence. The two copies consulted include the letter in the name and give no gloss in this series. No longer early witness was located, and the Berlin image service was unavailable.
 
 - **Inconclusive.** [Do the bearer and letter screens identify the eight luminous letters?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/eight-bearers/counts.md) The candidate Name remains possible and unassigned. The conjecture counts the written characters of two words including hamza. The Kitáb-i-Badí‘ arithmetic takes one word and leaves out hamza. Other screened passages have different referents.
+
+- **Inconclusive.** [How well did the detector place the two boundaries in a sample of 40 other joins?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md) One audit accepted both edges in 20 of 40 cases and a masked second reviewer in 12. Of 40 comparisons outside the reading packet, the auditor marked at least one incorrect edge in 19 and a doubtful edge in one. Boundary errors can weaken a real language test.
 
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
@@ -2999,6 +3005,12 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Is the order of jinn and angels stable across witnesses and works?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/orders-of-being/README.md) Different explicit passages use both orders. Hā and BB00098 give jinn before angels. BB00075 puts angels before believing jinn. First-occurrence matches can recognize earlier incidental words.
 
 - **Observed.** [Do the explicit turn markers occur with both title orders?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) The markers are found only in the Tablet to Hardegg. The visible turn describes recognition and rank. The letter-number discussion occurs later. The omitted BH05200 case lacks the pair and the opening.
+
+- **Observed.** [Can the test detect an artificial Arabic continuation distributed over multiple records?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md) All 60 simulated datasets passed the detection threshold. In shuffled material, successive slices of ordinary Arabic were placed between the gaps in 5%, 10% or 20% of eligible hosts. The detection criterion concerns each dataset as a whole.
+
+- **Observed.** [How far does the order contrast move when a piece cannot follow itself?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md) The sign changes and both differences remain close to zero. The independent recount reproduced the score in each group from the saved positions. Excluding assignments with self-joins leaves 552 groups with just the original order.
+
+- **Observed.** [Did the language labels keep whole Arabic phrases at the two request boundaries in BH01789?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md) The detector twice omitted the verb نسأل immediately before الله. In the inventory, paragraphs 2 and 5 both retain the verb. The earlier piece also splits the personal address یا علی حیدر after علی. No editorial repair is needed.
 
 ## Initials and personal identifications
 
