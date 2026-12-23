@@ -1,0 +1,38 @@
+{
+ "run": "primary",
+ "left_out": {
+  "neither free": 3088,
+  "scored or copied before": 26,
+  "shared word": 25,
+  "same pair": 106,
+  "copies of the searched part": 215
+ },
+ "scored": 730,
+ "main": {
+  "n": 337,
+  "in_step": 171,
+  "expected": 170.487,
+  "gain": 0.0015210635855322837,
+  "p": 0.5007,
+  "p_out_of_step": 0.5503,
+  "interval": [
+   -0.036499497321040734,
+   0.039541624492105305
+  ]
+ },
+ "gain_without_twenty": -0.09798220217763236,
+ "balanced over custom": {
+  "n": {
+   "custom in step": 158,
+   "custom out of step": 176
+  },
+  "gains": {
+   "custom in step": 0.018812223036131222,
+   "custom out of step": -0.018899997034380795
+  },
+  "p": 0.5017
+ },
+ "does_it": "not shown",
+ "gain_of_the_searched_part": 0.0058712491730946205,
+ "as_large": "cannot tell"
+}
