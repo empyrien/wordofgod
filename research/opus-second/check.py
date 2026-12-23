@@ -22,7 +22,7 @@ import sys
 import time
 import traceback
 
-from rule import (ALPHABET, CAP, INNER, KNOWN, LAST, NEED, REAL, UNIT, Coder, Reference, Shapes, bounds,
+from rule import (ALPHABET, INNER, KNOWN, LAST, NEED, REAL, UNIT, Coder, Reference, Shapes, bounds,
                   extend, forms, holm, options, profile, rng, shuffles, side_by_side, spans, stem,
                   twin_table)
 
@@ -605,7 +605,7 @@ def refuses(function, words):
 def the_whole_study_on_an_invented_collection(out):
     """Also proves that no text of the reserve is decoded: every reserve record holds invalid bytes."""
     folder = out / "small"
-    hidden = world(folder)
+    world(folder)
     said = drive(folder, "once")
     same("finished run" in said and "INVENTED DATA" in said, True)
 
@@ -682,6 +682,8 @@ def hidden_texts_are_found_and_doubtful_ones_are_not_counted(out):
     kept = max(sum(a == b for a, b in zip(words[i:], second)) for i in range(len(words)))
     same(kept >= 20, True, f"{kept} of {len(second)} planted words")
     tests = read_json(folder / "once/tests.json")
+    same(tests["comparison"]["words_for_best"] < tests["comparison"]["words_requested"], True)
+    same("comparison author has fewer words than required" in tests["B"]["open_because"], True)
     same(tests["B"]["p"], 1 / 20, "no invented pairing comes near it")
 
     # The plan's check for set phrases looks at the whole text. One more word hides the phrase from it.
@@ -908,7 +910,7 @@ def tests_pass_with_planted_texts_and_miss_without(out):
     """Two invented collections: twenty hidden texts in one, none in the other. 99 pairings each."""
     from corpus import read_json
     plan = dict(SMALL, controls=99, pool=1000, beat=95, planted=2, planted_found=2)
-    about = dict(families=300, vocabulary=2500, variants=(0,), comparison=60)
+    about = dict(families=300, vocabulary=2500, variants=(0,), comparison=500)
     hidden = tuple((f"text {i}", 20, 1, 12) for i in range(20))
     shown = {}
     for name, plants in (("planted", hidden), ("nothing", ())):
@@ -1160,9 +1162,6 @@ def timing(out, words, minutes):
         print(f"invented collection written in {time.perf_counter() - begun:.0f} s", flush=True)
     version = sha256(b"".join((study.HERE / f"{n}.py").read_bytes() for n in ("rule", "corpus", "study", "packet")))
     current = folder / f"run-{version.hexdigest()[:8]}"
-    for old in folder.glob("run-*"):
-        if old != current:
-            shutil.rmtree(old)
     study.main(["run", "--collection", str(folder / "collection"), "--out", str(current),
                 "--settings", str(folder / "settings.json"), "--minutes", str(minutes)])
 

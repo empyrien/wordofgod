@@ -54,7 +54,7 @@ python3 -B research/opus-second/study.py reserve --collection .work/collection -
 
 ## Two questions about the rule
 
-**The first word that reaches T, and the best text of a paragraph.** These are kept apart. A *passage* is the best eligible text ending at the first word where any eligible text reaches T. It is found by reading from left to right, so nothing after that word can change it. Test C, the reading sets and the continuation use passages. Test B uses the best text of the whole paragraph, which has no continuation to test. A paragraph has a passage exactly when its best text reaches T. The passage is often not a part of that best text. It can also begin a few ordinary words before a real second text.
+**The first word that reaches T, and the best text of a paragraph.** These are kept apart. A *passage* is the best eligible text ending at the first word where any eligible text reaches T. It is found by reading from the beginning in source order, so nothing after that word can change it. Test C, the reading sets and the continuation use passages. Test B uses the best text of the whole paragraph, which has no continuation to test. A paragraph has a passage exactly when its best text reaches T. The passage is often not a part of that best text. It can also begin a few ordinary words before a real second text.
 
 **Four different lexical twins.** Step 5 makes them part of what a second text is. The last sentence of step 6 says something else: a paragraph whose best run has fewer than four scores nothing. Taken alone, that would let a refrain of three twins remove a good text elsewhere in the paragraph, even an earlier one. The program therefore looks for the best text among those that qualify. It keeps the sets of twins used so far, so the answer is exact. Beside every count it reports what the sentence taken alone would have left. That second count decides nothing.
 
@@ -86,7 +86,7 @@ The programs mark these with FROZEN.
 - **A.** Other stretches are complete blocks of 320 old words from the first word of a record, in SHA-256 order. If the prayer is not where it was counted before, A stays open.
 - **C and D.** The three leading families under the real shapes are left out of every pairing.
 - **D.** Distances count the words left after step 1. A pair can be near in one place and far in another, and then counts once in each. The three forks are left out by their stems.
-- **‘Abdu’l-Bahá.** Each record is its own family, since the index does not cover them. For B, whole records in SHA-256 order are added until they hold as many words as the searched part.
+- **‘Abdu’l-Bahá.** Each record is its own family, since the index does not cover them. For B, whole records in SHA-256 order are added until they hold as many words as the searched part. If they run out first, B stays inconclusive. The artificial positive-control test uses 500 comparison records to give this check enough text. See the [supervisory checks](verification-plan.md).
 
 **Could it find a real one?**
 - In genuine prose a third of the established longer words, to the nearest whole number, stays.

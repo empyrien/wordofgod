@@ -1140,7 +1140,8 @@ def stage_tests(run):
     top = theirs["best"]["run"]["score"] if theirs["best"] else 0
     n = out["C"]["count"]
     rate = tail(n, n + other, words / (words + other_words)) if n else 1.0
-    out["comparison"] = dict(words=other_words, passages=other, best_in_equal_words=top, words_for_best=theirs["words"],
+    out["comparison"] = dict(words=other_words, passages=other, best_in_available_words=top, words_for_best=theirs["words"],
+                             words_requested=words,
                              D=ratio(beside_))
     need = plan["beat"]
     conditions = dict(
@@ -1167,7 +1168,9 @@ def stage_tests(run):
         thin.append(f"only {out['D']['near']} near pairs")
     if out["D"]["families"] < plan["near_families"]:
         thin.append(f"only {out['D']['families']} families with a near pair")
-    open_ = dict(A=weak + few, B=weak + apart, C=weak + apart, D=apart + thin)
+    # The comparison is a requirement of test B. Never pad with repeated records.
+    shorter = [] if theirs["words"] >= words else ["comparison author has fewer words than required"]
+    open_ = dict(A=weak + few, B=weak + apart + shorter, C=weak + apart, D=apart + thin)
     for k in "ABCD":
         passed = adjusted[k] <= 0.05 and all(conditions[k].values())
         out[k].update(adjusted=adjusted[k], conditions=conditions[k], open_because=open_[k],
