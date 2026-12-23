@@ -1,0 +1,34 @@
+witness,check,span,number,prediction,first,clear,passes
+print,four,word,1,طرازيات,4,4,1
+print,four,word,2,المتطارزات,4,4,1
+print,four,word,3,جوهريات,4,3,1
+print,four,word,4,المتجاهرات,4,4,1
+print,four,word,5,ساذجيات,4,4,1
+print,four,word,6,المتساذجات,4,4,1
+print,four,word,7,كافوريات,4,4,1
+print,four,word,8,المتكافرات,4,4,1
+print,four,pair,1,طرازيات المتطارزات,4,4,1
+print,four,pair,2,جوهريات المتجاهرات,4,3,1
+print,four,pair,3,ساذجيات المتساذجات,4,4,1
+print,four,pair,4,كافوريات المتكافرات,4,4,1
+print,four,sequence,1,طرازيات المتطارزات جوهريات المتجاهرات ساذجيات المتساذجات كافوريات المتكافرات,4,3,1
+print,jewels,word,1,الجهر,4,4,1
+print,jewels,word,2,المتجاهر,4,4,1
+print,jewels,word,3,والسذج,4,4,1
+print,jewels,word,4,المتساذج,4,4,1
+print,jewels,word,5,واليقت,4,4,1
+print,jewels,word,6,المتياقت,4,4,1
+print,jewels,pair,1,الجهر المتجاهر,4,4,1
+print,jewels,pair,2,والسذج المتساذج,4,4,1
+print,jewels,pair,3,واليقت المتياقت,4,4,1
+print,jewels,sequence,1,الجهر المتجاهر والسذج المتساذج واليقت المتياقت,4,4,1
+ink,jewels,word,1,الجهر,4,1,0
+ink,jewels,word,2,المتجاهر,4,3,1
+ink,jewels,word,3,والسذج,0,0,0
+ink,jewels,word,4,المتساذج,0,0,0
+ink,jewels,word,5,واليقت,0,0,0
+ink,jewels,word,6,المتياقت,2,0,0
+ink,jewels,pair,1,الجهر المتجاهر,4,1,0
+ink,jewels,pair,2,والسذج المتساذج,0,0,0
+ink,jewels,pair,3,واليقت المتياقت,0,0,0
+ink,jewels,sequence,1,الجهر المتجاهر والسذج المتساذج واليقت المتياقت,0,0,0
