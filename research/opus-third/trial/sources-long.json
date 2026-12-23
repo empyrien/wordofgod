@@ -1,0 +1,1807 @@
+{
+ "alternative_crossed": {
+  "address": {},
+  "overlap": {
+   "crossed": 4,
+   "disagreement": 1,
+   "original": 17
+  }
+ },
+ "counts": {
+  "BB/disjoint/original": 12,
+  "BB/shared/crossed": 1,
+  "BB/shared/disagreement": 1,
+  "BB/shared/original": 14,
+  "BB/unlisted/crossed": 1,
+  "BB/unlisted/original": 3,
+  "BH/disjoint/abstention": 1,
+  "BH/disjoint/crossed": 1,
+  "BH/disjoint/original": 23,
+  "BH/shared/crossed": 2,
+  "BH/shared/original": 3,
+  "BH/unlisted/original": 2,
+  "all/disjoint/abstention": 1,
+  "all/disjoint/crossed": 1,
+  "all/disjoint/original": 35,
+  "all/shared/crossed": 3,
+  "all/shared/disagreement": 1,
+  "all/shared/original": 17,
+  "all/unlisted/crossed": 1,
+  "all/unlisted/original": 5
+ },
+ "missing_recognition": 0,
+ "original": {
+  "gain": 7,
+  "loss": 2,
+  "n": 64,
+  "p": 0.1796875
+ },
+ "pairs": {
+  "00065dbd8bb3b16867e2eab00ab2cfdbc53d3c828be5192265ae79e2d434d768": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00042": {
+     "index": "INBA15:318bx,  INBA31:049x,  INBA26:322ax,  INBA51:150x,  BLIB_Or15701.116, ,  BLIB_Or15734.1.081bx, ,  KB_620:143-144x",
+     "volumes": [
+      "BLIB_Or15701",
+      "BLIB_Or15734",
+      "INBA15",
+      "INBA26",
+      "INBA31",
+      "INBA51",
+      "KB_620"
+     ]
+    },
+    "BH01504": {
+     "index": "BLIB_Or15700.192, ,  BLIB_Or15711.284,",
+     "volumes": [
+      "BLIB_Or15700",
+      "BLIB_Or15711"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00066d849477a9bf389c8aad034cb068cdf3b47495ee429e1ef64d7879f25ea4": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "abstention",
+   "records": {
+    "BH04353": {
+     "index": "BLIB_Or15712.111, ,  BLIB_Or15713.181,",
+     "volumes": [
+      "BLIB_Or15712",
+      "BLIB_Or15713"
+     ]
+    },
+    "BH05635": {
+     "index": "INBA19:401,  BLIB_Or15716.089b,",
+     "volumes": [
+      "BLIB_Or15716",
+      "INBA19"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0007e738019e9848cd7c30cbfae125f52495b42603c287d9f7674ba624d3c31c": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00093": {
+     "index": "INBA08:461,  INBA27:364,  INBA22:175",
+     "volumes": [
+      "INBA08",
+      "INBA22",
+      "INBA27"
+     ]
+    },
+    "BH00601": {
+     "index": "MKI4523.190,",
+     "volumes": [
+      "MKI4523"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "000f4109b2f743210fd0cf2dadce87bc7aecde55150a42c484735512b50f05c4": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00206": {
+     "index": "INBA07:001,  INBA28:183,  INBA97:107.11x,  BLIB_Or11097#071,",
+     "volumes": [
+      "BLIB_Or11097",
+      "INBA07",
+      "INBA28",
+      "INBA97"
+     ]
+    },
+    "BH08318": {
+     "index": "BLIB_Or15730.141d,",
+     "volumes": [
+      "BLIB_Or15730"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00147da389b5f77a2fe720f5a40c2facf79dfae6e2d1394ecc4830454eb9b2d9": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00016": {
+     "index": "INBA18:146,  CMB_F31.038bx,",
+     "volumes": [
+      "CMB_F31",
+      "INBA18"
+     ]
+    },
+    "BH00333": {
+     "index": "INBA31:101,  BLIB_Or15701.014,",
+     "volumes": [
+      "BLIB_Or15701",
+      "INBA31"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "001498337ef54a571a8d1187702f20a7570a84848addd854514e8e2083d648c8": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00755": {
+     "index": "INBA31:133",
+     "volumes": [
+      "INBA31"
+     ]
+    },
+    "BH01086": {
+     "index": "INBA15:170,  INBA26:171",
+     "volumes": [
+      "INBA15",
+      "INBA26"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00171df39f6fffdd641e01811cb5b69ac69697b222e4f6471715387c259c6af2": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH03654": {
+     "index": "BLIB_Or15715.377a,",
+     "volumes": [
+      "BLIB_Or15715"
+     ]
+    },
+    "BH04102": {
+     "index": "BLIB_Or15724.191b,",
+     "volumes": [
+      "BLIB_Or15724"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0017316b2d191648936cc219bc944f676795514bd1b30a2ba12f5a8033fd3457": {
+   "author": "BH",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BH00916": {
+     "index": "INBA92:020",
+     "volumes": [
+      "INBA92"
+     ]
+    },
+    "BH02101": {
+     "index": "INBA33:022x,  INBA33:079bx,  INBA30:117.09x,  INBA92:035",
+     "volumes": [
+      "INBA30",
+      "INBA33",
+      "INBA92"
+     ]
+    }
+   },
+   "shared": [
+    "INBA92"
+   ]
+  },
+  "00291211cdcafa327a58ed66f02ef6bcb211174cbbe54e75fcca7d53df189514": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00264": {
+     "index": "BLIB_Or15724.136,",
+     "volumes": [
+      "BLIB_Or15724"
+     ]
+    },
+    "BH06878": {
+     "index": "BLIB_Or15716.047.20,",
+     "volumes": [
+      "BLIB_Or15716"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0031c0cc69c37268d21c9e5cd2879ca09f8371edb1a117ef9ee10e323aa21278": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00516": {
+     "index": "BLIB_Or15694.525, ,  ALIB.folder18p132-137",
+     "volumes": [
+      "ALIB.folder18",
+      "BLIB_Or15694"
+     ]
+    },
+    "BH07196": {
+     "index": "BLIB_Or15713.252b,",
+     "volumes": [
+      "BLIB_Or15713"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "003bd10bb3a66547e3776b2226bedb9f8ff2116ab540c8d357428d06b5e68a2a": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00329": {
+     "index": "BLIB_Or11097#051,",
+     "volumes": [
+      "BLIB_Or11097"
+     ]
+    },
+    "BH05779": {
+     "index": "INBA84:207,  BLIB_Or15730.022c,",
+     "volumes": [
+      "BLIB_Or15730",
+      "INBA84"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "003cb02bfb5bf3dc5afea35dd45583ec13aa412f3a3d9ff2e5734737eecb8140": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00375": {
+     "index": "BLIB_Or15718.251,",
+     "volumes": [
+      "BLIB_Or15718"
+     ]
+    },
+    "BH01498": {
+     "index": "BLIB_Or15719.197,",
+     "volumes": [
+      "BLIB_Or15719"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00400e327a2b7e3afa18e3485b16fb484588d0059807c8f46db87e440c8d1fbc": {
+   "author": "BH",
+   "category": "shared",
+   "decision": "crossed",
+   "records": {
+    "BH02266": {
+     "index": "INBA15:282b,  INBA26:284,  INBA83:226,  BLIB_Or15702.297, ,  NLAI_BH2.314,  ALIB.folder18p373",
+     "volumes": [
+      "ALIB.folder18",
+      "BLIB_Or15702",
+      "INBA15",
+      "INBA26",
+      "INBA83",
+      "NLAI_BH2"
+     ]
+    },
+    "BH04648": {
+     "index": "BLIB_Or15694.563b, ,  ALIB.folder18p460",
+     "volumes": [
+      "ALIB.folder18",
+      "BLIB_Or15694"
+     ]
+    }
+   },
+   "shared": [
+    "ALIB.folder18"
+   ]
+  },
+  "00438ff4e68253a16cd9e8ad9cf039ba5f49cbd444a5a15bd81e972a9e7ddaa8": {
+   "author": "BH",
+   "category": "unlisted",
+   "decision": "original",
+   "records": {
+    "BH00001": {
+     "index": "INBA43:069,  BLIB_Or02820.001, ,  BLIB_Or15691.001, ,  BLIB_Or15729.002, ,  BLIB_Or15737a.001, ,  CMB_F29,  CMB_F30,  CMB_F31,  IOM.095-096,  NLAI_22848:006,  LEID.Or4969x,  BSB.Cod.arab.2644 p001v,  CUL.X893.7.B11,  MKI4522.002, ,  BN_6397",
+     "volumes": [
+      "BLIB_Or02820",
+      "BLIB_Or15691",
+      "BLIB_Or15729",
+      "BLIB_Or15737a",
+      "BN_6397",
+      "BSB.Cod.arab.2644",
+      "CMB_F29",
+      "CMB_F30",
+      "CMB_F31",
+      "CUL.X893.7.B11",
+      "INBA43",
+      "IOM",
+      "LEID.Or4969",
+      "MKI4522",
+      "NLAI_22848"
+     ]
+    },
+    "BH04705": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "00452b8e65b0fcdaf0d4cc2c17cde1a55bbbec2e0deb8576e234949bb1c76ea9": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00075": {
+     "index": "BLIB_Or15717.067,",
+     "volumes": [
+      "BLIB_Or15717"
+     ]
+    },
+    "BH01408": {
+     "index": "BLIB_Or15725.051,",
+     "volumes": [
+      "BLIB_Or15725"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "005d98a69b158f13c3da7ccb60c36b7a967e2901446dc6800acc2ee2cfaa47af": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00552": {
+     "index": "INBA92:218x,  BLIB_Or15694.537, ,  ALIB.folder18p137-142",
+     "volumes": [
+      "ALIB.folder18",
+      "BLIB_Or15694",
+      "INBA92"
+     ]
+    },
+    "BH02750": {
+     "index": "INBA38:338",
+     "volumes": [
+      "INBA38"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "006006525844de5afb53e650a02b29dea91da6ff1f9118680b5955673dc6c154": {
+   "author": "BB",
+   "category": "unlisted",
+   "decision": "original",
+   "records": {
+    "BB00105": {
+     "index": "INBA14:221-229,  INBA69:014-021,  INBA98:158.16-165.07,  INBA_6010C:211-219, ,  Berlin3655.081v-085v,  HBH_qadr (=INBA69),  BYC_qadar",
+     "volumes": [
+      "BYC_qadar",
+      "Berlin3655",
+      "HBH_qadr",
+      "INBA14",
+      "INBA69",
+      "INBA98",
+      "INBA_6010C"
+     ]
+    },
+    "BB00360": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "00683dbc72e155dfa4dae3f135f159106a696db1de001876382e5c40d0822f29": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00091": {
+     "index": "INBA07:296,  BLIB_Or11097#052, ,  NLAI_BH4.124-146",
+     "volumes": [
+      "BLIB_Or11097",
+      "INBA07",
+      "NLAI_BH4"
+     ]
+    },
+    "BH00985": {
+     "index": "BLIB_Or15732.291,",
+     "volumes": [
+      "BLIB_Or15732"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "006979e051560ae95211da8b08f77d20034b3ebef1f82ae5bb301a0ab75a43d6": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00040": {
+     "index": "BLIB_Or15733.190,",
+     "volumes": [
+      "BLIB_Or15733"
+     ]
+    },
+    "BH00158": {
+     "index": "BLIB_Or15704.287,",
+     "volumes": [
+      "BLIB_Or15704"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "007e1893e9b9e43ef00051c9e61af2de45dc8a9404a1d526e0e253ce2f9bf022": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00061": {
+     "index": "INBA37:040,  BLIB_Or15723.126,",
+     "volumes": [
+      "BLIB_Or15723",
+      "INBA37"
+     ]
+    },
+    "BH11537": {
+     "index": "NLAI_BH1.408",
+     "volumes": [
+      "NLAI_BH1"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "007f8fb0acc27aad467e7f4145ad32453aa7f34196ed69448c3c4e0f7a5c771b": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00072": {
+     "index": "INBA45:182,  BLIB_Or15717.001,",
+     "volumes": [
+      "BLIB_Or15717",
+      "INBA45"
+     ]
+    },
+    "BH00289": {
+     "index": "BLIB_Or15704.413,",
+     "volumes": [
+      "BLIB_Or15704"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00810adb97e9709825ec447f93e7966548f5a6e0abf40853739100fdc5bde633": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "crossed",
+   "records": {
+    "BH00014": {
+     "index": "INBA15:067,  INBA18:302x,  INBA26:067",
+     "volumes": [
+      "INBA15",
+      "INBA18",
+      "INBA26"
+     ]
+    },
+    "BH04922": {
+     "index": "BLIB_Or15713.039.02,",
+     "volumes": [
+      "BLIB_Or15713"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0091ac9fedf5a815022c3abb2a2b0af0c12b359c0f176d087e49611be4510380": {
+   "author": "BH",
+   "category": "shared",
+   "decision": "crossed",
+   "records": {
+    "BH02807": {
+     "index": "BLIB_Or15715.255e,",
+     "volumes": [
+      "BLIB_Or15715"
+     ]
+    },
+    "BH06922": {
+     "index": "BLIB_Or15706.165, ,  BLIB_Or15715.064a,",
+     "volumes": [
+      "BLIB_Or15706",
+      "BLIB_Or15715"
+     ]
+    }
+   },
+   "shared": [
+    "BLIB_Or15715"
+   ]
+  },
+  "0094d46fca16b91c059350bebd9fa74436bc89b97794dd4c1cb96f0d3789f57e": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00281": {
+     "index": "PR04.013v03-015v11",
+     "volumes": [
+      "PR04"
+     ]
+    },
+    "BB00431": {
+     "index": "PR04.057r01-058r04",
+     "volumes": [
+      "PR04"
+     ]
+    }
+   },
+   "shared": [
+    "PR04"
+   ]
+  },
+  "00980475503c80d3182cac147380e00d1f9c9b0fb40a5f10f6e93c2d131d51e8": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH04466": {
+     "index": "BLIB_Or15712.001, ,  BLIB_Or15713.203b,",
+     "volumes": [
+      "BLIB_Or15712",
+      "BLIB_Or15713"
+     ]
+    },
+    "BH11871": {
+     "index": "Majlis210461.059-066",
+     "volumes": [
+      "Majlis210461"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "009c0a94e5bac074c02aef49593c86ad26ad254e3dd7e0ff8f8d7f8040d27612": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00385": {
+     "index": "INBA08:549,  BLIB_Or15704.126,",
+     "volumes": [
+      "BLIB_Or15704",
+      "INBA08"
+     ]
+    },
+    "BH01469": {
+     "index": "BLIB_Or15716.134,",
+     "volumes": [
+      "BLIB_Or15716"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "009d2c75c437e969ba768b83f880cfd097fc5d77986057a53af02cc979df6bc7": {
+   "author": "BH",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BH01410": {
+     "index": "INBA71:330",
+     "volumes": [
+      "INBA71"
+     ]
+    },
+    "BH02319": {
+     "index": "INBA71:047",
+     "volumes": [
+      "INBA71"
+     ]
+    }
+   },
+   "shared": [
+    "INBA71"
+   ]
+  },
+  "00aaf41d80b22d58822258905a9822aba579ba6179fa1e277353b58ef75268d8": {
+   "author": "BB",
+   "category": "unlisted",
+   "decision": "crossed",
+   "records": {
+    "BB00100": {
+     "index": "INBA_5019C:173-188, ,  PR03.172v13-179r06",
+     "volumes": [
+      "INBA_5019C",
+      "PR03"
+     ]
+    },
+    "BB00203": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "00ab2cc1187c04b814ec185dacdfcc2ba45184ddf92720b855b7656e1b66f402": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00174": {
+     "index": "BLIB_Or15712.314.04x,",
+     "volumes": [
+      "BLIB_Or15712"
+     ]
+    },
+    "BH03881": {
+     "index": "BLIB_Or15696.036e, ,  BLIB_Or15734.2.123b,",
+     "volumes": [
+      "BLIB_Or15696",
+      "BLIB_Or15734"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00b6eb85e935f455478257c75b748ded2a6cc75a05344e6c9afa5b5d3b273932": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH03776": {
+     "index": "BLIB_Or15699.028b,",
+     "volumes": [
+      "BLIB_Or15699"
+     ]
+    },
+    "BH04436": {
+     "index": "INBA51:280,  KB_620:273-274",
+     "volumes": [
+      "INBA51",
+      "KB_620"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00c30a21d83b2c2b2e79b979e8fd49bc937408d21a4f5957ed913a70c0744afe": {
+   "author": "BH",
+   "category": "unlisted",
+   "decision": "original",
+   "records": {
+    "BH00044": {
+     "index": "INBA18:511,  INBA22:001,  INBA81:171x,  BLIB_Or15704.366x, ,  BLIB_Or15733.076,",
+     "volumes": [
+      "BLIB_Or15704",
+      "BLIB_Or15733",
+      "INBA18",
+      "INBA22",
+      "INBA81"
+     ]
+    },
+    "BH00584": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "00cb97217ce8c3c209d1fd58b741030ee3e2b28e0d12cfe48b7240f24812dda3": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00057": {
+     "index": "INBA08:512,  NLAI_BH4.373-415",
+     "volumes": [
+      "INBA08",
+      "NLAI_BH4"
+     ]
+    },
+    "BH00189": {
+     "index": "INBA19:379,  INBA32:324,  BLIB_Or15733.246x,",
+     "volumes": [
+      "BLIB_Or15733",
+      "INBA19",
+      "INBA32"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00e1fdb69918bbebf18ab90076bf35784f45cac100269190ace0aded79a8eefc": {
+   "author": "BH",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BH00103": {
+     "index": "INBA15:050,  INBA26:050",
+     "volumes": [
+      "INBA15",
+      "INBA26"
+     ]
+    },
+    "BH00177": {
+     "index": "INBA15:001,  INBA26:001b,  BLIB_Or15701.360,",
+     "volumes": [
+      "BLIB_Or15701",
+      "INBA15",
+      "INBA26"
+     ]
+    }
+   },
+   "shared": [
+    "INBA15",
+    "INBA26"
+   ]
+  },
+  "00edc4624699507c886459973a55f8a45d692c912f9c2afe05f695ba05a51084": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH01246": {
+     "index": "BLIB_Or15700.170, ,  BLIB_Or15711.176,",
+     "volumes": [
+      "BLIB_Or15700",
+      "BLIB_Or15711"
+     ]
+    },
+    "BH02387": {
+     "index": "INBA15:315,  INBA26:319,  BLIB_Or15690.301, ,  BLIB_Or15699.096,",
+     "volumes": [
+      "BLIB_Or15690",
+      "BLIB_Or15699",
+      "INBA15",
+      "INBA26"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "00f78b83f75c0c26ee2a7b6646d5e41c05c31765096d3a220310bd05bf45c399": {
+   "author": "BH",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BH00087": {
+     "index": "INBA44:072",
+     "volumes": [
+      "INBA44"
+     ]
+    },
+    "BH00585": {
+     "index": "BLIB_Or15730.108x, ,  BLIB_Or15730.121x,",
+     "volumes": [
+      "BLIB_Or15730"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "016ba4f84f628162aacc1c2acd8aeeff5c695d6779a57e7f2900f6d14d8a605b": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00083": {
+     "index": "INBA_6007C.030-040,  CMB_F14.114r05-121v01,",
+     "volumes": [
+      "CMB_F14",
+      "INBA_6007C"
+     ]
+    },
+    "BB00103": {
+     "index": "INBA64:001.04-013.08,  INBA_6007C.130-137,  CMB_F14.104v04-110r01,",
+     "volumes": [
+      "CMB_F14",
+      "INBA64",
+      "INBA_6007C"
+     ]
+    }
+   },
+   "shared": [
+    "CMB_F14",
+    "INBA_6007C"
+   ]
+  },
+  "01b826a34ffe7edbc473d4d1ad8637e80dc0f3eb9f350b4426bae370a53b95a2": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00053": {
+     "index": "PR02.082v19-085v28,  CMB_F23.098v06-107r06 (23), ,  BYC_tablets.003.11-017.08",
+     "volumes": [
+      "BYC_tablets",
+      "CMB_F23",
+      "PR02"
+     ]
+    },
+    "BB00380": {
+     "index": "INBA58:099.12-101.11,  PR03.074v08-075r03,  BYC_collect3.066-068",
+     "volumes": [
+      "BYC_collect3",
+      "INBA58",
+      "PR03"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "023218945391f6477250f2c5fbda5de61d564084ae3b9996475d963fbf60c0f4": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00017": {
+     "index": "INBA82:134-205,  INBA_3006C:097-, ,  INBA_5010C:012-082, ,  INBA_6011C:001-077, ,  INBA_6012C.265-299x, ,  PR03.214v27-228r05,  PR17.000v-044v,  IOM.091,  KB_adliyya,  HBH_sahifadl,  BYC_adliyya,  AEWB.136-141x,",
+     "volumes": [
+      "AEWB",
+      "BYC_adliyya",
+      "HBH_sahifadl",
+      "INBA82",
+      "INBA_3006C",
+      "INBA_5010C",
+      "INBA_6011C",
+      "INBA_6012C",
+      "IOM",
+      "KB_adliyya",
+      "PR03",
+      "PR17"
+     ]
+    },
+    "BB00037": {
+     "index": "INBA14:432-452,  INBA40:202-220,  INBA67:233-259,  INBA82:096-133,  INBA_6010C:430-450, ,  PR02.146v16-152r04,  PR07.110r-117v,  UMich962.152-156,  BYC_collect4.022x",
+     "volumes": [
+      "BYC_collect4",
+      "INBA14",
+      "INBA40",
+      "INBA67",
+      "INBA82",
+      "INBA_6010C",
+      "PR02",
+      "PR07",
+      "UMich962"
+     ]
+    }
+   },
+   "shared": [
+    "INBA82"
+   ]
+  },
+  "030d68e5994e3fb09dc86d7fdb2243ece61cd8309aaf07dfacc7a57bc48d7269": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00041": {
+     "index": "CMB_F14.005v03-021v02, ,  BN_6518 p.307v,  BYC_tablets.018.11-036.06",
+     "volumes": [
+      "BN_6518",
+      "BYC_tablets",
+      "CMB_F14"
+     ]
+    },
+    "BB00350": {
+     "index": "CMB_F23.136v13-138r03 (42), ,  CMB_F20.017r12-018r07, ,  BYC_tablets.076.09-078.05",
+     "volumes": [
+      "BYC_tablets",
+      "CMB_F20",
+      "CMB_F23"
+     ]
+    }
+   },
+   "shared": [
+    "BYC_tablets"
+   ]
+  },
+  "0353ac8ad3e8162794b2df90f34be72ba7cb5960d19f3fb737676f6c2e113231": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00075": {
+     "index": "INBA14:209-221,  INBA69:002-013,  INBA98:165.11-174.01,  INBA_6010C:199-211, ,  Berlin3655.076r-081v,  HBH_tawh002 (=INBA69),  BYC_towhid",
+     "volumes": [
+      "BYC_towhid",
+      "Berlin3655",
+      "HBH_tawh002",
+      "INBA14",
+      "INBA69",
+      "INBA98",
+      "INBA_6010C"
+     ]
+    },
+    "BB00137": {
+     "index": "CMB_F28.6.1-2, ,  BYC_radawiya",
+     "volumes": [
+      "BYC_radawiya",
+      "CMB_F28"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "05ab399c8b7b23c4cf812717d1d734ed866368ab9b785a7de09ed47ce1b4a431": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00027": {
+     "index": "CMB_F23.107r08-126r10 (24), ,  BYC_tfshaykal",
+     "volumes": [
+      "BYC_tfshaykal",
+      "CMB_F23"
+     ]
+    },
+    "BB00118": {
+     "index": "INBA_6007C.189-197,  MKI4494.008",
+     "volumes": [
+      "INBA_6007C",
+      "MKI4494"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "06363e5ce4cc10e43f15d9342a2f2d35b54108653b927b5072c9ade19dedbf36": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00010": {
+     "index": "INBA14:105-208,  INBA40:006-080,  INBA69:021-119,  INBA_6010C:095-198, ,  INBA_7009C:005-130, ,  CMB_F09.001=4005C, ,  BLIB_Or5112, ,  BN_6531,  HBH_asr,  BYC_asr",
+     "volumes": [
+      "BLIB_Or5112",
+      "BN_6531",
+      "BYC_asr",
+      "CMB_F09",
+      "HBH_asr",
+      "INBA14",
+      "INBA40",
+      "INBA69",
+      "INBA_6010C",
+      "INBA_7009C"
+     ]
+    },
+    "BB00014": {
+     "index": "INBA14:321-384,  INBA40:081-132,  INBA_6010C:311-382, ,  INBA_4011C.001-060,  INBA_4012C.013-076,  PR02.115v05-130v22,  CMB_F23.169v02-171v02 (57)x, ,  HBH_nubuwwah (=INBA14),  BYC_nubuva,  BYC_nubuva2,  BYC_three.016-092",
+     "volumes": [
+      "BYC_nubuva",
+      "BYC_nubuva2",
+      "BYC_three",
+      "CMB_F23",
+      "HBH_nubuwwah",
+      "INBA14",
+      "INBA40",
+      "INBA_4011C",
+      "INBA_4012C",
+      "INBA_6010C",
+      "PR02"
+     ]
+    }
+   },
+   "shared": [
+    "INBA14",
+    "INBA40",
+    "INBA_6010C"
+   ]
+  },
+  "075994f26fa456452ad1bbe8f32f41479226cd6a51b2c90aff74dfafdc285f64": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "disagreement",
+   "records": {
+    "BB00156": {
+     "index": "PR02.139r27-140v13",
+     "volumes": [
+      "PR02"
+     ]
+    },
+    "BB00687": {
+     "index": "PR02.135v06-139r25",
+     "volumes": [
+      "PR02"
+     ]
+    }
+   },
+   "shared": [
+    "PR02"
+   ]
+  },
+  "087f84772f6cec5b3ac3e99ccb5aad61b331fdbd7f7d273533c072610b1a3214": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00038": {
+     "index": "PR03.193r11-199r07",
+     "volumes": [
+      "PR03"
+     ]
+    },
+    "BB00055": {
+     "index": "PR03.190v11-193v08",
+     "volumes": [
+      "PR03"
+     ]
+    }
+   },
+   "shared": [
+    "PR03"
+   ]
+  },
+  "094d80526ef501fd31738e4c0ab1beeca35c3842ff26738765170f3122fddbab": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00008": {
+     "index": "INBA69:157-377,  INBA_6004C:002-178, ,  INBA_6014C:001-296, ,  INBA_6012C.060-257, ,  PR02.001v21-044v14,  PR03.043r-043rx,  PR40.003v-095v,  CMB_F08, ,  BLIB_Or5277, ,  BN_5780,  BN_5805,  BN_6610,  LEID.Or4371-8, ,  OXF.MS.Arab.e.59-60,  IOM.090-091x,  HBH_baqarah (=INBA 69)",
+     "volumes": [
+      "BLIB_Or5277",
+      "BN_5780",
+      "BN_5805",
+      "BN_6610",
+      "CMB_F08",
+      "HBH_baqarah",
+      "INBA69",
+      "INBA_6004C",
+      "INBA_6012C",
+      "INBA_6014C",
+      "IOM",
+      "LEID.Or4371-8",
+      "OXF.MS.Arab.e.59-60",
+      "PR02",
+      "PR03",
+      "PR40"
+     ]
+    },
+    "BB00029": {
+     "index": "INBA14:283-320,  INBA53:125-156,  INBA67:052-085,  INBA86:154-193,  INBA_3006C:058-096, ,  INBA_6010C:274-310, ,  INBA_4002C, ,  PR02.193v14-200v02,  PR03.065r28-067r27x,  PR07.092v-102r,  BYC_collect3.116-126x",
+     "volumes": [
+      "BYC_collect3",
+      "INBA14",
+      "INBA53",
+      "INBA67",
+      "INBA86",
+      "INBA_3006C",
+      "INBA_4002C",
+      "INBA_6010C",
+      "PR02",
+      "PR03",
+      "PR07"
+     ]
+    }
+   },
+   "shared": [
+    "PR02",
+    "PR03"
+   ]
+  },
+  "09aedd8a9315a4975d1db2e927494afd1621e4bc70e2e2f77e279018c685d2ec": {
+   "author": "BB",
+   "category": "unlisted",
+   "decision": "original",
+   "records": {
+    "BB00090": {
+     "index": "",
+     "volumes": []
+    },
+    "BB00319": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "0a65a9fa852e037e871428feed0e16b968868061bfdeaac7359267a4ce59e5d8": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00015": {
+     "index": "INBA_2007C:13b-64b, ,  PR02.104r21-115v02,  CMB_F22.092b,  CMB_F25.7,  BLIB_Or5109,  BLIB_Or5110,  BN_6154,  NLI.50,  KB_seven,  HBH_dalail=DLLS,  BYC_saba-p",
+     "volumes": [
+      "BLIB_Or5109",
+      "BLIB_Or5110",
+      "BN_6154",
+      "BYC_saba-p",
+      "CMB_F22",
+      "CMB_F25",
+      "HBH_dalail=DLLS",
+      "INBA_2007C",
+      "KB_seven",
+      "NLI.50",
+      "PR02"
+     ]
+    },
+    "BB00335": {
+     "index": "PR03.079r21-079v24,  PR13.064v-066v,  MKI4511.075v-078v",
+     "volumes": [
+      "MKI4511",
+      "PR03",
+      "PR13"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0b3cdb913ca5ef69e718fe77cab205def5e62166c291e1cd28ac2667cf595d68": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00149": {
+     "index": "PR03.001v10-003r02,  MKI4511.001-008a",
+     "volumes": [
+      "MKI4511",
+      "PR03"
+     ]
+    },
+    "BB00413": {
+     "index": "BYC_tablets.055.02-056.05",
+     "volumes": [
+      "BYC_tablets"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0c12bc06f7a5a6cfa4ff70e7b849ef6d9fae978314aa953aaa7926b4539d5867": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00098": {
+     "index": "INBA14:468-479,  INBA53:046-053,  INBA64:082.05-084.09x,  INBA67:181-190,  INBA_4011C:101-110, ,  INBA_6004C:180-187, ,  INBA_6006C:063-067, ,  INBA_6010C:464-473, ,  PR02.152r08-153v27,  PR07.057r-059v,  BYC_collect4.012-017",
+     "volumes": [
+      "BYC_collect4",
+      "INBA14",
+      "INBA53",
+      "INBA64",
+      "INBA67",
+      "INBA_4011C",
+      "INBA_6004C",
+      "INBA_6006C",
+      "INBA_6010C",
+      "PR02",
+      "PR07"
+     ]
+    },
+    "BB00220": {
+     "index": "PR07.038r-039r,  CMB_F21.108.12-110.19#16,",
+     "volumes": [
+      "CMB_F21",
+      "PR07"
+     ]
+    }
+   },
+   "shared": [
+    "PR07"
+   ]
+  },
+  "0d5d7d0d537123b5bd05f5820e3ca537b51ef4fde51fd9901ae9cb598d6d3101": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00224": {
+     "index": "INBA_4011C:328-332, ,  INBA_5006C:367-369, ,  INBA_6012C.262-264x, ,  CMB_F28.7.03-04,",
+     "volumes": [
+      "CMB_F28",
+      "INBA_4011C",
+      "INBA_5006C",
+      "INBA_6012C"
+     ]
+    },
+    "BB00284": {
+     "index": "INBA91:014.08-018.06",
+     "volumes": [
+      "INBA91"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "0e4a2425431e07e07fac4375197b284f12f7b44262d35e4c6a18b1815ffd4822": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00113": {
+     "index": "PR03.054v04-056r17,  MKI4499.001",
+     "volumes": [
+      "MKI4499",
+      "PR03"
+     ]
+    },
+    "BB00159": {
+     "index": "PR03.071r10-072r18,  MKI4511.047v-053v,  BYC_jabar.165.08-168.06,  BYC_collect3.088-093,  BYC_collect3.111-116",
+     "volumes": [
+      "BYC_collect3",
+      "BYC_jabar",
+      "MKI4511",
+      "PR03"
+     ]
+    }
+   },
+   "shared": [
+    "PR03"
+   ]
+  },
+  "0ec91227f10271915375f5c5869d6992bc2b1785bca9534b19b2ef9af24b68bf": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00016": {
+     "index": "MKI4491.316-341,",
+     "volumes": [
+      "MKI4491"
+     ]
+    },
+    "BB00111": {
+     "index": "INBA_6007C.255-262",
+     "volumes": [
+      "INBA_6007C"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "11a9574b207bdc0386a3404226cdd80593be9d83e9827962d8ba71532069d202": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00045": {
+     "index": "INBA98:033.06-048.13,  PR02.048v02-052v27,  CMB_F21.009.02-026.16#03, ,  Berlin3655.095v-105r",
+     "volumes": [
+      "Berlin3655",
+      "CMB_F21",
+      "INBA98",
+      "PR02"
+     ]
+    },
+    "BB00147": {
+     "index": "MKI4494.017,  BYC_pray.121.17-126.07",
+     "volumes": [
+      "BYC_pray",
+      "MKI4494"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "13c8f714fc5e46bbf08e32779483f76fdc8aeb444647408a1b8ca1c8e08eedee": {
+   "author": "BB",
+   "category": "unlisted",
+   "decision": "original",
+   "records": {
+    "BB00396": {
+     "index": "",
+     "volumes": []
+    },
+    "BB00459": {
+     "index": "",
+     "volumes": []
+    }
+   },
+   "shared": []
+  },
+  "1523e7bd37ced2fbec2536c3101590ca207537c5016e31db9d4a4930cc8b7237": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00021": {
+     "index": "INBA14:231-283,  INBA53:081-125,  INBA67:004-052,  INBA86:099-154,  INBA_3006C:002-058, ,  INBA_6010C:221-274, ,  INBA_4002C, ,  PR02.181r22-193v13,  PR07.078r-092v",
+     "volumes": [
+      "INBA14",
+      "INBA53",
+      "INBA67",
+      "INBA86",
+      "INBA_3006C",
+      "INBA_4002C",
+      "INBA_6010C",
+      "PR02",
+      "PR07"
+     ]
+    },
+    "BB00023": {
+     "index": "PR07.001v-014v",
+     "volumes": [
+      "PR07"
+     ]
+    }
+   },
+   "shared": [
+    "PR07"
+   ]
+  },
+  "15be7491a8572cbeb480185f9acafbe431c5dcf9fcb2141270c4ff2c1c44f9a4": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00116": {
+     "index": "PR03.086v22-088r24",
+     "volumes": [
+      "PR03"
+     ]
+    },
+    "BB00658": {
+     "index": "INBA_6007C.471-482",
+     "volumes": [
+      "INBA_6007C"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "1669b7c0d97998602e339d80d1099df383d441f4f5579efecced0838945afd64": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00215": {
+     "index": "INBA_6007C.160-164,  BYC_misc-b.046b05-051a01",
+     "volumes": [
+      "BYC_misc-b",
+      "INBA_6007C"
+     ]
+    },
+    "BB00259": {
+     "index": "BYC_misc-b.081a10-085a02",
+     "volumes": [
+      "BYC_misc-b"
+     ]
+    }
+   },
+   "shared": [
+    "BYC_misc-b"
+   ]
+  },
+  "17d718334a730c717af92027f01f6677d500a29b36265da9686a7715cf37170c": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00039": {
+     "index": "INBA_3006C:148-182, ,  INBA_5010C:082-166, ,  INBA_6011C:081-120, ,  PR02.077v01-077v28,  MKI4499.020,  AEWB.141-145,",
+     "volumes": [
+      "AEWB",
+      "INBA_3006C",
+      "INBA_5010C",
+      "INBA_6011C",
+      "MKI4499",
+      "PR02"
+     ]
+    },
+    "BB00124": {
+     "index": "INBA91:130.10-139.03,  INBA_5019C:305-308, ,  PR04.032v15-036r10",
+     "volumes": [
+      "INBA91",
+      "INBA_5019C",
+      "PR04"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "18caa7a29721583947d17a2f28d3965593430cd39173f751f45dba8d3b78453d": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00132": {
+     "index": "BN_6518 p.317v,  MKI4500.120v-124r,  BYC_tablets.037.04-042.08",
+     "volumes": [
+      "BN_6518",
+      "BYC_tablets",
+      "MKI4500"
+     ]
+    },
+    "BB00169": {
+     "index": "CMB_F14.158v05-162v01,",
+     "volumes": [
+      "CMB_F14"
+     ]
+    }
+   },
+   "shared": []
+  },
+  "1b1de58eef241c2f254761e52155e5669ce56a31296229dd17ca75202b6e3a63": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "crossed",
+   "records": {
+    "BB00449": {
+     "index": "INBA58:106.07-107.13,  PR03.076r05-076r23,  BYC_collect3.073-075",
+     "volumes": [
+      "BYC_collect3",
+      "INBA58",
+      "PR03"
+     ]
+    },
+    "BB00453": {
+     "index": "INBA58:104.14-106.05,  PR03.075v15-076r04,  BYC_collect3.077-073",
+     "volumes": [
+      "BYC_collect3",
+      "INBA58",
+      "PR03"
+     ]
+    }
+   },
+   "shared": [
+    "BYC_collect3",
+    "INBA58",
+    "PR03"
+   ]
+  },
+  "1c4a302a4f355e86b501494eb55aa49d877e4bea95198497fb0c794a0012e77a": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00018": {
+     "index": "INBA_5006C:284-314, ,  INBA_6009C:001-171, ,  PR03.043r-043rx,  PR04.058r06-100r11,  PR25.001-043,  CMB_Add.3704, ,  MKI4499.043x",
+     "volumes": [
+      "CMB_Add.3704",
+      "INBA_5006C",
+      "INBA_6009C",
+      "MKI4499",
+      "PR03",
+      "PR04",
+      "PR25"
+     ]
+    },
+    "BB00019": {
+     "index": "INBA50:073-106x,  INBA_4011C:179-252, ,  INBA_6007C.348-413,  PR03.058r22-068v23,  PR04.115v04-164r03,  CMB_F07,  CMB_Or943 ff.489-545,  BLIB_Or0943,  BLIB_Or5325,  BN_5804,  BN_6248,  LEID.Or4371,  LEID.UL2414,  MKI4499.069-118x,  MKI4488.001r-028v,  MKI4511.029v-037v,  KB_bayn,  BYC_bayn,  BYC_baynal,  AEWB.061-071x,  AEWB.116-135x",
+     "volumes": [
+      "AEWB",
+      "BLIB_Or0943",
+      "BLIB_Or5325",
+      "BN_5804",
+      "BN_6248",
+      "BYC_bayn",
+      "BYC_baynal",
+      "CMB_F07",
+      "CMB_Or943",
+      "INBA50",
+      "INBA_4011C",
+      "INBA_6007C",
+      "KB_bayn",
+      "LEID.Or4371",
+      "LEID.UL2414",
+      "MKI4488",
+      "MKI4499",
+      "MKI4511",
+      "PR03",
+      "PR04"
+     ]
+    }
+   },
+   "shared": [
+    "MKI4499",
+    "PR03",
+    "PR04"
+   ]
+  },
+  "1cad1a48bfeeeda5a039dd52e880b28fd7a6782d1657af99b7efe8a7b3c0a37d": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00404": {
+     "index": "INBA58:097.14-099.10,  PR03.074r16-074v06,  BYC_collect3.065-066",
+     "volumes": [
+      "BYC_collect3",
+      "INBA58",
+      "PR03"
+     ]
+    },
+    "BB00452": {
+     "index": "INBA58:101.12-103.01,  PR03.075r04-075r19,  BYC_collect3.068-070",
+     "volumes": [
+      "BYC_collect3",
+      "INBA58",
+      "PR03"
+     ]
+    }
+   },
+   "shared": [
+    "BYC_collect3",
+    "INBA58",
+    "PR03"
+   ]
+  },
+  "1cc7b2c84a75cf85825293935dfb45eac8026ec306389bad16f0a49198bd84fa": {
+   "author": "BB",
+   "category": "shared",
+   "decision": "original",
+   "records": {
+    "BB00042": {
+     "index": "INBA40:164-180,  PR02.142r14-146v13,  Berlin3655.126r-135v",
+     "volumes": [
+      "Berlin3655",
+      "INBA40",
+      "PR02"
+     ]
+    },
+    "BB00195": {
+     "index": "INBA40:198-202,  INBA67:190-194,  PR02.141r16-142r12,  CMB_F23.076r05-078v07 (16), ,  Berlin3655.124r-126r",
+     "volumes": [
+      "Berlin3655",
+      "CMB_F23",
+      "INBA40",
+      "INBA67",
+      "PR02"
+     ]
+    }
+   },
+   "shared": [
+    "Berlin3655",
+    "INBA40",
+    "PR02"
+   ]
+  },
+  "1db1f2f8671b25746309b3059fbf6cc56be80ea9780f1d1838e907b398d5d82f": {
+   "author": "BB",
+   "category": "disjoint",
+   "decision": "original",
+   "records": {
+    "BB00088": {
+     "index": "INBA98:011.05-020.06,  PR02.163v24-165v28,  Berlin3655.110v-114v",
+     "volumes": [
+      "Berlin3655",
+      "INBA98",
+      "PR02"
+     ]
+    },
+    "BB00183": {
+     "index": "CMB_F20.018r09-018v03,",
+     "volumes": [
+      "CMB_F20"
+     ]
+    }
+   },
+   "shared": []
+  }
+ },
+ "remove_one_reader": {
+  "w10r1g01": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r1g02": {
+   "gain": 7,
+   "loss": 1,
+   "n": 56,
+   "p": 0.0703125
+  },
+  "w10r1g03": {
+   "gain": 5,
+   "loss": 2,
+   "n": 56,
+   "p": 0.453125
+  },
+  "w10r1g04": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w10r1g05": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r1g06": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r1g07": {
+   "gain": 6,
+   "loss": 1,
+   "n": 56,
+   "p": 0.125
+  },
+  "w10r1g08": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r2g01": {
+   "gain": 5,
+   "loss": 2,
+   "n": 56,
+   "p": 0.453125
+  },
+  "w10r2g02": {
+   "gain": 6,
+   "loss": 1,
+   "n": 56,
+   "p": 0.125
+  },
+  "w10r2g03": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r2g04": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w10r2g05": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w10r2g06": {
+   "gain": 6,
+   "loss": 1,
+   "n": 56,
+   "p": 0.125
+  },
+  "w10r2g07": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w10r2g08": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w32r1g01": {
+   "gain": 5,
+   "loss": 2,
+   "n": 56,
+   "p": 0.453125
+  },
+  "w32r1g02": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w32r1g03": {
+   "gain": 4,
+   "loss": 1,
+   "n": 56,
+   "p": 0.375
+  },
+  "w32r1g04": {
+   "gain": 6,
+   "loss": 2,
+   "n": 56,
+   "p": 0.2890625
+  },
+  "w32r1g05": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r1g06": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r1g07": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r1g08": {
+   "gain": 7,
+   "loss": 1,
+   "n": 56,
+   "p": 0.0703125
+  },
+  "w32r2g01": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r2g02": {
+   "gain": 4,
+   "loss": 1,
+   "n": 56,
+   "p": 0.375
+  },
+  "w32r2g03": {
+   "gain": 4,
+   "loss": 2,
+   "n": 56,
+   "p": 0.6875
+  },
+  "w32r2g04": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r2g05": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r2g06": {
+   "gain": 6,
+   "loss": 1,
+   "n": 56,
+   "p": 0.125
+  },
+  "w32r2g07": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  },
+  "w32r2g08": {
+   "gain": 7,
+   "loss": 2,
+   "n": 56,
+   "p": 0.1796875
+  }
+ },
+ "with_recognition": 5
+}
