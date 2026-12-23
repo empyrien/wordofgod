@@ -1,0 +1,40 @@
+{
+ "distinct joins": 9,
+ "eligible": {
+  "false, round 0": 1,
+  "false, round 1": 2,
+  "false, round 2": 1,
+  "known, round 2": 1,
+  "new, round 0": 1,
+  "new, round 1": 1,
+  "new, round 2": 2
+ },
+ "eligible in all": {
+  "false": 4,
+  "known": 1,
+  "new": 4
+ },
+ "files": {
+  "assigned.jsonl.gz": "f34d1d047b7bd2b177210dc3ad698a4e3e86e0ff6c48cf856edf43b0dcb688c9"
+ },
+ "frozen.json": "73e4a733a40eb5469b3d3131f4a816975b21e55f7f42d320f6a2fcb1b5a23b88",
+ "groups": 7,
+ "joins that stand twice in one build": 0,
+ "kinds in the rounds that make a join": {
+  "false, counted as false": 4,
+  "known, counted as known": 1,
+  "new, counted as new": 4
+ },
+ "made from": {
+  "fold-0": "afcf76fabf3690240d87f2fc7ab16511774b1d33f2adea8e80cb01a9f931015b",
+  "fold-1": "c36a0b084ce62be1a762a0c7d89599dc1a6c36e5941d84b2703edc0aaed4cc61",
+  "fold-2": "2431a3eff2bca684bbaf37870864f945ac67c1522a4e9b37b7a032d0930dcb2e"
+ },
+ "made in several rounds": 2,
+ "new joins that must be found if no false one is": null,
+ "rows of tested joins": 12,
+ "rule": "lowest SHA-256 of opus-third/round/<join>/<round>. No random number is used",
+ "seed": 20261222,
+ "seen before": 0,
+ "seen before in one round and not in another": 0
+}
