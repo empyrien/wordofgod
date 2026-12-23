@@ -1,0 +1,38 @@
+{
+  "audit": {
+    "false checked": 4,
+    "false exact": 0,
+    "false hits": 1,
+    "false possible": 4,
+    "known checked": 1,
+    "known exact": 0,
+    "known hits": 0,
+    "known possible": 1,
+    "new checked": 4,
+    "new exact": 0,
+    "new hits": 0,
+    "new possible": 4,
+    "runs": 16986,
+    "segments compared": 313,
+    "tokens": 5616109
+  },
+  "positions": [
+    {
+      "exact": [],
+      "exposed": false,
+      "family": "BB00003",
+      "from": [
+        808,
+        7
+      ],
+      "id": "6175e72380a0a857e94628dbb31e46b81310e10c2300a987feb3c21340e48bb2",
+      "kind": "false",
+      "pin": "BB00003",
+      "round": 1,
+      "to": [
+        808,
+        29
+      ]
+    }
+  ]
+}
