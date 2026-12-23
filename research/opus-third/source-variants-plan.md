@@ -1,0 +1,14 @@
+# Two different sorts of seam
+
+What I learned after [the recognition note](print-check-plan.md), before opening manuscript images for this part of the study:
+
+- The very convincing Persian combination **Q013** misled me. *Gleanings* CXII has the first part and the Epistle to the Son of the Wolf has the second, down to the meaning expected for the next line. The first part in the PI actually stops at an explicit end marker. Both blinded readers identified them as two places. I will check the additional published contexts, including the Tablet to Mánikchí Ṣáḥib, with that fact disclosed.
+- **Q009**: BB00012 ¶40 appears to end **لعلكم يتفكرو** where the right text, BB00441 ¶8, has the Qur’án’s **لعلّهم يتفكّرون**. I have checked the digital text and seen the [earlier study of this quotation](../voice-and-mountain/mountain.md) which recognizes BB00441 and BB00506 as controls. I have seen several other unrelated passages of the Epistle of Jaʿfar in other experiments. The new question is **where the differing letters came from**. No one should call recovery of a well-known Qur’ánic verse a novel text.
+
+## Before looking at the scans of this line
+
+1. Predict the ordinary **لعلهم يتفكرون** in the Ocean of Lights text of the *Ṣaḥīfiy-i-Jaʿfaríyya* and at least one photograph. Before seeing any copy, I predict **هم**, not **كم**, and an actual final nūn in **each** locatable copy at Princeton 14, INBA 60, INBA 98 and Berlin 3655. Give both readings separately. Report omission, alternative letters, corrections and the last words on either side. If it varies, keep every miss. Distinguish editorial expansion of partial quotations. The word following the quotation is a separate check. I predict **no direct continuation into هو الله** in this work. If the first word is a sign of abbreviation count that separately from a direct continuation.
+2. Check the only associated print location for BB00441, and the PI of BB00506 and BB00014 at the shared phrase. Expect at least the ten *written* words recorded in the prior note in each of BB00441 and BB00506. BB00014 has only two matching words locally after the common run according to the full result. I predict it does **not** continue directly as the verse into 59:22. Keep track of how the competing texts differ even if the differences are tiny.
+3. For the other proposals, including the two short ones not seen by the readers, inspect the actual turns. The full spelling search has now returned no new full-span attestation even under two letter edits. Does a difference in a quotation, a similar prayer template or a shift to another paragraph explain why each one was plausible? Do not promote a fragment just because an English paraphrase makes sense. Preserve the actual transition. Use public images where locatable and record omissions.
+
+This is an audit of the printed readings, not a fresh test on untouched material.
