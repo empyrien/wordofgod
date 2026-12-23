@@ -28,8 +28,8 @@ Choices the plan left open, fixed here before any run on the test texts:
 10. The three largest hosts have the most tested joins. Ties go to the lower record ID.
 11. Neighboring joins share a piece, and neither was set aside. Runs rank by the sum of their limited
     scores, with ties broken by a digest of their place. A run of more than six joins is cut to six.
-12. Wrong orders rearrange the pieces of one run. Ties go to the order nearest the real one in
-    dictionary order.
+12. Wrong orders rearrange the pieces of one run. Ties go to the first in dictionary order of piece
+    numbers. An order that reads the same as the real one, or as one already taken, is passed over.
 13. Readers see the last 12 words of the first piece, the first 12 of the last, and whole pieces
     between them. A middle piece of more than 40 words shows its first and last 20 and a mark. The
     continuous Arabic has the same lengths and marks.
@@ -669,9 +669,13 @@ def analyse(texts, names, paragraphs, out, shuffles=SHUFFLES, trials=TRIALS, con
                     out_parts += [(s, s + half, e - s - MIDDLE), (e - half, e, 0)]
             return out_parts
 
-        real_order = tuple(range(len(mine)))
-        wrong = sorted((o for o in permutations(real_order) if o != real_order),
-                       key=lambda o: (-round(score_order(o), 9), o))[:2]
+        real_order, wrong = tuple(range(len(mine))), []
+        readings = {tuple(tuple(text.words[s:e]) for s, e in mine)}
+        for o in sorted(permutations(real_order), key=lambda o: (-round(score_order(o), 9), o)):
+            reading = tuple(tuple(text.words[mine[k][0]:mine[k][1]]) for k in o)
+            if len(wrong) < 2 and reading not in readings:
+                wrong.append(o)
+                readings.add(reading)
         for version, order in [("real", real_order)] + list(zip(("wrong 1", "wrong 2"), wrong)):
             items.append((label[id(r)], version, " ".join(str(k + 1) for k in order),
                           f"{score_order(order):.4f}", text, shown(order)))
