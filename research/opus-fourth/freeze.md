@@ -1,0 +1,7 @@
+# Freeze before the census
+
+On 23 December 2026 I repeated the invented tests from a Git archive of 27fd6167. All 49, 52 and 34 supplied checks passed, as did the additional independent checks in [probes.py](probes.py). I then staged the 17 verified public inventory archives and ran only the debug step. The [file digests](trial/debug/seal.json) include the five frozen programs and the three debug outputs.
+
+There are 1,349 Arabic and 592 Persian candidates on the set-aside sheets. Of these, 1,006 and 583 respectively are one word on each side. I reviewed the tallies, gap categories and examples by language, length and record. The 127 gap entries include 48 instances of انتهى with no text presumed lost. The language tag concerns the surrounding passage. Arabic formulae can sit inside Persian prose. False boundaries are plausible, for instance a pair might take part of a personal name from one side of a conjunction and a title from the other (BH00046 ¶41). A pair can also lose the distinction between a compound and a single word. The word list and all rules stay as fixed. Adding exceptions for observed examples would give a misleading picture of general performance.
+
+The two cuts are judgments of the same passages in separate, tool-free sessions of a single model. Agreement is a check on repeatability, not independent scholarly validation. Report both votes, disagreements, malformed replies and any failure of the fixed gate. Do not inspect a key or repair an answer during collection. Do not open the reserve unless the frozen test allows it.

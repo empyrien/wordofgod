@@ -1,0 +1,5 @@
+# Sorting and memory
+
+The assignment [here](dispatch.json) is fixed at f0ae9e9. Six fresh coordinators dispatched the 36 sheets to separate sessions by the [same procedure](../cuts/README.md). Different rater and different role always went to different coordinators. No rater, cutter, coordinator or session was reused. The generator reported 96 observed passages, 24 folded sets and 165 places for checking memory. The strongest simple sign was length (55.5%). No key was viewed before all first answers were in. All 36 readers used Opus 5.6 with maximum effort requested and no tools, each verified individually. The [answers](answers) are the unedited first replies. No retries. The JSON files for the six groups contain both checksums for every request.
+
+These are two attempts by one model, with shared training, at each of the two separate tasks. They do not replace independent readers. Copy the answers folder as specified in [commands.md](../../commands.md) to repeat the scoring. The reserve is closed.

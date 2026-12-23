@@ -1,0 +1,131 @@
+{
+ "run": "comparison plan",
+ "records": 8201,
+ "words": 3728446,
+ "families": 7987,
+ "set_aside": [
+  "BB00008",
+  "BB00028",
+  "BB00038",
+  "BB00072",
+  "BB00102",
+  "BB00189",
+  "BH00028",
+  "BH00046",
+  "BH00102",
+  "BH00118",
+  "BH00145",
+  "BH00165",
+  "BH00218",
+  "BH00254",
+  "BH00381",
+  "BH00598",
+  "BH00607",
+  "BH00642",
+  "BH00681",
+  "BH00728",
+  "BH00816",
+  "BH00850",
+  "BH01780",
+  "BH01877",
+  "BH02272",
+  "BH02411",
+  "BH02607",
+  "BH02768",
+  "BH02897",
+  "BH03135",
+  "BH03188",
+  "BH03687",
+  "BH03770",
+  "BH05044",
+  "BH05183",
+  "BH05415",
+  "BH05675",
+  "BH06946",
+  "BH08806",
+  "BH11873"
+ ],
+ "gaps": {
+  "paragraphs": 0,
+  "signs": {}
+ },
+ "passages_of_four_pairs": 3763,
+ "each_place_of_and": {
+  "found, Arabic": 121648,
+  "longer list, Arabic": 34679,
+  "overlap, Arabic": 3012,
+  "pair, Arabic": 118636,
+  "same words, Arabic": 296,
+  "unlike, Arabic": 232231
+ },
+ "combinations_left_out": {
+  "neither free": 43257,
+  "same pair": 1189,
+  "shared word": 210
+ },
+ "groups": {
+  "BB  Arabic": {
+   "combinations": 3,
+   "copies disagree": 0,
+   "free places": 9,
+   "places": 145,
+   "sound silent, clear at 0": 3,
+   "sound silent, clear at 1": 1,
+   "sound silent, clear at 2": 0
+  },
+  "BB Ara Arabic": {
+   "combinations": 1206,
+   "copies disagree": 0,
+   "free places": 5306,
+   "places": 25055,
+   "sound silent, clear at 0": 950,
+   "sound silent, clear at 1": 360,
+   "sound silent, clear at 2": 135
+  },
+  "BB Per Arabic": {
+   "combinations": 25,
+   "copies disagree": 0,
+   "free places": 48,
+   "places": 695,
+   "sound silent, clear at 0": 22,
+   "sound silent, clear at 1": 10,
+   "sound silent, clear at 2": 4
+  },
+  "BB mixed Arabic": {
+   "combinations": 10,
+   "copies disagree": 0,
+   "free places": 32,
+   "places": 325,
+   "sound silent, clear at 0": 8,
+   "sound silent, clear at 1": 5,
+   "sound silent, clear at 2": 3
+  },
+  "BH Ara Arabic": {
+   "combinations": 2500,
+   "copies disagree": 0,
+   "free places": 5214,
+   "places": 26870,
+   "sound silent, clear at 0": 2113,
+   "sound silent, clear at 1": 879,
+   "sound silent, clear at 2": 313
+  },
+  "BH Per Arabic": {
+   "combinations": 668,
+   "copies disagree": 0,
+   "free places": 1020,
+   "places": 7424,
+   "sound silent, clear at 0": 566,
+   "sound silent, clear at 1": 220,
+   "sound silent, clear at 2": 75
+  },
+  "BH mixed Arabic": {
+   "combinations": 6672,
+   "copies disagree": 0,
+   "free places": 9982,
+   "places": 58122,
+   "sound silent, clear at 0": 5650,
+   "sound silent, clear at 1": 2006,
+   "sound silent, clear at 2": 643
+  }
+ }
+}

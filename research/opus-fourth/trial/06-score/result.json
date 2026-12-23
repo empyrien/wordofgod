@@ -1,0 +1,385 @@
+{
+ "run": "primary",
+ "verdict": "inconclusive",
+ "meaning": "No conclusion either way.",
+ "why": [
+  "the sound count does not reach .01",
+  "the cutting check fails for Arabic"
+ ],
+ "reserve_unlocked": false,
+ "statement": "Beyond each pair's usual order, neighbours agreed with the counts +0.59 points more often than shuffled orders (95% interval -0.46 to +1.64, one-sided p = 0.1885, 3595 combinations).",
+ "detection": "Of 100 trials with a planted net habit of one in four, p alone detects it in 85. 54 meet the plan's three conditions and 0 the safeguards too. Only the last would be a pass.",
+ "net_quarter": "A net habit of one in four, planted under the assumptions in decisions.md, would score this low in at least one trial in twenty.",
+ "as_first_planned": {
+  "verdict": "inconclusive",
+  "habit": 0.07088730943844337,
+  "upper_limit": 0.19786905515919287,
+  "note": "Gain divided by the lead of folded accuracy over the shuffled mean. It would measure a habit only if real neighbours were sorted as well as folded prose and none were crossed on purpose. Neither can be checked, so it says nothing about purpose or about how common a habit is."
+ },
+ "main": {
+  "n": 3595,
+  "in_step": 1857,
+  "expected": 1835.893,
+  "gain": 0.0058712491730946205,
+  "p": 0.1885,
+  "p_out_of_step": 0.8232,
+  "interval": [
+   -0.0046460278327207834,
+   0.016388526178910026
+  ]
+ },
+ "gain_over_all_scored": 0.004052830410383095,
+ "planned_conditions": {
+  "p_at_most_.01": false,
+  "habit_at_least_one_in_ten": false,
+  "gain_without_twenty": false
+ },
+ "gain_without_twenty": -0.0131029186244389,
+ "safeguards": {
+  "balanced over custom": "fails",
+  "neighbours against distant pairs": "holds",
+  "shuffled within written form": "fails",
+  "copies that disagree on order": "fails"
+ },
+ "safeguards_in_full": {
+  "balanced over custom": {
+   "n": {
+    "custom in step": 1765,
+    "custom out of step": 1734
+   },
+   "gains": {
+    "custom in step": 0.0041068572864045765,
+    "custom out of step": 0.005526302351835193
+   },
+   "p": 0.2305
+  },
+  "neighbours against distant pairs": {
+   "n": {
+    "neighbours": 1823,
+    "distant pairs": 4160
+   },
+   "gains": {
+    "neighbours": 0.006600580803912162,
+    "distant pairs": -0.012151338390296296
+   },
+   "p": 0.0468
+  },
+  "shuffled within written form": {
+   "n": {
+    "all": 3195
+   },
+   "gains": {
+    "all": 0.006614893302171879
+   },
+   "p": 0.1745
+  },
+  "copies that disagree on order": {
+   "n": 180,
+   "p_if_all_in_step": 0.0001,
+   "p_if_all_out": 0.9994
+  }
+ },
+ "parts": {
+  "Báb": {
+   "n": 360,
+   "in_step": 196,
+   "expected": 190.464,
+   "gain": 0.015378356108494714,
+   "p": 0.2538,
+   "p_out_of_step": 0.7815,
+   "interval": [
+    -0.03220213985900995,
+    0.06295885207599938
+   ]
+  },
+  "Bahá’u’lláh": {
+   "n": 3235,
+   "in_step": 1661,
+   "expected": 1645.429,
+   "gain": 0.004813271276110374,
+   "p": 0.245,
+   "p_out_of_step": 0.7704,
+   "interval": [
+    -0.005219132077556137,
+    0.014845674629776887
+   ]
+  },
+  "Arabic passages": {
+   "n": 1664,
+   "in_step": 862,
+   "expected": 851.158,
+   "gain": 0.006515637302077459,
+   "p": 0.2534,
+   "p_out_of_step": 0.7665,
+   "interval": [
+    -0.010734443955554035,
+    0.02376571855970895
+   ]
+  },
+  "Persian passages": {
+   "n": 1931,
+   "in_step": 995,
+   "expected": 984.735,
+   "gain": 0.00531596080094162,
+   "p": 0.2831,
+   "p_out_of_step": 0.7337,
+   "interval": [
+    -0.008425595896993156,
+    0.019057517498876395
+   ]
+  },
+  "one word a side": {
+   "n": 2918,
+   "in_step": 1491,
+   "expected": 1480.455,
+   "gain": 0.0036139144160052448,
+   "p": 0.3158,
+   "p_out_of_step": 0.7036,
+   "interval": [
+    -0.008147543013052498,
+    0.015375371845062989
+   ]
+  },
+  "longer members": {
+   "n": 677,
+   "in_step": 366,
+   "expected": 355.438,
+   "gain": 0.015600795437772312,
+   "p": 0.1559,
+   "p_out_of_step": 0.8674,
+   "interval": [
+    -0.012147812948028018,
+    0.04334940382357264
+   ]
+  },
+  "first neighbours of a passage": {
+   "n": 187,
+   "in_step": 86,
+   "expected": 91.016,
+   "gain": -0.026824072929221763,
+   "p": 0.8511,
+   "p_out_of_step": 0.1972,
+   "interval": [
+    -0.08028711152381822,
+    0.026638965665374697
+   ]
+  },
+  "later neighbours of a passage": {
+   "n": 713,
+   "in_step": 351,
+   "expected": 353.313,
+   "gain": -0.003243728958714695,
+   "p": 0.6085,
+   "p_out_of_step": 0.4284,
+   "interval": [
+    -0.03060676020120825,
+    0.02411930228377886
+   ]
+  },
+  "outside passages of four pairs": {
+   "n": 2695,
+   "in_step": 1420,
+   "expected": 1391.564,
+   "gain": 0.010551399318220113,
+   "p": 0.0792,
+   "p_out_of_step": 0.9288,
+   "interval": [
+    -0.0016014828482643437,
+    0.022704281484704568
+   ]
+  },
+  "a pronoun on either pair": {
+   "n": 989,
+   "in_step": 504,
+   "expected": 507.314,
+   "gain": -0.0033503549754127196,
+   "p": 0.6281,
+   "p_out_of_step": 0.4016,
+   "interval": [
+    -0.025503648457689085,
+    0.018802938506863646
+   ]
+  },
+  "no pronoun": {
+   "n": 2606,
+   "in_step": 1353,
+   "expected": 1328.579,
+   "gain": 0.009370929335363907,
+   "p": 0.1091,
+   "p_out_of_step": 0.9003,
+   "interval": [
+    -0.0027538328752366344,
+    0.021495691545964448
+   ]
+  },
+  "quoted in another family": {
+   "n": 420,
+   "in_step": 213,
+   "expected": 206.125,
+   "gain": 0.016368053992956922,
+   "p": 0.1917,
+   "p_out_of_step": 0.8448,
+   "interval": [
+    -0.0062663750426042684,
+    0.03900248302851811
+   ]
+  },
+  "not quoted": {
+   "n": 3175,
+   "in_step": 1644,
+   "expected": 1629.767,
+   "gain": 0.004482695464640394,
+   "p": 0.2675,
+   "p_out_of_step": 0.7492,
+   "interval": [
+    -0.007322571124067614,
+    0.0162879620533484
+   ]
+  },
+  "without the twenty commonest pairs": {
+   "n": 1770,
+   "in_step": 924,
+   "expected": 917.544,
+   "gain": 0.003647262375613216,
+   "p": 0.3639,
+   "p_out_of_step": 0.6575,
+   "interval": [
+    -0.014242737171126722,
+    0.021537261922353154
+   ]
+  },
+  "all four links alike in sound": {
+   "n": 3271,
+   "in_step": 1680,
+   "expected": 1661.873,
+   "gain": 0.005541650109094235,
+   "p": 0.216,
+   "p_out_of_step": 0.7971,
+   "interval": [
+    -0.0071269416875946795,
+    0.01821024190578315
+   ]
+  },
+  "both columns hold": {
+   "n": 1570,
+   "in_step": 813,
+   "expected": 803.414,
+   "gain": 0.006105767187503529,
+   "p": 0.282,
+   "p_out_of_step": 0.7403,
+   "interval": [
+    -0.012451207696608464,
+    0.02466274207161552
+   ]
+  },
+  "one column only": {
+   "n": 1348,
+   "in_step": 678,
+   "expected": 677.041,
+   "gain": 0.0007116823305065008,
+   "p": 0.4828,
+   "p_out_of_step": 0.543,
+   "interval": [
+    -0.017532009072422045,
+    0.01895537373343505
+   ]
+  },
+  "neither opposites, ranked nor echoes": {
+   "n": 271,
+   "in_step": 133,
+   "expected": 134.691,
+   "gain": -0.006241539778943333,
+   "p": 0.6213,
+   "p_out_of_step": 0.4315,
+   "interval": [
+    -0.05414549952283201,
+    0.041662419964945345
+   ]
+  }
+ },
+ "limits": {
+  "run": "primary",
+  "scored": 5208,
+  "denominator": 3595,
+  "accuracy": 0.5935046253726747,
+  "mean_of_shuffles": 0.5106795157782267,
+  "spread_of_shuffles": 0.0063436129877254025,
+  "needed": 1891,
+  "floor": 0.0082825109594448,
+  "planted": {
+   "10": {
+    "pull": 0.15570677154337315,
+    "gain": 0.008969997434568874,
+    "reads_as": 0.10830045958876894,
+    "detected": 0.16,
+    "all_three": 0.03,
+    "passing": 0.0
+   },
+   "15": {
+    "pull": 0.23968736719136016,
+    "gain": 0.012419232483247594,
+    "reads_as": 0.14994525867889813,
+    "detected": 0.34,
+    "all_three": 0.05,
+    "passing": 0.0
+   },
+   "20": {
+    "pull": 0.32517626711685976,
+    "gain": 0.017740512038185,
+    "reads_as": 0.21419243663004095,
+    "detected": 0.64,
+    "all_three": 0.3,
+    "passing": 0.0
+   },
+   "25": {
+    "pull": 0.4421922251014212,
+    "gain": 0.02241923248324759,
+    "reads_as": 0.27068159152487753,
+    "detected": 0.85,
+    "all_three": 0.54,
+    "passing": 0.0
+   },
+   "33": {
+    "pull": 0.5971764518263717,
+    "gain": 0.02785177768491657,
+    "reads_as": 0.336272150091831,
+    "detected": 0.99,
+    "all_three": 0.79,
+    "passing": 0.03
+   }
+  },
+  "smallest": {
+   "detected": 25,
+   "all_three": null,
+   "passing": null
+  },
+  "accuracy_low": 0.5780842227211234,
+  "against": 1860,
+  "wanted_gain_of_a_quarter": 0.01685117673572417,
+  "gain_of_planted_quarter": 0.01714190285876915,
+  "sound_as_planned": {
+   "n": 388,
+   "in_step": 233,
+   "expected": 220.811,
+   "gain": 0.03141471453327123,
+   "p": 0.079,
+   "p_out_of_step": 0.937,
+   "interval": [
+    -0.004037362963400293,
+    0.06686679202994275
+   ]
+  },
+  "sound_last_letter": {
+   "n": 827,
+   "in_step": 410,
+   "expected": 422.079,
+   "gain": -0.014606079372820947,
+   "p": 0.8615,
+   "p_out_of_step": 0.1581,
+   "interval": [
+    -0.04196882995847525,
+    0.012756671212833354
+   ]
+  }
+ }
+}

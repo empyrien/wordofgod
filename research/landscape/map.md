@@ -2,7 +2,7 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**273 series · 1,702 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**274 series · 1,706 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
@@ -10,10 +10,10 @@ These counts include controls, inherited reports, repeated measurements and elig
 |---|---:|
 | Exact prediction missed | 212 |
 | No reliable support | 510 |
-| Inconclusive | 246 |
+| Inconclusive | 248 |
 | Could not test | 91 |
 | Reported only | 5 |
-| Observed | 638 |
+| Observed | 640 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -317,6 +317,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [230](../test-register.md#when-a-pronoun-explains-a-word) | 5 | One eight-word fragment could be read three ways. No second block was available to distinguish them. | [230.5](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/fragment.md) |
 | [237](../test-register.md#can-an-image-predict-a-missing-consonant) | 3 | The five cue rules recover every shīn but raise 48 false alarms and lose to always choosing ḍād. One reversal led to the manuscript-backed mountain echo. | [237.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/voice-and-mountain/README.md) |
 | [269](../test-register.md#the-proposed-deletion-of-a-middle-zero) | 4 | Three tables pair the proposed numbers, and the commentary itself explains 66 as eleven times six. | [269.3](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/middle-zero/counts.md) |
+| [274](../test-register.md#do-successive-pairs-joined-by-و-carry-two-readings) | 4 | There were 1,857 agreements against 1,836 expected. The parsing and sound checks failed, and even strong planted effects rarely passed. | [274.1](https://github.com/empyrien/wordofgod/blob/e4eb3439dbacaccf80970f9e27660e15532e1045/research/opus-fourth/README.md) |
 
 ## Scope and updates
 
