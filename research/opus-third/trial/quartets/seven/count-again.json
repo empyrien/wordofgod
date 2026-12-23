@@ -1,0 +1,133 @@
+{
+ "counts": {
+  "absent wrong": 4,
+  "full right": 35,
+  "incomplete absent wrong": 6,
+  "incomplete right": 64,
+  "right": 35
+ },
+ "distribution": {
+  "10": 75288,
+  "11": 61416,
+  "12": 35070,
+  "13": 13434,
+  "14": 3198,
+  "15": 378,
+  "2": 12,
+  "3": 132,
+  "4": 726,
+  "5": 2754,
+  "6": 8382,
+  "7": 21306,
+  "8": 43212,
+  "9": 66468
+ },
+ "groups": 4,
+ "matrix": {
+  "0f6d113cf4dd902783dc2c95c4929b9239ee15cfd802e0b0d2d00c6e1da49820": [
+   [
+    null,
+    0,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    2,
+    2,
+    null,
+    2
+   ],
+   [
+    null,
+    null,
+    3,
+    null
+   ]
+  ],
+  "4ea427c082d529fe8f6c00452dd907b132ce167c85f194f44c7ad0c396b630f6": [
+   [
+    null,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    null,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    null,
+    2
+   ],
+   [
+    3,
+    3,
+    3,
+    null
+   ]
+  ],
+  "99287e5873da311cbda2300ccc95e9538ec880bfb635a1c0f42480372c1a4bca": [
+   [
+    2,
+    null,
+    0,
+    null
+   ],
+   [
+    1,
+    2,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    null,
+    2
+   ],
+   [
+    3,
+    3,
+    3,
+    null
+   ]
+  ],
+  "bcc69e9146abdb02cd3d7f1e8828af785842bd6c6963211e010f3f1d89ce55f0": [
+   [
+    null,
+    0,
+    0,
+    0
+   ],
+   [
+    null,
+    2,
+    1,
+    null
+   ],
+   [
+    null,
+    null,
+    1,
+    2
+   ],
+   [
+    3,
+    3,
+    3,
+    null
+   ]
+  ]
+ },
+ "verified_first_ballots": 192
+}
