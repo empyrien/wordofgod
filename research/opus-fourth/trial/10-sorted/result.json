@@ -1,0 +1,195 @@
+{
+ "run": "primary",
+ "denominator": 274,
+ "problems": 0,
+ "readers": {
+  "sorter-1": {
+   "folded_right": 0.57,
+   "able": false,
+   "missing_sets": 0,
+   "known_passages": [],
+   "answered": 274,
+   "p": 0.4919,
+   "gain": 0.0022270977140371856,
+   "same_marked": 225
+  },
+  "sorter-2": {
+   "folded_right": 0.52,
+   "able": false,
+   "missing_sets": 0,
+   "known_passages": [],
+   "answered": 274,
+   "p": 0.9783,
+   "gain": -0.04024112820023813,
+   "same_marked": 226
+  }
+ },
+ "both": {
+  "n": 548,
+  "in_step": 263,
+  "expected": 273.416,
+  "gain": -0.019007015243100472,
+  "p": 0.8866,
+  "p_out_of_step": 0.1589
+ },
+ "balanced over custom": {
+  "n": {
+   "custom in step": 247,
+   "custom out of step": 299
+  },
+  "gains": {
+   "custom in step": -0.08418035524411911,
+   "custom out of step": 0.0319795604590754
+  },
+  "p": 0.9298
+ },
+ "neither opposites, ranked nor echoes": {
+  "n": 18,
+  "in_step": 6,
+  "expected": 6.272,
+  "gain": -0.015103415103415088,
+  "p": 0.6622,
+  "p_out_of_step": 0.587
+ },
+ "memory": {
+  "asked_of_each": 165,
+  "missing_by_each": [
+   0,
+   0
+  ],
+  "examined": true,
+  "right": 268,
+  "expected": 257.0908773313767,
+  "p": 0.1256
+ },
+ "leads": {
+  "passages": [
+   {
+    "set": "S001",
+    "record": "BB00017",
+    "paragraph": 44,
+    "words": [
+     39,
+     48,
+     50,
+     58
+    ],
+    "share_of_shuffles": 1.0
+   },
+   {
+    "set": "S023",
+    "record": "BH00055",
+    "paragraph": 23,
+    "words": [
+     77,
+     84,
+     93,
+     97
+    ],
+    "share_of_shuffles": 0.9578957895789579
+   },
+   {
+    "set": "S046",
+    "record": "BH00036",
+    "paragraph": 47,
+    "words": [
+     41,
+     51,
+     59,
+     62
+    ],
+    "share_of_shuffles": 0.7937793779377937
+   },
+   {
+    "set": "S048",
+    "record": "BH06345",
+    "paragraph": 5,
+    "words": [
+     1,
+     8,
+     16,
+     28
+    ],
+    "share_of_shuffles": 0.3629362936293629
+   },
+   {
+    "set": "S067",
+    "record": "BH00211",
+    "paragraph": 7,
+    "words": [
+     51,
+     55,
+     61,
+     66
+    ],
+    "share_of_shuffles": 1.0
+   },
+   {
+    "set": "S087",
+    "record": "BH01592",
+    "paragraph": 5,
+    "words": [
+     62,
+     71,
+     83,
+     90
+    ],
+    "share_of_shuffles": 0.15411541154115413
+   }
+  ],
+  "expected": 5.679467946794679
+ },
+ "cues": {
+  "shown": {
+   "length": 0.555,
+   "alphabet": 0.38,
+   "commonness": 0.51,
+   "پ چ ژ گ": 0.5,
+   "ء ؤ ئ آ": 0.49
+  },
+  "on the page only": {
+   "vowel signs": 0.495,
+   "ی or ک": 0.485,
+   "joined و or a preposition": 0.495
+  }
+ },
+ "verdict": "no result: a sorter fell short on folded sets or left more than one set in ten",
+ "answers": {
+  "sorter-1/sorting-01.md": "4b0d6bf420ada055da66b2d4dfec89e65ef0f2482f99a928be866568ba7a661a",
+  "sorter-1/sorting-02.md": "704d76f0249929f372b8d7da4d4ef777e4eae8cb0b178215e04e528ab825a81d",
+  "sorter-1/sorting-03.md": "345be7eff1fc87ba92292313a65fb13f22abf7100d117a74022f8260547b85ff",
+  "sorter-1/sorting-04.md": "d5bbf641a4fd6ddefd39cb6c975ab1f3b056de48c2172f6136957fa3eca96140",
+  "sorter-1/sorting-05.md": "0f8ce2ff6af457ded02480a0690646bbad16ef4f080722aff615c5250321f557",
+  "sorter-1/sorting-06.md": "3c6a12a0d7fbad4b5c710bf3d387682dc179fe8d7a78bc8826242cbf6fa3d20b",
+  "sorter-1/sorting-07.md": "36b5e109fb115d286d54ed3f797ea019515cf534414334dfd617b71379211bd9",
+  "sorter-1/sorting-08.md": "104f16b666392c44750b470ce7a5c9f3129354da95c5b78d7eb9202f4e1cac9c",
+  "sorter-1/sorting-09.md": "c9060a25db65d54e9f7081612e56441143ee16d7cc36b5f655b246c3aa8525bd",
+  "sorter-1/sorting-10.md": "e4a028df0b03cebea8177499ce28f44a6d5852019d8c5b2ffedb17046a6711fd",
+  "sorter-1/sorting-11.md": "22b060e7425bc8529a9e8d71623797b0591c22408d8e42224be1ab7deb2d6c17",
+  "sorter-1/sorting-12.md": "3725476f41399ee0e12aabebd24a857d0f5c0727112d0696fcb117190ade2b1f",
+  "sorter-2/sorting-01.md": "735e6842e39241eae349c1756b132a04473379bd345d239841a13800516f9dfb",
+  "sorter-2/sorting-02.md": "bac552255e97c9fffb11cffa618fb53c12655235da57591bdbe61abf9eb58a59",
+  "sorter-2/sorting-03.md": "63ccb269f6ae2383631b80fce8bd76c7e254b01574b0ce2c65ad4f00ddd4745d",
+  "sorter-2/sorting-04.md": "5d4bd5555266e9fdb567ef72b1f98cb60421a10fc173b56472dfab186cdcf74e",
+  "sorter-2/sorting-05.md": "ca0dd3c7869400f5643165f893d02dfbbfa5815678b26f9e27a7b4d1bae63192",
+  "sorter-2/sorting-06.md": "5d5a4f0483a2d0329f3e13f225590b0974dfc57537f9e72a0a94eb41f145ff9b",
+  "sorter-2/sorting-07.md": "990f9d38fecd522d87e01fe5424fc2f55f8d0a75cd3d1cc6e404a15886df6007",
+  "sorter-2/sorting-08.md": "bfed4c5c4171b495b17e1963702dacd6ece78c4e531a8543c8de662d758c2ba1",
+  "sorter-2/sorting-09.md": "4669023fb6efb0820607c6a9da3b13e366a72436dc21de9b8ff65f991cf6f26e",
+  "sorter-2/sorting-10.md": "21e23bce9847a08102f887699e924873334396319771e9471cf218f70832ef56",
+  "sorter-2/sorting-11.md": "c956920647e58e3f3b2b115ab6277dbd7417a1d81da483d51acf0775b02133e1",
+  "sorter-2/sorting-12.md": "7b99ed99e6fe784d09cdb14dfc9a67965dfade78f98095e29b0fd7b8d0d8e67d",
+  "recaller-1/memory-1-01.md": "2fd25c51911b4ca777a1312d8906f770b3d5ca4515c91fc256d48d2729cd2575",
+  "recaller-1/memory-1-02.md": "5f2844b37bb275dd80d9e9c4006ac6b0109bf081cdd8fbde81ea867412384385",
+  "recaller-1/memory-1-03.md": "e903259dc4be3304f97d780aea9d52d9a9b5c4886f65fe52873272d7577bec89",
+  "recaller-1/memory-2-01.md": "a33e8cd1ef531dab3c4b13dcc419e29b6542d38c004b0768084854350901cc1b",
+  "recaller-1/memory-2-02.md": "441224cbb5a358a9f0921c8a59198deb5f95eb09bf10281c9a59992c894d47f8",
+  "recaller-1/memory-3-01.md": "ad1fc8a9546124e552f7435d031c2efd678cf148698c3b5f925fa4a6c0bacc30",
+  "recaller-2/memory-1-01.md": "8529b365e26dd47fd1e1a4c2bebe84d4ced690425b4a415fb72d12a8eb1499f4",
+  "recaller-2/memory-1-02.md": "8935fdd698ef5d0fe449eeafe61e40384c1c5dbcd417fe471ff260508be8ee3d",
+  "recaller-2/memory-1-03.md": "4b963402498ea91d12186801b9b5e193fb8f52f10b7ead8819cc9105c3c83739",
+  "recaller-2/memory-2-01.md": "33ff6b4741280b9f8890548eb393632f67b98f10151540e493ed245e33b6ab00",
+  "recaller-2/memory-2-02.md": "71288b6f6f6d4d094e915699817aabe28e19f22f63c1dd21191bd11cd578b394",
+  "recaller-2/memory-3-01.md": "ae2c7a25a1840c17adaf528ed1fe72d95b69c40205dea788001181be072a6d59"
+ }
+}
