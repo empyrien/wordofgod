@@ -7,7 +7,7 @@ import re
 import sys
 import unicodedata
 
-from check_base import ONE, SAID, YANI, near, new, pair, runs, same, study, test, true
+from check_base import ONE, SAID, YANI, near, new, pair, runs, same, shared_of, study, test, true
 import fifth_invented as I
 import fifth_runs as R
 import fifth_stats as S
@@ -343,6 +343,21 @@ def other_forms():
 
 
 @test
+def mixed_family():
+    """A family with records of both authors is one work. It votes once, with the author of more of its words."""
+    a, b = new(2)
+    draw = S.Draw("family")
+    spots = {76: a, 99: b, 100: YANI, 109: a, 200: b}
+    s = study(I.record("BB00001", I.page(600, spots, draw), work="BB00001"), I.record("BH00001", I.page(700, spots, draw), work="BB00001"),
+              I.glossary([a, b], "BH90000"), I.glossary([a, b], "BB90000"))
+    same("author", s.t.work_author()[s.t.works.index("BB00001")], "BH")
+    table = T.votes(s, T.Order(s).run()[0])
+    same("one vote from two places", [(s.t.works[v["work"]], v["author"], v["explained_places"], v["explained"]) for v in table],
+         [("BB00001", "BH", 2, ONE)])
+    same("its records are never compared", shared_of(s).sets("explained")[0], [])
+
+
+@test
 def common_beside_rare():
     """If the order means nothing, the score is one half, however common either word is."""
     draw = S.Draw("common beside rare")
@@ -562,8 +577,10 @@ def quotations():
 
 
 def slow_quotations(s, r):
-    """Every quotation by comparing all words of all records two by two, and joining them by the letter of the rule."""
-    keys, out = r.keys, []
+    """Every quotation by comparing all words of all records two by two, and joining them by the letter of the rule.
+
+    Here the runs of possible versions are left out before anything is joined. Also returns how many there were."""
+    keys, out, left_out = r.keys, [], 0
     for a in range(s.t.records):
         rows = set()
         for b in range(s.t.records):
@@ -575,7 +592,9 @@ def slow_quotations(s, r):
                         continue
                     n = r.length(p, q, 0)
                     row = r.sentence(p, q, n) if n >= 12 else None
-                    if row and not r.further(s.t.work[a], s.t.work[b]):
+                    if row and r.further(s.t.work[a], s.t.work[b]):
+                        left_out += 1
+                    elif row:
                         rows.add(row)
         quotes = []                                      # [(first, last, partner), all rows of the quotation]
         while rows:
@@ -596,29 +615,71 @@ def slow_quotations(s, r):
                    2 * len(set(range(x[0], x[1] + 1)) & set(range(lead[0], lead[1] + 1))) >= lead[1] - lead[0] + 1]
             out.append((a, r.token[lead[0]], r.token[lead[1]], lead[1] - lead[0] + 1, r.record_of[lead[2]],
                         r.record_of[fit[0][2]] if fit else None))
-    return sorted(out)
+    return sorted(out), left_out
+
+
+def verse_library(seed):
+    """Sixteen texts that share nine verses, some with a word changed or a و more, most after a word of saying.
+
+    Some also end with one of two set phrases that no word of saying introduces. Two texts with the same phrase may
+    be versions of one text by the plan's rule, so neither can be the other's source."""
+    draw, w = S.Draw("slow runs", seed), new(300)
+    verses = [[w[draw.below(300)] for _ in range(6 + draw.below(20))] for _ in range(9)]
+    phrases_, pages = (new(9, 7600), new(9, 7620)), []
+    for k in range(16):
+        page = []
+        for _ in range(7):
+            page += I.page(3 + draw.below(9), {}, draw)
+            verse = list(verses[draw.below(9) if draw.random() < .8 else 0])
+            if draw.random() < .4:
+                verse[draw.below(len(verse))] = I.FILLER[draw.below(200)]
+            if draw.random() < .3:
+                verse.insert(draw.below(len(verse)), "و")
+            page += ([SAID] if draw.random() < .8 else []) + verse
+        if draw.random() < .6:
+            page += I.page(12, {}, draw) + phrases_[draw.below(2)]
+        pages.append(I.record("BH{:05d}".format(k), page, work="W{:02d}".format(k // 2 if k < 6 else k)))
+    return pages
+
+
+@test
+def remembered_answers():
+    """What is asked about two works does not depend on the direction, on what was asked before, or on eviction."""
+    s, r = runs(*verse_library(0))
+    works = range(len(s.t.works))
+    pairs = [(a, b) for a in works for b in works if a != b]
+
+    def answers(r, pairs):
+        return {(a, b): (r.unannounced(a, b), r.further(a, b), [list(x) for x in r.loosely(a, b)]) for a, b in pairs}
+
+    plain = answers(r, pairs)
+    true("answers of both kinds were met", {x[0] for x in plain.values()} == {x[1] for x in plain.values()} == {True, False})
+    for a, b in pairs:
+        same("both directions", plain[a, b][:2], plain[b, a][:2])
+        lo, hi = s.t.start[s.members[a][0]], s.t.start[s.members[a][-1] + 1]
+        true("the loose stretches are places of the first work", all(lo <= x <= y < hi for x, y in plain[a, b][2]))
+        blank = [i for i in range(lo, hi) if r.blank_at(i, b)]
+        true("and hold every word of an exact run", all(any(x <= i <= y for x, y in plain[a, b][2]) for i in blank))
+    same("four stores apart: one list for each work, and answers for pairs", (
+        sorted(r.places_of), [all(isinstance(name, tuple) for name in r.memo[k]) for k in sorted(r.memo)]), (list(works), [True] * 3))
+    keep = dict(R.KEEP)
+    try:
+        for most in (1, 3):
+            R.KEEP.update(dict.fromkeys(keep, most))
+            small = R.Runs(s)
+            same("asked in another order with {} remembered".format(most), answers(small, pairs[::-1]), plain)
+            true("the bound holds", all(len(x) <= most for x in small.memo.values()) and sorted(small.places_of) == list(works))
+            same("and the quotations stay", small.quotations(), r.quotations())
+    finally:
+        R.KEEP.update(keep)
 
 
 @test
 def slow_and_fast_runs():
     """Runs of all sizes, stock phrases in many works and small changes. Every pair of words is compared."""
-    found = 0
-    for seed in range(3):
-        draw, w = S.Draw("slow runs", seed), new(300)
-        verses = [[w[draw.below(300)] for _ in range(6 + draw.below(20))] for _ in range(9)]
-        pages = []
-        for k in range(16):
-            page = []
-            for _ in range(7):
-                page += I.page(3 + draw.below(9), {}, draw)
-                verse = list(verses[draw.below(9) if draw.random() < .8 else 0])
-                if draw.random() < .4:
-                    verse[draw.below(len(verse))] = I.FILLER[draw.below(200)]
-                if draw.random() < .3:
-                    verse.insert(draw.below(len(verse)), "و")
-                page += ([SAID] if draw.random() < .8 else []) + verse
-            pages.append(I.record("BH{:05d}".format(k), page, work="W{:02d}".format(k // 2 if k < 6 else k)))
-        s, r = runs(*pages)
+    found = versions = related = 0
+    for seed in range(6):
+        s, r = runs(*verse_library(seed))
         for size, held in ((7, r.group), (12, r.long)):
             known = {}
             for a in range(s.t.records):
@@ -629,10 +690,13 @@ def slow_and_fast_runs():
                   if len(known[tuple(r.keys[p:p + size])]) > 1])
         fast = [(q["record"], q["first"], q["last"], q["words"], q["partner"], q["source"] and q["source"]["record"])
                 for q in r.quotations()]
-        slow = slow_quotations(s, r)
+        slow, left_out = slow_quotations(s, r)
         same("slow and fast", sorted(fast), slow)
         found += len(slow)
-    true("enough to compare: {}".format(found), found > 40)
+        versions += len(r.versions)
+        related += left_out
+    true("enough to compare: {} quotations, {} runs with possible versions, {} quotations only from them".format(
+        found, related, versions), found > 40 and related > 40 and versions > 5)
 
 
 # Test 2

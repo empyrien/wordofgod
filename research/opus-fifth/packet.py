@@ -45,6 +45,8 @@ ALL, STRICT = "all items", "without items that may be known or quoted"
 AFTER = ", without those found outside afterwards"
 FLAGS = {"unanswered": "the question for its source was not answered",
          "loose": "four of its words stand close together in both passages, so both may quote it loosely",
+         "copied": "its passages may be two versions of one text, since windows beside them are too much alike or their "
+                   "other words agree in order more than in any set without a common order",
          "familiar": "a reader of its own order called it familiar"}
 
 NO_ANSWER = """
@@ -116,7 +118,7 @@ different things get different numbers. Judge every item by itself.
   A, B, C, D   a whole number from 0 to 4 for each
   assertion    in one sentence, what the largest group asserts, or ""
 """
-COMPARE_FIELDS = tuple(Y.Field(x, low=0, high=4) for x in "ABCD") + (Y.Field("assertion", text=True),)
+COMPARE_FIELDS = tuple(Y.Field(x, low=0, high=4) for x in "ABCD") + (Y.Field("assertion", text=True), Y.Together(*"ABCD"))
 
 PASSAGE_TEXT = """Each item below is a passage from an Arabic or Persian text, typed without punctuation. It begins and ends in the
 middle of the text. Some words stand in double brackets with a number, like ⟦1: … ⟧. Stretch 1 is the text between
@@ -386,7 +388,8 @@ def items(run, source, args):
                 built.append({"kind": kind, "id": i, "places": places[near], "passages": [windows[near], windows[far]],
                               "taken": places["a"] + places["b"], "works": {t.work[data.at[s[x]]] for x in "ab"},
                               "words": [[data.words[w] for w in p["words"]] for p in s["pieces"]],
-                              "unanswered": answers[i] is None, "loose": all(looked[i]["close in the passages"])})
+                              "unanswered": answers[i] is None, "loose": all(looked[i]["close in the passages"]),
+                              "copied": s["copied"]})
                 if kind == "unknown":
                     r = data.at[s[near]]
                     wanted.append((i, t.author[r], t.language[r], [b - a + 1 for a, b in places[near]]))
@@ -397,7 +400,7 @@ def items(run, source, args):
                 r, places = found
                 telling = study.telling[t.author[r]]
                 built.append({"kind": "genuine", "id": "G" + name[1:], "places": places, "passages": passages_of(data, r, places),
-                              "taken": places, "works": {t.work[r]}, "unanswered": False, "loose": False,
+                              "taken": places, "works": {t.work[r]}, "unanswered": False, "loose": False, "copied": False,
                               "words": [[c for c in study.cut[a:b + 1] if telling[c]] for a, b in places]})
         built.sort(key=lambda x: S.digest("item", x["id"]))
 
@@ -427,7 +430,7 @@ def items(run, source, args):
                 seats = sorted(range(3), key=lambda k: S.digest("menu", x["id"], name, k))
                 offered[name] = {"menu": [menu[k] for k in seats], "right": "ABC"[seats.index(0)] if name == "with" else "none"}
             rows[x["item"]] = {"kind": x["kind"], "id": x["id"], "pieces": pieces, "rival": list(x["rival"]), "menus": offered,
-                               "unanswered": x["unanswered"], "loose": x["loose"]}
+                               **{f: x[f] for f in FLAGS if f != "familiar"}}
         out.json("local/items.json", rows)
 
         def show(item, display):
@@ -451,11 +454,11 @@ def items(run, source, args):
 
         out.csv("index/items.csv", ("item", "kind", "id", "record", "pieces", "places", "rival order",
                                     "attested neighbours in the rival", "wrong pieces", "source question unanswered",
-                                    "close together in both passages"),
+                                    "close together in both passages", "passages may be versions of one text"),
                 [(x["item"], x["kind"], x["id"], data.pin(t.record(x["places"][0][0])), len(x["places"]), spot(x["places"]),
                   " ".join(str(k + 1) for k in x["rival"]), x["attested"],
                   " ".join("{}:{}".format(data.pin(t.record(p[0])), spot([p])) for p in x["wrong"]),
-                  "yes" if x["unanswered"] else "", "yes" if x["loose"] else "") for x in built])
+                  *("yes" if x[f] else "" for f in ("unanswered", "loose", "copied"))) for x in built])
         fate = [(i, sequences[i]["class"], "named by the session" if i in named else "found outside" if i in outside else
                  "read" if i in chosen or i in beside else "not needed") for i in unknown + [i for i in false if i in answers]]
         out.csv("index/fate.csv", ("id", "class", "what became of it"), fate)
@@ -491,7 +494,7 @@ def compare(run, source, args):
             own, rival = read[i]["own"], read[i]["rival"]
             chose = {d: after[i][d][0] and after[i][d][0]["answer"] for d in ("with", "without")}
             rows[i] = {
-                "kind": x["kind"], "id": x["id"], "unanswered": x["unanswered"], "loose": x["loose"],
+                "kind": x["kind"], "id": x["id"], **{f: x[f] for f in FLAGS if f != "familiar"},
                 "own": [a and {k: a[k] for k in ("whole", "thought", "familiar", "familiar_from")} for a in own],
                 "rival": [a and {k: a[k] for k in ("whole", "thought", "familiar", "familiar_from")} for a in rival],
                 "familiar": any(a is not None and a["familiar"] == "yes" for a in own),
@@ -791,19 +794,23 @@ def report(run, source, args):
             body += ["Before the last look-up the result was: **{}**. Found afterwards: {}.".format(
                 before[0], ", ".join(sorted(later))), ""]
         body += ["| | Decision | Numbers |", "|---|---|---|",
-                 line("| Test 1, order | {} | {} works, {} left out without a plain place and {} without an explained one, "
-                      "habit {} ({} to {}), p {} |", decided(t1["decision"], t1["because"]), t1["works"],
-                      t1["works_without_plain"], t1["works_without_explained"], t1["habit"], t1["low"], t1["high"], t1["adjusted"]),
-                 line("| Test 2, reading on, the plan's measure | {} | {} works with explained and {} with cited quotations, {} ({} to {}), p {} |",
-                      decided(t2["decision"], t2["because"]), t2["explained_works"], t2["cited_works"], t2["pooled"]["value"],
-                      t2["pooled"]["low"], t2["pooled"]["high"], t2["adjusted"]),
+                 line("| Test 1, order | {} | {} works vote. {} have a place of both kinds, {} lack a scored plain place and {} a scored "
+                      "explained one. Habit {} ({} to {}), p {}, corrected {} |", decided(t1["decision"], t1["because"]), t1["works"],
+                      t1["works_with_a_place_of_both_kinds"], t1["works_without_plain"], t1["works_without_explained"], t1["habit"],
+                      t1["low"], t1["high"], t1["p"], t1["adjusted"]),
+                 line("| Test 2, reading on, the plan's measure | {} | {} works with explained and {} with cited quotations, {} ({} to {}), "
+                      "p {}, corrected {} |", decided(t2["decision"], t2["because"]), t2["explained_works"], t2["cited_works"],
+                      t2["pooled"]["value"], t2["pooled"]["low"], t2["pooled"]["high"], t2["p"], t2["adjusted"]),
                  line("| The same within works and authors | both must agree | {} ({} to {}) |", *(t2["dealt"][k] for k in ("value", "low", "high"))),
                  line("| Test 3, two explanations | {} | in step {} of {}, in plain passages {} of {}, mirrored {}, ratio {} "
                       "({} to {}), nominal p {} |", decided(three, t3["because"]), t3["explained"]["in step"], t3["explained"]["sets"],
                       t3["plain"]["in step"], t3["plain"]["sets"], t3["explained"]["mirrored"], t3["ratio"], t3["low"],
                       t3["high"], t3["p"]), "",
-                 "p is corrected for tests 1 and 2. In brackets stand the 2.5th and 97.5th percentiles. The p of test 3 takes "
-                 "sets for independent that share works, so it is no measure of certainty.", "",
+                 "In brackets stand the 2.5th and 97.5th percentiles, and the upper one decides. A test whose checks failed has no "
+                 "corrected p. The p of test 3 takes sets for independent that share works, so it is no measure of certainty.", "",
+                 line("Read as one-sided limits (95th percentile), the upper limits would be {} in test 1, {} and {} in test 2 and {} "
+                      "in test 3. The plan's words allow both. These decide nothing.", t1["high_one_sided"],
+                      *(t2[k]["high_one_sided"] for k in ("pooled", "dealt")), t3["high_one_sided"]), "",
                  "| Test 2 by author | Works with both kinds | Explained only | Cited only | Difference within works | Between works |",
                  "|---|---|---|---|---|---|"]
         for author, x in t2["authors"].items():
@@ -831,6 +838,13 @@ def report(run, source, args):
             body.append(line("| Test 3, {} | {} | {} |", name, yes(good), "" if x is None else line(
                 "in step {} of {}, plain {} of {}, ratio {}", x["explained in step"], x["explained sets"], x["plain in step"],
                 x["plain sets"], x["ratio"])))
+        for way in C.P.READ_WAYS if load["plant"]["test 2"]["units"] else ():
+            x = shown["plant"]["test 2"][way]
+            body += ["", line(
+                "Ten words in 100 {}: a share of {} of all line words was set. {} stand afterwards, {} were overwritten and {} "
+                "blanked as quoted. {} stood there before and were lost. The plan's measure moved from {} to {}, the other from "
+                "{} to {}.", way, *(x["of every line word"]["10"][k] for k in C.P.ARRIVALS),
+                *(x["mean result"][n][k] for k in ("pooled", "dealt") for n in ("0", "10")))]
         left = fate["fate"]
         body += ["", "| Size of set | Explained, in step | mirrored | all | Plain, in step | mirrored | all |", "|---|---|---|---|---|---|---|"]
         for size, x in t3["by size"].items():

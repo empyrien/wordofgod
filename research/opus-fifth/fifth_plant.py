@@ -23,6 +23,8 @@ TRIALS, SWAPS, LIMITS, FOUND = 100, 999, 199, 80
 ORDER_SHARES, ORDER_NEEDED = (0, 5, 10, 15, 20, 30), 15
 READ_SHARES, READ_NEEDED = (0, 5, 10, 15), 10
 READ_WAYS = ("added", "tried")
+# What became of the planted words, for each word of the lines. "other words lost" stood there before.
+ARRIVALS = ("set", "stand afterwards", "overwritten", "blanked as quoted", "other words lost")
 SENTENCES, WORDS, BACK = 60, 24, 48      # hidden sentences, words in each, how many must come back
 LEAST_WORDS = 6                          # telling words of a hidden sentence. The first eight are used
 NEAR, WIDE, MARGIN = 8, 40, 20           # words between planted words, and before the first in its window
@@ -153,13 +155,14 @@ class Lines:
             if u * len(missing) < chance * len(row["line"]) if way == "added" else u < chance:
                 spot = lo + draw.below(hi - lo + 1)
                 cuts[spot], keys[spot] = c, row["typed"][c]
-                new.append(c)
+                new.append((c, spot))
         if not new:
             return row["scores"]
         found, _ = T.standing(cuts, keys, row["inner"], row["pairs"], row["next_all"] | row["previous_all"])
         if tally is not None:
             tally["set"] += len(new)
-            tally["stand afterwards"] += len(found & set(new))
+            for c, spot in new:
+                tally["stand afterwards" if c in found else "overwritten" if cuts[spot] != c else "blanked as quoted"] += 1
             tally["other words lost"] += len(row["found"] - found)
         return self.scores(row, found)
 
@@ -198,8 +201,7 @@ def plant_lines(study, reading, rows, words, shares=READ_SHARES, trials=TRIALS):
                         held.append(counted[key]["value"])
             found[str(percent)] = n
             size = tally["words of the line"]
-            arrived[str(percent)] = {k: S.share(tally[k], size) if size else None
-                                     for k in ("set", "stand afterwards", "other words lost")}
+            arrived[str(percent)] = {k: S.share(tally[k], size) if size else None for k in ARRIVALS}
             seen[str(percent)] = {k: T.mean(v) if v else None for k, v in values.items()}
         out[way] = {"found": found, "of every line word": arrived, "mean result": seen,
                     "passed": enough_found(found, READ_NEEDED)}

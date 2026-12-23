@@ -51,7 +51,7 @@ FALSE_POOL = 400                               # sequences in no common order th
 COPY = 2                                       # one in two runs of a found stretch: another copy of a passage
 SCALED = {"habit", "low", "high", "high_one_sided", "explained", "plain", "cited", "difference", "value", "ratio",
           "mean habit", "their difference", "difference of these", "expected explained", "expected plain", "common order",
-          "limit"}
+          "limit", "highest without a common order"}
 # The comparisons of test 3. The first is the plan's. The others are cross-checks.
 REGISTERED, OVERLAPPING, WHOLE = "registered", "plain windows that overlap like the others", "followed runs erased whole"
 BESIDE, REWORDED = "without sets beside a pair of windows too much alike", "without sets whose other words share their order"
@@ -427,17 +427,20 @@ ROW_PLACES = (("first", "record"), ("last", "record"), ("end", "record"), ("from
 
 
 def packed_line(data, row):
-    """A row of test 2 with places from 1, for the held file."""
+    """A row of test 2 with places from 1, for the held file.
+
+    They are counted in the row's own record or source. `from` can lie beyond the end of a record, if a quotation
+    stands too near to it, and must not be numbered in the next one."""
     out = dict(row, record=data.pin(row["record"]), source=data.pin(row["source"]))
-    for name, _ in ROW_PLACES:
-        out[name] = None if row[name] is None else data.offset(row[name])
+    for name, home in ROW_PLACES:
+        out[name] = None if row[name] is None else row[name] - data.texts.start[row[home]] + 1
     return out
 
 
 def unpacked_line(data, row):
     out = dict(row, record=data.at[row["record"]], source=data.at[row["source"]])
-    for name, pin in ROW_PLACES:
-        out[name] = None if row[name] is None else data.place(row[pin], row[name])
+    for name, home in ROW_PLACES:
+        out[name] = None if row[name] is None else data.place(row[home], row[name])
     return out
 
 
@@ -466,7 +469,7 @@ def shown_result(result):
                 or key == "mean in step" else shown_result(value)
         elif key in ("p", "adjusted", "p with absent answers against it") and value is not None:
             out[key] = "under 0.00001" if value < S.ONE // 10 ** 5 else S.show(value, 5)
-        elif key in ("pooled", "dealt", "set", "stand afterwards", "other words lost") and isinstance(value, int):
+        elif key in ("pooled", "dealt") + P.ARRIVALS and isinstance(value, int):
             out[key] = S.show(value)
         elif key in SCALED and isinstance(value, int):
             out[key] = "no upper bound" if value >= S.HUGE else "no lower bound" if value <= -S.HUGE else S.show(value)
@@ -527,8 +530,9 @@ def score(run, source, args):
                      "without one source work, one after the other": T.without_each_source(study, scored),
                      "words looked at after a quotation": {
                          kind: {"quotations": len(x), "mean": sum(x) // len(x) if x else None} for kind, x in looked.items()}}
-        result = {"test 1": dict(first, adjusted=adjusted[0], decision=one[0], because=one[1]),
-                  "test 2": dict(second, adjusted=adjusted[1], decision=two[0], because=two[1]),
+        # A test whose checks failed keeps its raw p and has no corrected one.
+        result = {"test 1": dict(first, adjusted=adjusted[0] if good_one else None, decision=one[0], because=one[1]),
+                  "test 2": dict(second, adjusted=adjusted[1] if good_two else None, decision=two[0], because=two[1]),
                   "apart, deciding nothing": apart, "test 2 apart": apart_two}
         out.json("index/result.json", result)
         out.json("index/result_decimals.json", shown_result(result))
@@ -579,7 +583,7 @@ def sequence_rows(source, data, shared, sets):
                     "at": {"a": [data.offset(w[1]) for w in chosen], "b": [data.offset(w[2]) for w in chosen]},
                     "all words": [study.cuts[c] for c in T3.telling_words(shared, s, made, side)],
                     "a": data.pin(s["a"]), "b": data.pin(s["b"]), "start_a": data.offset(s["start_a"]),
-                    "start_b": data.offset(s["start_b"]), "beside": s["beside"], "common order": s["common order"],
+                    "start_b": data.offset(s["start_b"]), "copied": s["copied"], "common order": s["common order"],
                     "quoted words in the passages": erased,
                     "pieces": [{"a": [data.offset(i) for i in p["a"]], "b": [data.offset(i) for i in p["b"]],
                                 "words": [study.cuts[c] for c in p["words"]],
@@ -607,7 +611,9 @@ def sets(run, source, args):
         result = T3.compare(rows, before)
         # Words other than those of the set: more order in common than 95 in 100 of the sets without any order have.
         usual = sorted(s["common order"] for s in rows if s["status"] == "neither")
-        limit = usual[min(len(usual) - 1, len(usual) * 95 // 100)] if usual else S.ONE
+        limit, highest = (usual[min(len(usual) - 1, len(usual) * 95 // 100)], usual[-1]) if usual else (S.ONE, S.ONE)
+        for s in rows:                                   # two versions of one text rather than two explanations?
+            s["copied"] = s["beside"] or s["common order"] > highest
         others = {BESIDE: T3.plain_verdict([s for s in rows if not s["beside"]]),
                   REWORDED: T3.plain_verdict([s for s in rows if s["common order"] <= limit])}
         for analysis in (OVERLAPPING, WHOLE):
@@ -621,8 +627,10 @@ def sets(run, source, args):
             x["works"] = [data.texts.works[w] for w in x["works"]]
         result.update(decision=decision[0], because=decision[1], counts=first == "support",
                       **{"cross-checks": others, "agree with support": agreed,
-                         "order shared by the other words": {"limit": limit, "sets above it": {
-                             kind: sum(s["kind"] == kind and s["common order"] > limit for s in rows) for kind in T3.KINDS}}})
+                         "order shared by the other words": {"limit": limit, "highest without a common order": highest, "sets above the limit": {
+                             kind: sum(s["kind"] == kind and s["common order"] > limit for s in rows) for kind in T3.KINDS}},
+                         "sets that may join two versions of one text": {
+                             kind: sum(s["kind"] == kind and s["copied"] for s in rows) for kind in T3.KINDS}})
         found = sequence_rows(source, data, shared, [s for s in rows if s["kind"] == "explained"])
         digest = out.json("local/sequences.json", found)
         works = data.texts.works

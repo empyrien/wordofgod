@@ -499,7 +499,15 @@ def planted_lines():
     # A later word can take the spot of an earlier one. The loss is counted.
     small, tally = dict(row, inner=(row["inner"][0], row["inner"][0])), Counter()
     lines.planted(small, 1, S.Draw("crowded"), "added", tally)
-    same("four words on one spot", (tally["set"], tally["stand afterwards"]), (len([c for c in row["line"] if c not in row["found"]]), 1))
+    n = len([c for c in row["line"] if c not in row["found"]])
+    same("{} words on one spot".format(n), (tally["set"], tally["stand afterwards"], tally["overwritten"], tally["blanked as quoted"]), (n, 1, n - 1, 0))
+    # A word that lands beside its neighbour of the line is blanked. That loss is counted apart.
+    x, c = usable[0], row["line"][0]
+    i = next(i for i in range(x["source_last"] + 1, x["source_last"] + T.LINE) if s.cut[i] == c)
+    beside, tally = dict(row, cuts=list(row["cuts"]), keys=list(row["keys"]), line=[c], inner=(row["inner"][0], row["inner"][0])), Counter()
+    beside["cuts"][row["inner"][0] + 1], beside["keys"][row["inner"][0] + 1] = s.cut[i + 1], s.key[i + 1]
+    lines.planted(beside, 1, S.Draw("beside"), "added", tally)
+    same("blanked", (tally["set"], tally["stand afterwards"], tally["blanked as quoted"]), (1, 0, 1))
     trial = {v["work"]: v for v in lines.trial(100, 1)[0]}
     dealt = lines.deal(S.Draw("plant", "lines", "added", 100, 1))
     for (w, old), kind in dealt.items():

@@ -5,9 +5,11 @@ One prompt file is one session. Its reply is a JSON file of the same name:
 A reader who cannot answer an item returns {"id": "K07", "answered": false} and nothing else for it. That is kept as
 an absent answer and never left out of a denominator.
 
-Every reply is stored as it came before it is checked. The first valid answer to an item stands for good. If
-something is missing, doubled, unknown or of the wrong kind, the stage stops and lists every problem. The same prompt
-may then be answered again in a fresh session, but only the items that had no valid answer are taken from it.
+Every reply is stored as it came before it is checked. What was answered validly stands for good, field by field, so
+that a missing reason cannot be used to change a "no". Fields that only make sense together, such as "known" and its
+source, or the four numbers of a comparison, stand or fall together. If something is missing, doubled or of the wrong
+kind, the stage stops and lists every problem. The same prompt may then be answered again in a fresh session, but
+only what had no valid answer is taken from it. An item that nobody asked for is listed as a problem and ignored.
 """
 from hashlib import sha256
 import json
@@ -28,14 +30,14 @@ NO_ANSWER = '"answered": false'
 class Field:
     """One field of a reply: a choice, a whole number between limits, a list of choices, or text."""
 
-    def __init__(self, name, choices=None, low=None, high=None, text=False, filled=False, many=None, length=None,
-                 optional=False):
+    def __init__(self, name, choices=None, low=None, high=None, text=False, filled=False, many=None, length=None):
         self.name, self.choices, self.low, self.high = name, choices, low, high
-        self.text, self.filled, self.many, self.length, self.optional = text, filled, many, length, optional
+        self.text, self.filled, self.many, self.length = text, filled, many, length
+        self.names = (name,)
 
     def problems(self, item):
         if self.name not in item:
-            return [] if self.optional else ["lacks '{}'".format(self.name)]
+            return ["lacks '{}'".format(self.name)]
         problem = self._problem(item[self.name])
         return ["'{}' {}".format(self.name, problem)] if problem else []
 
@@ -55,17 +57,48 @@ class Field:
         return None
 
 
+class Together:
+    """Fields that stand or fall together."""
+
+    def __init__(self, *names):
+        self.names = names
+
+    def problems(self, item):
+        return []
+
+
 class Needs:
-    """If a field has a certain value, other text fields may not be empty."""
+    """If a field has a certain value, other text fields may not be empty. They stand or fall with it."""
 
     def __init__(self, name, value, *filled):
-        self.name, self.value, self.filled = name, value, filled
+        self.name, self.value, self.filled, self.names = name, value, filled, (name,) + filled
 
     def problems(self, item):
         if item.get(self.name) != self.value:
             return []
         return ["'{}' may not be empty if '{}' is {}".format(f, self.name, self.value)
                 for f in self.filled if not isinstance(item.get(f), str) or not item[f].strip()]
+
+
+def units(fields):
+    """The rules of an item, sorted into groups of fields that stand or fall together: [(names, rules)]."""
+    out = []
+    for rule in fields:
+        names, rules = set(rule.names), [rule]
+        for held in [x for x in out if x[0] & names]:
+            out.remove(held)
+            names, rules = names | held[0], held[1] + rules
+        out.append((names, rules))
+    return out
+
+
+def complete(answer, fields):
+    """Is an item absent, or are all its fields there?"""
+    return answer is None or not lacking(answer, fields)
+
+
+def lacking(answer, fields):
+    return [f.name for f in fields if isinstance(f, Field) and f.name not in answer]
 
 
 def _pairs(found):
@@ -78,7 +111,7 @@ def _pairs(found):
 
 
 def check(data, session, ids):
-    """({id: answer, or None if absent}, problems) of one reply. ids: {id: fields}. Only faultless items are returned."""
+    """({id: its valid fields, or None if absent}, problems) of one reply. ids: {id: fields}."""
     try:
         reply = json.loads(data.decode("utf-8"), object_pairs_hook=_pairs)
     except ValueError as error:                          # also bytes that are no UTF-8
@@ -97,15 +130,16 @@ def check(data, session, ids):
             continue
         seen.add(name)
         if item.get("answered", True) is not True:
-            problems = [] if item["answered"] is False and set(item) == {"id", "answered"} else \
-                ["has an answer and \"answered\": false. Only one of them can stand"]
-            answer = None
-        else:
-            problems, answer = [p for f in ids[name] for p in f.problems(item)], item
-        if problems:
+            if item["answered"] is False and set(item) == {"id", "answered"}:
+                good[name] = None
+            else:
+                wrong.append("{} has an answer and \"answered\": false. Only one of them can stand".format(name))
+            continue
+        for names, rules in units(ids[name]):
+            problems = [p for rule in rules for p in rule.problems(item)]
             wrong += ["{} {}".format(name, p) for p in problems]
-        else:
-            good[name] = answer
+            if not problems:
+                good.setdefault(name, {}).update((k, item[k]) for k in sorted(names) if k in item)
     wrong += ["{} is missing. A reader without an answer writes \"answered\": false".format(name)
               for name in sorted(set(ids) - seen)]
     return good, wrong
@@ -115,7 +149,8 @@ def collect(run, stage, folder, expected):
     """Take the replies of a folder. expected: session -> {id: fields}.
 
     Returns (session -> {id: answer or None}, rows for an index of all attempts, {file name: bytes} of all attempts).
-    Without any session no folder is needed.
+    Attempts are read in the order they came. A field that has a valid answer is not taken again. If a later attempt
+    says that an unfinished item cannot be answered, the item is absent. Without any session no folder is needed.
     """
     if not expected:
         return {}, [], {}
@@ -131,16 +166,30 @@ def collect(run, stage, folder, expected):
         raise Stop("This stage needs the readers' replies (--replies).")
     answers, rows, raw, wrong = {}, [], {}, []
     for session in sorted(expected):
-        held, last = {}, ["no reply file"]
+        ids, held, last = expected[session], {}, ["no reply file"]
         for n, data in run.replies(stage, session):
-            good, last = check(data, session, expected[session])
-            new = [name for name in sorted(good) if name not in held]
-            held.update((name, good[name]) for name in new)
-            rows.append((session, n, sha256(data).hexdigest(), len(expected[session]), len(good), len(new), len(last)))
+            good, last = check(data, session, ids)
+            taken = 0
+            for name in sorted(good):
+                if name in held and complete(held[name], ids[name]):
+                    continue
+                if good[name] is None:
+                    held[name] = None
+                    taken += 1
+                else:
+                    mine = held.setdefault(name, {})
+                    new = {k: v for k, v in good[name].items() if k not in mine}
+                    mine.update(new)
+                    taken += bool(new)
+            rows.append((session, n, sha256(data).hexdigest(), len(ids), sum(complete(x, ids[i]) for i, x in good.items()),
+                         taken, len(last)))
             raw["{}.{}.json".format(session, n)] = data
         answers[session] = held
-        if set(expected[session]) - set(held):
-            wrong += ["{}: {}".format(session, p) for p in last or ["the last reply is faultless but too short"]]
+        open_ = [name for name in sorted(ids) if name not in held or not complete(held[name], ids[name])]
+        if open_:
+            wrong += ["{}: {}".format(session, p) for p in last]
+            wrong.append("{}: still open: {}".format(session, " ".join(
+                name + ("" if name not in held else " ({})".format(", ".join(lacking(held[name], ids[name])))) for name in open_)))
     if strange:
         wrong.append("Files that belong to no session of this stage: " + ", ".join(strange))
     if wrong:
@@ -152,7 +201,8 @@ def keep(out, rows, raw):
     """Seal every attempt as it came, rejected ones too, and a table of them."""
     for name in sorted(raw):
         out.raw("local/replies/" + name, raw[name])
-    out.csv("index/replies.csv", ("session", "attempt", "sha256", "items", "valid answers", "answers taken", "problems"), rows)
+    out.csv("index/replies.csv", ("session", "attempt", "sha256", "items", "faultless answers",
+                                  "items for which something was taken", "problems"), rows)
 
 
 def codes(n, *name):

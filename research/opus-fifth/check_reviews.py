@@ -96,6 +96,12 @@ def review_sources():
         a, c = ([I.FILLER[1]] + ([SAID] if k == 0 else []) + b + [I.FILLER[k + 2]] + new(2, 6350) + I.page(30, {}, S.Draw("tail", k)) for k in (0, 1))
         s, r = runs(I.record("BH00000", a), I.record("BH00001", c))
         same("{} in a row".format(ten), [(q["words"], q["source"]["record"]) for q in r.quotations()], wanted)
+    # Two words of saying near the beginning: the last one after which twelve words agree opens the sentence.
+    five, long = new(5, 6370), new(11, 6380)
+    for tail, wanted in ((long, 17), (long + new(1, 6399), 12)):
+        a, c = ([I.FILLER[k]] + [SAID] + five + [SAID] + tail + I.page(20, {}, S.Draw("two sayings", k)) for k in (0, 1))
+        s, r = runs(I.record("BH00000", a), I.record("BH00001", c))
+        same("{} words after the second".format(len(tail)), [q["words"] for q in r.quotations()], [wanted] * 2)
     # A word more in one text must not move the sentence of the other.
     u = new(2, 6400)
     s, r = runs(I.record("BH00000", u + [SAID] + V + [I.FILLER[1]]), I.record("BH00001", [I.FILLER[2]] + u + V + [I.FILLER[3]]))
@@ -450,7 +456,8 @@ def review_readers():
     blank = dict(A.reading("statement", 4, " "), id="AA01")
     reply = json.dumps({"session": "s", "items": [blank]}).encode()
     good, wrong = Y.check(reply, "s", {"AA01": packet.READ_FIELDS})
-    same("a blank translation", (good, wrong), ({}, ["AA01 'translation' may not be empty"]))
+    same("a blank translation leaves the item open", (Y.lacking(good["AA01"], packet.READ_FIELDS), wrong),
+         (["translation"], ["AA01 'translation' may not be empty"]))
     reply = json.dumps({"session": "s", "items": [{"id": "AA01", "known": "yes", "source": "", "words": "x"}]}).encode()
     same("a source without a name", Y.check(reply, "s", {"AA01": packet.SOURCE_FIELDS}), ({}, ["AA01 'source' may not be empty if 'known' is yes"]))
     ok = ("support", "support", "support")

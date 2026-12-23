@@ -141,7 +141,9 @@ def library(works=70, short=48, ordered=True, carried=1, seed="library"):
 def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
     """Yield as many records and words as the archives have. Word frequencies fall as in ordinary prose, each work has its
     own favourite words and two of 300 subjects that others share, and stock phrases, verses and explanation
-    words are strewn in generously. Shared subjects are what makes test 3 slow."""
+    words are strewn in generously. Shared subjects are what makes test 3 slow. What makes quotations slow are
+    sentences that stand in very many places: one verse is quoted in about 1,200 records, and three closing formulas
+    stand in about 1,000 records each."""
     rnd = random.Random(seed)
     types = 160000
     names = [word(n) for n in range(types)]
@@ -150,6 +152,7 @@ def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
     verses = [rnd.choices(names, cum_weights=weights, k=rnd.randint(12, 40)) for _ in range(3000)]
     subjects = [[names[rnd.randrange(1500, 40000)] for _ in range(120)] for _ in range(300)]
     marks = ["يعني", "معناه", "معنى آن", "المراد به", "مقصود از", "معنى", "تفسير", "تأويل"]
+    famous, closings = ([rnd.choices(names, cum_weights=weights, k=20) for _ in range(3)] for _ in range(2))
     for author, number, total in authors:
         sizes = [rnd.paretovariate(1.1) for _ in range(number)]
         big = sum(sizes)
@@ -173,6 +176,13 @@ def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
                 text[at:at + len(run) + 1] = ([SAID] if rnd.random() < 0.8 else []) + run
             for _ in range(size // 700 + (rnd.random() < size % 700 / 700)):
                 text[rnd.randrange(len(text))] = marks[rnd.randrange(len(marks))]
+            if size > 60:
+                u = rnd.random()
+                if u < .14:                              # the first verse in one record of ten, the others in one of fifty
+                    at = rnd.randrange(size - 25)
+                    text[at:at + 21] = [SAID] + famous[0 if u < .1 else 1 if u < .12 else 2]
+                if rnd.random() < .25:
+                    text[size - 20:size] = closings[rnd.randrange(3)]
             text = " ".join(text[:size]).split()[:size]
             cuts = [text[i:i + 120] for i in range(0, len(text), 120)]
             yield record("{}{:05d}".format(author, k + 1), cuts, language=LANGUAGES[k % 3])

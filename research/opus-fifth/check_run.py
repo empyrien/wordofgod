@@ -41,6 +41,9 @@ def loader():
     commentary.contents = lambda folder, name: iter(files[name])
     commentary.paragraphs = lambda raw: raw.split("\n\n")
     research, modules, path = X.RESEARCH, {n: sys.modules.get(n) for n in ("inclusion", "commentary")}, list(sys.path)
+    # The loader puts these folders on the path, two of them in front. The rehearsal imports study and packet after that.
+    same("no module there has the name of one of these programs", [p.name for name in (
+        "all-records", "partial-inventory", "blind", "order-clues") for p in sorted((research / name).glob("*.py")) if (X.HERE / p.name).exists()], [])
     with tempfile.TemporaryDirectory() as folder:
         table = Path(folder) / "partial-inventory"
         table.mkdir()
@@ -194,8 +197,7 @@ def seals():
 # Replies
 
 FIELDS = (Y.Field("answer", choices=("yes", "no")), Y.Field("rate", low=0, high=4), Y.Field("why", text=True),
-          Y.Field("parts", many=("1", "2"), length=2), Y.Field("note", text=True, optional=True),
-          Y.Field("words", text=True, filled=True), Y.Needs("answer", "yes", "why"))
+          Y.Field("parts", many=("1", "2"), length=2), Y.Field("words", text=True, filled=True), Y.Needs("answer", "yes", "why"))
 
 
 @test
@@ -237,7 +239,6 @@ def replies():
             ("yes without a reason", "'why' may not be empty if 'answer' is yes", (other, dict(good, why="")), {}),
             ("a list too short", "must be a list of 2", (other, dict(good, parts=["1"])), {}),
             ("a list with something else", "may only hold", (other, dict(good, parts=["1", "3"])), {}),
-            ("an optional field of the wrong kind", "must be text", (other, dict(good, note=1)), {}),
             ("an answer and no answer", "Only one of them can stand", (other, dict(good, answered=False)), {}),
             ("answered: no", "Only one of them can stand", (other, {"id": "AA01", "answered": "no"}), {}),
             ("cut off", "not readable as JSON", (), {"text": '{"session": "s-1", "items": [{"id": "AA01"'}),
@@ -248,6 +249,9 @@ def replies():
             ("a wrong file name", "no reply file", (good, other), {"name": "s1"})):
         stops(what, words, read, *items, **named)
     same("no without a reason is fine", read(other, dict(good, answer="no", why=""))[0]["s-1"]["AA01"]["answer"], "no")
+    # An invented item beside all that was asked for does no harm. It is listed as a problem and not returned.
+    found, rows, _ = read(good, other, dict(good, id="ZZ99"))
+    same("an unknown item more", (sorted(found["s-1"]), rows[0][3:]), (["AA01", "AA02"], (2, 2, 2, 1)))
     try:
         read(good, good, dict(good, id="ZZ99"))
     except X.Stop as error:
@@ -273,20 +277,40 @@ def first_answers_stand():
             (box / "s-1.json").write_text(json.dumps({"session": "s-1", "items": list(items)}))
 
         send(good, dict(good, id="AA02", rate=9))
-        stops("one fault", "Valid answers are kept", Y.collect, run, "places", box, ids)
+        stops("one fault", "still open: AA02 (rate)", Y.collect, run, "places", box, ids)
         same("the raw reply is stored although it was refused", [n for n, _ in run.replies("places", "s-1")], [1])
         stops("the same reply again is no new attempt", "whole number", Y.collect, run, "places", box, ids)
         same("still one", len(run.replies("places", "s-1")), 1)
-        send(dict(good, answer="yes", why="second"), dict(good, id="AA02", rate=2))
+        # The second attempt would turn both answers round. Only the missing number is taken from it.
+        send(dict(good, answer="yes", why="second"), dict(good, id="AA02", answer="yes", why="second", rate=2))
         found, rows, raw = Y.collect(run, "places", box, ids)
-        same("first valid answers", [(found["s-1"][i]["answer"], found["s-1"][i]["rate"]) for i in ("AA01", "AA02")], [("no", 1), ("no", 2)])
-        same("table of attempts", [r[1:2] + r[3:] for r in rows], [(1, 2, 1, 1, 1), (2, 2, 2, 1, 0)])
+        same("first valid answers", [tuple(found["s-1"][i][k] for k in ("answer", "why", "rate")) for i in ("AA01", "AA02")],
+             [("no", "first", 1), ("no", "first", 2)])
+        same("table of attempts", [r[1:2] + r[3:] for r in rows], [(1, 2, 1, 2, 1), (2, 2, 2, 1, 0)])
         same("both are sealed", sorted(raw), ["s-1.1.json", "s-1.2.json"])
         send(dict(good, answer="yes"), dict(good, id="AA02", answer="yes"))
         same("a third reply changes nothing", Y.collect(run, "places", box, ids)[0], found)
         true("every attempt is in the log", (run.folder / "log.txt").read_text().count("reply s-1 attempt") == 3)
         # An item answered twice in one reply has no valid answer there.
         same("twice", Y.check(json.dumps({"session": "s", "items": [good, dict(good, answer="yes", why="x")]}).encode(), "s", {"AA01": FIELDS})[0], {})
+
+        # What only makes sense together is asked again together: a "yes" without its reason, and the numbers of a comparison.
+        def again(name, fields, *attempts):
+            for item in attempts:
+                (box / "s-1.json").write_text(json.dumps({"session": "s-1", "items": [dict(item, id="AA01")]}))
+                try:
+                    out = Y.collect(run, name, box, {"s-1": {"AA01": fields}})[0]["s-1"]["AA01"]
+                except X.Stop:
+                    out = "open"
+            return out
+
+        same("yes without a source", again("known", packet.SOURCE_FIELDS, {"known": "yes", "source": "", "words": ""},
+                                           {"known": "no", "source": "", "words": ""}), {"known": "no", "source": "", "words": ""})
+        same("numbers of two readers are not mixed", again("numbers", packet.COMPARE_FIELDS, {"A": 1, "B": 1, "C": 2, "D": 7, "assertion": "x"},
+                                                           {"A": 3, "B": 3, "C": 1, "D": 1, "assertion": "y"}),
+             {"A": 3, "B": 3, "C": 1, "D": 1, "assertion": "x"})
+        same("a later non-answer closes an open item", again("closed", FIELDS, dict(good, rate=9), {"answered": False}), None)
+        same("but not a finished one", again("finished", FIELDS, good, {"answered": False})["why"], "first")
 
 
 @test
@@ -448,7 +472,7 @@ def further_reader():
 def judged_rows(**read):
     """Items by kind: (number, how many read, how many more might have read)."""
     return [{"kind": k, "id": "{}{}".format(k[0], i), "reads": i < x, "might_read": i < x + m, "passes": k == "unknown" and i < x,
-             "unanswered": False, "loose": False, "familiar": False} for k, (n, x, m) in read.items() for i in range(n)]
+             **dict.fromkeys(packet.FLAGS, False)} for k, (n, x, m) in read.items() for i in range(n)]
 
 
 @test
@@ -736,14 +760,26 @@ def from_beginning_to_end():
 
 @test
 def test_two_rows():
-    """A row of test 2 comes back from its file as it was, also if the words looked at end with the record."""
-    data = counting.Texts(invented(*I.library()))
-    ends = 0
-    reading = counting.T.ReadingOn(data.study, data.runs)
-    for row in reading.rows(data.quotes):
-        same("there and back", counting.unpacked_line(data, json.loads(json.dumps(counting.packed_line(data, row)))), row)
-        ends += row["to"] is not None and row["to"] == data.texts.start[row["record"] + 1] - 1
-    true("some end with the record", ends > 0)
+    """A row of test 2 comes back from its file as it was, also if it ends with its record or too near to the end.
+
+    The last case was found by the rehearsal at full size: 30 words after the quotation, so that word 61 would lie
+    in the next record."""
+    draw, sentence = S.Draw("near the end"), new(14, 6000)
+    short = [I.record("BH00001", I.page(40, {}, draw) + [SAID] + sentence + I.page(30, {}, draw)),
+             I.record("BH00002", I.page(60, {}, draw) + sentence + I.page(60, {}, draw))]
+    seen = Counter()
+    for library in (I.library(), (short, ())):
+        data = counting.Texts(invented(*library))
+        reading = counting.T.ReadingOn(data.study, data.runs)
+        for row in reading.rows(data.quotes):
+            packed = json.loads(json.dumps(counting.packed_line(data, row)))
+            same("there and back", counting.unpacked_line(data, packed), row)
+            last = data.texts.start[row["record"] + 1] - 1
+            seen["ends with the record"] += row["to"] is not None and row["to"] == last
+            if row["from"] is not None and row["from"] > last:
+                seen["beyond the end"] += 1
+                same("numbered in its own record", packed["from"], packed["end"] + 61)
+    true("both cases were met: {}".format(dict(seen)), min(seen["ends with the record"], seen["beyond the end"]) > 0)
 
 
 @test
@@ -865,16 +901,15 @@ def large():
         print("ok     {} ({:.0f} s)\n".format(name, time.time() - start), flush=True)
 
 
-def show(items=2):
-    """What readers and the coordinator would see: the beginning of one prompt of each kind, and the results."""
+def show(items=1):
+    """What readers and the coordinator would see: the first item of one prompt of each kind, and the results."""
     with tempfile.TemporaryDirectory() as folder:
         run = full_trial(Trial(folder, I.library()))[0].run
         for stage, name in (("census", "places-1"), ("sources", "sources-01"), ("items", "read-01"), ("items", "next-01"),
                             ("compare", "compare-01"), ("stories", "passages-01")):
             parts = re.split(r"^([A-Z]{2}\d{2})$", (run.path(stage) / "prompts" / (name + ".txt")).read_text(encoding="utf-8"), flags=re.M)
             print("==== {} ====\n{}\n[...]\n{}".format(name, "".join(parts[:1 + 2 * items]).rstrip(), "{" + parts[-1].split("\n{", 1)[-1]))
-        for stage, name in (("census", "counts.json"), ("sets", "result_decimals.json"), ("lookup", "result.json"),
-                            ("items", "result.json"), ("evaluate", "readings.csv"), ("report", "report.md")):
+        for stage, name in (("census", "counts.json"), ("items", "result.json"), ("compare", "replies.csv"), ("report", "report.md")):
             print("==== {}, {} ====\n{}".format(stage, name, (run.path(stage) / "index" / name).read_text(encoding="utf-8")))
         print("==== log ====\n{}".format((run.folder / "log.txt").read_text(encoding="utf-8")))
 
