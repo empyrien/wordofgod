@@ -3,7 +3,6 @@ No original images are included. Coordinates are measured on the source JPEG,
 in pixels from the top left. The black text itself is not redrawn.
 """
 from pathlib import Path
-from PIL import Image
 from hashlib import sha256
 import json
 from math import hypot
@@ -37,6 +36,7 @@ def at(k,j):
 
 
 def strip(im,k,rev=False):
+    from PIL import Image
     x,y,c,d,length=line(k)
     pad,h=117,237
     size=round(length)+2*pad,2*h
@@ -52,6 +52,7 @@ CHECKS=[
 
 
 def frame(root,k):
+    from PIL import Image
     if k<5:
         with Image.open(root/"protection.jpg") as im:
             return strip(im.convert("RGB"),k)
@@ -73,6 +74,7 @@ def allocated():
 
 
 def display(img,k):
+    from PIL import Image
     if k<6:
         # Enlarged overlapping halves on separate rows, for the sole purpose of inspecting ink.
         if k==5:
