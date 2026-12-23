@@ -1,0 +1,3337 @@
+{
+ "inputs": {
+  "w10r1g01": "2e57289e845f055da7075856dfce497494d8468719fb365ef7f5f2ee6766d1c7",
+  "w10r1g02": "2e451b4c3d968b6345643729922c2242857c846989e6562c3fad8b95223efd26",
+  "w10r1g03": "68d73062a12539e5f1dce8ba8500553542cf3e6543ccf76b9011246fec67b567",
+  "w10r1g04": "b92cb2061f91048c9b41d873afd7ffbf3ee8c4182412035162b37a64d4dd6001",
+  "w10r1g05": "8a1c4f3ec4628becaaaac4ddb47b97857ad02a75143f5e72247d654b30e1c2ab",
+  "w10r1g06": "5138918a3643e8ea82ccba2edea159832ebbd63092487037526e86d9c08f3717",
+  "w10r1g07": "ae3ebfa5e1b5b75e74453716ad483b77086619de1664f8db1481bacc6f583550",
+  "w10r1g08": "5da438e9bf47d4f9f0034364f49f34e82c39450e2036b38eaf76cd63b412838a",
+  "w10r2g01": "887c7818b99a088965d6ce43e4691dde5561fee8fc8b75b54d45a1a4a0ec1c43",
+  "w10r2g02": "0f3c27cf3a6d6dfc3f0fef1cb26318160a3ec1c56fae6ae06ed3990712e519fd",
+  "w10r2g03": "b31c71a5e3a5c2b1c8c09eb928f89a587e9358ae95f0559fd07f15c0d3d926c2",
+  "w10r2g04": "9f3497a4dca8ab404da8b3d1ac8772c8c660836303327a51fb95147f2c3eba71",
+  "w10r2g05": "30cff6189f7399905a3d184bc67d182925af27d19bf7f84aa396a89848af0a66",
+  "w10r2g06": "c4345c31d32cdc93650d0912dde0f771982f6fb735de86a73d04097ddd41215d",
+  "w10r2g07": "f3a3006b6852e86db2fe009081a51433719bc3f923d708f80dc41666d53f0cd9",
+  "w10r2g08": "9a1b7b92501ef31d7fc63b82e3dccc2182f8d0aacde1643a8eca4cf01b8abc8d",
+  "w32r1g01": "9c05783d36c3b2e7370345c1c4d73210e733247762ca85960f5c80294c35e78d",
+  "w32r1g02": "7eb5b19ae49503c573224c0c208692fe4b277b2168e278e2d230528526d76bab",
+  "w32r1g03": "5c01f7def90949d78309db69a6c6875b5b4fea7ccd0091e3174d8ff700134158",
+  "w32r1g04": "864179455989c906c9ad3c311c713eab0437fb9551bb393a9f77391f72b39650",
+  "w32r1g05": "ae9650faff11e75696915e3a25ba93a65f702946453f7152bd8bf63f64cacf49",
+  "w32r1g06": "8d3ab16b65331cd34d343e41b361089172c77d3850b8a8770c5986c2d817149d",
+  "w32r1g07": "1cb518b744de103b587030fce8f8f2b20cdd0c4b1572455caa2c315ac1d29e2c",
+  "w32r1g08": "f85627ac113c04af3023d42bb54d68130bc0ed70dc6e4081087104e471686202",
+  "w32r2g01": "ab1bdc777f72f6e994dfe73c3a4d535650aff91d3672e40d53af7d3076ef7736",
+  "w32r2g02": "2ca9cece0a32f44ad1c86965c7ef2f169ee0b165187e7f5ae7cadaa4dbd0bc07",
+  "w32r2g03": "523b5e819bdace29f3358ab481f49673da83971a4a15d7d086d7dce9129b63a5",
+  "w32r2g04": "ce77a2ef50cae0d5588bc7853272f29d60a1b9c32ac1cf1b7debdcc10abe6b58",
+  "w32r2g05": "31de5d6bba1ea08ef7e800dfae2ce212b91a5f5321cb5d8a9b1e8ef003ff5b45",
+  "w32r2g06": "87003cfeb7243bf5af07ba426783515c74540f8a5fca6261276125c1b000dd1e",
+  "w32r2g07": "cdf4a165065f117a1b8ae1f3e5b9d2852eaa2ebdbe44308ad7029b46e7f0e8c9",
+  "w32r2g08": "16a31c306709e5a7c99e2ee2b147b928b32a683b75f7c5ca9322287746f59478"
+ },
+ "outcome": "missed",
+ "rows": {
+  "00065dbd8bb3b16867e2eab00ab2cfdbc53d3c828be5192265ae79e2d434d768": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00066d849477a9bf389c8aad034cb068cdf3b47495ee429e1ef64d7879f25ea4": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "0007e738019e9848cd7c30cbfae125f52495b42603c287d9f7674ba624d3c31c": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "000f4109b2f743210fd0cf2dadce87bc7aecde55150a42c484735512b50f05c4": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00147da389b5f77a2fe720f5a40c2facf79dfae6e2d1394ecc4830454eb9b2d9": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "001498337ef54a571a8d1187702f20a7570a84848addd854514e8e2083d648c8": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00171df39f6fffdd641e01811cb5b69ac69697b222e4f6471715387c259c6af2": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "0017316b2d191648936cc219bc944f676795514bd1b30a2ba12f5a8033fd3457": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00291211cdcafa327a58ed66f02ef6bcb211174cbbe54e75fcca7d53df189514": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "0031c0cc69c37268d21c9e5cd2879ca09f8371edb1a117ef9ee10e323aa21278": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "003bd10bb3a66547e3776b2226bedb9f8ff2116ab540c8d357428d06b5e68a2a": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "003cb02bfb5bf3dc5afea35dd45583ec13aa412f3a3d9ff2e5734737eecb8140": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00400e327a2b7e3afa18e3485b16fb484588d0059807c8f46db87e440c8d1fbc": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00438ff4e68253a16cd9e8ad9cf039ba5f49cbd444a5a15bd81e972a9e7ddaa8": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g04",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g04",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g08",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g01",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00452b8e65b0fcdaf0d4cc2c17cde1a55bbbec2e0deb8576e234949bb1c76ea9": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "005d98a69b158f13c3da7ccb60c36b7a967e2901446dc6800acc2ee2cfaa47af": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "006006525844de5afb53e650a02b29dea91da6ff1f9118680b5955673dc6c154": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "00683dbc72e155dfa4dae3f135f159106a696db1de001876382e5c40d0822f29": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "006979e051560ae95211da8b08f77d20034b3ebef1f82ae5bb301a0ab75a43d6": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "uncertain"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "007e1893e9b9e43ef00051c9e61af2de45dc8a9404a1d526e0e253ce2f9bf022": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "007f8fb0acc27aad467e7f4145ad32453aa7f34196ed69448c3c4e0f7a5c771b": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00810adb97e9709825ec447f93e7966548f5a6e0abf40853739100fdc5bde633": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "0091ac9fedf5a815022c3abb2a2b0af0c12b359c0f176d087e49611be4510380": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "uncertain"
+     }
+    ]
+   },
+   "32": {
+    "address": "original",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "0094d46fca16b91c059350bebd9fa74436bc89b97794dd4c1cb96f0d3789f57e": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "00980475503c80d3182cac147380e00d1f9c9b0fb40a5f10f6e93c2d131d51e8": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "009c0a94e5bac074c02aef49593c86ad26ad254e3dd7e0ff8f8d7f8040d27612": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "009d2c75c437e969ba768b83f880cfd097fc5d77986057a53af02cc979df6bc7": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00aaf41d80b22d58822258905a9822aba579ba6179fa1e277353b58ef75268d8": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "00ab2cc1187c04b814ec185dacdfcc2ba45184ddf92720b855b7656e1b66f402": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00b6eb85e935f455478257c75b748ded2a6cc75a05344e6c9afa5b5d3b273932": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g07",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g08",
+      "recognized": "yes",
+      "relation": "recognition",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00c30a21d83b2c2b2e79b979e8fd49bc937408d21a4f5957ed913a70c0744afe": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00cb97217ce8c3c209d1fd58b741030ee3e2b28e0d12cfe48b7240f24812dda3": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00e1fdb69918bbebf18ab90076bf35784f45cac100269190ace0aded79a8eefc": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "uncertain"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00edc4624699507c886459973a55f8a45d692c912f9c2afe05f695ba05a51084": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "00f78b83f75c0c26ee2a7b6646d5e41c05c31765096d3a220310bd05bf45c399": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BH"
+  },
+  "016ba4f84f628162aacc1c2acd8aeeff5c695d6779a57e7f2900f6d14d8a605b": {
+   "10": {
+    "address": "original",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "01b826a34ffe7edbc473d4d1ad8637e80dc0f3eb9f350b4426bae370a53b95a2": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "023218945391f6477250f2c5fbda5de61d564084ae3b9996475d963fbf60c0f4": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "030d68e5994e3fb09dc86d7fdb2243ece61cd8309aaf07dfacc7a57bc48d7269": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g06",
+      "recognized": "yes",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g04",
+      "recognized": "yes",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0353ac8ad3e8162794b2df90f34be72ba7cb5960d19f3fb737676f6c2e113231": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "05ab399c8b7b23c4cf812717d1d734ed866368ab9b785a7de09ed47ce1b4a431": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "06363e5ce4cc10e43f15d9342a2f2d35b54108653b927b5072c9ade19dedbf36": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "075994f26fa456452ad1bbe8f32f41479226cd6a51b2c90aff74dfafdc285f64": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "disagreement",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "087f84772f6cec5b3ac3e99ccb5aad61b331fdbd7f7d273533c072610b1a3214": {
+   "10": {
+    "address": "crossed",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "094d80526ef501fd31738e4c0ab1beeca35c3842ff26738765170f3122fddbab": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g06",
+      "recognized": "yes",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "09aedd8a9315a4975d1db2e927494afd1621e4bc70e2e2f77e279018c685d2ec": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0a65a9fa852e037e871428feed0e16b968868061bfdeaac7359267a4ce59e5d8": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "original",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0b3cdb913ca5ef69e718fe77cab205def5e62166c291e1cd28ac2667cf595d68": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0c12bc06f7a5a6cfa4ff70e7b849ef6d9fae978314aa953aaa7926b4539d5867": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0d5d7d0d537123b5bd05f5820e3ca537b51ef4fde51fd9901ae9cb598d6d3101": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0e4a2425431e07e07fac4375197b284f12f7b44262d35e4c6a18b1815ffd4822": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w10r1g03",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "0ec91227f10271915375f5c5869d6992bc2b1785bca9534b19b2ef9af24b68bf": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w10r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "11a9574b207bdc0386a3404226cdd80593be9d83e9827962d8ba71532069d202": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "13c8f714fc5e46bbf08e32779483f76fdc8aeb444647408a1b8ca1c8e08eedee": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T008",
+      "panel": "w32r2g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1523e7bd37ced2fbec2536c3101590ca207537c5016e31db9d4a4930cc8b7237": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g05",
+      "recognized": "yes",
+      "relation": "grammar",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g08",
+      "recognized": "yes",
+      "relation": "grammar",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "15be7491a8572cbeb480185f9acafbe431c5dcf9fcb2141270c4ff2c1c44f9a4": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1669b7c0d97998602e339d80d1099df383d441f4f5579efecced0838945afd64": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w10r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w32r1g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "17d718334a730c717af92027f01f6677d500a29b36265da9686a7715cf37170c": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T005",
+      "panel": "w10r1g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T002",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "18caa7a29721583947d17a2f28d3965593430cd39173f751f45dba8d3b78453d": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T004",
+      "panel": "w10r2g04",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T001",
+      "panel": "w32r1g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1b1de58eef241c2f254761e52155e5669ce56a31296229dd17ca75202b6e3a63": {
+   "10": {
+    "address": "tie",
+    "overlap": "tie",
+    "result": "abstention",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "none",
+      "verdict": "equal"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "crossed",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w32r1g08",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g06",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "crossed"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1c4a302a4f355e86b501494eb55aa49d877e4bea95198497fb0c794a0012e77a": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T006",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T005",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1cad1a48bfeeeda5a039dd52e880b28fd7a6782d1657af99b7efe8a7b3c0a37d": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T002",
+      "panel": "w10r2g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w32r1g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T006",
+      "panel": "w32r2g03",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1cc7b2c84a75cf85825293935dfb45eac8026ec306389bad16f0a49198bd84fa": {
+   "10": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T004",
+      "panel": "w10r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T003",
+      "panel": "w10r2g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T007",
+      "panel": "w32r1g01",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     },
+     {
+      "item": "T001",
+      "panel": "w32r2g05",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  },
+  "1db1f2f8671b25746309b3059fbf6cc56be80ea9780f1d1838e907b398d5d82f": {
+   "10": {
+    "address": "tie",
+    "overlap": "crossed",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T003",
+      "panel": "w10r1g02",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w10r2g02",
+      "recognized": "no",
+      "relation": "grammar",
+      "verdict": "original"
+     }
+    ]
+   },
+   "32": {
+    "address": "tie",
+    "overlap": "original",
+    "result": "original",
+    "votes": [
+     {
+      "item": "T008",
+      "panel": "w32r1g07",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     },
+     {
+      "item": "T007",
+      "panel": "w32r2g04",
+      "recognized": "no",
+      "relation": "sense",
+      "verdict": "original"
+     }
+    ]
+   },
+   "author": "BB"
+  }
+ },
+ "totals": {
+  "BB": {
+   "gain": 2,
+   "long": 29,
+   "loss": 0,
+   "matrix": {
+    "abstention": {
+     "crossed": 1
+    },
+    "crossed": {
+     "crossed": 1,
+     "disagreement": 1,
+     "original": 2
+    },
+    "original": {
+     "original": 27
+    }
+   },
+   "n": 32,
+   "p": 0.5,
+   "scores": {
+    "10": {
+     "address": {
+      "crossed": 1,
+      "original": 1,
+      "tie": 30
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 4,
+      "original": 27
+     },
+     "individual": {
+      "crossed": 8,
+      "equal": 2,
+      "original": 54
+     },
+     "overlap": {
+      "crossed": 3,
+      "original": 15,
+      "tie": 14
+     },
+     "recognition": 3
+    },
+    "32": {
+     "address": {
+      "original": 1,
+      "tie": 31
+     },
+     "both": {
+      "crossed": 2,
+      "disagreement": 1,
+      "original": 29
+     },
+     "individual": {
+      "crossed": 5,
+      "original": 59
+     },
+     "overlap": {
+      "crossed": 7,
+      "original": 25
+     },
+     "recognition": 1
+    }
+   },
+   "short": 27,
+   "threshold": false
+  },
+  "BB without recognition": {
+   "gain": 1,
+   "long": 26,
+   "loss": 0,
+   "matrix": {
+    "abstention": {
+     "crossed": 1
+    },
+    "crossed": {
+     "crossed": 1,
+     "disagreement": 1,
+     "original": 1
+    },
+    "original": {
+     "original": 25
+    }
+   },
+   "n": 29,
+   "p": 1.0,
+   "scores": {
+    "10": {
+     "address": {
+      "crossed": 1,
+      "original": 1,
+      "tie": 27
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 3,
+      "original": 25
+     },
+     "individual": {
+      "crossed": 6,
+      "equal": 2,
+      "original": 50
+     },
+     "overlap": {
+      "crossed": 3,
+      "original": 13,
+      "tie": 13
+     },
+     "recognition": 0
+    },
+    "32": {
+     "address": {
+      "original": 1,
+      "tie": 28
+     },
+     "both": {
+      "crossed": 2,
+      "disagreement": 1,
+      "original": 26
+     },
+     "individual": {
+      "crossed": 5,
+      "original": 53
+     },
+     "overlap": {
+      "crossed": 7,
+      "original": 22
+     },
+     "recognition": 0
+    }
+   },
+   "short": 25,
+   "threshold": false
+  },
+  "BH": {
+   "gain": 5,
+   "long": 28,
+   "loss": 2,
+   "matrix": {
+    "abstention": {
+     "abstention": 1,
+     "crossed": 1,
+     "original": 4
+    },
+    "crossed": {
+     "original": 1
+    },
+    "original": {
+     "crossed": 2,
+     "original": 23
+    }
+   },
+   "n": 32,
+   "p": 0.453125,
+   "scores": {
+    "10": {
+     "address": {
+      "tie": 32
+     },
+     "both": {
+      "abstention": 6,
+      "crossed": 1,
+      "original": 25
+     },
+     "individual": {
+      "crossed": 2,
+      "equal": 4,
+      "original": 55,
+      "uncertain": 3
+     },
+     "overlap": {
+      "crossed": 9,
+      "original": 9,
+      "tie": 14
+     },
+     "recognition": 2
+    },
+    "32": {
+     "address": {
+      "original": 1,
+      "tie": 31
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 3,
+      "original": 28
+     },
+     "individual": {
+      "crossed": 6,
+      "equal": 1,
+      "original": 57
+     },
+     "overlap": {
+      "crossed": 15,
+      "original": 17
+     },
+     "recognition": 1
+    }
+   },
+   "short": 25,
+   "threshold": false
+  },
+  "BH without recognition": {
+   "gain": 5,
+   "long": 26,
+   "loss": 2,
+   "matrix": {
+    "abstention": {
+     "abstention": 1,
+     "crossed": 1,
+     "original": 4
+    },
+    "crossed": {
+     "original": 1
+    },
+    "original": {
+     "crossed": 2,
+     "original": 21
+    }
+   },
+   "n": 30,
+   "p": 0.453125,
+   "scores": {
+    "10": {
+     "address": {
+      "tie": 30
+     },
+     "both": {
+      "abstention": 6,
+      "crossed": 1,
+      "original": 23
+     },
+     "individual": {
+      "crossed": 2,
+      "equal": 4,
+      "original": 51,
+      "uncertain": 3
+     },
+     "overlap": {
+      "crossed": 8,
+      "original": 9,
+      "tie": 13
+     },
+     "recognition": 0
+    },
+    "32": {
+     "address": {
+      "original": 1,
+      "tie": 29
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 3,
+      "original": 26
+     },
+     "individual": {
+      "crossed": 6,
+      "equal": 1,
+      "original": 53
+     },
+     "overlap": {
+      "crossed": 14,
+      "original": 16
+     },
+     "recognition": 0
+    }
+   },
+   "short": 23,
+   "threshold": false
+  },
+  "all": {
+   "gain": 7,
+   "long": 57,
+   "loss": 2,
+   "matrix": {
+    "abstention": {
+     "abstention": 1,
+     "crossed": 2,
+     "original": 4
+    },
+    "crossed": {
+     "crossed": 1,
+     "disagreement": 1,
+     "original": 3
+    },
+    "original": {
+     "crossed": 2,
+     "original": 50
+    }
+   },
+   "n": 64,
+   "p": 0.1796875,
+   "scores": {
+    "10": {
+     "address": {
+      "crossed": 1,
+      "original": 1,
+      "tie": 62
+     },
+     "both": {
+      "abstention": 7,
+      "crossed": 5,
+      "original": 52
+     },
+     "individual": {
+      "crossed": 10,
+      "equal": 6,
+      "original": 109,
+      "uncertain": 3
+     },
+     "overlap": {
+      "crossed": 12,
+      "original": 24,
+      "tie": 28
+     },
+     "recognition": 5
+    },
+    "32": {
+     "address": {
+      "original": 2,
+      "tie": 62
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 5,
+      "disagreement": 1,
+      "original": 57
+     },
+     "individual": {
+      "crossed": 11,
+      "equal": 1,
+      "original": 116
+     },
+     "overlap": {
+      "crossed": 22,
+      "original": 42
+     },
+     "recognition": 2
+    }
+   },
+   "short": 52,
+   "threshold": false
+  },
+  "all without recognition": {
+   "gain": 6,
+   "long": 52,
+   "loss": 2,
+   "matrix": {
+    "abstention": {
+     "abstention": 1,
+     "crossed": 2,
+     "original": 4
+    },
+    "crossed": {
+     "crossed": 1,
+     "disagreement": 1,
+     "original": 2
+    },
+    "original": {
+     "crossed": 2,
+     "original": 46
+    }
+   },
+   "n": 59,
+   "p": 0.2890625,
+   "scores": {
+    "10": {
+     "address": {
+      "crossed": 1,
+      "original": 1,
+      "tie": 57
+     },
+     "both": {
+      "abstention": 7,
+      "crossed": 4,
+      "original": 48
+     },
+     "individual": {
+      "crossed": 8,
+      "equal": 6,
+      "original": 101,
+      "uncertain": 3
+     },
+     "overlap": {
+      "crossed": 11,
+      "original": 22,
+      "tie": 26
+     },
+     "recognition": 0
+    },
+    "32": {
+     "address": {
+      "original": 2,
+      "tie": 57
+     },
+     "both": {
+      "abstention": 1,
+      "crossed": 5,
+      "disagreement": 1,
+      "original": 52
+     },
+     "individual": {
+      "crossed": 11,
+      "equal": 1,
+      "original": 106
+     },
+     "overlap": {
+      "crossed": 21,
+      "original": 38
+     },
+     "recognition": 0
+    }
+   },
+   "short": 48,
+   "threshold": false
+  }
+ }
+}
