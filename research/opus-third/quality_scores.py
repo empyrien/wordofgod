@@ -66,7 +66,7 @@ def summarize(folder,path):
                 if width=="narrow":
                     x.pop("extended",None)
                 rows[code]=dict(batch=batch,role=role,pin=key,width=width,answer=ans,first=x)
-    assert len(rows)==96 and all(v["n"]==4 for u in totals.values() for v in u.values())
+    assert len(rows)==48 and all(v["n"]==4 for u in totals.values() for v in u.values())
     strict=[k for k,v in totals.items() if all(x["target"]>=3 for x in v.values())]
     print("3 or 4 at both widths",strict)
     for k,v in totals.items():
