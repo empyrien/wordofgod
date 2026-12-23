@@ -1,0 +1,509 @@
+{
+ "batches": {
+  "acacia": {
+   "scribe-clay": {
+    "items": {
+     "6bce53b4beb2": {
+      "narrow": true,
+      "pin": "B3",
+      "sha256": "077417727b23983bab2d223ac599c0b6ca83e78bff475f2261c0bea23b77ff14"
+     },
+     "f73916ce63c3": {
+      "narrow": false,
+      "pin": "A1",
+      "sha256": "f2cfbb1233bade35e80aecc719014143f80597676d23168709f33b197f1742ec"
+     }
+    },
+    "prompt": "08613e78138a2e5a14d517d4f2a58d503d08b449482cf84dd8ddb4178f409a54"
+   },
+   "scribe-leaf": {
+    "items": {
+     "d7262329fb60": {
+      "narrow": false,
+      "pin": "B3",
+      "sha256": "384071fa116b69eaf7e3af7ce287f419cf144b76797a0a856158c23eb3dff154"
+     },
+     "ddee844f03bc": {
+      "narrow": false,
+      "pin": "A1",
+      "sha256": "f2cfbb1233bade35e80aecc719014143f80597676d23168709f33b197f1742ec"
+     }
+    },
+    "prompt": "f68923627db6214f7252a07d78e5f1fda6026335125b3d3a4e03d74db7603ac0"
+   },
+   "scribe-loam": {
+    "items": {
+     "5bd1fe136694": {
+      "narrow": false,
+      "pin": "A2",
+      "sha256": "d1c51314cd0f5e5586631d00a8417621fb49d635f88fdcfe3b836bfc45cb537b"
+     },
+     "b22cc3762be6": {
+      "narrow": true,
+      "pin": "B1",
+      "sha256": "6043cc8e0be6cb7ded0489db762f8b23144d6342628c78771e8fdc5c86a2678f"
+     }
+    },
+    "prompt": "de592127191b4b53647f07270e814a5d645e9c02933f287fc5907fb8f55999b0"
+   },
+   "scribe-mica": {
+    "items": {
+     "60da736c148e": {
+      "narrow": true,
+      "pin": "B2",
+      "sha256": "c3243f4be83fb62e972a565f74f6f57e4f509e7d3aa36c89595268477be777f5"
+     },
+     "c062aa34ed27": {
+      "narrow": false,
+      "pin": "A3",
+      "sha256": "6f82abe9b27d0db6205924c0c2c260efbd3a596a7e7f23fe7b84d835882b3463"
+     }
+    },
+    "prompt": "a3fcb6d9b2de411d4c3e4e75adbf42a2c7032d56912e6558ad343568acff147a"
+   },
+   "scribe-moss": {
+    "items": {
+     "75063b426067": {
+      "narrow": true,
+      "pin": "A3",
+      "sha256": "f0556e6d1d1870fc44f2cd89daed8e1d15df417b650e81fff87fb734514a149c"
+     },
+     "9be421be1df4": {
+      "narrow": false,
+      "pin": "B2",
+      "sha256": "f9376060acfcf7e86a1278065cf6bccd3bf0053ec88058eb4402ff4fd010c6fc"
+     }
+    },
+    "prompt": "3cdf84928644263db9b9817ec340edb7082cec2935104b67128ebe9c298ccd0d"
+   },
+   "scribe-salt": {
+    "items": {
+     "b50bf52d3eb6": {
+      "narrow": false,
+      "pin": "B2",
+      "sha256": "f9376060acfcf7e86a1278065cf6bccd3bf0053ec88058eb4402ff4fd010c6fc"
+     },
+     "b6de14424ff3": {
+      "narrow": false,
+      "pin": "A3",
+      "sha256": "6f82abe9b27d0db6205924c0c2c260efbd3a596a7e7f23fe7b84d835882b3463"
+     }
+    },
+    "prompt": "4db41e49d03eee2e2621e4f7c0b7890ece88458a17ca50bfbe7b20aff4dcf25a"
+   },
+   "scribe-shale": {
+    "items": {
+     "a06d44b10f03": {
+      "narrow": true,
+      "pin": "A2",
+      "sha256": "79babfb3e58a18ee904cc2cb5323a8b59d5e7540e449ece96a553193511484ad"
+     },
+     "d8e543e35833": {
+      "narrow": false,
+      "pin": "B1",
+      "sha256": "9fd5d9d0c87ea4a2409b9ced029059094f7092bee17c5f1386db8a5fe66aa744"
+     }
+    },
+    "prompt": "2a04c0322cca6ddfb403d76adfc6b0127b86a682554594b289a4526a1f5a5421"
+   },
+   "scribe-silt": {
+    "items": {
+     "87693fdc5e5c": {
+      "narrow": false,
+      "pin": "A2",
+      "sha256": "d1c51314cd0f5e5586631d00a8417621fb49d635f88fdcfe3b836bfc45cb537b"
+     },
+     "b1bcf59a9cd9": {
+      "narrow": false,
+      "pin": "B1",
+      "sha256": "9fd5d9d0c87ea4a2409b9ced029059094f7092bee17c5f1386db8a5fe66aa744"
+     }
+    },
+    "prompt": "c53fbba6f0c8862fd1d762d05c411b95205c96daee33abba9026a73fd025c736"
+   }
+  },
+  "cedar": {
+   "scribe-clay": {
+    "items": {
+     "64138f247628": {
+      "narrow": false,
+      "pin": "B2",
+      "sha256": "f9376060acfcf7e86a1278065cf6bccd3bf0053ec88058eb4402ff4fd010c6fc"
+     },
+     "6eaf1534f1e6": {
+      "narrow": false,
+      "pin": "A1",
+      "sha256": "f2cfbb1233bade35e80aecc719014143f80597676d23168709f33b197f1742ec"
+     }
+    },
+    "prompt": "16e9851fccc3418aac8de2134390e8dfc3492d2db2da2a11f200bd93d94396e6"
+   },
+   "scribe-leaf": {
+    "items": {
+     "97d3148e8172": {
+      "narrow": true,
+      "pin": "A3",
+      "sha256": "f0556e6d1d1870fc44f2cd89daed8e1d15df417b650e81fff87fb734514a149c"
+     },
+     "e81dfea3150b": {
+      "narrow": true,
+      "pin": "B2",
+      "sha256": "c3243f4be83fb62e972a565f74f6f57e4f509e7d3aa36c89595268477be777f5"
+     }
+    },
+    "prompt": "171d738af8d7bc4e3deb31239247a8fa467d88cbede3313b4bb46232558a57f0"
+   },
+   "scribe-loam": {
+    "items": {
+     "0f21daf025fd": {
+      "narrow": true,
+      "pin": "B3",
+      "sha256": "077417727b23983bab2d223ac599c0b6ca83e78bff475f2261c0bea23b77ff14"
+     },
+     "41bce611db54": {
+      "narrow": true,
+      "pin": "A1",
+      "sha256": "8758a45e6be730ba5496f7c21de501125d5bb9b6f16faf237aad7a58d41bfdb9"
+     }
+    },
+    "prompt": "b715315b3d08509c1c46ad64331ac03a7f65f42471075ef3aa9a4719a3379de3"
+   },
+   "scribe-mica": {
+    "items": {
+     "ea8c224843b1": {
+      "narrow": false,
+      "pin": "A3",
+      "sha256": "6f82abe9b27d0db6205924c0c2c260efbd3a596a7e7f23fe7b84d835882b3463"
+     },
+     "f808d9921e2a": {
+      "narrow": false,
+      "pin": "B1",
+      "sha256": "9fd5d9d0c87ea4a2409b9ced029059094f7092bee17c5f1386db8a5fe66aa744"
+     }
+    },
+    "prompt": "2c39562ab60f8537fecec3270873c97a3774adb211aad9245a04c60c12e95b2d"
+   },
+   "scribe-moss": {
+    "items": {
+     "befc46ce8f49": {
+      "narrow": false,
+      "pin": "A3",
+      "sha256": "6f82abe9b27d0db6205924c0c2c260efbd3a596a7e7f23fe7b84d835882b3463"
+     },
+     "f60cdc09c0f0": {
+      "narrow": true,
+      "pin": "B1",
+      "sha256": "6043cc8e0be6cb7ded0489db762f8b23144d6342628c78771e8fdc5c86a2678f"
+     }
+    },
+    "prompt": "1db5f8367863237a30692b22c0c9642cae1a3d83c0016f8076aca1d7c38defe9"
+   },
+   "scribe-salt": {
+    "items": {
+     "8d86a7abb04a": {
+      "narrow": true,
+      "pin": "A2",
+      "sha256": "79babfb3e58a18ee904cc2cb5323a8b59d5e7540e449ece96a553193511484ad"
+     },
+     "fa4616d44bff": {
+      "narrow": true,
+      "pin": "B1",
+      "sha256": "6043cc8e0be6cb7ded0489db762f8b23144d6342628c78771e8fdc5c86a2678f"
+     }
+    },
+    "prompt": "4b89401c681d3055ea45666d28d7dbc279215d8b7176deebcedae3f27cb80bf2"
+   },
+   "scribe-shale": {
+    "items": {
+     "0dbe3f2c40e8": {
+      "narrow": false,
+      "pin": "A2",
+      "sha256": "d1c51314cd0f5e5586631d00a8417621fb49d635f88fdcfe3b836bfc45cb537b"
+     },
+     "8601bb083bde": {
+      "narrow": false,
+      "pin": "B3",
+      "sha256": "384071fa116b69eaf7e3af7ce287f419cf144b76797a0a856158c23eb3dff154"
+     }
+    },
+    "prompt": "d645a1c44843690324217eb63b9704dfa729ae0cc1cbd62d3eba7d7ccc5896a0"
+   },
+   "scribe-silt": {
+    "items": {
+     "0a092b096641": {
+      "narrow": true,
+      "pin": "A1",
+      "sha256": "8758a45e6be730ba5496f7c21de501125d5bb9b6f16faf237aad7a58d41bfdb9"
+     },
+     "c0508f243172": {
+      "narrow": false,
+      "pin": "B3",
+      "sha256": "384071fa116b69eaf7e3af7ce287f419cf144b76797a0a856158c23eb3dff154"
+     }
+    },
+    "prompt": "68ab42410037ad871f3f11b50ab6de0fdbc578787ee9f40f1b94a1d887c5dcb3"
+   }
+  },
+  "linden": {
+   "scribe-clay": {
+    "items": {
+     "eff3686c292c": {
+      "narrow": true,
+      "pin": "A3",
+      "sha256": "f0556e6d1d1870fc44f2cd89daed8e1d15df417b650e81fff87fb734514a149c"
+     },
+     "fca1c4cc469f": {
+      "narrow": true,
+      "pin": "B1",
+      "sha256": "6043cc8e0be6cb7ded0489db762f8b23144d6342628c78771e8fdc5c86a2678f"
+     }
+    },
+    "prompt": "ce4c07905843a3f88ee02c52386b25fe46f263332bf654ce0b0fdaae0fc811dc"
+   },
+   "scribe-leaf": {
+    "items": {
+     "4bb161ae421c": {
+      "narrow": false,
+      "pin": "B1",
+      "sha256": "9fd5d9d0c87ea4a2409b9ced029059094f7092bee17c5f1386db8a5fe66aa744"
+     },
+     "d9d4340c15fb": {
+      "narrow": true,
+      "pin": "A3",
+      "sha256": "f0556e6d1d1870fc44f2cd89daed8e1d15df417b650e81fff87fb734514a149c"
+     }
+    },
+    "prompt": "10d2c9852c892cc0b9dcf835b1628a350d2480cee7ea797fbc62a0dd27cbcb16"
+   },
+   "scribe-loam": {
+    "items": {
+     "136d917dec76": {
+      "narrow": false,
+      "pin": "B2",
+      "sha256": "f9376060acfcf7e86a1278065cf6bccd3bf0053ec88058eb4402ff4fd010c6fc"
+     },
+     "86128af04dfe": {
+      "narrow": true,
+      "pin": "A1",
+      "sha256": "8758a45e6be730ba5496f7c21de501125d5bb9b6f16faf237aad7a58d41bfdb9"
+     }
+    },
+    "prompt": "ac4f775fc5df2004fc12892bcd04f3670308927e9dc86ba9de3b8e140b931fce"
+   },
+   "scribe-mica": {
+    "items": {
+     "5e5b509351ba": {
+      "narrow": false,
+      "pin": "B3",
+      "sha256": "384071fa116b69eaf7e3af7ce287f419cf144b76797a0a856158c23eb3dff154"
+     },
+     "d06aa8e3150c": {
+      "narrow": true,
+      "pin": "A2",
+      "sha256": "79babfb3e58a18ee904cc2cb5323a8b59d5e7540e449ece96a553193511484ad"
+     }
+    },
+    "prompt": "218440ebb145c02c4f2b2dc6ab0deee405a12d4b40d67f75f3a88669a9e27155"
+   },
+   "scribe-moss": {
+    "items": {
+     "6b94e3ee6a8c": {
+      "narrow": true,
+      "pin": "B3",
+      "sha256": "077417727b23983bab2d223ac599c0b6ca83e78bff475f2261c0bea23b77ff14"
+     },
+     "859a8008cd86": {
+      "narrow": true,
+      "pin": "A2",
+      "sha256": "79babfb3e58a18ee904cc2cb5323a8b59d5e7540e449ece96a553193511484ad"
+     }
+    },
+    "prompt": "4fdefb976e3b2ebdca025606beb71aa0d681ac9eb67de4f6409e6b42273a62f8"
+   },
+   "scribe-salt": {
+    "items": {
+     "7a97a23dca9a": {
+      "narrow": false,
+      "pin": "A2",
+      "sha256": "d1c51314cd0f5e5586631d00a8417621fb49d635f88fdcfe3b836bfc45cb537b"
+     },
+     "c9b4309766a8": {
+      "narrow": true,
+      "pin": "B3",
+      "sha256": "077417727b23983bab2d223ac599c0b6ca83e78bff475f2261c0bea23b77ff14"
+     }
+    },
+    "prompt": "89c4da28ef9f7f63241978981c52dd2fec5d4d0bee652ab71afe4d25d4b43655"
+   },
+   "scribe-shale": {
+    "items": {
+     "24fd9a03b478": {
+      "narrow": true,
+      "pin": "A1",
+      "sha256": "8758a45e6be730ba5496f7c21de501125d5bb9b6f16faf237aad7a58d41bfdb9"
+     },
+     "2b38024bc47b": {
+      "narrow": true,
+      "pin": "B2",
+      "sha256": "c3243f4be83fb62e972a565f74f6f57e4f509e7d3aa36c89595268477be777f5"
+     }
+    },
+    "prompt": "7c0f8537c06ec0c48567c4fa76f14fe84272fd5f0f081103a7b67e6012fbcc06"
+   },
+   "scribe-silt": {
+    "items": {
+     "9090ebd24afb": {
+      "narrow": false,
+      "pin": "A1",
+      "sha256": "f2cfbb1233bade35e80aecc719014143f80597676d23168709f33b197f1742ec"
+     },
+     "c0b1421e826c": {
+      "narrow": true,
+      "pin": "B2",
+      "sha256": "c3243f4be83fb62e972a565f74f6f57e4f509e7d3aa36c89595268477be777f5"
+     }
+    },
+    "prompt": "9fe15950ea3ad18634a1058c4631c906f59074f7696d8fa64ab8291380364579"
+   }
+  }
+ },
+ "hashes": {
+  "pr30c135.jpg": "2bcded4b2106894f591dc1e23cbb491bf7520041f1343ffd89ec16c09c423d7b",
+  "pr30c237.jpg": "689916c8a911bc584e198ff9b1c617c8b08bcf9409fcba3a8df228792318ed27",
+  "pr30c313.jpg": "fee9a1c693bea68bde407e964b010aafd965cb9c85ee57794e5981be2ebf404e"
+ },
+ "layout": {
+  "A1": [
+   "pr30c237.jpg",
+   1,
+   5,
+   [
+    [
+     0,
+     [
+      719,
+      672,
+      1154,
+      751
+     ],
+     [
+      825,
+      683,
+      892,
+      744
+     ]
+    ]
+   ]
+  ],
+  "A2": [
+   "pr30c313.jpg",
+   1,
+   9,
+   [
+    [
+     0,
+     [
+      743,
+      1340,
+      1030,
+      1443
+     ],
+     [
+      996,
+      1369,
+      1026,
+      1424
+     ]
+    ]
+   ]
+  ],
+  "A3": [
+   "pr30c135.jpg",
+   1,
+   4,
+   [
+    [
+     0,
+     [
+      1032,
+      1532,
+      1743,
+      1655
+     ],
+     [
+      1061,
+      1535,
+      1201,
+      1655
+     ]
+    ]
+   ]
+  ],
+  "B1": [
+   "pr30c237.jpg",
+   1,
+   6,
+   [
+    [
+     0,
+     [
+      768,
+      569,
+      1300,
+      671
+     ],
+     [
+      930,
+      596,
+      995,
+      657
+     ]
+    ]
+   ]
+  ],
+  "B2": [
+   "pr30c313.jpg",
+   1,
+   4,
+   [
+    [
+     0,
+     [
+      743,
+      1330,
+      1522,
+      1443
+     ],
+     [
+      1024,
+      1337,
+      1109,
+      1438
+     ]
+    ]
+   ]
+  ],
+  "B3": [
+   "pr30c135.jpg",
+   1,
+   4,
+   [
+    [
+     0,
+     [
+      1052,
+      1621,
+      1784,
+      1742
+     ],
+     [
+      1188,
+      1638,
+      1330,
+      1742
+     ]
+    ]
+   ]
+  ]
+ }
+}
