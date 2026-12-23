@@ -339,6 +339,11 @@ def run(collection,series,quran,prayers,out):
     outside=s.load_json(base/"outside.json")
     rows=list(s.frozen_rows(base,"full"))
     assert Counter(r["kind"] for r in rows)=={"known":1,"new":7,"false":3,"held":13}
+    # The same string is a held case in the full build and a known
+    # control with a family omitted. Its SHA-256 is necessarily identical.
+    # Keep both roles, never treat them as two independent witnesses.
+    rows=[dict(r,id=r["kind"]+"/"+r["id"]) for r in rows]
+    assert len({r["id"] for r in rows})==len(rows)
     c=s.collection(collection)
     targets=prepare(c,rows)
     s.save_json(out/"targets.json",targets)
