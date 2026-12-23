@@ -1,0 +1,25 @@
+# Can these words be read in this order?
+
+Read these 1 independent passages of Arabic or Persian exactly as printed. Some may have parts out of order. Their proportions are unknown. Work alone with no tools or outside references.
+
+For each, is there a grammatical reading that makes connected sense in THIS order? The topic or source may stay the same even when the order is wrong. Do not credit a remembered original, an arrangement that works in a different order, or a series of plausible fragments with no intelligible connection. No transposing, discarding, silently changing or inserting words inside the passage. Ordinary idiomatic ellipsis licensed by the syntax is allowed. Diacritics and punctuation are omitted. A sentence may start or end outside the extract. A thought may conclude and another begin in the middle. Judge the internal connections. Do not require a period at either end.
+
+Return a UTF-8 CSV with the supplied header and one row per passage, in the order given. Double-quote each data cell, doubling an internal double quote. No newlines inside cells, code fences or text outside the CSV. Report these fields.
+
+* item as on the sheet
+* coherent as yes, no or uncertain
+* point as a single decimal word number identifying the clearest internal difficulty for no or uncertain, left empty for yes
+* recognition as yes if you recognize the wording or an underlying passage and no otherwise
+* gloss as a brief literal English rendering, preserving the clause order and leaving the ends open. Show any broken connections with a slash.
+* link as a short description of a concrete syntactic or semantic connection between separated parts of the passage, or of what breaks and why. Identify which words are connected. If no link is clear, say so. Give the evidence from these words alone.
+
+## S001
+
+الافريدوس ثم اشكري لله فان كتابك ممهورا قد لاحظته فيخلصك الله مما تخافه وتحذره فاعلمي بان من جواهر علمك قد ظهرت بواطن السنن وتمشيت مواقع الفتن فصبرا صبرا في ذكر بحر العدن وعين اليمن ولقد نسبوا اليك دجالا بعض الامور العرضية فابطلي بنيانها ببيان العالي الجلي بان الحسين عليه السلام قد قتل ومن زعم انه لم يقتل فقد نسي حكم الله وما شهدت العقول وليس بارشد مما اعتقد وقال ثم ان الجنة والنار مخلوقين وفيهما عباد لا يعلم عدتهم احد الا الله وان قبل
+
+‏1 الافريدوس · 2 ثم · 3 اشكري · 4 لله · 5 فان · 6 كتابك · 7 ممهورا · 8 قد · 9 لاحظته · 10 فيخلصك · 11 الله · 12 مما · 13 تخافه · 14 وتحذره · 15 فاعلمي · 16 بان · 17 من · 18 جواهر · 19 علمك · 20 قد · 21 ظهرت · 22 بواطن · 23 السنن · 24 وتمشيت · 25 مواقع · 26 الفتن · 27 فصبرا · 28 صبرا · 29 في · 30 ذكر · 31 بحر · 32 العدن · 33 وعين · 34 اليمن · 35 ولقد · 36 نسبوا · 37 اليك · 38 دجالا · 39 بعض · 40 الامور · 41 العرضية · 42 فابطلي · 43 بنيانها · 44 ببيان · 45 العالي · 46 الجلي · 47 بان · 48 الحسين · 49 عليه · 50 السلام · 51 قد · 52 قتل · 53 ومن · 54 زعم · 55 انه · 56 لم · 57 يقتل · 58 فقد · 59 نسي · 60 حكم · 61 الله · 62 وما · 63 شهدت · 64 العقول · 65 وليس · 66 بارشد · 67 مما · 68 اعتقد · 69 وقال · 70 ثم · 71 ان · 72 الجنة · 73 والنار · 74 مخلوقين · 75 وفيهما · 76 عباد · 77 لا · 78 يعلم · 79 عدتهم · 80 احد · 81 الا · 82 الله · 83 وان · 84 قبل
+
+Answer sheet
+
+item,coherent,point,recognition,gloss,link
+S001,,,,,
