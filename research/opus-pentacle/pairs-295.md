@@ -1,0 +1,20 @@
+# Do 25 invocations reappear in pairs?
+
+## Why ask
+
+The fixed [361 transfer](transfer-361.md) did not produce a 19th occurrence at 361. The two registered eight-address runs led to BB00666 ¶¶6,13 and BB00011 ¶296. In the latter the contiguous negative-and-positive forms are striking. I have seen all of ¶295. A truncated text display has shown the first part of ¶296 through «يا من يعلم كل شئ قول…», the end of the next material, and three counts from the address screen. There are eight qualifying addresses in the initial comparison, nine with no length restriction and thirteen when ويا and the other extra cues are admitted, starting at word 1 and last qualifying at 85. The 19th marked cue counting from the beginning of the entire work under the last rule is in ¶296 at word 77 and is cue 515. None of that evidence concerns the 361st. The later **words in the pairing list** have not been displayed in this inquiry. The project has studied other parts of the same document, notably ¶¶129,302. These paragraphs are not new primary sources. This is a small continuation test of an emergent rhetorical relation.
+
+1. There are six introductory appeals and **25** apparent possessive forms following «يا من لا يعلم احد» in ¶295. The next formula appears to be «يا من يعلم كل شيء» and pairs two attributes. Whether the grammatical subject of يعلم changes is a separate question. Do not presume a translation. The first visible pairs include the corresponding forms of Baháʾ / Jalál, Sanáʾ / Ḍiyáʾ, Kamál / Áthár, ʿAẓamat / Iqtidár, Núr / Raḥmat, ʿIzzat / Insháʾ and ʿIlm / Qudrat. There are evident changes and omissions. Do not treat synonyms, co-roots, transpositions or corrections as exact words.
+2. **Prediction before inspecting the rest.** From the already visible beginning قول, align the preceding names in their written order and take each successive pair. Predict these six clauses' endings after the opening «يا من يعلم كل شيء» with يا or ويا. The transcription may join the two words of the opening. Strip one joining واو from the *second* name for comparison and ignore spacing. Preserve written possessives, plural forms and spelling with project normalization. Keep all predictions including the two words likely to be compressed or dropped. No other lexical substitutions. If the sequence has a seventh or further clause, retain it. More or fewer than six further endings including the one starting قول is a separate length miss.
+
+| Piece | First | Second |
+|---:|---|---|
+| 1 | قوله | مسائله |
+| 2 | شرفه | سلطانه |
+| 3 | ملكه | علوه |
+| 4 | مننه | اياته |
+| 5 | ظهوراته | تجلياته |
+| 6 | دلالاته | شئوناته |
+
+3. Report exact positions out of **12** with the already exposed stem of the first word clearly excluded from any blind denominator. Report whole pairs in place, the longest exact continuation, alignment with deletions, all introduced and all missing expressions, and every fully corresponding pair anywhere. Compare with every permutation of **intact pairs**, including a reversed internal order as a separate control. Also score the same sequence of calendar names and the Dawn prayer in order, leaving no omitted terms at the end of the compared lists unreported. The simple rule will be useful as a way of anticipating the next pair here if at least **three unseen full pairs** land in their original numbered slots. No discovery p-value from a short continuation with an exposed prefix.
+4. Inspect the catalogue, the Princeton 3 manuscript if the passage is covered, and another edition or copy where it can be found. Record possible transcription errors independently. Do not replace the electronic score. Compare the singular and collective subjects on the page. Determine if the prayers are demonstrably part of the same text or separate. Check the surrounding pattern and the nearest previous interpretations. Only after this comparison ask if the same nontrivial relation is attested independently elsewhere. This experiment predicts a visible list, and supplies no unknown language.
