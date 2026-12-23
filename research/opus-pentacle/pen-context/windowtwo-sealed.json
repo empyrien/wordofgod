@@ -1,0 +1,58 @@
+{
+ "reader-ash": {
+  "model": "claude-opus-5-6",
+  "prompt": "2f9899e8ff2d3685d28170a560ed9e39ad4fc6b5a5680df674cc2b04e0af4db4",
+  "response": "d7b550b8b57786bcabf0de1d1a5eecb0134b3008e5e90139629573e31c42b0b4",
+  "status": "sealed",
+  "text": "الشيء\tmedium\tno\tThe blank follows \"ذلك\" and needs a definite masculine singular noun agreeing with \"تحرك\", \"يسكن\" and \"نسبته\"; the earlier \"نسبة ذلك الشيء ... بكل شيء\" gives the same demonstrative phrase and topic, though a concrete noun such as \"الجسم\" is also possible; the style resembles the Bab's writings, but I do not recognize this specific passage."
+ },
+ "reader-chalk": {
+  "model": "claude-opus-5-6",
+  "prompt": "e3e9a32d81b1751727b126a19d9a93f91157924b3b2d4a919a2509f5cf57e02d",
+  "response": "fc3aeeb09edfbda57a6f1dcb62c3fe407ded2b7c9fc8ec2481397ae817763b25",
+  "status": "sealed",
+  "text": "الکوکب\tlow\tno\tThe masculine verbs and the pronoun in نسبته call for a masculine singular noun for something that can move, rest and change its distance from other things; a star or planet suits the opening mention of nearness and distance, but النجم or القلم would also fit, and though the style resembles the Bab's Arabic writings, I do not recognize the passage."
+ },
+ "reader-elm": {
+  "model": "claude-opus-5-6",
+  "prompt": "0c92c83311ba26346f5d98cb717321505640553b02996ca121f8b274a1a5f3a8",
+  "response": "fc491fdcb2c26502a36256377418499945f6084d48a0cdbbb5301eefec240a69",
+  "status": "sealed",
+  "text": "القلم\tlow\tno\tThe gap needs a masculine singular noun that can both move and come to rest (تحرک / یسکن, with نسبته), and a pen is a natural at-hand example, though other movable nouns would also fit; the style resembles the Bab's Arabic writings, but I cannot place the passage."
+ },
+ "reader-fern": {
+  "model": "claude-opus-5-6",
+  "prompt": "0c92c83311ba26346f5d98cb717321505640553b02996ca121f8b274a1a5f3a8",
+  "response": "24228802e2905c375fbbde888ddd7ffc15894a2bb0f3c91d4b4a6061e67b1793",
+  "status": "sealed",
+  "text": "القلم\tlow\tno\tThe gap needs a masculine noun after \"ذلک\" that can both move slightly (\"تحرک ... قدر شیء\") and come to rest (\"یسکن\"), and a pen fits both verbs as a small object at the writer's hand; \"الشیء\" would also fit but is not listed, and the style resembles the Bab's late Arabic writings, though I do not recall this passage."
+ },
+ "reader-iris": {
+  "model": "claude-opus-5-6",
+  "prompt": "ddb74fd5d278de21354707e23ebd24d141fbbaa8b7f040167ec7c472bf7bd644",
+  "response": "c78056154412702458d1d042f0d4ddcdfb299a27c8dae70611fe4be2f8e2d835",
+  "status": "sealed",
+  "text": "القلم\tmedium\tno\tThe masculine verbs تحرک and یسکن and the suffix in نسبته call for a masculine singular noun after ذلک, naming something that can move slightly and then rest; a pen in the writer's hand suits this illustration best, though other movable objects remain possible, and the style resembles the Bab's Arabic writings but I do not recall this passage."
+ },
+ "reader-jade": {
+  "model": "claude-opus-5-6",
+  "prompt": "2f9899e8ff2d3685d28170a560ed9e39ad4fc6b5a5680df674cc2b04e0af4db4",
+  "response": "216bcbe1c0481691287cecfd0653a4dd9031c5463e6da199e063c3cfb4cd0fbd",
+  "status": "sealed",
+  "text": "الشيء\tmedium\tno\tThe masculine \"ذلك\", the masculine verbs \"تحرك\" and \"يسكن\", and the suffix in \"نسبته\" call for a definite masculine singular noun, and \"ذلك الشيء\" appears earlier in a parallel statement about movement changing a thing's relation to all things; the style resembles the Bab's Arabic writings, but I do not recognize this specific passage."
+ },
+ "reader-lime": {
+  "model": "claude-opus-5-6",
+  "prompt": "c013c2fcfec39410c2501aa471cb2850987ce32febd9ac96500870915cfa4eeb",
+  "response": "f74672d85faeb24651d0a934928bda106bbe14d75ffdd0b227402adb08e316c7",
+  "status": "sealed",
+  "text": "NONE\tmedium\tno\tThe parallel clause just before speaks of the نسبة of ذلک الشییء to every thing changing with movement, so the masculine subject of تحرک and یسکن is most naturally الشییء again, which is not listed; some listed nouns such as الکوکب or الجبل would also fit the grammar, and the style resembles the Bab's later Arabic, but I do not recognize the specific passage."
+ },
+ "reader-ore": {
+  "model": "claude-opus-5-6",
+  "prompt": "6677619c6a2ebd1800b63e5d1c9085874a200528b1882f0164173f9412605ce2",
+  "response": "c0aca0bf0049baeb20b0c30d2524301ff0ff50e271e0bdcb136749451716389c",
+  "status": "sealed",
+  "text": "NONE\tlow\tno\tThe masculine verbs and pronoun point back to \"that thing\" (ذلک الشییء) earlier in the extract, so I expect الشییء, which is not listed, though a concrete noun named before the extract is possible; the style resembles the Bab's Arabic, but I do not recognize the passage."
+ }
+}
