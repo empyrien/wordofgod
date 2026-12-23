@@ -1,0 +1,791 @@
+{
+ "files": {
+  "k01p1": "b0401495b63beedad9ee94ff2ee25ff140340dd583065e2ad9d560e50f6b3952",
+  "k01p2": "dd7a20ab775694c7a7f617c8eb4bde159f2594faa7021b82f7d9b5703d846f01",
+  "k01p3": "ac07cb8c2299264db57d51ec3eb76b950890d431078d5ccb036ef88a795669f7",
+  "k01p4": "c68822782fe200a7e86c804eff31c37efc0384978f772b74f5a71662fcbfc4e8",
+  "k01p5": "6fe32218bb57145274ae7bdd49b48783c1543e6d71600c4a2dd24d8bb4751b8d",
+  "k01p6": "dc2faf5b0e25c07d02935cec470aacfbc9c8cc6d4007ec2e48406b15929322e5",
+  "k01p7": "090b15a25e434810de70eee606eddef6b9104ec8736cc67168d182f2409e0c08",
+  "k01p8": "9f535283a64667e203d2af4ce4e5d2fcb31167d0241d88d4c1990df45056b718"
+ },
+ "proceed": false,
+ "results": {
+  "00065dbd8bb3b16867e2eab00ab2cfdbc53d3c828be5192265ae79e2d434d768": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "L003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p8"
+     }
+    ],
+    "B": [
+     {
+      "item": "L006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "L001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ],
+    "X": [
+     {
+      "item": "R008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "R008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "R006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ]
+   }
+  },
+  "00438ff4e68253a16cd9e8ad9cf039ba5f49cbd444a5a15bd81e972a9e7ddaa8": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "L001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p5"
+     }
+    ],
+    "B": [
+     {
+      "item": "L005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "L002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p7"
+     }
+    ],
+    "X": [
+     {
+      "item": "R002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "R003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p6"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "R001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p8"
+     }
+    ]
+   }
+  },
+  "00452b8e65b0fcdaf0d4cc2c17cde1a55bbbec2e0deb8576e234949bb1c76ea9": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "L002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p8"
+     }
+    ],
+    "B": [
+     {
+      "item": "L006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "L007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "X": [
+     {
+      "item": "R003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "R004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ]
+   }
+  },
+  "007e1893e9b9e43ef00051c9e61af2de45dc8a9404a1d526e0e253ce2f9bf022": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "L005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "B": [
+     {
+      "item": "L002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "L004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p8"
+     }
+    ],
+    "X": [
+     {
+      "item": "R002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "R003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "R008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ]
+   }
+  },
+  "01b826a34ffe7edbc473d4d1ad8637e80dc0f3eb9f350b4426bae370a53b95a2": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "L003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ],
+    "B": [
+     {
+      "item": "L004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "L007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p8"
+     }
+    ],
+    "X": [
+     {
+      "item": "R001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "R006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "R007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ]
+   }
+  },
+  "0a65a9fa852e037e871428feed0e16b968868061bfdeaac7359267a4ce59e5d8": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "L006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p8"
+     }
+    ],
+    "B": [
+     {
+      "item": "L006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "L004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "X": [
+     {
+      "item": "R004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "R004",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ]
+   }
+  },
+  "1523e7bd37ced2fbec2536c3101590ca207537c5016e31db9d4a4930cc8b7237": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "L007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p7"
+     }
+    ],
+    "B": [
+     {
+      "item": "L003",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "L008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p8"
+     }
+    ],
+    "X": [
+     {
+      "item": "R008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "R002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p5"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "R002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "yes",
+      "sheet": "k01p6"
+     }
+    ]
+   }
+  },
+  "18caa7a29721583947d17a2f28d3965593430cd39173f751f45dba8d3b78453d": {
+   "calls": {
+    "A": "",
+    "B": "",
+    "X": "",
+    "Y": ""
+   },
+   "edges": {
+    "AX": false,
+    "AY": false,
+    "BX": false,
+    "BY": false
+   },
+   "marks": {
+    "A": [
+     {
+      "item": "L002",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p4"
+     },
+     {
+      "item": "L001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p6"
+     }
+    ],
+    "B": [
+     {
+      "item": "L008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p3"
+     },
+     {
+      "item": "L008",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p5"
+     }
+    ],
+    "X": [
+     {
+      "item": "R001",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p1"
+     },
+     {
+      "item": "R005",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p8"
+     }
+    ],
+    "Y": [
+     {
+      "item": "R007",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p2"
+     },
+     {
+      "item": "R006",
+      "mark": [
+       "NONE",
+       0
+      ],
+      "recognition": "no",
+      "sheet": "k01p7"
+     }
+    ]
+   }
+  }
+ },
+ "totals": {
+  "NONE": 64,
+  "crossed": 0,
+  "missing_or_bad": 0,
+  "original": 0,
+  "recognized": 18,
+  "surviving_marks": 0
+ }
+}
