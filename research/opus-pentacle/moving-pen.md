@@ -1,11 +1,13 @@
-# Why does the Báb choose the pen?
+# The pen in the printed Book of Five Modes
 
-A reader can verify an unusual alignment in the *Book of Five Modes*. The example was found **after** looking at the list. The test on the other books failed. The count and the word are quite secure. The connection between them remains conjectural.
+**Correction after checking a handwritten copy.** Counting the named entries gives 96 in both witnesses. The sixtieth name changes. In [INBA 6007C, p. 512 lines 8–9](https://bluefin.live/wp-content/uploads/2023/05/INBA.6007C.pdf#page=256) the [four readings](ink-check/readings.csv) give **العلم المعتلم المتعالم**, the same three words as at 11. In the following [prose, p. 514 line 10](https://bluefin.live/wp-content/uploads/2023/05/INBA.6007C.pdf#page=257), I expected القلم. The four software readers preferred العلم but two marked it doubtful and offered القلم. The [separate letter test](ayn-plan.md) favours ع there. [All eight calls and the two missed controls](letter-calls/votes.csv) are on record. The evidence cannot identify the original reading or establish a numerical instruction.
+
+The table below refers specifically to the printed edition and the inventory text. We noticed the alignment **after** looking at this list. [The test on other works](pen-reveal) failed. The original report is preserved at [a3ea3b0a](https://github.com/empyrien/wordofgod/blob/a3ea3b0a/research/opus-pentacle/moving-pen.md).
 
 | In the text | Where to look |
 |---|---|
 | The Báb twice gives a count by the name of sīn (س = 60). Both times he names **earlier** series of invocations. | [¶1197](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1197&lang=original) · [printed p. 366](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj369.jpg) |
-| A subsequent passage has 96 invocations. Count each occurrence of من ذلك from the start. Read the next word. | [¶1205](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1205&lang=original) · [p. 367](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj370.jpg) · [p. 368](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj371.jpg) |
+| In this print a subsequent passage has 96 invocations. Count each occurrence of من ذلك from the start of the series. Read the next word. | [¶1205](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1205&lang=original) · [p. 367](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj370.jpg) · [p. 368](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj371.jpg) |
 | 59 اللوح (the tablet) → **60 القلم (the pen)** → 61 المدد. The new invocation begins on p. 369, but the word القلم is on p. 370. | [¶1264](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1264&lang=original) · [p. 369, foot](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj372.jpg) · [p. 370, top](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj373.jpg) |
 | The last two rows take up distance and nearness. After the list comes the example إذا تحرك ذلك القلم. A working gloss of the example is that when that pen moves even a little, its relation to everything changes. | [¶1302](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1302&lang=original) · [p. 371](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj374.jpg) |
 
