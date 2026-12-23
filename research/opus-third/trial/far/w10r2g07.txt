@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+ما عندكم هذا يوم الله لا يذكر فيه الا هو
+
+B
+
+قد سرعوا الي النعيب معرضين عن لوح الله الحفيظ قل
+
+Middle
+
+خافوا الله و لا تفسدوا في الأرض
+
+X
+
+بعد اصلاحها و لا تكونوا من الظالمين ان اخرجوا من
+
+Y
+
+و لا تعقبوا كل غافل مريب من ملأ البيان من
+
+## T002
+
+A
+
+ذلك غيرك و ارض اللهم كله عنك فانه لا يرضي
+
+B
+
+لامرد له و لكن رضائه عن كل خلقك لم يكن
+
+Middle
+
+الا و ان لا يكن في علمه
+
+X
+
+من شئ الا و يقر انك انت الله لا آله
+
+Y
+
+الا من اقر بوحدانيتك و صدق بنبيك و اعترف بالولاية
+
+## T003
+
+A
+
+الناس الله يعلم حكمهواني اذكر لك ذكرا جميلا ما شاءالله
+
+B
+
+النصر الا من عندك وما الامر الا من لدنك ماشاءالله
+
+Middle
+
+كان وما لم يشاء لم يكن ولا
+
+X
+
+حولجور قوه الا بالله العلي العظيم قيا ايها الانسان الحي
+
+Y
+
+حول ولا قوة الا بالله العلي العظيم وافتح اللهم عيون
+
+## T004
+
+A
+
+القصوي و الافق الاعلي و العالم الذي كان او ادني
+
+B
+
+الحمد بما عرفتني توحيدك و تجري علي لساني كلمة تحميدك
+
+Middle
+
+فاشهد ان لا اله الا انت بما
+
+X
+
+انت قد شهدت لنفسك من دون ان يحيط بعلمه احد
+
+Y
+
+تحب و ترضي ثم اشهد لمحمد عبدك و رسولك صلواتك
+
+## T005
+
+A
+
+انتقال و كل من سواك معدومه لديك و انت الله
+
+B
+
+أنت الله لا إله إلا أنت وحدك لا شريك لك
+
+Middle
+
+لم تزل قد كنت و لم يكن
+
+X
+
+معك شيء و إن كل البدع قد دل علي الحدود
+
+Y
+
+مثلك شئ و انت الله لم تزل كائنا و لم
+
+## T006
+
+A
+
+العليم الخبير اذا هدر عندليب البقآء علي اغصان دوحة البيان
+
+B
+
+الاقبال الي هذا الأفق الذي فيه نطق لسان العظمة تالله
+
+Middle
+
+قد قضي الميقات و اتي الموعود بسلطان
+
+X
+
+لن تمنعه سبحات الجلال و لا صفوف الرجال الذين تمسكوا
+
+Y
+
+مبين لله در من سمع و اقبل و اجاب مولاه
+
+## T007
+
+A
+
+نورك و ضيائك و أين الذين بهم فتح باب السمآء
+
+B
+
+بكل سر مستسر الذي باصبعه انفطرت السمآء و انشق القمر
+
+Middle
+
+و ظهر ما كان في علم الله
+
+X
+
+اقرب من لمح البصر فلما توجهت و تقربت و دخلت
+
+Y
+
+رب الكرسي الرفيع و اذا وردت ارض النون و الجيم
+
+## T008
+
+A
+
+الله كل حرف منها سدرة عز منيعا ان استقم باستقامة
+
+B
+
+عظيم و كل لوح مبين خذ ما امرت من لدي
+
+Middle
+
+الله و دع الناس و ما عندهم
+
+X
+
+بأنفسهم لأنفسهم ثم تجنب عن الذينهم اتبعوا الشهوات و يرتكبون
+
+Y
+
+ان ربك لهو الناصح العليم اياك ان يمنعك شيء عن
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,

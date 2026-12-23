@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+ثم ارض بما قضي من لدن عادل حكيم حق احباي
+
+B
+
+لقايش را سائل و آمل و حق هم لقاي اولياي
+
+Middle
+
+خود را دوست داشته و دارد ولكن
+
+X
+
+شئونات غافلين و ظلم ظالمين سدي است حايل بايد آن
+
+Y
+
+حكم منع نظر بحكمت بوده و خواهد بود انه يري
+
+## T002
+
+A
+
+نورك و ضيائك و أين الذين بهم فتح باب السمآء
+
+B
+
+بكل سر مستسر الذي باصبعه انفطرت السمآء و انشق القمر
+
+Middle
+
+و ظهر ما كان في علم الله
+
+X
+
+رب الكرسي الرفيع و اذا وردت ارض النون و الجيم
+
+Y
+
+اقرب من لمح البصر فلما توجهت و تقربت و دخلت
+
+## T003
+
+A
+
+علي ان ياتوا بمثل ذالك الكتاب الذي نزلنا الآن اليك
+
+B
+
+ان ياتوا حرفا بمثل بعض من احرف هذه الصحيفة الكريمة
+
+Middle
+
+لن يستطيعن ولن يقدرن ولو كنا نمدهم
+
+X
+
+علي بسبعة الاف بمثلهم علي الحق الخالص وان هو الله
+
+Y
+
+باذن ربك علي خلق مثلهم فسبحان الله عما يشركون وان
+
+## T004
+
+A
+
+بنفسها لنفسها من دون ذكر يساوقها و لا حكم يقارنها
+
+B
+
+بنفسها لنفسها من دون نفس تسبقها و لا ذكر يساويها
+
+Middle
+
+و لا نعت يشابهها و لا وصف
+
+X
+
+يعارضها و جعل ذاتيتها نفس كينونيتها و آنيتها نفس نفسانيتها
+
+Y
+
+يعادلها ليثبت بوجودها في حقائق الأنفس و الآفاق توحيد أزليته
+
+## T005
+
+A
+
+اثاره لان حيوتي لدي حرمكم اعظم ذنب حيث لايعادله دنب
+
+B
+
+دعائي لديك شان من الاستكبار لان ذكري لديك اعظم ذنب
+
+Middle
+
+فكيف اذا اكتسب الذنب ذنبا اخري و
+
+X
+
+استقام تلقآء و جهك بخطيئة اخري كبري و لكن لما
+
+Y
+
+اني لا اعلم ان جودكم لم يزل لكان اعلي و
+
+## T006
+
+A
+
+بصر در منظر اكبر مذكور والا حيوان اشرف از او
+
+B
+
+انشآءالله نامه‌ها نزد جناب ناظر عليه بهآء الله ارسال ميشود
+
+Middle
+
+از حق جل جلاله در جميع احوال
+
+X
+
+توفيق ميطلبم جناب محبوبي مشار اليه دستورالعملي در بارهٴ اهل
+
+Y
+
+اين خادم ذي‌الجلال سائل و آمل است كه بكرم و
+
+## T007
+
+A
+
+اللاهوتية و طرزية القدوسية اول ما قد شهد الله به
+
+B
+
+الي الله ليستشهدن من في ملكوت السموات والارض وما بينهما
+
+Middle
+
+علي انه لا اله الا هو اذ
+
+X
+
+رضاء واحد منكم لاكبر عن رضاء كل الخلق عند الله
+
+Y
+
+كل الذين لاثبات كلمة لا اله الا الله لمن يكن
+
+## T008
+
+A
+
+الاقبال الي هذا الأفق الذي فيه نطق لسان العظمة تالله
+
+B
+
+العليم الخبير اذا هدر عندليب البقآء علي اغصان دوحة البيان
+
+Middle
+
+قد قضي الميقات و اتي الموعود بسلطان
+
+X
+
+مبين لله در من سمع و اقبل و اجاب مولاه
+
+Y
+
+لن تمنعه سبحات الجلال و لا صفوف الرجال الذين تمسكوا
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,

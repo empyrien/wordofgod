@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+ليأخذ بهم و ليبعد منهم كيوم لم يكونوا شيئا مذكورا
+
+B
+
+الكتاب فيه تفصيل كلشيء امرا من عندنا انا كنا عالمون
+
+Middle
+
+و انا نحن يحيي و يميت لم
+
+X
+
+يحيي بفضلنا كيف يشآء و انا كنا مقتدرا رفيعا حتي
+
+Y
+
+يميت و يحيي و انا كنا احيآء لا يموت في
+
+## T002
+
+A
+
+و الأوهام و كانوا في تيه الغفلة بالسكر الأكبر علي
+
+B
+
+مرة اخري كفروا به و كانوا علي عقبة الاعراض من
+
+Middle
+
+غير الحق موقوفا قل يا قوم لا
+
+X
+
+تلتفتوا اليوم الي اليمين و الشمال فانظروا الي ما اشرق
+
+Y
+
+تجادلوا بآيات الله و لا تكفروا بالذي يخدمه روح الأمين
+
+## T003
+
+A
+
+سر الواحد في كل الكينونيات فلتشهدن علي ان لله اسمآء
+
+B
+
+يذكرون إنني أنا الله لا إله إلا أنا لي الأسماء
+
+Middle
+
+الحسني كلها من قبل ومن بعد كل
+
+X
+
+علي يستدلون إنني أنا الله لا إله إلا أنا لي
+
+Y
+
+لا يدلون الاعلي ربهم وكل لا ينطقون الا عن الله
+
+## T004
+
+A
+
+سمعت ندآء ربك اذ اعرض عنه علمآء الأرض و امرائها
+
+B
+
+مذكور و مسطور است طوبي لك بما فزت بايام ربك
+
+Middle
+
+و اجبت مولاك اذ ارتفع ندائه بين
+
+X
+
+الأرض و السمآء اشهد انك آمنت و شربت الرحيق المختوم
+
+Y
+
+السموات و الأرض قد حضر كتابك و اجبناك بهذا اللوح
+
+## T005
+
+A
+
+نزلت علي احد من اصفيائك و ارض اللهم فؤاده عنك
+
+B
+
+علي احد من احبائك و ارض اللهم فؤاد وليك عنه
+
+Middle
+
+و روحه عن نبيك و نفسه عن
+
+X
+
+آبائه المصطفين و نفسه ثم الائمة من بعده الائمة الصافين
+
+Y
+
+الائمة من قبله و نفسه و الائمة من بعده و
+
+## T006
+
+A
+
+يصيح البرهان تالله قد انار افق العرفان بنير ظهور ربكم
+
+B
+
+صراطه المستقيم هذا هو الذي اتي بملكوت البيان من لدي
+
+Middle
+
+الرحمن اتقوا الله و لا تكونوا من
+
+X
+
+الغافلين طوبي لنفس فازت بعرفاني و طارت في هوائي و
+
+Y
+
+المتوقفين قد ظهرت الصيحة و صاحت الصخرة و نادت السدرة
+
+## T007
+
+A
+
+ه اسم ثالثه و اسم ثالثه قبل ثانيه ه و
+
+B
+
+و ساء ما هم يعملون فوربك رب السماوات و الارض
+
+Middle
+
+لن يقبل الله من احد عملا الا
+
+X
+
+بمعرفته و ان ما سئلت كيف يكون سر الرعية اعلم
+
+Y
+
+بعد ان يتبع امر الله و كان من المؤمنين و
+
+## T008
+
+A
+
+شد هذا ما نزل من سمآء مشية ربنا العليم الخبير
+
+B
+
+اين حين تلقاء وجه حاضر و لسان عظمت باينكلمه ناطق
+
+Middle
+
+قوله جل جلاله يا امين عليك بهائي
+
+X
+
+لازال در نامه‌هاي تو كه بعبد حاضر ارسال نمودي ذكر
+
+Y
+
+منتسبين فتح ‌اعظم عليه بهائي و عنايتي و همچنين اولياي
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,

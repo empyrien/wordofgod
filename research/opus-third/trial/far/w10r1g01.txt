@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+في يوم فيه احاط المشركون مدن الموحدين يا زين انا
+
+B
+
+منه المقربون عرف رحيقه المختوم يا اباطالب انا نحب ان
+
+Middle
+
+نذكر كل من اقبل الي الله و
+
+X
+
+هذا الذكر ينفعه كما ينفع السراج في الليل و الشمس
+
+Y
+
+نريه افقي الذي كان مطلع النور طوبي لمن سمع و
+
+## T002
+
+A
+
+طوبي لك و لمن فاز بما امر به في لوحه
+
+B
+
+رحيق برهاني من يد عطائي انه من المقربين في لوحي
+
+Middle
+
+المحفوظ قل الهي الهي لك الحمد بما
+
+X
+
+اسمعتني ندائك و اريتني آثارك و شرفتني بلقآء لوحك الذي
+
+Y
+
+ايدتني علي امر منع عنه اكثر خلقك اسألك يا اله
+
+## T003
+
+A
+
+لامرد له و لكن رضائه عن كل خلقك لم يكن
+
+B
+
+ذلك غيرك و ارض اللهم كله عنك فانه لا يرضي
+
+Middle
+
+الا و ان لا يكن في علمه
+
+X
+
+الا من اقر بوحدانيتك و صدق بنبيك و اعترف بالولاية
+
+Y
+
+من شئ الا و يقر انك انت الله لا آله
+
+## T004
+
+A
+
+اذ ذاتيته لهي الذاتية الساذجيه الازلية التي هي بنفسها مقطعة
+
+B
+
+و الامثال في مقامات الملك و الملكوت اذ ذاتيته مفرقة
+
+Middle
+
+الجوهريات عن مقام العرفان و ان انيته
+
+X
+
+مسددة الماديات عن مقام البيان فمن ادعي معرفته فقد جهله
+
+Y
+
+لهي الانية الكافورية القديمة التي هي بكينونيتها ممتنعة الماديات عن
+
+## T005
+
+A
+
+قد احصيته اذ لا يملك شيئا من ذلك الا اياك
+
+B
+
+و ان هذا ما لا يحيط به علم احد غيرك
+
+Middle
+
+و لا يقدر علي هذا احد سواك
+
+X
+
+فاصنع اللهم بها و صل عليها كما صليت علي ابيها
+
+Y
+
+انت الكآئن لم تزل و لا تزال و المكون لكل
+
+## T006
+
+A
+
+أنت الله لا إله إلا أنت وحدك لا شريك لك
+
+B
+
+انتقال و كل من سواك معدومه لديك و انت الله
+
+Middle
+
+لم تزل قد كنت و لم يكن
+
+X
+
+معك شيء و إن كل البدع قد دل علي الحدود
+
+Y
+
+مثلك شئ و انت الله لم تزل كائنا و لم
+
+## T007
+
+A
+
+الحكيم انتم يا ملأ البيان لا تحزنوا عن ذلك فتوكلوا
+
+B
+
+ولكن قضي الأمر و امضي و انا نصبر و نتوكل
+
+Middle
+
+علي الله و ان عليه فليتوكلن الموحدون
+
+X
+
+و مع ذلك ما تنبهوا في انفسهم اقل من الذر
+
+Y
+
+ثم ذكر من لدنا عباد الذينهم صبروا في الله و
+
+## T008
+
+A
+
+صراطه المستقيم هذا هو الذي اتي بملكوت البيان من لدي
+
+B
+
+يصيح البرهان تالله قد انار افق العرفان بنير ظهور ربكم
+
+Middle
+
+الرحمن اتقوا الله و لا تكونوا من
+
+X
+
+الغافلين طوبي لنفس فازت بعرفاني و طارت في هوائي و
+
+Y
+
+المتوقفين قد ظهرت الصيحة و صاحت الصخرة و نادت السدرة
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,

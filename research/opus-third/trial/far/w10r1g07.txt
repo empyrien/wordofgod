@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+و بقلم فتوي بر سفك دم اطهرش دادند و بايادي
+
+B
+
+نجات بخشند ولكن قوم بر اعراض و اعتراض قيام كردند
+
+Middle
+
+وارد آوردند آنچه را كه معشر انبيا
+
+X
+
+در جنت عليا نوحه نمودند در انبياي قبل تفكر نما
+
+Y
+
+و اصفيا در ذروهٴ عليا و مقام اعلي بنوحه و
+
+## T002
+
+A
+
+بعدك شيء و انك انت الظاهر و ليس فوقك شيء
+
+B
+
+السبع في ذلك الظهور ظاهرا برفعتك فوق كل رفيع ناظر
+
+Middle
+
+و انك انت الباطن و ليس دونك
+
+X
+
+منيع فاخر و لم اشهد علي ظهور مناعتك دون ذات
+
+Y
+
+شيء و انك انت القاهر و ليس قرينك من شيء
+
+## T003
+
+A
+
+الهي فائز باشي و بر امرش مستقيم اول امر عرفان
+
+B
+
+از رحيق مختوم روزي نمايد يا امة‌الله اول امر ايمان
+
+Middle
+
+بالله است و آخر آن استقامت بر
+
+X
+
+حبش ناعقين بمثابهٴ شياطين منتشرند از حق ميطلبيم حزب خود
+
+Y
+
+امر چه كه شياطين در كمين بوده و هستند كن
+
+## T004
+
+A
+
+و الأوهام و كانوا في تيه الغفلة بالسكر الأكبر علي
+
+B
+
+مرة اخري كفروا به و كانوا علي عقبة الاعراض من
+
+Middle
+
+غير الحق موقوفا قل يا قوم لا
+
+X
+
+تلتفتوا اليوم الي اليمين و الشمال فانظروا الي ما اشرق
+
+Y
+
+تجادلوا بآيات الله و لا تكفروا بالذي يخدمه روح الأمين
+
+## T005
+
+A
+
+عبد اظهر از كل مقامات و اقرب از كل ظهوراتست
+
+B
+
+باشد چنانچه مقامي در امكان عاليتر از اين متصور نيست
+
+Middle
+
+چنانچه حضرت صادق عليه السلام در مصباح
+
+X
+
+اشاره فرموده اند حيث قال عز ذكره العبودية جوهرة كنهها
+
+Y
+
+الشريعه صريح بيان فرموده‌اند و الي الن احدي از حكماء
+
+## T006
+
+A
+
+علي كل شئي و انك انت القاهر الذي لن تقهر
+
+B
+
+انت القاهر الذي لن تقهر و الغالب الذي لن تغلب
+
+Middle
+
+و الظاهر الذي لن تظهر و القائم
+
+X
+
+علي كل نفس و المقتدر علي كل شئي و الغالب
+
+Y
+
+الذي لن تدرك و العالم الذي لن توصف و المهيمن
+
+## T007
+
+A
+
+بأعلي الندآء الي المقام الأعلي ولكن الناس اكثرهم لا يشعرون
+
+B
+
+اهل البهآء و بهم زين ملكوت البقآء طوبي لقوم يعرفون
+
+Middle
+
+اياك ان تحجبك شئونات الخلق عن الحق
+
+X
+
+دع الموهوم و تمسك باسم ربك المهيمن علي كل شاهد
+
+Y
+
+الذي ينطق في العالم بالاسم الأعظم و يبشر الكل الي
+
+## T008
+
+A
+
+لم تزل كنت الها واحدا احدا صمدا فردا حيا قيوما
+
+B
+
+عزتك لمسبحيك مولعة وظهورات مجد عظمتك لموحديك مضيئة انت الذي
+
+Middle
+
+ما اتخذت لنفسك صاحبة ولا ولدا وما
+
+X
+
+اقترنت ذاتك بشئ من مظاهر خلقك وقد كونت كل ما
+
+Y
+
+يحتجب عن علمك من شئ لا في السموات ولا في
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,

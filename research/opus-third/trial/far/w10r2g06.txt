@@ -1,0 +1,201 @@
+# Two beginnings, two endings
+
+You have 8 independent cases in Arabic and Persian. In each, there are two beginnings, one middle shown once that goes after either beginning, and two endings. The fragments may start or end inside a sentence. Each beginning is to be followed by the ENTIRE common middle and then one ending. Use both endings exactly once. Words within a part must remain in the printed order. Vowels and punctuation have been removed.
+
+Choose the pairing that makes better continuous sense across the shared words. For example, a pronoun or the subject of a clause may connect one beginning to one ending. Test both beginnings, not just one of them. A familiar formula in the common part on its own cannot distinguish the choices. Use your own reading of the words provided. Do not search or consult any references or other readers.
+
+Give only UTF-8 CSV with the exact header shown at the end and one row per case in the order given. Double-quote all data cells. No lines within cells, fences, or prose outside the CSV. Give these fields.
+
+* item as shown
+* pair as AX if A goes with X and B with Y, AY if A goes with Y and B with X, equal if both work equally well, or uncertain if you cannot tell
+* recognition as yes if you recognize the particular passages, no otherwise
+* relation as grammar, sense, recognition, or none for the main basis for your decision
+* evidence in brief English. Identify a specific relationship spanning the common middle, or explain why you cannot decide. Do not supply additional words to force a match.
+
+## T001
+
+A
+
+بمن يظهره الله فكانه امن بالله ثم بكل الاعراش ظهوره
+
+B
+
+الأبد ذي الأبادين سبحان الله الدوم ذي الدوامين سبحان الله
+
+Middle
+
+من اول الذي لا اول له بما
+
+X
+
+يسبح الله به نفسه علي انه لا اله الا هو
+
+Y
+
+كون والي اخر الذي لا اخر له بما يكون هذا
+
+## T002
+
+A
+
+ان البحر لا يحتاج لاثبات عظمته بدونه يا ايها الشارب
+
+B
+
+الوري الا من شآء الله رب العالمين انت الذي شربت
+
+Middle
+
+رحيق البيان من ايادي عطآء ربك الرحمن
+
+X
+
+لا تحزن من شيء توكل في كل الأمور علي الله
+
+Y
+
+و آمنت به اذ كفر علمآء الأرض و فقهائها و
+
+## T003
+
+A
+
+اثاره لان حيوتي لدي حرمكم اعظم ذنب حيث لايعادله دنب
+
+B
+
+دعائي لديك شان من الاستكبار لان ذكري لديك اعظم ذنب
+
+Middle
+
+فكيف اذا اكتسب الذنب ذنبا اخري و
+
+X
+
+اني لا اعلم ان جودكم لم يزل لكان اعلي و
+
+Y
+
+استقام تلقآء و جهك بخطيئة اخري كبري و لكن لما
+
+## T004
+
+A
+
+في ايامه و اقبل الي افقه اذ اعرض عنه عباد
+
+B
+
+و بشر بظهور الرحمن في ايام فيها اخذ الاضطراب سكان
+
+Middle
+
+الأرض الا من شآء الله رب الأرباب
+
+X
+
+طوبي لنفس ما زلتها شبهات القوم و لا اشارات كل
+
+Y
+
+اسمع الندآء من القلم الأعلي انه ذكرك و الذين آمنوا
+
+## T005
+
+A
+
+طوبي لك و لمن فاز بما امر به في لوحه
+
+B
+
+رحيق برهاني من يد عطائي انه من المقربين في لوحي
+
+Middle
+
+المحفوظ قل الهي الهي لك الحمد بما
+
+X
+
+ايدتني علي امر منع عنه اكثر خلقك اسألك يا اله
+
+Y
+
+اسمعتني ندائك و اريتني آثارك و شرفتني بلقآء لوحك الذي
+
+## T006
+
+A
+
+بصر در منظر اكبر مذكور والا حيوان اشرف از او
+
+B
+
+انشآءالله نامه‌ها نزد جناب ناظر عليه بهآء الله ارسال ميشود
+
+Middle
+
+از حق جل جلاله در جميع احوال
+
+X
+
+توفيق ميطلبم جناب محبوبي مشار اليه دستورالعملي در بارهٴ اهل
+
+Y
+
+اين خادم ذي‌الجلال سائل و آمل است كه بكرم و
+
+## T007
+
+A
+
+وصفت به نفسك و من اصدق منك قيلا فلله الحمد
+
+B
+
+قل ان يومئذ كل من دخل في الباب سجد الله
+
+Middle
+
+رب السموات و رب الارض رب العالمين
+
+X
+
+و الكبريإ في السموات و الارض و هو العزيز الحكيم
+
+Y
+
+فانه هو نور باذن ربه و ان بمثل ذالك نجزي
+
+## T008
+
+A
+
+شئ و لا يعادلك في السموات و الارض شئ و
+
+B
+
+كتب الاخرين ثم في الواح المقربين ثم في زبر المخلصين
+
+Middle
+
+انك انت الله رب العالمين يا اللهي
+
+X
+
+لااحصي ثنآء عليهم و لااعلم حرفا من فضائلهم فصل اللهم
+
+Y
+
+لما اعلم لا حظ لي في ثنآء محمد و اوصيآئه
+
+Answer sheet
+
+item,pair,recognition,relation,evidence
+T001,,,,
+T002,,,,
+T003,,,,
+T004,,,,
+T005,,,,
+T006,,,,
+T007,,,,
+T008,,,,
