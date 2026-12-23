@@ -140,7 +140,7 @@ def combination(s, first, second):
 class Links(unittest.TestCase):
     def counts(self, s, skip=frozenset(), first=("ليل", "نهار"), second=("نائم", "عامل"), **more):
         words = combination(s, first, second)
-        return Index(s.text, {k for w in words for k in w}).links(words, skip, **more)
+        return Index(s.text, {k for w in words for k in w}).links(words, None, skip, **more)
 
     def test_a_passage_never_teaches_its_own_order(self):
         """Nine families hold only the phrase, in every way of writing و. All counts stay at zero."""
@@ -193,7 +193,7 @@ class Links(unittest.TestCase):
             reach = dict.fromkeys(range(4), 60)
 
         words = [frozenset([k]) for k in range(4)]
-        self.assertEqual(lean((40, 5, 5, 5))[1], 2)
+        self.assertEqual(lean((40, 5, 5, 5))[3], 2)
         self.assertFalse(wording.held(Reach, words, (40, 5, 5, 5)))
         self.assertTrue(wording.held(Reach, words, (40, 5, 5, 20)))
 
@@ -202,8 +202,9 @@ class Links(unittest.TestCase):
             "في سعة الرحمة و تمام النعمة من سعة القدرة و جلال القوة"))
         types = {p.type for p in s.text.pairs}
         self.assertEqual(len(types), 2)
-        words = wording.four(s.types, *types)
+        words, bars = wording.four(s.types, *types)
         self.assertNotIn(s.names["سعة"], frozenset().union(*words))
+        self.assertIn(s.names["سعة"], frozenset().union(*bars))
         self.assertTrue(all(words))
 
     def test_sweep_against_brute_force(self):
@@ -219,9 +220,9 @@ class Links(unittest.TestCase):
             slow = [set() for _ in range(4)]
             for link, (a, b) in enumerate(((0, 2), (0, 3), (1, 2), (1, 3))):
                 rivals = frozenset().union(*(four[i] for i in range(4) if i not in (a, b)))
-                for _, _, lo, hi in s.text.paras:
-                    for p in range(lo, hi):
-                        for q in range(p + 1, min(p + 11, hi)):
+                for para in s.text.paras:
+                    for p in range(para.start, para.end):
+                        for q in range(p + 1, min(p + 11, para.end)):
                             if (key[p] in four[a] and key[q] in four[b]) or (key[p] in four[b] and key[q] in four[a]):
                                 if rivals.isdisjoint(key[p - 10 : q + 11]):
                                     slow[link].add(s.text.record(p)[1])
@@ -229,11 +230,12 @@ class Links(unittest.TestCase):
             self.assertEqual(index.links(four), tuple(map(len, slow)), trial)
 
     def test_ratio(self):
-        self.assertEqual(lean((0, 0, 0, 0)), (0, -1))
-        self.assertEqual(lean((3, 3, 3, 3))[1], -1)
-        self.assertGreater(lean((40, 5, 5, 5))[0], 0)
-        self.assertEqual(lean((40, 5, 5, 5))[1], 2)
-        self.assertLess(lean((0, 0, 8, 0))[0], 0)
+        self.assertEqual(lean((0, 0, 0, 0)), (0, 0.0, 0.0, -1))
+        side, errors, ratio, level = lean((40, 5, 5, 5))
+        self.assertEqual((side, level), (1, 2))
+        self.assertAlmostEqual(ratio, 1.9966, places=4)  # ln(40.5 / 5.5)
+        self.assertAlmostEqual(errors, ratio / (1 / 40.5 + 3 / 5.5) ** 0.5)
+        self.assertEqual(lean((0, 0, 8, 0))[0], -1)
 
 
 class Sound(unittest.TestCase):
@@ -369,11 +371,11 @@ class Shuffling(unittest.TestCase):
                 ps.append(Place((side, i // 20), o, frozenset([i]), i, "BH", "Ara", 0, b"\1", f"{i}", i))
             edges.append((2 * i, 2 * i + 1, int(i % 10 < 3)))  # custom is in step in seven of ten
         s = self.shuffles(ps, {p.type for p in ps})
-        plain, even = s.compare(edges), balanced(s, edges).told(list(map(s.seen, edges)))
+        plain, even = s.compare(edges), balanced(s, edges, [0] * len(ps)).told(list(map(s.seen, edges)))
         self.assertLess(plain["p"], 0.05)
         self.assertGreater(even["p"], 0.05)
-        self.assertGreater(even["gains"][0], 0)
-        self.assertLess(even["gains"][1], 0)
+        self.assertGreater(even["gains"]["custom in step"], 0)
+        self.assertLess(even["gains"]["custom out of step"], 0)
 
     def test_trim(self):
         edges = [(0, 1, 0), (2, 3, 0), (4, 5, 0)]
@@ -395,41 +397,36 @@ class Packets(unittest.TestCase):
         records = [(f"BH{i:05}", f, "BH", "Ara", single if i else [cls.LINE]) for i, f in enumerate(families[:4])]
         write_collection(Path(home.name) / "collection", records)
         cls.study = Study.of(SimpleNamespace(collection=Path(home.name) / "collection", rules=GUARDED))
-        cls.pages = packet.Pages(cls.study, {("BH00000", 1)})
         cls.group = cls.study.text.pairs
+        cls.pages = packet.Pages(cls.study, [cls.group[0].pos])
 
     def test_nothing_in_a_member_tells_which_stood_first(self):
-        seen = [[self.pages.words(p.pos + i * p.size, p.size) for i in (0, 1)] for p in self.group]
-        self.assertEqual(seen, [["الرحمة", "الحكمة"], ["العباد", "البلاد"], ["نورك", "كرمك"]])
+        seen = [[self.pages.member(p.pos + i * p.size, p.size) for i in (0, 1)] for p in self.group]
+        self.assertEqual([[shown for shown, _ in two] for two in seen], [["الرحمة", "الحكمة"], ["العباد", "البلاد"], ["نورك", "كرمك"]])
+        self.assertEqual(seen[1][0][1], "لِلْعِبادِ")  # the page is kept for the key
 
     def test_the_marked_passage(self):
         p = self.group[1]
         self.assertIn("ثُمَّ ⟦لِلْعِبادِ⟧ و⟦البِلادِ⟧ مِن", self.pages.around(p.pos, p.size))
 
     def test_one_brace_and_no_other_pair(self):
-        at = {"record": "BH00000", "paragraph": 1, "words": [self.study.text.address(p.pos)[2] for p in self.group],
-              "pairs": [self.study.title(p.type) for p in self.group]}
-        self.assertEqual(
-            packet.blanked(self.study, self.pages, at, 1, "الف", "باء"),
-            "قُلْ يا قَومِ […] ثُمَّ { 1 الف | 2 باء } مِن […] قالَ وَالأرضُ لَنا",
-        )
+        """قال و الأرض is no pair, and yet it is blank, since و joins the two."""
+        self.assertEqual(self.pages.blanked(self.group, self.group[1], "الف", "باء"), "قُلْ يا قَومِ […] ثُمَّ { 1 الف | 2 باء } مِن […] لَنا")
 
     def test_recall(self):
-        hidden = packet.hidden(self.study, self.pages, self.group)
+        hidden = self.pages.hidden(self.group)
         self.assertEqual(hidden, "قل يا قوم | | ثم | | من | | قال الارض لنا")
         for source, known in (
             ("قال و الأرض لنا", True), ("I know it: قُلْ يَا قَوْمِ", True), ("يا قوم ثم", False), ("", False), ("قل", False),
         ):
-            self.assertEqual(packet.recalled(self.study, {"source": source}, hidden), known, source)
-        self.assertFalse(packet.recalled(self.study, None, hidden))
-        self.assertFalse(packet.recalled(self.study, {"source": None}, hidden))
+            self.assertEqual(packet.recalled(self.study, source, hidden), known, source)
 
     def test_columns(self):
-        self.assertEqual(packet.columns({"A": "121"}, [0, 0, 1]), [0, 1, 1])
-        self.assertEqual(packet.columns({"A": "1 2 1"}, [0, 0, 1]), [0, 1, 1])
-        self.assertEqual(packet.columns({"A": [1, 2, 1]}, [0, 0, 1]), [0, 1, 1])
-        for broken in ({"A": "12"}, {"A": ""}, {}, None, "121", {"A": None}, {"A": "1213"}):
-            self.assertIsNone(packet.columns(broken, [0, 0, 1]), broken)
+        valid = packet.sorted_as({"S001": {"members": [0, 0, 0]}})
+        for fine in ("121", "1 2 1", ["1", 2, 1]):
+            self.assertEqual(valid("S001", {"A": fine, "same": 2})["A"], [0, 1, 0])
+        for broken in ({"A": "12"}, {"A": ""}, {}, None, "121", {"A": None}, {"A": "1213"}, {"A": "1:2 1"}, {"A": 121}):
+            self.assertIsNone(valid("S001", broken), broken)
 
     def test_the_packet_never_overwrites(self):
         with tempfile.TemporaryDirectory(dir=HERE) as home:
@@ -443,23 +440,32 @@ class Gates(unittest.TestCase):
 
     CUTS = {"passed": {"Arabic": True, "Persian": False}}
     GOOD = {
-        "accuracy": 0.62, "mean_of_shuffles": 0.5, "floor": 0.012, "smallest_found": 25, "sound_as_planned": {"n": 9, "p": 0.0001},
-        "needed": 1062, "against": 1015,
+        "accuracy": 0.62, "mean_of_shuffles": 0.5, "floor": 0.012, "sound_as_planned": {"n": 9, "p": 0.0001}, "needed": 1062, "against": 1015,
+        "smallest": {"detected": 20, "all_three": 25, "passing": None}, "planted": {"25": {"pull": 0.3, "detected": 0.95, "all_three": 0.8, "passing": 0.4}},
     }
 
-    def verdict(self, in_step, p, p_out=0.5, three=True, holds=True, lost=0, cuts=CUTS, n=2000, **limits):
+    def verdict(self, in_step, p, p_out=0.5, three=True, state="holds", lost=0, cuts=CUTS, n=2000, run="primary", **limits):
         gain = in_step / n - 0.5
         main = {"n": n, "in_step": in_step, "gain": gain, "p": p, "p_out_of_step": p_out, "interval": [gain - 0.02, gain + 0.02]}
-        got = study.verdict(main, {"all": three}, {**self.GOOD, **limits}, cuts, {"check": holds}, lost)
-        self.assertEqual(got["reserve_unlocked"], got["verdict"] == study.PASSED)
+        got = study.verdict(run, main, {"all": three}, {**self.GOOD, **limits}, cuts, {"check": state}, lost)
+        self.assertEqual(got["reserve_unlocked"], got["verdict"] == study.PASSED and run == "primary")
         return got
 
     def test_each_outcome(self):
         self.assertEqual(self.verdict(1100, 0.001)["verdict"], study.PASSED)
-        self.assertEqual(self.verdict(1100, 0.001, holds=False)["why"], ["fails: check"])
-        self.assertIn("against", self.verdict(1003, 0.4, three=False)["verdict"])
-        self.assertIn("out of step", self.verdict(930, 0.999, 0.001, three=False)["verdict"])
-        self.assertEqual(self.verdict(1030, 0.09, three=False)["verdict"], "inconclusive")
+        for state in ("fails", "cannot be examined"):
+            got = self.verdict(1100, 0.001, state=state)
+            self.assertEqual((got["verdict"], got["why"]), (study.UNSAFE, [f"check: {state}"]))
+        self.assertEqual(self.verdict(1003, 0.4, three=False)["verdict"], study.LITTLE)
+        self.assertEqual(self.verdict(930, 0.999, 0.001, three=False)["verdict"], study.CROSSED)
+        self.assertEqual(self.verdict(1030, 0.09, three=False)["verdict"], study.OPEN)
+
+    def test_no_comparison_run_unlocks_the_reserve(self):
+        self.assertEqual(self.verdict(1100, 0.001, run="comparison plan")["verdict"], study.PASSED)
+
+    def test_detection_is_not_called_a_pass(self):
+        """A habit that p alone would show in 95 trials of 100 would pass in 40."""
+        self.assertIn("p alone detects it in 95. 80 meet the plan's three conditions and 40 the safeguards too. Only the last would be a pass.", self.verdict(1003, 0.4, three=False)["detection"])
 
     def test_support_and_against_never_meet(self):
         for in_step in range(900, 1200, 10):
@@ -468,13 +474,13 @@ class Gates(unittest.TestCase):
                     for lost in (0, 40):
                         got = self.verdict(in_step, p, three=three, lost=lost)
                         if three:
-                            self.assertNotIn("against a", got["verdict"])
+                            self.assertNotEqual(got["verdict"], study.LITTLE)
                         if p <= 0.01 and not three:  # a gain too small or too narrow, but real
-                            self.assertEqual(got["verdict"], "inconclusive")
+                            self.assertEqual(got["verdict"], study.OPEN)
 
     def test_a_failed_gate_ends_every_claim(self):
         for change in (
-            {"n": 900}, {"accuracy": 0.54}, {"floor": None}, {"smallest_found": None}, {"sound_as_planned": {"n": 0}},
+            {"n": 900}, {"accuracy": 0.54}, {"floor": None}, {"smallest": {"detected": None}}, {"sound_as_planned": {"n": 0}},
             {"sound_as_planned": {"n": 9, "p": 0.02}}, {"cuts": {"passed": {"Arabic": False}}},
         ):
             for in_step, p, p_out, three in ((1100, 0.001, 1, True), (1003, 0.4, 0.6, False), (930, 1, 0.001, False)):
@@ -487,8 +493,9 @@ class Gates(unittest.TestCase):
         self.assertEqual(got["as_first_planned"]["verdict"], "against")  # what the first wording would have said
 
     def test_an_undefined_habit_is_not_reported(self):
-        got = self.verdict(1100, 0.001, mean_of_shuffles=0.61, floor=None)["as_first_planned"]
-        self.assertEqual((got["habit"], got["upper_limit"]), (None, None))
+        for mean in (0.60, 0.65):  # the accuracy leads by too little, or not at all
+            got = self.verdict(1100, 0.001, mean_of_shuffles=mean, floor=None)["as_first_planned"]
+            self.assertEqual((got["verdict"], got["habit"], got["upper_limit"]), ("inconclusive", None, None))
 
 
 if __name__ == "__main__":

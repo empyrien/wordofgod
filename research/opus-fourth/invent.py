@@ -108,11 +108,11 @@ class World:
         """
         out = []
         for i in range(n):
-            group = self.group()
-            paragraphs = [self.background(self.group()) for _ in range(taught)]
-            for _ in range(passages):
+            group, paragraphs = self.group(), []
+            rest = [self.background(self.group()) for _ in range(taught)]
+            for k in range(passages):  # the background stands between the passages and keeps them apart
                 chosen = self.some(group, size[0] + int(self.rng.random() * (size[1] - size[0] + 1)))
-                paragraphs.append(self.passage(chosen, choose(self, chosen, i)))
+                paragraphs += [self.passage(chosen, choose(self, chosen, i)), *rest[k * taught // passages : (k + 1) * taught // passages]]
             out.append(paragraphs + [self.phrase(self.group()) for _ in range(phrases)])
         return out
 

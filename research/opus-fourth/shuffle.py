@@ -10,12 +10,14 @@ from bisect import bisect_left
 from collections import defaultdict
 from hashlib import sha256
 import math
+from math import lcm
 from random import Random
 import sys
 
 SEED = 20261223
 ROUNDS = 9999
 SWEEPS = 10
+PULLS = 0.1, 0.2, 0.3, 0.45, 0.6, 0.75, 0.9, 0.98
 DIGITS = bytes.maketrans(b"\0\1", b"01")
 
 
@@ -96,27 +98,32 @@ def spread(parts, keys):
     return math.sqrt(max(0.0, math.fsum(total)))
 
 
+def pools(places, used, free, title, by_form=False):
+    """Groups of places whose orders may change hands: one free pair, author and language.
+
+    A group that holds one order only is left out. Its places are pinned.
+    """
+    groups = defaultdict(list)
+    for n in sorted(used):
+        p = places[n]
+        if p.type in free:
+            groups[title(p.type), p.author, p.language, p.tag, p.form.hex() if by_form else ""].append(n)
+    return [(label, pool) for label, pool in sorted(groups.items()) if 0 < sum(places[n].order for n in pool) < len(pool)]
+
+
 class Shuffles:
     """The orders of the places in use, in 9,999 rounds that keep each pair's own two counts."""
 
     def __init__(self, places, used, free, title, by_form=False, rounds=ROUNDS):
         self.places, self.rounds, self.full = places, rounds, (1 << rounds) - 1
-        self.rows, self.chance, self.pools = {}, {}, []
-        groups = defaultdict(list)
-        for n in sorted(used):
-            p = places[n]
-            self.rows[n] = self.full if p.order else 0
-            self.chance[n] = float(p.order)
-            if p.type in free:
-                label = title(p.type), p.author, p.language, p.tag, p.form.hex() if by_form else ""
-                groups[label].append(n)
-        for label, pool in sorted(groups.items()):
+        self.rows = {n: self.full if places[n].order else 0 for n in used}
+        self.chance = {n: float(places[n].order) for n in used}
+        self.pools = []
+        for label, pool in pools(places, used, free, title, by_form):
+            self.pools.append(pool)
             ones = sum(places[n].order for n in pool)
-            if 0 < ones < len(pool):
-                self.pools.append(pool)
-                rows = arrange(len(pool), ones, rounds, generator("shuffle", *label))
-                for n, row in zip(pool, rows):
-                    self.rows[n], self.chance[n] = row, ones / len(pool)
+            for n, row in zip(pool, arrange(len(pool), ones, rounds, generator("shuffle", *label))):
+                self.rows[n], self.chance[n] = row, ones / len(pool)
 
     def moves(self, edge):
         """Can the shuffle turn either pair? If not, nothing can be learned from the edge."""
@@ -132,14 +139,6 @@ class Shuffles:
         p, q = self.chance[a], self.chance[b]
         apart = p * (1 - q) + q * (1 - p)
         return apart if s else 1 - apart
-
-    def custom(self, edge):
-        """1 if each pair's usual order would put the edge in step, -1 if out of step, 0 if none is usual."""
-        a, b, s = edge
-        p, q = self.chance[a], self.chance[b]
-        if p == 0.5 or q == 0.5:
-            return 0
-        return 1 if (p > 0.5) ^ (q > 0.5) == s else -1
 
     def totals(self, edges):
         """In every round, the number of these edges that are in step."""
@@ -167,38 +166,61 @@ class Shuffles:
 
 
 class Weighed:
-    """Lists of edges, each with a weight, against the same shuffles.
+    """A sum over edges with whole weights, against the same weighted sum in every shuffle.
 
-    Lists hold numbers into edges, and flags say for every edge whether it is in step. So the
-    same check can be put to the written orders and to planted ones.
+    terms are (name, weight, numbers of edges). flags say for every edge whether it is in step,
+    so the same check can be put to the written orders and to planted ones.
     """
 
-    def __init__(self, shuffles, edges, lists, weights):
-        self.lists, self.weights = lists, weights
-        self.hopes = [[shuffles.hope(edges[i]) for i in some] for some in lists]
-        parts = [shuffles.totals([edges[i] for i in some]) for some in lists]
-        self.totals = sorted(sum(w * t for w, t in zip(weights, row)) for row in zip(*parts))
+    def __init__(self, shuffles, edges, terms):
+        self.terms = [(name, w, some) for name, w, some in terms if w and some]
+        self.hopes = list(map(shuffles.hope, edges))
+        rows = [[w * t for t in shuffles.totals([edges[i] for i in some])] for _, w, some in self.terms]
+        self.totals = sorted(map(sum, zip(*rows))) if rows else [0] * shuffles.rounds
 
     def p(self, flags):
-        seen = sum(w * sum(flags[i] for i in some) for w, some in zip(self.weights, self.lists))
+        seen = sum(w * sum(flags[i] for i in some) for _, w, some in self.terms)
         return (1 + len(self.totals) - bisect_left(self.totals, seen)) / (1 + len(self.totals))
 
     def told(self, flags):
-        gains = [
-            (sum(flags[i] for i in some) - math.fsum(hopes)) / len(some) if some else 0.0
-            for some, hopes in zip(self.lists, self.hopes)
-        ]
-        return {"n": list(map(len, self.lists)), "gains": gains, "p": self.p(flags)}
+        """How many edges and what weighted average gain under each name, and p for the sum."""
+        n, whole, gain = defaultdict(int), defaultdict(int), defaultdict(list)
+        for name, w, some in self.terms:
+            n[name] += len(some)
+            whole[name] += abs(w) * len(some)
+            gain[name] += [abs(w) * (flags[i] - self.hopes[i]) for i in some]
+        return {"n": dict(n), "gains": {k: math.fsum(gain[k]) / whole[k] for k in n}, "p": self.p(flags)}
 
 
-def balanced(shuffles, edges):
+def custom(edge, usual):
+    """1 if both pairs' usual orders would put the edge in step, -1 if not, 0 if one has none."""
+    a, b, s = edge
+    if usual[a] is None or usual[b] is None:
+        return 0
+    return 1 if usual[a] ^ usual[b] == s else -1
+
+
+def balanced(shuffles, edges, usual):
     """Equal weight where custom itself is in step and where it is not.
 
     If some passages keep to custom more than others, neighbours follow custom together. That
     alone puts them in step wherever custom is in step, and out of step wherever it is not.
     """
-    sides = [[i for i, e in enumerate(edges) if shuffles.custom(e) == side] for side in (1, -1)]
-    return Weighed(shuffles, edges, sides, [len(sides[1]), len(sides[0])])
+    sides = [[i for i, e in enumerate(edges) if custom(e, usual) == side] for side in (1, -1)]
+    return Weighed(shuffles, edges, [("custom in step", len(sides[1]), sides[0]), ("custom out of step", len(sides[0]), sides[1])])
+
+
+def even_handed(shuffles, edges, groups):
+    """Each edge against the average of its own controls, however many it has.
+
+    groups give for an edge the numbers of its controls. The weights are whole numbers, so the
+    shuffles are weighed in exactly the same way.
+    """
+    whole, sizes = lcm(*map(len, groups.values())) if groups else 1, defaultdict(list)
+    for controls in groups.values():
+        sizes[len(controls)] += controls
+    terms = [("neighbours", whole, list(groups))]
+    return Weighed(shuffles, edges, terms + [("distant pairs", -(whole // k), some) for k, some in sorted(sizes.items())])
 
 
 def trim(edges, parts, types, drop=20):
@@ -214,21 +236,26 @@ def trim(edges, parts, types, drop=20):
 
 
 class Planter:
-    """Set a share of the choices for the neighbours' sake without changing any pair's counts.
+    """Set choices for the neighbours' sake without changing any pair's counts.
 
     A round of the shuffle is taken as it is. Then two places of one pair, in one pool, are
-    offered each other's orders again and again (Metropolis). With beta = ln((1+h)/(1-h)) a
-    lone pair with even counts ends in step (1+h)/2 of the time: a share h by choice and the
-    rest by lot. What the pairs' true sorting is, the counts tell only with the accuracy given.
-    Along a passage each true sorting is drawn given the earlier ones, so that three pairs that
-    are all neighbours never ask for the impossible. Silent edges draw no habit. A trial only
+    offered each other's orders again and again (Metropolis). With beta = ln((1+h)/(1-h)) and a
+    pull of h, a lone pair with even counts ends in step (1+h)/2 of the time: a share h by choice
+    and the rest by lot. Elsewhere the same pull achieves less or more, so tuned() finds the pull
+    for a wanted gain. What the pairs' true sorting is, the counts tell only with the accuracy
+    given. Along a passage each true sorting is drawn given the earlier ones, so that three pairs
+    that are all neighbours never ask for the impossible. Silent edges draw no habit. A trial only
     tells whether they are in step too.
+
+    Places of a pool that cast no vote have no neighbours to please. They still trade orders,
+    because the shuffles let them.
     """
 
     def __init__(self, shuffles, edges, where, silent=()):
         self.shuffles = shuffles
         ends = [*edges, *silent]
         nodes = sorted({n for e in ends for n in e[:2]}, key=lambda n: (where[n], n))
+        nodes += sorted({n for pool in shuffles.pools for n in pool} - set(nodes))
         number = {n: i for i, n in enumerate(nodes)}
         self.nodes, self.ends = nodes, [(number[a], number[b], s) for a, b, s in ends]
         self.near = [[] for _ in nodes]
@@ -236,7 +263,28 @@ class Planter:
         for a, b, s in self.ends[: len(edges)]:
             self.near[a].append(b), self.near[b].append(a)
             self.earlier[max(a, b)].append((min(a, b), s))
-        self.pools = [[number[n] for n in pool if n in number] for pool in shuffles.pools]
+        self.pools = [[number[n] for n in pool] for pool in shuffles.pools]
+        self.size, self.mean = len(edges), math.fsum(map(shuffles.hope, edges)) / max(1, len(edges))
+
+    def gain(self, flags):
+        return sum(flags[: self.size]) / self.size - self.mean
+
+    def tuned(self, gains, accuracy, label):
+        """For each wanted average gain the pull that brings it, or None if fixed counts forbid it."""
+        tries, curve = max(10, min(100, 300000 // self.size)), [(0.0, 0.0)]
+        for pull in PULLS:
+            if curve[-1][0] < max(gains):
+                got = [self.gain(self.trial(pull, accuracy, generator("pull", label, pull, t), t)) for t in range(tries)]
+                curve.append((max(curve[-1][0], math.fsum(got) / tries), pull))
+        out = []
+        for gain in gains:
+            above = next((k for k, (g, _) in enumerate(curve) if g >= gain), None)
+            if not above:
+                out.append(None if above is None else 0.0)
+                continue
+            (g0, p0), (g1, p1) = curve[above - 1], curve[above]
+            out.append(p0 + (p1 - p0) * (gain - g0) / (g1 - g0))
+        return out
 
     def trial(self, habit, accuracy, rng, start):
         """Return, for every edge, whether the counts would call it in step."""

@@ -1,6 +1,6 @@
 # Are the two marked parts joined as equals?
 
-Below are short extracts of Arabic and Persian prose. In each, two parts are marked ⟦like this⟧, one on either side of a و. The extracts have no reliable punctuation and may begin or end in the middle of a sentence.
+Below are short extracts of Arabic and Persian prose. In each, two parts are marked ⟦like this⟧, one on either side of a و. The extracts have no reliable punctuation and may begin or end in the middle of a sentence. ⋯ means that the text goes on. […] means that something is missing in the text itself.
 
 Answer **yes** only if all three hold:
 
