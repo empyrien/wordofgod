@@ -1,0 +1,989 @@
+{
+ "readings": {
+  "0984c68c010c": {
+   "answer": {
+    "alternatives": "عرفنك for عرفتك; عز for عن",
+    "confidence": "medium",
+    "id": "0984c68c010c",
+    "notes": "Main line across the centre; blurred, low resolution. The word cut at the right edge (visible letters ـظمك) and stray strokes from the line above are omitted. In the last word, the mark over the tooth is taller than the single dots elsewhere, so it is read as two dots (ت); if it is one dot, the letter is ن. Only one upright is visible there, so no alif is read. The tail of ن in عن runs into the foot of كل, so it could also be ز.",
+    "text": "… عن كل ما عرفتك"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": true,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "0adef21208de": {
+   "answer": {
+    "alternatives": "—",
+    "confidence": "high",
+    "id": "0adef21208de",
+    "notes": "Single line across the middle. The qaf and the teh each carry one upright mark rather than two separate dots; read as two merged dots. No hamza is visible on the opening alif. Omitted at the edges: a cropped letter on the right, possibly waw, and the start of a cut-off word on the left, waw + alif or less likely feh + alif.",
+    "text": "… اقدّسك عن كلّ ما وصفتك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "0c8cf1770f69": {
+   "answer": {
+    "alternatives": "last word عرفتك; كلما for كل ما",
+    "confidence": "medium",
+    "id": "0c8cf1770f69",
+    "notes": "Right-edge word is cut off and omitted; its visible end looks like ـظمك. The short vertical stroke above the last word is read as a dagger alif over nun, but no separate nun dot is clear, so it could be the two dots of ت. The tail of nun in عن runs into كل. Stray strokes from the line above ignored.",
+    "text": "… عن كل ما عرفنٰك"
+   },
+   "batch": "birch",
+   "first": {
+    "long": false,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "11ae25691f29": {
+   "answer": {
+    "alternatives": "وصفنك for وصفتك",
+    "confidence": "high",
+    "id": "11ae25691f29",
+    "notes": "Single central line. The ت is slightly uncertain: its mark is one tall upright blot, read as two fused dots because the ق of اقدّسك has a similar mark; a single dot would give ن. No hamza is visible on the first alef. Shadda is visible over د and ل. Ignored at the edges: a cropped letter at far right, possibly و, and the start of a cut word at far left, which looks like وا or فا.",
+    "text": "… اقدّسك عن كلّ ما وصفتك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "143558982f64": {
+   "answer": {
+    "alternatives": "…كل ما عرفناك; …كل ما عرفنك; …لا ما عرفتك",
+    "confidence": "low",
+    "id": "143558982f64",
+    "notes": "Central line only; the stroke at the top edge belongs to the line above and is omitted. First word, at the right edge: a thin top bar, small loop and upright are read as كل, but a stroke joins it at the base from the right, so a letter may be cut off before it, and لا is possible. Last word: the mark above the tooth is tall and read as two stacked dots (ت); a single dot would give ن. Only one upright is visible after that tooth and it is taken as part of the final ك, so no separate alif is transcribed.",
+    "text": "…كل ما عرفتك"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": true,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "15a62c9ffaa6": {
+   "answer": {
+    "alternatives": "كل ما ذكر فيك; كل ما ذكر منك",
+    "confidence": "medium",
+    "id": "15a62c9ffaa6",
+    "notes": "The last word is uncertain: its first letter is a small blurred shape (ع, ف or م). There is one dot above and none visible below, which favours ن before the final ك. A short stroke above the ل of كل is not transcribed; it may be a vowel sign or part of the line above. Cropped letters at both edges are omitted; the one at right looks like the end of a final ك.",
+    "text": "… كل ما ذكر عنك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": false,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "19125968b27e": {
+   "answer": {
+    "alternatives": "لي for بي; كلشئ or كل شي for كلشي",
+    "confidence": "medium",
+    "id": "19125968b27e",
+    "notes": "Single central line. A cropped word at the right edge, ending in a letter with one dot below, is omitted. اقرب (right): the ra seems to hook up and touch the ba. بي (right of centre): one round dot below supports ba, but the first upright could be a lam. كلشي (centre): the lam is joined to the teeth, and a single dash above is taken as the shin dots; the final ya turns back to the right and may carry a hamza. Stray strokes from the lines above and below are omitted.",
+    "text": "… اقرب بي من كلشي ان تاخذني"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "1bfe3ff93502": {
+   "answer": {
+    "alternatives": "كل شئ لا; كلشي لا",
+    "confidence": "medium",
+    "id": "1bfe3ff93502",
+    "notes": "Single central line, very low resolution. ك is read from the thin oblique stroke at upper right. ش is uncertain: its teeth are faint and its dots appear as one upright mark. The small hooked mark over the final returned ya is read as hamza, but could belong to the dots of ش. كلشئ is written joined, with no visible gap. A cropped tail at lower right and a trace at the left edge are ignored.",
+    "text": "… كلشئ لا …"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A2",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "2344c34535fa": {
+   "answer": {
+    "alternatives": "كل ما ذكر عنك / كل ما ذكرتك",
+    "confidence": "medium",
+    "id": "2344c34535fa",
+    "notes": "Single line. First three words fairly clear; last word doubtful. The small head after ra looks like mim but could be ain, or a ta tooth continuing ذكر; the one mark above it is taken as the dot of nun. A short dash above the lam of كل is left out; it may be a vowel sign or belong to the line above. Cut-off letters at both edges ignored.",
+    "text": "… كل ما ذكر منك …"
+   },
+   "batch": "alder",
+   "first": {
+    "long": false,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "27289154cf3c": {
+   "answer": {
+    "alternatives": "وانّا for وانا",
+    "confidence": "high",
+    "id": "27289154cf3c",
+    "notes": "Single central line; traces of the lines above and below are ignored. The word cut at the right edge seems to end in شآء and is left out. The final kaf of قدرتك runs into the left edge, but the word is readable. The slanted mark above the nun dot in وانا could be a shadda or a fatha, so it is not transcribed. The final ya of فى has no dots.",
+    "text": "… بامرك وانا كل عبادك فى قبضة قدرتك…"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "2a59c19a78b3": {
+   "answer": {
+    "alternatives": "last word ذكرنك",
+    "confidence": "high",
+    "id": "2a59c19a78b3",
+    "notes": "The ت before the final kaf is the least certain letter: the mark above it looks like a short stroke, read as two dots, while a single dot would give ن. Short dashes over ز and the ل of كلّ are read as shadda. No hamza is visible on the first alif. A long diagonal stroke from the top edge touches the final kaf and is not transcribed. A cropped letter at the left edge is omitted.",
+    "text": "انزّهك عن كلّ ما ذكرتك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-moss",
+   "width": "wide"
+  },
+  "2b67a12330a8": {
+   "answer": {
+    "alternatives": "كليتي; كلستي; كلتني; كلشيء",
+    "confidence": "low",
+    "id": "2b67a12330a8",
+    "notes": "Central word; cropped words at both edges ignored. كل is fairly clear and is joined to what follows, so this may be two words, كل شي, written together. After it come about three low teeth, hard to count in the blur, with one upright mark above. ش is read from the number of teeth; the mark is not clearly three dots and could be the two dots of ت. The short raised stroke before the final ي may be its head, a separate tooth or a hamza.",
+    "text": "… كلشي …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-clay",
+   "width": "narrow"
+  },
+  "350951a1f1d0": {
+   "answer": {
+    "alternatives": "كلما ذكرتك; كل ما ذكر منك",
+    "confidence": "medium",
+    "id": "350951a1f1d0",
+    "notes": "Single central line. A clipped word ending in kaf at the right edge and a clipped letter at the left edge are omitted. The ta before the last kaf is uncertain: its dots appear as one small merged mark, so nun is possible. A short stroke above the lam of كل may be a vowel sign or belong to the line above; not transcribed.",
+    "text": "… كل ما ذكرتك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-silt",
+   "width": "narrow"
+  },
+  "4454f21fd731": {
+   "answer": {
+    "alternatives": "عرفنك for the last word",
+    "confidence": "high",
+    "id": "4454f21fd731",
+    "notes": "One main line across the centre. A word cut by the right edge is left out; its visible end looks like ـظمك. The mark over the ت is a single upright blot, probably two merged dots. The final ك has a flat base with a small sign above it. Traces of the line above are omitted.",
+    "text": "… عن كل ما عرفتك"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": true,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "50e1888874d9": {
+   "answer": {
+    "alternatives": "عبادڬ if the loose dot belongs to the final kaf",
+    "confidence": "medium",
+    "id": "50e1888874d9",
+    "notes": "Main line across the centre; blurred, low resolution. Words cut at both edges are omitted: the right one shows what looks like ـنا, the left one is possibly في. A single loose dot sits above the left end of the final kaf and is taken as belonging to the cut word on the left. The د touches the foot of the kaf.",
+    "text": "… كل عبادك …"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-silt",
+   "width": "narrow"
+  },
+  "54e9d57e1319": {
+   "answer": {
+    "alternatives": "وانّا for وانا; قبضته for قبضة (less likely)",
+    "confidence": "high",
+    "id": "54e9d57e1319",
+    "notes": "Cut-off words omitted at both edges: the right one ends ـآء (last letter resembles د), the left one looks like قدرتك with its kaf cut by the edge. The slanted mark above nun in وانا may be a shadda or a fatha. The two dots of final ة are written as a dash. فى has no dots below. Marks under كل probably belong to the line below.",
+    "text": "… بامرك وانا كل عبادك فى قبضة …"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "56b2e92adbcd": {
+   "answer": {
+    "alternatives": "عن كلما عرفتك; عن كل ما عرفنك",
+    "confidence": "medium",
+    "id": "56b2e92adbcd",
+    "notes": "Central line. The word cut at the right edge is left out; its visible end looks like ـظمك or ـظهك. ت has one tall mark above, taken as two merged dots; a single dot would give ن. Strokes at the top edge belong to another line and are omitted.",
+    "text": "… عن كل ما عرفتك"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": true,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "590e26739850": {
+   "answer": {
+    "alternatives": "اقهب for اقرب; لى for بى; كلستى for كلشى",
+    "confidence": "medium",
+    "id": "590e26739850",
+    "notes": "Right edge: cropped tail with one dot below, omitted. In اقرب the letter after qaf dips below the line and has an upturned end; read as ra, but medial heh is possible. بى has a tall first stroke with one dot below, so ba is preferred to lam. كلشى is written joined; the mark over its teeth is a single stroke, read as the dots of shin, though ta is possible. Final ya shows no dots in بى and كلشى but is dotted in تاخذني. Stray strokes at the top and bottom edges appear to belong to neighbouring lines and are omitted.",
+    "text": "… اقرب بى من كلشى ان تاخذني"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-moss",
+   "width": "wide"
+  },
+  "5f3bf1bed45e": {
+   "answer": {
+    "alternatives": "كلتي لا / كلتئ لا",
+    "confidence": "low",
+    "id": "5f3bf1bed45e",
+    "notes": "Small, blurred crop. Kaf (thin slanting top stroke), lam, final ya with a returning tail, and لا are fairly clear. Lam runs straight into low teeth, so the word is kept joined as seen. The teeth are read as sheen, but the upright tick above them looks more like two dots than three, so ta is possible. The mark over the ya looks like a hamza but is not certain. Cut-off strokes at both edges omitted.",
+    "text": "… كلشئ لا …"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A2",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "6068b5b53804": {
+   "answer": {
+    "alternatives": "… ولعبادك …; … لا عبادك …",
+    "confidence": "medium",
+    "id": "6068b5b53804",
+    "notes": "Central line only. A cut word at the right edge, apparently ending in نا, and another cut word at the left edge are ignored. First word: a thin top bar, small loop, upright and tail below the line are read as كل; the loop and tail could instead be و with the upright as ل. عبادك is fairly clear, with the dot of ب below the line. A faint dot above the end of the final ك is not assigned to any letter.",
+    "text": "… كل عبادك …"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "657fdb3dad78": {
+   "answer": {
+    "alternatives": "—",
+    "confidence": "medium",
+    "id": "657fdb3dad78",
+    "notes": "The ع is blurred with a faint top, and the د touches the ك. A faint dot above the left end of the ك may be its inner mark or belong to the next, cropped word. Cropped letters at both edges are omitted: a joined alif (possibly نا) at right and possibly في at left.",
+    "text": "… كل عبادك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "6ae3625cdc16": {
+   "answer": {
+    "alternatives": "كلما for كل ما; كلّ for كل",
+    "confidence": "high",
+    "id": "6ae3625cdc16",
+    "notes": "Right edge: cropped tail with a trace of a dot above, omitted; it looks separate from كل but could be joined to it. Left edge: cropped rounded letter, omitted. Lam seems to have its own tail, so كل ما is read as two words. The mark at the top edge above lam may be a shadda or part of the line above. The upright stroke before final kaf is read as the two dots of ta.",
+    "text": "… كل ما وصفتك …"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "6c906cd98202": {
+   "answer": {
+    "alternatives": "منك for عنك",
+    "confidence": "medium",
+    "id": "6c906cd98202",
+    "notes": "Single central line. Cropped letters at both edges are omitted. عنك (left): the first letter is thick and blurred, so ayn is less certain than the rest; one faint dot above supports nun. ما and ذكر are written very close together. A thick dash above the lam of كل, at the top edge, is not transcribed; it may be a vowel sign or part of the line above.",
+    "text": "… كل ما ذكر عنك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": false,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-mica",
+   "width": "narrow"
+  },
+  "7c28aaa7012f": {
+   "answer": {
+    "alternatives": "كلشئ; كلشى; كلسى",
+    "confidence": "medium",
+    "id": "7c28aaa7012f",
+    "notes": "Written as one joined group; كل is fairly clear. ش is uncertain: only one vertical mark stands above the teeth, read as merged dots, and without it the letter would be س. ء is uncertain: it is a raised stroke at upper left that could belong to the final ى, whose tail turns back to the right. No dots are visible under the ى. Cropped writing at both edges is omitted.",
+    "text": "… كلشىء …"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "7cd199919ff5": {
+   "answer": {
+    "alternatives": "واقدّسك (if the cropped letter at the right edge is waw)",
+    "confidence": "high",
+    "id": "7cd199919ff5",
+    "notes": "Central line only; traces of the line above omitted. Right edge: a cropped letter before the first alef, probably waw, is not transcribed. Left edge: a cropped word beginning وا, or possibly فا, is not transcribed. The two dots of qaf and of ta each run together into one short stroke.",
+    "text": "… اقدّسك عن كلّ ما وصفتك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "7f610feb475d": {
+   "answer": {
+    "alternatives": "اقهب or افهب or اذهب for اقرب; كل شي for كلشي",
+    "confidence": "medium",
+    "id": "7f610feb475d",
+    "notes": "Single central line. In اقرب the third letter is uncertain: the stroke dropping below the line could be ر or a medial ه. The long mark above the second letter is read as the two dots of ق, but could be a single dot. بي shows only one dot below, taken as the ب, so its ya is undotted. كلشي is written joined, with a turned-back undotted ya. A cut word at the right edge, apparently ending in ب, is omitted, as are stray strokes from the lines above and below.",
+    "text": "… اقرب بي من كلشي ان تاخذني"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "84fb96e40b17": {
+   "answer": {
+    "alternatives": "كلشى",
+    "confidence": "medium",
+    "id": "84fb96e40b17",
+    "notes": "One joined word in the centre. The opening kaf + lam is clear. The short teeth after it carry one upright mark, read as the merged dots of shin. The stroke at upper left is read as a hamza over a final yeh whose tail turns back to the right, but it could be part of the yeh itself. Omitted at the edges: a cropped noon on the right and a cropped upright stroke on the left.",
+    "text": "… كلشئ …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A3",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "8bbe50413580": {
+   "answer": {
+    "alternatives": "اقهب or افهب for اقرب",
+    "confidence": "medium",
+    "id": "8bbe50413580",
+    "notes": "Cut-off word at the right edge (a tail with one dot below) omitted. In اقرب the ر runs into the ب below the line, so this shape could also be a medial ه. بي has one clear dot below and no certain dots for its ي. Short vertical ticks are read as pairs of dots (ق, ت, final ي). No hamza is written. Stray strokes at the top and bottom, apparently from neighbouring lines, omitted.",
+    "text": "… اقرب بي من كليتي ان تاخذني"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "8f79966eec69": {
+   "answer": {
+    "alternatives": "كلشي (if the left mark is not a hamza); كلمتي (if the teeth are mim and ta)",
+    "confidence": "medium",
+    "id": "8f79966eec69",
+    "notes": "Central line only; part of a line above at upper left omitted. A cropped trace at the right edge is not transcribed. The uncertain word is كلشئ, written joined: small teeth follow the lam, then a final ya swept back to the right. The mark over the teeth is a single short stroke, so the three dots of shin cannot be confirmed; the mark to its left looks like a hamza. The ha of اله runs into the next alef. The other words are clear.",
+    "text": "… من كلشئ لا اله الا"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A2",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "93e67de93292": {
+   "answer": {
+    "alternatives": "كلمتي or كلتي or كليتي in place of كلشئ",
+    "confidence": "low",
+    "id": "93e67de93292",
+    "notes": "Main line across the middle; the cut-off line at top left and the partial letter at the right edge are left out. من and لا اله الا are fairly clear, though the ha of اله is only a small hook. The second word is uncertain: kaf and lam run on, joined, into low teeth and a final ya that turns back to the right, with two blurred marks above. I read the right mark as the dots of shin and the left mark as a hamza, but three dots cannot be counted. If a mark is instead the two dots of ta, one of the alternatives is possible; no clear mim loop is visible.",
+    "text": "… من كلشئ لا اله الا"
+   },
+   "batch": "birch",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A2",
+   "role": "scribe-loam",
+   "width": "wide"
+  },
+  "9403fa169756": {
+   "answer": {
+    "alternatives": "وصفنك in place of وصفتك; كلّ in place of كل",
+    "confidence": "medium",
+    "id": "9403fa169756",
+    "notes": "Single line across the middle; cut-off letters at both side edges are left out. The tall mark over the tooth before the final kaf is read as the two dots of ta; if it is a single dot, the letter is nun. A mark above the lam of كل is cut by the top edge and could be a shadda or part of the line above, so it is not transcribed.",
+    "text": "… كل ما وصفتك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "98e0ef998041": {
+   "answer": {
+    "alternatives": "وانا for وانّا; قبضته for قبضة",
+    "confidence": "high",
+    "id": "98e0ef998041",
+    "notes": "Single central line. The cropped word at the right edge, ending in what looks like آء, is omitted. At the left edge the tail of the final ك in قدرتك is cut, but the letter is identifiable. The short stroke above the dot of ن is read as shadda but could be a fatha. Vertical strokes above both ق are read as its two dots. The final letter of فى has no visible dots. The ending of قبضة is compressed, with its two dots run together. Marks at the top and bottom edges are taken as belonging to neighbouring lines.",
+    "text": "… بامرك وانّا كل عبادك فى قبضة قدرتك …"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "9cbb0d78fb73": {
+   "answer": {
+    "alternatives": "last word: ذكر منك",
+    "confidence": "medium",
+    "id": "9cbb0d78fb73",
+    "notes": "Short dashes above the zay and the lam are read as shadda. The small letter before the final kaf is blurred: the mark above it is read as two merged dots (ta), but mim + nun is possible. A cut-off letter at the left edge is omitted.",
+    "text": "انزّهك عن كلّ ما ذكرتك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-loam",
+   "width": "wide"
+  },
+  "a1094741cab8": {
+   "answer": {
+    "alternatives": "كلمتي or كلتي for the second word",
+    "confidence": "medium",
+    "id": "a1094741cab8",
+    "notes": "One main line across the centre. The second word is uncertain, the others are clear. After كل there are small teeth with two marks above them; no clear round م is visible, and no dots show below the first ي. The final ي turns back to the right. The ه of اله is a short falling stroke that meets the next alif. A trace at the right edge and the cut writing at the top are omitted.",
+    "text": "… من كليتي لا اله الا"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": false
+   },
+   "pin": "A2",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "a73279bdb091": {
+   "answer": {
+    "alternatives": "ما عرفنك (upright mark is only the nun dot); ما عرفتك (upright mark is two stacked dots); ما عرفناك (tall stroke is a full alif)",
+    "confidence": "medium",
+    "id": "a73279bdb091",
+    "notes": "Single central line; a stroke from the line above is ignored. The word cut at the right edge ends in a shape like كل or لا and is left out. Only one tall stroke follows the nun, and it looks like the stem of the final kaf, so no full alif is given. The short upright mark above the nun is read as a small superscript alif, perhaps merged with the nun dot.",
+    "text": "… ما عرفنٰك"
+   },
+   "batch": "birch",
+   "first": {
+    "long": false,
+    "particle": false,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-clay",
+   "width": "narrow"
+  },
+  "a97039a54e5a": {
+   "answer": {
+    "alternatives": "كل شئ لا; كلتى لا; ملتى لا",
+    "confidence": "medium",
+    "id": "a97039a54e5a",
+    "notes": "Single central line; cut-off strokes at both edges omitted. لا is clear. ك is read from a thin rising stroke above a small loop, and ل from the tall stem beside it, which runs straight into the next letters. ش is the weakest letter: the teeth and the two marks above them are too blurred to count, and the left mark could be a hamza. No dots are visible on the final ya, so it is given as ى.",
+    "text": "… كل شى لا …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "ab25e74ced76": {
+   "answer": {
+    "alternatives": "—",
+    "confidence": "high",
+    "id": "ab25e74ced76",
+    "notes": "Single central line. The short strokes above ز and ل are read as shadda. The small dash above the letter before the final ك is read as the two dots of ت. A cut letter at the left edge is omitted, as is the slanting stroke at upper left, which appears to come from the line above.",
+    "text": "انزّهك عن كلّ ما ذكرتك …"
+   },
+   "batch": "birch",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "abfe3e27919d": {
+   "answer": {
+    "alternatives": "كلّما وصفتك / كل ما وصفنك",
+    "confidence": "medium",
+    "id": "abfe3e27919d",
+    "notes": "Base letters are mostly clear. The mark above lam is cut by the top edge; it is read as shadda but could belong to a line above. The mark over ta is one upright tick, taken as two merged dots, so nun is possible. The small hamza-like sign inside the final kaf is taken as part of that letter. Lam seems to end in its own tail, so كلّ and ما are kept separate. Cut-off strokes at both edges omitted.",
+    "text": "… كلّ ما وصفتك …"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "b3a32a45f3e0": {
+   "answer": {
+    "alternatives": "—",
+    "confidence": "high",
+    "id": "b3a32a45f3e0",
+    "notes": "Single central line. A clipped word at the right edge, apparently ending in آء, is omitted, as are traces of the lines above and below. The last word runs into the left edge, so its kaf is partly cut off. The yeh of فى shows no dots. Small marks beside the final kafs of بامرك and عبادك are taken as part of the kaf. A stroke above the nun of وانا may be a vowel sign or shadda; not transcribed.",
+    "text": "… بامرك وانا كل عبادك فى قبضة قدرتك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "b46067f49410": {
+   "answer": {
+    "alternatives": "كلّ ما وصفنك",
+    "confidence": "medium",
+    "id": "b46067f49410",
+    "notes": "Central line; partial letters at both edges ignored. The mark above كل is cut by the top edge; it looks like a shadda but could belong to the line above. The upright mark after ف is read as the two dots of ت because it differs from the single round dot on ف; ن is less likely.",
+    "text": "… كلّ ما وصفتك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-clay",
+   "width": "narrow"
+  },
+  "b4c5aeb5ed5f": {
+   "answer": {
+    "alternatives": "كلتنى لا; كلتى لا",
+    "confidence": "low",
+    "id": "b4c5aeb5ed5f",
+    "notes": "Central line. ك, ل and لا are fairly clear. ش is uncertain: small teeth with two dark marks above, possibly three dots run together, so تن is also possible. The first word is written joined, with no gap after ل. Its final ya turns back to the right and shows no dots, so it is given as ى. Cut strokes at both edges are omitted.",
+    "text": "… كلشى لا …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-mica",
+   "width": "narrow"
+  },
+  "b5d67f1e61ae": {
+   "answer": {
+    "alternatives": "كل شى / كل شئ / كلشنى",
+    "confidence": "medium",
+    "id": "b5d67f1e61ae",
+    "notes": "Single line. Lam seems joined to the next letters, so it is written as one group, though it may be two words. Shin rests on the row of teeth and a faint upright mark above, taken as its dots; the exact tooth count is unclear. Final ya turns back to the right with no dots visible; the hook at its top may be a hamza. Cut-off letters at both edges ignored.",
+    "text": "… كلشى …"
+   },
+   "batch": "alder",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "b6181613333f": {
+   "answer": {
+    "alternatives": "انزهك and كل, if the strokes above are not shadda",
+    "confidence": "high",
+    "id": "b6181613333f",
+    "notes": "Single central line. In the first word, two separate dots are read as one for ن and one for ز; the ز has the same flat tail as the ر in ذكرتك. Short strokes above ز and ل are read as shadda. The dots of ت in ذكرتك are run together. A long stroke from the top edge runs into the final ك and is not read as a letter. A rounded letter cut off at the left edge, possibly و or م, is omitted.",
+    "text": "انزّهك عن كلّ ما ذكرتك …"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "c26e8efd0d71": {
+   "answer": {
+    "alternatives": "وصفنك for وصفتك",
+    "confidence": "high",
+    "id": "c26e8efd0d71",
+    "notes": "Cut-off writing at both edges omitted: part of a stroke at the right, and what looks like وا at the left. Shadda is visible above د and ل; the mark over ل may also include a short vowel. The ت in وصفتك has a vertical tick read as two dots. No hamza is written. Traces at the top edge, apparently from the line above, omitted.",
+    "text": "… اقدّسك عن كلّ ما وصفتك …"
+   },
+   "batch": "alder",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": false,
+    "short": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "e5327edeb933": {
+   "answer": {
+    "alternatives": "كل ما عرفنك; كل ما عرفناك; لا ما عرفتك",
+    "confidence": "low",
+    "id": "e5327edeb933",
+    "notes": "Single central line; a stroke at the top edge and a cut-off stroke at the right edge omitted. ما and عرف are the clearest part. كل is less certain: a thin rising stroke, a loop and a tall stem meet there and could also be لا. ت is uncertain: the mark above it is one tall blob, either two merged dots (ت) or a single dot (ن). Only one tall stem is visible near the end of the last word; it is read as part of the final ك, so no alef is given.",
+    "text": "… كل ما عرفتك"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": true,
+    "rival": true,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "e942a1285259": {
+   "answer": {
+    "alternatives": "من كلشئ لا اله الا ; من كلمتى لا اله الا",
+    "confidence": "medium",
+    "id": "e942a1285259",
+    "notes": "Main line only. Word 2 is low confidence, the rest is clear. In word 2 the lam joins low teeth and a final ya whose tail turns back to the right, with no dots below. The blurred marks above are read as the three dots of shin. The left mark could instead be a hamza over the ya, or the marks could be the two dots of ta after a small unclear mim. The final heh of اله is an open hook, not a closed loop. Cut strokes at the right edge and from the line above (top left) are omitted.",
+    "text": "… من كلشى لا اله الا"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "ef9e6e8fd026": {
+   "answer": {
+    "alternatives": "ما عرفنك ; ما عرفناك",
+    "confidence": "medium",
+    "id": "ef9e6e8fd026",
+    "notes": "Main line only. The mark over the tooth before the final kaf is tall and narrow, read as two stacked dots (ta); a single dot would give nun. Only one tall stem is visible there and it is taken as part of the kaf, so no separate alif is read. A cut, kaf-like word at the right edge and a cut stroke at the top edge are omitted.",
+    "text": "… ما عرفتك"
+   },
+   "batch": "juniper",
+   "first": {
+    "long": true,
+    "particle": false,
+    "rival": false,
+    "short": false,
+    "target": false
+   },
+   "pin": "B3",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "fbddf64caf13": {
+   "answer": {
+    "alternatives": "second word: عبادكن",
+    "confidence": "medium",
+    "id": "fbddf64caf13",
+    "notes": "The ayn is smudged and the dal runs into the kaf. The small dot above the kaf's base stroke is read as the kaf's inner mark; if it is a nun dot, the alternative applies. Cut-off words at both edges are omitted; the right one ends in a joined alif.",
+    "text": "… كل عبادك …"
+   },
+   "batch": "juniper",
+   "first": {
+    "particle": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  }
+ },
+ "three_each": [
+  "A1",
+  "A3",
+  "B1"
+ ],
+ "totals": {
+  "A1": {
+   "narrow": {
+    "n": 4,
+    "particle": 0,
+    "target": 4
+   },
+   "wide": {
+    "n": 4,
+    "particle": 0,
+    "target": 4
+   }
+  },
+  "A2": {
+   "narrow": {
+    "n": 4,
+    "particle": 0,
+    "target": 2
+   },
+   "wide": {
+    "n": 4,
+    "particle": 0,
+    "target": 1
+   }
+  },
+  "A3": {
+   "narrow": {
+    "n": 4,
+    "particle": 0,
+    "target": 3
+   },
+   "wide": {
+    "n": 4,
+    "particle": 0,
+    "target": 3
+   }
+  },
+  "B1": {
+   "narrow": {
+    "long": 4,
+    "n": 4,
+    "particle": 4,
+    "rival": 0,
+    "short": 0,
+    "target": 4
+   },
+   "wide": {
+    "long": 4,
+    "n": 4,
+    "particle": 4,
+    "rival": 0,
+    "short": 0,
+    "target": 4
+   }
+  },
+  "B2": {
+   "narrow": {
+    "long": 1,
+    "n": 4,
+    "particle": 4,
+    "rival": 0,
+    "short": 0,
+    "target": 1
+   },
+   "wide": {
+    "long": 4,
+    "n": 4,
+    "particle": 4,
+    "rival": 0,
+    "short": 0,
+    "target": 4
+   }
+  },
+  "B3": {
+   "narrow": {
+    "long": 3,
+    "n": 4,
+    "particle": 2,
+    "rival": 2,
+    "short": 0,
+    "target": 0
+   },
+   "wide": {
+    "long": 3,
+    "n": 4,
+    "particle": 4,
+    "rival": 3,
+    "short": 0,
+    "target": 0
+   }
+  }
+ }
+}
