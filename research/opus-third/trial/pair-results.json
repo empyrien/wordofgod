@@ -1,0 +1,536 @@
+{
+ "calibration": "fails",
+ "counts": {
+  "calibration": {
+   "by_panel": {
+    "bind-1": {
+     "crossed": 1,
+     "equal": 3,
+     "original": 12
+    },
+    "bind-2": {
+     "crossed": 1,
+     "equal": 4,
+     "original": 11
+    }
+   },
+   "crossed_both": 1,
+   "items": 16,
+   "measure": {
+    "crossed": 1,
+    "original": 10,
+    "tie": 5
+   },
+   "original_both": 11,
+   "original_both_without_recognition": 9,
+   "recognized_either": 2
+  },
+  "false": {
+   "by_panel": {
+    "bind-1": {
+     "original": 2
+    },
+    "bind-2": {
+     "original": 2
+    }
+   },
+   "crossed_both": 0,
+   "items": 2,
+   "measure": {
+    "original": 1,
+    "tie": 1
+   },
+   "original_both": 2,
+   "original_both_without_recognition": 0,
+   "recognized_either": 2
+  },
+  "known": {
+   "by_panel": {
+    "bind-1": {
+     "original": 1
+    },
+    "bind-2": {
+     "original": 1
+    }
+   },
+   "crossed_both": 0,
+   "items": 1,
+   "measure": {
+    "original": 1
+   },
+   "original_both": 1,
+   "original_both_without_recognition": 1,
+   "recognized_either": 0
+  },
+  "new": {
+   "by_panel": {
+    "bind-1": {
+     "crossed": 1,
+     "equal": 1,
+     "original": 1
+    },
+    "bind-2": {
+     "crossed": 1,
+     "equal": 1,
+     "original": 1
+    }
+   },
+   "crossed_both": 1,
+   "items": 3,
+   "measure": {
+    "crossed": 1,
+    "original": 1,
+    "tie": 1
+   },
+   "original_both": 1,
+   "original_both_without_recognition": 1,
+   "recognized_either": 0
+  }
+ },
+ "inputs": {
+  "bind-1": "743f08c6ad20222d74f7110b0986deaccdac136c167fd2de62595edd262a7757",
+  "bind-2": "821f6ac354b7479c9c18bb967278389435b91e538667377135406846eb5dfbed"
+ },
+ "items": {
+  "000255c7f562d4f444c0b69b1a7c3bd7e0b580158af9eed880e06b5b43908023": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T022",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T011",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "0003d4fcd503e06a3a93bb7dfbfac67a32cea237bfd5fb35dee1bc9cf32db408": {
+   "kind": "calibration",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T010",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T013",
+     "panel": "bind-2",
+     "recognition": "yes",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "000bb549e261e79e1b22afb0ad1e499abb8a6ab444b6717c845069ee380051ee": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T016",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T020",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "001eb692f898a417b9533b288230f96369b69bbbbaf64d19ea5feeb8587e9a9e": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T012",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T009",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "00258bf16eaa50d709ceed110f505c39b71576ad70f525c3afc4744e89cf4110": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T001",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T004",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "002715f862100dff68b3cadfada3725fed1c3249f34a29f710958ce612eb2503": {
+   "kind": "calibration",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T007",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    },
+    {
+     "item": "T012",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    }
+   ]
+  },
+  "002a4970f7c1d03714d07dd989802ea5fc668fdda8db1ad68186a60b78622aa9": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T004",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T015",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "002e4780ea4cb87a5ddc1999e4d5dc6947536bec895164065ab57e47744975e4": {
+   "kind": "calibration",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T021",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    },
+    {
+     "item": "T016",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    }
+   ]
+  },
+  "00330a9744a91feaf51e4785d8b6cf161c7823e29538d20b84e4bbc75aa09427": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T005",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    },
+    {
+     "item": "T003",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    }
+   ]
+  },
+  "0033e743c92a9044895c53ebda55f26fc2ea3baa0ce36fd937b2de55f7e60c08": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T006",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T006",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "00ac646e48570e5b986e4d078501e9553b7115bb3496dd46cc147db3fdcbe6c4": {
+   "kind": "calibration",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T011",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T022",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "012f1b0b8bae379f3dd023d4bce68da3ce4c01ed96bb3f7e2b5c945153dbceb0": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T008",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "crossed"
+    },
+    {
+     "item": "T019",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "crossed"
+    }
+   ]
+  },
+  "01779438134d5a8e229fb2999ef77a60c735e16c7bd4c5a3a2823dd88bf46c00": {
+   "kind": "false",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T020",
+     "panel": "bind-1",
+     "recognition": "yes",
+     "relation": "recognition",
+     "verdict": "original"
+    },
+    {
+     "item": "T002",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "017fc2c5cd0407858c95a40f67fdc8fb5fee7f03878061a7a25da061087d4658": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T002",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    },
+    {
+     "item": "T001",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    }
+   ]
+  },
+  "01f174fdf4ce6e24a2e13753128ff73c7d2f13a85bd3189dd85f70c456b4a4ff": {
+   "kind": "calibration",
+   "measure": "crossed",
+   "responses": [
+    {
+     "item": "T015",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    },
+    {
+     "item": "T010",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    }
+   ]
+  },
+  "02a88d840ceb766b5ebf9039abcd51c4db85b20e4dffc10ff66fcb5375780ed8": {
+   "kind": "calibration",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T003",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    },
+    {
+     "item": "T018",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    }
+   ]
+  },
+  "037ed0b9f28f58ec873cd53baf1e262466db3702f83439b34ef8e947bd8a0d86": {
+   "kind": "calibration",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T017",
+     "panel": "bind-1",
+     "recognition": "yes",
+     "relation": "recognition",
+     "verdict": "original"
+    },
+    {
+     "item": "T008",
+     "panel": "bind-2",
+     "recognition": "yes",
+     "relation": "recognition",
+     "verdict": "original"
+    }
+   ]
+  },
+  "49a9c69f184fba92009daa15625d72726fcf83536a5551891e6045ff3b3307c1": {
+   "kind": "new",
+   "measure": "tie",
+   "responses": [
+    {
+     "item": "T019",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    },
+    {
+     "item": "T017",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "original"
+    }
+   ]
+  },
+  "828f602270f55b44ad4175b44e3cabad354b2c671b6085f7c5cffce1cb39e2d1": {
+   "kind": "false",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T014",
+     "panel": "bind-1",
+     "recognition": "yes",
+     "relation": "recognition",
+     "verdict": "original"
+    },
+    {
+     "item": "T007",
+     "panel": "bind-2",
+     "recognition": "yes",
+     "relation": "recognition",
+     "verdict": "original"
+    }
+   ]
+  },
+  "b1600cf056fcd50ac42a0735423a48e88a4f5d306501908fa3d4836d5cfd9d66": {
+   "kind": "new",
+   "measure": "crossed",
+   "responses": [
+    {
+     "item": "T013",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "crossed"
+    },
+    {
+     "item": "T005",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "sense",
+     "verdict": "crossed"
+    }
+   ]
+  },
+  "d6b81b784d877ff3e9c47ca8a56817521af910182fbaf038a9347773cfacf614": {
+   "kind": "new",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T009",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    },
+    {
+     "item": "T014",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "none",
+     "verdict": "equal"
+    }
+   ]
+  },
+  "e2ff451fa0347fb7af8ef71cf68dfe2824d5830a2ba4fa506e3a26f595359133": {
+   "kind": "known",
+   "measure": "original",
+   "responses": [
+    {
+     "item": "T018",
+     "panel": "bind-1",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    },
+    {
+     "item": "T021",
+     "panel": "bind-2",
+     "recognition": "no",
+     "relation": "grammar",
+     "verdict": "original"
+    }
+   ]
+  }
+ }
+}

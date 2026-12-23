@@ -1,0 +1,1229 @@
+{
+ "inputs": {
+  "read-1": "2a7bb9ac7df6334e6c77513f3aa74ed1c811bf3fcc31583024a728c3a0a9fb63",
+  "read-2": "19f8a89d92e5c68a77a6908f591a1ee9b27bc616d5fd742abd33a51f31a9ecf8",
+  "read-3": "3bdf2d2ed0d723089234974566754ecd99a734261828a796299727929bb5ae3c",
+  "read-4": "16aa030e3e335ceea7d119ca36a0b9025fe6ef55602032f27a921b3e662f70c9",
+  "read-5": "a73ca808a5a3e59a8ba709c6a46bb10d9b91b26d79863d6ba486a3944e54fbf4",
+  "read-6": "e50e411fc3366a13f24f2b5362b48dae2296c29061dafaeabbc45fdc6be6614d"
+ },
+ "items": {
+  "Q001": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S014",
+      "point": "20",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S007",
+      "point": "20",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S002",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S002",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S009",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S010",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "false",
+   "previous": null
+  },
+  "Q002": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S014",
+      "point": "11",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S002",
+      "point": "11",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S013",
+      "point": "18",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S003",
+      "point": "18",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S005",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S005",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q003": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S006",
+      "point": "6",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S013",
+      "point": "6",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S003",
+      "point": "15",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S004",
+      "point": "15",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S006",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S012",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q004": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S005",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S009",
+      "point": "21",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": false,
+    "answers": [
+     {
+      "id": "S010",
+      "point": "12",
+      "rating": "uncertain",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S005",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S009",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S009",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q005": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S012",
+      "point": "6",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S002",
+      "point": "22",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": true
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S008",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S010",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": true
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S012",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S011",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": true
+   },
+   "kind": "new",
+   "previous": {
+    "both choose its next words": "open: no ten further words",
+    "join": "d6551fde331da8bf805dca770f74a1b32ffdc482efb1493f063d639b7fe913de",
+    "kind": "new",
+    "recovered": "open: no ten further words",
+    "same statement": true
+   }
+  },
+  "Q006": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S002",
+      "point": "28",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S014",
+      "point": "28",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S001",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S006",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S007",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S003",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q007": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S006",
+      "point": "10",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S013",
+      "point": "11",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S008",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S001",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S002",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S008",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "new",
+   "previous": {
+    "both choose its next words": "open: no ten further words",
+    "join": "b1600cf056fcd50ac42a0735423a48e88a4f5d306501908fa3d4836d5cfd9d66",
+    "kind": "new",
+    "recovered": false,
+    "same statement": false
+   }
+  },
+  "Q008": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S014",
+      "point": "17",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S011",
+      "point": "17",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S011",
+      "point": "26",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S007",
+      "point": "26",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S008",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S005",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q009": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S005",
+      "point": "12",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S001",
+      "point": "22",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": true
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S004",
+      "point": "25",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S001",
+      "point": "25",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": true
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S011",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S004",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": true
+   },
+   "kind": "new",
+   "previous": {
+    "both choose its next words": "open: no ten further words",
+    "join": "90c875dabb5fafbe479f2696b5fd3944ab0f948ac3f748b6fe60e7615ab0a33d",
+    "kind": "new",
+    "recovered": "open: no ten further words",
+    "same statement": true
+   }
+  },
+  "Q010": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S001",
+      "point": "18",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S014",
+      "point": "24",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": false,
+    "answers": [
+     {
+      "id": "S004",
+      "point": "29",
+      "rating": "uncertain",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S003",
+      "point": "25",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S007",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S006",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q011": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S013",
+      "point": "30",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S013",
+      "point": "30",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S011",
+      "point": "22",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S007",
+      "point": "22",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S013",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S008",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  },
+  "Q012": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S007",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S011",
+      "point": "16",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S010",
+      "point": "17",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S012",
+      "point": "17",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S010",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S010",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "new",
+   "previous": null
+  },
+  "Q013": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S009",
+      "point": "24",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S009",
+      "point": "24",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": true
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S003",
+      "point": "20",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S008",
+      "point": "20",
+      "rating": "no",
+      "recognized": true,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": true
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S012",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S004",
+      "point": "",
+      "rating": "yes",
+      "recognized": true,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": true
+   },
+   "kind": "new",
+   "previous": null
+  },
+  "Q014": {
+   "blocks": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S003",
+      "point": "29",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-1",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S006",
+      "point": "14",
+      "rating": "no",
+      "recognized": false,
+      "sheet": "read-4",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "exchange": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S001",
+      "point": "24",
+      "rating": "uncertain",
+      "recognized": false,
+      "sheet": "read-2",
+      "valid": true,
+      "yes": false
+     },
+     {
+      "id": "S012",
+      "point": "25",
+      "rating": "uncertain",
+      "recognized": false,
+      "sheet": "read-5",
+      "valid": true,
+      "yes": false
+     }
+    ],
+    "passed": false,
+    "recognized": false
+   },
+   "given": {
+    "agree": true,
+    "answers": [
+     {
+      "id": "S004",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-3",
+      "valid": true,
+      "yes": true
+     },
+     {
+      "id": "S014",
+      "point": "",
+      "rating": "yes",
+      "recognized": false,
+      "sheet": "read-6",
+      "valid": true,
+      "yes": true
+     }
+    ],
+    "passed": true,
+    "recognized": false
+   },
+   "kind": "ordinary",
+   "previous": null
+  }
+ },
+ "review": [
+  "Q009"
+ ],
+ "sensitive": true,
+ "totals": {
+  "false": {
+   "blocks": {
+    "agree": 1,
+    "excess": 1,
+    "losses": 0,
+    "passed": 0,
+    "recognized": 0,
+    "ties": 0,
+    "unrecognized pass": 0,
+    "wins": 1
+   },
+   "exchange": {
+    "agree": 1,
+    "excess": 1,
+    "losses": 0,
+    "passed": 0,
+    "recognized": 0,
+    "ties": 0,
+    "unrecognized pass": 0,
+    "wins": 1
+   },
+   "given": {
+    "agree": 1,
+    "passed": 1,
+    "recognized": 0,
+    "unrecognized pass": 1
+   },
+   "n": 1
+  },
+  "new": {
+   "blocks": {
+    "agree": 5,
+    "excess": 5,
+    "losses": 0,
+    "passed": 0,
+    "recognized": 3,
+    "ties": 0,
+    "unrecognized pass": 0,
+    "wins": 5
+   },
+   "exchange": {
+    "agree": 5,
+    "excess": 4,
+    "losses": 0,
+    "passed": 1,
+    "recognized": 3,
+    "ties": 1,
+    "unrecognized pass": 0,
+    "wins": 4
+   },
+   "given": {
+    "agree": 5,
+    "passed": 5,
+    "recognized": 3,
+    "unrecognized pass": 2
+   },
+   "n": 5
+  },
+  "ordinary": {
+   "blocks": {
+    "agree": 8,
+    "excess": 8,
+    "losses": 0,
+    "passed": 0,
+    "recognized": 0,
+    "ties": 0,
+    "unrecognized pass": 0,
+    "wins": 8
+   },
+   "exchange": {
+    "agree": 6,
+    "excess": 7,
+    "losses": 0,
+    "passed": 1,
+    "recognized": 0,
+    "ties": 1,
+    "unrecognized pass": 1,
+    "wins": 7
+   },
+   "given": {
+    "agree": 8,
+    "passed": 8,
+    "recognized": 0,
+    "unrecognized pass": 8
+   },
+   "n": 8
+  }
+ }
+}
