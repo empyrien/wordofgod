@@ -85,6 +85,34 @@ def separate(run, followup, out):
     print("Withheld", len(omitted), "sets. Offered", len(keep), "sets", dict(Counter(s["kind"] for s in keep.values())))
 
 
+def closed(run, extra, invitations):
+    """Only inspect items after the descriptive readings have concluded."""
+    if not __debug__:
+        raise SystemExit("Enable assertions for the packet checks")
+    news = read_json(invitations / "availability.json")
+    for tag, base in (("primary", run), ("followup", extra)):
+        for name, value in news["input"][tag].items():
+            assert signature(base / "packet" / name) == value
+    primary = {q["name"] for q in read_json(run / "packet/key/sets.json")}
+    assert primary == {q["id"] for q in news["primary"] if q["state"] == "no usable ratings received"}
+    assert set(news["offered"]).isdisjoint(news["withheld"])
+    assert set(news["offered"]) | set(news["withheld"]) == {
+        q["name"] for q in read_json(extra / "packet/key/sets.json")}
+    completed = invitations / "packet/verdict.json"
+    if completed.exists():
+        judged = read_json(completed)["sets"]
+        assert set(judged) == set(news["offered"])
+        return judged, news["withheld"]
+    local = Path(__file__).resolve().parent / "readings/followup/missing.json"
+    if not local.exists():
+        raise SystemExit("Follow-up still open")
+    receipt = read_json(local)
+    assert receipt["state"] == "incomplete assessment"
+    for r in ("1", "2"):
+        assert receipt["sheets"][r] == signature(invitations / f"packet/reader-{r}.tsv")
+    return {}, news["withheld"]
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("run", type=Path)

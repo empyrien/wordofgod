@@ -68,7 +68,6 @@ def reconcile(run, other=None):
     shapes = [ALPHABET] + [m["image"] for m in source("maps/selected.json")["selected"]]
     cards = source("packet/key/sets.json")
     if other:
-        assert (other / "packet/verdict.json").is_file()
         cards += json.loads((other / "packet/key/sets.json").read_text(encoding="utf-8"))
     verified = []
     for n in sorted({s["pairing"] for s in cards}):
@@ -107,8 +106,9 @@ def reconcile(run, other=None):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("run", type=Path)
-    p.add_argument("--followup", type=Path)
+    p.add_argument("--followup", type=Path, required=True)
+    p.add_argument("--assessment", type=Path, required=True)
     args = p.parse_args()
-    if not __debug__ or not (args.run / "packet/verdict.json").exists():
-        raise SystemExit("Run after the reader verdict, with assertions enabled.")
+    from availability import closed
+    closed(args.run, args.followup, args.assessment)
     print(json.dumps(reconcile(args.run, args.followup), indent=1, sort_keys=True))

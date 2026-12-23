@@ -156,7 +156,6 @@ def readings(audit, probes, run, other):
     """Seek the literal four-word sequences of each order in other families."""
     cards = read(run / "packet/key/sets.json")
     if other:
-        assert (other / "packet/verdict.json").is_file()
         cards += read(other / "packet/key/sets.json")
     names = [("set" + s["name"], s) for s in cards] + probes
     wants = defaultdict(list)
@@ -194,11 +193,12 @@ def main():
     p.add_argument("run", type=Path)
     p.add_argument("checks", type=Path, help="folder holding lexical.json")
     p.add_argument("destination", type=Path)
-    p.add_argument("--followup", type=Path)
+    p.add_argument("--followup", type=Path, required=True)
+    p.add_argument("--assessment", type=Path, required=True)
     args = p.parse_args()
     run, folder = args.run, args.destination
-    if not __debug__ or not (run / "packet/verdict.json").is_file():
-        raise SystemExit("Finish the reading first, then run with assertions enabled.")
+    from availability import closed
+    closed(run, args.followup, args.assessment)
     audit = Audit(run)
     kept = [x for x in read(run / "real/passages.json") if not x["doubt"]]
     diagnostic = read(args.checks / "lexical.json")
