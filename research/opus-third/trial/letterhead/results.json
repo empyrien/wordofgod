@@ -1,0 +1,2846 @@
+{
+ "before": "167a0b1943fb4e1cac3a686501f94fdf644cd0d2f00ecb2bd3c66df86f4a3d96",
+ "meets": false,
+ "panels": {
+  "AB": {
+   "between": {
+    "all": {
+     "reverse": {
+      "available": 8,
+      "hit": 1,
+      "n": 21
+     },
+     "same": {
+      "available": 22,
+      "hit": 9,
+      "n": 38
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     },
+     "same": {
+      "available": 2,
+      "hit": 1,
+      "n": 2
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 5,
+      "hit": 1,
+      "n": 16
+     },
+     "same": {
+      "available": 15,
+      "hit": 5,
+      "n": 30
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 7,
+      "hit": 1,
+      "n": 19
+     },
+     "same": {
+      "available": 20,
+      "hit": 9,
+      "n": 35
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 6,
+      "hit": 1,
+      "n": 17
+     },
+     "same": {
+      "available": 17,
+      "hit": 6,
+      "n": 32
+     }
+    }
+   },
+   "book": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "from": {
+    "all": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     }
+    }
+   },
+   "matched": [
+    [
+     76,
+     161
+    ]
+   ],
+   "opening": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 56,
+      "1": 7,
+      "2": 1
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 64,
+     "prior": {
+      "none": 57,
+      "reverse": 4,
+      "same": 2,
+      "tie": 1
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 56,
+      "1": 7,
+      "2": 1
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 64,
+     "prior": {
+      "none": 57,
+      "reverse": 4,
+      "same": 2,
+      "tie": 1
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 51,
+      "1": 6,
+      "2": 1
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 58,
+     "prior": {
+      "none": 53,
+      "reverse": 3,
+      "same": 1,
+      "tie": 1
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "rolling": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 108,
+      "1": 14,
+      "2": 1
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 123,
+     "prior": {
+      "none": 110,
+      "reverse": 6,
+      "same": 6,
+      "tie": 1
+     },
+     "recent": 1,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 87,
+      "1": 12,
+      "2": 1
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 100,
+     "prior": {
+      "none": 89,
+      "reverse": 6,
+      "same": 4,
+      "tie": 1
+     },
+     "recent": 1,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 76,
+      "1": 11
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 87,
+     "prior": {
+      "none": 84,
+      "reverse": 2,
+      "same": 1
+     },
+     "recent": 1,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "wider": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "with": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 3
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 3
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 3
+    }
+   },
+   "without": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 98
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 83
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 83
+    }
+   }
+  },
+  "BB": {
+   "between": {
+    "all": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 4
+     },
+     "same": {
+      "available": 20,
+      "hit": 7,
+      "n": 30
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 2,
+      "hit": 1,
+      "n": 2
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 1
+     },
+     "same": {
+      "available": 8,
+      "hit": 0,
+      "n": 16
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 3
+     },
+     "same": {
+      "available": 10,
+      "hit": 1,
+      "n": 18
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 3
+     },
+     "same": {
+      "available": 10,
+      "hit": 1,
+      "n": 18
+     }
+    }
+   },
+   "book": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "from": {
+    "all": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    }
+   },
+   "matched": [],
+   "opening": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 33,
+      "1": 9,
+      "2": 7
+     },
+     "initial": 3,
+     "mirror": 0,
+     "n": 49,
+     "prior": {
+      "none": 36,
+      "reverse": 4,
+      "same": 9
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 33,
+      "1": 9,
+      "2": 7
+     },
+     "initial": 3,
+     "mirror": 0,
+     "n": 49,
+     "prior": {
+      "none": 36,
+      "reverse": 4,
+      "same": 9
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {
+     "AB.other.elsewhere": 4,
+     "BA.other.elsewhere": 3
+    },
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 29,
+      "1": 7,
+      "2": 4
+     },
+     "initial": 2,
+     "mirror": 0,
+     "n": 40,
+     "prior": {
+      "none": 33,
+      "reverse": 2,
+      "same": 5
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "rolling": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 164,
+      "1": 42,
+      "2": 29
+     },
+     "initial": 4,
+     "mirror": 1,
+     "n": 235,
+     "prior": {
+      "none": 179,
+      "reverse": 20,
+      "same": 28,
+      "tie": 8
+     },
+     "recent": 4,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 79,
+      "1": 18,
+      "2": 5
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 102,
+     "prior": {
+      "none": 75,
+      "reverse": 7,
+      "same": 16,
+      "tie": 4
+     },
+     "recent": 1,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {
+     "AB.other.elsewhere": 9,
+     "BA.other.elsewhere": 5
+    },
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 63,
+      "1": 14,
+      "2": 3
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 80,
+     "prior": {
+      "none": 71,
+      "reverse": 2,
+      "same": 6,
+      "tie": 1
+     },
+     "recent": 1,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "wider": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "with": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 6
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 6
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 6
+    }
+   },
+   "without": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 1,
+     "n": 153
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 1,
+     "n": 75
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 1,
+     "n": 75
+    }
+   }
+  },
+  "BH": {
+   "between": {
+    "all": {
+     "reverse": {
+      "available": 38,
+      "hit": 0,
+      "n": 45
+     },
+     "same": {
+      "available": 136,
+      "hit": 63,
+      "n": 195
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 6,
+      "hit": 3,
+      "n": 9
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 7
+     },
+     "same": {
+      "available": 40,
+      "hit": 1,
+      "n": 79
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 33,
+      "hit": 0,
+      "n": 38
+     },
+     "same": {
+      "available": 117,
+      "hit": 57,
+      "n": 164
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 7
+     },
+     "same": {
+      "available": 46,
+      "hit": 4,
+      "n": 88
+     }
+    }
+   },
+   "book": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 1,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 1
+     },
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 1,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 1
+     },
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 1,
+       "different": 1,
+       "equal": 1,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 1,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 1
+     },
+     "trunc": 0
+    }
+   },
+   "from": {
+    "all": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    }
+   },
+   "matched": [],
+   "opening": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 1213,
+      "1": 342,
+      "2": 94
+     },
+     "initial": 13,
+     "mirror": 0,
+     "n": 1649,
+     "prior": {
+      "none": 635,
+      "reverse": 356,
+      "same": 553,
+      "tie": 105
+     },
+     "recent": 5,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 1209,
+      "1": 339,
+      "2": 94
+     },
+     "initial": 13,
+     "mirror": 0,
+     "n": 1642,
+     "prior": {
+      "none": 631,
+      "reverse": 353,
+      "same": 553,
+      "tie": 105
+     },
+     "recent": 5,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {
+     "AB.other.elsewhere": 7,
+     "BA.other.elsewhere": 55
+    },
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 577,
+      "1": 180,
+      "2": 56
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 813,
+     "prior": {
+      "none": 507,
+      "reverse": 133,
+      "same": 140,
+      "tie": 33
+     },
+     "recent": 4,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "rolling": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 3227,
+      "1": 675,
+      "2": 99
+     },
+     "initial": 15,
+     "mirror": 0,
+     "n": 4001,
+     "prior": {
+      "none": 1370,
+      "reverse": 962,
+      "same": 1374,
+      "tie": 295
+     },
+     "recent": 8,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 1657,
+      "1": 324,
+      "2": 40
+     },
+     "initial": 9,
+     "mirror": 0,
+     "n": 2021,
+     "prior": {
+      "none": 731,
+      "reverse": 461,
+      "same": 693,
+      "tie": 136
+     },
+     "recent": 4,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {
+     "AB.other.elsewhere": 8,
+     "BA.other.elsewhere": 56
+    },
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 769,
+      "1": 165,
+      "2": 17
+     },
+     "initial": 1,
+     "mirror": 0,
+     "n": 951,
+     "prior": {
+      "none": 630,
+      "reverse": 127,
+      "same": 154,
+      "tie": 40
+     },
+     "recent": 4,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "wider": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 11,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 10,
+      "1": 1
+     },
+     "trunc": 1
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 11,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 10,
+      "1": 1
+     },
+     "trunc": 1
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 11,
+       "different": 11,
+       "equal": 11,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 11,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {
+      "0": 10,
+      "1": 1
+     },
+     "trunc": 1
+    }
+   },
+   "with": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 13
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 13
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 13
+    }
+   },
+   "without": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 1,
+     "n": 251
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 208
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 208
+    }
+   }
+  },
+  "Quran": {
+   "between": {
+    "all": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    }
+   },
+   "book": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "from": {
+    "all": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    }
+   },
+   "matched": [],
+   "opening": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 6,
+      "2": 1
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 7,
+     "prior": {
+      "none": 7
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 6,
+      "2": 1
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 7,
+     "prior": {
+      "none": 7
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 6,
+      "2": 1
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 7,
+     "prior": {
+      "none": 7
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "rolling": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 14,
+      "1": 3
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 17,
+     "prior": {
+      "none": 17
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 8,
+      "1": 2
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 10,
+     "prior": {
+      "none": 10
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 8,
+      "1": 2
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 10,
+     "prior": {
+      "none": 10
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "wider": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "with": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 1
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 1
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 1
+    }
+   },
+   "without": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 9
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 6
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 6
+    }
+   }
+  },
+  "prayers": {
+   "between": {
+    "all": {
+     "reverse": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     },
+     "same": {
+      "available": 18,
+      "hit": 16,
+      "n": 25
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 4,
+      "hit": 2,
+      "n": 6
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 7,
+      "hit": 5,
+      "n": 10
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 4,
+      "hit": 2,
+      "n": 6
+     }
+    }
+   },
+   "book": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "from": {
+    "all": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 2,
+      "hit": 0,
+      "n": 2
+     }
+    },
+    "ar": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "fa": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     }
+    },
+    "family": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    },
+    "unique": {
+     "reverse": {
+      "available": 0,
+      "hit": 0,
+      "n": 0
+     },
+     "same": {
+      "available": 1,
+      "hit": 0,
+      "n": 1
+     }
+    }
+   },
+   "matched": [],
+   "opening": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {},
+     "initial": 0,
+     "mirror": 0,
+     "n": 0,
+     "prior": {},
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {},
+     "initial": 0,
+     "mirror": 0,
+     "n": 0,
+     "prior": {},
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {},
+     "initial": 0,
+     "mirror": 0,
+     "n": 0,
+     "prior": {},
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "rolling": {
+    "all": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 158,
+      "1": 47,
+      "2": 62
+     },
+     "initial": 3,
+     "mirror": 0,
+     "n": 267,
+     "prior": {
+      "none": 105,
+      "reverse": 25,
+      "same": 117,
+      "tie": 20
+     },
+     "recent": 8,
+     "repeat": 1,
+     "unusual_mirror": 0
+    },
+    "family": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 8,
+      "2": 1
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 9,
+     "prior": {
+      "none": 2,
+      "reverse": 1,
+      "same": 5,
+      "tie": 1
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    },
+    "two_pairs": {},
+    "unique": {
+     "address": 0,
+     "address_mirror": 0,
+     "address_repeat": 0,
+     "following": {
+      "0": 7,
+      "2": 1
+     },
+     "initial": 0,
+     "mirror": 0,
+     "n": 8,
+     "prior": {
+      "none": 2,
+      "reverse": 1,
+      "same": 4,
+      "tie": 1
+     },
+     "recent": 0,
+     "repeat": 0,
+     "unusual_mirror": 0
+    }
+   },
+   "wider": {
+    "all": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "family": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    },
+    "unique": {
+     "contrasts": {
+      "common": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "fixed": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "recent": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      },
+      "same": {
+       "available": 0,
+       "different": 0,
+       "equal": 0,
+       "forecast_only": 0,
+       "p": 1.0,
+       "rival_only": 0
+      }
+     },
+     "correct": 0,
+     "meets": false,
+     "middle": 0,
+     "n": 0,
+     "recipient": 0,
+     "sender": 0,
+     "tokens": {},
+     "trunc": 0
+    }
+   },
+   "with": {
+    "all": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 28
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 7
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 7
+    }
+   },
+   "without": {
+    "all": {
+     "gift": 16,
+     "gift_hit": 0,
+     "hit": 3,
+     "n": 643
+    },
+    "family": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 10
+    },
+    "unique": {
+     "gift": 0,
+     "gift_hit": 0,
+     "hit": 0,
+     "n": 10
+    }
+   }
+  }
+ },
+ "sha256": "672028143396d18b038bf5ed750b95cbc683bf69605d23605d78b108c2a5494b"
+}
