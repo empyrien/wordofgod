@@ -1,0 +1,158 @@
+{
+ "fifth_plant": {
+  "ARRIVALS": [
+   "set",
+   "stand afterwards",
+   "overwritten",
+   "blanked as quoted",
+   "other words lost"
+  ],
+  "BACK": 48,
+  "CHANCE": 1000,
+  "FOUND": 80,
+  "LEAST_WORDS": 6,
+  "LIMITS": 199,
+  "MARGIN": 20,
+  "NEAR": 8,
+  "ORDER_NEEDED": 15,
+  "ORDER_SHARES": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   30
+  ],
+  "READ_NEEDED": 10,
+  "READ_SHARES": [
+   0,
+   5,
+   10,
+   15
+  ],
+  "READ_WAYS": [
+   "added",
+   "tried"
+  ],
+  "SENTENCES": 60,
+  "SWAPS": 999,
+  "TRIALS": 100,
+  "WIDE": 40,
+  "WORDS": 24
+ },
+ "fifth_runs": {
+  "AGREE": 2,
+  "AHEAD": 7,
+  "BASE": 11400714819323198485,
+  "HEAD": 8,
+  "LONG": 12,
+  "LOOK": 5,
+  "LOW": 4294967295,
+  "MASK64": 18446744073709551615,
+  "SHIFTS": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "SHORT": 7
+ },
+ "fifth_sets": {
+  "BATCH": 300000,
+  "COMMON": 100,
+  "F_WAW": 32768,
+  "GAP": 6,
+  "GRID": 80,
+  "KINDS": [
+   "explained",
+   "plain"
+  ],
+  "LEAST": 5,
+  "LEAST_IN_STEP": 40,
+  "LEAST_PLAIN": 200,
+  "MOST": 8,
+  "NEED": 4,
+  "QUIET": 400,
+  "SAME": 3,
+  "SIZE": 240,
+  "STARTS": [
+   1,
+   81,
+   161
+  ],
+  "STOCK_BAB": 9,
+  "STOCK_WORDS": 4,
+  "STOCK_WORKS": 24,
+  "WITHIN": 40
+ },
+ "fifth_stats": {
+  "ALPHA": 10000000000,
+  "BITS": 4503599627370496,
+  "HUGE": 1000000000000000000,
+  "ONE": 1000000000000,
+  "READING_ALPHA": 50000000000,
+  "SEED": 20261223,
+  "TIE": 4
+ },
+ "fifth_tests": {
+  "APART": 60,
+  "AUTHORS": [
+   "BB",
+   "BH"
+  ],
+  "BEFORE": 24,
+  "CLEAR": 100,
+  "DRAWS": 99999,
+  "EXPLAINED_WITHIN": 12,
+  "FAR": 460,
+  "FEW_WORKS": 3,
+  "F_LISTED": 2063,
+  "GRID": 40,
+  "HABIT_AGAINST": 150000000000,
+  "HABIT_SUPPORT": 100000000000,
+  "LEAST_EXPLAINED": 60,
+  "LEAST_STRETCH": 140,
+  "LEAST_WORKS": 150,
+  "LIMIT_DRAWS": 9999,
+  "LINE": 40,
+  "LOOSE": 60,
+  "REACH": 400,
+  "READ_AGAINST": 100000000000,
+  "READ_SUPPORT": 50000000000,
+  "ROOM": 200,
+  "SKIP": 8,
+  "VERSIONS": "a further shared run without a word of saying"
+ },
+ "fifth_texts": {
+  "ASIDE": [
+   "BB00003",
+   "BB00015",
+   "BH00002",
+   "BH00005",
+   "BH00012"
+  ],
+  "LANGUAGES": [
+   "Ara",
+   "Per",
+   "mixed"
+  ],
+  "RATE": 4000,
+  "SAY_NEAR": 8
+ }
+}
