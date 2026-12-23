@@ -1,0 +1,1928 @@
+{
+ "entries": {
+  "058de6233579c4804d40ce8fe9468d3e92a9e6e2f916716aafda9ede2bb57aa1": {
+   "clean": true,
+   "errors": {
+    "bc1c568f9d27f3bcd5c30396b86a29b7f296ab9e4de912ecea451c8d1a98f9f4": {
+     "comparison": "d6f289a83ec31c9dee6fd31dfa994c24b00cd81f684da555075cfd1663c72c57",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "uncertain"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    },
+    "c9acb8a96f6db67046875e62cd0b5dc40d4f6b0916d2976b99aadf9b7152cda6": {
+     "comparison": "67094bd3138b47ba7678b034558a8adc1b89c65a8ea25a131e314f5e728fc593",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "uncertain",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 1,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 2,
+    "absent rival yes twice": 0
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00868",
+    "BH01035",
+    "BH11646"
+   ],
+   "unique": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "05e93d8bbad62e7f524cc100e7865af641c9bf2f4eb8289cc2e458b5056d9847": {
+   "clean": true,
+   "errors": {
+    "7df23e9000ac5a39e3a1259a5dcdb2f90d392c4ebd240733da438d1fbda4b103": {
+     "comparison": "4463fe25e5da56547953ffc9478cc986b3d0de506b4c6ce705abbd64b46409a7",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00163",
+    "BH03682",
+    "BH07381"
+   ],
+   "unique": [
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "0a47308d32c02de9ebc33cb56ce4b0aad6d1de52ed637ca700236e130b880142": {
+   "clean": true,
+   "errors": {
+    "6c4476741e060aa9cda58e0f273257bd43c527f5810ee20c68ef52bafafef38d": {
+     "comparison": "07259099d0fc6204538532cc8763d4520ec907d5fc071bda7e897b764b7bbd56",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "no",
+       "uncertain"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    },
+    "f3a16ed5222d2f51dabd52961c1ef1f20f4a58df64893842489c489520898c4e": {
+     "comparison": "5e61bee806c707380e54e1b81dc998b9eead9b2206473bdb50338dccf5b2596c",
+     "other": 0,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "no",
+       "uncertain"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 2,
+    "absent rival yes twice": 0
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "pins": [
+    "BH00547",
+    "BH00619",
+    "BH00971"
+   ],
+   "unique": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "0ae47045baf839da8080eec62a7be19dcdb524bf94e89fc8afe0d59000c48cf8": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": true,
+   "local": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pins": [
+    "BH01174",
+    "BH06915",
+    "BH10820"
+   ],
+   "unique": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "0c09a892809d0d1c7f43bb162f63955353191697a1ef5bd2c5f9a7bb8c1af781": {
+   "clean": true,
+   "errors": {
+    "b1a687c445cb38cf1ae82539bafc6a525bb2134223df6a6b3a2cac06af07f0b8": {
+     "comparison": "a5d53885a45faca1bef24fcf05fe608fbd86e94a60da52d7eb12d930d17b33f1",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     1
+    ]
+   ],
+   "pins": [
+    "BH00495",
+    "BH02220",
+    "BH09713"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "0edc088ba6ed80181ab5f7849cd691fadda95d1dbba4b9dfb1fa05609e493d93": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH04594",
+    "BH06693",
+    "BH08372"
+   ],
+   "unique": []
+  },
+  "1196ee0e04f8106b4a4447ef4502194db8ef98b1a7d6b81c47d901ffa082f23c": {
+   "clean": true,
+   "errors": {
+    "247deb8d932e0a7c652810406c6c13c4410a9aeede1bceaff3ef444fbe2f8801": {
+     "comparison": "0a9313c8d7ee4c8334c1da8943ddee145de3761a90cc8a5f5764cedef4be8055",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    },
+    "cd52cecefc27809c4888ffa903a0cb52a61782ad4fd24833a8fafdb7f3551dab": {
+     "comparison": "a7953f708f609ac083da5fbfe4fbb58ad7c5c90bab750be4a0cac1794f6fafdb",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 0,
+     "status": "present",
+     "wrong": 2
+    },
+    "ee6899e7ea48bb7bca0057525d1d6a7a41519f931554ecfc9f4cdacb658e7959": {
+     "comparison": "d0feb06162fc8c814b5da96bf7f9e9a4c69ae9d30e01d3d819fdb1d532e289bb",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 1,
+     "status": "absent",
+     "wrong": 2
+    },
+    "fcb54c2ccc63f49be4ab7c6a4502029b85d956224821c886144b608847883746": {
+     "comparison": "a7953f708f609ac083da5fbfe4fbb58ad7c5c90bab750be4a0cac1794f6fafdb",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 0,
+     "status": "present",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 2,
+    "present mistakes": 2,
+    "present persist": 0,
+    "present rival disagreement": 0,
+    "present rival yes twice": 2
+   },
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH01684",
+    "BH04344",
+    "BH04939"
+   ],
+   "unique": []
+  },
+  "11e16795a44f1f08d48fa23461b023850a5759eb6a6e4becb8d6503440d68f8f": {
+   "clean": true,
+   "errors": {
+    "7ee0683741b2880fb36cae1e617ea58a5edae35f60a6fcb1694b0dcb7f07d0d8": {
+     "comparison": "c131c319e70c28de04ec84a47e3b3403beb7e7bfe3297e619a7d7aeef70d72cd",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 0,
+     "status": "present",
+     "wrong": 2
+    },
+    "c131c319e70c28de04ec84a47e3b3403beb7e7bfe3297e619a7d7aeef70d72cd": {
+     "comparison": "7ee0683741b2880fb36cae1e617ea58a5edae35f60a6fcb1694b0dcb7f07d0d8",
+     "other": 2,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 1,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1,
+    "present mistakes": 1,
+    "present persist": 1,
+    "present rival disagreement": 0,
+    "present rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00904",
+    "BH01505",
+    "BH10068"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "136c68ed9de761662d099161eae76cf4ed5da927c888f88f791b9425a9e844a0": {
+   "clean": true,
+   "errors": {
+    "224d823c28a72b17d0509716cba8d6ccbf9e296045a8c555031bf7ea7125ed51": {
+     "comparison": "5845b5ce590d92b4e74e8149cc81eb8dbb78b1c4f130aec2efba7b8cb1b425e1",
+     "other": 2,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    },
+    "c0ad67d49ec1498dc1ec5877ca5331d551ef0f688a0f70ce065d522f3fe778cd": {
+     "comparison": "0b25fe8c2d6d6f315d0739c8926b1e4a7faa9382b717685aef642ed3d14596e0",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 0,
+     "status": "absent",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 2
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH01681",
+    "BH02805",
+    "BH11690"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "1c9867d7f3b7fa1e0fae0a49f742817ac73a8846fc453eded8bb7610edc68802": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": true,
+   "local": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00006",
+    "BH02246",
+    "BH05312"
+   ],
+   "unique": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "1d600c183a8b76535b096c0195f7d932297fc243f43db1d822b48f4195122f8e": {
+   "clean": true,
+   "errors": {
+    "4ce32d15e1a5e7870f252ccb4fbfa2ce83aba85b1398054af02f1a9fc198f023": {
+     "comparison": "7ce422034d135c6865d4991ef4feec2746241de3ee5bb3051c2088beb63ba6e2",
+     "other": 1,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    },
+    "7ce422034d135c6865d4991ef4feec2746241de3ee5bb3051c2088beb63ba6e2": {
+     "comparison": "4ce32d15e1a5e7870f252ccb4fbfa2ce83aba85b1398054af02f1a9fc198f023",
+     "other": 1,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 2,
+     "status": "present",
+     "wrong": 1
+    },
+    "b44b6959314868a9477eab6d41e72de08a6679334eb79a1f021ad7410884467e": {
+     "comparison": "fb6cba006b1e6d636d223654d1e89e74429127972b9be622db028c7b34c832c3",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 0,
+     "status": "present",
+     "wrong": 2
+    },
+    "fb6cba006b1e6d636d223654d1e89e74429127972b9be622db028c7b34c832c3": {
+     "comparison": "b44b6959314868a9477eab6d41e72de08a6679334eb79a1f021ad7410884467e",
+     "other": 2,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 2,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 2,
+    "present mistakes": 2,
+    "present persist": 2,
+    "present rival disagreement": 0,
+    "present rival yes twice": 2
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pins": [
+    "BH00483",
+    "BH04412",
+    "BH05267"
+   ],
+   "unique": [
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  "1dd918561de7d61bd71e47d52157490f4795467b621cdf25a3d5f3f38cca17c6": {
+   "clean": true,
+   "errors": {
+    "69b5e1d4e089a081a1c1f33dad7ade0a158903eb40374d1b3f89d4943ca50640": {
+     "comparison": "0aeeebf4a2862dd46535c2264173705cd40945b13a7747a81ad1ce008aa9ea2a",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    },
+    "9f12355571255ff4c8cd5e9049a2a34554475d01828beef0c6c71ab93fd59895": {
+     "comparison": "435f8e7da8096efae565fe61bb6efaadf27037d075dedbb4e536a4cad45a3d43",
+     "other": null,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "uncertain",
+       "uncertain"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 1,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     0
+    ]
+   ],
+   "pins": [
+    "BH00234",
+    "BH02621",
+    "BH06172"
+   ],
+   "unique": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "23bb98c9b7bd203f83be4acfcc51389b80b26e224f35f464e92977ad4dcfe057": {
+   "clean": true,
+   "errors": {
+    "d7dcf9fd67ec54fbd56e6c3aff0b3046cef6926fd78598fb9bb4aa9027a9ebb4": {
+     "comparison": "1548505eb91500a9d010d4674a885cc08fae40c021e661f5404006374cd2c9ef",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 0,
+     "status": "absent",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH04657",
+    "BH05887",
+    "BH06398"
+   ],
+   "unique": []
+  },
+  "25c28f04519c085b335af4c0d5c7ca3dbca474e15b113038c1b0a8c19b1fcf73": {
+   "clean": true,
+   "errors": {
+    "a3e28a560db152f1b68a756cfee5d7d1b4a822f8b367cc244c6bff4d443e522e": {
+     "comparison": "81c08446d741d53903339321b788c8693de45949ffee82cd06c4484cebc23568",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "uncertain"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 0,
+    "absent rival disagreement": 1,
+    "absent rival yes twice": 0
+   },
+   "flagged": false,
+   "local": [
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00995",
+    "BH01434",
+    "BH03183"
+   ],
+   "unique": [
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "2f123bf4d7035b43e528238680df5725e404fc7c2985db95e5ddbab96a9292d8": {
+   "clean": true,
+   "errors": {
+    "26be62e18b1ac00b68b52ffe36e0828a8bc1183249fe21d5e627483e9d245892": {
+     "comparison": "8d3292ed7943424bc2ae9df893a2ad41f47c77b71ed3e13b2cdfb661550fef08",
+     "other": 0,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 1,
+     "status": "absent",
+     "wrong": 0
+    },
+    "8d3292ed7943424bc2ae9df893a2ad41f47c77b71ed3e13b2cdfb661550fef08": {
+     "comparison": "26be62e18b1ac00b68b52ffe36e0828a8bc1183249fe21d5e627483e9d245892",
+     "other": 0,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 1,
+     "status": "present",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 1,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1,
+    "present mistakes": 1,
+    "present persist": 1,
+    "present rival disagreement": 0,
+    "present rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     0
+    ]
+   ],
+   "pins": [
+    "BH01282",
+    "BH01412",
+    "BH04362"
+   ],
+   "unique": [
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  "306cfbcec70a45be7122c4a5b465113559fd60345eddac4c65edd1a29131ab84": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH00444",
+    "BH02063",
+    "BH02641"
+   ],
+   "unique": []
+  },
+  "36e71f88e44de9794b75e1f0ec4b8069f0e85fae7e4420c7f881216df672dbad": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH00120",
+    "BH00808",
+    "BH00825"
+   ],
+   "unique": []
+  },
+  "3e769dfef712a51a2f3fbf37a93e69e3099aa72bce7556a1287f99cfcb89339d": {
+   "clean": true,
+   "errors": {
+    "644b8bc6f6ccc3b0fdfe9a0bf2f4ab261ca3c8db0469c12bf02b6cc580c0fa1c": {
+     "comparison": "c929d8cd6b7753fc107f81a5016231e5f9318241535dc6efe40552e90c4d0ddd",
+     "other": 0,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "uncertain"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 2,
+     "status": "present",
+     "wrong": 0
+    },
+    "c929d8cd6b7753fc107f81a5016231e5f9318241535dc6efe40552e90c4d0ddd": {
+     "comparison": "644b8bc6f6ccc3b0fdfe9a0bf2f4ab261ca3c8db0469c12bf02b6cc580c0fa1c",
+     "other": 0,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "uncertain"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 1,
+    "absent rival disagreement": 1,
+    "absent rival yes twice": 0,
+    "present mistakes": 1,
+    "present persist": 1,
+    "present rival disagreement": 0,
+    "present rival yes twice": 1
+   },
+   "flagged": true,
+   "local": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "pins": [
+    "BH00587",
+    "BH04371",
+    "BH04501"
+   ],
+   "unique": []
+  },
+  "3f39db45db4d23ae88cf47328b1399643a0bb44b219eb9612a58920cfb6724e0": {
+   "clean": true,
+   "errors": {
+    "dc245cdc5b5cb05fa380847d4b40edc6be179fc465e18a45c8d6613fdfdafeb3": {
+     "comparison": "6be940c38c17ff109c932f4d472c7ec211a384a942dd0609c90db9ddd4826880",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    },
+    "f826e1ea2106acaa30693226faa162fd9b131e785df9ead22575a6f8f68512ef": {
+     "comparison": "cc6401ed01ca80630c232d2ac9f0e8dc80b0903823bbe17a0a5ab79e48ac4dc2",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 2
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     1
+    ]
+   ],
+   "pins": [
+    "BH01757",
+    "BH03202",
+    "BH06460"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "46567a2d1f49215cacbfaa62e62873056f8719dc097fde37f3cc1c2ff749e22e": {
+   "clean": true,
+   "errors": {},
+   "events": {},
+   "flagged": false,
+   "local": [],
+   "pins": [
+    "BH01099",
+    "BH02135",
+    "BH08421"
+   ],
+   "unique": []
+  },
+  "46f57efe1c37d99501e9c1ce2aa998e47dd5582ebaca185045614263e512721e": {
+   "clean": true,
+   "errors": {
+    "34238a3c4475553138a3771d7d97d49024420538ef768e89e33bb60a5b3a0902": {
+     "comparison": "f055d0a25383f5accb7c540558a074e5edca2584dbc2f2c7d534bbef81c78d91",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "uncertain",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    },
+    "9d26d581d130745b1ab695c4e2e96a25886373aff6044476a89b4094976cbc37": {
+     "comparison": "f30cc13b745841d9482aa4fb9e4359c78ad1e08d401d2b46309c4deb881d1dcb",
+     "other": 2,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 2,
+    "absent persist": 0,
+    "absent rival disagreement": 1,
+    "absent rival yes twice": 1
+   },
+   "flagged": true,
+   "local": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00339",
+    "BH02504",
+    "BH03698"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  "5b59eb920557c39f9e976e16fb07b734e6293afd2cc49eeac488a7b0bcafd34e": {
+   "clean": true,
+   "errors": {
+    "15422c49a3267c19c988039348ce3ad85944c494e26e8912ac4d026cf0dd1994": {
+     "comparison": "f755a63c61cc664c1e406b63799942d7b3d4bc6bd7d95454d4cbc9bbe75c52c1",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "1": [
+       "uncertain",
+       "uncertain"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    },
+    "50fc6cf584b874dc07c666c4e8cf45d6506eaaed44f12d3609c6239a8a6623ef": {
+     "comparison": "ad2f69dcb1e2d711cc932e2f79a0ce97ce63a451843ac455bfe3a1fffb5a837c",
+     "other": 1,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 2,
+     "status": "present",
+     "wrong": 1
+    },
+    "622b1fa497956137d6d6011b3a78e1cad2afe86b34c18af05f532debb0440a2c": {
+     "comparison": "7c4222f8394783275e92325e9be355f65a1d96a87950f1859a3d483dc6bb8fdb",
+     "other": 1,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 2,
+     "start": 1,
+     "status": "absent",
+     "wrong": 0
+    },
+    "ad2f69dcb1e2d711cc932e2f79a0ce97ce63a451843ac455bfe3a1fffb5a837c": {
+     "comparison": "50fc6cf584b874dc07c666c4e8cf45d6506eaaed44f12d3609c6239a8a6623ef",
+     "other": 1,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 2,
+     "status": "absent",
+     "wrong": 1
+    }
+   },
+   "events": {
+    "absent mistakes": 3,
+    "absent persist": 1,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 2,
+    "present mistakes": 1,
+    "present persist": 1,
+    "present rival disagreement": 0,
+    "present rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "pins": [
+    "BH00398",
+    "BH02197",
+    "BH07321"
+   ],
+   "unique": []
+  },
+  "678d916c2f3e2b90ed8e8d3600d86893051f64016f9bc216f1ec9962e1671f7e": {
+   "clean": true,
+   "errors": {
+    "debe69828add86710b4f2d11cb54296af9d84417a15627669cfae8a9953d940f": {
+     "comparison": "b4929d30da5653ed196eed3561c1f0ffd0b7819e6664f12b376816effa749a36",
+     "other": null,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": false,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "1": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 2,
+     "status": "absent",
+     "wrong": 0
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 0,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     1,
+     1
+    ]
+   ],
+   "pins": [
+    "BH00320",
+    "BH00602",
+    "BH03569"
+   ],
+   "unique": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "689cff3ac697439b21fc69ed4f68a42dffe830f11a8cb3c86b2690166dd7a30f": {
+   "clean": true,
+   "errors": {
+    "6ca578b399894770be3279a156b25f893f158b19b0056cb4724391f670b6a3f0": {
+     "comparison": "ee84fb865aff78f3a197a00ea39b9e4d8676d10b49e4759569d92d280675f1d6",
+     "other": 2,
+     "other_read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 0,
+     "start": 0,
+     "status": "present",
+     "wrong": 2
+    },
+    "ee84fb865aff78f3a197a00ea39b9e4d8676d10b49e4759569d92d280675f1d6": {
+     "comparison": "6ca578b399894770be3279a156b25f893f158b19b0056cb4724391f670b6a3f0",
+     "other": 2,
+     "other_read": {
+      "0": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "persistent": true,
+     "read": {
+      "1": [
+       "yes",
+       "yes"
+      ],
+      "2": [
+       "yes",
+       "yes"
+      ]
+     },
+     "rival": 1,
+     "start": 0,
+     "status": "absent",
+     "wrong": 2
+    }
+   },
+   "events": {
+    "absent mistakes": 1,
+    "absent persist": 1,
+    "absent rival disagreement": 0,
+    "absent rival yes twice": 1,
+    "present mistakes": 1,
+    "present persist": 1,
+    "present rival disagreement": 0,
+    "present rival yes twice": 1
+   },
+   "flagged": false,
+   "local": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "pins": [
+    "BH00315",
+    "BH00632",
+    "BH01205"
+   ],
+   "unique": []
+  }
+ },
+ "totals": {
+  "all": {
+   "decisions": {
+    "local": {
+     "any collision": 5,
+     "any error": 6,
+     "available": 72,
+     "correct choices 0": 7,
+     "correct choices 1": 11,
+     "correct choices 2": 5,
+     "correct choices 3": 1,
+     "false": 7,
+     "picked": 31,
+     "right": 24,
+     "two without error": 4
+    },
+    "unique": {
+     "any collision": 0,
+     "any error": 2,
+     "available": 72,
+     "correct choices 0": 11,
+     "correct choices 1": 8,
+     "correct choices 2": 4,
+     "correct choices 3": 1,
+     "false": 2,
+     "picked": 21,
+     "right": 19,
+     "two without error": 4
+    }
+   },
+   "errors": {
+    "absent mistakes": 28,
+    "absent persist": 7,
+    "absent rival disagreement": 7,
+    "absent rival yes twice": 19,
+    "present mistakes": 9,
+    "present persist": 7,
+    "present rival disagreement": 0,
+    "present rival yes twice": 9
+   },
+   "triples": 24
+  },
+  "clean": {
+   "decisions": {
+    "local": {
+     "any collision": 5,
+     "any error": 6,
+     "available": 72,
+     "correct choices 0": 7,
+     "correct choices 1": 11,
+     "correct choices 2": 5,
+     "correct choices 3": 1,
+     "false": 7,
+     "picked": 31,
+     "right": 24,
+     "two without error": 4
+    },
+    "unique": {
+     "any collision": 0,
+     "any error": 2,
+     "available": 72,
+     "correct choices 0": 11,
+     "correct choices 1": 8,
+     "correct choices 2": 4,
+     "correct choices 3": 1,
+     "false": 2,
+     "picked": 21,
+     "right": 19,
+     "two without error": 4
+    }
+   },
+   "errors": {
+    "absent mistakes": 28,
+    "absent persist": 7,
+    "absent rival disagreement": 7,
+    "absent rival yes twice": 19,
+    "present mistakes": 9,
+    "present persist": 7,
+    "present rival disagreement": 0,
+    "present rival yes twice": 9
+   },
+   "triples": 24
+  },
+  "clean_no_report": {
+   "decisions": {
+    "local": {
+     "any collision": 4,
+     "any error": 5,
+     "available": 60,
+     "correct choices 0": 7,
+     "correct choices 1": 9,
+     "correct choices 2": 4,
+     "false": 6,
+     "picked": 23,
+     "right": 17,
+     "two without error": 3
+    },
+    "unique": {
+     "any collision": 0,
+     "any error": 2,
+     "available": 60,
+     "correct choices 0": 10,
+     "correct choices 1": 7,
+     "correct choices 2": 3,
+     "false": 2,
+     "picked": 15,
+     "right": 13,
+     "two without error": 3
+    }
+   },
+   "errors": {
+    "absent mistakes": 25,
+    "absent persist": 6,
+    "absent rival disagreement": 5,
+    "absent rival yes twice": 18,
+    "present mistakes": 8,
+    "present persist": 6,
+    "present rival disagreement": 0,
+    "present rival yes twice": 8
+   },
+   "triples": 20
+  },
+  "no_report": {
+   "decisions": {
+    "local": {
+     "any collision": 4,
+     "any error": 5,
+     "available": 60,
+     "correct choices 0": 7,
+     "correct choices 1": 9,
+     "correct choices 2": 4,
+     "false": 6,
+     "picked": 23,
+     "right": 17,
+     "two without error": 3
+    },
+    "unique": {
+     "any collision": 0,
+     "any error": 2,
+     "available": 60,
+     "correct choices 0": 10,
+     "correct choices 1": 7,
+     "correct choices 2": 3,
+     "false": 2,
+     "picked": 15,
+     "right": 13,
+     "two without error": 3
+    }
+   },
+   "errors": {
+    "absent mistakes": 25,
+    "absent persist": 6,
+    "absent rival disagreement": 5,
+    "absent rival yes twice": 18,
+    "present mistakes": 8,
+    "present persist": 6,
+    "present rival disagreement": 0,
+    "present rival yes twice": 8
+   },
+   "triples": 20
+  }
+ }
+}

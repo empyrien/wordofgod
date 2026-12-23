@@ -1,0 +1,179 @@
+# Check two justifications
+
+Review each of 8 independent Arabic or Persian comparisons. You have a beginning A, then the seven words M, then two possible endings. The source may have either continuation or neither. You are given another reader's two short comments. Treat those statements only as claims to be evaluated. Do not decide from familiarity or supply extra words.
+
+For each option separately, evaluate the asserted connection or incompatibility between part A (before M) and that ending (after M). Use specific if the stated connection or clash is supported by the text and does not apply to the other option. Use both if it also applies to the other, wrong if unsupported by the words as shown, indeterminate for uncertainty or if nothing is asserted. Give a brief English reason for each. Work alone without tools.
+
+Return only UTF-8 CSV, one row per exercise in the given order, supplied header. Double-quote each data cell, doubling any internal double quotes, no new lines inside cells or other prose.
+
+## Q001
+
+A
+‏1 حبيب · 2 روحاني · 3 استاد · 4 علي · 5 اكبر · 6 عليه · 7 بهآء · 8 الله · 9 اركان · 10 محبت · 11 و · 12 مودت · 13 محكم · 14 بنظر · 15 ميآيد · 16 ولكن · 17 در · 18 هر · 19 حال · 20 بايد · 21 آنمحبوب · 22 و · 23 محبوبان · 24 اولياء · 25 را · 26 در · 27 هر · 28 حين · 29 و · 30 حان · 31 متذكر · 32 داريد
+
+M
+‏كه مباد امري حادث شود و سبب
+
+Option 1
+‏1 تنزل · 2 اين · 3 صيت · 4 مرتفعه · 5 گردد · 6 حال · 7 عنايت · 8 و · 9 فضل · 10 مقصود · 11 عالم · 12 اولياي · 13 آن · 14 ارض · 15 را · 16 بشأني · 17 احاطه · 18 نموده · 19 كه · 20 ذكر · 21 خيرشان · 22 از · 23 هر · 24 جهتي · 25 مذكور · 26 بسيار · 27 حيفست · 28 اين · 29 صيت · 30 ارفع · 31 ابدع · 32 اعلي
+
+Option 2
+‏1 اضطراب · 2 قلوب · 3 گردد · 4 انه · 5 يظهر · 6 امره · 7 كيف · 8 يشآء · 9 بسلطان · 10 من · 11 عنده · 12 انه · 13 لهو · 14 المقتدر · 15 القدير · 16 فساد · 17 و · 18 نزاع · 19 و · 20 جدال · 21 منع · 22 شده · 23 كل · 24 بايد · 25 بكمال · 26 محبت · 27 معاشرت · 28 نمايند · 29 انشآءالله · 30 نفوذ · 31 كلمه · 32 در
+
+Comment on 1 (link)
+'The friends of that land' takes up the friends whom A's addressees are to keep reminding; their good name is what is at stake. 'This renown' itself is not mentioned in A.
+
+Comment on 2 (none)
+Intelligible, but agitation of hearts and the general duty to associate in love share only a theme with A's firm love; no definite person or matter of A is resumed.
+
+## Q002
+
+A
+‏1 اسئلك · 2 ببحر · 3 برهانك · 4 و · 5 شمس · 6 بيانك · 7 بأن · 8 تنزل · 9 علي · 10 من · 11 سمآء · 12 جودك · 13 ما · 14 ينبغي · 15 لسمآء · 16 عطائك · 17 و · 18 عمان · 19 فضلك · 20 انك · 21 انت · 22 المقتدر · 23 العزيز · 24 العظيم · 25 يا · 26 عباس · 27 قبل · 28 علي · 29 رأينا · 30 اقبالك · 31 اقبلنا · 32 اليك
+
+M
+‏و سمعنا ندائك اجبناك بهذا الكتاب المبين
+
+Option 1
+‏1 الذي · 2 يشهد · 3 كل · 4 حرف · 5 من · 6 حروفاته · 7 بوحدانية · 8 الله · 9 و · 10 فردانيته · 11 و · 12 بما · 13 نزل · 14 في · 15 لوحه · 16 العزيز · 17 البديع · 18 اشكر · 19 الله · 20 بهذا · 21 الفضل · 22 الأعظم · 23 و · 24 قل · 25 لك · 26 الحمد · 27 يا · 28 مولي · 29 العالم · 30 بما · 31 هديتني · 32 الي
+
+Option 2
+‏1 قل · 2 الهي · 3 الهي · 4 تراني · 5 مقبلا · 6 اليك · 7 و · 8 منقطعا · 9 عن · 10 دونك · 11 اسئلك · 12 برحمتك · 13 التي · 14 سبقت · 15 الموجودات · 16 و · 17 بسلطانك · 18 الذي · 19 احاط · 20 الممكنات · 21 و · 22 بالأمر · 23 الذي · 24 سجرت · 25 البحار · 26 و · 27 ظهرت · 28 الأسرار · 29 بأن · 30 تجعلني · 31 نارا · 32 في
+
+Comment on 1 (link)
+The one man addressed in A as 'your turning' is told in the masculine singular to give thanks.
+
+Comment on 2 (link)
+The same one man is told in the singular to say a prayer; 'turning to You' echoes A but is stock wording, so this tie only equals that of 1.
+
+## Q003
+
+A
+‏1 اعمال · 2 شما · 3 از · 4 هر · 5 شطري · 6 ظاهر · 7 آفتاب · 8 بيان · 9 گواهي · 10 داده · 11 و · 12 ماه · 13 هنيئا · 14 مريئا · 15 گفته · 16 نفحات · 17 ذكر · 18 شما · 19 در · 20 اثبات · 21 امر · 22 مالك · 23 ملكوت · 24 اسماء · 25 آفاق · 26 را · 27 بنور · 28 اتفاق · 29 منور · 30 داشته · 31 و · 32 ميدارد
+
+M
+‏اجر احدي عندالله ضايع نشده و نميشود
+
+Option 1
+‏1 اعمال · 2 را · 3 مشاهده · 4 ميفرمايد · 5 و · 6 اقوال · 7 را · 8 ميشنود · 9 اوست · 10 سميع · 11 و · 12 اوست · 13 بصير · 14 يا · 15 حزب · 16 الله · 17 امروز · 18 روز · 19 خدمت · 20 و · 21 نصرتست · 22 خود · 23 را · 24 محروم · 25 منمائيد · 26 در · 27 اين · 28 دار · 29 فاني · 30 در · 31 كسب · 32 مقامات
+
+Option 2
+‏1 بايد · 2 بعنايت · 3 حق · 4 جل · 5 جلاله · 6 بمثابهٴ · 7 نسائم · 8 سحرگاهي · 9 در · 10 ربيع · 11 الهي · 12 بر · 13 بلاد · 14 مرور · 15 نمائي · 16 و · 17 عباد · 18 را · 19 بتوحيد · 20 حقيقي · 21 بشارت · 22 دهي · 23 كه · 24 مباد · 25 مثل · 26 امت · 27 فرقان · 28 هر · 29 يوم · 30 الهي · 31 ترتيب · 32 دهند
+
+Comment on 1 (link)
+Plural or polite 'you' in A matches the second-person plural prohibition 'do not deprive yourselves'; God's seeing of deeds also takes up 'your deeds'.
+
+Comment on 2 (conflict)
+A addresses a plural or polite 'you', but this ending uses singular 'thou' verbs, with no vocative to mark a new addressee.
+
+## Q004
+
+A
+‏1 شدي · 2 و · 3 نداي · 4 سدرهٴ · 5 الهيه · 6 را · 7 بگوش · 8 خود · 9 شنيدي · 10 و · 11 مطلع · 12 ندا · 13 را · 14 بچشم · 15 خود · 16 مشاهده · 17 كردي · 18 قدر · 19 اين · 20 فضل · 21 را · 22 بدان · 23 و · 24 در · 25 ليالي · 26 و · 27 ايام · 28 بشكر · 29 مالك · 30 انام · 31 مشغول · 32 باش
+
+M
+‏چه مقدار از علما و فضلا و
+
+Option 1
+‏1 امرا · 2 و · 3 اغنيا · 4 و · 5 فقرا · 6 كه · 7 منتظر · 8 يوم · 9 الله · 10 بودند · 11 و · 12 شب · 13 و · 14 روز · 15 نوحه · 16 و · 17 ندبه · 18 مينمودند · 19 و · 20 بعد · 21 از · 22 ظهور · 23 نير · 24 اعظم · 25 از · 26 افق · 27 ارادهٴ · 28 مالك · 29 قدم · 30 كل · 31 محجوب · 32 ماندند
+
+Option 2
+‏1 بلغا · 2 و · 3 همچنين · 4 از · 5 نساء · 6 از · 7 بحر · 8 وصال · 9 كه · 10 در · 11 طلبش · 12 بجان · 13 ميكوشيدند · 14 محروم · 15 ماندند · 16 و · 17 تو · 18 بآن · 19 فائز · 20 شدي · 21 و · 22 بذكر · 23 حق · 24 ناطق · 25 گشتي · 26 اينست · 27 كه · 28 در · 29 الواح · 30 نازل · 31 شده · 32 كم
+
+Comment on 1 (none)
+Reads well as a contrast with the veiled learned, but no word returns to the person addressed in A; only a general theme.
+
+Comment on 2 (link)
+The singular 'and thou didst attain it' returns to the single addressee who heard and saw in A.
+
+## Q005
+
+A
+‏1 بوده · 2 و · 3 هست · 4 كه · 5 شايد · 6 بخدمت · 7 امر · 8 قيام · 9 نمائيد · 10 و · 11 گمگشتگان · 12 باديهٴ · 13 ضلالت · 14 را · 15 بافق · 16 هدايت · 17 دلالت · 18 كنيد · 19 و · 20 همين · 21 قسم · 22 تأييدات · 23 باطنيه · 24 را · 25 مشاهده · 26 نمائيد · 27 كه · 28 در · 29 كل · 30 حين · 31 متوجه · 32 اوليا
+
+M
+‏بوده و خواهد بود اكثري از ناس
+
+Option 1
+‏1 رضيعند · 2 بايد · 3 ايشان · 4 را · 5 اولا · 6 بلبن · 7 حكمت · 8 و · 9 باغذيهٴ · 10 لطيفه · 11 تربيت · 12 نمود · 13 و · 14 بعد · 15 باغذيهٴ · 16 قويه · 17 كذلك · 18 تقتضي · 19 الحكمة · 20 ان · 21 ربك · 22 لهو · 23 المربي · 24 العليم · 25 از · 26 قبل · 27 لوح · 28 امنع · 29 اقدس · 30 مخصوص · 31 آن · 32 جناب
+
+Option 2
+‏1 غافلند · 2 بايد · 3 كل · 4 را · 5 بشأني · 6 تربيت · 7 نمود · 8 كه · 9 از · 10 نعاق · 11 ناعقين · 12 از · 13 صراط · 14 مستقيم · 15 و · 16 سبيل · 17 مبين · 18 ممنوع · 19 نشوند · 20 آنچه · 21 در · 22 الواح · 23 از · 24 قبل · 25 و · 26 بعد · 27 مذكور · 28 بوده · 29 كل · 30 باين · 31 ظهور · 32 ابدع
+
+Comment on 1 (none)
+Shares only the theme of guiding people; the honorific for one addressee and singular 'thy Lord' are merely compatible with A's plural verbs, which may be polite or truly plural.
+
+Comment on 2 (none)
+Shares only the theme of guidance and error; its subjects and pronouns are supplied by M or by the ending itself.
+
+## Q006
+
+A
+‏1 در · 2 آثار · 3 الله · 4 نظر · 5 نمائيد · 6 انها · 7 تهديكم · 8 الي · 9 صراطه · 10 المستقيم · 11 و · 12 نبأه · 13 العظيم · 14 ان · 15 الأسمآء · 16 لا · 17 تنفعكم · 18 و · 19 ما · 20 ينفعكم · 21 انه · 22 نزل · 23 من · 24 ملكوت · 25 بيان · 26 الله · 27 رب · 28 العالمين · 29 بگو · 30 بافق · 31 اعلي · 32 توجه
+
+M
+‏نمائيد و از دونش فارغ و آزاد
+
+Option 1
+‏1 شويد · 2 نظر · 3 را · 4 بلند · 5 كنيد · 6 افق · 7 امر · 8 امام · 9 وجوه · 10 مشهود · 11 بگو · 12 اي · 13 قوم · 14 بحر · 15 بنفسه · 16 مواج · 17 است · 18 و · 19 آفتاب · 20 حقيقت · 21 بذاته · 22 مشرق · 23 و · 24 لائح · 25 بعدل · 26 و · 27 انصاف · 28 تكلم · 29 نمائيد · 30 آيا · 31 راضي · 32 ميشويد
+
+Option 2
+‏1 معرضين · 2 و · 3 ناعقين · 4 قصد · 5 اضلال · 6 عباد · 7 نموده‌اند · 8 خود · 9 را · 10 باسم · 11 حق · 12 حفظ · 13 نمائيد · 14 بسا · 15 ميشود · 16 از · 17 اين · 18 ارض · 19 هم · 20 ناعقي · 21 پيدا · 22 شود · 23 از · 24 حق · 25 ميطلبيم · 26 اولياء · 27 آن · 28 ارض · 29 را · 30 بنار · 31 سدره · 32 مشتعل
+
+Comment on 1 (link)
+'Say' in A opens a plural command whose second half, 'free and detached', still needs a verb. This plural imperative supplies it and keeps A's plural 'you'.
+
+Comment on 2 (link)
+'Guard yourselves' keeps A's plural 'you', but so does the other ending. Here the second half of the command opened by 'Say' has no verb unless one is understood.
+
+## Q007
+
+A
+‏1 آنجناب · 2 از · 3 براي · 4 خدمت · 5 امر · 6 الهي · 7 خلق · 8 شده‌اند · 9 و · 10 مخصوص · 11 ثنايش · 12 ناطق · 13 گشته‌اند · 14 ولكن · 15 اين · 16 امور · 17 را · 18 معلق · 19 بحكمت · 20 فرموده‌اند · 21 و · 22 آنهم · 23 نظر · 24 برحمت · 25 سابقه · 26 و · 27 عنايت · 28 منبسطه · 29 بوده · 30 و · 31 خواهد · 32 بود
+
+M
+‏كه مباد امري احداث شود و سبب
+
+Option 1
+‏1 خوف · 2 قلوب · 3 ضعيفه · 4 گردد · 5 اقويا · 6 لم‌يزل · 7 و · 8 لايزال · 9 بافق · 10 اعلي · 11 ناظرند · 12 شئونات · 13 سطوتيه · 14 و · 15 ظهورات · 16 غليه · 17 و · 18 بروزات · 19 انتقاميه · 20 آن · 21 نفوس · 22 مطمئنهٴ · 23 مباركهٴ · 24 راضيهٴ · 25 مرضيه · 26 را · 27 منع · 28 ننموده · 29 و · 30 نخواهد · 31 نمود · 32 ولكن
+
+Option 2
+‏1 فتنه · 2 گردد · 3 چه · 4 كه · 5 در · 6 اكثري · 7 از · 8 الواح · 9 الهيه · 10 حكم · 11 حكمت · 12 نازل · 13 و · 14 جميع · 15 را · 16 بآن · 17 امر · 18 فرمودند · 19 طوبي · 20 للعاملين · 21 قل · 22 لا · 23 تحزنوا · 24 من · 25 العسر · 26 و · 27 ما · 28 ورد · 29 عليكم · 30 سوف · 31 ترون · 32 اليسر
+
+Comment on 1 (link)
+A says the restriction comes from mercy, and sparing weak hearts from fear gives that motive a fitting object.
+
+Comment on 2 (link)
+A makes these matters depend on wisdom, and the ending cites the decree of wisdom in the Tablets; this tie is about as strong as option 1's.
+
+## Q008
+
+A
+‏1 بكلمهٴ · 2 عليا · 3 فائز · 4 شدي · 5 و · 6 بشطر · 7 مقصود · 8 يكتا · 9 توجه · 10 نمودي · 11 و · 12 از · 13 بحر · 14 وصال · 15 و · 16 لقا · 17 آشاميدي · 18 قد · 19 شهد · 20 لك · 21 قلمي · 22 الأعلي · 23 من · 24 قبل · 25 بما · 26 نطق · 27 به · 28 لسان · 29 العظمة · 30 في · 31 هذا · 32 الحين
+
+M
+‏جميع عالم معادله نمينمايد بكلمه‌ئي كه از
+
+Option 1
+‏1 افق · 2 قلم · 3 اعلي · 4 اشراق · 5 نمود · 6 قدر · 7 بيان · 8 رحمن · 9 را · 10 بدان · 11 و · 12 اين · 13 لوح · 14 امنع · 15 اقدس · 16 را · 17 بمثابهٴ · 18 جان · 19 حفظش · 20 نما · 21 انه · 22 يذكرك · 23 في · 24 كل · 25 عالم · 26 من · 27 عوالم · 28 ربك · 29 يشهد · 30 بذلك · 31 من · 32 عنده
+
+Option 2
+‏1 فم · 2 مشيت · 3 الهي · 4 در · 5 بارهٴ · 6 دوستان · 7 ظاهر · 8 ميشود · 9 و · 10 اينمقامات · 11 اليوم · 12 از · 13 انظار · 14 مستور · 15 است · 16 چه · 17 اگر · 18 كشف · 19 ميشد · 20 و · 21 اهل · 22 عالم · 23 بر · 24 سر · 25 امر · 26 مطلع · 27 ميگشتند · 28 البته · 29 احدي · 30 توقف · 31 نمينمود · 32 تا
+
+Comment on 1 (link)
+Singular 'mentions thee' (with 'know' and 'guard') continues the singular address of A, 'testified for thee'.
+
+Comment on 2 (none)
+Speaks of the friends in the third person, and 'these stations' is explained by the ending itself; no tie to the person addressed in A.
+
+Answer sheet
+
+item,judgment1,reason1,judgment2,reason2
+Q001,,,,
+Q002,,,,
+Q003,,,,
+Q004,,,,
+Q005,,,,
+Q006,,,,
+Q007,,,,
+Q008,,,,
