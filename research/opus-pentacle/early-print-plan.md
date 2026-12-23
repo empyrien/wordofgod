@@ -1,0 +1,16 @@
+# Four mismatches in the earlier invocation
+
+**Opened.** [The trial](earlier-list-plan.md) gave 3/6, below 5, versus 0/6 for the months and 3/6 for seven-word spacing. Divergence after six is indeed present and none of the next six rival predictions works. There are **24** instances of the inner pair around the comparable passage and **96** later. Before reading any other edition at [BB00005 ¶488](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=488&lang=original), here is a further test of **transmission**, with the inventory already visible.
+
+The first list evokes the passive pattern مفعول. Most of the second words of ¶488 follow it literally. The later list usually gives two different derived forms. This is a documented way to form words in the [earlier study](../panj-forms/README.md). The question is whether **both members** of the earlier pairs have been preserved, and whether the different constructions share their grammatical subject. Test the following targeted predictions in the scanned print and, separately, the Arabic transcription at Ocean of Lights. The common article is literal. Keep every miss and doubtful letter.
+
+| Item | Given by the inventory | Prediction in print | Why this case |
+|---|---|---|---|
+| 3 | الجرد المجرور | **الجرد المجرود** | The first word supplies د at the end of the second. |
+| 4 | المذج المسذوج | **السذج المسذوج** | The second word supplies س at the beginning of the first. The later list contains السذج. |
+| 9 | النور المنودر | **النور المنوور** | Literal و of the first before the inserted و. A scribe could instead shorten the doubled letter or write the known form. |
+| 11 | العمل المكمول | **الكمل المكمول** | The initial letter of كمل is expected in both. The later list contains الكمل. Rival: the first may be correct and the second المعمول. |
+
+Other checks, not extra chances. Is number 17 printed الحبيب as in this inventory or الحبب as at the later occurrence? Is the whole sequence **السلط الرفع الشرف العلي الجود** confirmed? Predict yes, including the different order and two additional terms instead of restoring the later version. Check whether a line at Will is present and look for any missing row around Knowledge and Power. Explain how a row like الرفع can be mistaken for a month. Read the final four following verbs, forecast that the conspicuous فليعملن stays even if العمل goes. The inventory also has فليرفعن and ينصرن. If the first *is* changed, the presumed three-word link becomes two at most. The final يحفظن does not provide an exact counterpart among the 24 core words.
+
+Re-use the same isolated [page reading method](pen-pages-plan.md) with four fresh readings per scan page, each with one control. A clear majority of three is required, and unmarked exact letters for each full predicted pair. Distinguish this from my own reading. No reply may be discarded for disagreement. When checking a second witness do not count a digital copy of a printed page as independent evidence. The primary continuation remains a miss whatever is revealed here. Any reading of **24 × 4 = 96** that cannot survive a single change of edition requires qualification. Count every other comparable occurrence of من ذلك and the full refrain in this work before taking this relation seriously.
