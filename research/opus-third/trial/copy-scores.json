@@ -1,0 +1,625 @@
+{
+ "control": [
+  {
+   "alif": false,
+   "confidence": "medium",
+   "file": "cypress-scribe-loam.tsv",
+   "item": "491876a095b2",
+   "no_alif": false,
+   "width": "full"
+  },
+  {
+   "alif": true,
+   "confidence": "low",
+   "file": "larch-scribe-mica.tsv",
+   "item": "41a80ad8014b",
+   "no_alif": false,
+   "width": "narrow"
+  },
+  {
+   "alif": false,
+   "confidence": "medium",
+   "file": "saffron-scribe-salt.tsv",
+   "item": "75566766ccc2",
+   "no_alif": false,
+   "width": "full"
+  },
+  {
+   "alif": true,
+   "confidence": "medium",
+   "file": "saffron-scribe-shale.tsv",
+   "item": "11a17ca393bc",
+   "no_alif": false,
+   "width": "narrow"
+  }
+ ],
+ "counts": {
+  "full after": 20,
+  "full all": 13,
+  "full before": 18,
+  "full examined": 22,
+  "full junction": 15,
+  "full middle": 15,
+  "narrow after": 20,
+  "narrow all": 14,
+  "narrow before": 18,
+  "narrow examined": 22,
+  "narrow junction": 16,
+  "narrow middle": 18
+ },
+ "items": {
+  "BB00100": {
+   "after": "انا ذا",
+   "before": "عن شيء",
+   "middle": "و انك انت الله رب العالمين و",
+   "results": [
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "cypress-scribe-mica.tsv",
+     "item": "849ebc69cb97",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "larch-scribe-clay.tsv",
+     "item": "90f7c4b48f91",
+     "junction": false,
+     "middle": false,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "saffron-scribe-leaf.tsv",
+     "item": "c16b3346763d",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "saffron-scribe-moss.tsv",
+     "item": "4983c7ed6350",
+     "junction": false,
+     "middle": false,
+     "width": "narrow"
+    }
+   ]
+  },
+  "BB00156": {
+   "after": "الاحدية في",
+   "before": "الجلال و",
+   "middle": "ان قلت انك هو هو فقد دلت",
+   "results": [
+    {
+     "after": false,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-clay.tsv",
+     "item": "aa8344379070",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    },
+    {
+     "after": false,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-silt.tsv",
+     "item": "d00500a43af7",
+     "junction": false,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": false,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-silt.tsv",
+     "item": "f05590afaad5",
+     "junction": false,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": false,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "saffron-scribe-loam.tsv",
+     "item": "98fa1b811f1a",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    }
+   ]
+  },
+  "BB00449": {
+   "after": "آبائه المصطفين",
+   "before": "فؤاده عنك",
+   "middle": "و روحه عن نبيك و نفسه عن",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-moss.tsv",
+     "item": "80895c2ea0d8",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-leaf.tsv",
+     "item": "8adc37e0226f",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-moss.tsv",
+     "item": "fee43bc6f74d",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "saffron-scribe-mica.tsv",
+     "item": "14f163b987fe",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    }
+   ]
+  },
+  "BB00453": {
+   "after": "الائمة من",
+   "before": "وليك عنه",
+   "middle": "و روحه عن نبيك و نفسه عن",
+   "results": [
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "cypress-scribe-leaf.tsv",
+     "item": "4cb4f21f48cd",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "larch-scribe-loam.tsv",
+     "item": "35152ddc3217",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "saffron-scribe-clay.tsv",
+     "item": "f6ec6ae238b4",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": false,
+     "confidence": "medium",
+     "file": "saffron-scribe-silt.tsv",
+     "item": "3136059ea84c",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    }
+   ]
+  },
+  "BB00687": {
+   "after": "ذاتية الابداع",
+   "before": "ذاتك ذاتك",
+   "middle": "ان قلت انك هو هو فقد دلت",
+   "results": [
+    {
+     "after": true,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-salt.tsv",
+     "item": "6cc023c6d297",
+     "junction": false,
+     "middle": false,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-shale.tsv",
+     "item": "684699d32dca",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-salt.tsv",
+     "item": "946f9a0ab972",
+     "junction": false,
+     "middle": false,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-shale.tsv",
+     "item": "7dc6492fed7e",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    }
+   ]
+  },
+  "BH00014": {
+   "after": "طوبي لنفس",
+   "before": "الاضطراب سكان",
+   "middle": "الأرض الا من شآء الله رب الأرباب",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-clay.tsv",
+     "item": "d2d0b17c9faa",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "larch-scribe-loam.tsv",
+     "item": "d329cd6a1cd8",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": false,
+     "before": true,
+     "confidence": "medium",
+     "file": "saffron-scribe-moss.tsv",
+     "item": "c8e7634c5a7e",
+     "junction": false,
+     "middle": false,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "saffron-scribe-salt.tsv",
+     "item": "a6d3d0fc46f8",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    }
+   ]
+  },
+  "BH02266": {
+   "after": "تلتفتوا اليوم",
+   "before": "الأكبر علي",
+   "middle": "غير الحق موقوفا قل يا قوم لا",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-loam.tsv",
+     "item": "3bbac7dc3c06",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-moss.tsv",
+     "item": "8b244d27321e",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-salt.tsv",
+     "item": "ab3f2e2b99cf",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "saffron-scribe-clay.tsv",
+     "item": "53c4e523d33a",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    }
+   ]
+  },
+  "BH02807": {
+   "after": "الأرض و",
+   "before": "و امرائها",
+   "middle": "و اجبت مولاك اذ ارتفع ندائه بين",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-shale.tsv",
+     "item": "e3c206f9df51",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-silt.tsv",
+     "item": "262f10dc6c14",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "larch-scribe-mica.tsv",
+     "item": "4f366c397a75",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "saffron-scribe-leaf.tsv",
+     "item": "d38cabc0c30d",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    }
+   ]
+  },
+  "BH04648": {
+   "after": "تجادلوا بآيات",
+   "before": "الاعراض من",
+   "middle": "غير الحق موقوفا قل يا قوم لا",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "cypress-scribe-mica.tsv",
+     "item": "2077f3a76759",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "larch-scribe-leaf.tsv",
+     "item": "87386ce97eb6",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "saffron-scribe-shale.tsv",
+     "item": "f7c2ee84c1a6",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "medium",
+     "file": "saffron-scribe-silt.tsv",
+     "item": "e60d75256222",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    }
+   ]
+  },
+  "BH05635": {
+   "after": "احكامك اسئلك",
+   "before": "مصدر امرك",
+   "middle": "و مظهر نفسك و منبع علمك و",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-leaf.tsv",
+     "item": "d5e0e59ada71",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "larch-scribe-shale.tsv",
+     "item": "6c47bbca6612",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "larch-scribe-silt.tsv",
+     "item": "3290dae443ce",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "saffron-scribe-mica.tsv",
+     "item": "7bbff290cb4d",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    }
+   ]
+  },
+  "BH06922": {
+   "after": "السموات و",
+   "before": "بايام ربك",
+   "middle": "و اجبت مولاك اذ ارتفع ندائه بين",
+   "results": [
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-moss.tsv",
+     "item": "5d9680f7d2c4",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "cypress-scribe-salt.tsv",
+     "item": "e0e2f62bcd99",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "larch-scribe-clay.tsv",
+     "item": "f28a4ad79ae0",
+     "junction": true,
+     "middle": true,
+     "width": "full"
+    },
+    {
+     "after": true,
+     "all": true,
+     "before": true,
+     "confidence": "high",
+     "file": "saffron-scribe-loam.tsv",
+     "item": "7b0c5deff1e1",
+     "junction": true,
+     "middle": true,
+     "width": "narrow"
+    }
+   ]
+  }
+ },
+ "long_endings": {
+  "BB00100": 2,
+  "BB00449": 2,
+  "BB00453": 2,
+  "BB00687": 2,
+  "BH00014": 2,
+  "BH02266": 2,
+  "BH02807": 2,
+  "BH04648": 2,
+  "BH05635": 2,
+  "BH06922": 2
+ }
+}
