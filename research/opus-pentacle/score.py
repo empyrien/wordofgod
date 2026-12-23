@@ -54,7 +54,7 @@ def results(pairs):
     with (HERE / "views.csv").open(encoding="utf-8", newline="") as f:
         views = list(csv.DictReader(f))
     design = list(assignments())
-    if len(views) != 24 or len(design) != len(views):
+    if len(views) != 36 or len(design) != len(views):
         raise ValueError("Window count")
     for v, d in zip(views, design):
         if any(v[k] != str(x) for k, x in d.items()):
@@ -84,19 +84,19 @@ def test():
     assert compare(word, other, "حسن") == "unresolved"
     for status in ("tentative", "unclear", "none"):
         assert compare(word, dict(word, status=status), "حسن") == "unresolved"
-    assert len({q["id"] for q in assignments()}) == 24
+    assert len({q["id"] for q in assignments()}) == 36
     print("Checked spelling, different names, missing identifications and assignments.")
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--test", action="store_true")
-    p.add_argument("--candidate", action="store_true", help="omit calibration pair")
+    p.add_argument("--candidate", action="store_true", help="only the first plate")
     args = p.parse_args()
     if args.test:
         test()
     else:
-        sys.stdout.write(results(["AB"] if args.candidate else ["AB", "CD"]))
+        sys.stdout.write(results(["AB"] if args.candidate else ["AB", "CD", "EF"]))
 
 
 if __name__ == "__main__":

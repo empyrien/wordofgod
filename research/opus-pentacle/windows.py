@@ -1,4 +1,4 @@
-"""Regenerate 24 masked viewing windows using macOS sips and the public JPEGs."""
+"""Regenerate 36 masked viewing windows using macOS sips and the public JPEGs."""
 import argparse
 import csv
 from hashlib import sha256
@@ -10,6 +10,7 @@ from zlib import compress, crc32, decompress
 
 HERE = Path(__file__).resolve().parent
 SCANS = {
+    "as28": "685a5ef97e84f375ddf74fa094459ded6ec1b70893f053fdbfae281870fd6bde",
     "as35": "ba02a4f441160336ba7aae27913f8ee9f07258868479c2a660c71333ab56a3ec",
     "protection": "836ff3a99c0a3c70864d73750d12d43ac027892e89170efc720cee318923c7e0",
 }
@@ -19,7 +20,8 @@ def assignments():
     with (HERE / "frames.csv").open(encoding="utf8", newline="") as f:
         areas = list(csv.DictReader(f))
     rng = Random(81311420)
-    for label, scan in (("A", "as35"), ("B", "as35"), ("C", "protection"), ("D", "protection")):
+    for label, scan in (("A", "as35"), ("B", "as35"), ("C", "protection"), ("D", "protection"),
+                        ("E", "as28"), ("F", "as28")):
         batch = [q for q in areas if q["plate"] == scan]
         if len(batch) != 6 or len({q["region"] for q in batch}) != 6:
             raise ValueError(scan)
@@ -69,7 +71,7 @@ def remove_labels(path):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("scans", type=Path)
-    p.add_argument("output", type=Path, help="new directory for four packets")
+    p.add_argument("output", type=Path, help="new directory for six packets")
     args = p.parse_args()
     for scan, digest in SCANS.items():
         if sha256((args.scans / (scan + ".jpg")).read_bytes()).hexdigest() != digest:
@@ -78,7 +80,7 @@ def main():
     if len({q["id"] for q in rows}) != len(rows):
         raise ValueError("duplicate ID")
     args.output.mkdir(parents=True, exist_ok=False)
-    for session in "ABCD":
+    for session in "ABCDEF":
         batch = args.output / session
         batch.mkdir()
         names = []
@@ -91,7 +93,7 @@ def main():
                             "--cropOffset", q["y"], q["x"], source,
                             "--out", detail, "-s", "format", "png"],
                            check=True, stdout=subprocess.DEVNULL)
-            if q["plate"] == "as35":
+            if q["plate"] in {"as35", "as28"}:
                 width = 2 * int(q["w"])
                 subprocess.run(["sips", "--resampleWidth", str(width), detail],
                                check=True, stdout=subprocess.DEVNULL)
