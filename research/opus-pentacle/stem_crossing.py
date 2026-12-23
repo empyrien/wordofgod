@@ -62,7 +62,7 @@ def channel(s,t,n):
     return [[read(x,short,n)for x in zip(*side)] for side,short in ((s,True),(t,False))]
 
 
-def print_data():
+def print_data(read_channel=channel):
     folder=Path("pen-readings")
     book=json.loads((folder/"sheet.json").read_text())
     parts=defaultdict(list)
@@ -85,27 +85,27 @@ def print_data():
             text=" ".join(sorted(parts[i])[k][1]for i in range(1,6))
             w=normalize(text).split() if j==1 else [v for v in confident(text) if v]
             t.append(entries(w,False))
-        yield ch,channel(s,t,3)
+        yield ch,read_channel(s,t,3)
 
 
-def other(path):
+def other(path,read_channel=channel):
     import pypdfium2 as pdf
     assert sha(path.read_bytes())==PAPER
     def words(doc,pg):
         return [normalize(v) for i in pg for r in doc[i-1].get_textpage().get_text_range().splitlines()[1:]
                 for v in reversed(r.split())]
     with pdf.PdfDocument(path)as doc:
-        return channel([entries(words(doc,[114,115]),True)],[entries(words(doc,range(291,295)),False)],1)
+        return read_channel([entries(words(doc,[114,115]),True)],[entries(words(doc,range(291,295)),False)],1)
 
 
-def data(src,f):
+def data(src,f,read_channel=channel):
     d=next(dict(x)for pin,_,x in inclusion.readings(src)if pin=="BB00005")
     s=entries(normalize(d[488]+" "+d[489]).split(),True)
     t=entries(normalize(" ".join(d[n]for n in range(1205,1301))).split(),False)
-    yield "PI",channel([s],[t],1)
-    yield from print_data()
+    yield "PI",read_channel([s],[t],1)
+    yield from print_data(read_channel)
     if f:
-        yield "Ocean",other(f)
+        yield "Ocean",other(f,read_channel)
 
 
 def adjacent(a):
