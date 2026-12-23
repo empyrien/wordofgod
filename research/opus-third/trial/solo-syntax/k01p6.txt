@@ -1,0 +1,74 @@
+# Is one side of a construction still open?
+
+You have 8 separate pieces of Arabic or Persian. All come from public prose. A piece marked L ends with seven words shared with another text. It contains an outer portion (1–32) and then the shared words (33–39). A piece marked R starts with the shared words (1–7), then its outer portion (8–39). Use the words exactly as printed, with no outside sources or tools. The question is entirely about written syntax.
+
+For L mark an opening in words 1–32 that still calls for its partner AFTER 39. For R mark a dependent word in 8–39 that calls for a partner BEFORE 1. An expression completed or licensed within the visible words cannot count. Report just the nearest qualifying word to the shared portion. Use one of the following codes.
+
+* PAIR. One half of an overtly paired particle construction still needs the other particle, for instance either … or. A possible link through an ordinary conjunction is insufficient.
+* EXCEPT. The negation and the exceptive in a construction that specifically needs both. Negation that could mean a complete denial and an ordinary self-contained exception do not count.
+* GOVERN. A governing particle and a verb whose written form requires its effect. A possible unwritten case ending is insufficient.
+* NONE. No visible word meets the definition. This is a normal full answer. When in doubt choose NONE.
+
+Report no other kinds of links. Topic, pronouns, rhyme, quotation, a verb merely waiting for a subject or a conditional waiting for its main clause cannot be used here. Give one short reason in English. Do not supply any of the unseen wording or use remembered material.
+
+Only UTF-8 CSV with the supplied header, one row per piece in the supplied order. Double-quote data cells, double any internal double quotes. No new lines inside cells, no fences, no extra prose. Use the code in capitals. For PAIR, EXCEPT or GOVERN give the single decimal word position and copy the exact corresponding word. For NONE leave position and word empty. Recognition is yes if you recognize a passage, no otherwise.
+
+## L001
+
+مع ذلك و فوق ذلك طوبي لمن قد سبحك بتسبيح نفسك نفسك و يمجدك بتمجيد ذاتك ذاتك و يوحدك بما قد وحدت به كينونيتك فسبحانك ان لا اله الا انت لاستغفرنك من كل ما قد سبحتك و لاتوبن اليك
+
+‏1 مع · 2 ذلك · 3 و · 4 فوق · 5 ذلك · 6 طوبي · 7 لمن · 8 قد · 9 سبحك · 10 بتسبيح · 11 نفسك · 12 نفسك · 13 و · 14 يمجدك · 15 بتمجيد · 16 ذاتك · 17 ذاتك · 18 و · 19 يوحدك · 20 بما · 21 قد · 22 وحدت · 23 به · 24 كينونيتك · 25 فسبحانك · 26 ان · 27 لا · 28 اله · 29 الا · 30 انت · 31 لاستغفرنك · 32 من · 33 كل · 34 ما · 35 قد · 36 سبحتك · 37 و · 38 لاتوبن · 39 اليك
+
+## R002
+
+بعضكم من بعض و يتفل بعضكم في وجوه بعض و حتي يلعن بعضكم بعضا و يسمي بعضكم بعضا كذابين و قال ابوالحسن عليه السلام اما والله يا ابا اسحق ما يكون ذلك حتي يميزوا و يمحصوا و حتي لا
+
+‏1 بعضكم · 2 من · 3 بعض · 4 و · 5 يتفل · 6 بعضكم · 7 في · 8 وجوه · 9 بعض · 10 و · 11 حتي · 12 يلعن · 13 بعضكم · 14 بعضا · 15 و · 16 يسمي · 17 بعضكم · 18 بعضا · 19 كذابين · 20 و · 21 قال · 22 ابوالحسن · 23 عليه · 24 السلام · 25 اما · 26 والله · 27 يا · 28 ابا · 29 اسحق · 30 ما · 31 يكون · 32 ذلك · 33 حتي · 34 يميزوا · 35 و · 36 يمحصوا · 37 و · 38 حتي · 39 لا
+
+## R003
+
+الا بهذا الكتاب الذي ينطق في قطب الابداع انه لا اله الا انا العليم الحكيم يا معشر العلمآء اياكم ان تكونوا سبب الاختلاف في الأطراف كما كنتم علة الاعراض في اول الأمر اجمعوا الناس علي هذه الكلمة التي بها
+
+‏1 الا · 2 بهذا · 3 الكتاب · 4 الذي · 5 ينطق · 6 في · 7 قطب · 8 الابداع · 9 انه · 10 لا · 11 اله · 12 الا · 13 انا · 14 العليم · 15 الحكيم · 16 يا · 17 معشر · 18 العلمآء · 19 اياكم · 20 ان · 21 تكونوا · 22 سبب · 23 الاختلاف · 24 في · 25 الأطراف · 26 كما · 27 كنتم · 28 علة · 29 الاعراض · 30 في · 31 اول · 32 الأمر · 33 اجمعوا · 34 الناس · 35 علي · 36 هذه · 37 الكلمة · 38 التي · 39 بها
+
+## L004
+
+علما من افقارك فلا اله الا انت اذ لا اله الا انت بلا اله الا انت بلا اله الا انت بلا اله الا انت تخلق ما تشاء كيف تشاء بما تشاء لما تشاء انك كنت علي ما تشاء مقتدرا
+
+‏1 علما · 2 من · 3 افقارك · 4 فلا · 5 اله · 6 الا · 7 انت · 8 اذ · 9 لا · 10 اله · 11 الا · 12 انت · 13 بلا · 14 اله · 15 الا · 16 انت · 17 بلا · 18 اله · 19 الا · 20 انت · 21 بلا · 22 اله · 23 الا · 24 انت · 25 تخلق · 26 ما · 27 تشاء · 28 كيف · 29 تشاء · 30 بما · 31 تشاء · 32 لما · 33 تشاء · 34 انك · 35 كنت · 36 علي · 37 ما · 38 تشاء · 39 مقتدرا
+
+## L005
+
+ذكر ربك و عن الخضوع لعباد الله المتقين و مع كل ذلك ما اكتفيت الي ان كتبت الي رئيس المدينة بالذلة التي بها ضيعت حرمتي بين الخلائق اجمعين ثم الفت مع الذي تبغضه و هو يبغضك و سمعت منه
+
+‏1 ذكر · 2 ربك · 3 و · 4 عن · 5 الخضوع · 6 لعباد · 7 الله · 8 المتقين · 9 و · 10 مع · 11 كل · 12 ذلك · 13 ما · 14 اكتفيت · 15 الي · 16 ان · 17 كتبت · 18 الي · 19 رئيس · 20 المدينة · 21 بالذلة · 22 التي · 23 بها · 24 ضيعت · 25 حرمتي · 26 بين · 27 الخلائق · 28 اجمعين · 29 ثم · 30 الفت · 31 مع · 32 الذي · 33 تبغضه · 34 و · 35 هو · 36 يبغضك · 37 و · 38 سمعت · 39 منه
+
+## R006
+
+و لا يقدر علي هذا احد سواك انت الكآئن لم تزل و لا تزال و المكون لكل في كل حين كيف تشآء اسئلك اللهم بكل اسم قد سميت به نفسك وصفة قد ذكرتها في كتابك تنزل علي فؤاد محمد
+
+‏1 و · 2 لا · 3 يقدر · 4 علي · 5 هذا · 6 احد · 7 سواك · 8 انت · 9 الكآئن · 10 لم · 11 تزل · 12 و · 13 لا · 14 تزال · 15 و · 16 المكون · 17 لكل · 18 في · 19 كل · 20 حين · 21 كيف · 22 تشآء · 23 اسئلك · 24 اللهم · 25 بكل · 26 اسم · 27 قد · 28 سميت · 29 به · 30 نفسك · 31 وصفة · 32 قد · 33 ذكرتها · 34 في · 35 كتابك · 36 تنزل · 37 علي · 38 فؤاد · 39 محمد
+
+## L007
+
+هوآء الله المقتدر المهيمن العزيز الغفور فطوبي لمن خرق الحجبات بقوة سلطان الأسمآء و الصفات علي شأن سمع اهل ملأ الأعلي صوت خرقها تالله ليطوفن في حول هؤلآء اهل سرادق البقآء الذين كرم الله وجوههم عن التوجه الي غيره
+
+‏1 هوآء · 2 الله · 3 المقتدر · 4 المهيمن · 5 العزيز · 6 الغفور · 7 فطوبي · 8 لمن · 9 خرق · 10 الحجبات · 11 بقوة · 12 سلطان · 13 الأسمآء · 14 و · 15 الصفات · 16 علي · 17 شأن · 18 سمع · 19 اهل · 20 ملأ · 21 الأعلي · 22 صوت · 23 خرقها · 24 تالله · 25 ليطوفن · 26 في · 27 حول · 28 هؤلآء · 29 اهل · 30 سرادق · 31 البقآء · 32 الذين · 33 كرم · 34 الله · 35 وجوههم · 36 عن · 37 التوجه · 38 الي · 39 غيره
+
+## R008
+
+جناب خان عليه بهآء الله مرقوم داشته بودند در ساحت امنع اقدس عرض شد هذا ما نطق به لسان العظمة في ملكوت البيان قوله جل جلاله از حق ميطلبيم ايشانرا مؤيد فرمايد بر خدمت امر و تبليغ ما انزله
+
+‏1 جناب · 2 خان · 3 عليه · 4 بهآء · 5 الله · 6 مرقوم · 7 داشته · 8 بودند · 9 در · 10 ساحت · 11 امنع · 12 اقدس · 13 عرض · 14 شد · 15 هذا · 16 ما · 17 نطق · 18 به · 19 لسان · 20 العظمة · 21 في · 22 ملكوت · 23 البيان · 24 قوله · 25 جل · 26 جلاله · 27 از · 28 حق · 29 ميطلبيم · 30 ايشانرا · 31 مؤيد · 32 فرمايد · 33 بر · 34 خدمت · 35 امر · 36 و · 37 تبليغ · 38 ما · 39 انزله
+
+Answer sheet
+
+item,code,position,word,reason,recognition
+L001,,,,,
+R002,,,,,
+R003,,,,,
+L004,,,,,
+L005,,,,,
+R006,,,,,
+L007,,,,,
+R008,,,,,

@@ -1,0 +1,74 @@
+# Is one side of a construction still open?
+
+You have 8 separate pieces of Arabic or Persian. All come from public prose. A piece marked L ends with seven words shared with another text. It contains an outer portion (1–32) and then the shared words (33–39). A piece marked R starts with the shared words (1–7), then its outer portion (8–39). Use the words exactly as printed, with no outside sources or tools. The question is entirely about written syntax.
+
+For L mark an opening in words 1–32 that still calls for its partner AFTER 39. For R mark a dependent word in 8–39 that calls for a partner BEFORE 1. An expression completed or licensed within the visible words cannot count. Report just the nearest qualifying word to the shared portion. Use one of the following codes.
+
+* PAIR. One half of an overtly paired particle construction still needs the other particle, for instance either … or. A possible link through an ordinary conjunction is insufficient.
+* EXCEPT. The negation and the exceptive in a construction that specifically needs both. Negation that could mean a complete denial and an ordinary self-contained exception do not count.
+* GOVERN. A governing particle and a verb whose written form requires its effect. A possible unwritten case ending is insufficient.
+* NONE. No visible word meets the definition. This is a normal full answer. When in doubt choose NONE.
+
+Report no other kinds of links. Topic, pronouns, rhyme, quotation, a verb merely waiting for a subject or a conditional waiting for its main clause cannot be used here. Give one short reason in English. Do not supply any of the unseen wording or use remembered material.
+
+Only UTF-8 CSV with the supplied header, one row per piece in the supplied order. Double-quote data cells, double any internal double quotes. No new lines inside cells, no fences, no extra prose. Use the code in capitals. For PAIR, EXCEPT or GOVERN give the single decimal word position and copy the exact corresponding word. For NONE leave position and word empty. Recognition is yes if you recognize a passage, no otherwise.
+
+## L001
+
+كفه و لا شك ان الفتن لم يظهر حتي تلعن الناس بعضهم بعضا و يتبرء الناس بعضهم من بعض كما صرح بذلك قوله عز شانه لا يكون امر الذي تنتظرون حتي يتبرء بعضكم من بعض و يتفل بعضكم في
+
+‏1 كفه · 2 و · 3 لا · 4 شك · 5 ان · 6 الفتن · 7 لم · 8 يظهر · 9 حتي · 10 تلعن · 11 الناس · 12 بعضهم · 13 بعضا · 14 و · 15 يتبرء · 16 الناس · 17 بعضهم · 18 من · 19 بعض · 20 كما · 21 صرح · 22 بذلك · 23 قوله · 24 عز · 25 شانه · 26 لا · 27 يكون · 28 امر · 29 الذي · 30 تنتظرون · 31 حتي · 32 يتبرء · 33 بعضكم · 34 من · 35 بعض · 36 و · 37 يتفل · 38 بعضكم · 39 في
+
+## L002
+
+مع ذلك و فوق ذلك طوبي لمن قد سبحك بتسبيح نفسك نفسك و يمجدك بتمجيد ذاتك ذاتك و يوحدك بما قد وحدت به كينونيتك فسبحانك ان لا اله الا انت لاستغفرنك من كل ما قد سبحتك و لاتوبن اليك
+
+‏1 مع · 2 ذلك · 3 و · 4 فوق · 5 ذلك · 6 طوبي · 7 لمن · 8 قد · 9 سبحك · 10 بتسبيح · 11 نفسك · 12 نفسك · 13 و · 14 يمجدك · 15 بتمجيد · 16 ذاتك · 17 ذاتك · 18 و · 19 يوحدك · 20 بما · 21 قد · 22 وحدت · 23 به · 24 كينونيتك · 25 فسبحانك · 26 ان · 27 لا · 28 اله · 29 الا · 30 انت · 31 لاستغفرنك · 32 من · 33 كل · 34 ما · 35 قد · 36 سبحتك · 37 و · 38 لاتوبن · 39 اليك
+
+## L003
+
+ذكر ربك و عن الخضوع لعباد الله المتقين و مع كل ذلك ما اكتفيت الي ان كتبت الي رئيس المدينة بالذلة التي بها ضيعت حرمتي بين الخلائق اجمعين ثم الفت مع الذي تبغضه و هو يبغضك و سمعت منه
+
+‏1 ذكر · 2 ربك · 3 و · 4 عن · 5 الخضوع · 6 لعباد · 7 الله · 8 المتقين · 9 و · 10 مع · 11 كل · 12 ذلك · 13 ما · 14 اكتفيت · 15 الي · 16 ان · 17 كتبت · 18 الي · 19 رئيس · 20 المدينة · 21 بالذلة · 22 التي · 23 بها · 24 ضيعت · 25 حرمتي · 26 بين · 27 الخلائق · 28 اجمعين · 29 ثم · 30 الفت · 31 مع · 32 الذي · 33 تبغضه · 34 و · 35 هو · 36 يبغضك · 37 و · 38 سمعت · 39 منه
+
+## L004
+
+كل قدرة قد قدرتها و كل علو قد ارفعته و كل سلطنة قد ادومتها و كل ملك قد افخرته و كل فضل قد احصيته اذ لا يملك شيئا من ذلك الا اياك و لا يقدر علي هذا احد سواك
+
+‏1 كل · 2 قدرة · 3 قد · 4 قدرتها · 5 و · 6 كل · 7 علو · 8 قد · 9 ارفعته · 10 و · 11 كل · 12 سلطنة · 13 قد · 14 ادومتها · 15 و · 16 كل · 17 ملك · 18 قد · 19 افخرته · 20 و · 21 كل · 22 فضل · 23 قد · 24 احصيته · 25 اذ · 26 لا · 27 يملك · 28 شيئا · 29 من · 30 ذلك · 31 الا · 32 اياك · 33 و · 34 لا · 35 يقدر · 36 علي · 37 هذا · 38 احد · 39 سواك
+
+## R005
+
+كرم الله وجوههم عن التوجه الي غيره و قدسهم عن ريب كل مشرك مبغوض و من المشركين من رجع الي اول قدمه و نقض عهد الله و ميثاقه و يستدل بما استدل به اولو الفرقان و تمسك بما عندهم
+
+‏1 كرم · 2 الله · 3 وجوههم · 4 عن · 5 التوجه · 6 الي · 7 غيره · 8 و · 9 قدسهم · 10 عن · 11 ريب · 12 كل · 13 مشرك · 14 مبغوض · 15 و · 16 من · 17 المشركين · 18 من · 19 رجع · 20 الي · 21 اول · 22 قدمه · 23 و · 24 نقض · 25 عهد · 26 الله · 27 و · 28 ميثاقه · 29 و · 30 يستدل · 31 بما · 32 استدل · 33 به · 34 اولو · 35 الفرقان · 36 و · 37 تمسك · 38 بما · 39 عندهم
+
+## L006
+
+مشاهده شد و از قبل هم لوح امنع اقدس مخصوص آنجناب نازل بتوسط جناب امين عليه بهآء الله ارسال شد انشآءالله بآن فائز شوند و همچنين مكتوب ديگر آنجناب كه از قبل جناب خان عليه بهآء الله مرقوم داشته
+
+‏1 مشاهده · 2 شد · 3 و · 4 از · 5 قبل · 6 هم · 7 لوح · 8 امنع · 9 اقدس · 10 مخصوص · 11 آنجناب · 12 نازل · 13 بتوسط · 14 جناب · 15 امين · 16 عليه · 17 بهآء · 18 الله · 19 ارسال · 20 شد · 21 انشآءالله · 22 بآن · 23 فائز · 24 شوند · 25 و · 26 همچنين · 27 مكتوب · 28 ديگر · 29 آنجناب · 30 كه · 31 از · 32 قبل · 33 جناب · 34 خان · 35 عليه · 36 بهآء · 37 الله · 38 مرقوم · 39 داشته
+
+## R007
+
+تشاء انك كنت علي ما تشاء مقتدرا وعلي كلشئ متسلطا وبكلشئ معتلما وعلي كلشئ محمودا فلا اله الا انت اسئلك ان بالا اله الا انت بلا اله الا الا انت ان تنزل علي ثم حروف حبك من اله الهائيتك
+
+‏1 تشاء · 2 انك · 3 كنت · 4 علي · 5 ما · 6 تشاء · 7 مقتدرا · 8 وعلي · 9 كلشئ · 10 متسلطا · 11 وبكلشئ · 12 معتلما · 13 وعلي · 14 كلشئ · 15 محمودا · 16 فلا · 17 اله · 18 الا · 19 انت · 20 اسئلك · 21 ان · 22 بالا · 23 اله · 24 الا · 25 انت · 26 بلا · 27 اله · 28 الا · 29 الا · 30 انت · 31 ان · 32 تنزل · 33 علي · 34 ثم · 35 حروف · 36 حبك · 37 من · 38 اله · 39 الهائيتك
+
+## R008
+
+الا بهذا الكتاب الذي ينطق في قطب الأبداع انه لا اله الا انا الناطق العليم كبر من قبلي علي وجه ابيك قل انا نوصيك بالعدل و الانصاف في هذا الأمر الذي به انارت آفاق العلم و الحكمة و نزل
+
+‏1 الا · 2 بهذا · 3 الكتاب · 4 الذي · 5 ينطق · 6 في · 7 قطب · 8 الأبداع · 9 انه · 10 لا · 11 اله · 12 الا · 13 انا · 14 الناطق · 15 العليم · 16 كبر · 17 من · 18 قبلي · 19 علي · 20 وجه · 21 ابيك · 22 قل · 23 انا · 24 نوصيك · 25 بالعدل · 26 و · 27 الانصاف · 28 في · 29 هذا · 30 الأمر · 31 الذي · 32 به · 33 انارت · 34 آفاق · 35 العلم · 36 و · 37 الحكمة · 38 و · 39 نزل
+
+Answer sheet
+
+item,code,position,word,reason,recognition
+L001,,,,,
+L002,,,,,
+L003,,,,,
+L004,,,,,
+R005,,,,,
+L006,,,,,
+R007,,,,,
+R008,,,,,

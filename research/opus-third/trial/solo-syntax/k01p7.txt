@@ -1,0 +1,74 @@
+# Is one side of a construction still open?
+
+You have 8 separate pieces of Arabic or Persian. All come from public prose. A piece marked L ends with seven words shared with another text. It contains an outer portion (1–32) and then the shared words (33–39). A piece marked R starts with the shared words (1–7), then its outer portion (8–39). Use the words exactly as printed, with no outside sources or tools. The question is entirely about written syntax.
+
+For L mark an opening in words 1–32 that still calls for its partner AFTER 39. For R mark a dependent word in 8–39 that calls for a partner BEFORE 1. An expression completed or licensed within the visible words cannot count. Report just the nearest qualifying word to the shared portion. Use one of the following codes.
+
+* PAIR. One half of an overtly paired particle construction still needs the other particle, for instance either … or. A possible link through an ordinary conjunction is insufficient.
+* EXCEPT. The negation and the exceptive in a construction that specifically needs both. Negation that could mean a complete denial and an ordinary self-contained exception do not count.
+* GOVERN. A governing particle and a verb whose written form requires its effect. A possible unwritten case ending is insufficient.
+* NONE. No visible word meets the definition. This is a normal full answer. When in doubt choose NONE.
+
+Report no other kinds of links. Topic, pronouns, rhyme, quotation, a verb merely waiting for a subject or a conditional waiting for its main clause cannot be used here. Give one short reason in English. Do not supply any of the unseen wording or use remembered material.
+
+Only UTF-8 CSV with the supplied header, one row per piece in the supplied order. Double-quote data cells, double any internal double quotes. No new lines inside cells, no fences, no extra prose. Use the code in capitals. For PAIR, EXCEPT or GOVERN give the single decimal word position and copy the exact corresponding word. For NONE leave position and word empty. Recognition is yes if you recognize a passage, no otherwise.
+
+## L001
+
+مشاهده شد و از قبل هم لوح امنع اقدس مخصوص آنجناب نازل بتوسط جناب امين عليه بهآء الله ارسال شد انشآءالله بآن فائز شوند و همچنين مكتوب ديگر آنجناب كه از قبل جناب خان عليه بهآء الله مرقوم داشته
+
+‏1 مشاهده · 2 شد · 3 و · 4 از · 5 قبل · 6 هم · 7 لوح · 8 امنع · 9 اقدس · 10 مخصوص · 11 آنجناب · 12 نازل · 13 بتوسط · 14 جناب · 15 امين · 16 عليه · 17 بهآء · 18 الله · 19 ارسال · 20 شد · 21 انشآءالله · 22 بآن · 23 فائز · 24 شوند · 25 و · 26 همچنين · 27 مكتوب · 28 ديگر · 29 آنجناب · 30 كه · 31 از · 32 قبل · 33 جناب · 34 خان · 35 عليه · 36 بهآء · 37 الله · 38 مرقوم · 39 داشته
+
+## L002
+
+مطالع الأوهام عن مشرق اليقين ضعوا القوم و ما عندهم متوجهين الي هذا الأفق الذي منه اشرقت شمس عناية ربكم المقتدر القدير تالله لا تنفعكم كتب العالم و لا ما عند الأمم الا بهذا الكتاب الذي ينطق في قطب
+
+‏1 مطالع · 2 الأوهام · 3 عن · 4 مشرق · 5 اليقين · 6 ضعوا · 7 القوم · 8 و · 9 ما · 10 عندهم · 11 متوجهين · 12 الي · 13 هذا · 14 الأفق · 15 الذي · 16 منه · 17 اشرقت · 18 شمس · 19 عناية · 20 ربكم · 21 المقتدر · 22 القدير · 23 تالله · 24 لا · 25 تنفعكم · 26 كتب · 27 العالم · 28 و · 29 لا · 30 ما · 31 عند · 32 الأمم · 33 الا · 34 بهذا · 35 الكتاب · 36 الذي · 37 ينطق · 38 في · 39 قطب
+
+## L003
+
+كل قدرة قد قدرتها و كل علو قد ارفعته و كل سلطنة قد ادومتها و كل ملك قد افخرته و كل فضل قد احصيته اذ لا يملك شيئا من ذلك الا اياك و لا يقدر علي هذا احد سواك
+
+‏1 كل · 2 قدرة · 3 قد · 4 قدرتها · 5 و · 6 كل · 7 علو · 8 قد · 9 ارفعته · 10 و · 11 كل · 12 سلطنة · 13 قد · 14 ادومتها · 15 و · 16 كل · 17 ملك · 18 قد · 19 افخرته · 20 و · 21 كل · 22 فضل · 23 قد · 24 احصيته · 25 اذ · 26 لا · 27 يملك · 28 شيئا · 29 من · 30 ذلك · 31 الا · 32 اياك · 33 و · 34 لا · 35 يقدر · 36 علي · 37 هذا · 38 احد · 39 سواك
+
+## R004
+
+كرم الله وجوههم عن التوجه الي غيره و قدسهم عن ريب كل مشرك مبغوض و من المشركين من رجع الي اول قدمه و نقض عهد الله و ميثاقه و يستدل بما استدل به اولو الفرقان و تمسك بما عندهم
+
+‏1 كرم · 2 الله · 3 وجوههم · 4 عن · 5 التوجه · 6 الي · 7 غيره · 8 و · 9 قدسهم · 10 عن · 11 ريب · 12 كل · 13 مشرك · 14 مبغوض · 15 و · 16 من · 17 المشركين · 18 من · 19 رجع · 20 الي · 21 اول · 22 قدمه · 23 و · 24 نقض · 25 عهد · 26 الله · 27 و · 28 ميثاقه · 29 و · 30 يستدل · 31 بما · 32 استدل · 33 به · 34 اولو · 35 الفرقان · 36 و · 37 تمسك · 38 بما · 39 عندهم
+
+## R005
+
+تشاء انك كنت علي ما تشاء مقتدرا و نظر كن در فرقان كه يك بسم الله الرحمن الرحيم زياده نازل نشده و در بيان بيك نوع بيان كه بيان شده و نازل شده سيصد و شصت و يك بيان
+
+‏1 تشاء · 2 انك · 3 كنت · 4 علي · 5 ما · 6 تشاء · 7 مقتدرا · 8 و · 9 نظر · 10 كن · 11 در · 12 فرقان · 13 كه · 14 يك · 15 بسم · 16 الله · 17 الرحمن · 18 الرحيم · 19 زياده · 20 نازل · 21 نشده · 22 و · 23 در · 24 بيان · 25 بيك · 26 نوع · 27 بيان · 28 كه · 29 بيان · 30 شده · 31 و · 32 نازل · 33 شده · 34 سيصد · 35 و · 36 شصت · 37 و · 38 يك · 39 بيان
+
+## R006
+
+كل ما قد سبحتك و لاتوبن اليك عن كل ما قد عظمتك اذ كلي و ما نسب الي لاينبغي ان ينسب اليك فاعف اللهم عني بجودك و فضلك و كرمك و لطفك و رحمتك و عطوفتك و رأفتك و
+
+‏1 كل · 2 ما · 3 قد · 4 سبحتك · 5 و · 6 لاتوبن · 7 اليك · 8 عن · 9 كل · 10 ما · 11 قد · 12 عظمتك · 13 اذ · 14 كلي · 15 و · 16 ما · 17 نسب · 18 الي · 19 لاينبغي · 20 ان · 21 ينسب · 22 اليك · 23 فاعف · 24 اللهم · 25 عني · 26 بجودك · 27 و · 28 فضلك · 29 و · 30 كرمك · 31 و · 32 لطفك · 33 و · 34 رحمتك · 35 و · 36 عطوفتك · 37 و · 38 رأفتك · 39 و
+
+## L007
+
+كفه و لا شك ان الفتن لم يظهر حتي تلعن الناس بعضهم بعضا و يتبرء الناس بعضهم من بعض كما صرح بذلك قوله عز شانه لا يكون امر الذي تنتظرون حتي يتبرء بعضكم من بعض و يتفل بعضكم في
+
+‏1 كفه · 2 و · 3 لا · 4 شك · 5 ان · 6 الفتن · 7 لم · 8 يظهر · 9 حتي · 10 تلعن · 11 الناس · 12 بعضهم · 13 بعضا · 14 و · 15 يتبرء · 16 الناس · 17 بعضهم · 18 من · 19 بعض · 20 كما · 21 صرح · 22 بذلك · 23 قوله · 24 عز · 25 شانه · 26 لا · 27 يكون · 28 امر · 29 الذي · 30 تنتظرون · 31 حتي · 32 يتبرء · 33 بعضكم · 34 من · 35 بعض · 36 و · 37 يتفل · 38 بعضكم · 39 في
+
+## R008
+
+تبغضه و هو يبغضك و سمعت منه بأذنيك ما اشتكيت به تلقآء الوجه و مع ذلك لما وجدت في قلبه بغض الغلام اتحدت معه و اخذته لنفسك معينا تالله يا اخي لو تنصف لتبكي علي نفسك ثم علي نفسي
+
+‏1 تبغضه · 2 و · 3 هو · 4 يبغضك · 5 و · 6 سمعت · 7 منه · 8 بأذنيك · 9 ما · 10 اشتكيت · 11 به · 12 تلقآء · 13 الوجه · 14 و · 15 مع · 16 ذلك · 17 لما · 18 وجدت · 19 في · 20 قلبه · 21 بغض · 22 الغلام · 23 اتحدت · 24 معه · 25 و · 26 اخذته · 27 لنفسك · 28 معينا · 29 تالله · 30 يا · 31 اخي · 32 لو · 33 تنصف · 34 لتبكي · 35 علي · 36 نفسك · 37 ثم · 38 علي · 39 نفسي
+
+Answer sheet
+
+item,code,position,word,reason,recognition
+L001,,,,,
+L002,,,,,
+L003,,,,,
+R004,,,,,
+R005,,,,,
+R006,,,,,
+L007,,,,,
+R008,,,,,
