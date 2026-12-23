@@ -5,6 +5,8 @@ from hashlib import sha256
 from pathlib import Path
 from random import Random
 import subprocess
+from struct import pack
+from zlib import compress, crc32, decompress
 
 HERE = Path(__file__).resolve().parent
 SCANS = {
@@ -24,6 +26,44 @@ def assignments():
         rng.shuffle(batch)
         for i, q in enumerate(batch, 1):
             yield dict(session=label, order=i, id=f"{rng.getrandbits(36):09x}", **q)
+
+
+def profile_chunk(raw):
+    """Normalise only the creation time of the temporary generic grey profile."""
+    label, method, payload = raw.partition(b"\0\0")
+    if not method:
+        raise ValueError("Unsupported profile")
+    profile = decompress(payload)
+    if profile[16:20] != b"GRAY" or profile[84:100] != bytes(16):
+        raise ValueError("Unexpected colour profile")
+    timestamp = pack(">6H", 2000, 1, 1, 0, 0, 0)
+    clean = profile[:24] + timestamp + profile[36:]
+    data = b"iCCP" + label + method + compress(clean)
+    return pack(">I", len(data) - 4) + data + pack(">I", crc32(data))
+
+
+def remove_labels(path):
+    """Drop time stamps and source labels from PNGs without decoding or resampling pixels."""
+    data = path.read_bytes()
+    signature = b"\x89PNG\r\n\x1a\n"
+    if data[:8] != signature:
+        raise ValueError("PNG signature")
+    safe = [signature]
+    pos = 8
+    while pos < len(data):
+        size = int.from_bytes(data[pos:pos + 4], "big")
+        stop = pos + size + 12
+        name = data[pos + 4:pos + 8]
+        if stop > len(data) or crc32(data[pos + 4:stop - 4]) != int.from_bytes(data[stop - 4:stop], "big"):
+            raise ValueError("Bad PNG chunk")
+        if name == b"iCCP":
+            safe.append(profile_chunk(data[pos + 8:stop - 4]))
+        elif name not in (b"eXIf", b"tEXt", b"iTXt", b"zTXt", b"tIME"):
+            safe.append(data[pos:stop])
+        pos = stop
+    if safe[-1][4:8] != b"IEND":
+        raise ValueError("Missing PNG end")
+    path.write_bytes(b"".join(safe))
 
 
 def main():
@@ -55,6 +95,7 @@ def main():
                 width = 2 * int(q["w"])
                 subprocess.run(["sips", "--resampleWidth", str(width), detail],
                                check=True, stdout=subprocess.DEVNULL)
+            remove_labels(detail)
             q["sha256"] = sha256(detail.read_bytes()).hexdigest()
             names.append(detail.name)
         prompt = (HERE / "instruction.txt").read_text(encoding="utf8").rstrip()
