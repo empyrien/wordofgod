@@ -28,3 +28,7 @@ Download without changing the encoding and save as indicated. The first two edit
 * [rawdaZ](https://raw.githubusercontent.com/OpenITI/0975AH/377aca6821abe781be15baa7d81abf07cb2aed98/data/0965ShahidThani/0965ShahidThani.RawdaBahiyya/0965ShahidThani.RawdaBahiyya.Zaydiyya0000218-ara1) · SHA-256 `a309bfed26587848734386b16c8e4008ad74e16291e90303323a85012e3160b5`
 
 Use all lines after the OpenITI header. Remove inline page and milestone codes, separate the remaining words by non-Arabic characters, ignoring short vowels, tatwīl and an isolated heading mark. Fold forms of alif and yāʾ. For the test with parentheses, preserve word positions before subsetting and record block offsets in the source. Keep running matter such as footnotes. They are a qualification on the comparison.
+
+### Implementation detail checked before the full census
+
+The [definition of a telling word](../fifth_texts.py) requires it in two works. For each comparison pass **two files together** to the unchanged book helper, first the base with Zaydiyya, then the base with Shia. Passing one at a time would guarantee no eligible words. Do not count different editions of one commentary as distinct works. Keep the votes for each file identifiable alongside the pooled counts. These are too few books to decide the formal hypothesis.
