@@ -1,0 +1,942 @@
+{
+ "cues": {
+  "attributes": "فردحيقيومحكمعدلقدوس",
+  "declared": "فردحيقيومحكمعدلقدوس",
+  "details": [
+   {
+    "called": "فاء",
+    "following": "الفردانية",
+    "initial": "ف",
+    "letter": "ف",
+    "word": 4
+   },
+   {
+    "called": "راء",
+    "following": "الربوبية",
+    "initial": "ر",
+    "letter": "ر",
+    "word": 7
+   },
+   {
+    "called": "دال",
+    "following": "دوام",
+    "initial": "د",
+    "letter": "د",
+    "word": 10
+   },
+   {
+    "called": "حاء",
+    "following": "الحيات",
+    "initial": "ح",
+    "letter": "ح",
+    "word": 14
+   },
+   {
+    "called": "ياء",
+    "following": "ينابيع",
+    "initial": "ي",
+    "letter": "ي",
+    "word": 18
+   },
+   {
+    "called": "قاف",
+    "following": "القدرة",
+    "initial": "ق",
+    "letter": "ق",
+    "word": 22
+   },
+   {
+    "called": "ياء",
+    "following": "اليقين",
+    "initial": "ي",
+    "letter": "ي",
+    "word": 25
+   },
+   {
+    "called": "واو",
+    "following": "الوجود",
+    "initial": "و",
+    "letter": "و",
+    "word": 28
+   },
+   {
+    "called": "ميم",
+    "following": "الملك",
+    "initial": "م",
+    "letter": "م",
+    "word": 31
+   },
+   {
+    "called": "حاء",
+    "following": "الحكم",
+    "initial": "ح",
+    "letter": "ح",
+    "word": 34
+   },
+   {
+    "called": "كاف",
+    "following": "الكبرياء",
+    "initial": "ك",
+    "letter": "ك",
+    "word": 37
+   },
+   {
+    "called": "ميم",
+    "following": "الملكوت",
+    "initial": "م",
+    "letter": "م",
+    "word": 40
+   },
+   {
+    "called": "عين",
+    "following": "العناية",
+    "initial": "ع",
+    "letter": "ع",
+    "word": 43
+   },
+   {
+    "called": "دال",
+    "following": "الدلالة",
+    "initial": "د",
+    "letter": "د",
+    "word": 46
+   },
+   {
+    "called": "لام",
+    "following": "اللطف",
+    "initial": "ل",
+    "letter": "ل",
+    "word": 49
+   },
+   {
+    "called": "قاف",
+    "following": "القيوم",
+    "initial": "ق",
+    "letter": "ق",
+    "word": 52
+   },
+   {
+    "called": "دال",
+    "following": "الديان",
+    "initial": "د",
+    "letter": "د",
+    "word": 55
+   },
+   {
+    "called": "واو",
+    "following": "الولاية",
+    "initial": "و",
+    "letter": "و",
+    "word": 58
+   },
+   {
+    "called": "سين",
+    "following": "السكينة",
+    "initial": "س",
+    "letter": "س",
+    "word": 61
+   }
+  ],
+  "letters": "فردحيقيومحكمعدلقدوس",
+  "matches": true,
+  "n": 19,
+  "words": [
+   "فرد",
+   "حي",
+   "قيوم",
+   "حكم",
+   "عدل",
+   "قدوس"
+  ]
+ },
+ "labels": {
+  "center": {
+   "attr": "حي",
+   "name": "محمد",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "ash-scribe-moss",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "ash-scribe-salt",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "linden-scribe-loam",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "willow-scribe-clay",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 0,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  },
+  "head": {
+   "attr": "فرد",
+   "name": "الله",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 4,
+     "name": false,
+     "tag": "ash-scribe-shale",
+     "three": false,
+     "tokens": 3,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 5,
+     "name": false,
+     "tag": "ash-scribe-silt",
+     "three": false,
+     "tokens": 2,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 7,
+     "length": false,
+     "letters": 6,
+     "name": false,
+     "tag": "linden-scribe-leaf",
+     "three": false,
+     "tokens": 3,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": true,
+     "groups": 5,
+     "length": false,
+     "letters": 12,
+     "name": false,
+     "tag": "willow-scribe-mica",
+     "three": false,
+     "tokens": 4,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 1,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  },
+  "left": {
+   "attr": "حكم",
+   "name": "فاطمة",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "ash-scribe-leaf",
+     "three": false,
+     "tokens": 2,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 3,
+     "length": false,
+     "letters": 5,
+     "name": false,
+     "tag": "linden-scribe-mica",
+     "three": false,
+     "tokens": 2,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 3,
+     "length": false,
+     "letters": 1,
+     "name": false,
+     "tag": "willow-scribe-shale",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 3,
+     "length": false,
+     "letters": 1,
+     "name": false,
+     "tag": "willow-scribe-silt",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 0,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  },
+  "lower left": {
+   "attr": "قدوس",
+   "name": "حسين",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 0,
+     "name": false,
+     "tag": "ash-scribe-mica",
+     "three": false,
+     "tokens": 0,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": true,
+     "groups": 5,
+     "length": false,
+     "letters": 7,
+     "name": false,
+     "tag": "linden-scribe-shale",
+     "three": false,
+     "tokens": 3,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 0,
+     "name": false,
+     "tag": "linden-scribe-silt",
+     "three": false,
+     "tokens": 0,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": true,
+     "groups": 5,
+     "length": false,
+     "letters": 8,
+     "name": false,
+     "tag": "willow-scribe-leaf",
+     "three": false,
+     "tokens": 3,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 2,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  },
+  "lower right": {
+   "attr": "عدل",
+   "name": "حسن",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 0,
+     "name": false,
+     "tag": "ash-scribe-clay",
+     "three": false,
+     "tokens": 0,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 3,
+     "name": false,
+     "tag": "linden-scribe-moss",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 1,
+     "name": false,
+     "tag": "linden-scribe-salt",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 5,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "willow-scribe-loam",
+     "three": false,
+     "tokens": 2,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 0,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  },
+  "right": {
+   "attr": "قيوم",
+   "name": "علي",
+   "readings": [
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": true,
+     "groups": 4,
+     "length": false,
+     "letters": 9,
+     "name": false,
+     "tag": "ash-scribe-loam",
+     "three": false,
+     "tokens": 3,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 3,
+     "length": false,
+     "letters": 4,
+     "name": false,
+     "tag": "linden-scribe-clay",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 4,
+     "length": false,
+     "letters": 3,
+     "name": false,
+     "tag": "willow-scribe-moss",
+     "three": false,
+     "tokens": 1,
+     "two": false,
+     "with_doubts": false
+    },
+    {
+     "all_words": false,
+     "attribute": false,
+     "confidence": "low",
+     "extra_word": false,
+     "given": false,
+     "groups": 3,
+     "length": false,
+     "letters": 2,
+     "name": false,
+     "tag": "willow-scribe-salt",
+     "three": false,
+     "tokens": 2,
+     "two": false,
+     "with_doubts": false
+    }
+   ],
+   "scores": {
+    "all_words": {
+     "n": 0,
+     "trial": false
+    },
+    "attribute": {
+     "n": 0,
+     "trial": false
+    },
+    "extra_word": {
+     "n": 0,
+     "trial": false
+    },
+    "given": {
+     "n": 1,
+     "trial": false
+    },
+    "length": {
+     "n": 0,
+     "trial": false
+    },
+    "name": {
+     "n": 0,
+     "trial": false
+    },
+    "three": {
+     "n": 0,
+     "trial": false
+    },
+    "two": {
+     "n": 0,
+     "trial": false
+    },
+    "with_doubts": {
+     "n": 0,
+     "trial": false
+    }
+   }
+  }
+ },
+ "note": {
+  "scribe-clay": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-leaf": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-loam": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-mica": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-moss": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-salt": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-shale": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  },
+  "scribe-silt": {
+   "alternative": true,
+   "cited": true,
+   "control": true,
+   "statement": true
+  }
+ },
+ "placement": {
+  "all": {
+   "all_columns": 96,
+   "both_mirrors": 48,
+   "columns_mirrors": 48,
+   "correct": {
+    "0": 36,
+    "1": 144,
+    "2": 252,
+    "3": 144,
+    "4": 132,
+    "6": 12
+   },
+   "total": 720
+  },
+  "center_fixed": {
+   "all_columns": 48,
+   "both_mirrors": 24,
+   "columns_mirrors": 24,
+   "correct": {
+    "0": 12,
+    "1": 24,
+    "2": 48,
+    "3": 24,
+    "4": 12
+   },
+   "total": 120
+  },
+  "lengths": [
+   3,
+   2,
+   4,
+   3,
+   3,
+   4
+  ],
+  "placed": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   true
+  ],
+  "published": [
+   2,
+   3,
+   3,
+   3,
+   4,
+   4
+  ],
+  "sides_only": {
+   "all_columns": 2,
+   "both_mirrors": 0,
+   "columns_mirrors": 0,
+   "correct": {
+    "2": 4
+   },
+   "total": 4
+  },
+  "sums": {
+   "attributes": [
+    284,
+    18,
+    156,
+    68,
+    104,
+    170
+   ],
+   "names": [
+    66,
+    92,
+    110,
+    135,
+    118,
+    128
+   ]
+  },
+  "vertical_counts": [
+   5,
+   7,
+   7
+  ],
+  "vertical_lengths": [
+   5,
+   7,
+   7
+  ]
+ }
+}
