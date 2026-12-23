@@ -1,0 +1,1275 @@
+{
+ "entries": {
+  "F1": [
+   {
+    "confidence": "high",
+    "file": "pine-scribe-loam.tsv",
+    "id": "7df07c0b9816",
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "pine-scribe-shale.tsv",
+    "id": "34ba4b82973d",
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "sage-scribe-mica.tsv",
+    "id": "70b8a36a6a3d",
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-salt.tsv",
+    "id": "afec19bd2952",
+    "width": "wider"
+   }
+  ],
+  "F2": [
+   {
+    "confidence": "medium",
+    "file": "pine-scribe-moss.tsv",
+    "id": "dfe0217d28bd",
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "pine-scribe-silt.tsv",
+    "id": "49102bbb9480",
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-clay.tsv",
+    "id": "59ec70e1a534",
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-leaf.tsv",
+    "id": "fb66771016d6",
+    "width": "word"
+   }
+  ],
+  "F3": [
+   {
+    "confidence": "high",
+    "file": "pine-scribe-mica.tsv",
+    "id": "22b9e032802c",
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "pine-scribe-salt.tsv",
+    "id": "237a59a7e5de",
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-loam.tsv",
+    "id": "56eac4b6acf7",
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-shale.tsv",
+    "id": "77306eeb3197",
+    "width": "word"
+   }
+  ],
+  "F4": [
+   {
+    "confidence": "high",
+    "file": "pine-scribe-clay.tsv",
+    "id": "83db02d99f55",
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "pine-scribe-leaf.tsv",
+    "id": "d6f4b45a8b64",
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "sage-scribe-moss.tsv",
+    "id": "b7c61a8d0d92",
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "sage-scribe-silt.tsv",
+    "id": "0e34d8951399",
+    "width": "word"
+   }
+  ],
+  "G1": [
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-loam.tsv",
+    "id": "f0ce9c83df61",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-shale.tsv",
+    "id": "98d7b819314c",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-mica.tsv",
+    "id": "252e17c98b11",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-salt.tsv",
+    "id": "ba1f8cc17cd4",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   }
+  ],
+  "G2": [
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-moss.tsv",
+    "id": "2994aea24513",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-silt.tsv",
+    "id": "6293219339a5",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [
+      "الا من عنده",
+      "الذي عرف ذاته",
+      "امر الا من",
+      "حكم الا من",
+      "لا امر الا",
+      "لا حكم الا"
+     ],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-clay.tsv",
+    "id": "b4dad5768148",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [
+      "الا من عنده",
+      "امر الا من",
+      "حكم الا من",
+      "لا امر الا"
+     ],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-leaf.tsv",
+    "id": "26690ed7f139",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   }
+  ],
+  "G3": [
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-mica.tsv",
+    "id": "768d26d9b691",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-salt.tsv",
+    "id": "e3cfb367c71a",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-loam.tsv",
+    "id": "40bb41da5913",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-shale.tsv",
+    "id": "ff387f6871e8",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   }
+  ],
+  "G4": [
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-clay.tsv",
+    "id": "6be238ee1667",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "laurel-scribe-leaf.tsv",
+    "id": "d5e1fec92e0d",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-moss.tsv",
+    "id": "3162815daf6b",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "winter-scribe-silt.tsv",
+    "id": "87518cd1ffa4",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   }
+  ],
+  "H1": [
+   {
+    "confidence": "low",
+    "file": "pine-scribe-mica.tsv",
+    "id": "8f1f90ed28b4",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "pine-scribe-silt.tsv",
+    "id": "b8cec7a664e5",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-mica.tsv",
+    "id": "7a11d52c9230",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-silt.tsv",
+    "id": "4a05c4fd0b13",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   }
+  ],
+  "H2": [
+   {
+    "confidence": "low",
+    "file": "pine-scribe-clay.tsv",
+    "id": "327aec5d74ea",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "pine-scribe-salt.tsv",
+    "id": "c28f5a593884",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-clay.tsv",
+    "id": "adbe54fbc63c",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-salt.tsv",
+    "id": "34c2876edc03",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   }
+  ],
+  "H3": [
+   {
+    "confidence": "low",
+    "file": "pine-scribe-leaf.tsv",
+    "id": "7ecbe94ff8a8",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "pine-scribe-shale.tsv",
+    "id": "1be97edaae2e",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-leaf.tsv",
+    "id": "4cbe2c1a2727",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-shale.tsv",
+    "id": "25954a878c5f",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   }
+  ],
+  "H4": [
+   {
+    "confidence": "low",
+    "file": "pine-scribe-loam.tsv",
+    "id": "5086286270ad",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "pine-scribe-moss.tsv",
+    "id": "86316374060c",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-loam.tsv",
+    "id": "3486fcfc85e1",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "sage-scribe-moss.tsv",
+    "id": "5a7d38489122",
+    "pivot": [],
+    "triples": {
+     "BB00268": [],
+     "BB00303": [],
+     "BB00412": []
+    },
+    "width": "word"
+   }
+  ],
+  "M1": [
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-mica.tsv",
+    "id": "ba4c355cfbb8",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-silt.tsv",
+    "id": "2c769b9d6f91",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-mica.tsv",
+    "id": "d9bb83d0f8f2",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-silt.tsv",
+    "id": "2b6036319c1c",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا"
+    ],
+    "width": "wider"
+   }
+  ],
+  "M2": [
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-clay.tsv",
+    "id": "b1703e3afc75",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "رجالا",
+     "الجنة والنار",
+     "عليهما"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-salt.tsv",
+    "id": "fb00d88f389e",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا",
+     "الجنة والنار",
+     "عليهما"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-clay.tsv",
+    "id": "6c4bd6257695",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "رجالا",
+     "الجنة والنار",
+     "عليهما"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-salt.tsv",
+    "id": "f28da4132365",
+    "read": [
+     "مواقع الفتن فصبرا صبرا في ذكر بحر",
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العون",
+     "رجالا",
+     "الجنة والنار",
+     "عليهما"
+    ],
+    "width": "wider"
+   }
+  ],
+  "P1": [
+   {
+    "confidence": "low",
+    "file": "sedge-scribe-mica.tsv",
+    "id": "fd1206467bda",
+    "read": [],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-salt.tsv",
+    "id": "833626473b69",
+    "read": [
+     "وابعثته"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "wheat-scribe-loam.tsv",
+    "id": "cecac8f6e146",
+    "read": [],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-shale.tsv",
+    "id": "ac83b34dd0fc",
+    "read": [
+     "وابعثته"
+    ],
+    "width": "wider"
+   }
+  ],
+  "P2": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-clay.tsv",
+    "id": "d83ac5c3ad51",
+    "read": [
+     "وامته"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-leaf.tsv",
+    "id": "8339e04afaea",
+    "read": [
+     "وامته"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-moss.tsv",
+    "id": "a72285771760",
+    "read": [
+     "وامته"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-silt.tsv",
+    "id": "9927b1f2bad4",
+    "read": [
+     "وامته"
+    ],
+    "width": "wider"
+   }
+  ],
+  "P3": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-loam.tsv",
+    "id": "858490ba5d9e",
+    "read": [
+     "وان اذكر"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-shale.tsv",
+    "id": "9fd507dc7b1d",
+    "read": [
+     "وان اذكر"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-mica.tsv",
+    "id": "42c025138445",
+    "read": [
+     "وان اذكر"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-salt.tsv",
+    "id": "3aaef59ad35d",
+    "read": [
+     "وان اذكر"
+    ],
+    "width": "word"
+   }
+  ],
+  "P4": [
+   {
+    "confidence": "high",
+    "file": "sedge-scribe-moss.tsv",
+    "id": "a56cf3157ada",
+    "read": [
+     "وما عملت"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "sedge-scribe-silt.tsv",
+    "id": "66c7e0953b39",
+    "read": [
+     "وما عملت"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "wheat-scribe-clay.tsv",
+    "id": "3f6dca9107e1",
+    "read": [
+     "وما عملت"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "wheat-scribe-leaf.tsv",
+    "id": "7196beda9003",
+    "read": [
+     "وما عملت"
+    ],
+    "width": "wider"
+   }
+  ],
+  "T1": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-mica.tsv",
+    "id": "71944ef49a4c",
+    "read": [
+     "ولهالكبري"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-silt.tsv",
+    "id": "ef62ff633c32",
+    "read": [
+     "ولهالكبري"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-mica.tsv",
+    "id": "84bd5b0acfe2",
+    "read": [
+     "ولهالكبري"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "wheat-scribe-silt.tsv",
+    "id": "25011c72d5ec",
+    "read": [
+     "ولهالكبري"
+    ],
+    "width": "wider"
+   }
+  ],
+  "T2": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-clay.tsv",
+    "id": "1aca2ec4ddb8",
+    "read": [
+     "والحقائق"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-salt.tsv",
+    "id": "7ed01e4ca37c",
+    "read": [
+     "والحقائق"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-clay.tsv",
+    "id": "6af500d4e985",
+    "read": [
+     "والحقائق"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-salt.tsv",
+    "id": "98f51553cc68",
+    "read": [
+     "والحقائق"
+    ],
+    "width": "wider"
+   }
+  ],
+  "T3": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-leaf.tsv",
+    "id": "2c2388157eaf",
+    "read": [],
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "sedge-scribe-shale.tsv",
+    "id": "c186ee0e5154",
+    "read": [],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-leaf.tsv",
+    "id": "ef6824a3346e",
+    "read": [],
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "wheat-scribe-shale.tsv",
+    "id": "c02eac88a5e4",
+    "read": [],
+    "width": "word"
+   }
+  ],
+  "T4": [
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-loam.tsv",
+    "id": "c0793d636f9c",
+    "read": [
+     "وما",
+     "ومااعلي"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "medium",
+    "file": "sedge-scribe-moss.tsv",
+    "id": "f16bfc0508d0",
+    "read": [
+     "وما",
+     "ومااعلي"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "medium",
+    "file": "wheat-scribe-loam.tsv",
+    "id": "e0d447476e31",
+    "read": [
+     "وما",
+     "ومااعلي"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "low",
+    "file": "wheat-scribe-moss.tsv",
+    "id": "ae3278ff6f4c",
+    "read": [
+     "وما",
+     "ومااعلي"
+    ],
+    "width": "word"
+   }
+  ],
+  "Z1": [
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-leaf.tsv",
+    "id": "1606a051c11a",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العدل"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-shale.tsv",
+    "id": "e80443d4bc7a",
+    "read": [
+     "فصبرا صبرا",
+     "العدل"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-leaf.tsv",
+    "id": "d5d23e3e9c2f",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العدل"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-shale.tsv",
+    "id": "6dd4534549ef",
+    "read": [
+     "فصبرا صبرا",
+     "العدل"
+    ],
+    "width": "word"
+   }
+  ],
+  "Z2": [
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-loam.tsv",
+    "id": "cc985cf8df20",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العدل",
+     "الجنة والنار",
+     "مخلوقة",
+     "عليهما"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "laurel-scribe-moss.tsv",
+    "id": "1706fe6b7cc9",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "الجنة والنار",
+     "مخلوقة",
+     "عليهما"
+    ],
+    "width": "word"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-loam.tsv",
+    "id": "0b2101d152bc",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "فصبرا صبرا",
+     "العدل",
+     "الجنة والنار",
+     "مخلوقة",
+     "عليهما"
+    ],
+    "width": "wider"
+   },
+   {
+    "confidence": "high",
+    "file": "winter-scribe-moss.tsv",
+    "id": "14751d235752",
+    "read": [
+     "زعم انه لم يقتل فقد نسي حكم",
+     "الجنة والنار",
+     "مخلوقة",
+     "عليهما"
+    ],
+    "width": "word"
+   }
+  ]
+ },
+ "primary": {
+  "P1": false,
+  "P2": true,
+  "P3": true,
+  "P4": true,
+  "T1": true,
+  "T2": true,
+  "T3": false,
+  "T4": true
+ },
+ "totals": {
+  "M1": {
+   "concordant": [
+    "مواقع الفتن فصبرا صبرا في ذكر بحر",
+    "فصبرا صبرا",
+    "العون",
+    "رجالا"
+   ],
+   "count": {
+    "الجنة و عليما": {},
+    "الجنة والنار": {},
+    "العدل": {},
+    "العدن": {},
+    "العون": {
+     "wider": 2,
+     "word": 2
+    },
+    "دجالا": {},
+    "رجالا": {
+     "wider": 2,
+     "word": 2
+    },
+    "زعم انه لم يقتل فقد نسي حكم": {
+     "wider": 2
+    },
+    "عليهما": {},
+    "فصبرا صبرا": {
+     "wider": 2,
+     "word": 2
+    },
+    "مخلوقة": {},
+    "مخلوقين": {},
+    "مواقع الفتن فصبرا صبرا في ذكر بحر": {
+     "wider": 2,
+     "word": 2
+    }
+   }
+  },
+  "M2": {
+   "concordant": [
+    "زعم انه لم يقتل فقد نسي حكم",
+    "رجالا",
+    "الجنة والنار",
+    "عليهما"
+   ],
+   "count": {
+    "الجنة و عليما": {},
+    "الجنة والنار": {
+     "wider": 2,
+     "word": 2
+    },
+    "العدل": {},
+    "العدن": {},
+    "العون": {
+     "wider": 2
+    },
+    "دجالا": {},
+    "رجالا": {
+     "wider": 2,
+     "word": 2
+    },
+    "زعم انه لم يقتل فقد نسي حكم": {
+     "wider": 2,
+     "word": 2
+    },
+    "عليهما": {
+     "wider": 2,
+     "word": 2
+    },
+    "فصبرا صبرا": {
+     "wider": 2
+    },
+    "مخلوقة": {},
+    "مخلوقين": {},
+    "مواقع الفتن فصبرا صبرا في ذكر بحر": {
+     "wider": 2
+    }
+   }
+  },
+  "P1": {
+   "concordant": [],
+   "count": {
+    "وابعثته": {
+     "wider": 2
+    },
+    "وبعثته": {},
+    "وما بعثته": {}
+   }
+  },
+  "P2": {
+   "concordant": [
+    "وامته"
+   ],
+   "count": {
+    "وامته": {
+     "wider": 2,
+     "word": 2
+    },
+    "وماامته": {}
+   }
+  },
+  "P3": {
+   "concordant": [
+    "وان اذكر"
+   ],
+   "count": {
+    "وان اذكر": {
+     "wider": 2,
+     "word": 2
+    },
+    "وما ان اذكر": {}
+   }
+  },
+  "P4": {
+   "concordant": [
+    "وما عملت"
+   ],
+   "count": {
+    "واعلمت": {},
+    "واعملت": {},
+    "وما علمت": {},
+    "وما عملت": {
+     "wider": 2,
+     "word": 2
+    }
+   }
+  },
+  "T1": {
+   "concordant": [
+    "ولهالكبري"
+   ],
+   "count": {
+    "والكبري": {},
+    "ولهالكبري": {
+     "wider": 2,
+     "word": 2
+    }
+   }
+  },
+  "T2": {
+   "concordant": [
+    "والحقائق"
+   ],
+   "count": {
+    "والحقائق": {
+     "wider": 2,
+     "word": 2
+    },
+    "ولهالحقائق": {}
+   }
+  },
+  "T3": {
+   "concordant": [],
+   "count": {
+    "والسموات": {},
+    "ولهالسموات": {}
+   }
+  },
+  "T4": {
+   "concordant": [
+    "وما",
+    "ومااعلي"
+   ],
+   "count": {
+    "وما": {
+     "wider": 2,
+     "word": 2
+    },
+    "ومااعلي": {
+     "wider": 2,
+     "word": 2
+    }
+   }
+  },
+  "Z1": {
+   "concordant": [
+    "فصبرا صبرا",
+    "العدل"
+   ],
+   "count": {
+    "الجنة و عليما": {},
+    "الجنة والنار": {},
+    "العدل": {
+     "wider": 2,
+     "word": 2
+    },
+    "العدن": {},
+    "العون": {},
+    "دجالا": {},
+    "رجالا": {},
+    "زعم انه لم يقتل فقد نسي حكم": {
+     "wider": 2
+    },
+    "عليهما": {},
+    "فصبرا صبرا": {
+     "wider": 2,
+     "word": 2
+    },
+    "مخلوقة": {},
+    "مخلوقين": {},
+    "مواقع الفتن فصبرا صبرا في ذكر بحر": {}
+   }
+  },
+  "Z2": {
+   "concordant": [
+    "زعم انه لم يقتل فقد نسي حكم",
+    "الجنة والنار",
+    "مخلوقة",
+    "عليهما"
+   ],
+   "count": {
+    "الجنة و عليما": {},
+    "الجنة والنار": {
+     "wider": 2,
+     "word": 2
+    },
+    "العدل": {
+     "wider": 2
+    },
+    "العدن": {},
+    "العون": {},
+    "دجالا": {},
+    "رجالا": {},
+    "زعم انه لم يقتل فقد نسي حكم": {
+     "wider": 2,
+     "word": 2
+    },
+    "عليهما": {
+     "wider": 2,
+     "word": 2
+    },
+    "فصبرا صبرا": {
+     "wider": 2
+    },
+    "مخلوقة": {
+     "wider": 2,
+     "word": 2
+    },
+    "مخلوقين": {},
+    "مواقع الفتن فصبرا صبرا في ذكر بحر": {}
+   }
+  }
+ }
+}
