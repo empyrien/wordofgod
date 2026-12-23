@@ -1,0 +1,26 @@
+{
+ "stage": "fold",
+ "run": "comparison short",
+ "files": {
+  "distant.csv": "7c90db9a6246fbe84406ceff3a2f7f1d4f08d3ccabc0a42806895cc232395256",
+  "fold.json": "92f74e8f08a0ca19f4149b3a0fef2f678fa6802b4d49b8d87a35e6fea50d2799",
+  "folded.csv": "76d41b3163cb22b56690c55b472bd647ab8ba163f1e72b075612c02589d71abe",
+  "phrases.csv": "4090e83c1208249f2edb61352a54f3f62ea47edba4ad9ffdf3fb31988148be7f",
+  "scored.csv": "159362903127c32a6afe79f99c6035bb61fef37bc4012f0dddf136403b2f576f"
+ },
+ "programs": {
+  "lists.py": "e993967a338ea1f32de9b386c8698c2ccee91e17e67f1ed345c7c68039e374c6",
+  "wording.py": "df692598554ddd806be741868e250fc22b3234e7776ec819d914f9675ac414a5",
+  "shuffle.py": "2ec4a092dc27d76fff4cdc7d3ee966be2f4dc2df7db97a9693ed1b47cfcd880a",
+  "study.py": "95d6f8bdbff8ac2645959b1067d6edc5cfbbc0103026cb0dd8a1f7409cc83479",
+  "packet.py": "07ba3c78935ed13b904a5836eb4e917b5aac7d67af219bee879cc4f70b6c3e38"
+ },
+ "changed": [],
+ "rests": {
+  "collection": "b88f73d7ab4c930bce8c21eb5061b28e4de85222d00b3d8001e4b1e2d757532c",
+  "census": "72ef0e95ca346d943b2a5824ba24e107fd07de604d7e2d4024c254329ff592d6"
+ },
+ "borrowed": {
+  "cuts": "eba69e8a87e462186f3c3d1e6f3883c275cf577e722348073c33e623ffcd3d01"
+ }
+}

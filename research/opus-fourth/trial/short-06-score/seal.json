@@ -1,0 +1,24 @@
+{
+ "stage": "score",
+ "run": "comparison short",
+ "files": {
+  "copies-that-disagree.csv": "c645d2278e60c48505666ca5cb445cbc6279262542f14553d3b85acdb7d8860e",
+  "orders.csv": "705978844e917a38dc55e4448ac5e93fd4053377943bd01220dd3ec791efb8f8",
+  "result.json": "989e41cbb522b81fdf71d27ce7f28fe1c78d1cc2d6ffed425643f4d89fb94c24"
+ },
+ "programs": {
+  "lists.py": "e993967a338ea1f32de9b386c8698c2ccee91e17e67f1ed345c7c68039e374c6",
+  "wording.py": "df692598554ddd806be741868e250fc22b3234e7776ec819d914f9675ac414a5",
+  "shuffle.py": "2ec4a092dc27d76fff4cdc7d3ee966be2f4dc2df7db97a9693ed1b47cfcd880a",
+  "study.py": "95d6f8bdbff8ac2645959b1067d6edc5cfbbc0103026cb0dd8a1f7409cc83479",
+  "packet.py": "07ba3c78935ed13b904a5836eb4e917b5aac7d67af219bee879cc4f70b6c3e38"
+ },
+ "changed": [],
+ "rests": {
+  "collection": "b88f73d7ab4c930bce8c21eb5061b28e4de85222d00b3d8001e4b1e2d757532c",
+  "census": "72ef0e95ca346d943b2a5824ba24e107fd07de604d7e2d4024c254329ff592d6",
+  "fold": "b493f0e0afb132d9b7fd46016a2a65a5f4e670ec756d5694c2129f2bd5417a18",
+  "plant": "757081b36a6918a17b4b071299aceb2e1e4478ddeef242212d024d2ee6907d22"
+ },
+ "borrowed": {}
+}

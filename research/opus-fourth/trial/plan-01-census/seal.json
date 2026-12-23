@@ -1,0 +1,24 @@
+{
+ "stage": "census",
+ "run": "comparison plan",
+ "files": {
+  "census.json": "0ba7d4cf5886fe6158e4f97169f3ff1cf865e3c8aa41dcdf96ed7e7521d9b6d6",
+  "disputed.csv": "fcf33dfbe13c2354bf0e1b063f9fb422747a46cee00b7420bceff2b81457b345",
+  "gaps.csv": "fcf33dfbe13c2354bf0e1b063f9fb422747a46cee00b7420bceff2b81457b345",
+  "letters.json": "70815b593b975f8416dbc294f601dddf0e640ee7115fe683795dc244f2eebb96",
+  "pairs.csv": "229280029c4319226f9f86739b1c1dbb9cf5c2afe429113810474dc7c4a71b65",
+  "votes.csv": "bf1a1f20c5afccb6628ac5bee7fe3c5988047360ec73a0b3f3feec763f5cc766"
+ },
+ "programs": {
+  "lists.py": "e993967a338ea1f32de9b386c8698c2ccee91e17e67f1ed345c7c68039e374c6",
+  "wording.py": "df692598554ddd806be741868e250fc22b3234e7776ec819d914f9675ac414a5",
+  "shuffle.py": "2ec4a092dc27d76fff4cdc7d3ee966be2f4dc2df7db97a9693ed1b47cfcd880a",
+  "study.py": "95d6f8bdbff8ac2645959b1067d6edc5cfbbc0103026cb0dd8a1f7409cc83479",
+  "packet.py": "07ba3c78935ed13b904a5836eb4e917b5aac7d67af219bee879cc4f70b6c3e38"
+ },
+ "changed": [],
+ "rests": {
+  "collection": "b88f73d7ab4c930bce8c21eb5061b28e4de85222d00b3d8001e4b1e2d757532c"
+ },
+ "borrowed": {}
+}
