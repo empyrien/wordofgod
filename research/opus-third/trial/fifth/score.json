@@ -1,0 +1,816 @@
+{
+ "cases": [
+  {
+   "expected": "بكرمه",
+   "pin": "BB00003",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L003",
+     "normal": "برحمته",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "برحمته"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L002",
+     "normal": "برحمته",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "برحمته"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L011",
+     "normal": "بكرمه",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بكرمه"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L008",
+     "normal": "بكرمه",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بكرمه"
+    }
+   }
+  },
+  {
+   "expected": "جعلتني",
+   "pin": "BB00004",
+   "votes": {
+    "bud": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L012",
+     "normal": "جعلتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "جعلتني"
+    },
+    "elm": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L007",
+     "normal": "جعلتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "جعلتني"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L013",
+     "normal": "جعلتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "جعلتني"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L002",
+     "normal": "جعلتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "جعلتني"
+    }
+   }
+  },
+  {
+   "expected": "فلتحمدن",
+   "pin": "BB00005",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L005",
+     "normal": "",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "—"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": true,
+     "id": "L018",
+     "normal": "فلتحمدن",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "فلتحمدن"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L004",
+     "normal": "فلتحمدن",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "فلتحمدن"
+    },
+    "oak": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L014",
+     "normal": "فلتحمدن",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "فلتحمدن"
+    }
+   }
+  },
+  {
+   "expected": "ابعثته",
+   "pin": "BB00011",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L008",
+     "normal": "بعثته",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثته"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L015",
+     "normal": "بعثته",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثته"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L002",
+     "normal": "ارجعته",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ارجعته"
+    },
+    "oak": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L018",
+     "normal": "ارجعته",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ارجعته"
+    }
+   }
+  },
+  {
+   "expected": "بعدد",
+   "pin": "BB00035",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L010",
+     "normal": "بعثكم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L001",
+     "normal": "بعثكم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "fir": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L017",
+     "normal": "بذات",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بذات"
+    },
+    "oak": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L013",
+     "normal": "بذات",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بذات"
+    }
+   }
+  },
+  {
+   "expected": "هم",
+   "pin": "BB00044",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L015",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L009",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L016",
+     "normal": "هم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "هم"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L005",
+     "normal": "هم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "هم"
+    }
+   }
+  },
+  {
+   "expected": "كلشيء",
+   "pin": "BB00110",
+   "votes": {
+    "bud": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L007",
+     "normal": "كلشيء",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "كلشيء"
+    },
+    "elm": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L017",
+     "normal": "كلشيء",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "كلشيء"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L010",
+     "normal": "كلشيء",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "كلشيء"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L006",
+     "normal": "كلشيء",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "كلشيء"
+    }
+   }
+  },
+  {
+   "expected": "لولا",
+   "pin": "BB00218",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L011",
+     "normal": "بعثتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتني"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L016",
+     "normal": "بعثتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتني"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L001",
+     "normal": "لولا",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "لولا"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L012",
+     "normal": "لولا",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "لولا"
+    }
+   }
+  },
+  {
+   "expected": "قدرت",
+   "pin": "BB00231",
+   "votes": {
+    "bud": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L014",
+     "normal": "بعثتهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتهم"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L003",
+     "normal": "بعثتهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتهم"
+    },
+    "fir": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L015",
+     "normal": "نهجت",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "نهجت"
+    },
+    "oak": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L010",
+     "normal": "نهجت",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "نهجت"
+    }
+   }
+  },
+  {
+   "expected": "يبعثكم",
+   "pin": "BB00234",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L017",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L014",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L003",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "oak": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L015",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    }
+   }
+  },
+  {
+   "expected": "ابغتك",
+   "pin": "BB00243",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L006",
+     "normal": "بعثك",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثك"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L004",
+     "normal": "بعثك",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثك"
+    },
+    "fir": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L005",
+     "normal": "اغناك",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "اغناك"
+    },
+    "oak": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L017",
+     "normal": "اغناك",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "اغناك"
+    }
+   }
+  },
+  {
+   "expected": "ابعثكم",
+   "pin": "BB00246",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L001",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L006",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": false,
+     "id": "L008",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    },
+    "oak": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L007",
+     "normal": "بعثكم",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بعثكم"
+    }
+   }
+  },
+  {
+   "expected": "له",
+   "pin": "BB00308",
+   "votes": {
+    "bud": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L002",
+     "normal": "له",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "له"
+    },
+    "elm": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L005",
+     "normal": "له",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "له"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L009",
+     "normal": "له",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "له"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L011",
+     "normal": "له",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "له"
+    }
+   }
+  },
+  {
+   "expected": "نزلت",
+   "pin": "BB00682",
+   "votes": {
+    "bud": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L016",
+     "normal": "بعثتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتني"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L013",
+     "normal": "بعثتني",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثتني"
+    },
+    "fir": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L014",
+     "normal": "انزلت",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "انزلت"
+    },
+    "oak": {
+     "confidence": "low",
+     "exact": true,
+     "id": "L009",
+     "normal": "نزلت",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "نزلت"
+    }
+   }
+  },
+  {
+   "expected": "بعثهم",
+   "pin": "BH00011",
+   "votes": {
+    "bud": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L018",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    },
+    "elm": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L008",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L007",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    },
+    "oak": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L016",
+     "normal": "بعثهم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "بعثهم"
+    }
+   }
+  },
+  {
+   "expected": "ان",
+   "pin": "BH00031",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": true,
+     "id": "L013",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": true,
+     "id": "L012",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L012",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "oak": {
+     "confidence": "medium",
+     "exact": true,
+     "id": "L003",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    }
+   }
+  },
+  {
+   "expected": "لهذا",
+   "pin": "BH02974",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L004",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L011",
+     "normal": "اياكم",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "اياكم"
+    },
+    "fir": {
+     "confidence": "medium",
+     "exact": false,
+     "id": "L006",
+     "normal": "بهذا",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بهذا"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": false,
+     "id": "L001",
+     "normal": "بهذا",
+     "one_edit": true,
+     "recognition": "no",
+     "word": "بهذا"
+    }
+   }
+  },
+  {
+   "expected": "في",
+   "pin": "BH06623",
+   "votes": {
+    "bud": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L009",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "elm": {
+     "confidence": "low",
+     "exact": false,
+     "id": "L010",
+     "normal": "ان",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "ان"
+    },
+    "fir": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L018",
+     "normal": "في",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "في"
+    },
+    "oak": {
+     "confidence": "high",
+     "exact": true,
+     "id": "L004",
+     "normal": "في",
+     "one_edit": false,
+     "recognition": "no",
+     "word": "في"
+    }
+   }
+  }
+ ],
+ "summary": {
+  "controls": {
+   "both": {
+    "both_exact": 10,
+    "same": 16
+   },
+   "bud": {
+    "exact": 5,
+    "one_edit": 3
+   },
+   "elm": {
+    "exact": 6,
+    "one_edit": 3
+   },
+   "fir": {
+    "exact": 10,
+    "one_edit": 4
+   },
+   "left": {
+    "both_exact": 5,
+    "same": 15
+   },
+   "n": 17,
+   "oak": {
+    "exact": 11,
+    "one_edit": 3
+   }
+  },
+  "target": {
+   "both": {
+    "both_exact": 0,
+    "same": 1
+   },
+   "bud": {
+    "exact": 0,
+    "one_edit": 0
+   },
+   "elm": {
+    "exact": 0,
+    "one_edit": 0
+   },
+   "fir": {
+    "exact": 0,
+    "one_edit": 0
+   },
+   "left": {
+    "both_exact": 0,
+    "same": 1
+   },
+   "n": 1,
+   "oak": {
+    "exact": 0,
+    "one_edit": 0
+   }
+  }
+ }
+}
