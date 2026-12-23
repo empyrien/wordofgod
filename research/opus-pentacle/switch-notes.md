@@ -1,0 +1,8 @@
+# Spelling details for the bilingual comparison
+
+[The fixed question](six-plan.md) · [Program](switch.py)
+
+* The main Arabic spelling of six in the lexicon ends with ة. Persian orthography with ه is an alternative with the same numerical weight. Other alternates are generated explicitly in `variants` and `forms`. In addition to the affixes in the plan, accept **اگر** attached to the first term in the sensitivity screen. The known Persian occurrence under investigation has اگرسته in the PI. It cannot pass the strict two-bare-words test, and is **always** set apart as the original example. The loose screen also preserves possible halves of compound numbers even when a longer number matches.
+* For words that could be two things, record all analyses. Record overlapping occurrences in the lexical frequency counts. Do not use twice the same token to represent a pair. A gap, ellipsis, paragraph or explicit end breaks adjacency. Measure distance between nearest words, so immediately adjacent terms have distance one.
+* Look both for the verb near the language switch and for all its shorter-range matches to either spelling alone. The latter list includes many references to revelation. `switch-descents.csv` records the nearest words at each end of the match with enough context to trace them in the files. The `strict` column is about spelling and affixes, not syntactic or theological interpretation.
+* The test compares the two names of six **as written**. No digit count turns the Arabic or Persian orthography into a unique selection rule. Letter variants in the separate spelling table are sensitivities only.
