@@ -4,7 +4,7 @@
 
 ## What the reader saw
 
-The left passage is from the Báb's Epistle to Mírzá Muḥammad Jaʿfar (BB00012 ¶40). The right one, on a circular talisman (BB00441 ¶8), is another quotation of the end of [Qur’án 59](https://quran.com/59/21-22). Below are matching words with orthography simplified. They are not a new quotation.
+The left passage is from the Báb's *Ṣaḥīfiy-i-Jaʿfaríyya* (BB00012 ¶40). The right one, on a circular talisman (BB00441 ¶8), is another quotation of the end of [Qur’án 59](https://quran.com/59/21-22). Below are matching words with orthography simplified. They are not a new quotation.
 
 | Before verse 21 | Common part | What came next |
 |---|---|---|
