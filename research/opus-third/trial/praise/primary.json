@@ -1,0 +1,7673 @@
+{
+ "chain": false,
+ "echo": false,
+ "panels": {
+  "AB": {
+   "full": {
+    "KSQWB_noun": {},
+    "KSQWB_verb": {},
+    "KSQWMB_noun": {},
+    "KSQWMB_verb": {},
+    "SQWMB_noun": {},
+    "SQWMB_verb": {}
+   },
+   "next": {
+    "address_Q": {
+     "N": 1
+    },
+    "address_S": {},
+    "address_W": {},
+    "noun_Q": {
+     "-": 580,
+     "B": 7,
+     "J": 9,
+     "K": 10,
+     "L": 11,
+     "M": 1,
+     "N": 90,
+     "S": 11,
+     "T": 4,
+     "W": 95
+    },
+    "noun_S": {
+     "-": 32,
+     "J": 2,
+     "K": 1,
+     "L": 23,
+     "Q": 57,
+     "T": 1,
+     "W": 2
+    },
+    "noun_W": {
+     "-": 626,
+     "B": 4,
+     "H": 1,
+     "J": 14,
+     "K": 11,
+     "L": 3,
+     "N": 7,
+     "Q": 67,
+     "S": 7,
+     "T": 8
+    },
+    "plural_Q": {},
+    "plural_S": {},
+    "plural_W": {},
+    "singular_Q": {
+     "-": 1
+    },
+    "singular_S": {},
+    "singular_W": {}
+   },
+   "pairs": {
+    "noun_QS": {
+     "all": 13,
+     "before_flag": {
+      "-": 8,
+      "K": 1,
+      "L": 2,
+      "T": 1
+     },
+     "families": 12,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 8,
+      "K": 1,
+      "L": 2,
+      "T": 1
+     },
+     "testing": 12
+    },
+    "noun_SQ": {
+     "all": 59,
+     "before_flag": {
+      "-": 50,
+      "B": 1,
+      "J": 1,
+      "L": 3,
+      "N": 2,
+      "W": 2
+     },
+     "families": 59,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 50,
+      "B": 1,
+      "J": 1,
+      "L": 3,
+      "N": 2,
+      "W": 2
+     },
+     "testing": 59
+    },
+    "verb_QS": {
+     "all": 0,
+     "before_flag": {},
+     "families": 0,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    },
+    "verb_SQ": {
+     "all": 0,
+     "available": 0,
+     "before_flag": {},
+     "families": 0,
+     "joint_by_address": {},
+     "letter": 0,
+     "literal": 0,
+     "modal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    }
+   },
+   "preps": {
+    "B": {},
+    "M": {
+     "-": 1
+    },
+    "Q": {
+     "-": 1
+    },
+    "S": {},
+    "W": {}
+   },
+   "sites": {
+    "echo": [],
+    "noun_QS": [
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         59,
+         153,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         59,
+         156,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00006",
+      "first": [
+       59,
+       153,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB00006",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "K",
+      "bundle": [
+       [
+        [
+         2,
+         35,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         36,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         50,
+         "عرفان",
+         "K",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00912",
+      "first": [
+       2,
+       35,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB00912",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "K",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         38,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         39,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01258",
+      "first": [
+       2,
+       38,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB01258",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         35,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         38,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01584",
+      "first": [
+       2,
+       35,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB01584",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "T",
+      "bundle": [
+       [
+        [
+         4,
+         68,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         70,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         76,
+         "شکر",
+         "T",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02931",
+      "first": [
+       4,
+       68,
+       "و تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB02931",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "T",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         32,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         33,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB04121",
+      "first": [
+       2,
+       32,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB04121",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         2,
+         20,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         24,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         25,
+         "و تهلیل",
+         "L",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB04916",
+      "first": [
+       2,
+       20,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB04916",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "L",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5,
+         5,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         6,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05369",
+      "first": [
+       5,
+       5,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB05369",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         29,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         30,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB06834",
+      "first": [
+       2,
+       29,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB06834",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         3,
+         28,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         33,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         34,
+         "و تهلیل",
+         "L",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB07524",
+      "first": [
+       3,
+       28,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB07524",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "L",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         12,
+         "تقديس",
+         "Q",
+         ""
+        ],
+        [
+         2,
+         31,
+         "تقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         36,
+         "تسبيحى",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB07967",
+      "first": [
+       2,
+       12,
+       "تقديس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB07967",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         10,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         11,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB11980",
+      "first": [
+       2,
+       10,
+       "تقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "AB",
+      "pin": "AB11980",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "noun_SQ": [
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         76,
+         130,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         131,
+         "و تقدیس",
+         "Q",
+         ""
+        ],
+        [
+         76,
+         142,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         143,
+         "و تنزیه",
+         "N",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00006",
+      "first": [
+       76,
+       130,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00006",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "N",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         12,
+         65,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         12,
+         68,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00013",
+      "first": [
+       12,
+       65,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00013",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         11,
+         26,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         11,
+         27,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00183",
+      "first": [
+       11,
+       26,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00183",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         74,
+         "تسبیحی",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         76,
+         "تقدیسی",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00275",
+      "first": [
+       2,
+       74,
+       "تسبیحی",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00275",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         5,
+         96,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         97,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         99,
+         "و تهلیل",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         101,
+         "و تکبیر",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00333",
+      "first": [
+       5,
+       96,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00333",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LB",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         58,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         60,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00377",
+      "first": [
+       3,
+       58,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00377",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         11,
+         91,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         11,
+         93,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00388",
+      "first": [
+       11,
+       91,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00388",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5,
+         16,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         17,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00445",
+      "first": [
+       5,
+       16,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00445",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         4,
+         87,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         88,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00741",
+      "first": [
+       4,
+       87,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00741",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         1,
+         67,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         68,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         70,
+         "و تنزیه",
+         "N",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00841",
+      "first": [
+       1,
+       67,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00841",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "N",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         7,
+         69,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         70,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00871",
+      "first": [
+       7,
+       69,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00871",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         2,
+         26,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         27,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         33,
+         "و تهلیل",
+         "L",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00885",
+      "first": [
+       2,
+       26,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00885",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "L",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         42,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         43,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB00932",
+      "first": [
+       3,
+       42,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB00932",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         9,
+         13,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         14,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01000",
+      "first": [
+       9,
+       13,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01000",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         48,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         50,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01017",
+      "first": [
+       3,
+       48,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01017",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         63,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         64,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01028",
+      "first": [
+       3,
+       63,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01028",
+      "seen": false,
+      "segment": 2,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         89,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         90,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01062",
+      "first": [
+       1,
+       89,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01062",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         59,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         60,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01210",
+      "first": [
+       1,
+       59,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01210",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         81,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         82,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01258",
+      "first": [
+       2,
+       81,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01258",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         1,
+         97,
+         "تسبیحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         98,
+         "و تقدیسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         106,
+         "التّهلیل",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         107,
+         "و التّکبیر",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01450",
+      "first": [
+       1,
+       97,
+       "تسبیحک",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01450",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LB",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         12,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         13,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01510",
+      "first": [
+       3,
+       12,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01510",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         41,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         42,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01576",
+      "first": [
+       3,
+       41,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01576",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5,
+         7,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         8,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01621",
+      "first": [
+       5,
+       7,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01621",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         91,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         92,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01637",
+      "first": [
+       1,
+       91,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01637",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         94,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         95,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01734",
+      "first": [
+       1,
+       94,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01734",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         4,
+         99,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         100,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB01943",
+      "first": [
+       4,
+       99,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB01943",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         112,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         113,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02393",
+      "first": [
+       2,
+       112,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02393",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         90,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         92,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02452",
+      "first": [
+       1,
+       90,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02452",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         42,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         43,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02497",
+      "first": [
+       1,
+       42,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02497",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         32,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         33,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02899",
+      "first": [
+       1,
+       32,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02899",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "J",
+      "bundle": [
+       [
+        [
+         2,
+         23,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         24,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         29,
+         "و تمجید",
+         "J",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02917",
+      "first": [
+       2,
+       23,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02917",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "J",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         77,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         78,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB02958",
+      "first": [
+       1,
+       77,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB02958",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         3,
+         36,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         37,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         42,
+         "توحید",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         43,
+         "و تهلیل",
+         "L",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03008",
+      "first": [
+       3,
+       36,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03008",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WL",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         24,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         25,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03152",
+      "first": [
+       2,
+       24,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03152",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         44,
+         "التّسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         45,
+         "و التّقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03316",
+      "first": [
+       1,
+       44,
+       "التّسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03316",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         25,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         26,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03718",
+      "first": [
+       2,
+       25,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03718",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         78,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         79,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03818",
+      "first": [
+       1,
+       78,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03818",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         92,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         93,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB03967",
+      "first": [
+       1,
+       92,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB03967",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         5,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         7,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB04097",
+      "first": [
+       2,
+       5,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB04097",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         52,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         53,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB04543",
+      "first": [
+       2,
+       52,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB04543",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         12,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         13,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05089",
+      "first": [
+       2,
+       12,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB05089",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         38,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         39,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05092",
+      "first": [
+       1,
+       38,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB05092",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         4,
+         24,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         25,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05534",
+      "first": [
+       4,
+       24,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB05534",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         2,
+         43,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         45,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         8,
+         "توحیدک",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         11,
+         "تقدیسک",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05723",
+      "first": [
+       2,
+       43,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB05723",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WQ",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         64,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         66,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB05827",
+      "first": [
+       1,
+       64,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB05827",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         8,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         9,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB06028",
+      "first": [
+       2,
+       8,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB06028",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         14,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         15,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB06622",
+      "first": [
+       1,
+       14,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB06622",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         21,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         22,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB06949",
+      "first": [
+       2,
+       21,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB06949",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         17,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         19,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB07455",
+      "first": [
+       2,
+       17,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB07455",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         15,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         17,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB08402",
+      "first": [
+       2,
+       15,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB08402",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         54,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         55,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB08643",
+      "first": [
+       2,
+       54,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB08643",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         12,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         13,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB09610",
+      "first": [
+       1,
+       12,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB09610",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         21,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         22,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB10067",
+      "first": [
+       1,
+       21,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB10067",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         24,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         25,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB10502",
+      "first": [
+       1,
+       24,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB10502",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "B",
+      "bundle": [
+       [
+        [
+         4,
+         71,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         72,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         79,
+         "تکبیر",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         80,
+         "و توحید",
+         "W",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB10598",
+      "first": [
+       4,
+       71,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB10598",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "BW",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         6,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         7,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB11371",
+      "first": [
+       1,
+       6,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB11371",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         3,
+         46,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         47,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB12267",
+      "first": [
+       3,
+       46,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB12267",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         32,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         33,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB12815",
+      "first": [
+       2,
+       32,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB12815",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         1,
+         51,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1,
+         52,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "AB12843",
+      "first": [
+       1,
+       51,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "AB",
+      "pin": "AB12843",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "verb_QS": [],
+    "verb_SQ": []
+   },
+   "words": {
+    "always": 0,
+    "associate": 0,
+    "correct": 0,
+    "describe": 0,
+    "families": 0,
+    "first_correct": 0,
+    "never": 0,
+    "roots": {},
+    "testing": 0,
+    "verb": 0
+   }
+  },
+  "BB": {
+   "full": {
+    "KSQWB_noun": {
+     "KSQWB": 2
+    },
+    "KSQWB_verb": {
+     "SQWBK": 1
+    },
+    "KSQWMB_noun": {
+     "MKSQWB": 1
+    },
+    "KSQWMB_verb": {},
+    "SQWMB_noun": {
+     "SQBMW": 1,
+     "SQWBM": 2
+    },
+    "SQWMB_verb": {
+     "SQWBM": 5
+    }
+   },
+   "next": {
+    "address_Q": {
+     "-": 2,
+     "B": 1,
+     "W": 2
+    },
+    "address_S": {
+     "-": 1,
+     "Q": 2,
+     "T": 2
+    },
+    "address_W": {
+     "-": 3,
+     "B": 2
+    },
+    "noun_Q": {
+     "-": 45,
+     "B": 2,
+     "H": 9,
+     "J": 8,
+     "K": 1,
+     "L": 1,
+     "M": 1,
+     "N": 6,
+     "S": 7,
+     "V": 2,
+     "W": 6
+    },
+    "noun_S": {
+     "-": 23,
+     "B": 2,
+     "H": 20,
+     "J": 3,
+     "K": 1,
+     "L": 4,
+     "M": 1,
+     "N": 1,
+     "Q": 10,
+     "V": 1
+    },
+    "noun_W": {
+     "-": 116,
+     "B": 13,
+     "H": 4,
+     "J": 2,
+     "K": 4,
+     "L": 1,
+     "Q": 26,
+     "S": 1,
+     "V": 4
+    },
+    "plural_Q": {},
+    "plural_S": {},
+    "plural_W": {},
+    "singular_Q": {
+     "-": 4,
+     "M": 1,
+     "N": 4,
+     "S": 1,
+     "T": 1,
+     "W": 4
+    },
+    "singular_S": {
+     "-": 7,
+     "B": 1,
+     "J": 1,
+     "Q": 4
+    },
+    "singular_W": {
+     "-": 10,
+     "B": 5,
+     "Q": 1
+    }
+   },
+   "pairs": {
+    "noun_QS": {
+     "all": 11,
+     "before_flag": {
+      "-": 5,
+      "B": 1,
+      "J": 1,
+      "M": 2,
+      "Q": 1
+     },
+     "families": 10,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 5,
+      "B": 1,
+      "J": 1,
+      "M": 2,
+      "Q": 1
+     },
+     "testing": 10
+    },
+    "noun_SQ": {
+     "all": 36,
+     "before_flag": {
+      "-": 4,
+      "H": 3,
+      "J": 1,
+      "K": 1,
+      "N": 4,
+      "W": 5
+     },
+     "families": 18,
+     "letter": 0,
+     "literal": 0,
+     "modes": 5,
+     "next": {
+      "-": 4,
+      "H": 3,
+      "J": 1,
+      "K": 1,
+      "N": 4,
+      "W": 5
+     },
+     "testing": 18
+    },
+    "verb_QS": {
+     "all": 1,
+     "before_flag": {
+      "-": 1
+     },
+     "families": 1,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 1
+     },
+     "testing": 1
+    },
+    "verb_SQ": {
+     "all": 14,
+     "available": 5,
+     "before_flag": {
+      "-": 1,
+      "B": 1,
+      "T": 1,
+      "W": 6
+     },
+     "families": 9,
+     "joint_by_address": {
+      "address": 3
+     },
+     "letter": 0,
+     "literal": 5,
+     "modal": 1,
+     "modes": 5,
+     "next": {
+      "-": 1,
+      "B": 1,
+      "T": 1,
+      "W": 6
+     },
+     "testing": 9
+    }
+   },
+   "preps": {
+    "B": {
+     "-": 11
+    },
+    "M": {
+     "-": 9,
+     "عن": 1
+    },
+    "Q": {
+     "-": 12,
+     "عن": 5
+    },
+    "S": {
+     "-": 17,
+     "عن": 1
+    },
+    "W": {
+     "-": 18
+    }
+   },
+   "sites": {
+    "echo": [
+     {
+      "always": false,
+      "associate": false,
+      "correct": false,
+      "describe": false,
+      "expected": [
+       "عظمك"
+      ],
+      "family": "BB00038",
+      "first": [
+       42,
+       15,
+       "و اعظّمک",
+       "M",
+       ""
+      ],
+      "first_correct": false,
+      "frame": [
+       "و اعظّمک",
+       "عن",
+       "کلّ",
+       "ما"
+      ],
+      "key": "M",
+      "kind": "echo",
+      "marker": [
+       42,
+       19
+      ],
+      "never": false,
+      "next": [
+       "عرفك",
+       "سبحانك"
+      ],
+      "panel": "BB",
+      "pin": "BB00038",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "use": 3,
+      "verb": false
+     },
+     {
+      "always": false,
+      "associate": false,
+      "correct": false,
+      "describe": false,
+      "expected": [
+       "قد",
+       "قدسك"
+      ],
+      "family": "BB00117",
+      "first": [
+       7,
+       76,
+       "اقدسنك",
+       "Q",
+       ""
+      ],
+      "first_correct": false,
+      "frame": [
+       "اقدسنك",
+       "عن",
+       "كلّ",
+       "ما"
+      ],
+      "key": "Q",
+      "kind": "echo",
+      "marker": [
+       7,
+       79
+      ],
+      "never": true,
+      "next": [
+       "قدسك",
+       "من"
+      ],
+      "panel": "BB",
+      "pin": "BB00117",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "singular",
+      "use": 3,
+      "verb": true
+     }
+    ],
+    "noun_QS": [
+     {
+      "answer": "B",
+      "bundle": [
+       [
+        [
+         534,
+         14,
+         "تقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         534,
+         17,
+         "تسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         534,
+         20,
+         "تكبير",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00001",
+      "first": [
+       534,
+       14,
+       "تقديس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00001",
+      "seen": false,
+      "segment": 3,
+      "shared": false,
+      "tag": "noun",
+      "tail": "B",
+      "use": 3
+     },
+     {
+      "answer": "Q",
+      "bundle": [
+       [
+        [
+         277,
+         87,
+         "وتقديسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         278,
+         9,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         278,
+         10,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00008",
+      "first": [
+       277,
+       87,
+       "وتقديسک",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00008",
+      "seen": false,
+      "segment": 2,
+      "shared": false,
+      "tag": "noun",
+      "tail": "Q",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         26,
+         36,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         26,
+         39,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00050",
+      "first": [
+       26,
+       36,
+       "تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00050",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "M",
+      "bundle": [
+       [
+        [
+         23,
+         63,
+         "و تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         23,
+         65,
+         "و تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         23,
+         67,
+         "و تعظيمك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00083",
+      "first": [
+       23,
+       63,
+       "و تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00083",
+      "seen": false,
+      "segment": 17,
+      "shared": false,
+      "tag": "noun",
+      "tail": "M",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         12,
+         136,
+         "و تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         12,
+         141,
+         "و تسبيحك",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00117",
+      "first": [
+       12,
+       136,
+       "و تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00117",
+      "seen": false,
+      "segment": 17,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "M",
+      "bundle": [
+       [
+        [
+         7,
+         9,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         13,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         19,
+         "تعظيمك",
+         "M",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         27,
+         "عرفانك",
+         "K",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         40,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00130",
+      "first": [
+       7,
+       9,
+       "تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00130",
+      "seen": false,
+      "segment": 11,
+      "shared": false,
+      "tag": "noun",
+      "tail": "MKS",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         4,
+         48,
+         "التقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         53,
+         "التسبیح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00159",
+      "first": [
+       4,
+       48,
+       "التقدیس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00159",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "J",
+      "bundle": [
+       [
+        [
+         6,
+         13,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         6,
+         16,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         6,
+         19,
+         "تمجيدك",
+         "J",
+         ""
+        ]
+       ],
+       [
+        [
+         6,
+         22,
+         "تحميدك",
+         "H",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00207",
+      "first": [
+       6,
+       13,
+       "تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00207",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "JH",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         9,
+         50,
+         "و تقديسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         52,
+         "و تسبيحک",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00294",
+      "first": [
+       9,
+       50,
+       "و تقديسک",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00294",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5,
+         44,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         47,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00308",
+      "first": [
+       5,
+       44,
+       "تقديسك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00308",
+      "seen": false,
+      "segment": 2,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "noun_SQ": [
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         1,
+         "تسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         2,
+         "و تقديس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00001",
+      "first": [
+       2,
+       1,
+       "تسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00001",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "H",
+      "bundle": [
+       [
+        [
+         2174,
+         46,
+         "التّسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2174,
+         50,
+         "التّقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2174,
+         55,
+         "التّحميد",
+         "H",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00002",
+      "first": [
+       2174,
+       46,
+       "التّسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00002",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "H",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         561,
+         31,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         561,
+         39,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         561,
+         47,
+         "توحید",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         561,
+         55,
+         "تکبیر",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00003",
+      "first": [
+       561,
+       31,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00003",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WB",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         278,
+         9,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         278,
+         10,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00008",
+      "first": [
+       278,
+       9,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00008",
+      "seen": false,
+      "segment": 2,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "K",
+      "bundle": [
+       [
+        [
+         126,
+         64,
+         "تسبیحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         126,
+         71,
+         "تقدیسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         126,
+         78,
+         "عرفان",
+         "K",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00011",
+      "first": [
+       126,
+       64,
+       "تسبیحک",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00011",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "K",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         10,
+         13,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         10,
+         23,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00024",
+      "first": [
+       10,
+       13,
+       "تسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00024",
+      "seen": false,
+      "segment": 5,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         8,
+         66,
+         "تسبيحه",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         67,
+         "و تقديسه",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         69,
+         "و تنزيهه",
+         "N",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         71,
+         "و توحيده",
+         "W",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00027",
+      "first": [
+       8,
+       66,
+       "تسبيحه",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00027",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "NW",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         56,
+         42,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         56,
+         52,
+         "التقديس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00032",
+      "first": [
+       56,
+       42,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00032",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         33,
+         11,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         33,
+         14,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         33,
+         17,
+         "توحيدك",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         33,
+         20,
+         "تكبيرك",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         33,
+         23,
+         "تعظيمك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00057",
+      "first": [
+       33,
+       11,
+       "تسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00057",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WBM",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         2,
+         66,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         71,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         76,
+         "توحيدك",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         81,
+         "تكبيرك",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         86,
+         "تعظيمك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00130",
+      "first": [
+       2,
+       66,
+       "تسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00130",
+      "seen": false,
+      "segment": 5,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WBM",
+      "use": 3
+     },
+     {
+      "answer": "H",
+      "bundle": [
+       [
+        [
+         8,
+         9,
+         "و تسبیحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         16,
+         "و تقدیسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         30,
+         "تحمیدک",
+         "H",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         43,
+         "و تکبیرک",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00149",
+      "first": [
+       8,
+       9,
+       "و تسبیحک",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00149",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "HB",
+      "use": 3
+     },
+     {
+      "answer": "J",
+      "bundle": [
+       [
+        [
+         7,
+         25,
+         "وتسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         38,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         39,
+         "وتمجيدك",
+         "J",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         50,
+         "وتعظيمك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00169",
+      "first": [
+       7,
+       25,
+       "وتسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00169",
+      "seen": false,
+      "segment": 5,
+      "shared": false,
+      "tag": "noun",
+      "tail": "JM",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         9,
+         7,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         10,
+         "التقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         13,
+         "التوحيد",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         16,
+         "التكبير",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00246",
+      "first": [
+       9,
+       7,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00246",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WB",
+      "use": 3
+     },
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         13,
+         11,
+         "تسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         13,
+         16,
+         "تقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         13,
+         21,
+         "تنزيه",
+         "N",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00270",
+      "first": [
+       13,
+       11,
+       "تسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00270",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "N",
+      "use": 3
+     },
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         9,
+         29,
+         "تسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         31,
+         "و تقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         37,
+         "تنزيه",
+         "N",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         50,
+         "و تقديسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         9,
+         52,
+         "و تسبيحک",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00294",
+      "first": [
+       9,
+       29,
+       "تسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00294",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "NQS",
+      "use": 3
+     },
+     {
+      "answer": "H",
+      "bundle": [
+       [
+        [
+         5,
+         3,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         11,
+         "التقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         19,
+         "التحميد",
+         "H",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         28,
+         "التوحيد",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         36,
+         "التكبير",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00304",
+      "first": [
+       5,
+       3,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00304",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "HWB",
+      "use": 3
+     },
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         5,
+         65,
+         "تسبيحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         66,
+         "وَ تقديسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         68,
+         "و تنزيهک",
+         "N",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         70,
+         "و تکبيرک",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         72,
+         "و تعظيمک",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00371",
+      "first": [
+       5,
+       65,
+       "تسبيحک",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00371",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "NBM",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         3,
+         22,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         25,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         28,
+         "توحيدك",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         3,
+         31,
+         "تكبيرك",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00391",
+      "first": [
+       3,
+       22,
+       "تسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00391",
+      "seen": false,
+      "segment": 3,
+      "shared": false,
+      "tag": "noun",
+      "tail": "WB",
+      "use": 3
+     }
+    ],
+    "verb_QS": [
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         7,
+         76,
+         "اقدسنك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         85,
+         "و اسبحنك",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BB00117",
+      "first": [
+       7,
+       76,
+       "اقدسنك",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BB",
+      "pin": "BB00117",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "singular",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "verb_SQ": [
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         1020,
+         121,
+         "تسبحون",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1021,
+         7,
+         "تقدسون",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         1021,
+         14,
+         "توحدون",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         1021,
+         21,
+         "تکبرون",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         1021,
+         31,
+         "تعظمون",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "compares": 2,
+      "exact": true,
+      "expected": "توحدون",
+      "family": "BB00003",
+      "first": [
+       1020,
+       121,
+       "تسبحون",
+       "S",
+       ""
+      ],
+      "joint": true,
+      "kind": "pair",
+      "letter": false,
+      "modal": null,
+      "modal_wins": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00003",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "address",
+      "tail": "WBM",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         422,
+         13,
+         "تسبحون",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         422,
+         26,
+         "تقدسون",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         422,
+         39,
+         "توحدون",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         422,
+         51,
+         "تکبرون",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "compares": 2,
+      "exact": true,
+      "expected": "توحدون",
+      "family": "BB00004",
+      "first": [
+       422,
+       13,
+       "تسبحون",
+       "S",
+       ""
+      ],
+      "joint": true,
+      "kind": "pair",
+      "letter": false,
+      "modal": null,
+      "modal_wins": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00004",
+      "seen": false,
+      "segment": 3,
+      "shared": false,
+      "tag": "address",
+      "tail": "WB",
+      "use": 3
+     },
+     {
+      "answer": "T",
+      "bundle": [
+       [
+        [
+         141,
+         49,
+         "اسبّحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         141,
+         57,
+         "اقدّسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         141,
+         65,
+         "اشکرک",
+         "T",
+         ""
+        ]
+       ]
+      ],
+      "compares": 8,
+      "exact": false,
+      "expected": "اوحدنك",
+      "family": "BB00011",
+      "first": [
+       141,
+       49,
+       "اسبّحک",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00011",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "T",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         4,
+         2,
+         "أسبحنَّك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         4,
+         8,
+         "أقدسنَّك",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "compares": 9,
+      "exact": false,
+      "expected": "اوحدنك",
+      "family": "BB00043",
+      "first": [
+       4,
+       2,
+       "أسبحنَّك",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": true,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00043",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         2,
+         16,
+         "اسبحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         21,
+         "اقدسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         26,
+         "اوحدک",
+         "W",
+         ""
+        ]
+       ]
+      ],
+      "compares": 9,
+      "exact": false,
+      "expected": "اوحدنك",
+      "family": "BB00053",
+      "first": [
+       2,
+       16,
+       "اسبحک",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00053",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "W",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         5,
+         2,
+         "اسبحنك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         17,
+         "اقدسنك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         33,
+         "اوحدنك",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         45,
+         "اكبرنك",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         58,
+         "اعظمنك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "compares": 9,
+      "exact": true,
+      "expected": "اوحدنك",
+      "family": "BB00272",
+      "first": [
+       5,
+       2,
+       "اسبحنك",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00272",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "WBM",
+      "use": 3
+     },
+     {
+      "answer": "B",
+      "bundle": [
+       [
+        [
+         7,
+         97,
+         "تسبحون",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         100,
+         "تقدسون",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         103,
+         "تكبرون",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         106,
+         "تعظمون",
+         "M",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         109,
+         "تحمدون",
+         "H",
+         ""
+        ]
+       ]
+      ],
+      "compares": 3,
+      "exact": false,
+      "expected": "توحدون",
+      "family": "BB00388",
+      "first": [
+       7,
+       97,
+       "تسبحون",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": null,
+      "modal_wins": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00388",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "address",
+      "tail": "BMH",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         76,
+         96,
+         "تسبحون",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         103,
+         "تقدسون",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         110,
+         "توحدون",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         117,
+         "تکبرون",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         76,
+         123,
+         "تعرفون",
+         "K",
+         ""
+        ]
+       ]
+      ],
+      "compares": 3,
+      "exact": true,
+      "expected": "توحدون",
+      "family": "BB00506",
+      "first": [
+       76,
+       96,
+       "تسبحون",
+       "S",
+       ""
+      ],
+      "joint": true,
+      "kind": "pair",
+      "letter": false,
+      "modal": null,
+      "modal_wins": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00506",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "address",
+      "tail": "WBK",
+      "use": 3
+     },
+     {
+      "answer": "W",
+      "bundle": [
+       [
+        [
+         5,
+         4,
+         "أسبحنَّك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         8,
+         "أقدسنَّك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         12,
+         "أوحدنَّك",
+         "W",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         16,
+         "أكبرنَّك",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         20,
+         "أعظمنَّك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "compares": 9,
+      "exact": true,
+      "expected": "اوحدنك",
+      "family": "BB00679",
+      "first": [
+       5,
+       4,
+       "أسبحنَّك",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": false,
+      "modes": true,
+      "pair": "SQ",
+      "panel": "BB",
+      "pin": "BB00679",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "WBM",
+      "use": 3
+     }
+    ]
+   },
+   "words": {
+    "always": 0,
+    "associate": 0,
+    "correct": 0,
+    "describe": 0,
+    "families": 2,
+    "first_correct": 0,
+    "never": 1,
+    "roots": {
+     "M": 1,
+     "Q": 1
+    },
+    "testing": 2,
+    "verb": 1
+   }
+  },
+  "BH": {
+   "full": {
+    "KSQWB_noun": {},
+    "KSQWB_verb": {},
+    "KSQWMB_noun": {},
+    "KSQWMB_verb": {},
+    "SQWMB_noun": {},
+    "SQWMB_verb": {}
+   },
+   "next": {
+    "address_Q": {
+     "-": 6,
+     "T": 1
+    },
+    "address_S": {
+     "-": 1
+    },
+    "address_W": {},
+    "noun_Q": {
+     "-": 306,
+     "B": 1,
+     "J": 1,
+     "K": 12,
+     "N": 182,
+     "S": 2,
+     "T": 2,
+     "W": 10
+    },
+    "noun_S": {
+     "-": 23,
+     "B": 3,
+     "H": 1,
+     "L": 5,
+     "N": 2,
+     "Q": 8
+    },
+    "noun_W": {
+     "-": 666,
+     "B": 7,
+     "H": 6,
+     "J": 3,
+     "K": 25,
+     "N": 1,
+     "Q": 18,
+     "T": 3,
+     "V": 6
+    },
+    "plural_Q": {
+     "-": 2
+    },
+    "plural_S": {
+     "-": 1
+    },
+    "plural_W": {},
+    "singular_Q": {
+     "-": 4,
+     "S": 2
+    },
+    "singular_S": {
+     "-": 5,
+     "J": 1,
+     "Q": 1
+    },
+    "singular_W": {}
+   },
+   "pairs": {
+    "noun_QS": {
+     "all": 2,
+     "before_flag": {
+      "-": 1,
+      "N": 1
+     },
+     "families": 2,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 1,
+      "N": 1
+     },
+     "testing": 2
+    },
+    "noun_SQ": {
+     "all": 8,
+     "before_flag": {
+      "-": 7,
+      "K": 1
+     },
+     "families": 8,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 7,
+      "K": 1
+     },
+     "testing": 8
+    },
+    "verb_QS": {
+     "all": 2,
+     "before_flag": {
+      "-": 1,
+      "J": 1
+     },
+     "families": 2,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 1,
+      "J": 1
+     },
+     "testing": 2
+    },
+    "verb_SQ": {
+     "all": 1,
+     "available": 1,
+     "before_flag": {
+      "-": 1
+     },
+     "families": 1,
+     "joint_by_address": {},
+     "letter": 0,
+     "literal": 0,
+     "modal": 1,
+     "modes": 0,
+     "next": {
+      "-": 1
+     },
+     "testing": 1
+    }
+   },
+   "preps": {
+    "B": {},
+    "M": {
+     "-": 7
+    },
+    "Q": {
+     "-": 6,
+     "عن": 2
+    },
+    "S": {
+     "-": 8
+    },
+    "W": {}
+   },
+   "sites": {
+    "echo": [
+     {
+      "always": false,
+      "associate": false,
+      "correct": false,
+      "describe": false,
+      "expected": [
+       "قد",
+       "قدسك"
+      ],
+      "family": "BH01891",
+      "first": [
+       6,
+       4,
+       "نقدّسک",
+       "Q",
+       ""
+      ],
+      "first_correct": false,
+      "frame": [
+       "نقدّسک",
+       "عمّا"
+      ],
+      "key": "Q",
+      "kind": "echo",
+      "marker": [
+       6,
+       5
+      ],
+      "never": false,
+      "next": [
+       "عند",
+       "القوم"
+      ],
+      "panel": "BH",
+      "pin": "BH01891",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "plural",
+      "use": 3,
+      "verb": false
+     }
+    ],
+    "noun_QS": [
+     {
+      "answer": "N",
+      "bundle": [
+       [
+        [
+         2,
+         108,
+         "و تقدیسی",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         110,
+         "و تسبیحی",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         112,
+         "و تنزیهی",
+         "N",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         114,
+         "و تمجیدی",
+         "J",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         116,
+         "و توحیدی",
+         "W",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00015",
+      "first": [
+       2,
+       108,
+       "و تقدیسی",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BH",
+      "pin": "BH00015",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "NJW",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         12,
+         84,
+         "تقدیسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         12,
+         87,
+         "تسبیحک",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00652",
+      "first": [
+       12,
+       84,
+       "تقدیسک",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BH",
+      "pin": "BH00652",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "noun_SQ": [
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         218,
+         185,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         218,
+         186,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00002",
+      "first": [
+       218,
+       185,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00002",
+      "seen": false,
+      "segment": 3,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "K",
+      "bundle": [
+       [
+        [
+         2,
+         4,
+         "و تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         6,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         10,
+         "عرفان",
+         "K",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00198",
+      "first": [
+       2,
+       4,
+       "و تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00198",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "K",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         1,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         2,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00214",
+      "first": [
+       2,
+       1,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00214",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         2,
+         2,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2,
+         5,
+         "تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00232",
+      "first": [
+       2,
+       2,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00232",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         7,
+         128,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         129,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00645",
+      "first": [
+       7,
+       128,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00645",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         7,
+         20,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         21,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH01034",
+      "first": [
+       7,
+       20,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH01034",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         8,
+         67,
+         "تسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         68,
+         "و تقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH01476",
+      "first": [
+       8,
+       67,
+       "تسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH01476",
+      "seen": false,
+      "segment": 5,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         6,
+         35,
+         "التّسبیح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         6,
+         36,
+         "و التّقدیس",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH01902",
+      "first": [
+       6,
+       35,
+       "التّسبیح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH01902",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "verb_QS": [
+     {
+      "answer": "J",
+      "bundle": [
+       [
+        [
+         8,
+         26,
+         "و اقدّسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         28,
+         "و اسبّحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         8,
+         30,
+         "و امجّدک",
+         "J",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH00584",
+      "first": [
+       8,
+       26,
+       "و اقدّسک",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BH",
+      "pin": "BH00584",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "J",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         7,
+         28,
+         "و اقدّسک",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7,
+         32,
+         "و اسبّحک",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "BH02491",
+      "first": [
+       7,
+       28,
+       "و اقدّسک",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "BH",
+      "pin": "BH02491",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "verb_SQ": [
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5,
+         76,
+         "اسبّحک",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5,
+         92,
+         "اقدّسک",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "compares": 6,
+      "exact": false,
+      "expected": "اوحدنك",
+      "family": "BH00073",
+      "first": [
+       5,
+       76,
+       "اسبّحک",
+       "S",
+       ""
+      ],
+      "joint": false,
+      "kind": "pair",
+      "letter": false,
+      "modal": "-",
+      "modal_wins": true,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "BH",
+      "pin": "BH00073",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "singular",
+      "tail": "",
+      "use": 3
+     }
+    ]
+   },
+   "words": {
+    "always": 0,
+    "associate": 0,
+    "correct": 0,
+    "describe": 0,
+    "families": 1,
+    "first_correct": 0,
+    "never": 0,
+    "roots": {
+     "Q": 1
+    },
+    "testing": 1,
+    "verb": 0
+   }
+  },
+  "Quran": {
+   "full": {
+    "KSQWB_noun": {},
+    "KSQWB_verb": {},
+    "KSQWMB_noun": {},
+    "KSQWMB_verb": {},
+    "SQWMB_noun": {},
+    "SQWMB_verb": {}
+   },
+   "next": {
+    "address_Q": {},
+    "address_S": {
+     "-": 1
+    },
+    "address_W": {},
+    "noun_Q": {},
+    "noun_S": {
+     "-": 2
+    },
+    "noun_W": {},
+    "plural_Q": {},
+    "plural_S": {
+     "-": 1
+    },
+    "plural_W": {},
+    "singular_Q": {},
+    "singular_S": {},
+    "singular_W": {}
+   },
+   "pairs": {
+    "noun_QS": {
+     "all": 0,
+     "before_flag": {},
+     "families": 0,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    },
+    "noun_SQ": {
+     "all": 0,
+     "before_flag": {},
+     "families": 0,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    },
+    "verb_QS": {
+     "all": 0,
+     "before_flag": {},
+     "families": 0,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    },
+    "verb_SQ": {
+     "all": 0,
+     "available": 0,
+     "before_flag": {},
+     "families": 0,
+     "joint_by_address": {},
+     "letter": 0,
+     "literal": 0,
+     "modal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    }
+   },
+   "preps": {
+    "B": {},
+    "M": {},
+    "Q": {},
+    "S": {
+     "-": 1
+    },
+    "W": {}
+   },
+   "sites": {
+    "echo": [],
+    "noun_QS": [],
+    "noun_SQ": [],
+    "verb_QS": [],
+    "verb_SQ": []
+   },
+   "words": {
+    "always": 0,
+    "associate": 0,
+    "correct": 0,
+    "describe": 0,
+    "families": 0,
+    "first_correct": 0,
+    "never": 0,
+    "roots": {},
+    "testing": 0,
+    "verb": 0
+   }
+  },
+  "prayers": {
+   "full": {
+    "KSQWB_noun": {},
+    "KSQWB_verb": {},
+    "KSQWMB_noun": {},
+    "KSQWMB_verb": {},
+    "SQWMB_noun": {},
+    "SQWMB_verb": {}
+   },
+   "next": {
+    "address_Q": {},
+    "address_S": {
+     "B": 1,
+     "H": 1
+    },
+    "address_W": {},
+    "noun_Q": {
+     "-": 5,
+     "L": 2,
+     "S": 2
+    },
+    "noun_S": {
+     "-": 7,
+     "H": 1,
+     "L": 1,
+     "Q": 1
+    },
+    "noun_W": {
+     "-": 8
+    },
+    "plural_Q": {},
+    "plural_S": {},
+    "plural_W": {},
+    "singular_Q": {
+     "-": 1
+    },
+    "singular_S": {
+     "-": 1
+    },
+    "singular_W": {}
+   },
+   "pairs": {
+    "noun_QS": {
+     "all": 2,
+     "before_flag": {
+      "-": 1,
+      "T": 1
+     },
+     "families": 2,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 1,
+      "T": 1
+     },
+     "testing": 2
+    },
+    "noun_SQ": {
+     "all": 9,
+     "before_flag": {
+      "-": 1,
+      "L": 5
+     },
+     "families": 6,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {
+      "-": 1,
+      "L": 5
+     },
+     "testing": 6
+    },
+    "verb_QS": {
+     "all": 0,
+     "before_flag": {},
+     "families": 0,
+     "letter": 0,
+     "literal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    },
+    "verb_SQ": {
+     "all": 0,
+     "available": 0,
+     "before_flag": {},
+     "families": 0,
+     "joint_by_address": {},
+     "letter": 0,
+     "literal": 0,
+     "modal": 0,
+     "modes": 0,
+     "next": {},
+     "testing": 0
+    }
+   },
+   "preps": {
+    "B": {},
+    "M": {
+     "-": 9
+    },
+    "Q": {
+     "-": 1
+    },
+    "S": {
+     "-": 1
+    },
+    "W": {}
+   },
+   "sites": {
+    "echo": [],
+    "noun_QS": [
+     {
+      "answer": "T",
+      "bundle": [
+       [
+        [
+         1915,
+         17,
+         "تقديسي",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         1915,
+         19,
+         "وتسبيحي",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         1916,
+         7,
+         "شكرك",
+         "T",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT06",
+      "first": [
+       1915,
+       17,
+       "تقديسي",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "prayers",
+      "pin": "IT06",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "noun",
+      "tail": "T",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         5975,
+         62,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5975,
+         63,
+         "والتسبيح",
+         "S",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT08",
+      "first": [
+       5975,
+       62,
+       "والتقديس",
+       "Q",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "QS",
+      "panel": "prayers",
+      "pin": "IT08",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "noun_SQ": [
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         2466,
+         20,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         2466,
+         21,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         2466,
+         22,
+         "والتهليل",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         2466,
+         23,
+         "والتكبير",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         2466,
+         24,
+         "والتمجيد",
+         "J",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT02",
+      "first": [
+       2466,
+       20,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT02",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LBJ",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         803,
+         50,
+         "وتسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         803,
+         51,
+         "وتقديسك",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         803,
+         52,
+         "وتهليلك",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         803,
+         53,
+         "وتمجيدك",
+         "J",
+         ""
+        ]
+       ],
+       [
+        [
+         803,
+         54,
+         "وتعظيمك",
+         "M",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT04",
+      "first": [
+       803,
+       50,
+       "وتسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT04",
+      "seen": false,
+      "segment": 2,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LJM",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         7898,
+         25,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         7898,
+         27,
+         "التقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         7898,
+         29,
+         "التهليل",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         7898,
+         31,
+         "التكبير",
+         "B",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT06",
+      "first": [
+       7898,
+       25,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT06",
+      "seen": false,
+      "segment": 10,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LB",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         106,
+         87,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         106,
+         88,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         106,
+         89,
+         "والتهليل",
+         "L",
+         ""
+        ]
+       ],
+       [
+        [
+         106,
+         90,
+         "والتكبير",
+         "B",
+         ""
+        ]
+       ],
+       [
+        [
+         106,
+         91,
+         "والتمجيد",
+         "J",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT07",
+      "first": [
+       106,
+       87,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT07",
+      "seen": false,
+      "segment": 3,
+      "shared": false,
+      "tag": "noun",
+      "tail": "LBJ",
+      "use": 3
+     },
+     {
+      "answer": "L",
+      "bundle": [
+       [
+        [
+         5978,
+         36,
+         "التسبيح",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         5978,
+         37,
+         "والتقديس",
+         "Q",
+         ""
+        ]
+       ],
+       [
+        [
+         5978,
+         38,
+         "والتهليل",
+         "L",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT08",
+      "first": [
+       5978,
+       36,
+       "التسبيح",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT08",
+      "seen": false,
+      "segment": 4,
+      "shared": false,
+      "tag": "noun",
+      "tail": "L",
+      "use": 3
+     },
+     {
+      "answer": "-",
+      "bundle": [
+       [
+        [
+         130,
+         8,
+         "تسبيحك",
+         "S",
+         ""
+        ]
+       ],
+       [
+        [
+         130,
+         12,
+         "تقديسك",
+         "Q",
+         ""
+        ]
+       ]
+      ],
+      "exact": false,
+      "expected": "",
+      "family": "IT10",
+      "first": [
+       130,
+       8,
+       "تسبيحك",
+       "S",
+       ""
+      ],
+      "kind": "pair",
+      "letter": false,
+      "modes": false,
+      "pair": "SQ",
+      "panel": "prayers",
+      "pin": "IT10",
+      "seen": false,
+      "segment": 1,
+      "shared": false,
+      "tag": "noun",
+      "tail": "",
+      "use": 3
+     }
+    ],
+    "verb_QS": [],
+    "verb_SQ": []
+   },
+   "words": {
+    "always": 0,
+    "associate": 0,
+    "correct": 0,
+    "describe": 0,
+    "families": 0,
+    "first_correct": 0,
+    "never": 0,
+    "roots": {},
+    "testing": 0,
+    "verb": 0
+   }
+  }
+ }
+}
