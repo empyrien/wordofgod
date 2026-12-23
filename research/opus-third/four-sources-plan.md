@@ -1,0 +1,9 @@
+# Which endings belong to the source?
+
+The [four-way test](four-plan.md) is already scored. I have looked at the original inventory, catalogue, readings, other pages in these volumes, including previously quoted excerpts, and the borrowed passages. This is a source check of **every opening and borrowed ending involved in a wrong assignment**. Do not change the score.
+
+1. After the sun rising over the prison followed by “if”, expect BH00211 ¶19 **این ظهور ظاهر نمیبود**, BH00576 ¶4 **تحت اطباق ارض** and BH02072 ¶6 **بذره‌ئی از عنایات**. These are distinct statements. Check whether the versions actually exchange any of them.
+2. Two descriptions of an incoming letter. After **بذکر و ثنای حق جل جلاله و** look for **مزین بحمد و شکر** in BH01872 ¶4 and **ناطق بود بکلمه** in BH02207 ¶11. These two accepted each other's completion in the absence of their own. One reader put مشغول in position 4 instead of position 3 in a **different** pair of alternatives. No correction and no new reply.
+3. After **ظاهر شد از ایشان آنچه که**, expect BH00369 ¶19 **بآن مأمور بوده‌اند**, BH02149 ¶5 **اهل فردوس اعلی نوحه نمودند**, BH03478 ¶5 **قلم اعلی گریست**, BH06790 ¶2 **از دون ایشان ملاحظه نشده**. Some mean approval and some reproach. In particular, check for any transposition between the lament of the denizens of Paradise and the weeping Pen. These two were sometimes confused even when the recorded continuation was available.
+
+Start with the official Reference Library, the INBA 19 and 51 copies and the indexed earlier printings where obtainable. Distinguish a fragment from the cited paragraph. Report inability to locate any of the joins. A surviving attestation of a tested completion would weaken the borrowed label for that individual test. Spelling or punctuation variants cannot turn a different thought into a match. No extra decisions about the tested material.
