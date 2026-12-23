@@ -1,0 +1,59 @@
+id,kind,map,matched_to,restricted,author,language,family,pin,paragraph,from,to,length,changed,score,third_id,reader_1,reader_2,favored,same_assertion,ambiguous,reads,next_available,gain,next_tested,chosen_correctly,both_continue,stop
+01,real,0,,0,BB,Ara,BB00003,BB00003,3157,48,75,22,11,24170248,,,,,,,,1,10277233,,,,missing assessment
+02,real,0,,0,BB,Ara,BB00003,BB00003,2073,32,58,21,8,23598146,,,,,,,,0,,,,,missing assessment
+03,real,0,,0,BH,mixed,BH00083,BH00083,5,54,76,22,9,22150591,,,,,,,,0,,,,,missing assessment
+04,real,0,,0,BB,Ara,BB00298,BB00298,5,24,50,26,8,22251388,,,,,,,,1,10277233,,,,missing assessment
+05,real,0,,0,BB,Ara,BB00246,BB00246,3,58,76,19,10,27373593,,,,,,,,1,10277233,,,,missing assessment
+06,real,0,,0,BB,Ara,BB00003,BB00003,103,39,66,22,12,27308057,,,,,,,,1,4473944,,,,missing assessment
+07,real,0,,0,BB,Ara,BB00004,BB00004,42,21,42,22,14,24173429,,,,,,,,0,,,,,missing assessment
+08,real,0,,0,BB,Ara,BB00003,BB00003,339,32,56,20,7,23666931,,,,,,,,0,,,,,missing assessment
+09,invented,16,,0,BH,mixed,BH00027,BH00027,4,27,57,26,12,22532701,,,,,,,,1,-12408023,,,,missing assessment
+10,invented,16,,0,BH,mixed,BH00062,BH00062,32,104,136,30,12,25247158,,,,,,,,1,-11156403,,,,missing assessment
+11,invented,35,,0,BB,mixed,BB00005,BB00005,626,24,141,118,32,23144206,,,,,,,,1,-655366,,,,missing assessment
+12,invented,28,,0,BH,mixed,BH11603,BH11603,5,4,27,19,12,26905552,,,,,,,,1,2051268,,,,missing assessment
+13,invented,84,,0,BB,Ara,BB00004,BB00004,132,50,69,19,6,22839949,,,,,,,,0,,,,,missing assessment
+14,invented,11,,0,BH,Ara,BH10459,BH10459,2,44,64,20,7,22240988,,,,,,,,1,252730,,,,missing assessment
+15,invented,11,,0,BH,Ara,BH09379,BH09379,2,23,79,50,16,22016352,,,,,,,,1,3178622,,,,missing assessment
+16,invented,11,,0,BH,Ara,BH02227,BH02227,8,16,61,38,15,23875066,,,,,,,,0,,,,,missing assessment
+17,best real,0,,0,BB,mixed,BB00005,BB00005,1352,54,170,117,39,107605552,,,,,,,,0,,,,,missing assessment
+18,best invented,93,,0,BB,Ara,BB00071,BB00071,13,133,1840,1519,204,476201089,,,,,,,,0,,,,,missing assessment
+19,genuine,0,,0,BH,mixed,BH07559,BH07559,5,1,25,22,0,0,,,,,,,,1,,,,,missing assessment
+20,genuine,0,,0,BH,Ara,BH05197,BH05197,2,21,42,21,0,0,,,,,,,,1,,,,,missing assessment
+21,genuine,0,,0,BH,Ara,BH09289,BH09289,2,1,24,22,0,0,,,,,,,,1,,,,,missing assessment
+22,genuine,0,,0,BH,mixed,BH03502,BH03502,3,7,33,26,0,0,,,,,,,,1,,,,,missing assessment
+23,genuine,0,,0,BH,Ara,BH05739,BH05739,4,14,35,19,0,0,,,,,,,,1,,,,,missing assessment
+24,genuine,0,,0,BH,Ara,BH03175,BH03175,6,25,47,22,0,0,,,,,,,,1,,,,,missing assessment
+25,genuine,0,,0,BH,mixed,BH09741,BH09741,2,14,37,22,0,0,,,,,,,,1,,,,,missing assessment
+26,genuine,0,,0,BH,mixed,BH07568,BH07568,1,15,38,20,0,0,,,,,,,,1,,,,,missing assessment
+F01,real,0,1,0,BH,mixed,BH00011,BH00011,27,35,69,28,11,23140352,e2e7175e,3 2 2,3 2 2,1,1,0,1,0,,0,0,0,"the text stops: a third longer word in a row has no twin, word 8 of the next"
+F02,invented,28,1,0,BH,mixed,BH00727,BH01955,5,8,39,28,11,23601377,2c54f19f,3 2 2,3 2 2,1,1,1,0,1,-875469,0,0,0,
+F03,real,0,2,0,BH,mixed,BH00083,BH00083,5,54,76,22,9,22150591,,,,,,,,0,,,,,withheld because of family and bag and eight words
+F04,invented,16,2,0,BH,mixed,BH00484,BH00484,3,53,77,22,9,26305806,d4b50101,3 2 2,3 2 2,1,0,0,0,1,6598836,0,0,0,
+F05,real,0,3,0,BH,Ara,BH00134,BH00134,32,125,155,25,15,23680486,abdc82d8,3 2 2,3 2 2,1,1,1,0,0,,0,0,0,"the text stops: a third longer word in a row has no twin, word 4 of the next"
+F06,invented,16,3,0,BH,Ara,BH05224,BH05224,3,23,52,25,12,23533726,cdeae2ae,3 2 2,3 2 2,1,1,1,0,1,8332770,0,0,0,
+F07,real,0,4,0,BH,Ara,BH01421,BH01421,5,60,77,16,7,22141408,906007e5,3 2 2,3 2 2,1,1,0,1,1,-11076173,1,2,1,
+F08,invented,16,4,0,BH,Ara,BH03157,BH03157,3,2,18,16,8,22081576,080c1391,4 3 3,4 3 3,1,1,0,1,0,,0,0,0,"the text stops: a third longer word in a row has no twin, word 7 of the next"
+F09,real,0,5,0,BH,mixed,BH01433,BH01433,7,31,53,21,9,23773950,ee8f7664,3 3 2,3 3 2,0,0,0,0,0,,0,0,0,"the text stops: a third longer word in a row has no twin, word 3 of the next"
+F10,invented,16,5,0,BH,mixed,BH01954,BH01954,5,18,41,21,9,24072376,ba2cddc9,3 2 3,3 3 2,0,1,0,0,1,7784772,0,0,0,
+F11,real,0,6,0,BH,mixed,BH02713,BH02713,3,11,35,21,9,23377565,5c41eb69,3 2 2,3 2 2,1,1,0,1,1,2548826,1,2,1,
+F12,invented,11,6,0,BH,mixed,BH00055,BH00055,15,49,73,21,10,23745565,970269ea,3 2 3,3 2 2,0,1,0,0,1,-2151910,0,0,0,
+F13,real,0,7,0,BH,Ara,BH03236,BH03236,4,92,118,24,10,26448183,0e210191,3 2 2,3 2 2,1,1,1,0,0,,0,0,0,the paragraph ends after 7 more words
+F14,invented,16,7,0,BH,Ara,BH01071,BH01071,9,41,69,24,10,29681231,d6891720,4 3 3,4 2 2,1,1,0,1,1,6807576,1,2,1,
+F15,real,0,8,0,BH,Ara,BH04466,BH04466,2,12,39,25,10,24109665,3b591ad4,3 2 2,3 2 2,1,1,1,0,0,,0,0,0,the paragraph ends after 3 more words
+F16,invented,11,8,0,BH,Ara,BH05133,BH05133,4,11,38,25,11,22328880,fa969010,3 2 2,3 2 2,1,1,0,1,0,,0,0,0,"the text stops: a third longer word in a row has no twin, word 8 of the next"
+F17,real,0,9,0,BH,Ara,BH08405,BH08405,3,36,55,18,9,26007126,a72a2adf,3 3 2,3 3 2,0,0,0,0,0,,0,0,0,the paragraph ends after 5 more words
+F18,invented,16,9,0,BH,Ara,BH09109,BH09109,2,74,96,18,9,22364487,63c45113,4 3 3,4 3 2,1,1,0,1,0,,0,0,0,the paragraph ends after 5 more words
+F19,real,0,10,1,BB,mixed,BB00005,BB00005,1352,54,112,59,20,23675472,,,,,,,,1,3907793,,,,withheld because of family and eight words
+F20,invented,15,10,1,BB,mixed,BB00005,BB00005,196,7,65,59,17,22612793,,,,,,,,1,214766,,,,withheld because of family
+F21,invented,85,10,1,BB,mixed,BB00005,BB00005,534,34,92,59,16,22143274,,,,,,,,1,-287438,,,,withheld because of family
+F22,invented,88,10,1,BB,mixed,BB00005,BB00005,534,34,92,59,16,24297390,,,,,,,,1,-287438,,,,withheld because of family
+F23,genuine,0,1,0,BH,mixed,BH04253,BH04253,4,23,51,28,0,0,382f4a46,4 2 3,4 2 2,1,1,0,1,1,,1,2,1,
+F24,genuine,0,2,0,BH,mixed,BH00371,BH00371,14,89,111,22,0,0,3527bc7e,4 2 2,4 2 2,1,1,0,1,1,,1,2,1,
+F25,genuine,0,3,0,BH,Ara,BH04043,BH04043,4,32,56,25,0,0,cc34dbc1,4 2 3,4 2 2,1,1,0,1,1,,1,2,1,
+F26,genuine,0,4,0,BH,Ara,BH02215,BH02215,8,29,46,16,0,0,f789017b,4 3 2,4 3 3,1,1,0,1,1,,1,2,1,
+F27,genuine,0,5,0,BH,mixed,BH04304,BH04304,3,3,25,21,0,0,94f2459a,4 2 3,4 2 2,1,1,0,1,1,,1,2,1,
+F28,genuine,0,6,0,BH,mixed,BH03638,BH03638,3,32,55,21,0,0,91275e51,4 2 3,4 2 3,1,1,0,1,1,,1,2,1,
+F29,genuine,0,7,0,BH,Ara,BH11222,BH11222,2,3,30,24,0,0,63a0bb76,4 2 2,4 2 2,1,1,0,1,1,,1,2,1,
+F30,genuine,0,8,0,BH,Ara,BH05892,BH05892,3,3,31,25,0,0,45cec1bb,4 2 2,4 2 2,1,1,0,1,1,,1,2,1,
+F31,genuine,0,9,0,BH,Ara,BH06708,BH06708,1,13,31,18,0,0,9b530714,4 3 3,4 3 3,1,1,0,1,1,,1,2,1,
+F32,genuine,0,10,0,BB,mixed,BB00410,BB00410,2,124,193,59,0,0,,,,,,,,1,,,,,withheld because of eight words
