@@ -282,6 +282,7 @@ def census(run, source, args):
         # Test 3 is made ready three times: as the plan has it, and with two changes that serve as cross-checks.
         held, tally, made, largest = {}, {}, {}, 0
         for analysis in (REGISTERED, OVERLAPPING, WHOLE):
+            shared = None                                   # its lists are large, so there is one of them at a time
             shared, tally[analysis], held[analysis] = data.shared(analysis), {}, {}
             if analysis != WHOLE:
                 made[analysis] = data.windows(analysis == OVERLAPPING)[1]
@@ -292,6 +293,7 @@ def census(run, source, args):
                     held[analysis][kind].update(before=[data.pack(s) for s in before], digest=places_digest(data, kept),
                                                 beside=[shared.beside_skipped(s) for s in kept])
             largest = max(largest, shared.largest)
+        shared = None
         kinds = Counter()
         for q in data.quotes:
             kinds[t.author[q["record"]], t.language[q["record"]],

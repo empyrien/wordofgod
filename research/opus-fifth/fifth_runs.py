@@ -3,9 +3,10 @@
 Runs are compared in match letters. A و that stands alone is passed over and not counted, and a و at the head
 of a word is ignored, because typists space it differently. In this file
   place     is a position in the stream of compared words,
-  run       is a stretch in which the words agree one by one, as long as possible on both sides,
-  followed  run: a list of blocks (place, partner's place, length), the run itself and what it goes on with
-            across small differences (plan.md, Quotations).
+  run       is a stretch in which the words agree one by one, as long as possible on both sides:
+            (place, partner's place, length),
+  followed  run: a list of such blocks, the run itself and what it goes on with across small differences
+            (plan.md, Quotations).
 
 What counts as introduced
   A run is introduced from its beginning if a word of saying stands among the eight words before it, in either
@@ -21,16 +22,25 @@ Quotation
 
 Sources come from unrelated works only. Another family is not enough: two works that share a further run of
 seven words with no word of saying may be two versions of one text (plan.md, test 2).
+
+Litanies
+  Two books in which only a name changes from verse to verse can share millions of runs, each of which goes on over
+  many verses. So runs are looked for only where they begin, every step of a followed run is taken once
+  (_reach), and no list of runs is kept.
 """
 from array import array
 from bisect import bisect_left, bisect_right
+from operator import eq
 
-SHORT, LONG = 7, 12        # a shared run, a quotation
+SHORT, LONG = 7, 12       # a shared run, a quotation
 LOOK, AGREE = 5, 2         # it ends where fewer than two of the next five words agree
 SHIFTS = ((0, 0), (1, 0), (0, 1), (2, 0), (0, 2))   # one or two words more on either side
-HEAD = 8                   # a word of saying this near to the beginning of a run opens the sentence after it
-KEEP = {"open": 300000, "further": 300000, "loose": 20000}   # answers about two works remembered at a time
+AHEAD = LOOK + 2           # so many words are looked at in all
+HEAD = 8                  # a word of saying this near to the beginning of a run opens the sentence after it
+# How many answers are remembered at a time: three kinds about two works, two about two words (_reach)
+KEEP = {"open": 300000, "further": 300000, "loose": 20000, "before": 300000, "after": 300000}
 
+LOW = (1 << 32) - 1
 MASK64 = (1 << 64) - 1
 BASE = 0x9E3779B97F4A7C15 | 1
 
@@ -72,7 +82,7 @@ class Runs:
         self._number_long()
         self.counts, self.versions = {}, []
         self.places_of = {}                        # work -> its shared places: one short list for each work, always kept
-        self.memo = {kind: {} for kind in KEEP}    # (work, work) -> an answer: many pairs, so bounded and thrown away
+        self.memo = {kind: {} for kind in KEEP}    # answers about pairs, of which there are many: bounded and thrown away
         self.touched = bytearray(len(t.form))      # words that lie in some run shared with another work
         for p, g in enumerate(self.group):
             if g:
@@ -81,8 +91,13 @@ class Runs:
 
     # Which runs of seven, and of twelve, stand in two works or more
 
+    def before(self, p):
+        """The word before p, or 0 at the head of a record. A run begins where two such words differ or one is missing."""
+        return self.keys[p - 1] if p > self.start[self.record_of[p]] else 0
+
     def _number(self):
-        """group[p] numbers the seven words from p on, or is 0 if no other work has them."""
+        """group[p] numbers the seven words from p on, or is 0 if no other work has them. The places of a group
+        are sorted by work, then by the word before them."""
         keys, start, work = self.keys, self.start, self.s.t.work
         n = len(keys)
         bits = max(10, min(25, n.bit_length() + 2))
@@ -109,55 +124,72 @@ class Runs:
                 first[slot] = w
             elif first[slot] != w:
                 many[slot] = 1
-        found = [(h << 48) | (w << 32) | p for w, p, h in walk() if many[(h ^ (h >> 29)) & mask]]
+        found = [(h << 80) | (w << 64) | (self.before(p) << 32) | p for w, p, h in walk() if many[(h ^ (h >> 29)) & mask]]
         del first, many
         found.sort()
         self.group = array("I", bytes(4 * n))
-        self.places, self.place_work, self.edge = array("I"), array("H"), array("I", [0, 0])
-        i, low = 0, (1 << 32) - 1
+        self.places, self.place_work, self.place_before = array("I"), array("H"), array("I")
+        self.edge = array("I", [0, 0])
+        i = 0
         while i < len(found):
-            h, j = found[i] >> 48, i
-            while j < len(found) and found[j] >> 48 == h:
+            h, j = found[i] >> 80, i
+            while j < len(found) and found[j] >> 80 == h:
                 j += 1
             # The hash only gathers candidates. The words themselves decide.
             same = {}
             for x in found[i:j]:
-                p = x & low
-                same.setdefault(keys[p:p + SHORT].tobytes(), []).append(((x >> 32 & 0xFFFF) - 1, p))
+                p = x & LOW
+                same.setdefault(keys[p:p + SHORT].tobytes(), []).append(((x >> 64 & 0xFFFF) - 1, x >> 32 & LOW, p))
             for members in same.values():
                 if members[0][0] != members[-1][0]:
                     g = len(self.edge) - 1
-                    for w, p in members:
+                    for w, before, p in members:
                         self.group[p] = g
                         self.places.append(p)
                         self.place_work.append(w)
+                        self.place_before.append(before)
                     self.edge.append(len(self.places))
             i = j
 
     def _number_long(self):
-        """The same for twelve words. Twelve words agree when the sevens at 0 and at 5 do."""
+        """The same for twelve words, sorted by the word before them and then by work. Twelve words agree when the
+        sevens at 0 and at 5 do."""
         group, start, step, found = self.group, self.start, LONG - SHORT, []
         for r in range(len(start) - 1):
             w = self.s.t.work[r]
             for p in range(start[r], start[r + 1] - LONG + 1):
                 if group[p] and group[p + step]:
-                    found.append((((group[p] << 32) | group[p + step]) << 48) | (w << 32) | p)
+                    found.append((((group[p] << 32) | group[p + step]) << 80) | (self.before(p) << 48) | (w << 32) | p)
         found.sort()
         self.long = array("I", bytes(4 * len(self.keys)))
-        self.long_places, self.long_work, self.long_edge = array("I"), array("H"), array("I", [0, 0])
-        i, low = 0, (1 << 32) - 1
+        self.long_places, self.long_work, self.long_before = array("I"), array("H"), array("I")
+        self.long_edge = array("I", [0, 0])
+        i = 0
         while i < len(found):
-            h, j = found[i] >> 48, i
-            while j < len(found) and found[j] >> 48 == h:
+            h, j = found[i] >> 80, i
+            while j < len(found) and found[j] >> 80 == h:
                 j += 1
-            if found[i] >> 32 != found[j - 1] >> 32:
+            if len({x >> 32 & 0xFFFF for x in found[i:j]}) > 1:
                 g = len(self.long_edge) - 1
                 for x in found[i:j]:
-                    self.long[x & low] = g
-                    self.long_places.append(x & low)
+                    self.long[x & LOW] = g
+                    self.long_places.append(x & LOW)
                     self.long_work.append(x >> 32 & 0xFFFF)
+                    self.long_before.append(x >> 48 & LOW)
                 self.long_edge.append(len(self.long_places))
             i = j
+
+    def of_work(self, p, w):
+        """The range in self.places of the places where work w has the same seven words as p."""
+        lo, hi = self.edge[self.group[p]], self.edge[self.group[p] + 1]
+        return bisect_left(self.place_work, w, lo, hi), bisect_right(self.place_work, w, lo, hi)
+
+    def beginnings(self, p, lo, hi, before, places):
+        """Those of the places lo to hi with which a run begins at p, because the word before them is another one."""
+        own = self.before(p)
+        if not own:
+            return places[lo:hi]
+        return places[lo:bisect_left(before, own, lo, hi)] + places[bisect_right(before, own, lo, hi):hi]
 
     # Runs between two places
 
@@ -165,45 +197,88 @@ class Runs:
         r = self.record_of[p]
         return self.start[r], self.start[r + 1]
 
-    def before(self, p):
-        """The word before p, or a number of its own at the head of a record. Where it differs, a run begins."""
-        return self.keys[p - 1] if p > self.start[self.record_of[p]] else -1 - p
-
     def length(self, p, q, known):
         keys, a, b, n = self.keys, self.ends(p)[1], self.ends(q)[1], known
         while p + n < a and q + n < b and keys[p + n] == keys[q + n]:
             n += 1
         return n
 
-    def _on(self, a, b, step):
-        """The blocks with which a run goes on after the words a and b, forwards (1) or backwards (-1)."""
-        keys, out = self.keys, []
+    def _next(self, a, b, step):
+        """The block with which a run goes on after the words a and b, forwards (1) or backwards (-1), or None."""
+        keys = self.keys
         (la, ha), (lb, hb) = self.ends(a), self.ends(b)
-        enda, endb = (ha, hb) if step > 0 else (la - 1, lb - 1)
-        while True:
-            for da, db in SHIFTS:
-                i, j, first, agree = a + step * (1 + da), b + step * (1 + db), 0, 0
-                for k in range(LOOK):
-                    x, y = i + step * k, j + step * k
-                    if (x - enda) * step >= 0 or (y - endb) * step >= 0:
-                        break
-                    if keys[x] == keys[y]:
-                        if not agree:
-                            first = k
-                        agree += 1
-                if agree >= AGREE:
-                    a, b, n = i + step * first, j + step * first, 1
-                    while ((a + step - enda) * step < 0 and (b + step - endb) * step < 0
-                           and keys[a + step] == keys[b + step]):
-                        a, b, n = a + step, b + step, n + 1
-                    out.append((a - n + 1, b - n + 1, n) if step > 0 else (a, b, n))
-                    break
-            else:
-                return out
+        if step > 0:
+            one, two = keys[a + 1:min(a + 1 + AHEAD, ha)], keys[b + 1:min(b + 1 + AHEAD, hb)]
+        else:
+            one, two = keys[max(a - AHEAD, la):a][::-1], keys[max(b - AHEAD, lb):b][::-1]
+        for da, db in SHIFTS:
+            same = list(map(eq, one[da:da + LOOK], two[db:db + LOOK]))
+            if sum(same) >= AGREE:
+                first = 1 + same.index(True)
+                a, b, n = a + step * (da + first), b + step * (db + first), 1
+                if step > 0:
+                    return a, b, self.length(a, b, n)
+                while a > la and b > lb and keys[a - 1] == keys[b - 1]:
+                    a, b, n = a - 1, b - 1, n + 1
+                return a, b, n
+        return None
 
-    def followed(self, p, q, n):
-        """The run of n words at p and q with all it goes on with, in the order of the text."""
-        return self._on(p, q, -1)[::-1] + [(p, q, n)] + self._on(p + n - 1, q + n - 1, 1)
+    @staticmethod
+    def _far_end(block, step):
+        """The words of a block from which a run is followed further in this direction."""
+        p, q, n = block
+        return (p + n - 1, q + n - 1) if step > 0 else (p, q)
+
+    def _on(self, a, b, step):
+        """All the blocks with which a run goes on after the words a and b, one after the other."""
+        out = []
+        while True:
+            block = self._next(a, b, step)
+            if block is None:
+                return out
+            out.append(block)
+            a, b = self._far_end(block, step)
+
+    @staticmethod
+    def _behind(block, x, y):
+        """The first pair of words of a block that stands behind the word of saying at x in one text or y in the
+        other, or None."""
+        p, q, n = block
+        skip = max(0, min(x - p, y - q) + 1)
+        return (p + skip, q + skip) if skip < n else None
+
+    def _reach(self, a, b, step):
+        """(last word, the partner's last word, start) of what a run goes on with after the words a and b.
+
+        start is the first pair of words on this way, as the run is read, that stands behind a word of saying, or
+        None. Forwards it is meant for a run in which nothing has been said up to a and b.
+        Where a run goes from two words does not depend on where it came from. So the answer is remembered for every
+        pair on the way, and the next run that comes along here need not take the same steps again.
+        """
+        kind = "after" if step > 0 else "before"
+        known, way, said = self.memo[kind], [], self.next_said
+        if len(known) >= KEEP[kind]:
+            known.clear()
+        name = a << 32 | b
+        while name not in known:
+            block = self._next(a, b, step)
+            if block is None:
+                known[name] = a, b, None
+            else:
+                way.append((name, block))
+                a, b = self._far_end(block, step)
+                name = a << 32 | b
+        answer = known[name]
+        for name, block in reversed(way):
+            c, d, start = answer
+            if step > 0:                                   # the block is read before all that is known
+                start = self._behind(block, said[name >> 32], said[name & LOW])
+            else:                                          # it is read after it, in a run that begins with c and d
+                start = None if start else self._behind(block, said[c], said[d])
+            if start:
+                answer = c, d, start
+            known[name] = answer
+        return answer
 
     # Words of saying
 
@@ -211,34 +286,24 @@ class Runs:
         """Is there a word of saying among the eight words before the word at p?"""
         return bool(self.s.near_said[self.token[p]])
 
-    def open_blocks(self, blocks):
-        """The parts of a followed run, seven words long at least, that no word of saying introduces in either text."""
-        p, q, _ = blocks[0]
-        if self.introduced(p) or self.introduced(q):
-            return []
-        a, b, out = self.next_said[p], self.next_said[q], []
-        for p, q, n in blocks:
-            free = min(n, a - p, b - q)
-            if free >= SHORT:
-                out.append((p, q, free))
-            if free < n:
-                break
-        return out
+    def free(self, p, q, n):
+        """How many words of a run, from its first on, does no word of saying introduce in either text?"""
+        a, b, _ = self._reach(p, q, -1)
+        if self.introduced(a) or self.introduced(b):
+            return 0
+        return max(0, min(n, self.next_said[a] - p, self.next_said[b] - q))
 
-    def said_part(self, blocks):
-        """((first, last) in one text, (first, last) in the other) of what a word of saying introduces, or None."""
-        (p, q, _), (x, y, n) = blocks[0], blocks[-1]
-        last = x + n - 1, y + n - 1
-        if not (self.introduced(p) or self.introduced(q)):
-            a, b = self.next_said[p], self.next_said[q]
-            for p, q, n in blocks:
-                skip = min(a - p, b - q) + 1
-                if skip < n:
-                    p, q = p + max(0, skip), q + max(0, skip)
-                    break
-            else:
+    def said_part(self, p, q, n):
+        """((first, last) in one text, (first, last) in the other) of what a word of saying introduces in the followed
+        run, or None."""
+        a, b, start = self._reach(p, q, -1)
+        c, d, later = self._reach(p + n - 1, q + n - 1, 1)
+        if not (self.introduced(a) or self.introduced(b)):
+            start = start or self._behind((p, q, n), self.next_said[a], self.next_said[b]) or later
+            if start is None:
                 return None
-        return (p, last[0]), (q, last[1])
+            a, b = start
+        return (a, c), (b, d)
 
     # Two works as a whole
 
@@ -262,33 +327,21 @@ class Runs:
             memo[name] = value
         return memo[name]
 
-    def partners(self, p, w):
-        """Places in work w with the same seven words as p."""
-        lo, hi = self.edge[self.group[p]], self.edge[self.group[p] + 1]
-        i = bisect_left(self.place_work, w, lo, hi)
-        while i < hi and self.place_work[i] == w:
-            yield self.places[i]
-            i += 1
+    def pair(self, w1, w2):
+        """Two works in a fixed order, the one with fewer shared places first. Where a word more could be skipped in
+        either text, following depends on which comes first. So both directions are answered from the same side."""
+        return tuple(sorted((w1, w2), key=lambda w: (len(self._shared(w)), w)))
 
-    def between(self, w1, w2):
-        """Every followed run of seven words or more that two works share, once. Places of w1 come first.
-
-        The search always starts from the same one of the two, whichever is named first, so that both directions
-        give the same runs."""
-        turn, seen = (len(self._shared(w1)), w1) > (len(self._shared(w2)), w2), set()
-        a, b = (w2, w1) if turn else (w1, w2)
-        for p in self._shared(a):
-            for q in self.partners(p, b):
-                if self.before(p) != self.before(q):
-                    blocks = self.followed(p, q, self.length(p, q, SHORT))
-                    if tuple(blocks) not in seen:
-                        seen.add(tuple(blocks))
-                        yield [(q, p, n) for p, q, n in blocks] if turn else blocks
+    def between(self, first, second):
+        """Every run of seven words or more that two works share: (place in one, place in the other, length)."""
+        for p in self._shared(first):
+            for q in self.beginnings(p, *self.of_work(p, second), self.place_before, self.places):
+                yield p, q, self.length(p, q, SHORT)
 
     def unannounced(self, w1, w2):
         """Do two works share a run of seven words that no word of saying introduces in either of them? (test 3)"""
-        name = (min(w1, w2), max(w1, w2))
-        return self._once("open", name, lambda: any(self.open_blocks(blocks) for blocks in self.between(*name)))
+        return self._once("open", (min(w1, w2), max(w1, w2)), lambda: any(
+            self.free(*run) >= SHORT for run in self.between(*self.pair(w1, w2))))
 
     def further(self, w1, w2):
         """The same for a further run (test 2, versions of one text).
@@ -296,24 +349,21 @@ class Runs:
         A run is no further run as far as its words, in either work, belong to something that a word of saying
         introduces between the same two works. So a writer may quote a sentence and then repeat part of it.
         """
-        name = (min(w1, w2), max(w1, w2))
-
         def make():
-            free, said = [], (set(), set())
-            for blocks in self.between(*name):
-                free += self.open_blocks(blocks)
-                part = self.said_part(blocks)
+            pair, said, open_ = self.pair(w1, w2), (set(), set()), False
+            for run in self.between(*pair):
+                open_ = open_ or self.free(*run) >= SHORT
+                part = self.said_part(*run)
                 if part:
                     for held, (first, last) in zip(said, part):
                         held.update(range(first, last + 1))
-            return any(self._uncovered(block, said) >= SHORT for block in free)
+            return open_ and any(self._uncovered(p, q, self.free(p, q, n), said) >= SHORT for p, q, n in self.between(*pair))
 
-        return self._once("further", name, make)
+        return self._once("further", (min(w1, w2), max(w1, w2)), make)
 
     @staticmethod
-    def _uncovered(block, said):
-        """The longest row of words of a block that belong to no introduced part in either text."""
-        p, q, n = block
+    def _uncovered(p, q, n, said):
+        """The longest row among n words of a run that belong to no introduced part in either text."""
         best = row = 0
         for i in range(n):
             row = 0 if p + i in said[0] or q + i in said[1] else row + 1
@@ -325,17 +375,23 @@ class Runs:
         if not self.touched[i]:
             return False
         x = bisect_left(self.token, i)
-        first = max(self.start[self.record_of[x]], x - SHORT + 1)
-        return any(self.group[p] and next(self.partners(p, other), None) is not None
-                   for p in range(first, x + 1))
+        for p in range(max(self.start[self.record_of[x]], x - SHORT + 1), x + 1):
+            if self.group[p]:
+                lo, hi = self.of_work(p, other)
+                if lo < hi:
+                    return True
+        return False
 
     def loosely(self, w1, w2):
         """The words of w1 that lie in a followed run shared with w2, as sorted stretches of places in the texts.
 
         The two directions are two answers: (w1, w2) has the places of w1, (w2, w1) those of w2."""
         def make():
-            merged = []
-            for first, last in sorted((self.token[b[0][0]], self.token[b[-1][0] + b[-1][2] - 1]) for b in self.between(w1, w2)):
+            pair, spans, merged = self.pair(w1, w2), set(), []
+            side = pair.index(w1)
+            for p, q, n in self.between(*pair):
+                spans.add((self._reach(p, q, -1)[side], self._reach(p + n - 1, q + n - 1, 1)[side]))
+            for first, last in sorted((self.token[a], self.token[b]) for a, b in spans):
                 if merged and first <= merged[-1][1]:
                     merged[-1][1] = max(merged[-1][1], last)
                 else:
@@ -384,15 +440,11 @@ class Runs:
 
     def stands_in(self, r, quote):
         """Does record r have twelve words in a row of a quotation?"""
-        lo, hi, w = self.start[r], self.start[r + 1], self.s.t.work[r]
+        lo, hi = self.start[r], self.start[r + 1]
         for p in range(quote["p0"], quote["p1"] - LONG + 2):
             g = self.long[p]
-            if g:
-                a, b = self.long_edge[g], self.long_edge[g + 1]
-                a, b = bisect_left(self.long_work, w, a, b), bisect_right(self.long_work, w, a, b)
-                i = bisect_left(self.long_places, lo, a, b)
-                if i < b and self.long_places[i] < hi:
-                    return True
+            if g and any(lo <= q < hi for q in self.long_places[self.long_edge[g]:self.long_edge[g + 1]]):
+                return True
         return False
 
     def _merge(self, rows, related=lambda row: False):
@@ -427,39 +479,50 @@ class Runs:
                 "source": source and {"record": self.record_of[source[2]], "source_first": token[source[2]],
                                       "source_last": token[source[3]], "words": size(source)}}
 
+    def _rows(self, r):
+        """(every sentence of record r that a partner has, number of runs compared).
+
+        Of the places where one partner has the same words of the sentence, and either says them himself in all or in
+        none, only the lowest is kept. _merge would never use the others."""
+        lo, w, rows, compared = self.start[r], self.s.t.work[r], {}, 0
+        for p in range(lo, self.start[r + 1] - LONG + 1):
+            g = self.long[p]
+            if not g or self.next_said[lo] >= p + HEAD:          # nothing has been said so far
+                continue
+            for q in self.beginnings(p, self.long_edge[g], self.long_edge[g + 1], self.long_before, self.long_places):
+                v = self.s.t.work[self.record_of[q]]
+                if v == w:
+                    continue
+                compared += 1
+                first = self._reach(p, q, -1)[0]
+                if not self.introduced(first) and self.next_said[first] >= first + HEAD:
+                    continue                                     # sentence() would find no word of saying either
+                row = self.sentence(p, q, self.length(p, q, LONG))
+                if row:
+                    name = row[0], row[1], row[4], v
+                    if name not in rows or row < rows[name]:
+                        rows[name] = row
+        return list(rows.values()), compared
+
     def quotations(self):
         """Every quotation of an unrelated work, in page order.
 
         self.versions gets the ones that stand only in works which may be versions of the quoting text, so that
         they can be listed as left out. self.counts tells how much was compared.
         """
-        t, keys, out, self.versions = self.s.t, self.keys, [], []
+        t, out, self.versions = self.s.t, [], []
         compared = largest = 0
         for r in range(t.records):
-            lo, w, rows = self.start[r], t.work[r], set()
-            for p in range(lo, self.start[r + 1] - LONG + 1):
-                g = self.long[p]
-                if not g or self.next_said[lo] >= p + HEAD:      # nothing has been said so far
-                    continue
-                a = self.before(p)
-                for i in range(self.long_edge[g], self.long_edge[g + 1]):
-                    v = self.long_work[i]
-                    if v == w:
-                        continue
-                    q = self.long_places[i]
-                    if q > 0 and keys[q - 1] == a and q > self.start[self.record_of[q]]:
-                        continue
-                    compared += 1
-                    row = self.sentence(p, q, self.length(p, q, LONG))
-                    if row:
-                        rows.add(row)
-            largest = max(largest, len(rows))
-            quotes, over = self._merge(rows, lambda row: self.further(w, t.work[self.record_of[row[2]]]))
+            rows, number = self._rows(r)
+            compared, largest = compared + number, max(largest, len(rows))
+            quotes, over = self._merge(rows, lambda row: self.further(t.work[r], t.work[self.record_of[row[2]]]))
             out += sorted((self._quote(r, *x) for x in quotes), key=lambda x: (x["first"], x["last"]))
             for x in self._merge(over)[0]:
                 if all(2 * common(x[0], y[0]) < min(size(x[0]), size(y[0])) for y in quotes):
                     self.versions.append(self._quote(r, *x))
-        self.counts = {"runs compared for quotations": compared, "most runs in one record": largest,
+        for kind in ("before", "after"):
+            self.memo[kind].clear()
+        self.counts = {"runs compared for quotations": compared, "most sentences of one record": largest,
                        "places of the commonest run of twelve": max(
                            (self.long_edge[g + 1] - self.long_edge[g] for g in range(1, len(self.long_edge) - 1)), default=0)}
         return out

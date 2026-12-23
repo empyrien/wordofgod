@@ -5,6 +5,7 @@ from itertools import combinations, product
 from math import comb
 import re
 import sys
+import tracemalloc
 import unicodedata
 
 from check_base import ONE, SAID, YANI, near, new, pair, runs, same, shared_of, study, test, true
@@ -496,8 +497,7 @@ def shared_runs():
         s, r = pair(left, w[:7])
         same("spacing of و", r.unannounced(0, 1), True)
     s, r = pair(w[:7], w[:3] + ["و"] + w[3:7])
-    same("the standing و is not a word of the run", [r.length(p, next(r.partners(p, 1)), 7)
-                                                    for p in range(len(r.group)) if r.group[p]][0], 7)
+    same("the standing و is not a word of the run", [n for _, _, n in r.between(0, 1)], [7])
     # A word of saying in either text introduces the run, at eight words but not at nine
     for gap, wanted in ((7, False), (8, True)):
         s, r = pair(w[:7], w[:7], lead=[SAID] + I.page(gap, {}, S.Draw("gap", gap)))
@@ -512,6 +512,24 @@ def shared_runs():
     draw = S.Draw("third")
     s, r = runs(I.record("BH00001", w[:7] + I.page(9, {}, draw)), I.record("BH00002", w[:7]), I.record("BH00003", w[10:19]))
     same("blanked for the work that shares it", [r.blank_at(3, 1), r.blank_at(3, 2)], [True, False])
+
+
+def slow_next(r, a, b, step):
+    """Two of the next five words agree, with nothing, one or two words more on either side. Then every agreeing word, one by one."""
+    (la, ha), (lb, hb) = r.ends(a), r.ends(b)
+
+    def agree(x, y):
+        return la <= x < ha and lb <= y < hb and r.keys[x] == r.keys[y]
+
+    for more in ((0, 0), (1, 0), (0, 1), (2, 0), (0, 2)):
+        pairs = [(a + step * (more[0] + k), b + step * (more[1] + k)) for k in range(1, 6)]
+        good = [x for x in pairs if agree(*x)]
+        if len(good) >= 2:
+            block = good[:1]
+            while agree(block[-1][0] + step, block[-1][1] + step):
+                block.append((block[-1][0] + step, block[-1][1] + step))
+            return min(block) + (len(block),)
+    return None
 
 
 @test
@@ -534,6 +552,14 @@ def following():
             q = r.quotations()
             same("one quotation", len(q), 1)
             same("words of the first text {} {}".format(wanted, turned), q[0]["words"], 14 + wanted)
+    # The next block after any two words of texts that are made of few words and so agree often, against a slow count
+    draw, met = S.Draw("following"), Counter()
+    s, r = runs(*[I.record("BH{:05d}".format(k), I.page(40, {}, draw, I.FILLER[:6])) for k in range(6)])
+    for a, b, step in product(range(len(r.keys)), range(0, len(r.keys), 7), (1, -1)):
+        found = r._next(a, b, step)
+        same("next block after {} and {} by {}".format(a, b, step), found, slow_next(r, a, b, step))
+        met[found is None] += 1
+    true("both with and without a next block", min(met.values()) > 100)
 
 
 @test
@@ -642,44 +668,106 @@ def verse_library(seed):
     return pages
 
 
+def small_litanies():
+    """Five texts of 260 words, made of the same four verses."""
+    draw = S.Draw("small litanies")
+    verses, names = I.formulas(4, draw), new(20, 7700)
+    return [I.record("BB{:05d}".format(k), I.litany(260, draw, verses, names, .1)) for k in range(5)]
+
+
+def slow_answers(r, w1, w2):
+    """(unannounced, further, loose stretches of w1) by the letter of the definitions.
+
+    Every two words of the two works are compared, every run of seven words is followed from end to end, and all that
+    belongs to it is judged together. Nothing is remembered."""
+    keys, said, first, second = r.keys, r.next_said, *r.pair(w1, w2)
+    side, open_, covered, spans = (first, second).index(w1), [], (set(), set()), []
+    for a in r.s.members[first]:
+        for b in r.s.members[second]:
+            for p in range(r.start[a], r.start[a + 1]):
+                for q in range(r.start[b], r.start[b + 1]):
+                    if keys[p] != keys[q] or p > r.start[a] and q > r.start[b] and keys[p - 1] == keys[q - 1]:
+                        continue
+                    n = r.length(p, q, 0)
+                    if n < 7:
+                        continue
+                    blocks = r._on(p, q, -1)[::-1] + [(p, q, n)] + r._on(p + n - 1, q + n - 1, 1)
+                    (x, y, _), (c, d, m) = blocks[0], blocks[-1]
+                    end = c + m - 1, d + m - 1
+                    spans.append((r.token[(x, y)[side]], r.token[end[side]]))
+                    begin, i, j = (x, y) if r.introduced(x) or r.introduced(y) else None, said[x], said[y]
+                    if not begin:
+                        for c, d, m in blocks:           # up to the first word of saying, and what follows it
+                            before = min(m, i - c, j - d)
+                            if before >= 7:
+                                open_.append((c, d, before))
+                            if before < m:
+                                break
+                        begin = next(((c + k, d + k) for c, d, m in blocks for k in range(m) if c + k > i or d + k > j), None)
+                    for held, lo, hi in zip(covered, begin or (), end):
+                        held.update(range(lo, hi + 1))
+    held = sorted({i for lo, hi in spans for i in range(lo, hi + 1)})
+    loose = [[i, j] for i, j in zip([i for i in held if i - 1 not in set(held)], [i for i in held if i + 1 not in set(held)])]
+    left = ["".join("x" if p + i in covered[0] or q + i in covered[1] else "." for i in range(n)) for p, q, n in open_]
+    return bool(open_), any("." * 7 in x for x in left), loose
+
+
+def joined(stretches):
+    """Stretches that touch each other as one."""
+    out = []
+    for lo, hi in stretches:
+        if out and lo <= out[-1][1] + 1:
+            out[-1][1] = max(out[-1][1], hi)
+        else:
+            out.append([lo, hi])
+    return out
+
+
 @test
 def remembered_answers():
-    """What is asked about two works does not depend on the direction, on what was asked before, or on eviction."""
-    s, r = runs(*verse_library(0))
-    works = range(len(s.t.works))
-    pairs = [(a, b) for a in works for b in works if a != b]
+    """What is asked about two works is what a slow count gives. It does not depend on the direction, on what was asked
+    before, or on eviction."""
+    met = Counter()
+    for library in (verse_library(0), verse_library(1), small_litanies()):
+        s, r = runs(*library)
+        works = range(len(s.t.works))
+        pairs = [(a, b) for a in works for b in works if a != b]
 
-    def answers(r, pairs):
-        return {(a, b): (r.unannounced(a, b), r.further(a, b), [list(x) for x in r.loosely(a, b)]) for a, b in pairs}
+        def answers(r, pairs):
+            return {(a, b): (r.unannounced(a, b), r.further(a, b), [list(x) for x in r.loosely(a, b)]) for a, b in pairs}
 
-    plain = answers(r, pairs)
-    true("answers of both kinds were met", {x[0] for x in plain.values()} == {x[1] for x in plain.values()} == {True, False})
-    for a, b in pairs:
-        same("both directions", plain[a, b][:2], plain[b, a][:2])
-        lo, hi = s.t.start[s.members[a][0]], s.t.start[s.members[a][-1] + 1]
-        true("the loose stretches are places of the first work", all(lo <= x <= y < hi for x, y in plain[a, b][2]))
-        blank = [i for i in range(lo, hi) if r.blank_at(i, b)]
-        true("and hold every word of an exact run", all(any(x <= i <= y for x, y in plain[a, b][2]) for i in blank))
-    same("four stores apart: one list for each work, and answers for pairs", (
-        sorted(r.places_of), [all(isinstance(name, tuple) for name in r.memo[k]) for k in sorted(r.memo)]), (list(works), [True] * 3))
-    keep = dict(R.KEEP)
-    try:
-        for most in (1, 3):
-            R.KEEP.update(dict.fromkeys(keep, most))
-            small = R.Runs(s)
-            same("asked in another order with {} remembered".format(most), answers(small, pairs[::-1]), plain)
-            true("the bound holds", all(len(x) <= most for x in small.memo.values()) and sorted(small.places_of) == list(works))
-            same("and the quotations stay", small.quotations(), r.quotations())
-    finally:
-        R.KEEP.update(keep)
+        plain = answers(r, pairs)
+        for a, b in pairs:
+            slow = slow_answers(r, a, b)
+            same("slow and fast", (plain[a, b][0], plain[a, b][1], joined(plain[a, b][2])), slow)
+            met.update(("open" if slow[0] else "all said", "further" if slow[1] else "none further"))
+            same("both directions", plain[a, b][:2], plain[b, a][:2])
+            lo, hi = s.t.start[s.members[a][0]], s.t.start[s.members[a][-1] + 1]
+            true("the loose stretches are places of the first work", all(lo <= x <= y < hi for x, y in plain[a, b][2]))
+            blank = [i for i in range(lo, hi) if r.blank_at(i, b)]
+            true("and hold every word of an exact run", all(any(x <= i <= y for x, y in plain[a, b][2]) for i in blank))
+        about_works = ("open", "further", "loose")
+        same("stores apart: one list for each work, and answers for pairs", (
+            sorted(r.places_of), [all(isinstance(name, tuple) for name in r.memo[k]) for k in about_works]), (list(works), [True] * 3))
+        keep = dict(R.KEEP)
+        try:
+            for most in (1, 3):
+                R.KEEP.update(dict.fromkeys(keep, most))
+                small = R.Runs(s)
+                same("asked in another order with {} remembered".format(most), answers(small, pairs[::-1]), plain)
+                true("the bound holds", all(len(small.memo[k]) <= most for k in about_works) and sorted(small.places_of) == list(works))
+                same("and the quotations stay", small.quotations(), r.quotations())
+        finally:
+            R.KEEP.update(keep)
+    true("answers of every kind were met: {}".format(dict(met)), min(met[x] for x in ("open", "all said", "further", "none further")) >= 10)
 
 
 @test
 def slow_and_fast_runs():
-    """Runs of all sizes, stock phrases in many works and small changes. Every pair of words is compared."""
+    """Runs of all sizes, stock phrases in many works, small changes and litanies. Every pair of words is compared."""
     found = versions = related = 0
-    for seed in range(6):
-        s, r = runs(*verse_library(seed))
+    for library in [verse_library(seed) for seed in range(6)] + [small_litanies()]:
+        s, r = runs(*library)
         for size, held in ((7, r.group), (12, r.long)):
             known = {}
             for a in range(s.t.records):
@@ -697,6 +785,32 @@ def slow_and_fast_runs():
         related += left_out
     true("enough to compare: {} quotations, {} runs with possible versions, {} quotations only from them".format(
         found, related, versions), found > 40 and related > 40 and versions > 5)
+
+
+@test
+def litanies():
+    """Two long litanies share very many runs, and each goes on over many verses. Every step is taken about twice, however
+    long the runs are, and the memory grows with the texts, not with the number of runs."""
+    draw, keep, seen = S.Draw("litanies"), dict(R.KEEP), []
+    verses, names = I.formulas(10, draw), new(60, 7700)
+    try:
+        R.KEEP.update(before=5000, after=5000)
+        for size in (5000, 10000):
+            s, r = runs(I.record("BB00001", I.litany(size, draw, verses, names)), I.record("BB00002", I.litany(size // 2, draw, verses, names)))
+            tracemalloc.start()
+            quotes = r.quotations()
+            peak = tracemalloc.get_traced_memory()[1]
+            tracemalloc.stop()
+            true("they quote each other", len(quotes) + len(r.versions) > 0)
+            shared, steps, real = sum(1 for _ in r.between(0, 1)), [], r._next
+            r.memo["further"].clear()
+            r._next = lambda *place: steps.append(1) or real(*place)
+            r.quotations()
+            seen.append((shared, len(steps) / (shared + r.counts["runs compared for quotations"]), peak))
+    finally:
+        R.KEEP.update(keep)
+    (few, one, small), (many, two, large) = seen
+    true("shared runs, steps for each, memory: {}".format(seen), many > 5 * few and max(one, two) < 4 and large < 2 * small)
 
 
 # Test 2

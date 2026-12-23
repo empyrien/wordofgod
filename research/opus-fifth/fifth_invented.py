@@ -41,6 +41,28 @@ def record(pin, words, work=None, language="Ara"):
     return pin, work or pin, language, list(enumerate(text, 1))
 
 
+def formulas(number, draw, filler=FILLER):
+    """Set formulas of 12 to 30 words with two or three places for a name (None)."""
+    out = []
+    for _ in range(number):
+        out.append([filler[draw.below(len(filler))] for _ in range(12 + draw.below(19))])
+        for _ in range(2 + draw.below(2)):
+            out[-1][draw.below(len(out[-1]))] = None
+    return out
+
+
+def litany(length, draw, verses, names, said=.05):
+    """Verses in which only a name changes, as in a book of divine names. A formula stands in rows of five to 24 verses,
+    and a word of saying before one verse in twenty."""
+    out = []
+    while len(out) < length:
+        verse = verses[draw.below(len(verses))]
+        for _ in range(5 + draw.below(20)):
+            name = names[draw.below(len(names))]
+            out += [SAID] * (draw.random() < said) + [w or name for w in verse]
+    return out[:length]
+
+
 def glossary(words, pin="BH90000", length=60000):
     """A long record of another work that has every word once, so that the words can be telling.
 
@@ -143,8 +165,9 @@ def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
     own favourite words and two of 300 subjects that others share, and stock phrases, verses and explanation
     words are strewn in generously. Shared subjects are what makes test 3 slow. What makes quotations slow are
     sentences that stand in very many places: one verse is quoted in about 1,200 records, and three closing formulas
-    stand in about 1,000 records each."""
-    rnd = random.Random(seed)
+    stand in about 1,000 records each. The four longest records of the first author begin with litanies of 10,000 to
+    80,000 words, made of the same verses, which share millions of runs."""
+    rnd, draw = random.Random(seed), S.Draw("full size", seed)
     types = 160000
     names = [word(n) for n in range(types)]
     weights = list(accumulate(1 / (n + 2.7) for n in range(types)))
@@ -158,6 +181,11 @@ def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
         big = sum(sizes)
         sizes = [max(20, int(total * s / big)) for s in sizes]
         sizes[0] += max(0, total - sum(sizes))
+        litanies = {}
+        if author == "BB":
+            verses_ = formulas(20, draw, names[:COMMON])
+            for k, length in zip(sorted(range(number), key=lambda k: -sizes[k]), (80000, 40000, 20000, 10000)):
+                litanies[k] = litany(min(length, sizes[k]), draw, verses_, names[3000:3361])
         for k, size in enumerate(sizes):
             text = rnd.choices(names, cum_weights=weights, k=size)
             topic = rnd.choices(names, cum_weights=weights, k=max(10, size // 25))
@@ -183,6 +211,7 @@ def full_size(seed=5, authors=(("BB", 651, 1639670), ("BH", 11661, 4516307))):
                     text[at:at + 21] = [SAID] + famous[0 if u < .1 else 1 if u < .12 else 2]
                 if rnd.random() < .25:
                     text[size - 20:size] = closings[rnd.randrange(3)]
+            text[:len(litanies.get(k, ()))] = litanies.get(k, ())
             text = " ".join(text[:size]).split()[:size]
             cuts = [text[i:i + 120] for i in range(0, len(text), 120)]
             yield record("{}{:05d}".format(author, k + 1), cuts, language=LANGUAGES[k % 3])

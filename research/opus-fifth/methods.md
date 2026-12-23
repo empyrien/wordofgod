@@ -90,7 +90,7 @@ Places count from 1 inside a record, in the words of the project’s `normalize(
 **Quotations**
 
 - Twelve words must agree in a row. Then the run is followed both ways, with up to two words more on either side. A و never breaks a run and is not counted in it.
-- If words of saying stand among the first eight words of the run, the quotation begins after the last of them that leaves twelve words in a row.
+- The word of saying stands within the eight words before the run, or among the first eight words of the run itself. In the second case the quotation begins after it, if twelve words in a row still agree there. Of several, the last such word counts.
 - Overlapping runs of one record are one quotation if they share half of the shorter one. The longest sets its bounds.
 - The source is the longest match that has at least half of the sentence, with no word of saying before it or among its own first eight words. Then the lowest number. Every partner is compared, however many there are.
 - A possible version of the quoting text can be neither partner nor source. A quotation found only in such texts is listed as left out.
@@ -181,7 +181,7 @@ Please check these before `freeze`.
 `check.py` needs a little over a minute. It covers every limit on both sides, recounts tests 1 to 3 and the quotations with slow programs written from the plan, compares each chance with a full count of all cases, and holds the examples of the sixteen reviewers. It runs all sixteen stages twice, with the records in another order, and compares every file. Two runs must print the same digest. It covers the programs, the plan and this file too, so any edit changes it.
 
 - `check.py --large` drives three invented libraries of 480 works through the real gates. With the effects in place the result is “supported”, without them “against”. In the third, explanations read on so strongly that the planted check of test 2 fails, and the test stays undecided.
-- `check.py --timing` runs every stage on 12,312 invented records with 6.16 million words, plus a third author. It takes about seven minutes and at most 1.2 GB in one process. The limit of 100 works therefore stays.
+- `check.py --timing` runs every stage on 12,312 invented records with 6.16 million words, plus a third author. One verse stands in more than a thousand records, and four records begin with litanies of up to 80,000 words, in which only a name changes from verse to verse. It takes about nine minutes and at most 1.3 GB, with all stages one after the other in one process. A real run starts a new process for each stage. The largest is the census, and alone it needed 1.05 GB. The limit of 100 works therefore stays.
 - `check.py --show` prints samples of the prompts and results.
 
 ## Known weaknesses
