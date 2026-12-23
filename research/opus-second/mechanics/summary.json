@@ -1,0 +1,241 @@
+{
+ "checks": {
+  "invented_text": "every known answer came out",
+  "other_pairings": "none of the other 96 joins the two letters at the end of a word or passes 9",
+  "short_route": "the cut of pairing 11 is the same from the saved paragraphs and the whole panel",
+  "unedited": "pairing 28 returned its saved passages from the whole panel"
+ },
+ "level": 22,
+ "line": 9,
+ "only_this_link": {
+  "copies": 0,
+  "crossings": 17,
+  "passages": 17,
+  "repeats": 0,
+  "set_phrases": 0,
+  "words_with_more_twins": 269278
+ },
+ "pairings": {
+  "11": {
+   "as_run": {
+    "copies": 0,
+    "crossings": 139,
+    "passages": 139,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 286811
+   },
+   "cut": {
+    "copies": 0,
+    "crossings": 1,
+    "passages": 1,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 0
+   },
+   "his_and_my": {
+    "copies": 0,
+    "crossings": 18,
+    "passages": 18,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 330663
+   },
+   "phrases": {
+    "gained_by_each_phrase": [
+     6,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3
+    ],
+    "held": 38,
+    "left": 101,
+    "passages": 139
+   },
+   "root_letters": {
+    "copies": 0,
+    "crossings": 6,
+    "passages": 6,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 404165
+   }
+  },
+  "16": {
+   "as_run": {
+    "copies": 0,
+    "crossings": 100,
+    "passages": 100,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 292011
+   },
+   "cut": {
+    "copies": 0,
+    "crossings": 1,
+    "passages": 1,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 0
+   },
+   "his_and_my": {
+    "copies": 0,
+    "crossings": 11,
+    "passages": 11,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 351696
+   },
+   "phrases": {
+    "gained_by_each_phrase": [
+     6,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "held": 33,
+    "left": 67,
+    "passages": 100
+   },
+   "root_letters": {
+    "copies": 0,
+    "crossings": 3,
+    "passages": 3,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 396201
+   }
+  },
+  "28": {
+   "as_run": {
+    "copies": 0,
+    "crossings": 105,
+    "passages": 105,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 294729
+   },
+   "cut": {
+    "copies": 0,
+    "crossings": 2,
+    "passages": 2,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 0
+   },
+   "his_and_my": {
+    "copies": 0,
+    "crossings": 16,
+    "passages": 16,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 327144
+   },
+   "phrases": {
+    "gained_by_each_phrase": [
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3
+    ],
+    "held": 35,
+    "left": 70,
+    "passages": 105
+   },
+   "root_letters": {
+    "copies": 0,
+    "crossings": 3,
+    "passages": 3,
+    "repeats": 0,
+    "set_phrases": 0,
+    "words_with_more_twins": 355235
+   }
+  }
+ },
+ "predictions": {
+  "cut": {
+   "against_me": "more than 9 in any",
+   "expected": "at most 9 in each, and 95% of the 344 gone",
+   "found": [
+    1,
+    1,
+    2
+   ],
+   "result": "as expected"
+  },
+  "his_and_my": {
+   "against_me": "9 or fewer in at least two",
+   "expected": "more than 9 in at least two",
+   "found": [
+    18,
+    11,
+    16
+   ],
+   "result": "as expected"
+  },
+  "only_this_link": {
+   "against_me": "9 or fewer",
+   "expected": "10 to 100",
+   "found": 17,
+   "result": "as expected"
+  },
+  "phrases_left": {
+   "against_me": "at most 9 in each",
+   "expected": "more than 9 in each",
+   "found": [
+    101,
+    67,
+    70
+   ],
+   "result": "as expected"
+  },
+  "phrases_share": {
+   "against_me": "less than a quarter in each",
+   "expected": "at least half in each",
+   "found": [
+    38,
+    33,
+    35
+   ],
+   "result": "undecided"
+  },
+  "root_letters": {
+   "against_me": "half the original count or more in at least two",
+   "expected": "at most 9 in at least two",
+   "found": [
+    6,
+    3,
+    3
+   ],
+   "result": "as expected"
+  }
+ },
+ "program": {
+  "corpus.py": "f790655c60d77bfa8ada925bf6883b657581f5149b4a4df541f25d53df434122",
+  "mechanics-plan.md": "05f30ed2d73d43b666a48ef21c58294ee3c15b626dcb5af2cdb930a8abdba311",
+  "mechanics.py": "44b6d0298e4f28da12c5570a7a753fe8bb6354394e172221c09b4f44a03989e5",
+  "rule.py": "85e6df928704c0a84ed0eb1bc34ee80d5cd258db4265beb58d586aa721dac363",
+  "study.py": "1250fc29b61cd0256092855b3068982f67896a2fce1613cea5c19faccfb3e4f0"
+ },
+ "reading": {
+  "inflection_stands": true,
+  "only_your_and_his": false,
+  "recurring_phrases_are_enough": false,
+  "structural_explanation": "rejected"
+ }
+}

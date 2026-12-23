@@ -60,3 +60,22 @@ We gave all 99 invented alphabets exactly the grammatical choices available to t
 The real paragraph count lost its exceptional standing when the grammatical options were equalized. The difference is particularly clear for the Báb. The real result still spans more families than most controls. Its breadth is a reason to check genre and related formulae. It is not an independent confirmation. Almost every real paragraph relied on grammatical changes under the original conditions, and the controls were chosen to resemble the real lexical opportunities alone.
 
 The [ranks](shared-grammar/rank.csv), [individual counts](shared-grammar/counts.csv) and [8,954 sets of positions](shared-grammar/positions.csv) come from the recomputation. The real alphabet is map 0. The programs check that all original real crossings agree, that removing the grammatical options can never add a paragraph, and that the recomputed paths meet the lexical, endpoint, position and score rules. For each crossing they also check the first possible end without relying on the search bound. The complete paths and the shorter tables reproduced byte for byte under Python 3.9 and 3.12. The [digest](shared-grammar/paths.sha256) covers the complete table including the words.
+
+## Why three controls behaved so differently
+
+Claude’s [follow-up experiment](mechanics.md) removed the link between final ك and ه in three invented maps. Those maps supplied 344 of the original 483 control passages. Four remained after the intervention. The comparison with many more possible root-letter changes added few passages, while replacing the link with one involving ي gave a partial recovery. This points to the importance of particular endings. The intervention distinguishes letter choices. A morphological analysis would still be needed to call each change a pronoun. The [numerical report](mechanics/summary.json) retains the six predictions including the undecided one.
+
+The [independent program](suffix_review.py) reconstructs all 99 maps and traces the changes in those 344 passages. The code finds 340 that use at least one direct swap of the final two letters with everything else in the word unchanged. The count of passages involving a lexical change of that kind is 337. The [tables](endings.json) include both directions of the change.
+
+| Map | All substitutions | Direct final swap | Of these, classified lexical | Of these lexical swaps, three-letter words |
+|---|---:|---:|---:|---:|
+| 11 | 1,545 | 1,052 | 381 | 98 |
+| 16 | 1,053 | 768 | 313 | 82 |
+| 28 | 1,151 | 818 | 324 | 89 |
+| All | 3,749 | 2,638 | 1,018 | 269 |
+
+The mechanical affix test cannot strip an ending if that would leave fewer than three letters. In particular these 269 short cases are all treated as lexical changes. Among *all* changes of any kind in the three maps, 2,638/3,749 are the direct final swap. Among changes classed as lexical, 1,018/1,840 are. These counts weight passages rather than unique phrases or words.
+
+The version allowing just this one link searches only the 60 paragraphs in the intersection of the three raw crossing lists. As a check, a separate implementation considered every paragraph from the beginning, rebuilt the allowed alternative words and searched without the original bound. It confirmed that the 17 raw crossings occur in the intersection and that all 17 survive the filters. The six maps that join these letters only inside a word never exceed four passages each. The independent greedy phrase check agrees on every step. Nine phrases per map cover 38, 33 and 35 passages respectively. Even that coverage leaves many passages, though it says little about a longer list of individually less common formulae.
+
+The comparison was prompted by the three largest results. The numerical differences refer to their behavior here. They do not measure the probability that the original alphabet would arise by chance.
