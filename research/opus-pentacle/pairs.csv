@@ -1,0 +1,19 @@
+pair,region,expected,first_id,first_status,first_word,second_id,second_status,second_word,result
+AB,head,الله,7ecd653ed,none,-,df390355c,none,-,unresolved
+AB,center,محمد,45fe473ee,tentative,محمد,01a97a507,tentative,محمد,unresolved
+AB,left,فاطمة,f0bdef056,unclear,-,e5375044a,unclear,-,unresolved
+AB,right,علي,99307cc15,clear,علي,303f91ac2,clear,علي,match
+AB,lower left,حسين,8fe857bbb,unclear,-,7476ff95d,unclear,-,unresolved
+AB,lower right,حسن,aa2abe5f9,unclear,-,eae76e105,unclear,-,unresolved
+CD,head,الله,1aae29619,unclear,-,199ee2faf,unclear,-,unresolved
+CD,center,محمد,fc928d9d4,unclear,-,3c0498a0e,unclear,-,unresolved
+CD,left,فاطمة,81cb5fe4b,unclear,-,6fcaaea8e,unclear,-,unresolved
+CD,right,علي,ed50ff2fc,unclear,-,ed1683fae,unclear,-,unresolved
+CD,lower left,حسين,3dc1b6b6d,unclear,-,8a7b1ca1f,unclear,-,unresolved
+CD,lower right,حسن,6d0eb8e3b,unclear,-,d4bb384e1,unclear,-,unresolved
+EF,head,الله,90f73d291,none,-,b735fe8c0,none,-,unresolved
+EF,center,محمد,6d3b8caec,tentative,محمد,778c59ee2,tentative,محمد,unresolved
+EF,left,فاطمة,def066afe,clear,فاطمة,2466cf8de,clear,فاطمة,match
+EF,right,علي,28620a42a,tentative,علی,1e742b640,tentative,علي,unresolved
+EF,lower left,حسين,986abb2b8,unclear,-,bb92cee28,unclear,-,unresolved
+EF,lower right,حسن,056639918,unclear,-,7f5e84264,unclear,-,unresolved
