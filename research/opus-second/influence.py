@@ -91,9 +91,11 @@ def fixed(less, card, details=False):
     return (main_score, gain, *minimum), trace
 
 
-def search(less, card):
+def search(less, card, verify_original=None):
     """Apply the original paragraph rule using independently assembled options and counts."""
     from rule import profile, extend
+    if verify_original is None:
+        verify_original = len(less.cut) == 1
     audit = less.audit
     p = card["paragraph"]
     a, b = audit.rows[p][:2]
@@ -123,7 +125,7 @@ def search(less, card):
                     normalized=" ".join(audit.names[x] for x in hit["words"]))
     result = {"first": spell(first), "best": spell(best)}
     if first:
-        if len(less.cut) == 1:
+        if verify_original:
             assert a + first["start"] == card["first"] and first["words"] == card["words"]
             assert first["score"] == card["score"] and first["changed"] == card["changed"]
         j = first["end"] + 1
@@ -135,9 +137,9 @@ def search(less, card):
                 result["next"] = {"missing_at_word": last + 1}
             else:
                 result["next"] = dict(gain=extra["score"], normalized=" ".join(audit.names[x] for x in extra["words"]))
-                if len(less.cut) == 1:
+                if verify_original:
                     assert extra["words"] == card["next"]["words"] and extra["score"] == card["next"]["gain"]
-    if len(less.cut) == 1:
+    if verify_original:
         assert first and result.get("next", {}).get("gain") == card["next"]["gain"]
     return result
 
