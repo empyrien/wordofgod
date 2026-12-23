@@ -1,0 +1,439 @@
+{
+ "banned": [
+  "BB00001",
+  "BB00002",
+  "BB00003",
+  "BB00004",
+  "BB00005",
+  "BB00007",
+  "BB00008",
+  "BB00009",
+  "BB00010",
+  "BB00011",
+  "BB00012",
+  "BB00014",
+  "BB00015",
+  "BB00016",
+  "BB00017",
+  "BB00018",
+  "BB00019",
+  "BB00021",
+  "BB00023",
+  "BB00027",
+  "BB00028",
+  "BB00029",
+  "BB00031",
+  "BB00035",
+  "BB00036",
+  "BB00037",
+  "BB00038",
+  "BB00039",
+  "BB00041",
+  "BB00042",
+  "BB00044",
+  "BB00045",
+  "BB00050",
+  "BB00053",
+  "BB00055",
+  "BB00060",
+  "BB00062",
+  "BB00075",
+  "BB00078",
+  "BB00083",
+  "BB00088",
+  "BB00090",
+  "BB00091",
+  "BB00098",
+  "BB00100",
+  "BB00103",
+  "BB00105",
+  "BB00110",
+  "BB00111",
+  "BB00113",
+  "BB00116",
+  "BB00117",
+  "BB00118",
+  "BB00124",
+  "BB00131",
+  "BB00137",
+  "BB00147",
+  "BB00149",
+  "BB00156",
+  "BB00159",
+  "BB00161",
+  "BB00165",
+  "BB00168",
+  "BB00169",
+  "BB00180",
+  "BB00183",
+  "BB00188",
+  "BB00195",
+  "BB00200",
+  "BB00203",
+  "BB00206",
+  "BB00215",
+  "BB00218",
+  "BB00220",
+  "BB00224",
+  "BB00230",
+  "BB00231",
+  "BB00234",
+  "BB00243",
+  "BB00246",
+  "BB00259",
+  "BB00264",
+  "BB00265",
+  "BB00281",
+  "BB00284",
+  "BB00287",
+  "BB00296",
+  "BB00308",
+  "BB00319",
+  "BB00326",
+  "BB00328",
+  "BB00335",
+  "BB00337",
+  "BB00350",
+  "BB00360",
+  "BB00380",
+  "BB00382",
+  "BB00396",
+  "BB00404",
+  "BB00406",
+  "BB00408",
+  "BB00413",
+  "BB00431",
+  "BB00441",
+  "BB00449",
+  "BB00452",
+  "BB00453",
+  "BB00459",
+  "BB00506",
+  "BB00658",
+  "BB00665",
+  "BB00673",
+  "BB00682",
+  "BB00687",
+  "BH00001",
+  "BH00011",
+  "BH00013",
+  "BH00014",
+  "BH00016",
+  "BH00031",
+  "BH00033",
+  "BH00040",
+  "BH00042",
+  "BH00044",
+  "BH00057",
+  "BH00061",
+  "BH00067",
+  "BH00069",
+  "BH00072",
+  "BH00074",
+  "BH00075",
+  "BH00087",
+  "BH00091",
+  "BH00093",
+  "BH00103",
+  "BH00112",
+  "BH00140",
+  "BH00158",
+  "BH00174",
+  "BH00177",
+  "BH00189",
+  "BH00206",
+  "BH00217",
+  "BH00223",
+  "BH00250",
+  "BH00264",
+  "BH00281",
+  "BH00289",
+  "BH00290",
+  "BH00333",
+  "BH00348",
+  "BH00375",
+  "BH00382",
+  "BH00385",
+  "BH00426",
+  "BH00496",
+  "BH00516",
+  "BH00552",
+  "BH00584",
+  "BH00585",
+  "BH00601",
+  "BH00631",
+  "BH00647",
+  "BH00654",
+  "BH00755",
+  "BH00916",
+  "BH00985",
+  "BH01066",
+  "BH01086",
+  "BH01246",
+  "BH01408",
+  "BH01410",
+  "BH01469",
+  "BH01498",
+  "BH01504",
+  "BH01551",
+  "BH01616",
+  "BH02101",
+  "BH02266",
+  "BH02280",
+  "BH02319",
+  "BH02387",
+  "BH02440",
+  "BH02750",
+  "BH02807",
+  "BH02974",
+  "BH03540",
+  "BH03654",
+  "BH03776",
+  "BH03881",
+  "BH03941",
+  "BH04102",
+  "BH04353",
+  "BH04374",
+  "BH04436",
+  "BH04466",
+  "BH04648",
+  "BH04705",
+  "BH04922",
+  "BH04955",
+  "BH05635",
+  "BH05779",
+  "BH06623",
+  "BH06878",
+  "BH06922",
+  "BH07196",
+  "BH07374",
+  "BH08318",
+  "BH11537",
+  "BH11633",
+  "BH11871"
+ ],
+ "counts": {
+  "author": 441,
+  "distinct": 4176002,
+  "edge": 24143,
+  "eligible BB": 156,
+  "eligible BH": 8300,
+  "exactly twice": 99059,
+  "family": 37181,
+  "positions": 4448232,
+  "previous": 913,
+  "same": 185,
+  "short": 27740
+ },
+ "literal": {
+  "all_candidates": {
+   "BB": {
+    "counts": {
+     "neither": 156
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 1,
+    "n": 156,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "neither": 8298,
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 8,
+    "n": 8300,
+    "p": 0.5
+   },
+   "all": {
+    "counts": {
+     "neither": 8454,
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 9,
+    "n": 8456,
+    "p": 0.5
+   }
+  },
+  "enough": false,
+  "kept": {
+   "BB": {
+    "counts": {},
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 0,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 1,
+    "n": 2,
+    "p": 0.5
+   },
+   "all": {
+    "counts": {
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 1,
+    "n": 2,
+    "p": 0.5
+   }
+  },
+  "old": {
+   "BB": {
+    "counts": {
+     "neither": 32
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 32,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "neither": 32
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 32,
+    "p": 1.0
+   },
+   "all": {
+    "counts": {
+     "neither": 64
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 64,
+    "p": 1.0
+   }
+  },
+  "passed": false,
+  "ranking": [
+   "487ae2e5dd7cef66583e82971306299c5118ffb553a67b7709deba5e6d771821",
+   "4aaffb9bd3ff77f84d5ba646cce8a8471158df603074f5d35cf84223fe785f70"
+  ]
+ },
+ "no_alif": {
+  "all_candidates": {
+   "BB": {
+    "counts": {
+     "neither": 156
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 3,
+    "n": 156,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "neither": 8298,
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 11,
+    "n": 8300,
+    "p": 0.5
+   },
+   "all": {
+    "counts": {
+     "neither": 8454,
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 14,
+    "n": 8456,
+    "p": 0.5
+   }
+  },
+  "enough": false,
+  "kept": {
+   "BB": {
+    "counts": {},
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 0,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 1,
+    "n": 2,
+    "p": 0.5
+   },
+   "all": {
+    "counts": {
+     "original": 2
+    },
+    "has_one_edit": 0,
+    "informative": 2,
+    "middle": 1,
+    "n": 2,
+    "p": 0.5
+   }
+  },
+  "old": {
+   "BB": {
+    "counts": {
+     "neither": 32
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 2,
+    "n": 32,
+    "p": 1.0
+   },
+   "BH": {
+    "counts": {
+     "neither": 32
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 0,
+    "n": 32,
+    "p": 1.0
+   },
+   "all": {
+    "counts": {
+     "neither": 64
+    },
+    "has_one_edit": 0,
+    "informative": 0,
+    "middle": 2,
+    "n": 64,
+    "p": 1.0
+   }
+  },
+  "passed": false,
+  "ranking": [
+   "487ae2e5dd7cef66583e82971306299c5118ffb553a67b7709deba5e6d771821",
+   "4aaffb9bd3ff77f84d5ba646cce8a8471158df603074f5d35cf84223fe785f70"
+  ]
+ },
+ "old_strings": 10075,
+ "quran": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4",
+ "records": 12026
+}
