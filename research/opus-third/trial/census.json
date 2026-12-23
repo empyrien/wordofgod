@@ -1,0 +1,83 @@
+{
+ "breaks": {
+  "closing word": 3351,
+  "omission": 1866
+ },
+ "counts": {
+  "BB": {
+   "matching words": 1516000,
+   "texts": 651,
+   "words": 1639670
+  },
+  "BB ": {
+   "matching words": 5735,
+   "texts": 8,
+   "words": 6332
+  },
+  "BB Ara": {
+   "matching words": 1250430,
+   "texts": 589,
+   "words": 1360808
+  },
+  "BB Per": {
+   "matching words": 134418,
+   "texts": 35,
+   "words": 143333
+  },
+  "BB mixed": {
+   "matching words": 116930,
+   "texts": 18,
+   "words": 120024
+  },
+  "BB unknown lang": {
+   "matching words": 8487,
+   "texts": 1,
+   "words": 9173
+  },
+  "BH": {
+   "matching words": 4100109,
+   "texts": 11661,
+   "words": 4516307
+  },
+  "BH Ara": {
+   "matching words": 1411893,
+   "texts": 6313,
+   "words": 1546594
+  },
+  "BH Per": {
+   "matching words": 290277,
+   "texts": 867,
+   "words": 318968
+  },
+  "BH mixed": {
+   "matching words": 2397922,
+   "texts": 4480,
+   "words": 2650726
+  },
+  "BH unknown lang": {
+   "matching words": 17,
+   "texts": 1,
+   "words": 19
+  },
+  "all": {
+   "different matching words": 117631,
+   "families": 12034,
+   "matching words": 5616109,
+   "texts": 12312,
+   "words": 6155977
+  }
+ },
+ "families in each part": {
+  "0": 4000,
+  "1": 4039,
+  "2": 3995
+ },
+ "frozen.json": "73e4a733a40eb5469b3d3131f4a816975b21e55f7f42d320f6a2fcb1b5a23b88",
+ "seed": 20261222,
+ "words left out": {
+  "lone hamza, goes with the word after it": 1,
+  "lone hamza, goes with the word before it": 1271,
+  "lone waw, goes with no word": 142,
+  "lone waw, goes with the word after it": 535103
+ }
+}
