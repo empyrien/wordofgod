@@ -1,0 +1,55 @@
+{
+  "audit": {
+    "false checked": 5,
+    "false exact": 0,
+    "false hits": 2,
+    "false possible": 5,
+    "known checked": 2,
+    "known exact": 0,
+    "known hits": 0,
+    "known possible": 2,
+    "new checked": 10,
+    "new exact": 0,
+    "new hits": 0,
+    "new possible": 10,
+    "runs": 16986,
+    "segments compared": 158,
+    "tokens": 5616109
+  },
+  "positions": [
+    {
+      "exact": [],
+      "exposed": false,
+      "family": "BB00003",
+      "from": [
+        808,
+        7
+      ],
+      "id": "6175e72380a0a857e94628dbb31e46b81310e10c2300a987feb3c21340e48bb2",
+      "kind": "false",
+      "pin": "BB00003",
+      "round": 1,
+      "to": [
+        808,
+        29
+      ]
+    },
+    {
+      "exact": [],
+      "exposed": false,
+      "family": "BB00003",
+      "from": [
+        3420,
+        23
+      ],
+      "id": "7ae4e15e30008dc1d1fc1f5a3d1dbaf47cd0a40a8417ac7fc78dd55ade4742eb",
+      "kind": "false",
+      "pin": "BB00003",
+      "round": 1,
+      "to": [
+        3420,
+        46
+      ]
+    }
+  ]
+}
