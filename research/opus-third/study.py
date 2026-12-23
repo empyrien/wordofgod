@@ -64,11 +64,12 @@ EXTRA = str.maketrans({"ة": "ه", "ؤ": "و", "ئ": "ي", "پ": "ب", "چ": "ج
 OMISSION = re.compile(r"\.{3,}|…")
 END = "انتهي"      # intaha, "it is ended", as normalize writes it
 WAW = "و"
-JOINERS = "ـ‌‍"
+JOINERS = "ـ" + chr(0x200C) + chr(0x200D)    # tatweel, the invisible non-joiner and the invisible joiner
 PERSIAN = {"از", "است", "را", "كه", "در", "به", "اكر", "نيست", "شود", "بر", "هر"}
 BIH = "به"
 PERSIAN_LETTERS = set("پچژگ")
-DROP, STOP = -1, -2
+DROP = {"W": -1, "fW": -2, "fh": -3}    # words left out for matching, by their flags in match_key
+STOP = -4
 
 
 def digest(text):
@@ -90,6 +91,10 @@ def match_key(word):
 
     w  an opening waw was left out          W  the word is a lone waw, left out
     f  letters were folded for matching      h  nothing was left after folding (a lone hamza)
+
+    An opening waw must be written as one. A folded ؤ at the start of a word stays (ؤمن is
+    ومن). But where folding leaves nothing except a waw (ؤ, ؤء, وء), the word is a lone waw and
+    is left out like one. The flags f and W together tell it from a waw written as such.
     """
     flags, body = "", word
     if word[0] == WAW and len(word[1:].translate(EXTRA)) >= 2:
@@ -145,6 +150,20 @@ def spell(chunk):
     return out
 
 
+def hosts(gap, before, after):
+    """Where each word goes that was left out between two tokens, as a string of b, a and u.
+
+    gap has the flags of these words in order. before and after say if a matching word stands
+    on that side, and not a break or an end of the text. Hamzas right after a matching word
+    belong to it (b). All others belong to the matching word that follows (a). If a break or
+    the end of the text comes first, they belong to no word (u).
+    """
+    cut = 0
+    while before and cut < len(gap) and "h" in gap[cut]:
+        cut += 1
+    return "b" * cut + ("a" if after else "u") * (len(gap) - cut)
+
+
 def words_of(paragraph):
     """Every written word of a paragraph in order. A None stands for a printed omission."""
     for j, piece in enumerate(OMISSION.split(paragraph)):
@@ -171,10 +190,12 @@ def language(words):
 # ---- texts ----
 
 class Corpus:
-    """Texts as one array of word numbers. A zero ends a run and never matches.
+    """Texts as one array of word numbers, called tokens. A zero is a break. It ends a run and never matches.
 
     readings yields (catalogue number, family label, [(paragraph number, paragraph), ...]).
     expected maps a catalogue number to its published number of normalized words.
+    marks says what a break is, an omission or a closing word. The end of a text is not in it.
+    dropped counts the words left out, by their flags and by `hosts`.
     """
 
     def __init__(self, readings, expected=None):
@@ -192,19 +213,21 @@ class Corpus:
         self.vocab, self.names = {}, [None]
         self.ids, self.para, self.num = array("I"), array("I"), array("I")
         self.rec_at, self.fam_at = array("H"), array("H")
-        self.words, self.dropped, self.breaks = [], Counter(), Counter()
+        self.words, self.dropped, self.breaks, self.marks = [], Counter(), Counter(), {}
         self._spelled = {}
         self.starts = [0]    # first token of every text, and the end
-        cache = {}
+        cache, flags_of = {}, {code: flags for flags, code in DROP.items()}
         ids, para, num = self.ids, self.para, self.num
         for r, paragraphs in enumerate(self.texts):
             start, count = len(ids), 0
+            run, gap = False, []    # is there a matching word since the last break, and what was left out since the last token
             for n, text in paragraphs:
                 w = 0
                 for j, piece in enumerate(OMISSION.split(text)):
                     if j:
-                        ids.append(0), para.append(n), num.append(w)
-                        self.breaks["omission"] += 1
+                        gap = self._settle(gap, run, False)
+                        run = False
+                        self._break("omission", n, w)
                     for chunk in piece.split():
                         codes = cache.get(chunk)
                         if codes is None:
@@ -212,13 +235,18 @@ class Corpus:
                         for code in codes:
                             w += 1
                             if code > 0:
+                                if gap:
+                                    gap = self._settle(gap, run, True)
+                                run = True
                                 ids.append(code), para.append(n), num.append(w)
                             elif code == STOP:
-                                ids.append(0), para.append(n), num.append(w)
-                                self.breaks["closing word"] += 1
+                                gap = self._settle(gap, run, False)
+                                run = False
+                                self._break("closing word", n, w)
                             else:
-                                self.dropped[code] += 1
+                                gap.append(flags_of[code])
                 count += w
+            self._settle(gap, run, False)
             ids.append(0), para.append(0), num.append(0)
             size = len(ids) - start
             self.starts.append(len(ids))
@@ -227,6 +255,20 @@ class Corpus:
             self.words.append(count)
             if expected is not None and expected[self.pins[r]] != count:
                 raise ValueError(f"{self.pins[r]} has {count} words, not the published {expected[self.pins[r]]}")
+        matching = len(ids) - len(records) - sum(self.breaks.values())
+        if sum(self.words) != matching + sum(self.dropped.values()) + self.breaks["closing word"]:
+            raise ValueError("a written word is neither matched nor left out")
+
+    def _settle(self, gap, before, after):
+        """Counts the words left out before a token by their flags and where they go. Returns the next gap, empty."""
+        self.dropped.update(flags + where for flags, where in zip(gap, hosts(gap, before, after)))
+        return []
+
+    def _break(self, kind, n, w):
+        """An omission after word w of paragraph n, or the closing word that is word w."""
+        self.marks[len(self.ids)] = kind
+        self.breaks[kind] += 1
+        self.ids.append(0), self.para.append(n), self.num.append(w)
 
     def _codes(self, chunk):
         out = []
@@ -234,9 +276,9 @@ class Corpus:
             if word == END:
                 out.append(STOP)
                 continue
-            key = match_key(word)[0]
+            key, flags = match_key(word)
             if not key:
-                out.append(DROP)
+                out.append(DROP[flags])
                 continue
             if key not in self.vocab:
                 self.vocab[key] = len(self.names)
@@ -276,7 +318,10 @@ class Corpus:
         return [self.pins[self.rec_at[i]], self.para[i], self.num[i]]
 
     def paragraph(self, r, n):
-        """The written words of paragraph n of text r. Omission marks are left out, as they have no number."""
+        """The written words of paragraph n of text r. Omission marks are left out, as they have no number.
+
+        This list alone does not show where a run ends. Only `gap` and `written` know that.
+        """
         if (r, n) not in self._spelled:
             if len(self._spelled) > 2000:
                 self._spelled.clear()
@@ -286,28 +331,63 @@ class Corpus:
             self._spelled[r, n] = [w for w in words_of(text) if w is not None]
         return self._spelled[r, n]
 
-    def written(self, i, j):
-        """Every written word from matching word i to matching word j of one text.
+    def _row(self, i):
+        """The written word of token i as (paragraph, word number, Word)."""
+        n, w = self.para[i], self.num[i]
+        return n, w, self.paragraph(self.rec_at[i], n)[w - 1]
 
-        A lone waw belongs to the word after it, a lone hamza to the word before it, so a
-        waw just before i is included and one just after j is not. Rows are
-        (paragraph, word number, Word). Words with an empty key took no part in matching.
+    def gap(self, i):
+        """The words left out between token i and token i + 1, across paragraphs, with a last flag b, a or u.
+
+        Either token may be a break. For i just before the first token of a text, the words
+        from its beginning are meant. Rows are (paragraph, word number, Word).
         """
-        r = self.rec_at[i]
-        if self.rec_at[j] != r or j < i:
-            raise ValueError("a stretch must lie in one text")
-        p1, w1, p2, w2 = self.para[i], self.num[i], self.para[j], self.num[j]
-        out = []
-        for n in range(p1, p2 + 1):
-            words = self.paragraph(r, n)
-            low = w1 if n == p1 else 1
-            high = w2 if n == p2 else len(words)
-            while n == p1 and low > 1 and "W" in words[low - 2].flags:
-                low -= 1
-            while n == p2 and high < len(words) and "h" in words[high].flags:
-                high += 1
-            out += [(n, w, words[w - 1]) for w in range(low, high + 1)]
-        return out
+        r, inside = self.rec_at[i + 1], i >= self.starts[self.rec_at[i + 1]]
+        n, w = (self.para[i], self.num[i]) if inside else (1, 0)
+        last, stop = self.para[i + 1], self.num[i + 1]
+        if last == n and stop - w == 1 and self.marks.get(i + 1) != "omission":
+            return []
+        rows = []
+        # An omission stands after the word whose number it has. Any other token is that word.
+        # The end of the text has paragraph 0.
+        high = stop if self.marks.get(i + 1) == "omission" else stop - 1
+        for m in range(n, (last or len(self.texts[r])) + 1):
+            words = self.paragraph(r, m)
+            rows += [(m, x + 1, words[x]) for x in range(w if m == n else 0, high if m == last else len(words))]
+        own = hosts([word.flags for _, _, word in rows], inside and self.ids[i] > 0, self.ids[i + 1] > 0)
+        return [(m, x, word._replace(flags=word.flags + where)) for (m, x, word), where in zip(rows, own)]
+
+    def written(self, i, j):
+        """Every written word that belongs to matching words i to j, which must stand in one run.
+
+        Two stretches that follow one another in a run share no word and leave none out. Rows
+        are (paragraph, word number, Word). A word with an empty key took no part in matching.
+        Its last flag says to which neighbor it belongs, see `hosts`.
+        """
+        if not (0 <= i <= j < len(self.ids)) or 0 in self.ids[i:j + 1]:
+            raise ValueError("a stretch must stand between two breaks of one text")
+        rows = [row for row in self.gap(i - 1) if row[2].flags.endswith("a")]
+        for t in range(i, j + 1):
+            rows.append(self._row(t))
+            rows += [row for row in self.gap(t) if t < j or row[2].flags.endswith("b")]
+        return rows
+
+    def beside(self, i, forward):
+        """What stands next to matching word i beyond its own words: (rows, break).
+
+        The rows end (or begin) with the next matching word, and break is None. If a break
+        comes first, rows has the words before it that belong to no word, and break says what it is.
+        """
+        t = i + 1 if forward else i - 1
+        gap = self.gap(i if forward else t)
+        if forward:
+            rest = [row for row in gap if not row[2].flags.endswith("b")]
+            return (rest + [self._row(t)], None) if self.ids[t] else (rest, self.marks.get(t, "end of text"))
+        if t < self.starts[self.rec_at[i]]:
+            return [], "start of text"
+        if not self.ids[t]:
+            return [], self.marks[t]
+        return [self._row(t)] + [row for row in gap if row[2].flags.endswith("b")], None
 
 
 # ---- shared strings, reading on and reading back ----
@@ -766,8 +846,28 @@ class Finder:
         order = sorted(range(len(words)), key=lambda i: (self.number(words[i]), i))[:count]
         return {words[i] for i in order if words[i] is not None}
 
+    def exact(self, words):
+        """The first token of every place, in any text, where all these words stand in a row.
+
+        It looks at every place of their rarest word and stores nothing. A break is no word,
+        so no such place crosses one.
+        """
+        if None in words:
+            return
+        at = min(range(len(words)), key=lambda i: (self.number(words[i]), i))
+        ids, wanted = self.corpus.ids, array("I", words)
+        for x in range(self.start[words[at]], self.start[words[at] + 1]):
+            p = self.places[x] - at
+            if p >= 0 and ids[p:p + len(wanted)] == wanted:
+                yield p
+
     def holders(self, words, overlap):
-        """{text: (first token, last token)} for every text with the join. None stands for an unknown word."""
+        """{text: (first token, last token)} for every text with the join. None stands for an unknown word.
+
+        One place for each text, near its beginning: the first that the search comes to. It
+        settles whether the text has the join. The text can have it again elsewhere, and
+        better. `exact` finds every unbroken place.
+        """
         if (words, overlap) in self.memo:
             return self.memo[words, overlap]
         ids, rec_at = self.corpus.ids, self.corpus.rec_at
@@ -803,6 +903,7 @@ class Finder:
 # edges, path: the passage and the texts that cover it (None for a false join).
 # without: the family left out for a known join. proof: how that join was made, or the fork of a false one.
 Made = namedtuple("Made", "kind join edges path without proof holders")
+AT_FORK = "at a fork, but a text has it"    # why such a join is no false one
 
 
 class Build:
@@ -1010,7 +1111,7 @@ class Build:
                     seen.add(join.words)
                     if self.finder.holders(join.words, join.overlap):
                         self.counts["joins at a fork that a text has"] += 1
-                        self.minor.append(("at a fork, but a text has it", join, None))
+                        self.minor.append((AT_FORK, join, None))
                     else:
                         self.made.append(Made("false", join, None, None, None, (c, forward), {}))
 
@@ -1018,6 +1119,11 @@ class Build:
 # ---- records that can be checked by hand ----
 
 EXPOSED = 8   # words in a row shared with fragments.csv
+
+
+def plain_rows(rows):
+    """[paragraph, word number, written form, matching form, flags] for each row of Corpus.written."""
+    return [[n, w, word.written, word.key, word.flags] for n, w, word in rows]
 
 
 class Report:
@@ -1035,8 +1141,7 @@ class Report:
         return any(tuple(numbers[i:i + EXPOSED]) in self.build.exposed for i in range(len(numbers) - EXPOSED + 1))
 
     def rows(self, i, j):
-        """[paragraph, word number, written form, matching form, flags] from token i to token j."""
-        return [[n, w, word.written, word.key, word.flags] for n, w, word in self.corpus.written(i, j)]
+        return plain_rows(self.corpus.written(i, j))
 
     def support(self, join, without=None):
         """Every place where the whole overlap stands in a row, and how many words of each side stand there in a row.
@@ -1149,22 +1254,31 @@ class Report:
         else:
             out["passage"], out["span"] = self.passage(made), list(join.span)
             out["exposed"] = self.passages[out["passage"]]["exposed"]
-        # Every text that has the join by the looser clause of the plan, unbroken holders included.
-        out["loose"] = [
-            [corpus.pins[r], corpus.labels[r], corpus.place(i)[1:], corpus.place(j)[1:],
-             found_words(corpus.ids, i, j, join.words)] for r, (i, j) in sorted(made.holders.items())]
-        out["support"] = table
+        out["loose"], out["support"] = self.loose(join, made.holders, table), table
         # The place that comes closest without a break: most words on its shorter side, then in all.
         out["nearest"] = max((row for row in table if not row[5]), key=lambda t: (min(t[3], t[4]), t[3] + t[4]))
         if made.kind != "held":
             left, right = corpus.written(shown_left, l2), corpus.written(r1 + 1, shown_right)
             out["language"] = language([w for _, _, w in left + right])
             out["language_detail"] = language_detail([w for _, _, w in left + right])
-            out["left"]["shown"], out["right"]["shown"] = self.rows(shown_left, l2), self.rows(r1 + 1, shown_right)
+            out["left"]["shown"], out["right"]["shown"] = plain_rows(left), plain_rows(right)
             out["right"]["overlap_written"] = self.rows(r0, r1)
+            # Where the first text goes after its last shown word, and whence the second comes to the overlap.
+            out["left"]["after"], out["right"]["before"] = (
+                {"words": plain_rows(rows), "break": end} for rows, end in (corpus.beside(l2, True), corpus.beside(r0, False)))
             out["flags"] = dict(sorted(Counter(flag for _, _, w in left + right for flag in w.flags).items()))
             out["further"] = self.further(made)
         return out
+
+    def loose(self, join, holders, table):
+        """Every text that has the join by the looser clause of the plan, unbroken holders included.
+
+        Rows are catalogue number, family, first and last word of one place, words across found
+        in order there, and the number of places in the whole text where all of them stand in a row.
+        """
+        corpus, whole = self.corpus, Counter(row[0] for row in table if min(row[3], row[4]) >= NEAR)
+        return [[corpus.pins[r], corpus.labels[r], corpus.place(i)[1:], corpus.place(j)[1:],
+                 found_words(corpus.ids, i, j, join.words), whole[corpus.pins[r]]] for r, (i, j) in sorted(holders.items())]
 
     def records(self):
         """All joins one by one, by kind and then in SHA-256 order of their words."""
@@ -1178,10 +1292,13 @@ class Report:
         """What the rule made and no test uses, one by one, so that nothing it did is lost."""
         corpus = self.corpus
         for kind, join, f in sorted(self.build.minor, key=lambda m: (m[0], *m[1][:4], -1 if m[2] is None else m[2])):
-            yield {"set aside": kind, "words": self.keys(join.words), "overlap": join.overlap,
+            row = {"set aside": kind, "words": self.keys(join.words), "overlap": join.overlap,
                    "left": corpus.place(join.left[0]), "right": corpus.place(join.right[0]),
                    "sides": [join.left[1] - join.left[0], join.right[2] - join.right[1]],
                    "without": None if f is None else corpus.family_names[f]}
+            if kind == AT_FORK:
+                row["loose"] = self.loose(join, self.build.finder.holders(join.words, join.overlap), self.support(join))
+            yield row
 
 
 def groups(rows, size=K + 1):
@@ -1416,57 +1533,93 @@ def plant(corpus, k=K, seed=SEED, amount=PLANTED):
 TESTED = ("new", "known", "false")
 
 
+class Repeated(ValueError):
+    """Joins that one build lists more than once among the tested kinds: {join: [(round, line, kind), ...]}."""
+
+
+def round_hash(name, part):
+    """What deals a join to a round. It depends on the join's words and the number of the round alone."""
+    return digest(f"opus-third/round/{name}/{part}")
+
+
 def assign(folds):
     """One round for each distinct join, before any part left out is opened.
 
-    folds maps the part left out to the rows of that build. A join is its words across. Where
-    several rounds make it, the round with the lowest SHA-256 of join and round is taken. The
-    choice sees only the builds, never a match in a part left out.
+    folds maps the part left out to the rows of that build, in the order of its file. A join is
+    its words across. Where several rounds make it, the one with the lowest `round_hash` is
+    taken, whatever kind the join has in it. The choice sees only the builds, never a match in
+    a part left out.
+
+    One build cannot list a join twice among the tested kinds (the proof is in
+    specification.md). If it did, nothing is chosen between the rows: Repeated names them all.
     """
-    arises = defaultdict(dict)
+    arises, lines = defaultdict(dict), defaultdict(list)
     for part, rows in folds.items():
-        for row in rows:
+        for line, row in enumerate(rows, 1):
             if row["kind"] not in TESTED:
                 continue
-            if part in arises[row["id"]]:
-                raise ValueError("a join has two kinds in one round")
+            lines[row["id"], part].append((part, line, row["kind"]))
             kept = {field: row[field] for field in ("id", "kind", "words", "overlap", "overlap_families", "sides", "authors",
                                                     "language", "language_detail", "exposed", "without", "made", "passage")}
             kept.update({"round": part, "texts": [row["left"]["pin"], row["right"]["pin"]],
                          "text_families": [row["left"]["family"], row["right"]["family"]],
                          "families": sorted({r[1] for r in row["support"] if not r[5]})})
             arises[row["id"]][part] = kept
+    repeats = defaultdict(list)
+    for (name, _), places in sorted(lines.items()):
+        if len(places) > 1:
+            repeats[name] += places
+    if repeats:
+        raise Repeated(dict(repeats))
     label = groups([next(iter(rounds.values())) for _, rounds in sorted(arises.items())])
     out = []
     for name, rounds in sorted(arises.items()):
-        part = min(rounds, key=lambda p: digest(f"opus-third/round/{name}/{p}"))
-        out.append(dict(rounds[part], group=label[name], rounds={str(p): rounds[p]["kind"] for p in sorted(rounds)}))
+        part = min(rounds, key=lambda p: round_hash(name, p))
+        out.append(dict(rounds[part], group=label[name], rounds={str(p): rounds[p]["kind"] for p in sorted(rounds)},
+                        # Every row that lists the join, by line of the build's file, and the hash that dealt it.
+                        sources={str(p): {"line": lines[name, p][0][1], "exposed": rounds[p]["exposed"],
+                                          "round_hash": round_hash(name, p)} for p in sorted(rounds)}))
     return out
 
 
 def look(corpus, rows):
-    """Which of these joins the texts of a corpus have. One result for each join, found or not."""
+    """Which of these joins the texts of a corpus have. One result for each join, found or not.
+
+    A text is found if it has the join by the clause of the plan. from, to, in_order, unbroken
+    and written describe one such place, near the beginning of the text. exact has every place
+    in the whole text where all the words stand in a row, by its first and last word. So a
+    text whose one place is broken can still have an exact one.
+    """
     finder, out = Finder(corpus), []
     for row in rows:
         words = tuple(corpus.vocab.get(w) for w in row["words"])
-        places = finder.holders(words, row["overlap"])
+        places, exact = finder.holders(words, row["overlap"]), defaultdict(list)
+        for p in finder.exact(words):
+            exact[corpus.rec_at[p]].append([corpus.place(p)[1:], corpus.place(p + len(words) - 1)[1:]])
+        if not set(exact) <= set(places):
+            raise ValueError("a text has all the words in a row and was not found")
         texts = []
         for r, (i, j) in sorted(places.items()):
             texts.append({"pin": corpus.pins[r], "family": corpus.labels[r], "from": corpus.place(i)[1:],
                           "to": corpus.place(j)[1:], "in_order": found_words(corpus.ids, i, j, words),
-                          "unbroken": unbroken(corpus.ids, i, j, words),
-                          "written": [[n, w, word.written, word.key, word.flags] for n, w, word in corpus.written(i, j)]})
+                          "unbroken": unbroken(corpus.ids, i, j, words), "exact": exact.get(r, []),
+                          "written": plain_rows(corpus.written(i, j))})
         out.append({"id": row["id"], "found": bool(texts), "texts": texts})
     return out
 
 
 def found_words(ids, i, j, words):
-    """Words across a join found in order at a place. A place is as short as the rule allows, so one more on each side counts."""
+    """Words across a join found in order at one place, from the word before token i to the word after token j.
+
+    The place is as short as the rule allows, so its two neighbors are looked at too. A word
+    that stands farther off or at another place of the text is not counted. This is a
+    description of the place and decides nothing.
+    """
     return in_order(ids[max(0, i - 1):j + 2], words)
 
 
 def unbroken(ids, i, j, words):
-    """Do all the words across stand in a row around the place from token i to token j?"""
+    """Do all the words across stand in a row around this one place, from token i to token j? For a text see Finder.exact."""
     size = len(words)
     return any(tuple(ids[p:p + size]) == words for p in range(max(0, j - size + 1), i + 1))
 
@@ -1533,6 +1686,7 @@ def first_test(assigned, opened):
     matched = pairs(rows)
     one, two = [sum(found[p[i]] for p in matched) for i in (0, 1)]
     where = {r["id"]: {t["family"] for t in r["texts"]} for r in opened}
+    whole = {r["id"]: any(t.get("exact") for t in r["texts"]) for r in opened}
     finders = {kind: Counter(f for r in rows if r["kind"] == kind for f in where[r["id"]]) for kind in TESTED}
     splits = {
         "authors": lambda r: " to ".join(r["authors"]), "language": lambda r: r["language"],
@@ -1545,6 +1699,8 @@ def first_test(assigned, opened):
                     "only the new one found": sum(found[a] and not found[b] for a, b, *_ in matched),
                     "only the false one found": sum(found[b] and not found[a] for a, b, *_ in matched),
                     "p": fisher(one, len(matched), two, len(matched)) if matched else 1.0},
+        "found with all words in a row, anywhere in a text": {
+            kind: [sum(whole[r["id"]] for r in rows if r["kind"] == kind), count[kind][1]] for kind in TESTED},
         "groups of joins that share eight words": {
             kind: [len({r["group"] for r in rows if r["kind"] == kind and found[r["id"]]}),
                    len({r["group"] for r in rows if r["kind"] == kind})] for kind in TESTED},
@@ -1637,11 +1793,14 @@ def freeze(out):
 
 
 def guard(out):
+    """Refuse to go on if a frozen file has changed. Returns the stamp that every outcome carries."""
     if not (out / "frozen.json").exists():
         raise SystemExit("run freeze first, before any text is opened")
-    changed = [n for n, v in fingerprints().items() if load_json(out / "frozen.json")["files"].get(n) != v]
+    frozen = load_json(out / "frozen.json")
+    changed = [n for n, v in fingerprints().items() if frozen["files"].get(n) != v]
     if changed:
         raise SystemExit("changed since the freeze: " + ", ".join(changed))
+    return {"seed": frozen["seed"], "frozen.json": sha256((out / "frozen.json").read_bytes()).hexdigest()}
 
 
 def peak():
@@ -1671,11 +1830,14 @@ def census(corpus, catalogue):
                               "matching words": sum(1 for x in corpus.ids[corpus.starts[r]:corpus.starts[r + 1]] if x)})
     out["all"].update({"families": len(corpus.family_names), "different matching words": len(corpus.names) - 1})
     parts = Counter(part_of(name) for name in corpus.family_names)
+    kinds = (("lone waw", "W"), ("ؤ or a waw with a lone hamza, which folding makes a lone waw", "fW"), ("lone hamza", "fh"))
+    goes = (("goes with the word before it", "b"), ("goes with the word after it", "a"), ("goes with no word", "u"))
     return {"counts": {k: dict(v) for k, v in sorted(out.items())}, "families in each part": dict(sorted(parts.items())),
-            "words left out": {"lone waw or hamza": corpus.dropped[DROP]}, "breaks": dict(corpus.breaks)}
+            "words left out": {f"{kind}, {where}": corpus.dropped[flags + flag] for kind, flags in kinds for where, flag in goes
+                               if corpus.dropped[flags + flag]}, "breaks": dict(corpus.breaks)}
 
 
-def save_build(folder, name, corpus, build, catalogue):
+def save_build(folder, name, corpus, build, catalogue, stamp=()):
     """Write the joins, their passages and the smaller changes, then the counts with the files' hashes."""
     report, joins = Report(build, catalogue), Counter()
     written = {f"{name}.jsonl.gz": save_lines(folder / f"{name}.jsonl.gz", tally(report.records(), joins))}
@@ -1684,7 +1846,7 @@ def save_build(folder, name, corpus, build, catalogue):
         written[f"{name}-{rest}.jsonl.gz"] = save_lines(folder / f"{name}-{rest}.jsonl.gz", rows)
     summary = {"build": dict(sorted(build.counts.items())), "joins": dict(sorted(joins.items())), "files": written,
                "families": len(corpus.family_names), "texts": len(corpus.pins), "k": build.k}
-    save_json(folder / f"{name}.json", summary)
+    save_json(folder / f"{name}.json", {**summary, **dict(stamp)})
     return summary
 
 
@@ -1707,8 +1869,10 @@ def run(stage, source, out, k=K, part=None, ratings=None, quran=None, sources=SO
     """One stage. Returns the counts that are printed and logged. Files are never overwritten."""
     began = time.time()
     if stage == "freeze":
-        return freeze(out)
-    guard(out)
+        result = freeze(out)
+        note(out, stage, "ends", began, result=result)
+        return result
+    stamp = guard(out)
     title = f"{stage}{'' if part is None else ' ' + str(part)} k{k}"
     note(out, title, "begins", began)
     folder = out / f"k{k}"
@@ -1719,35 +1883,50 @@ def run(stage, source, out, k=K, part=None, ratings=None, quran=None, sources=SO
             raise SystemExit("the planted check must pass first")
     if stage == "census":
         result = census(sources.texts(source), sources.languages())
-        save_json(out / "census.json", result)
+        save_json(out / "census.json", {**result, **stamp})
     elif stage == "plant":
         result = plant(sources.texts(source), k)
-        save_json(folder / "plant.json", result)
+        save_json(folder / "plant.json", {**result, **stamp})
         result = {name: result[name] for name in ("joins allowed", "joins made", "passed")}
     elif stage in ("fold", "full"):
         name = "full" if stage == "full" else f"fold-{part}"
         corpus = sources.texts(source, None if stage == "full" else set(range(PARTS)) - {part})
-        result = save_build(folder, name, corpus, Build(corpus, k, sources.seen()), sources.languages())
+        result = save_build(folder, name, corpus, Build(corpus, k, sources.seen()), sources.languages(), stamp)
     elif stage == "assign":
-        rows = assign({n: frozen_rows(folder, f"fold-{n}") for n in range(PARTS)})
+        names = [f"fold-{n}" for n in range(PARTS)]
+        try:
+            rows = assign({n: frozen_rows(folder, name) for n, name in enumerate(names)})
+        except Repeated as error:
+            repeats, = error.args
+            save_lines(folder / "repeats.jsonl.gz", ({"round": n, "line": line, "row": row} for n, name in enumerate(names)
+                       for line, row in enumerate(frozen_rows(folder, name), 1) if row["id"] in repeats))
+            raise SystemExit(f"{len(repeats)} joins stand twice in one build. Nothing is assigned. See repeats.jsonl.gz")
+        kinds = Counter(f"{' and '.join(sorted(set(r['rounds'].values())))}, counted as {r['kind']}" for r in rows)
         counted = Counter(f"{r['kind']}, round {r['round']}" for r in rows if not r["exposed"])
         size = Counter(r["kind"] for r in rows if not r["exposed"])
         result = {"files": {"assigned.jsonl.gz": save_lines(folder / "assigned.jsonl.gz", rows)},
+                  "made from": {name: load_json(folder / f"{name}.json")["files"][f"{name}.jsonl.gz"] for name in names},
+                  "rule": "lowest SHA-256 of opus-third/round/<join>/<round>. No random number is used",
+                  "rows of tested joins": sum(len(r["rounds"]) for r in rows), "distinct joins": len(rows),
+                  "joins that stand twice in one build": 0,
+                  "kinds in the rounds that make a join": dict(sorted(kinds.items())),
                   "eligible": dict(sorted(counted.items())), "eligible in all": dict(sorted(size.items())),
                   "new joins that must be found if no false one is": needed(size["new"], size["false"]),
                   "seen before": sum(r["exposed"] for r in rows),
+                  "seen before in one round and not in another": sum(
+                      len({s["exposed"] for s in r["sources"].values()}) > 1 for r in rows),
                   "made in several rounds": sum(len(r["rounds"]) > 1 for r in rows),
                   "groups": len({r["group"] for r in rows})}
-        save_json(folder / "assigned.json", result)
+        save_json(folder / "assigned.json", {**result, **stamp})
     elif stage == "open":
         rows, opened = list(frozen_rows(folder, "assigned")), []
         for n in range(PARTS):
             opened += look(sources.texts(source, {n}), [r for r in rows if r["round"] == n])
         result = {"files": {"opened.jsonl.gz": save_lines(folder / "opened.jsonl.gz", opened)}, "joins": len(opened)}
-        save_json(folder / "opened.json", result)
+        save_json(folder / "opened.json", {**result, **stamp})
     elif stage == "test1":
         result = first_test(list(frozen_rows(folder, "assigned")), list(frozen_rows(folder, "opened")))
-        save_json(folder / "test1.json", result)
+        save_json(folder / "test1.json", {**result, **stamp})
         result = {name: result[name] for name in ("found of all", "p", "verdict")}
     elif stage == "outside":
         if ratings is None or not ratings.is_file():
@@ -1760,7 +1939,7 @@ def run(stage, source, out, k=K, part=None, ratings=None, quran=None, sources=SO
             found[name] = {"texts": len(corpus.pins), "joins": [r for r in look(corpus, rows) if r["found"]]}
             if name == "first lines":
                 found[name]["leads"] = leads(corpus, passages)
-        save_json(folder / "outside.json", found)
+        save_json(folder / "outside.json", {**found, **stamp})
         result = {name: {"texts": v["texts"], "new joins found": len(v["joins"]), "of": len(rows)}
                   for name, v in found.items() if name != "ratings"}
     else:

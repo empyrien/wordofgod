@@ -22,6 +22,7 @@ import random
 import re
 import secrets
 import sys
+import time
 import unicodedata
 from collections import Counter, defaultdict
 from fractions import Fraction
@@ -38,9 +39,9 @@ ITEMS, EXTRA, PIECE, ORDERS = 32, 8, 5, 999
 GAP, LEVEL, ORDINARY_ON, SHUFFLED_ON = Fraction(3, 10), 0.05, 6, 2
 KINDS = ("new", "known", "false", "ordinary", "shuffled")
 SOURCE = r"[AB][BH][0-9]{5}|¶"
-RIGHT_TO_LEFT = "‏"   # an invisible mark that keeps a line which begins with a number in Arabic order
+RIGHT_TO_LEFT = chr(0x200F)   # an invisible mark that keeps a line which begins with a number in Arabic order
 HAMZAS = "ٕٔ"
-ONE_FORM = str.maketrans({"ک": "ك", "ڪ": "ك", "ی": "ي", "ى": "ي", "ٱ": "ا", "ـ": None, "‍": None})
+ONE_FORM = str.maketrans({"ک": "ك", "ڪ": "ك", "ی": "ي", "ى": "ي", "ٱ": "ا", "ـ": None, chr(0x200D): None})    # the last is the invisible joiner
 
 
 def show(form):
@@ -51,7 +52,7 @@ def show(form):
 
 
 def units(rows):
-    """Written words grouped by matching word. A lone waw goes with the next word, a lone hamza with the one before.
+    """Written words grouped by matching word. The last flag of a word left out says where it belongs, see study.hosts.
 
     rows are [paragraph, word number, written form, matching form, flags].
     """
@@ -60,10 +61,12 @@ def units(rows):
         if row[3]:
             out.append(waiting + [row])
             waiting = []
-        elif "h" in row[4] and out and not waiting:
+        elif row[4].endswith("b") and out and not waiting:
             out[-1].append(row)
-        else:
+        elif row[4].endswith("a"):
             waiting.append(row)
+        else:
+            raise ValueError(f"word {row[1]} of paragraph {row[0]} belongs to no word of this stretch")
     if waiting:
         raise ValueError("a stretch ends with a word that belongs to the next one")
     return out
@@ -89,10 +92,14 @@ class Used:
     """Keeps a packet free of repeats: no two items from one passage, one pair of texts, or with K words in a row in common.
 
     The words that follow a join count too, so that no item shows how another one goes on.
+    A passage that was made again without a family has another name, so two passages are the
+    same if they share K words in a row. words_of maps the name of a passage to its words.
+    Without it only names are compared. A false join has no passage.
     """
 
-    def __init__(self):
+    def __init__(self, words_of=None):
         self.passages, self.pairs, self.strings, self.families = set(), set(), set(), set()
+        self.words_of, self.ground, self.memo = words_of, set(), {None: set()}
 
     @staticmethod
     def strings_of(keys):
@@ -101,14 +108,21 @@ class Used:
     def words(self, row):
         return [key_of(u) for part in shown(row) for u in part] + [r[4] for r in row["further"] if r[4]]
 
+    def passage(self, name):
+        """Every K words in a row of a whole passage."""
+        if name not in self.memo:
+            self.memo[name] = set() if self.words_of is None else self.strings_of(self.words_of[name])
+        return self.memo[name]
+
     def free(self, row):
         pair = frozenset((row["left"]["pin"], row["right"]["pin"]))
         return (row["passage"] is None or row["passage"] not in self.passages) and pair not in self.pairs \
-            and not self.strings & self.strings_of(self.words(row))
+            and self.ground.isdisjoint(self.passage(row["passage"])) and self.strings.isdisjoint(self.strings_of(self.words(row)))
 
     def add(self, row):
         self.passages.add(row["passage"])
         self.pairs.add(frozenset((row["left"]["pin"], row["right"]["pin"])))
+        self.ground |= self.passage(row["passage"])
         self.strings |= self.strings_of(self.words(row))
         self.families |= {row["left"]["family"], row["right"]["family"]}
 
@@ -119,7 +133,7 @@ def eligible(rows, kind):
                   key=lambda r: r["id"])
 
 
-def choose(rows, most=ITEMS):
+def choose(rows, most=ITEMS, words_of=None):
     """New joins alternating between the authors of the text read first, each with its own known and false join.
 
     A control has the same first author and language. Among those, the ones that also agree in
@@ -136,7 +150,7 @@ def choose(rows, most=ITEMS):
         return (unlike, *distance(one, two), two["id"])
 
     queue = {a: [r for r in eligible(rows, "new") if r["authors"][0] == a] for a in ("BB", "BH")}
-    used, new, turn = Used(), [], 0
+    used, new, turn = Used(words_of), [], 0
     while len(new) < most and any(queue.values()):
         mine = queue[("BB", "BH")[turn % 2]]
         turn += 1
@@ -167,8 +181,16 @@ def choose(rows, most=ITEMS):
     return sets, mixed, used
 
 
-def ordinary(corpus, new, used, many=EXTRA, seed=SEED):
-    """Stretches in which no seven words in a row stand in another text, like the first new joins in author, language and length."""
+def seen_before(keys, seen):
+    """Do these matching words share eight in a row with fragments.csv? seen is what study.fragments_seen returns."""
+    return any(tuple(keys[i:i + study.EXPOSED]) in seen for i in range(len(keys) - study.EXPOSED + 1))
+
+
+def ordinary(corpus, new, used, many=EXTRA, seed=SEED, seen=()):
+    """Stretches in which no seven words in a row stand in another text, like the first new joins in author, language and length.
+
+    As with joins, none shares eight words in a row with what was seen before.
+    """
     ids = corpus.ids
     found = study.hashes(ids, K)
     twice = study.repeated(found, corpus.rec_at)
@@ -188,12 +210,12 @@ def ordinary(corpus, new, used, many=EXTRA, seed=SEED):
             random.Random(f"{seed}/ordinary/{corpus.pins[r]}").shuffle(starts)
             for p in starts[:25]:
                 words = corpus.written(p, p + size - 1)
-                rows = [[a, b, w.written, w.key, w.flags] for a, b, w in words]
                 keys = [corpus.key(i) for i in range(p, p + size)]
-                if study.language_detail([w for _, _, w in words]) == like["language_detail"] and not used.strings & used.strings_of(keys):
+                if study.language_detail([w for _, _, w in words]) == like["language_detail"] and not seen_before(keys, seen) \
+                        and not used.strings & used.strings_of(keys):
                     out.append({"kind": "ordinary", "pin": corpus.pins[r], "family": corpus.labels[r], "authors": [corpus.author(r)],
-                                "language": like["language"], "language_detail": like["language_detail"], "rows": rows,
-                                "like": like["id"]})
+                                "language": like["language"], "language_detail": like["language_detail"],
+                                "rows": study.plain_rows(words), "like": like["id"]})
                     used.strings |= used.strings_of(keys)
                     taken.add(corpus.labels[r])
                     break
@@ -220,34 +242,41 @@ def side_by_side(corpus, wanted):
     return out
 
 
-def shuffled(corpus, chosen, seed=SEED):
+def shuffled(corpus, chosen, seed=SEED, used=None, seen=()):
     """Known joins that no other item uses, with their inner pieces in another order.
 
     Of 999 random orders, those in which a piece keeps the piece that followed it are passed
     over. Of the rest the one is taken whose new neighbors stand side by side elsewhere in the
     most cases, then in the most places. The two joined texts' families and the family left
-    out do not count as elsewhere.
+    out do not count as elsewhere. An order that by chance shows seven words in a row of
+    another item, or eight seen before, is passed over too.
     """
+    used = used or Used()
     wanted = {(key_of(a[-1]), key_of(b[0])) for row in chosen for a in pieces(row) for b in pieces(row) if a is not b}
     beside, out = side_by_side(corpus, wanted), []
     for row in chosen:
         parts, own = pieces(row), {row["left"]["family"], row["right"]["family"], row["without"]}
+        first = sum(map(len, shown(row)[:2]))    # so many units are from the first text
         rng, orders = random.Random(f"{seed}/shuffled/{row['id']}"), []
         for _ in range(ORDERS):
             inner = list(range(1, len(parts) - 1))
             rng.shuffle(inner)
             orders.append([0] + inner + [len(parts) - 1])
-        backwards = [0] + list(range(len(parts) - 2, 0, -1)) + [len(parts) - 1]   # always qualifies
-        orders = [o for o in orders if all(b != a + 1 for a, b in zip(o, o[1:]))] or [backwards]
+        backwards = [0] + list(range(len(parts) - 2, 0, -1)) + [len(parts) - 1]   # no piece keeps its follower
+        keys = lambda order: [key_of(unit) for x in order for unit in parts[x]]
+        orders = [o for o in orders if all(b != a + 1 for a, b in zip(o, o[1:])) and not used.strings & used.strings_of(keys(o))
+                  and not seen_before(keys(o), seen)] or [backwards]
 
         def score(order):
-            seen = [sum(v for f, v in beside[key_of(parts[a][-1]), key_of(parts[b][0])].items() if f not in own)
-                    for a, b in zip(order, order[1:])]
-            return sum(v > 0 for v in seen), sum(seen)
+            places = [sum(v for f, v in beside[key_of(parts[a][-1]), key_of(parts[b][0])].items() if f not in own)
+                      for a, b in zip(order, order[1:])]
+            return sum(v > 0 for v in places), sum(places)
 
         best = max(orders, key=score)   # the first of equals
+        used.strings |= used.strings_of(keys(best))
         out.append({"kind": "shuffled", "join": row, "order": best, "score": list(score(best)),
                     "rows": [r for x in best for unit in parts[x] for r in unit],
+                    "from_text": [int(x * PIECE + n >= first) for x in best for n, unit in enumerate(parts[x]) for _ in unit],
                     "authors": row["authors"], "language": row["language"], "language_detail": row["language_detail"]})
     return out
 
@@ -333,7 +362,9 @@ def sources_of(row):
 def entry(kind, row, rows=None):
     """One item for the key: the written words and, for joins, the numbers of the overlap among them.
 
-    The words up to the end of the overlap are from the first text, the rest from the second.
+    from_text says for each written word if it is from the first text (0) or the second (1).
+    With its paragraph and word number, every word can be looked up. split has the last word
+    from the first text and the first from the second.
     typed_differently counts the overlap words that the two texts write differently as readers
     would see them. A change of typing habits can betray a join, so its size is on record.
     """
@@ -342,19 +373,30 @@ def entry(kind, row, rows=None):
         left, over, right = ([r for u in part for r in u] for part in shown(row))
         rows = left + over + right
         out["overlap_at"] = [len(left) + 1, len(left) + len(over)]
+        out["from_text"] = [0] * len(left + over) + [1] * len(right)
+        out["split"] = [[row["left"]["pin"], *over[-1][:2]], [row["right"]["pin"], *right[0][:2]]]
         out.update(sources_of(row), further=row["further"])
         out["typed_differently"] = sum(line(a) != line(b) for a, b in zip(units(over), units(row["right"]["overlap_written"])))
+    else:
+        out["from_text"] = row.get("from_text", [0] * len(rows))
     out["rows"] = rows
     return out
 
 
-def make(joins, corpus, mask, seed=SEED):
+def windows(item):
+    """Every seven words in a row that an item shows, or that follow it."""
+    return Used.strings_of([r[3] for r in item["rows"] if r[3]] + [r[4] for r in item.get("further", ()) if r[4]])
+
+
+def make(joins, corpus, mask, seed=SEED, seen=(), words_of=None):
     """({reader file: bytes}, key). The key says what every item is and where every word comes from.
 
-    The items follow from the joins and the public seed alone. Codes and orders follow from the
-    mask, which is kept in the key, so the packet can be made again from the key but not without it.
+    The items follow from the joins, the texts and the public seed alone. Codes and orders
+    follow from the mask, which is kept in the key, so the packet can be made again from the
+    key but not without it. seen has the strings seen before, which no item may show.
+    words_of has the words of every passage, see Used.
     """
-    sets, mixed, used = choose(joins)
+    sets, mixed, used = choose(joins, words_of=words_of)
     items, matched, apart = [], [], []
     for one, known, false in sets:
         place = {}
@@ -366,14 +408,18 @@ def make(joins, corpus, mask, seed=SEED):
         apart.append({kind: {"overlap and families": distance(one, row)[0], "same second author": row["authors"] == one["authors"],
                              "same finer language": row["language_detail"] == one["language_detail"]}
                       for kind, row in (("known", known), ("false", false)) if row is not None})
-    others = ordinary(corpus, [s[0] for s in sets], used, seed=seed), shuffled(corpus, mixed, seed)
+    others = ordinary(corpus, [s[0] for s in sets], used, seed=seed, seen=seen), shuffled(corpus, mixed, seed, used, seen)
     for some in others:
         for row in some:
-            items.append(dict(entry(row["kind"], row, row["rows"]), source={k: v for k, v in row.items() if k not in ("rows", "join")},
-                              **(sources_of(row["join"]) if "join" in row else {})))
-    texts = [line(item["rows"]) for item in items]
-    if len(set(texts)) != len(texts):
-        raise ValueError("two items show the same words")
+            items.append(dict(entry(row["kind"], row, row["rows"]),
+                              source={k: v for k, v in row.items() if k not in ("rows", "join", "from_text")},
+                              **(sources_of(row["join"]) if "join" in row else {"texts": [row["pin"]], "families": [row["family"]]})))
+    # The choice above already sees to both of these. They are tested once more on what readers will get.
+    if any(seen_before([r[3] for r in item["rows"] if r[3]], seen) for item in items):
+        raise ValueError("an item shows eight words in a row that were seen before")
+    every = [w for item in items for w in windows(item)]
+    if len(set(every)) != len(every):
+        raise ValueError("two items share seven words in a row")
     numbers = list(range(1, len(items) + 1))
     random.Random(f"{mask}/codes").shuffle(numbers)
     codes = [f"Q{n:03d}" for n in numbers]
@@ -497,10 +543,19 @@ def second_test(key, rated):
 
 # ---- meaning and continuation ----
 
+TOO_SHORT = "no ten further words"
+TOO_FEW = "fewer than two other continuations that differ"
+
+
 def ten(item):
     """The next ten matching words of an item's passage, with everything written between them, or None."""
     after = units([row[1:] for row in item.get("further", ())])
     return [r for unit in after[:SHOW] for r in unit] if len(after) >= SHOW else None
+
+
+def differ(one, two):
+    """Can a reader tell these continuations apart? They must look different and have different matching words."""
+    return line(one) != line(two) and [r[3] for r in one if r[3]] != [r[3] for r in two if r[3]]
 
 
 def second(key, rated):
@@ -508,9 +563,12 @@ def second(key, rated):
 
     Both cover every new and known item that reads on. The two other continuations are taken
     from other new and known items in the same language, those with the same finer label and
-    then those used least so far first. A catalogue number that a reader wrote into a
-    translation is left out for the third reader. Every reader's continuations have item names
-    of their own, so that a sheet cannot be scored as the other reader's.
+    then those used least so far first. All three must differ, or the item is not asked. The
+    key says why: its passage has no ten further words, or two others cannot be found.
+
+    A catalogue number that a reader wrote into a translation is left out for the third
+    reader. Every reader's continuations have item names of their own, so that a sheet cannot
+    be scored as the other reader's.
     """
     items, mask, on = key["items"], key["mask"], second_test(key, rated)["reads on"]
     chosen = sorted((code for code in items if items[code]["kind"] in ("new", "known") and on[code]),
@@ -530,17 +588,22 @@ def second(key, rated):
     masked(files, SOURCE)
     offers = {code: ten(item) for code, item in items.items() if item["kind"] in ("new", "known")}
     offers = {code: rows for code, rows in offers.items() if rows}
-    times, groups, without = Counter(), {}, []
+    times, groups, not_asked = Counter(), {}, {}
     for code in chosen:
-        others = [c for c in offers if c != code and items[c]["language"] == items[code]["language"]
-                  and line(offers[c]) != line(offers.get(code, []))]
-        if code not in offers or len(others) < 2:
-            without.append(code)
+        if code not in offers:
+            not_asked[code] = TOO_SHORT
             continue
-        two = sorted(others, key=lambda c: (items[c]["language_detail"] != items[code]["language_detail"], times[c],
-                                            digest(f"opus-third/next/{items[code]['join']}/{items[c]['join']}")))[:2]
-        times.update(two)
-        groups[code] = [code] + two
+        three = [code]
+        for c in sorted((c for c in offers if c != code and items[c]["language"] == items[code]["language"]),
+                        key=lambda c: (items[c]["language_detail"] != items[code]["language_detail"], times[c],
+                                       digest(f"opus-third/next/{items[code]['join']}/{items[c]['join']}"), c)):
+            if len(three) < 3 and all(differ(offers[c], offers[other]) for other in three):
+                three.append(c)
+        if len(three) < 3:
+            not_asked[code] = TOO_FEW
+            continue
+        times.update(three[1:])
+        groups[code] = three
     nexts = {}
     for reader in (1, 2):
         rng = random.Random(f"{mask}/next/{reader}")
@@ -556,13 +619,17 @@ def second(key, rated):
         some = {f"next-{reader}.md": page(NEXT, blocks), f"next-{reader}.csv": sheet(NEXT_SHEET, [b[0] for b in blocks])}
         masked(some)
         files.update(some)
-    return files, {"meaning": meaning, "next": nexts, "no ten further words or no two others": without,
+    return files, {"meaning": meaning, "next": nexts, "not asked": not_asked,
                    "catalogue numbers left out of a translation": sorted(cut),
                    "files": {name: sha256(data).hexdigest() for name, data in files.items()}}
 
 
 def finish(key, rated, then, sheets):
-    """Which passages are recovered. sheets are the answers on meaning and on the two continuations."""
+    """Which passages are recovered: True, False or `open: ` with the reason.
+
+    sheets are the answers on meaning and on the two continuations. A passage whose
+    translations differ is not recovered, whether or not its next words could be asked for.
+    """
     same = answers(sheets[0], MEANING_SHEET, then["meaning"], {"same_statement": ("yes", "no")})
     agree, right = {code: same[m]["same_statement"] == "yes" for m, code in then["meaning"].items()}, defaultdict(list)
     for n, data in enumerate(sheets[1:], 1):
@@ -571,18 +638,54 @@ def finish(key, rated, then, sheets):
             right[asked[name]["item"]].append(row["choice"] == asked[name]["right"])
     out = {}
     for code in sorted(agree):
-        step = "open" if code not in right else all(right[code])
+        step = f"open: {then['not asked'][code]}" if code in then["not asked"] else all(right[code])
         out[code] = {"kind": key["items"][code]["kind"], "join": key["items"][code]["join"], "same statement": agree[code],
-                     "both choose its next words": step,
-                     "recovered": False if not agree[code] or step is False else "open" if step == "open" else True}
+                     "both choose its next words": step, "recovered": agree[code] and step}
     counts = {kind: Counter(str(r["recovered"]) for r in out.values() if r["kind"] == kind) for kind in ("new", "known")}
     single = {kind: [sum(sum(right[c]) for c in right if key["items"][c]["kind"] == kind),
                      2 * sum(key["items"][c]["kind"] == kind for c in right)] for kind in ("new", "known")}
     return {"items": out, "recovered": counts, "right continuations, of all choices (chance is one in three)": single}
 
 
+def conditions(planted, first, second_result, eligible_counts):
+    """Everything the plan asks for, each with what was found, whichever of them decides in the end.
+
+    holds is None as long as the readers have not answered. The outcome names one reason only,
+    so this list shows all others that apply as well.
+    """
+    found, wait = first["found of all"], second_result is None
+    share = lambda pair: Fraction(*pair) if pair[1] else None
+    more = lambda one, two: None not in (share(one), share(two)) and share(one) > share(two)
+    read = {kind: [0, 0] for kind in KINDS} if wait else second_result["read on, of all"]
+    gap = None not in (share(read["known"]), share(read["false"])) and share(read["known"]) - share(read["false"]) >= GAP
+    out = [
+        ("the planted check passes", [planted["joins made"], planted["joins allowed"]], planted["passed"]),
+        (f"at least {study.KNOWN_NEEDED} known joins have eight words on each side", eligible_counts["known"],
+         eligible_counts["known"] >= study.KNOWN_NEEDED),
+        (f"at least {study.NEW_NEEDED} new joins have eight words on each side", eligible_counts["new"],
+         eligible_counts["new"] >= study.NEW_NEEDED),
+        (f"at least {study.FOUND_KNOWN} known joins are found in unseen texts", found["known"], found["known"][0] >= study.FOUND_KNOWN),
+        (f"at least {study.FOUND_NEW} new joins are found in unseen texts", found["new"], found["new"][0] >= study.FOUND_NEW),
+        ("a larger share of new joins is found than of false ones", {k: found[k] for k in ("new", "false")}, more(found["new"], found["false"])),
+        (f"the first p is at most {study.LEVEL}", first["p"], first["p"] <= study.LEVEL)]
+    reading = [
+        (f"known items read on at least {GAP * 100} points more often than false ones", {k: read[k] for k in ("known", "false")}, gap),
+        (f"at least {ORDINARY_ON} of {EXTRA} ordinary items read on", read["ordinary"],
+         read["ordinary"][1] == EXTRA and read["ordinary"][0] >= ORDINARY_ON),
+        (f"at most {SHUFFLED_ON} of {EXTRA} shuffled items read on", read["shuffled"],
+         read["shuffled"][1] == EXTRA and read["shuffled"][0] <= SHUFFLED_ON),
+        (f"new items read on more often than false ones, with p at most {LEVEL}", None if wait else second_result["p"],
+         not wait and second_result["p"] <= LEVEL),
+        ("at least half of the new items read on", read["new"], 2 * read["new"][0] >= read["new"][1] > 0)]
+    return [{"condition": name, "found": value, "holds": holds} for name, value, holds in out] + [
+        {"condition": name, "found": None if wait else value, "holds": None if wait else holds} for name, value, holds in reading]
+
+
 def conclude(planted, first, second_result, eligible_counts):
-    """What the plan calls inconclusive before any reading comes first, then its table in order."""
+    """What the plan calls inconclusive before any reading comes first, then its table in order.
+
+    The first case that applies gives the outcome. `conditions` lists all of them.
+    """
     if not planted["passed"]:
         return "inconclusive: the planted check failed"
     if eligible_counts["known"] < study.KNOWN_NEEDED:
@@ -620,50 +723,82 @@ def kept_apart(readers, keys, names):
     return readers, keys
 
 
+def made_from(folder, *names):
+    """The files that an outcome rests on, each with its SHA-256."""
+    return {"made from": {name: sha256((folder / name).read_bytes()).hexdigest() for name in names}}
+
+
+def unchanged(outcome, folder, *names):
+    """Refuse to go on if one of these files is not the one that an earlier outcome was made from."""
+    changed = [name for name, value in made_from(folder, *names)["made from"].items() if outcome["made from"].get(name) != value]
+    if changed:
+        raise SystemExit("not the file that was used before: " + ", ".join(changed))
+
+
 def run(stage, paths, sources=study.SOURCES, mask=None):
-    """One stage. Reader files and keys go to separate folders, the key first, and nothing is overwritten."""
+    """One stage. Reader files and keys go to separate folders, the key first, and nothing is overwritten.
+
+    Every outcome names the files it was made from. A later stage refuses them if they have
+    changed, and `conclude` refuses keys that were made from another OUT. `make` and
+    `conclude` leave a line in the log of OUT, so that a packet made twice is on record.
+    """
+    began = time.time()
     if stage == "make":
         source, out, readers, keys = paths
         study.guard(out)
+        study.note(out, "packet make", "begins", began)
         readers, keys = kept_apart(readers, keys, [f"reader-{n}.{end}" for n in (1, 2) for end in ("md", "csv")])
+        folder = out / f"k{K}"
         joins = [{k: v for k, v in row.items() if k not in ("support", "loose", "exact")}
-                 for row in study.frozen_rows(out / f"k{K}", "full") if row["kind"] in KINDS]
-        files, key = make(joins, sources.texts(source), mask or secrets.token_hex(16))
-        key["programs"] = study.fingerprints()
+                 for row in study.frozen_rows(folder, "full") if row["kind"] in KINDS]
+        wanted = {row["passage"] for row in joins}
+        words_of = {p["passage"]: p["words"] for p in study.frozen_rows(folder, "full", "-passages") if p["passage"] in wanted}
+        files, key = make(joins, sources.texts(source), mask or secrets.token_hex(16), seen=sources.seen(), words_of=words_of)
+        key.update(made_from(folder, "full.json"), programs=study.fingerprints())
         write_all(keys, {})
-        save_json(keys / "key.json", key)
+        result = {"items": key["counts"], "eligible": key["eligible"], "files": key["files"], "key.json": save_json(keys / "key.json", key)}
         write_all(readers, files)
-        return {"items": key["counts"], "eligible": key["eligible"], "files": key["files"]}
-    if stage == "conclude":
-        out, keys = paths
-        study.guard(out)
-        folder, tested = out / f"k{K}", keys / "test2.json"
-        key = load_json(keys / "key.json")
-        verdict = conclude(load_json(folder / "plant.json"), load_json(folder / "test1.json"),
-                           load_json(tested) if tested.exists() else None, key["eligible"])
-        result = {"conclusion": verdict, "eligible": key["eligible"]}
-        save_json(keys / "conclusion.json", result)
+        study.note(out, "packet make", "ends", began, result=result)
         return result
-    keys = paths[0]
+    keys = paths[1] if stage == "conclude" else paths[0]
     key = load_json(keys / "key.json")
     if key["programs"] != study.fingerprints():
         raise SystemExit("the programs or the plan have changed since the packet was made")
+    if stage == "conclude":
+        stamp, folder, tested = study.guard(paths[0]), paths[0] / f"k{K}", (keys / "test2.json").exists()
+        unchanged(key, folder, "full.json")
+        read = load_json(keys / "test2.json") if tested else None
+        if tested:
+            unchanged(read, keys, "key.json", "ratings.json")
+        given = load_json(folder / "plant.json"), load_json(folder / "test1.json"), read, key["eligible"]
+        result = {"conclusion": conclude(*given), "conditions": conditions(*given), "eligible": key["eligible"], **stamp}
+        # What is said before the readers answer has a name of its own, so that it cannot stand in the way of the rest.
+        save_json(keys / ("conclusion.json" if tested else "conclusion-before-readers.json"),
+                  {**result, **made_from(keys, "key.json", *["test2.json"] * tested)})
+        study.note(paths[0], "packet conclude", "ends", began, result=result["conclusion"])
+        return result
     if stage == "fix":
         sheets = [p.read_bytes() for p in paths[1:]]
         rated = ratings(key, sheets)
         result = second_test(key, rated)
-        save_json(keys / "ratings.json", {"readers": rated, "sheets": [sha256(s).hexdigest() for s in sheets]})
-        save_json(keys / "test2.json", result)
+        save_json(keys / "ratings.json", {"readers": rated, "sheets": [sha256(s).hexdigest() for s in sheets], **made_from(keys, "key.json")})
+        save_json(keys / "test2.json", {**result, **made_from(keys, "key.json", "ratings.json")})
         return {name: result[name] for name in ("read on, of all", "p", "reading is good", "verdict")}
+    unchanged(load_json(keys / "test2.json"), keys, "key.json", "ratings.json")
     rated = load_json(keys / "ratings.json")["readers"]
     if stage == "second":
         files, then = second(key, rated)
         readers, _ = kept_apart(paths[1], keys, files)
-        save_json(keys / "second.json", then)
+        save_json(keys / "second.json", {**then, **made_from(keys, "key.json", "ratings.json")})
         write_all(readers, files)
-        return {"pairs of translations": len(then["meaning"]), "continuations": len(then["next"]["next-1"])}
-    result = finish(key, rated, load_json(keys / "second.json"), [p.read_bytes() for p in paths[1:]])
-    save_json(keys / "recovered.json", result)
+        return {"pairs of translations": len(then["meaning"]), "continuations": len(then["next"]["next-1"]),
+                "not asked": dict(Counter(then["not asked"].values()))}
+    then = load_json(keys / "second.json")
+    unchanged(then, keys, "key.json", "ratings.json")
+    sheets = [p.read_bytes() for p in paths[1:]]
+    result = finish(key, rated, then, sheets)
+    save_json(keys / "recovered.json", {**result, "sheets": [sha256(s).hexdigest() for s in sheets],
+                                        **made_from(keys, "key.json", "ratings.json", "second.json")})
     return result["recovered"]
 
 
