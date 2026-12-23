@@ -1,0 +1,909 @@
+{
+ "readings": {
+  "0a092b096641": {
+   "answer": {
+    "alternatives": "افلد",
+    "confidence": "medium",
+    "id": "0a092b096641",
+    "notes": "Single word. The filled round head with one dot above is read as ف. The tall stroke and the short hooked stroke at left are read as lam-alif, but the short stroke, with its foot running left, could also be a final د. A cut-off mark at the lower right edge is ignored.",
+    "text": "افلا"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-silt",
+   "width": "narrow"
+  },
+  "0dbe3f2c40e8": {
+   "answer": {
+    "alternatives": "نصرتاه for نصرناه; نضرناه نضرا for نصرناه نصرا",
+    "confidence": "medium",
+    "id": "0dbe3f2c40e8",
+    "notes": "Single line across the centre, falling slightly to the left. A cut-off letter at the right edge touches the first alif and is ignored. The mark over the second nun of نصرناه is wide and could be two dots (ta). In نصرناه and نصرا the single dot sits over the sad rather than the first tooth; it is read as the dot of the nun. A shadda-like sign above the start of نصرناه, perhaps meant for انا, is left out of the text.",
+    "text": "… انا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "cedar",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "0f21daf025fd": {
+   "answer": {
+    "alternatives": "تعظمون; لتعظّمون; لقظّمون",
+    "confidence": "medium",
+    "id": "0f21daf025fd",
+    "notes": "One word across the centre, sloping down to the left. The first stroke is tall for a ت tooth and could be ل. The two dots are a short dash over the next loop, which is read as ع but could be ق. The blurred mark above and left of ظ is read as a shadda. The dot of the final ن seems merged with the left tip of its bowl.",
+    "text": "تعظّمون"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "136d917dec76": {
+   "answer": {
+    "alternatives": "انلا for افلا; تتكبرون or تنكرون for لتكبرون; انا قد نصرناه if the small word above the line is included",
+    "confidence": "medium",
+    "id": "136d917dec76",
+    "notes": "Positions are approximate original-image pixels. The word cut at the right edge is omitted. افلا (x 2110-2260): the second letter is small and filled with a dot above, so ن is possible. لتكبرون (x 1150-1460): the first letter may be ل or a plain tooth, the mark above the next may be one dot or two, and an apparent dot below supports ب. A small word above the line at نصرناه (x 920-1030, y 115-180) may be قد but has no clear dots, so it is left out of the text. In نصرناه and نصرا the dot sits towards the second letter; I read it as the dot of ن.",
+    "text": "… الله يميتكم ثم يحييكم افلا توحدون الله ثم لتكبرون انا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "linden",
+   "first": {
+    "extra": false,
+    "plain": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-loam",
+   "width": "wide"
+  },
+  "24fd9a03b478": {
+   "answer": {
+    "alternatives": "اظد / اخلد / افلا / افك",
+    "confidence": "low",
+    "id": "24fd9a03b478",
+    "notes": "Single word, centre of image; blurred. The initial ا and one dot above the next letter are clear. The filled round body under the dot, with a tall upright at its left, is read as فل but could be a single ظ, or خل. The last sign has a hooked upper arm and a short base sloping down to the left; د is the closest shape but is uncertain. Read by shape only; I do not recognise it as a common word. A sliver of a stroke at the right edge is omitted.",
+    "text": "… افلد"
+   },
+   "batch": "linden",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": false
+   },
+   "pin": "A1",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "2b38024bc47b": {
+   "answer": {
+    "alternatives": "تنكرون / تنكبرون / نكبرون",
+    "confidence": "medium",
+    "id": "2b38024bc47b",
+    "notes": "Single word, centre of image; blurred. ك, ر, و and final ن are fairly clear. One elongated mark above, just left of the first tooth, is taken as the merged dots of ت; it could instead be a single ن dot, possibly over a small second tooth. The dot below ر is taken as belonging to ب; if it is stray, تنكرون becomes possible. A cropped letter with a descending tail at the right edge, probably م, is omitted.",
+    "text": "… تكبرون"
+   },
+   "batch": "linden",
+   "first": {
+    "extra": false,
+    "plain": true,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "41bce611db54": {
+   "answer": {
+    "alternatives": "اظه; اظد; افلد; افك",
+    "confidence": "low",
+    "id": "41bce611db54",
+    "notes": "One word in the centre; the cut-off mark at the right edge is ignored. The second letter is a filled loop with one dot above and a tall stem on its left, read as ظ, but فل is possible. The ending is the least certain part: a peaked stroke above a tail falling to the lower left, read as هر, but it could be a single د or ه, or the end of ك.",
+    "text": "اظهر"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": false
+   },
+   "pin": "A1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "4bb161ae421c": {
+   "answer": {
+    "alternatives": "تسبّحون for تسجّون; انا لا for افلا",
+    "confidence": "medium",
+    "id": "4bb161ae421c",
+    "notes": "Single central line, sloping down to the left. Cut words at both edges and stray strokes above and below are omitted. The first قل through شيء is clear; the hamza sits above the ي, which has two dots below. In افلا, the letter after the first alif has one dot above and could be ن; a small dot below this group is unexplained. In تسجّون, no separate tooth for ب is visible, but the dot below could belong to a ب joined to ح.",
+    "text": "… قل اللّه خالق كل شيء افلا تسجّون قل …"
+   },
+   "batch": "linden",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "5bd1fe136694": {
+   "answer": {
+    "alternatives": "نصرتاه for نصرناه; نضر for نصر in both words; فانا or ما نا for وانا",
+    "confidence": "medium",
+    "id": "5bd1fe136694",
+    "notes": "Single central line; the first four words are clear. The single dots over نصر sit above ص but are read as the dots of ن. The dot of the second ن in نصرناه is slightly wide, so ت is possible. The و of the last word is joined to the alif and could be an undotted ف or a م. Left out: a w-shaped sign above the start of نصرناه, perhaps a shadda, and a cropped letter at the right edge.",
+    "text": "… انا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "acacia",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-loam",
+   "width": "wide"
+  },
+  "5e5b509351ba": {
+   "answer": {
+    "alternatives": "word 6: لقظّمون; word 3 could be spaced مرا قد",
+    "confidence": "medium",
+    "id": "5e5b509351ba",
+    "notes": "Central line only, sloping down to the left; cropped lines above and below omitted. The first word is faded and starts at the right edge, so earlier text may be cut off; it is written without an alif after the ya. Word 6: the two dots sit over the second letter but are read as the opening ta's dots shifted left, as dots are in انفسكم; the mark above is read as a shadda on ظ.",
+    "text": "… القيمة عن مراقد انفسكم افلا تعظّمون قل اللّه"
+   },
+   "batch": "linden",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "60da736c148e": {
+   "answer": {
+    "alternatives": "نكبرون; تكيرون; تنكرون",
+    "confidence": "medium",
+    "id": "60da736c148e",
+    "notes": "Single word in the middle of a small, blurred crop. A cut-off word at the right edge, apparently ending in م, is omitted. The mark above the first letter looks taller than one dot, so I read it as the two dots of ت run together; a single dot would give ن. The mark below, under the ر, looks like one dot (ب) but could be two run together (ي). تنكرون would leave that lower mark unexplained.",
+    "text": "… تكبرون"
+   },
+   "batch": "acacia",
+   "first": {
+    "extra": false,
+    "plain": true,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-mica",
+   "width": "narrow"
+  },
+  "64138f247628": {
+   "answer": {
+    "alternatives": "قل for the cut first word; انلا for افلا; لتكبرون or تنكرون for تتكبرون; انا قد نصرناه if the raised writing is an insertion",
+    "confidence": "medium",
+    "id": "64138f247628",
+    "notes": "Single central line. The word cut by the right edge is omitted; only its final ل is clear. The ف in افلا has a very small loop and looks close to a dotted tooth. In تتكبرون the letters before ك are unclear; a dot below supports ب. Small raised writing above نصرناه, perhaps قد, is uncertain and left out of the text. The dots over ص in نصرناه and نصرا are taken as belonging to ن. Traces at the top edge are omitted.",
+    "text": "… الله يميتكم ثم يحييكم افلا توحدون الله ثم تتكبرون انا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "cedar",
+   "first": {
+    "extra": false,
+    "plain": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "6b94e3ee6a8c": {
+   "answer": {
+    "alternatives": "لقظّمون; تعظمون",
+    "confidence": "medium",
+    "id": "6b94e3ee6a8c",
+    "notes": "One word at centre, sloping down to the left. The first stroke is tall like ل, and the two dots (a short dash) sit over the second letter, so by shape alone ل+ق is also possible; ت+ع was chosen partly because it makes a known word. The mark left of the ظ upright is read as shadda; if it is not one, read تعظمون. The dot of final ن seems merged with the curled left end of its bowl.",
+    "text": "تعظّمون"
+   },
+   "batch": "linden",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "6bce53b4beb2": {
+   "answer": {
+    "alternatives": "لقظّمون; لتعظّمون",
+    "confidence": "medium",
+    "id": "6bce53b4beb2",
+    "notes": "Location: single word across the centre, sloping down to the left. The first stroke is shorter than the ظ stem, so it is read as the tooth of ت, with its two dots (one dash) set to the left above the ع loop. If that stroke is ل, the dotted loop would be ق; no separate tooth is visible to support لتع. The mark left of the ظ stem is read as shadda on ظ, though it sits above the و. The final ن has no separate dot; it may be merged with the left tip.",
+    "text": "تعظّمون"
+   },
+   "batch": "acacia",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-clay",
+   "width": "narrow"
+  },
+  "6eaf1534f1e6": {
+   "answer": {
+    "alternatives": "قل for the cut first word",
+    "confidence": "high",
+    "id": "6eaf1534f1e6",
+    "notes": "Single central line. The word cut by the right edge is omitted; its final ل is clear but the letter before it is cut. The ف in افلا has a filled loop with one dot above. The final ن of توحدون is raised above the و and has no clear dot. A trace at the top right edge is omitted.",
+    "text": "… الله مميت كل شيء افلا توحدون"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "75063b426067": {
+   "answer": {
+    "alternatives": "ببعثكم",
+    "confidence": "medium",
+    "id": "75063b426067",
+    "notes": "Single word. The mark below the first two teeth looks taller than one dot and is read as the two dots of ي; the mark left of the ع loop is read as the dot of ب shifted left. If the first mark is only one dot, the word is ببعثكم. The three dots above give ث. Cropped stroke at top left ignored.",
+    "text": "يبعثكم"
+   },
+   "batch": "acacia",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "7a97a23dca9a": {
+   "answer": {
+    "alternatives": "نضرناه نضرا for نصرناه نصرا; نصرتاه for نصرناه; فانا for وانا",
+    "confidence": "medium",
+    "id": "7a97a23dca9a",
+    "notes": "One line across the centre, sloping slightly down to the left. A letter cut off at the right edge, just before انا, is not transcribed. نصرناه and نصرا each carry one dot, placed over the loop; read as the dot of ن shifted left, because ض would leave the first tooth undotted. The dot before the alif in نصرناه is wide and could be two dots. The first letter of the last word has no dot, so و rather than ف, although it joins the alif. A large shadda-like mark above نصرناه (about x 2180, y 245 in the original image) is not entered in the text.",
+    "text": "…انا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "linden",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "859a8008cd86": {
+   "answer": {
+    "alternatives": "…اذا; …ان ا",
+    "confidence": "medium",
+    "id": "859a8008cd86",
+    "notes": "Upper and middle part of the image, blank below. Alef, then a tooth with one dot above, joined at the base to a second tall stroke. The tooth could instead be ذ touching the alef, or a final ن followed by a separate alef. No hamza visible. A stroke cut off at the right edge beside the first alef is marked … and not read. Grey stroke in the top left corner omitted. Low resolution.",
+    "text": "…انا"
+   },
+   "batch": "linden",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "8601bb083bde": {
+   "answer": {
+    "alternatives": "عن ما قد for عن مراقد; لقظمون for تعظمون",
+    "confidence": "medium",
+    "id": "8601bb083bde",
+    "notes": "Central line only, falling slightly to the left; cut-off lines above and below are omitted. The first word is faint, starts at the right edge and has no alif after the ya. In مراقد the ra runs into the foot of the alif and there is a gap before قد. The first stroke of تعظمون is tall like a lam and the two dots sit over the next letter, so those two letters are uncertain. Shadda signs over تعظمون and الله are left out of the text.",
+    "text": "… القيمة عن مراقد انفسكم افلا تعظمون قل الله"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "86128af04dfe": {
+   "answer": {
+    "alternatives": "افلد; افله; املا",
+    "confidence": "medium",
+    "id": "86128af04dfe",
+    "notes": "One word in the centre, sloping down to the left; a cut-off trace at the right edge is ignored. The second letter is a filled loop with one dot above, read as ف; م is possible if the dot is stray. The last letter is a slanted, hooked stroke meeting the baseline, read as the ا of لا, but it could be د or ه. The word resembles the one read افلا in 136d917dec76 and I noticed this while reading, so the two readings are not fully independent.",
+    "text": "… افلا"
+   },
+   "batch": "linden",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "87693fdc5e5c": {
+   "answer": {
+    "alternatives": "نصرتاه for نصرناه; نضرناه نضرا for نصرناه نصرا; فانا for وانا",
+    "confidence": "high",
+    "id": "87693fdc5e5c",
+    "notes": "Single line across the middle; the cut-off letter at the right edge, just before the first alif, is omitted. Letter shapes are clear and the doubts are about dots. In نصرناه and نصرا the single dot stands over the ṣād, left of the first tooth, and is read as the nūn's. The dot over the second nūn of نصرناه is wide and could be two dots. The wāw of وانا runs into the alif and has no visible dot. A large shadda with a faint stroke above it stands over the start of نصرناه; it is assigned to the nūn of انّا as displaced to the left, but could belong to نصرناه.",
+    "text": "… انّا نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "acacia",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "8d86a7abb04a": {
+   "answer": {
+    "alternatives": "…ان ا",
+    "confidence": "medium",
+    "id": "8d86a7abb04a",
+    "notes": "Writing is in the upper two thirds. The nun has one clear dot above and appears joined to the last alef; a paler patch partway down that left stem leaves a small chance of a separate nun followed by the alef of another word. The first alef is a plain upright with a bulge on its right side, next to a stroke cut by the right edge, so it could belong to a cropped group. Grey stroke in the top left corner ignored.",
+    "text": "…انا"
+   },
+   "batch": "cedar",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "9090ebd24afb": {
+   "answer": {
+    "alternatives": "انملا for افلا; توجدون or توحدى for توحدون",
+    "confidence": "medium",
+    "id": "9090ebd24afb",
+    "notes": "Single line across the image. The cropped word at the right edge ends in lam (possibly قل) and is omitted. In the second-to-last word, the letter after alif is a filled blob with one dot above, read as fa. In the last word no dot is visible under the ha, so it is not read as jim; the ending is read as waw with the nun stacked above it. A shadda-like sign above الله is not transcribed.",
+    "text": "… الله مميت كل شيء افلا توحدون"
+   },
+   "batch": "linden",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "97d3148e8172": {
+   "answer": {
+    "alternatives": "ببعثكم; بيعتكم",
+    "confidence": "medium",
+    "id": "97d3148e8172",
+    "notes": "Single word in the centre. The first letter is read as ya because the mark below it is tall, like two merged dots; if it is one dot, the letter is ba. The dot for the second letter (ba) sits well to its left, under the ayn and tha. The marks above look like one dot over a merged pair, so tha; if only two dots, ta. Cropped stroke at the top left edge ignored.",
+    "text": "يبعثكم"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "9be421be1df4": {
+   "answer": {
+    "alternatives": "افلا: possibly انا لا; تتكبرون: possibly تنكرون or تكبرون",
+    "confidence": "medium",
+    "id": "9be421be1df4",
+    "notes": "Single line. The word clipped at the right edge ends in ل (possibly قل) and is omitted. قد is small writing above the line between انا and نصرناه, taken as an insertion; its first letter is unclear. In افلا the letter after the first alif is a small dotted head, ف or ن. In تتكبرون the dots and teeth before ك are unclear, and an apparent dot below, before ر, is read as ب. The dot of initial ن in نصرناه and نصرا sits over the ص. Traces at the top edge ignored.",
+    "text": "… الله يميتكم ثم يحييكم افلا توحدون الله ثم تتكبرون انا قد نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "acacia",
+   "first": {
+    "extra": false,
+    "plain": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-moss",
+   "width": "wide"
+  },
+  "a06d44b10f03": {
+   "answer": {
+    "alternatives": "Same letters divided as ان ا",
+    "confidence": "medium",
+    "id": "a06d44b10f03",
+    "notes": "Three letters in the upper two thirds of a very small, pixelated detail; blank below. The single dot over the tooth is read as ن. The left upright pales about halfway down, so it could be a separate alif touching the bowl of a ن. The right alif nearly touches a mark cut off at the right edge and may join it. Cut stroke at top left omitted.",
+    "text": "…انا"
+   },
+   "batch": "acacia",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-shale",
+   "width": "narrow"
+  },
+  "b1bcf59a9cd9": {
+   "answer": {
+    "alternatives": "انا لا for افلا; تسبّحون or تسجدون for تسجّون",
+    "confidence": "medium",
+    "id": "b1bcf59a9cd9",
+    "notes": "Single line sloping down from upper right to lower left; cut-off words at both edges (the left one begins ال) and traces of other lines at top and bottom are omitted. Clear up to شئ, which has a hamza above and two dots below; the doubts are in the next two words. افلا: after the alif there is one letter with a dot above, then two tall strokes, which fits فلا; the dotted letter could be a nūn, and a small faint dot below is unexplained. تسجّون: the sīn is a long stroke without teeth, with one dot below the jīm and a faint shadda above. No separate bāʾ or dāl could be made out, but one may be hidden in the joins; the shadda and lower dot would also fit تسبّحون.",
+    "text": "… قل اللّه خالق كل شئ افلا تسجّون قل …"
+   },
+   "batch": "acacia",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "b22cc3762be6": {
+   "answer": {
+    "alternatives": "انا بد; انا بك; انابا; انا را; افاد",
+    "confidence": "low",
+    "id": "b22cc3762be6",
+    "notes": "انا at the right is fairly clear, though its ن has a thick head and could be ف. In the left group a dot below suggests ب, but there is almost no tooth. The low stroke crossed by a tall upright is read as را but could be د or ك. A faint trace at the left edge is not read.",
+    "text": "انا برا …"
+   },
+   "batch": "acacia",
+   "first": {
+    "after": false,
+    "other": true,
+    "target": false
+   },
+   "pin": "B1",
+   "role": "scribe-loam",
+   "width": "narrow"
+  },
+  "b50bf52d3eb6": {
+   "answer": {
+    "alternatives": "تنكرون for تكبرون; انا نصرناه if the raised قد is not counted",
+    "confidence": "medium",
+    "id": "b50bf52d3eb6",
+    "notes": "The cut word at the right edge, probably قل, is left out. قد is small writing above the main line, between انا and نصرناه, and is less certain than the rest. In توحدون the two dots sit to the left of the first letter. In تكبرون the letters are crowded, but a dot below the line points to ba.",
+    "text": "… الله يميتكم ثم يحييكم افلا توحدون الله ثم تكبرون انا قد نصرناه نصرا عزيزا وانا"
+   },
+   "batch": "acacia",
+   "first": {
+    "extra": false,
+    "plain": true,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "b6de14424ff3": {
+   "answer": {
+    "alternatives": "يحيي for محيي; شيء for شئ; تكبزون for تكبرون",
+    "confidence": "medium",
+    "id": "b6de14424ff3",
+    "notes": "Middle line only; the cut lines above and below are left out. محيي touches the right edge and its first letter is unclear (mim or ya); a stroke fragment to its right is ignored. In شئ the mark above the ya is read as hamza, and the ya also has two dots below. In تكبرون a dot stands high above the ra; it is taken as the displaced dot of the final nun, which shows none of its own.",
+    "text": "… محيي كلّ شئ افلا تكبرون قل اللّه يبعثكم"
+   },
+   "batch": "acacia",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-salt",
+   "width": "wide"
+  },
+  "befc46ce8f49": {
+   "answer": {
+    "alternatives": "يحيي for محيي; تكبزون for تكبرون",
+    "confidence": "medium",
+    "id": "befc46ce8f49",
+    "notes": "Central line; cut-off strokes above, below and at the right edge omitted. First letter of محيي is blurred near the edge, read as م. Final ya in محيي and شيئ is turned back to the right. The mark over شيئ is taken as hamza. The single dot in تكبرون sits over ر/و rather than over the last letter; taken as the dot of final ن, but it could make ز.",
+    "text": "… محيي كلّ شيئ افلا تكبرون قل اللّه يبعثكم"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-moss",
+   "width": "wide"
+  },
+  "c0508f243172": {
+   "answer": {
+    "alternatives": "لقظمّون for تعظّمون; مرا قد for مراقد",
+    "confidence": "medium",
+    "id": "c0508f243172",
+    "notes": "Reading is the central line, which slopes slightly down to the left; cropped lines above and below are omitted, as is a faint stroke cut by the right edge. القيمة is kept as written, with no alif after ي. In تعظّمون the two dots sit left of the first tooth, over the second letter, so ت and ع are not certain, and the shadda stands left of ظ, above م/و. A small gap separates مرا and قد.",
+    "text": "… القيمة عن مراقد انفسكم افلا تعظّمون قل اللّه"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-silt",
+   "width": "wide"
+  },
+  "c062aa34ed27": {
+   "answer": {
+    "alternatives": "تكنزون, تكبرون, تنكرون or تكفرون for تكنرون; يحيي for محيي",
+    "confidence": "medium",
+    "id": "c062aa34ed27",
+    "notes": "Single line across the middle. Traces of the lines above and below, and a stroke cut by the right edge, are omitted. تكنرون is the doubtful word: it has one clear dot above, at about x 1500, y 140 in the original image, and I see none below. I give that dot to the small tooth after ك, making ن; it also sits over the next letter, which would then be ز. تكبرون matches the letter shapes but needs a dot below. The first letter of محيي is close to the crop edge and could be ي. The last letter of شئ has two dots below and a hamza-like mark above.",
+    "text": "… محيي كلّ شئ افلا تكنرون قل اللّه يبعثكم"
+   },
+   "batch": "acacia",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "c0b1421e826c": {
+   "answer": {
+    "alternatives": "تتكبرون; تكبرون; لنكبرون; تنكرون",
+    "confidence": "low",
+    "id": "c0b1421e826c",
+    "notes": "Single word in the centre. The cropped word at the right edge, apparently ending in mim, is omitted. The first stroke is fairly tall with no clear dots of its own, read as lam but possibly ta. The mark above the next letter could be two merged dots (ta) or one dot (nun). The dot below is taken as ba before ra, but the ba tooth is slight; without it the word could be تنكرون.",
+    "text": "… لتكبرون"
+   },
+   "batch": "linden",
+   "first": {
+    "extra": false,
+    "plain": false,
+    "target": true
+   },
+   "pin": "B2",
+   "role": "scribe-silt",
+   "width": "narrow"
+  },
+  "c9b4309766a8": {
+   "answer": {
+    "alternatives": "لقظمون; لتعظمون",
+    "confidence": "medium",
+    "id": "c9b4309766a8",
+    "notes": "Single word in the centre, sloping down to the left. The ending ظمون is clear; the start is uncertain. The first stroke is tall for a tooth but shorter than the upright of ظ, so it is read as ت with its two dots shifted left over ع. If it is ل, the looped letter under the dots would be ق. No separate tooth is visible to support لتعظمون. A shadda-like mark above and to the left of ظ is not entered in the text.",
+    "text": "تعظمون"
+   },
+   "batch": "linden",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "d06aa8e3150c": {
+   "answer": {
+    "alternatives": "…افا",
+    "confidence": "medium",
+    "id": "d06aa8e3150c",
+    "notes": "Upper part of the image, blank below; very small, blurred crop. Ink cut off at the right edge meets or nearly meets the first alif, so this may be the end of a longer word. One dot above the short tooth gives nun, but its thick head could be a closed fa. Cropped stroke in the top left corner omitted.",
+    "text": "…انا"
+   },
+   "batch": "linden",
+   "first": {
+    "other": false,
+    "target": true
+   },
+   "pin": "A2",
+   "role": "scribe-mica",
+   "width": "narrow"
+  },
+  "d7262329fb60": {
+   "answer": {
+    "alternatives": "لقظّمون in place of تعظّمون, less likely",
+    "confidence": "high",
+    "id": "d7262329fb60",
+    "notes": "Central line, sloping slightly down to the left; cut-off lines above and below are omitted. The ink is faint in القيمة, whose first alif touches the right edge. In تعظّمون the first letter is a tall stroke and its two dots sit to the left, over the ع.",
+    "text": "… القيمة عن مراقد انفسكم افلا تعظّمون قل اللّه"
+   },
+   "batch": "acacia",
+   "first": {
+    "target": true
+   },
+   "pin": "B3",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "d8e543e35833": {
+   "answer": {
+    "alternatives": "Word 5 could be written شيء; word 6 could be انا لا; word 7 could be تسجّون or, less likely, تسجدون (no clear د)",
+    "confidence": "medium",
+    "id": "d8e543e35833",
+    "notes": "One central line, sloping down to the left. Words 1 to 4 and 8 are clear. Word 5 has a hamza-like mark above and two dots below. Word 6: the second letter has one dot above and is read as ف, but could be ن; a small dot below the word is unexplained. Word 7: no distinct tooth for ب is visible; it is read from the single dot below and the shadda above, which could both belong to ج instead. No dot is visible on the final ن. A word cut off at the left edge (starting الل), marks at the right edge and traces of other lines are omitted.",
+    "text": "… قل اللّه خالق كل شئ افلا تسبّحون قل …"
+   },
+   "batch": "acacia",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-shale",
+   "width": "wide"
+  },
+  "d9d4340c15fb": {
+   "answer": {
+    "alternatives": "ببعثكم",
+    "confidence": "medium",
+    "id": "d9d4340c15fb",
+    "notes": "One word in the centre; a stroke at the top edge is omitted. The first letter is uncertain: the mark under the first two teeth is elongated and read as two joined dots (ي), but it may be a single dot (ب). The other dot below sits further left, under ع and ث, and is read as belonging to the second letter, ب.",
+    "text": "يبعثكم"
+   },
+   "batch": "linden",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "ddee844f03bc": {
+   "answer": {
+    "alternatives": "قل اللّه at the start if the clipped word is counted; يميت in place of مميت, less likely",
+    "confidence": "high",
+    "id": "ddee844f03bc",
+    "notes": "Central line. The word cut by the right edge is left out: it ends in ل, and its first letter is ف or ق with one dot visible. مميت opens with a small filled head and has only one pair of dots below, so م fits better than ي. The head of ف in افلا is filled in. In توحدون the final ن is written above the و.",
+    "text": "… اللّه مميت كل شيء افلا توحدون"
+   },
+   "batch": "acacia",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-leaf",
+   "width": "wide"
+  },
+  "e81dfea3150b": {
+   "answer": {
+    "alternatives": "يتكبرون; تنكرون; ينكرون; تكبرون",
+    "confidence": "low",
+    "id": "e81dfea3150b",
+    "notes": "One full word, centre to left. The … marks a cut word ending in mim at the right edge, which is ignored. Kaf and the final ra, waw, nun are the clearest letters. The first tooth has no dots of its own; ta is chosen because the only nearby mark is above and nothing is below. That tall mark, over the small second tooth, may be two merged dots (ta) or one (nun). The second tooth may be only a joining stroke. Ba rests mainly on the dot below the ra, as its tooth is barely distinct. No separate dot is visible on the final nun.",
+    "text": "… تتكبرون"
+   },
+   "batch": "cedar",
+   "first": {
+    "extra": false,
+    "plain": false,
+    "target": false
+   },
+   "pin": "B2",
+   "role": "scribe-leaf",
+   "width": "narrow"
+  },
+  "ea8c224843b1": {
+   "answer": {
+    "alternatives": "word 1: يحيي; word 5: تكنزون or تكفرون",
+    "confidence": "medium",
+    "id": "ea8c224843b1",
+    "notes": "One central line across the full width, sloping slightly down to the left; cut-off strokes above, below and at the right edge omitted. Word 1 is against the right edge and its first letter is blurred, م or ي. Word 5 is the least certain: the shapes fit ب ر, but no dot is visible under the tooth and a single dot floats high above ر and و, which could instead point to ن ز or ف ر.",
+    "text": "… محيي كلّ شيئ افلا تكبرون قل اللّه يبعثكم"
+   },
+   "batch": "cedar",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "eff3686c292c": {
+   "answer": {
+    "alternatives": "ببعثكم; بيعتكم",
+    "confidence": "medium",
+    "id": "eff3686c292c",
+    "notes": "One word at centre. First letter: the mark below is a single tall blot, read as two merged dots (ya), but it could be one dot (ba). The dot taken with the second letter (ba) sits well to the left, between ayn and tha. Above are one dot and a wider mark that looks like a merged pair, so tha; if only two dots, ta. Cut stroke at top left ignored.",
+    "text": "يبعثكم"
+   },
+   "batch": "linden",
+   "first": {
+    "target": true
+   },
+   "pin": "A3",
+   "role": "scribe-clay",
+   "width": "narrow"
+  },
+  "f60cdc09c0f0": {
+   "answer": {
+    "alternatives": "انلا; افاد",
+    "confidence": "medium",
+    "id": "f60cdc09c0f0",
+    "notes": "Central word. The rounded filled head with one dot above is read as ف; ن is possible. The last upright is nearly as tall as the first alif and has a foot, so it is read as the alif of لا rather than د. An isolated dot below the word is unexplained and not transcribed. A faint cut-off mark at the left edge is shown as ….",
+    "text": "افلا …"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": false,
+    "other": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-moss",
+   "width": "narrow"
+  },
+  "f73916ce63c3": {
+   "answer": {
+    "alternatives": "انملا for افلا (less likely)",
+    "confidence": "high",
+    "id": "f73916ce63c3",
+    "notes": "Location: single central line. A word cropped at the right edge, ending in ل (perhaps قل), is omitted. In افلا one dot sits above a single filled loop, read as ف; نم is less likely. The small loop-like mark at the upper left of شي is read as ء. The final ن is raised above the و and has no separate dot.",
+    "text": "… اللّه مميت كل شيء افلا توحدون"
+   },
+   "batch": "acacia",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "A1",
+   "role": "scribe-clay",
+   "width": "wide"
+  },
+  "f808d9921e2a": {
+   "answer": {
+    "alternatives": "word 7: تسجّون",
+    "confidence": "medium",
+    "id": "f808d9921e2a",
+    "notes": "One central line across the full width, sloping down to the left; cut-off words at both edges and strokes from the lines above and below omitted. Word 6 has an extra dot below that the reading does not explain. Word 7: ب is not a clearly separate tooth; it is read from the single dot below and the shadda above, and that dot could instead belong to a ج.",
+    "text": "… قل اللّه خالق كل شيئ افلا تسبّحون قل …"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": true,
+    "other": false,
+    "target": true
+   },
+   "pin": "B1",
+   "role": "scribe-mica",
+   "width": "wide"
+  },
+  "fa4616d44bff": {
+   "answer": {
+    "alternatives": "انا بك…; انا بل…",
+    "confidence": "low",
+    "id": "fa4616d44bff",
+    "notes": "One line sloping down to the left. The first three letters (alef, nun, alef) are fairly clear; the nun has a heavy head but no visible loop, so fa is unlikely. The left group is the uncertain part: a thin start with one dot below, read as ba, then a tall upright with a flag at its top left and a short foot to the left. Dal fits the short foot best, but the upright is tall for a dal, so kaf or lam is possible. No clear word gap before the ba; the space is my own division. Faint trace cut by the left edge ignored.",
+    "text": "انا بد…"
+   },
+   "batch": "cedar",
+   "first": {
+    "after": false,
+    "other": true,
+    "target": false
+   },
+   "pin": "B1",
+   "role": "scribe-salt",
+   "width": "narrow"
+  },
+  "fca1c4cc469f": {
+   "answer": {
+    "alternatives": "اذا بد; افا بد; انا بك; انا به",
+    "confidence": "low",
+    "id": "fca1c4cc469f",
+    "notes": "One group at centre, sloping down to the left. Second letter: one dot above a thick-headed tooth joined to alif, read as nun; fa or dhal possible. The dot below is taken with the short start of the last group, read as ba. Last letter has a tall stem and short foot, read as dal; kaf or ha possible. No clear word gap, so the division is uncertain. Faint mark at left edge ignored.",
+    "text": "انا بد"
+   },
+   "batch": "linden",
+   "first": {
+    "after": false,
+    "other": true,
+    "target": false
+   },
+   "pin": "B1",
+   "role": "scribe-clay",
+   "width": "narrow"
+  }
+ },
+ "three_each": [
+  "A2",
+  "A3",
+  "B3"
+ ],
+ "totals": {
+  "A1": {
+   "narrow": {
+    "after": 0,
+    "n": 4,
+    "other": 0,
+    "target": 2
+   },
+   "wide": {
+    "after": 4,
+    "n": 4,
+    "other": 0,
+    "target": 4
+   }
+  },
+  "A2": {
+   "narrow": {
+    "n": 4,
+    "other": 0,
+    "target": 4
+   },
+   "wide": {
+    "n": 4,
+    "other": 0,
+    "target": 4
+   }
+  },
+  "A3": {
+   "narrow": {
+    "n": 4,
+    "target": 4
+   },
+   "wide": {
+    "n": 4,
+    "target": 4
+   }
+  },
+  "B1": {
+   "narrow": {
+    "after": 0,
+    "n": 4,
+    "other": 3,
+    "target": 1
+   },
+   "wide": {
+    "after": 2,
+    "n": 4,
+    "other": 0,
+    "target": 4
+   }
+  },
+  "B2": {
+   "narrow": {
+    "extra": 0,
+    "n": 4,
+    "plain": 2,
+    "target": 1
+   },
+   "wide": {
+    "extra": 0,
+    "n": 4,
+    "plain": 1,
+    "target": 1
+   }
+  },
+  "B3": {
+   "narrow": {
+    "n": 4,
+    "target": 4
+   },
+   "wide": {
+    "n": 4,
+    "target": 4
+   }
+  }
+ }
+}
