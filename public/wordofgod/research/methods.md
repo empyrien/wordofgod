@@ -1,12 +1,12 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1716 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 4 | 49 | 11 | 7 | 0 | 6 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
-| Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
+| Letter skips, paragraph endings and repeating keys | 15 | 69 | 6 | 4 | 0 | 46 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 30 | 9 | 43 | 13 | 0 | 101 |
 | Abjad totals, divisibility and periodicity | 19 | 53 | 24 | 6 | 0 | 68 |
@@ -694,9 +694,19 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) 107 correct against 109. The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies. No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
 
+- **No reliable support.** [Do lexical alternatives sharing the same letter shapes occur unusually close together?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md) The proximity ratio did not exceed most comparisons. The planned unit is a distinct pair in a family in a distance class. Near means within 12 places in a paragraph. Far means 100–300 places apart in the same record. Rank .76, Holm 1.00. 870 near and 4,433 far in the discovery search. 525 families had a near pair. The comparison author’s ratio was higher.
+
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
 - **Inconclusive.** [Do the four named positions determine how to reflect all abjad letters?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) Two incompatible models agree at all four. Reflecting within a decimal family or across the full alphabet gives different answers for every remaining letter.
+
+- **Inconclusive.** [Do the 320 words of the Báb’s dotless prayer BB00432 sustain a second reading by changing points?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md) No eligible positive score in the specified body. The original word positions 5–324 agree with the existing boundary. Removing 50 separate conjunctions leaves 270 tokens. Only nine of 211 longer tokens permit a different established lexical form.
+
+- **Inconclusive.** [Is the highest scoring alternate pointing of a paragraph exceptional among 99 alternative letter groupings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md) Eight controls scored at least as high. The strongest real interval came from BB00005. Its end was selected with the entire interval visible. The comparison panel has 1,845,076 words against 3,794,081 in the search.
+
+- **Inconclusive.** [Does keeping the actual letter shapes yield more first crossings than matched invented groupings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md) An apparent excess failed adjustment and depended on grammatical substitutions. The real groupings gave 75 crossings in 30 families after 63 set phrases and five repeats were excluded. The Báb accounted for 66 and Bahá’u’lláh for nine.
+
+- **Inconclusive.** [Can readers agree on a specific claim in the original masked sample and follow it into the next eight words?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/availability.md) No primary judgments were returned. Two isolated readers each received 78 excerpts across 26 sets. Both reported their responses were stopped by a classifier. No scores or explanations could be used.
 
 - **Could not test.** [Does a general rule that the authors state for taking letters out of a text recover Bahá’u’lláh’s known answers?](letter-instructions/README.md) No rule qualified, so the trial on 39 sentences was not run. Both readers found one general rule for a text, BB00003 ¶1733. It tells the reader to see the First Unity mirrored in all letters and numbers of the Bayán, and has no step that yields words. BB00175 ¶15 and BB00421 ¶1 do not say how numbers become words.
 
@@ -779,6 +789,24 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [How much did excluding إذ before كل cost the three-position vote?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/sensitivity.json) Three positions recovered after inspection. Recognizing this connector restored first-position candidates in Yellow and a useful first position in Red. Three of four prayers then supplied 28 correct letters. Red retained one gap and one error.
 
 - **Observed.** [Does a vote across three written words preserve both digital gaps in BB00038?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) Both transitions disappear. Voting loses ر and ع. Keeping both outer initials on mismatch gives the known six headings. The ends also disagree in three positions in the other prayers, so keeping both can insert extra letters.
+
+- **Observed.** [How sensitive is the threshold to ordinary excerpts and planted readings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/evidence/calibration.json) The procedure missed too much ordinary prose to draw a general negative conclusion. The predeclared requirement was at least 800 of 1,000 ordinary 24-word excerpts and 18 of 20 planted double readings.
+
+- **Observed.** [Is the apparent excess robust when no grammatical replacements are allowed under any grouping?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md) One different crossing remains, with 61 controls equalling or exceeding it. The real grouping can change a verb prefix among ي, ت and ن. The contrast controls exclude such pairs. Recomputing the optimum without grammatical changes removes an important difference in opportunity.
+
+- **Observed.** [What happens when all 99 comparisons can make exactly the same grammatical changes?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md) The paragraph count became much less exceptional, but the family count remained high. The new comparison gives every grouping the real grammatical options and keeps its own lexical ones. It works before filtering set phrases or repeated readings. It does not reproduce the selection of 75.
+
+- **Observed.** [Do five very close parallels of the same invocation also agree with the photographed text?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/spelling.md) An unusual particle in two successive sixteenth gates does not survive in Princeton 30. The inventory contains two examples of يا before يفوت in 213 instances of a specified frame. The IV.16 and V.16 sites both read لا in the photographs. A separate question concerning the placement of a dot is unresolved.
+
+- **Observed.** [Does the real alphabet provide more readable fragments than the invented comparisons in the separate follow-up?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md) Three of eight real proposals and four of nine invented proposals met the reading criterion. In the eight complete comparisons the invented group still had four. All nine available genuine controls passed. Two real and one invented continuation were offered, all three picked correctly by both readers.
+
+- **Observed.** [Did the two real continuations depend on different parts of their Tablets?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md) The same twelve retained words supply nearly all the score twice. BH01421 ¶5 and BH02713 ¶3 share a formula. The program proposes the same changes in both. No other pair of the eight assessed real examples overlaps this much.
+
+- **Observed.** [Can one variant in the Báb’s Book of Names affect the score across a join in BH02713?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md) A photographed alternative in BB00003 reverses the gain for a continuation in a different text. In BB00003 ¶1037 word 20 the catalogue and Princeton 30 image 138 have غلام. Bayanic A305 and F400 appear to give علام. A masked check of nine image regions agreed on all three targets and the six comparisons.
+
+- **Observed.** [Which other families have a decisive influence on the three scored continuations?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md) Only omitting the BB00003 family made the F11 continuation gain nonpositive. Of the same 8,040 additional family omissions, only BH00310 lowered the F11 opening below 22. Its important join is confirmed in INBA 42 with the conjunction in place. The other two examples kept their continuation signs.
+
+- **Observed.** [Why did three of the 99 invented letter groupings give so many passages?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/mechanics.md) Isolating final ه from its partners reduced 344 passages to four. The control alphabets 11, 16 and 28 allowed switching ك and ه at word ends. Giving the link alone produced 17. Grouping many root letters gave 6, 3 and 3. Joining ه to ي gave 18, 11 and 16.
 
 ## Square grids imposed on prose
 
