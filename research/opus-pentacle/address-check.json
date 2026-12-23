@@ -1,0 +1,1498 @@
+{
+  "islam4u-free-expanded": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1362,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 590,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 691,
+      "rank_2_31_full": 264
+    },
+    "eligible_pairs": 231,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11,
+      "73": 9
+    },
+    "markers": 55,
+    "matches": {
+      "19²": 1,
+      "19²_full": 1,
+      "square": 3,
+      "square_full": 3,
+      "value": 3,
+      "value_19²": 1,
+      "value_19²_full": 1,
+      "value_full": 1,
+      "value_square": 1,
+      "value_square_full": 1
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "108719/1680525",
+          "inclusive_hits": 6485,
+          "observed": 1,
+          "p": 0.06469347376563872,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "401802885977/142730023007520",
+          "inclusive_hits": 291,
+          "observed": 1,
+          "p": 0.0028151252098924575,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "117682284763/610567320643280",
+          "inclusive_hits": 22,
+          "observed": 1,
+          "p": 0.00019274252123256875,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "117682284763/610567320643280",
+          "inclusive_hits": 22,
+          "observed": 1,
+          "p": 0.00019274252123256875,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "392333580623/915850980964920",
+          "inclusive_hits": 43,
+          "observed": 1,
+          "p": 0.000428381460278228,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "islam4u-free-literal": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1362,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 697,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 233,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11,
+      "73": 9
+    },
+    "markers": 47,
+    "matches": {
+      "square": 2,
+      "square_full": 2,
+      "value": 3,
+      "value_full": 1
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "28057/480150",
+          "inclusive_hits": 5873,
+          "observed": 1,
+          "p": 0.058433822763719674,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "171062318117/79870725084150",
+          "inclusive_hits": 207,
+          "observed": 0,
+          "p": 0.0021417398920164127,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "11588025979/70996200074800",
+          "inclusive_hits": 13,
+          "observed": 0,
+          "p": 0.0001632203690731492,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "143542577/377639362100",
+          "inclusive_hits": 41,
+          "observed": 0,
+          "p": 0.000380104913327307,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "islam4u-grouped-expanded": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1364,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 590,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 692,
+      "rank_2_31_full": 264
+    },
+    "eligible_pairs": 232,
+    "irregular_lengths": {
+      "55": 11
+    },
+    "markers": 55,
+    "matches": {
+      "19²": 1,
+      "19²_full": 1,
+      "square": 3,
+      "square_full": 3,
+      "value": 3,
+      "value_19²": 1,
+      "value_19²_full": 1,
+      "value_full": 1,
+      "value_square": 1,
+      "value_square_full": 1
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "52/825",
+          "inclusive_hits": 6340,
+          "observed": 1,
+          "p": 0.06303030303030303,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "265945909/98514616200",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.0026995578855028824,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "2474227039/8874525009350",
+          "inclusive_hits": 31,
+          "observed": 1,
+          "p": 0.00027880106669294524,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "2474227039/8874525009350",
+          "inclusive_hits": 31,
+          "observed": 1,
+          "p": 0.00027880106669294524,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3089296627/7260975007650",
+          "inclusive_hits": 44,
+          "observed": 1,
+          "p": 0.0004254658119254214,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "islam4u-grouped-literal": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1364,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 698,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 234,
+    "irregular_lengths": {
+      "55": 11
+    },
+    "markers": 47,
+    "matches": {
+      "square": 2,
+      "square_full": 2,
+      "value": 3,
+      "value_full": 1
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "52/825",
+          "inclusive_hits": 6340,
+          "observed": 1,
+          "p": 0.06303030303030303,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "59425841869/27190034071200",
+          "inclusive_hits": 226,
+          "observed": 0,
+          "p": 0.0021855743804287666,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "16369220253/70996200074800",
+          "inclusive_hits": 22,
+          "observed": 0,
+          "p": 0.00023056473777122941,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "78616200919/212988600224400",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00036910989994850304,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "islam4u-supplied-expanded": {
+    "addresses": 1002,
+    "eligible_locations": {
+      "all": 1364,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 590,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 692,
+      "rank_2_31_full": 264
+    },
+    "eligible_pairs": 232,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11
+    },
+    "markers": 55,
+    "matches": {
+      "19²": 1,
+      "19²_full": 1,
+      "square": 3,
+      "square_full": 3,
+      "value": 2,
+      "value_19²": 1,
+      "value_19²_full": 1,
+      "value_full": 1,
+      "value_square": 1,
+      "value_square_full": 1
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "1109/17325",
+          "inclusive_hits": 6396,
+          "observed": 1,
+          "p": 0.064011544011544,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "866544179629/319482900336600",
+          "inclusive_hits": 299,
+          "observed": 1,
+          "p": 0.002712333519934959,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "225336989/1267789287050",
+          "inclusive_hits": 25,
+          "observed": 1,
+          "p": 0.0001777400955361701,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "225336989/1267789287050",
+          "inclusive_hits": 25,
+          "observed": 1,
+          "p": 0.0001777400955361701,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "2493390799/6143901929550",
+          "inclusive_hits": 48,
+          "observed": 1,
+          "p": 0.00040583180324016405,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "islam4u-supplied-literal": {
+    "addresses": 1002,
+    "eligible_locations": {
+      "all": 1364,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 9,
+      "rank_2_31": 698,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 234,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11
+    },
+    "markers": 47,
+    "matches": {
+      "square": 2,
+      "square_full": 2,
+      "value": 2,
+      "value_full": 1
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "4181/69300",
+          "inclusive_hits": 6035,
+          "observed": 1,
+          "p": 0.060331890331890334,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "2761873862273/1277931601346400",
+          "inclusive_hits": 205,
+          "observed": 0,
+          "p": 0.002161206326976461,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "1052898247/7099620007480",
+          "inclusive_hits": 15,
+          "observed": 0,
+          "p": 0.00014830346495878512,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "7765567241/21298860022440",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.0003646001350691245,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-free-expanded": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1367,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 692,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 235,
+    "irregular_lengths": {
+      "20": 9,
+      "55": 11,
+      "70": 11
+    },
+    "markers": 55,
+    "matches": {
+      "value": 4,
+      "value_full": 2
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "108719/1680525",
+          "inclusive_hits": 6444,
+          "observed": 1,
+          "p": 0.06469347376563872,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "401802885977/142730023007520",
+          "inclusive_hits": 273,
+          "observed": 0,
+          "p": 0.0028151252098924575,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "117682284763/610567320643280",
+          "inclusive_hits": 20,
+          "observed": 0,
+          "p": 0.00019274252123256875,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "117682284763/610567320643280",
+          "inclusive_hits": 20,
+          "observed": 0,
+          "p": 0.00019274252123256875,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "392333580623/915850980964920",
+          "inclusive_hits": 43,
+          "observed": 0,
+          "p": 0.000428381460278228,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-free-literal": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1367,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 570,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 698,
+      "rank_2_31_full": 244
+    },
+    "eligible_pairs": 237,
+    "irregular_lengths": {
+      "20": 9,
+      "55": 11,
+      "70": 11
+    },
+    "markers": 47,
+    "matches": {
+      "value": 4,
+      "value_full": 2
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "28057/480150",
+          "inclusive_hits": 5806,
+          "observed": 1,
+          "p": 0.058433822763719674,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "171062318117/79870725084150",
+          "inclusive_hits": 194,
+          "observed": 0,
+          "p": 0.0021417398920164127,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "11588025979/70996200074800",
+          "inclusive_hits": 15,
+          "observed": 0,
+          "p": 0.0001632203690731492,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "143542577/377639362100",
+          "inclusive_hits": 40,
+          "observed": 0,
+          "p": 0.000380104913327307,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-grouped-expanded": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1368,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 693,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 235,
+    "irregular_lengths": {
+      "55": 11
+    },
+    "markers": 55,
+    "matches": {
+      "19²": 1,
+      "19²_full": 1,
+      "square": 2,
+      "square_full": 2,
+      "value": 3,
+      "value_19²": 1,
+      "value_19²_full": 1,
+      "value_full": 1,
+      "value_square": 1,
+      "value_square_full": 1
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "52/825",
+          "inclusive_hits": 6340,
+          "observed": 1,
+          "p": 0.06303030303030303,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "265945909/98514616200",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.0026995578855028824,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "2474227039/8874525009350",
+          "inclusive_hits": 31,
+          "observed": 1,
+          "p": 0.00027880106669294524,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "2474227039/8874525009350",
+          "inclusive_hits": 31,
+          "observed": 1,
+          "p": 0.00027880106669294524,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3089296627/7260975007650",
+          "inclusive_hits": 44,
+          "observed": 1,
+          "p": 0.0004254658119254214,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-grouped-literal": {
+    "addresses": 1001,
+    "eligible_locations": {
+      "all": 1368,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 570,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 699,
+      "rank_2_31_full": 244
+    },
+    "eligible_pairs": 237,
+    "irregular_lengths": {
+      "55": 11
+    },
+    "markers": 47,
+    "matches": {
+      "square": 1,
+      "square_full": 1,
+      "value": 3,
+      "value_full": 1
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "52/825",
+          "inclusive_hits": 6340,
+          "observed": 1,
+          "p": 0.06303030303030303,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "59425841869/27190034071200",
+          "inclusive_hits": 226,
+          "observed": 0,
+          "p": 0.0021855743804287666,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "16369220253/70996200074800",
+          "inclusive_hits": 22,
+          "observed": 0,
+          "p": 0.00023056473777122941,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "78616200919/212988600224400",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00036910989994850304,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-supplied-expanded": {
+    "addresses": 1002,
+    "eligible_locations": {
+      "all": 1368,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 580,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 693,
+      "rank_2_31_full": 254
+    },
+    "eligible_pairs": 235,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11
+    },
+    "markers": 55,
+    "matches": {
+      "19²": 1,
+      "19²_full": 1,
+      "square": 2,
+      "square_full": 2,
+      "value": 2,
+      "value_19²": 1,
+      "value_19²_full": 1,
+      "value_full": 1,
+      "value_square": 1,
+      "value_square_full": 1
+    },
+    "whole_section_anywhere": [
+      16,
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "1109/17325",
+          "inclusive_hits": 6396,
+          "observed": 1,
+          "p": 0.064011544011544,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "866544179629/319482900336600",
+          "inclusive_hits": 299,
+          "observed": 1,
+          "p": 0.002712333519934959,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "225336989/1267789287050",
+          "inclusive_hits": 25,
+          "observed": 1,
+          "p": 0.0001777400955361701,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "225336989/1267789287050",
+          "inclusive_hits": 25,
+          "observed": 1,
+          "p": 0.0001777400955361701,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "2493390799/6143901929550",
+          "inclusive_hits": 48,
+          "observed": 1,
+          "p": 0.00040583180324016405,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "15528513983/5679696005984",
+          "inclusive_hits": 284,
+          "observed": 1,
+          "p": 0.002734039632867588,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "569/30030",
+          "inclusive_hits": 1945,
+          "observed": 1,
+          "p": 0.018947718947718947,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "39803171/84923684300",
+          "inclusive_hits": 54,
+          "observed": 1,
+          "p": 0.00046869340782945755,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  },
+  "sadaat-supplied-literal": {
+    "addresses": 1002,
+    "eligible_locations": {
+      "all": 1368,
+      "at_361": 3,
+      "at_361_full": 3,
+      "full": 570,
+      "rank_19": 10,
+      "rank_19_full": 8,
+      "rank_2_31": 699,
+      "rank_2_31_full": 244
+    },
+    "eligible_pairs": 237,
+    "irregular_lengths": {
+      "55": 11,
+      "70": 11
+    },
+    "markers": 47,
+    "matches": {
+      "square": 1,
+      "square_full": 1,
+      "value": 2,
+      "value_full": 1
+    },
+    "whole_section_anywhere": [
+      37,
+      94
+    ],
+    "whole_section_at_start": [
+      37
+    ],
+    "whole_section_permutations": {
+      "actual": {
+        "a": {
+          "fraction": "4181/69300",
+          "inclusive_hits": 6035,
+          "observed": 1,
+          "p": 0.060331890331890334,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "2761873862273/1277931601346400",
+          "inclusive_hits": 205,
+          "observed": 0,
+          "p": 0.002161206326976461,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "1052898247/7099620007480",
+          "inclusive_hits": 15,
+          "observed": 0,
+          "p": 0.00014830346495878512,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "7765567241/21298860022440",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.0003646001350691245,
+          "trials_including_observed": 100000
+        }
+      },
+      "nominal": {
+        "a": {
+          "fraction": "3/50",
+          "inclusive_hits": 6027,
+          "observed": 1,
+          "p": 0.06,
+          "trials_including_observed": 100000
+        },
+        "b": {
+          "fraction": "44188967561/20284628592800",
+          "inclusive_hits": 223,
+          "observed": 0,
+          "p": 0.0021784459773981175,
+          "trials_including_observed": 100000
+        },
+        "c": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        },
+        "d": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "e": {
+          "fraction": "0",
+          "inclusive_hits": 0,
+          "observed": 0,
+          "p": 0.0,
+          "trials_including_observed": 100000
+        },
+        "interior_ok": {
+          "fraction": "3574564517/8874525009350",
+          "inclusive_hits": 38,
+          "observed": 0,
+          "p": 0.00040278939021907306,
+          "trials_including_observed": 100000
+        }
+      }
+    }
+  }
+}
