@@ -48,7 +48,7 @@ def read(a,text,d):
 
 def reveal(source):
     b=Path("will-guards.csv")
-    assert sha256(b.read_bytes())==SEALED
+    assert sha256(b.read_bytes()).hexdigest()==SEALED
     with b.open(encoding="utf8") as f:
         pinned=list(csv.DictReader(f))
     by=defaultdict(list)
