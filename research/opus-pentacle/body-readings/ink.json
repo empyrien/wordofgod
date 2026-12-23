@@ -1,0 +1,549 @@
+{
+ "lines": {
+  "controls": {
+   "5": 3,
+   "6": 8,
+   "7": 8,
+   "8": 8
+  },
+  "details": {
+   "0": [
+    {
+     "brackets": 14,
+     "confidence": "low",
+     "gaps": 14,
+     "groups": 30,
+     "letters": 48,
+     "normalized_words": 16,
+     "role": "elm-scribe-leaf"
+    },
+    {
+     "brackets": 13,
+     "confidence": "low",
+     "gaps": 16,
+     "groups": 31,
+     "letters": 46,
+     "normalized_words": 15,
+     "role": "maple-scribe-mica"
+    },
+    {
+     "brackets": 12,
+     "confidence": "low",
+     "gaps": 16,
+     "groups": 28,
+     "letters": 43,
+     "normalized_words": 12,
+     "role": "olive-scribe-shale"
+    },
+    {
+     "brackets": 18,
+     "confidence": "low",
+     "gaps": 8,
+     "groups": 29,
+     "letters": 75,
+     "normalized_words": 21,
+     "role": "olive-scribe-silt"
+    }
+   ],
+   "1": [
+    {
+     "brackets": 11,
+     "confidence": "low",
+     "gaps": 7,
+     "groups": 43,
+     "letters": 120,
+     "normalized_words": 40,
+     "role": "elm-scribe-loam"
+    },
+    {
+     "brackets": 12,
+     "confidence": "low",
+     "gaps": 15,
+     "groups": 36,
+     "letters": 90,
+     "normalized_words": 21,
+     "role": "maple-scribe-clay"
+    },
+    {
+     "brackets": 8,
+     "confidence": "low",
+     "gaps": 11,
+     "groups": 47,
+     "letters": 112,
+     "normalized_words": 36,
+     "role": "olive-scribe-moss"
+    },
+    {
+     "brackets": 19,
+     "confidence": "low",
+     "gaps": 15,
+     "groups": 35,
+     "letters": 106,
+     "normalized_words": 27,
+     "role": "olive-scribe-salt"
+    }
+   ],
+   "2": [
+    {
+     "brackets": 6,
+     "confidence": "medium",
+     "gaps": 1,
+     "groups": 31,
+     "letters": 134,
+     "normalized_words": 31,
+     "role": "elm-scribe-mica"
+    },
+    {
+     "brackets": 8,
+     "confidence": "low",
+     "gaps": 2,
+     "groups": 36,
+     "letters": 129,
+     "normalized_words": 34,
+     "role": "maple-scribe-shale"
+    },
+    {
+     "brackets": 7,
+     "confidence": "medium",
+     "gaps": 3,
+     "groups": 31,
+     "letters": 128,
+     "normalized_words": 29,
+     "role": "maple-scribe-silt"
+    },
+    {
+     "brackets": 6,
+     "confidence": "low",
+     "gaps": 2,
+     "groups": 31,
+     "letters": 128,
+     "normalized_words": 30,
+     "role": "olive-scribe-leaf"
+    }
+   ],
+   "3": [
+    {
+     "brackets": 13,
+     "confidence": "low",
+     "gaps": 13,
+     "groups": 29,
+     "letters": 59,
+     "normalized_words": 16,
+     "role": "elm-scribe-clay"
+    },
+    {
+     "brackets": 10,
+     "confidence": "low",
+     "gaps": 6,
+     "groups": 24,
+     "letters": 65,
+     "normalized_words": 18,
+     "role": "maple-scribe-moss"
+    },
+    {
+     "brackets": 10,
+     "confidence": "low",
+     "gaps": 12,
+     "groups": 31,
+     "letters": 62,
+     "normalized_words": 20,
+     "role": "maple-scribe-salt"
+    },
+    {
+     "brackets": 10,
+     "confidence": "low",
+     "gaps": 11,
+     "groups": 29,
+     "letters": 72,
+     "normalized_words": 18,
+     "role": "olive-scribe-loam"
+    }
+   ],
+   "4": [
+    {
+     "brackets": 6,
+     "confidence": "low",
+     "gaps": 13,
+     "groups": 22,
+     "letters": 43,
+     "normalized_words": 9,
+     "role": "elm-scribe-shale"
+    },
+    {
+     "brackets": 4,
+     "confidence": "low",
+     "gaps": 21,
+     "groups": 29,
+     "letters": 33,
+     "normalized_words": 8,
+     "role": "elm-scribe-silt"
+    },
+    {
+     "brackets": 6,
+     "confidence": "low",
+     "gaps": 19,
+     "groups": 30,
+     "letters": 27,
+     "normalized_words": 11,
+     "role": "maple-scribe-leaf"
+    },
+    {
+     "brackets": 7,
+     "confidence": "low",
+     "gaps": 15,
+     "groups": 25,
+     "letters": 30,
+     "normalized_words": 11,
+     "role": "olive-scribe-mica"
+    }
+   ],
+   "5": [
+    {
+     "brackets": 1,
+     "certain": 12,
+     "confidence": "medium",
+     "gaps": 1,
+     "groups": 84,
+     "letters": 367,
+     "normalized_words": 83,
+     "occurrences": 12,
+     "pass_literal": true,
+     "role": "elm-scribe-moss"
+    },
+    {
+     "brackets": 1,
+     "certain": 0,
+     "confidence": "medium",
+     "gaps": 1,
+     "groups": 84,
+     "letters": 367,
+     "normalized_words": 83,
+     "occurrences": 0,
+     "pass_literal": false,
+     "role": "elm-scribe-salt"
+    },
+    {
+     "brackets": 1,
+     "certain": 12,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 84,
+     "letters": 372,
+     "normalized_words": 84,
+     "occurrences": 12,
+     "pass_literal": true,
+     "role": "maple-scribe-loam"
+    },
+    {
+     "brackets": 0,
+     "certain": 12,
+     "confidence": "medium",
+     "gaps": 1,
+     "groups": 84,
+     "letters": 367,
+     "normalized_words": 83,
+     "occurrences": 12,
+     "pass_literal": true,
+     "role": "olive-scribe-clay"
+    }
+   ],
+   "6": [
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-clay"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-leaf"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-silt"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-clay"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-loam"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-silt"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-loam"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 50,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-silt"
+    }
+   ],
+   "7": [
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-loam"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 11,
+     "letters": 44,
+     "normalized_words": 11,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-salt"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-shale"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 45,
+     "normalized_words": 14,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-salt"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-shale"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-mica"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-salt"
+    },
+    {
+     "brackets": 0,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 12,
+     "letters": 44,
+     "normalized_words": 12,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-shale"
+    }
+   ],
+   "8": [
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 46,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-mica"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 46,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "elm-scribe-moss"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 47,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-leaf"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 46,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-mica"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 15,
+     "letters": 47,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "maple-scribe-moss"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 47,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-clay"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "medium",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 46,
+     "normalized_words": 15,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-leaf"
+    },
+    {
+     "brackets": 1,
+     "certain": 1,
+     "confidence": "high",
+     "gaps": 0,
+     "groups": 14,
+     "letters": 46,
+     "normalized_words": 14,
+     "occurrences": 1,
+     "pass_literal": true,
+     "role": "olive-scribe-moss"
+    }
+   ]
+  },
+  "names": {},
+  "passes": true,
+  "short": true
+ }
+}
