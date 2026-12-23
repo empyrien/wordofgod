@@ -1,0 +1,50 @@
+{
+ "ab": {
+  "exact": 1,
+  "families": 10908,
+  "found": 6,
+  "loose": 2,
+  "matching_words": 1867537,
+  "records": 10908
+ },
+ "incipits": {
+  "exact": 0,
+  "families": 93,
+  "found": 0,
+  "loose": 0,
+  "matching_words": 1396,
+  "records": 93
+ },
+ "inputs": {
+  "full.jsonl.gz": "8a8a5856d8e98c0f5e695418ce68eb4ae11d89402f8bea24132ba8448f30bd66",
+  "outside.json": "c3153324486ba102ac0ad59a92532acb1657542bc0969c3a80920a9b09797833",
+  "prayer-sources.json": "348eeb3ac49a9321ff7b299724dee3b99818e6606b6b8a3b8a0301ac5e5c0ce1",
+  "quran.json": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4",
+  "span-plan.md": "ac355bec70546d09a5ac915f99ece01f43d322ab2643535d8f7f6aebf3b75350",
+  "span.py": "2ccb45ae78fefe826dba280207d52052718dd71ce6b7c4efdd6383650ae5dea6"
+ },
+ "prayers": {
+  "exact": 0,
+  "families": 10,
+  "found": 0,
+  "loose": 0,
+  "matching_words": 1169591,
+  "records": 10
+ },
+ "primary": {
+  "exact": 14,
+  "families": 12034,
+  "found": 177,
+  "loose": 73,
+  "matching_words": 5616109,
+  "records": 12312
+ },
+ "quran": {
+  "exact": 0,
+  "families": 114,
+  "found": 0,
+  "loose": 0,
+  "matching_words": 77429,
+  "records": 114
+ }
+}

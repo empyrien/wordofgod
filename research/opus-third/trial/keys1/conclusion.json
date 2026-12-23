@@ -1,0 +1,112 @@
+{
+ "conclusion": "inconclusive: fewer than 30 known joins with eight words on each side",
+ "conditions": [
+  {
+   "condition": "the planted check passes",
+   "found": [
+    20,
+    20
+   ],
+   "holds": true
+  },
+  {
+   "condition": "at least 30 known joins have eight words on each side",
+   "found": 1,
+   "holds": false
+  },
+  {
+   "condition": "at least 12 new joins have eight words on each side",
+   "found": 5,
+   "holds": false
+  },
+  {
+   "condition": "at least 10 known joins are found in unseen texts",
+   "found": [
+    0,
+    2
+   ],
+   "holds": false
+  },
+  {
+   "condition": "at least 5 new joins are found in unseen texts",
+   "found": [
+    0,
+    10
+   ],
+   "holds": false
+  },
+  {
+   "condition": "a larger share of new joins is found than of false ones",
+   "found": {
+    "false": [
+     2,
+     5
+    ],
+    "new": [
+     0,
+     10
+    ]
+   },
+   "holds": false
+  },
+  {
+   "condition": "the first p is at most 0.01",
+   "found": 1.0,
+   "holds": false
+  },
+  {
+   "condition": "known items read on at least 30 points more often than false ones",
+   "found": {
+    "false": [
+     1,
+     1
+    ],
+    "known": [
+     0,
+     0
+    ]
+   },
+   "holds": false
+  },
+  {
+   "condition": "at least 6 of 8 ordinary items read on",
+   "found": [
+    8,
+    8
+   ],
+   "holds": true
+  },
+  {
+   "condition": "at most 2 of 8 shuffled items read on",
+   "found": [
+    0,
+    0
+   ],
+   "holds": false
+  },
+  {
+   "condition": "new items read on more often than false ones, with p at most 0.05",
+   "found": 1.0,
+   "holds": false
+  },
+  {
+   "condition": "at least half of the new items read on",
+   "found": [
+    3,
+    5
+   ],
+   "holds": true
+  }
+ ],
+ "eligible": {
+  "false": 3,
+  "known": 1,
+  "new": 5
+ },
+ "frozen.json": "73e4a733a40eb5469b3d3131f4a816975b21e55f7f42d320f6a2fcb1b5a23b88",
+ "made from": {
+  "key.json": "d7289433ad69fad50dc8cd0cbeb13778c88cb4026004871e4a4d09f04d863b11",
+  "test2.json": "f8210413f9329333b99878a377748b867ba6064201f53ff2b6c8c07c007bf628"
+ },
+ "seed": 20261222
+}
