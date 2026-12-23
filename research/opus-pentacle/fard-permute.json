@@ -1,0 +1,208 @@
+{
+  "seed": 5101080,
+  "shuffles": 99999,
+  "specified_pair": 0.02631578947368421,
+  "results": {
+    "OOL_written": {
+      "pairs": [
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 94613,
+        "1": 5386
+      },
+      "any_count": 5386,
+      "any_rate": 0.05387,
+      "at_least_observed": 5386,
+      "at_least_rate": 0.05387
+    },
+    "combined": {
+      "pairs": [
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 94613,
+        "1": 5386
+      },
+      "any_count": 5386,
+      "any_rate": 0.05387,
+      "at_least_observed": 5386,
+      "at_least_rate": 0.05387
+    },
+    "matching_numbers": {
+      "pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 97369,
+        "1": 2630
+      },
+      "any_count": 2630,
+      "any_rate": 0.02631,
+      "at_least_observed": 2630,
+      "at_least_rate": 0.02631
+    },
+    "amounts": {
+      "pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 97369,
+        "1": 2630
+      },
+      "any_count": 2630,
+      "any_rate": 0.02631,
+      "at_least_observed": 2630,
+      "at_least_rate": 0.02631
+    },
+    "distinct_families": {
+      "pairs": [
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 94613,
+        "1": 5386
+      },
+      "any_count": 5386,
+      "any_rate": 0.05387,
+      "at_least_observed": 5386,
+      "at_least_rate": 0.05387
+    },
+    "named": {
+      "pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 97369,
+        "1": 2630
+      },
+      "any_count": 2630,
+      "any_rate": 0.02631,
+      "at_least_observed": 2630,
+      "at_least_rate": 0.02631
+    },
+    "OOL_bare": {
+      "pairs": [
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "observed": 1,
+      "observed_pairs": [
+        [
+          5,
+          10
+        ]
+      ],
+      "histogram": {
+        "0": 94613,
+        "1": 5386
+      },
+      "any_count": 5386,
+      "any_rate": 0.05387,
+      "at_least_observed": 5386,
+      "at_least_rate": 0.05387
+    },
+    "PI_written": {
+      "pairs": [],
+      "observed": 0,
+      "observed_pairs": [],
+      "histogram": {
+        "0": 99999
+      },
+      "any_count": 0,
+      "any_rate": 0,
+      "at_least_observed": 99999,
+      "at_least_rate": 1.0
+    },
+    "PI_bare": {
+      "pairs": [],
+      "observed": 0,
+      "observed_pairs": [],
+      "histogram": {
+        "0": 99999
+      },
+      "any_count": 0,
+      "any_rate": 0,
+      "at_least_observed": 99999,
+      "at_least_rate": 1.0
+    }
+  }
+}
