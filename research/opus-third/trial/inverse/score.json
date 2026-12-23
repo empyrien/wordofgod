@@ -1,0 +1,2664 @@
+{
+ "forecast": "5fdfbd3e62dbcb170e08afaa685d10e3386f6ba113f7bc65304bcbadab91b7dc",
+ "rules": {
+  "changed": {
+   "enough": false,
+   "panel": {
+    "AB": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 1,
+       "n_got": [
+        1,
+        0,
+        0
+       ],
+       "neither": 1,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 1,
+       "n_got": [
+        1,
+        0,
+        0
+       ],
+       "neither": 1,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 1,
+       "n_got": [
+        1,
+        0,
+        0
+       ],
+       "neither": 1,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 4,
+       "n_got": [
+        4,
+        0,
+        0
+       ],
+       "neither": 4,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 3,
+       "n_got": [
+        3,
+        0,
+        0
+       ],
+       "neither": 3,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 3,
+       "n_got": [
+        3,
+        0,
+        0
+       ],
+       "neither": 3,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "BB": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 1,
+       "meets": false,
+       "n": 4,
+       "n_got": [
+        2,
+        1,
+        1
+       ],
+       "neither": 4,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 12,
+       "n_got": [
+        10,
+        1,
+        1
+       ],
+       "neither": 12,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 1,
+       "meets": false,
+       "n": 4,
+       "n_got": [
+        2,
+        1,
+        1
+       ],
+       "neither": 4,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 1,
+       "meets": false,
+       "n": 4,
+       "n_got": [
+        2,
+        1,
+        1
+       ],
+       "neither": 4,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 2,
+       "n_got": [
+        1,
+        0,
+        1
+       ],
+       "neither": 2,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 19,
+       "n_got": [
+        15,
+        2,
+        2
+       ],
+       "neither": 19,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 1,
+       "decisive": 1,
+       "enough": false,
+       "first": 1,
+       "meets": false,
+       "n": 9,
+       "n_got": [
+        7,
+        1,
+        1
+       ],
+       "neither": 8,
+       "other": 0,
+       "second": 1,
+       "tail": 0.5
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 15,
+       "n_got": [
+        12,
+        2,
+        1
+       ],
+       "neither": 15,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 15,
+       "n_got": [
+        12,
+        2,
+        1
+       ],
+       "neither": 15,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 2,
+       "n_got": [
+        1,
+        0,
+        1
+       ],
+       "neither": 2,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "BH": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 23,
+       "n_got": [
+        21,
+        0,
+        2
+       ],
+       "neither": 23,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 2,
+       "n_got": [
+        2,
+        0,
+        0
+       ],
+       "neither": 2,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 9,
+       "n_got": [
+        8,
+        0,
+        1
+       ],
+       "neither": 9,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 9,
+       "n_got": [
+        8,
+        0,
+        1
+       ],
+       "neither": 9,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 2,
+       "n_got": [
+        1,
+        1,
+        0
+       ],
+       "neither": 2,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 63,
+       "n_got": [
+        23,
+        1,
+        39
+       ],
+       "neither": 63,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 1,
+       "n_got": [
+        1,
+        0,
+        0
+       ],
+       "neither": 1,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 12,
+       "n_got": [
+        10,
+        1,
+        1
+       ],
+       "neither": 12,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 11,
+       "n_got": [
+        9,
+        1,
+        1
+       ],
+       "neither": 11,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "Quran": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "prayers": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 4,
+       "n_got": [
+        4,
+        0,
+        0
+       ],
+       "neither": 4,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 3,
+       "n_got": [
+        3,
+        0,
+        0
+       ],
+       "neither": 3,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 2,
+       "n_got": [
+        2,
+        0,
+        0
+       ],
+       "neither": 2,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 3,
+       "n_got": [
+        0,
+        0,
+        3
+       ],
+       "neither": 3,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 23,
+       "n_got": [
+        17,
+        3,
+        3
+       ],
+       "neither": 23,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 7,
+       "n_got": [
+        6,
+        1,
+        0
+       ],
+       "neither": 7,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 7,
+       "n_got": [
+        6,
+        1,
+        0
+       ],
+       "neither": 7,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 3,
+       "n_got": [
+        1,
+        0,
+        2
+       ],
+       "neither": 3,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    }
+   },
+   "passed": false
+  },
+  "direct": {
+   "enough": false,
+   "panel": {
+    "AB": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "BB": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 1,
+       "decisive": 1,
+       "enough": false,
+       "first": 1,
+       "meets": false,
+       "n": 1,
+       "n_got": [
+        0,
+        0,
+        1
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 1,
+       "tail": 0.5
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "BH": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "Quran": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "prayers": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    }
+   },
+   "passed": false
+  },
+  "literal": {
+   "enough": true,
+   "panel": {
+    "AB": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 6,
+       "meets": false,
+       "n": 655,
+       "n_got": [
+        580,
+        50,
+        25
+       ],
+       "neither": 655,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 499,
+       "n_got": [
+        450,
+        34,
+        15
+       ],
+       "neither": 499,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 498,
+       "n_got": [
+        449,
+        34,
+        15
+       ],
+       "neither": 498,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 16,
+       "decisive": 16,
+       "enough": true,
+       "first": 28,
+       "meets": false,
+       "n": 325,
+       "n_got": [
+        177,
+        72,
+        76
+       ],
+       "neither": 309,
+       "other": 0,
+       "second": 18,
+       "tail": 1.52587890625e-05
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 1,
+       "enough": true,
+       "first": 5,
+       "meets": false,
+       "n": 676,
+       "n_got": [
+        577,
+        80,
+        19
+       ],
+       "neither": 675,
+       "other": 1,
+       "second": 1,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 1,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 511,
+       "n_got": [
+        438,
+        62,
+        11
+       ],
+       "neither": 510,
+       "other": 1,
+       "second": 1,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 1,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 509,
+       "n_got": [
+        437,
+        61,
+        11
+       ],
+       "neither": 508,
+       "other": 1,
+       "second": 1,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 13,
+       "meets": false,
+       "n": 331,
+       "n_got": [
+        186,
+        72,
+        73
+       ],
+       "neither": 331,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "BB": {
+     "A": {
+      "all": {
+       "both": 6,
+       "decisive": 6,
+       "enough": true,
+       "first": 21,
+       "meets": false,
+       "n": 545,
+       "n_got": [
+        465,
+        38,
+        42
+       ],
+       "neither": 539,
+       "other": 0,
+       "second": 6,
+       "tail": 0.015625
+      },
+      "exposed": {
+       "both": 15,
+       "decisive": 15,
+       "enough": true,
+       "first": 26,
+       "meets": false,
+       "n": 819,
+       "n_got": [
+        685,
+        75,
+        59
+       ],
+       "neither": 804,
+       "other": 0,
+       "second": 15,
+       "tail": 3.0517578125e-05
+      },
+      "family": {
+       "both": 4,
+       "decisive": 4,
+       "enough": true,
+       "first": 11,
+       "meets": false,
+       "n": 196,
+       "n_got": [
+        163,
+        18,
+        15
+       ],
+       "neither": 192,
+       "other": 0,
+       "second": 4,
+       "tail": 0.0625
+      },
+      "primary": {
+       "both": 2,
+       "decisive": 2,
+       "enough": true,
+       "first": 9,
+       "meets": false,
+       "n": 193,
+       "n_got": [
+        162,
+        18,
+        13
+       ],
+       "neither": 191,
+       "other": 0,
+       "second": 2,
+       "tail": 0.25
+      },
+      "same_frame": {
+       "both": 311,
+       "decisive": 312,
+       "enough": true,
+       "first": 438,
+       "meets": false,
+       "n": 1669,
+       "n_got": [
+        380,
+        237,
+        1052
+       ],
+       "neither": 1357,
+       "other": 1,
+       "second": 356,
+       "tail": 3.751333629487765e-92
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 1,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 737,
+       "n_got": [
+        544,
+        68,
+        125
+       ],
+       "neither": 736,
+       "other": 1,
+       "second": 2,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 3,
+       "meets": false,
+       "n": 1050,
+       "n_got": [
+        776,
+        124,
+        150
+       ],
+       "neither": 1050,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 1,
+       "meets": false,
+       "n": 231,
+       "n_got": [
+        185,
+        19,
+        27
+       ],
+       "neither": 231,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 1,
+       "meets": false,
+       "n": 225,
+       "n_got": [
+        182,
+        18,
+        25
+       ],
+       "neither": 225,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 6,
+       "decisive": 154,
+       "enough": true,
+       "first": 81,
+       "meets": false,
+       "n": 1642,
+       "n_got": [
+        528,
+        229,
+        885
+       ],
+       "neither": 1488,
+       "other": 148,
+       "second": 37,
+       "tail": 1.0
+      }
+     }
+    },
+    "BH": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 1,
+       "meets": false,
+       "n": 681,
+       "n_got": [
+        630,
+        36,
+        15
+       ],
+       "neither": 681,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 4,
+       "meets": false,
+       "n": 96,
+       "n_got": [
+        82,
+        6,
+        8
+       ],
+       "neither": 96,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 545,
+       "n_got": [
+        508,
+        25,
+        12
+       ],
+       "neither": 545,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 540,
+       "n_got": [
+        503,
+        25,
+        12
+       ],
+       "neither": 540,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 38,
+       "decisive": 38,
+       "enough": true,
+       "first": 45,
+       "meets": false,
+       "n": 413,
+       "n_got": [
+        225,
+        62,
+        126
+       ],
+       "neither": 375,
+       "other": 0,
+       "second": 39,
+       "tail": 3.637978807091713e-12
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 779,
+       "n_got": [
+        696,
+        70,
+        13
+       ],
+       "neither": 779,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 1,
+       "meets": false,
+       "n": 105,
+       "n_got": [
+        92,
+        9,
+        4
+       ],
+       "neither": 105,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 596,
+       "n_got": [
+        543,
+        48,
+        5
+       ],
+       "neither": 596,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 586,
+       "n_got": [
+        534,
+        47,
+        5
+       ],
+       "neither": 586,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 4,
+       "meets": false,
+       "n": 472,
+       "n_got": [
+        299,
+        74,
+        99
+       ],
+       "neither": 472,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "Quran": {
+     "A": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 53,
+       "n_got": [
+        46,
+        4,
+        3
+       ],
+       "neither": 53,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 27,
+       "n_got": [
+        25,
+        1,
+        1
+       ],
+       "neither": 27,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 27,
+       "n_got": [
+        25,
+        1,
+        1
+       ],
+       "neither": 27,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 1,
+       "meets": false,
+       "n": 31,
+       "n_got": [
+        19,
+        8,
+        4
+       ],
+       "neither": 31,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     },
+     "C": {
+      "all": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 62,
+       "n_got": [
+        58,
+        4,
+        0
+       ],
+       "neither": 62,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 27,
+       "n_got": [
+        24,
+        3,
+        0
+       ],
+       "neither": 27,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 27,
+       "n_got": [
+        24,
+        3,
+        0
+       ],
+       "neither": 27,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 0,
+       "decisive": 0,
+       "enough": true,
+       "first": 0,
+       "meets": false,
+       "n": 42,
+       "n_got": [
+        23,
+        11,
+        8
+       ],
+       "neither": 42,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      }
+     }
+    },
+    "prayers": {
+     "A": {
+      "all": {
+       "both": 2,
+       "decisive": 3,
+       "enough": true,
+       "first": 16,
+       "meets": false,
+       "n": 1736,
+       "n_got": [
+        1240,
+        256,
+        240
+       ],
+       "neither": 1733,
+       "other": 1,
+       "second": 13,
+       "tail": 0.5
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 10,
+       "n_got": [
+        6,
+        1,
+        3
+       ],
+       "neither": 10,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 10,
+       "n_got": [
+        6,
+        1,
+        3
+       ],
+       "neither": 10,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 195,
+       "decisive": 199,
+       "enough": true,
+       "first": 426,
+       "meets": false,
+       "n": 1737,
+       "n_got": [
+        475,
+        369,
+        893
+       ],
+       "neither": 1538,
+       "other": 4,
+       "second": 233,
+       "tail": 8.053185526494575e-53
+      }
+     },
+     "C": {
+      "all": {
+       "both": 1,
+       "decisive": 1,
+       "enough": true,
+       "first": 12,
+       "meets": false,
+       "n": 2181,
+       "n_got": [
+        1515,
+        348,
+        318
+       ],
+       "neither": 2180,
+       "other": 0,
+       "second": 6,
+       "tail": 0.5
+      },
+      "exposed": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 0,
+       "n_got": [
+        0,
+        0,
+        0
+       ],
+       "neither": 0,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "family": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 10,
+       "n_got": [
+        9,
+        0,
+        1
+       ],
+       "neither": 10,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "primary": {
+       "both": 0,
+       "decisive": 0,
+       "enough": false,
+       "first": 0,
+       "meets": false,
+       "n": 10,
+       "n_got": [
+        9,
+        0,
+        1
+       ],
+       "neither": 10,
+       "other": 0,
+       "second": 0,
+       "tail": 1.0
+      },
+      "same_frame": {
+       "both": 77,
+       "decisive": 97,
+       "enough": true,
+       "first": 181,
+       "meets": false,
+       "n": 2190,
+       "n_got": [
+        904,
+        394,
+        892
+       ],
+       "neither": 2093,
+       "other": 20,
+       "second": 105,
+       "tail": 2.2953800416290972e-09
+      }
+     }
+    }
+   },
+   "passed": false
+  }
+ },
+ "sha256": "2588e97199d10012959347cc489d1633efd2d9d9a0c7a291481c62d6c90c33eb"
+}
