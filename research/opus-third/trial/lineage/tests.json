@@ -1,0 +1,440 @@
+{
+  "addition pi all": {
+    "blocks": {
+      "distribution": {
+        "1": 24
+      },
+      "exact": true,
+      "p": 1.0
+    },
+    "earlier": 12,
+    "edges": 2,
+    "later": 56,
+    "length": 1,
+    "ordered": [
+      [
+        9,
+        27
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        9,
+        27
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 9999
+      },
+      "exact": false,
+      "p": 1.0
+    },
+    "unconstrained": 1
+  },
+  "addition pi inside": {
+    "blocks": {
+      "distribution": {
+        "1": 24
+      },
+      "exact": true,
+      "p": 1.0
+    },
+    "earlier": 12,
+    "edges": 2,
+    "later": 56,
+    "length": 1,
+    "ordered": [
+      [
+        9,
+        27
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        9,
+        27
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 9999
+      },
+      "exact": false,
+      "p": 1.0
+    },
+    "unconstrained": 1
+  },
+  "addition pi last": {
+    "earlier": 12,
+    "edges": 2,
+    "later": 56,
+    "length": 1,
+    "ordered": [
+      [
+        1,
+        59
+      ]
+    ],
+    "reverse": [
+      [
+        1,
+        59
+      ]
+    ],
+    "unconstrained": 1
+  },
+  "addition print all": {
+    "blocks": {
+      "distribution": {
+        "1": 12,
+        "2": 12
+      },
+      "exact": true,
+      "p": 0.5
+    },
+    "earlier": 12,
+    "edges": 3,
+    "later": 57,
+    "length": 2,
+    "ordered": [
+      [
+        1,
+        9
+      ],
+      [
+        9,
+        27
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        9,
+        27
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 4969,
+        "2": 5030
+      },
+      "exact": false,
+      "p": 0.5031
+    },
+    "unconstrained": 2
+  },
+  "addition print inside": {
+    "blocks": {
+      "distribution": {
+        "1": 12,
+        "2": 12
+      },
+      "exact": true,
+      "p": 0.5
+    },
+    "earlier": 12,
+    "edges": 3,
+    "later": 57,
+    "length": 2,
+    "ordered": [
+      [
+        1,
+        9
+      ],
+      [
+        9,
+        27
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        9,
+        27
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 4969,
+        "2": 5030
+      },
+      "exact": false,
+      "p": 0.5031
+    },
+    "unconstrained": 2
+  },
+  "addition print last": {
+    "earlier": 12,
+    "edges": 2,
+    "later": 57,
+    "length": 1,
+    "ordered": [
+      [
+        1,
+        59
+      ]
+    ],
+    "reverse": [
+      [
+        1,
+        59
+      ]
+    ],
+    "unconstrained": 1
+  },
+  "main pi all": {
+    "blocks": {
+      "distribution": {
+        "1": 840,
+        "2": 3360,
+        "3": 840
+      },
+      "exact": true,
+      "p": 0.8333333333333334
+    },
+    "earlier": 19,
+    "edges": 3,
+    "later": 56,
+    "length": 2,
+    "ordered": [
+      [
+        7,
+        29
+      ],
+      [
+        14,
+        55
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        10,
+        9
+      ],
+      [
+        7,
+        29
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 1680,
+        "2": 6690,
+        "3": 1629
+      },
+      "exact": false,
+      "p": 0.832
+    },
+    "unconstrained": 3
+  },
+  "main pi inside": {
+    "blocks": {
+      "distribution": {
+        "1": 2520,
+        "2": 2520
+      },
+      "exact": true,
+      "p": 0.5
+    },
+    "earlier": 19,
+    "edges": 2,
+    "later": 56,
+    "length": 2,
+    "ordered": [
+      [
+        10,
+        9
+      ],
+      [
+        14,
+        55
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        14,
+        55
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 4999,
+        "2": 5000
+      },
+      "exact": false,
+      "p": 0.5001
+    },
+    "unconstrained": 2
+  },
+  "main pi last": {
+    "earlier": 19,
+    "edges": 9,
+    "later": 56,
+    "length": 3,
+    "ordered": [
+      [
+        4,
+        27
+      ],
+      [
+        7,
+        29
+      ],
+      [
+        11,
+        37
+      ]
+    ],
+    "reverse": [
+      [
+        8,
+        15
+      ],
+      [
+        7,
+        29
+      ],
+      [
+        4,
+        30
+      ]
+    ],
+    "unconstrained": 5
+  },
+  "main print all": {
+    "blocks": {
+      "distribution": {
+        "2": 1470,
+        "3": 2730,
+        "4": 840
+      },
+      "exact": true,
+      "p": 0.7083333333333334
+    },
+    "earlier": 19,
+    "edges": 5,
+    "later": 57,
+    "length": 3,
+    "ordered": [
+      [
+        8,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        14,
+        55
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        13,
+        9
+      ],
+      [
+        7,
+        29
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 184,
+        "2": 4511,
+        "3": 4627,
+        "4": 677
+      },
+      "exact": false,
+      "p": 0.5305
+    },
+    "unconstrained": 4
+  },
+  "main print inside": {
+    "blocks": {
+      "distribution": {
+        "2": 2520,
+        "3": 2520
+      },
+      "exact": true,
+      "p": 0.5
+    },
+    "earlier": 19,
+    "edges": 4,
+    "later": 57,
+    "length": 3,
+    "ordered": [
+      [
+        8,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        14,
+        55
+      ]
+    ],
+    "pass": false,
+    "reverse": [
+      [
+        14,
+        55
+      ]
+    ],
+    "single": {
+      "distribution": {
+        "1": 837,
+        "2": 6648,
+        "3": 2514
+      },
+      "exact": false,
+      "p": 0.2515
+    },
+    "unconstrained": 3
+  },
+  "main print last": {
+    "earlier": 19,
+    "edges": 10,
+    "later": 57,
+    "length": 3,
+    "ordered": [
+      [
+        4,
+        27
+      ],
+      [
+        7,
+        29
+      ],
+      [
+        11,
+        38
+      ]
+    ],
+    "reverse": [
+      [
+        8,
+        15
+      ],
+      [
+        7,
+        29
+      ],
+      [
+        4,
+        30
+      ]
+    ],
+    "unconstrained": 5
+  }
+}
