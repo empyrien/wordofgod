@@ -1,0 +1,609 @@
+{
+ "absent": [],
+ "controls": 18,
+ "counts": {
+  "AB": 10908,
+  "BB": 651,
+  "BH": 11661,
+  "Quran": 114,
+  "prayers": 10
+ },
+ "double": {},
+ "extra": [],
+ "summary": {
+  "AB": {
+   "any_base": {},
+   "any_groups_ok": {},
+   "any_long_ok": {},
+   "first_five": {},
+   "first_five_without_shared8": {},
+   "matching_base": {},
+   "matching_groups_ok": {},
+   "matching_long_ok": {}
+  },
+  "BB": {
+   "any_base": {
+    "DE": 5,
+    "ED": 1
+   },
+   "any_groups_ok": {
+    "DE": 5,
+    "ED": 1
+   },
+   "any_long_ok": {
+    "DE": 5
+   },
+   "first_five": {
+    "ABCDE": 4,
+    "ABDCE": 1
+   },
+   "first_five_without_shared8": {
+    "ABCDE": 4,
+    "ABDCE": 1
+   },
+   "matching_base": {
+    "DE": 5,
+    "ED": 1
+   },
+   "matching_groups_ok": {
+    "DE": 5,
+    "ED": 1
+   },
+   "matching_long_ok": {
+    "DE": 5
+   }
+  },
+  "BH": {
+   "any_base": {
+    "DE": 4,
+    "ED": 1
+   },
+   "any_groups_ok": {
+    "DE": 4,
+    "ED": 1
+   },
+   "any_long_ok": {
+    "DE": 4,
+    "ED": 1
+   },
+   "first_five": {
+    "ABCDE": 1,
+    "ABDCE": 1
+   },
+   "first_five_without_shared8": {
+    "ABCDE": 1,
+    "ABDCE": 1
+   },
+   "matching_base": {
+    "DE": 4,
+    "ED": 1
+   },
+   "matching_groups_ok": {
+    "DE": 4,
+    "ED": 1
+   },
+   "matching_long_ok": {
+    "DE": 4,
+    "ED": 1
+   }
+  },
+  "Quran": {
+   "any_base": {},
+   "any_groups_ok": {},
+   "any_long_ok": {},
+   "first_five": {},
+   "first_five_without_shared8": {},
+   "matching_base": {},
+   "matching_groups_ok": {},
+   "matching_long_ok": {}
+  },
+  "prayers": {
+   "any_base": {
+    "DE": 11
+   },
+   "any_groups_ok": {
+    "DE": 11
+   },
+   "any_long_ok": {
+    "DE": 11
+   },
+   "first_five": {},
+   "first_five_without_shared8": {},
+   "matching_base": {
+    "DE": 11
+   },
+   "matching_groups_ok": {
+    "DE": 11
+   },
+   "matching_long_ok": {
+    "DE": 11
+   }
+  }
+ },
+ "variants": [
+  {
+   "forms": [
+    "و محییک",
+    "و مبعثک"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BH",
+   "pin": "BH00170",
+   "same": true,
+   "segment": 3,
+   "short": [
+    381,
+    382
+   ],
+   "suffixes": [
+    "ك",
+    "ك"
+   ],
+   "template": "attribute"
+  },
+  {
+   "forms": [
+    "و محییکم",
+    "و مبعثکم"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BH",
+   "pin": "BH00631",
+   "same": true,
+   "segment": 1,
+   "short": [
+    707,
+    709
+   ],
+   "suffixes": [
+    "كم",
+    "كم"
+   ],
+   "template": "attribute"
+  },
+  {
+   "forms": [
+    "احياهم",
+    "و بعثهم"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BB",
+   "pin": "BB00007",
+   "same": true,
+   "segment": 6,
+   "short": [
+    1086,
+    1087
+   ],
+   "suffixes": [
+    "هم",
+    "هم"
+   ],
+   "template": "past"
+  },
+  {
+   "forms": [
+    "و احييتك",
+    "و بعثتك"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BB",
+   "pin": "BB00020",
+   "same": true,
+   "segment": 1,
+   "short": [
+    28,
+    29
+   ],
+   "suffixes": [
+    "ك",
+    "ك"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "ومحيى",
+    "ومبعثى"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BB",
+   "pin": "BB00328",
+   "same": true,
+   "segment": 1,
+   "short": [
+    467,
+    474
+   ],
+   "suffixes": [
+    "ي",
+    "ي"
+   ],
+   "template": "attribute"
+  },
+  {
+   "forms": [
+    "احییتنی",
+    "و بعثتنی"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BH",
+   "pin": "BH00335",
+   "same": true,
+   "segment": 1,
+   "short": [
+    175,
+    180
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "و مبعثها",
+    "و محییها"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "ED",
+   "panel": "BH",
+   "pin": "BH00574",
+   "same": true,
+   "segment": 1,
+   "short": [
+    813,
+    814
+   ],
+   "suffixes": [
+    "ها",
+    "ها"
+   ],
+   "template": "attribute"
+  },
+  {
+   "forms": [
+    "و احیاني",
+    "و ابعثني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BB",
+   "pin": "BB00003",
+   "same": true,
+   "segment": 1,
+   "short": [
+    13558,
+    13559
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "past"
+  },
+  {
+   "forms": [
+    "و احیاه",
+    "و ابعثه"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BB",
+   "pin": "BB00003",
+   "same": true,
+   "segment": 1,
+   "short": [
+    13703,
+    13704
+   ],
+   "suffixes": [
+    "ه",
+    "ه"
+   ],
+   "template": "past"
+  },
+  {
+   "forms": [
+    "و ابعثکم",
+    "و احیاکم"
+   ],
+   "groups_ok": true,
+   "long_ok": false,
+   "order": "ED",
+   "panel": "BB",
+   "pin": "BB00003",
+   "same": true,
+   "segment": 2,
+   "short": [
+    24214,
+    24215
+   ],
+   "suffixes": [
+    "كم",
+    "كم"
+   ],
+   "template": "past"
+  },
+  {
+   "forms": [
+    "و محیینا",
+    "و مبعثنا"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "BH",
+   "pin": "BH01920",
+   "same": true,
+   "segment": 1,
+   "short": [
+    137,
+    138
+   ],
+   "suffixes": [
+    "نا",
+    "نا"
+   ],
+   "template": "attribute"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT02",
+   "same": true,
+   "segment": 1,
+   "short": [
+    31059,
+    31067
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT02",
+   "same": true,
+   "segment": 1,
+   "short": [
+    37696,
+    37703
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT02",
+   "same": true,
+   "segment": 2,
+   "short": [
+    7422,
+    7430
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT02",
+   "same": true,
+   "segment": 2,
+   "short": [
+    9550,
+    9558
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT02",
+   "same": true,
+   "segment": 3,
+   "short": [
+    2120,
+    2128
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT06",
+   "same": true,
+   "segment": 2,
+   "short": [
+    2177,
+    2185
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT06",
+   "same": true,
+   "segment": 4,
+   "short": [
+    12285,
+    12293
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT06",
+   "same": true,
+   "segment": 4,
+   "short": [
+    14453,
+    14461
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT07",
+   "same": true,
+   "segment": 7,
+   "short": [
+    13986,
+    13990
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT07",
+   "same": true,
+   "segment": 7,
+   "short": [
+    16054,
+    16062
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  },
+  {
+   "forms": [
+    "أحييتني",
+    "بعثتني"
+   ],
+   "groups_ok": true,
+   "long_ok": true,
+   "order": "DE",
+   "panel": "prayers",
+   "pin": "IT07",
+   "same": true,
+   "segment": 8,
+   "short": [
+    2152,
+    2160
+   ],
+   "suffixes": [
+    "ني",
+    "ني"
+   ],
+   "template": "second"
+  }
+ ]
+}
