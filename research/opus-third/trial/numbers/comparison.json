@@ -1,0 +1,179 @@
+{
+ "decisions": {
+  "BB": {
+   "chapters": [],
+   "eligible": 0,
+   "families": [],
+   "pass": false,
+   "shift": 0,
+   "sufficient": false,
+   "total": 0
+  },
+  "BH": {
+   "chapters": [],
+   "eligible": 0,
+   "families": [],
+   "pass": false,
+   "shift": 0,
+   "sufficient": false,
+   "total": 0
+  }
+ },
+ "observed": [
+  {
+   "chapter": 13,
+   "choice": null,
+   "eligible": false,
+   "family": "BB00003",
+   "key": "BB00003.160.16",
+   "kind": "sura",
+   "matches": [
+    {
+     "available": true,
+     "offset": -2,
+     "verse": 1,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": -1,
+     "verse": 2,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 0,
+     "verse": 3,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 1,
+     "verse": 4,
+     "words": []
+    }
+   ],
+   "number": 3,
+   "offsets": [],
+   "primary_available": true,
+   "status": "anchor"
+  },
+  {
+   "chapter": 13,
+   "choice": null,
+   "eligible": false,
+   "family": "BB00003",
+   "key": "BB00003.825.25",
+   "kind": "sura",
+   "matches": [
+    {
+     "available": true,
+     "offset": -2,
+     "verse": 1,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": -1,
+     "verse": 2,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 0,
+     "verse": 3,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 1,
+     "verse": 4,
+     "words": []
+    }
+   ],
+   "number": 3,
+   "offsets": [],
+   "primary_available": true,
+   "status": "derived"
+  },
+  {
+   "chapter": 1,
+   "choice": null,
+   "eligible": false,
+   "family": "BB00008",
+   "key": "BB00008.298.18",
+   "kind": "sura",
+   "matches": [
+    {
+     "available": true,
+     "offset": -2,
+     "verse": 3,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": -1,
+     "verse": 4,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 0,
+     "verse": 5,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 1,
+     "verse": 6,
+     "words": []
+    }
+   ],
+   "number": 5,
+   "offsets": [],
+   "primary_available": true,
+   "status": "cite"
+  },
+  {
+   "chapter": 29,
+   "choice": null,
+   "eligible": false,
+   "family": "BB00026",
+   "key": "BB00026.60.18",
+   "kind": "sura",
+   "matches": [
+    {
+     "available": true,
+     "offset": -2,
+     "verse": 3,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": -1,
+     "verse": 4,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 0,
+     "verse": 5,
+     "words": []
+    },
+    {
+     "available": true,
+     "offset": 1,
+     "verse": 6,
+     "words": []
+    }
+   ],
+   "number": 5,
+   "offsets": [],
+   "primary_available": true,
+   "status": "unclear"
+  }
+ ],
+ "screen": "8225d18a9ecc0971dca8d612fcfd301211fd88b07c8fd171aa277c9e8f570358",
+ "table": "e06e6477c53549a078de32c7123fdf32413c75320df8065bb9177623b5ec29da",
+ "votes": []
+}
