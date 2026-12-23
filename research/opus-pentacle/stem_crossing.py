@@ -9,10 +9,12 @@ from pathlib import Path
 import csv,json,re,sys
 from tempfile import TemporaryDirectory
 import random
+# Resolve local score before importing the other study’s search path.
+import score
+from will_forecast import schemes,inclusion,ONE,TWO,MONTH
 from star_ink import confident,normalize,parse,sha
 from pen_review import places,save,PAPER
 from early_compare import PAIR,verify
-from will_forecast import schemes,inclusion,ONE,TWO,MONTH
 from math import factorial
 
 PAST=[22,84,0,21,1,2,3,4,5,9,8,7,10,11,12,13,14,16,0,15,18,0,0,0]

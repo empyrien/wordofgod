@@ -1,0 +1,17 @@
+source,selector,read_short,read_long,unique,agreed,forwards,reverse,movable,free,adjacent,possibilities,at_least,numerator,denominator,distribution
+PI,head,24,96,17,17,8,0,2,1 2,8,2,2,2,2,8:2
+PI,both,23,76,15,15,7,1,2,2 4,8,2,2,2,2,8:2
+PI,eighth,23,82,16,16,7,1,2,2 4,8,2,2,2,2,8:2
+PI,sixth,23,87,17,17,7,2,3,1 2 4,9,6,6,6,6,9:4 10:2
+print,head,24,96,19,19,8,2,3,1 2 4,10,6,6,6,6,10:4 11:2
+print,both,24,84,17,17,8,1,2,2 4,9,2,2,2,2,9:2
+print,eighth,24,88,17,17,8,1,2,2 4,9,2,2,2,2,9:2
+print,sixth,24,92,19,19,8,2,3,1 2 4,10,6,6,6,6,10:4 11:2
+certain,head,20,86,16,16,6,2,2,1 4,8,2,2,2,2,8:2
+certain,both,20,73,12,12,4,1,1,4,5,1,1,1,1,5:1
+certain,eighth,20,78,13,13,6,1,1,4,7,1,1,1,1,7:1
+certain,sixth,20,81,15,15,4,2,2,1 4,6,2,2,2,2,6:2
+Ocean,head,24,96,17,17,6,2,2,1 2,8,2,2,2,2,8:2
+Ocean,both,24,78,16,16,8,1,2,2 4,9,2,2,2,2,9:2
+Ocean,eighth,24,87,17,17,8,1,2,2 4,9,2,2,2,2,9:2
+Ocean,sixth,24,87,18,18,8,2,3,1 2 4,10,6,6,6,6,10:4 11:2
