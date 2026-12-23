@@ -58,7 +58,12 @@ def run(collection,series,out):
     def pathmap(place,name):
         return {x["passage"]:x for x in s.frozen_rows(place,name,"-passages")}
     before,after=pathmap(source,"full"),pathmap(out,"cut")
-    paths={k:before[saved[k]["passage"]]==after[compare[k]["passage"]] for k in both}
+    def proof(row, lookup):
+        if row["kind"] == "false":
+            assert row["passage"] is None
+            return ("fork", row["fork"])
+        return ("path", lookup[row["passage"]])
+    paths={k:proof(saved[k],before)==proof(compare[k],after) for k in both}
     summary=dict(counts,**delta,changed_fields=changes,same_passage_trace=paths,
                  primary_build=primary["build"],partial_build=post["build"],before_joins=primary["joins"],after_joins=post["joins"])
     s.save_json(out/"tail.json",summary)
