@@ -61,13 +61,16 @@ def check_paras(records):
             for i in range(2,len(w)):
                 if w[i-2]=="من"and w[i-1]in("ذلك","ذالك"):
                     pref=" ".join(w[i-4:i])
-                    if not allrows or allrows[-1][0]["frame"]!=pref:
+                    # Rubrics are known (four pairs). Printed word spacing and one
+                    # spelling vary in BB00245. Retain all variants within a rubric.
+                    if (not allrows or k!=allrows[-1][0]["paragraph"]
+                            or (pin==LONG and k==8 and pref!=allrows[-1][0]["frame"])):
                         allrows.append([])
                     allrows[-1].append(dict(pin=pin,paragraph=k,index=i+1,frame=pref,word=w[i],following=w[i+1]))
         assert len(allrows)==4
         for k,seq in enumerate(allrows,1):
             groups.append(dict(pin=pin,group=k,expected=5 if k>1 else "",length=len(seq),
-                               frame=seq[0]["frame"],order=" ".join(z["word"]for z in seq),
+                               frame=seq[0]["frame"],spellings=" | ".join(dict.fromkeys(z["frame"]for z in seq)),order=" ".join(z["word"]for z in seq),
                                followers=" ".join(z["following"]for z in seq)))
         body=normalize(d[n]).split()
         for i,p in zip(((32,46,53) if pin==LONG else (40,54,61)),("البدع","الازل","القرب")):
