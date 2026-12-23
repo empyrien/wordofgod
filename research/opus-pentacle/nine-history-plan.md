@@ -1,0 +1,18 @@
+# The unexpected reading in Ẓuhúr al-Ḥaqq
+
+The [initial 1,281 hypothesis](nine-verse-plan.md) did **not** predict either what the page says or how it is calculated. The [next forecast](nine-copies.md) was right about the edition behind Ocean of Lights and wrong about the history book. [Fáḍil Mázandarání, vol. II, p. 164](https://www.h-net.org/~bahai/arabic/vol4/2tzh/2tzh164.gif) and [the 2009 typesetting, PDF 188](https://www.h-net.org/~bahai/arabic/vol4/2tzh/TZHv2txt.pdf#page=188) supply the following surprising alternative **on the page itself**.
+
+* Count ت س ع **twice** as the letters 400 + 60 + 70. This gives 1,060.
+* Add two hundred **as an amount**, then **one**, making **1,261**. Reading the last الف as the single letter alif is a possible explanation for that last one. It is not spelled out as a rule in this parenthesis. Do not silently count the spelling of the word alif (111), the ordinary thousand (1,000) or the conjunction. The typeset form تسعة has an extra letter not included in the printed calculation.
+
+This was encountered before opening the three remaining cited excerpts or running the verse concordance. My prediction for *those excerpts* (RHQM1.709, ASAT4.368–369, HNU.239–241) is **no second worked computation of this verse**. Tally whether present verbatim, and if so, which reading. This is only a check for prior interpretations. Photographing or typesetting the same book twice contributes one interpretation. I will look separately for a critical discussion of this poem.
+
+## A test of the mixed operation
+
+Find literal سال, سنه, سنة, عام, عامي, سنوات, شهر, يوم with and without short prefixes, and named or quoted dates near the following constructions in BB, BH, AB and prayer comparisons. Screen all contexts regardless of co-occurrence with a time word. Is there another named small number in the first slot in a frame like **N [and N] and two hundred after alf**? Also check hundred(s) other than 200 (100 through 900), either side of بعد, and all repeated small-number names within twelve words of بعد الف or بعد الالف. Keep strict adjacent pairs, conjunctions, articles and gaps separate. Commit code before viewing the results.
+
+1. In any *other* actual repeat of the form **N N + hundreds after alf**, forecast **twice the abjad of the bare N + that many hundreds + one**. Use the exact spelling of N twice and separately test removing a final ة / ه as in the typeset clue. Compare taking the leading pair as a product, sum or single copy, with alf as 1,000, 1 or 111. Include omission of the final term (1,260 in the original), retain all collisions. A fixed answer needs an independently stated date for that very passage. A coincidence with an interesting date is not a result.
+2. For single names and differences in word order give a census without grading them as hits. Record both raw and distinct family counts, actual phrasings and printed numbers. If there is no genuine repeat, the method remains untested. Extensions need new plans. For this purpose a single ordinary numeral inside a longer numeral or an adjacent preposition does not qualify as a second explicit example.
+3. Search the larger spelling envelope of the previous verse plan first. Keep strict and joined spellings separate, include **مائتين / مئتين / مايتين / ماتين**, optional ال on الف and minor variants of the rhyme. Give the ±50 word search both within the verse fragment and across a paragraph break, retaining explicit markers of gaps or changes of speaker in the source coordinates. Report any matches even if they are not dates.
+
+These checks examine how a reader handled a quotation. They cannot date it, prove an intentional allusion in the original, or extract new language.
