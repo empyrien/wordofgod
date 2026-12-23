@@ -1,0 +1,7 @@
+## Clarifications before reading any new equality score
+
+In benchmark 3 the intended scope is all twenty-eight positions. “Nine” was a slip while describing the previously published irregular ninth form. Use [same.py](same.py), already committed. In the 15-work table the field direction is the earlier **hypothesis**, not the actual order. The recorded forward strict scores of 26 or higher with all 28 positions are BB00141, BB00664 and BB00681. Of these just BB00681 is labeled forward by the earlier hypothesis. Show both readings of this eligibility condition. Use the actual forward score to select the three and check for additional rows. Do not skip a missing or defective attribute to improve coverage.
+
+In the maximal-run exercise “any regular spacing” here means stride one and stride two as specified. At stride two the separator may either be fixed or vary. Score both, including the two named separators. Do not introduce another stride in response to an unsatisfactory yield. Keep the final unattached conjunction and gap checks in the replay.
+
+The one- and two-position checks on similar forms flag cases with a count within one or two of 14 **and** a sum within five, plus those admitting repair to an exact hit by changing at most two positions. Report all other count-only or value-only misses as well, with the available witness evidence on those prayer families. An opposite color, a label rather than an attribute, an alternate offset or the closest sum is not a match. Use the actual order in all six pairs.
