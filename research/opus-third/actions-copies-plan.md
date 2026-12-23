@@ -1,0 +1,10 @@
+# The other five-action passages
+
+A follow-up to [the fixed comparison](actions-plan.md). I have seen all the PI readings, their source lists, earlier examples elsewhere in the Princeton volumes and INBA 6007C, the BH00011 copies, and the Berlin 3655 ink. That last image suggests an alif. Its blind transcription is in progress. I have not yet matched the following success positions with their individual manuscript images. **No rescoring.**
+
+The first occurrences in three distinct index families of the Báb that have all five words in order are BB00003 ¶152, BB00110 ¶35 and BB00246 ¶9. The first has a single later passage, ¶979, with the same third-person plural object and virtually the same wording as BB00506. Check the positions against accessible copies. A family with three examples counts once.
+
+* In Princeton 3 near the end of f. 83v, expect five second-person actions with first-person object and **وكلشيء** after each one, then **وجعلتني**. Specifically look for **بعثتني**, without an extra alif before the bāʾ. Check a second copy if available.
+* In INBA 6007C pp. 95–99 near the end of the Friday visitation expect five past acts with **كم** and **ابعثكم من مراقد افئدتكم**. Test for the initial alif separately. Check the source called Misc-b if the relevant scan is accessible.
+* In the Book of Names, keep ¶152 with the first singular-object series including **واحياه بكرمه** followed by **وابعثه بمنه**. Look separately for ¶770 with **كم** and ¶979 with **هم**, both with **ابعث**. Copies in the PI list can be fragments. Locate by the actual wording and neighbors. Do not project paragraph numbers onto a fragment or accept matching words alone. Record unavailable or indeterminate texts. Report any difference in affix, order or intervening words. Keep **BB00506** as an additional near miss irrespective of how many printed or manuscript copies agree.
+* From the PI record titles and genre notes alone, no inference of priority, direct dependence or a hidden passage is warranted. The extra source checks are descriptive only. The cutoff on both authors for a further test remains missed.
