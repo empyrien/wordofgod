@@ -1,0 +1,1308 @@
+{
+ "counts": {
+  "false": {
+   "blocks": {
+    "agree": 1,
+    "both": 1,
+    "n": 1,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 1
+   },
+   "exchange": {
+    "agree": 1,
+    "both": 1,
+    "n": 1,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 0
+   },
+   "given": {
+    "agree": 1,
+    "both": 1,
+    "n": 1,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 1
+   }
+  },
+  "new": {
+   "blocks": {
+    "agree": 5,
+    "both": 1,
+    "n": 5,
+    "phrase": 2,
+    "recognition": 3,
+    "strict": 1
+   },
+   "exchange": {
+    "agree": 5,
+    "both": 3,
+    "n": 5,
+    "phrase": 3,
+    "recognition": 2,
+    "strict": 1
+   },
+   "given": {
+    "agree": 4,
+    "both": 2,
+    "n": 5,
+    "phrase": 3,
+    "recognition": 3,
+    "strict": 2
+   }
+  },
+  "ordinary": {
+   "blocks": {
+    "agree": 8,
+    "both": 8,
+    "n": 8,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 5
+   },
+   "exchange": {
+    "agree": 8,
+    "both": 8,
+    "n": 8,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 4
+   },
+   "given": {
+    "agree": 8,
+    "both": 8,
+    "n": 8,
+    "phrase": 0,
+    "recognition": 0,
+    "strict": 8
+   }
+  }
+ },
+ "diagnostic sensitive": false,
+ "items": {
+  "Q001": {
+   "kind": "false",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R006"
+      ],
+      [
+       "panel-4",
+       "R003"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R001"
+      ],
+      [
+       "panel-6",
+       "R007"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "قبل و بعد طوبي",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R005"
+      ],
+      [
+       "panel-5",
+       "R011"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q002": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R009"
+      ],
+      [
+       "panel-6",
+       "R001"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R014"
+      ],
+      [
+       "panel-5",
+       "R005"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      "القيمة الي ان"
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R013"
+      ],
+      [
+       "panel-4",
+       "R008"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q003": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R002"
+      ],
+      [
+       "panel-4",
+       "R006"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R007"
+      ],
+      [
+       "panel-6",
+       "R012"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "حق دوستان خود",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R001"
+      ],
+      [
+       "panel-5",
+       "R012"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q004": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R008"
+      ],
+      [
+       "panel-5",
+       "R002"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "لمن احييت | ويبدل",
+      "وارادتك علي كل ما بدع / لمن احييت لم تزل مشيئتك"
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R006"
+      ],
+      [
+       "panel-4",
+       "R011"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R010"
+      ],
+      [
+       "panel-6",
+       "R009"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q005": {
+   "kind": "new",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "8",
+      "8"
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R004"
+      ],
+      [
+       "panel-6",
+       "R005"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R013"
+      ],
+      [
+       "panel-5",
+       "R007"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": false,
+     "both": false,
+     "breaks": [
+      "18",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R005"
+      ],
+      [
+       "panel-4",
+       "R009"
+      ]
+     ],
+     "phrase": true,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q006": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R001"
+      ],
+      [
+       "panel-4",
+       "R002"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R014"
+      ],
+      [
+       "panel-6",
+       "R002"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R007"
+      ],
+      [
+       "panel-5",
+       "R009"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q007": {
+   "kind": "new",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "6",
+      "6"
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R012"
+      ],
+      [
+       "panel-6",
+       "R014"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R011"
+      ],
+      [
+       "panel-5",
+       "R010"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      "فاهلكن كل ذات"
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R011"
+      ],
+      [
+       "panel-4",
+       "R007"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q008": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R009"
+      ],
+      [
+       "panel-4",
+       "R013"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R006"
+      ],
+      [
+       "panel-6",
+       "R006"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "بلون البياض لم",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R002"
+      ],
+      [
+       "panel-5",
+       "R008"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q009": {
+   "kind": "new",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R003"
+      ],
+      [
+       "panel-4",
+       "R010"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R010"
+      ],
+      [
+       "panel-6",
+       "R010"
+      ]
+     ],
+     "phrase": true,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "لعلهم يتفكرون هو",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R013"
+      ],
+      [
+       "panel-5",
+       "R004"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q010": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R003"
+      ],
+      [
+       "panel-6",
+       "R004"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R004"
+      ],
+      [
+       "panel-5",
+       "R006"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      "التوبة عما اكتسبت"
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R012"
+      ],
+      [
+       "panel-4",
+       "R014"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q011": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R003"
+      ],
+      [
+       "panel-5",
+       "R013"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "الهي نازل",
+      "بما ينبغي فائز شويد و از / موجود بگو اي آقايان و اي"
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R014"
+      ],
+      [
+       "panel-4",
+       "R012"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R005"
+      ],
+      [
+       "panel-6",
+       "R003"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q012": {
+   "kind": "new",
+   "main pair": false,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "6",
+      "6"
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R008"
+      ],
+      [
+       "panel-6",
+       "R011"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "17",
+      "17"
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R008"
+      ],
+      [
+       "panel-5",
+       "R003"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      "قديرا قديرا ولله"
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "20",
+      "20"
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R009"
+      ],
+      [
+       "panel-4",
+       "R001"
+      ]
+     ],
+     "phrase": true,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q013": {
+   "kind": "new",
+   "main pair": false,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "8",
+      "8"
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R002"
+      ],
+      [
+       "panel-5",
+       "R001"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "يك شاخسار | قسم",
+      "يك شاخسار بكمال محبت و اتحاد / همه بار يك داريد و برگ"
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "15",
+      "15"
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R011"
+      ],
+      [
+       "panel-4",
+       "R004"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": false,
+     "breaks": [
+      "19",
+      "19"
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R007"
+      ],
+      [
+       "panel-6",
+       "R008"
+      ]
+     ],
+     "phrase": false,
+     "recognition": true,
+     "strict": false,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  "Q014": {
+   "kind": "ordinary",
+   "main pair": true,
+   "readers": {
+    "blocks": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-1",
+       "R004"
+      ],
+      [
+       "panel-5",
+       "R014"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": false,
+     "unattached": [
+      "احملوا | من تلك الارض بنفسك",
+      "و ليكونن لمن الخاشعين و لا تخرج / الكتب الي الارض المقدسة ثم"
+     ]
+    },
+    "exchange": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-2",
+       "R010"
+      ],
+      [
+       "panel-4",
+       "R005"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    },
+    "given": {
+     "agree": true,
+     "both": true,
+     "breaks": [
+      "",
+      ""
+     ],
+     "panels": [
+      [
+       "panel-3",
+       "R012"
+      ],
+      [
+       "panel-6",
+       "R013"
+      ]
+     ],
+     "phrase": false,
+     "recognition": false,
+     "strict": true,
+     "unattached": [
+      "",
+      ""
+     ]
+    }
+   }
+  }
+ },
+ "main": "f8210413f9329333b99878a377748b867ba6064201f53ff2b6c8c07c007bf628",
+ "pairs": {
+  "false blocks both": {
+   "difference": 0,
+   "losses": 0,
+   "n": 1,
+   "ties": 1,
+   "wins": 0
+  },
+  "false blocks strict": {
+   "difference": 0,
+   "losses": 0,
+   "n": 1,
+   "ties": 1,
+   "wins": 0
+  },
+  "false exchange both": {
+   "difference": 0,
+   "losses": 0,
+   "n": 1,
+   "ties": 1,
+   "wins": 0
+  },
+  "false exchange strict": {
+   "difference": 1,
+   "losses": 0,
+   "n": 1,
+   "ties": 0,
+   "wins": 1
+  },
+  "new blocks both": {
+   "difference": 1,
+   "losses": 0,
+   "n": 5,
+   "ties": 4,
+   "wins": 1
+  },
+  "new blocks strict": {
+   "difference": 1,
+   "losses": 0,
+   "n": 5,
+   "ties": 4,
+   "wins": 1
+  },
+  "new exchange both": {
+   "difference": -1,
+   "losses": 1,
+   "n": 5,
+   "ties": 4,
+   "wins": 0
+  },
+  "new exchange strict": {
+   "difference": 1,
+   "losses": 1,
+   "n": 5,
+   "ties": 2,
+   "wins": 2
+  },
+  "ordinary blocks both": {
+   "difference": 0,
+   "losses": 0,
+   "n": 8,
+   "ties": 8,
+   "wins": 0
+  },
+  "ordinary blocks strict": {
+   "difference": 3,
+   "losses": 0,
+   "n": 8,
+   "ties": 5,
+   "wins": 3
+  },
+  "ordinary exchange both": {
+   "difference": 0,
+   "losses": 0,
+   "n": 8,
+   "ties": 8,
+   "wins": 0
+  },
+  "ordinary exchange strict": {
+   "difference": 4,
+   "losses": 0,
+   "n": 8,
+   "ties": 4,
+   "wins": 4
+  }
+ },
+ "review": [],
+ "sheets": "48a8b73c648e7378f89638153f65ab8ed1accf2f1a13ea1a1d509ab77ae54a46"
+}
