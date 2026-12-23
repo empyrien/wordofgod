@@ -107,7 +107,7 @@ def origins(collection,dest,out):
     reasons=Counter()
     probes=set(study.normalize("است نيست كه را اين آن از در بود باشد شده شود نمود فرمود ميشود هستند").split())
     from three import previous
-    ban,used=previous(dest)
+    ban,used=previous(dest.parent if "inherited" in info else dest)
     assert ban==excluded
     for k,items in eligible.items():
         reasons["three source places in BB only"]+=1
