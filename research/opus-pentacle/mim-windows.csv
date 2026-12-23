@@ -1,0 +1,1189 @@
+pin,family,stream,start,end,paragraph1,word1,paragraph2,word2,tests,positions
+BB00004,BB00004,words,8726,8765,138,60,139,39,name+praise+remove,remove@8726 praise@8737 name@8765
+BB00005,BB00005,words,61332,61378,959,69,960,25,name+mim,name@61332 value@61347 mim@61378
+BB00005,BB00005,words,86174,86188,1390,39,1390,53,name+mim,mim@86174 name@86188
+BB00019,BB00019,words,525,569,9,1,9,45,name+praise+remove,praise@525 name@562 remove@569
+BB00019,BB00019,words,8899,8945,144,25,145,31,name+praise+remove,praise@8899 remove@8937 name@8945
+BB00019,BB00019,words,8899,8948,144,25,145,34,name+praise+remove,praise@8899 remove@8937 name@8945 name@8948
+BB00268,BB00268,words,156,203,4,15,4,62,mim+praise+value,value@156 value@172 mim@191 value@192 value@198 praise@203
+BB00268,BB00268,words,172,203,4,31,4,62,mim+praise+value,value@172 mim@191 value@192 value@198 praise@203
+BB00268,BB00268,words,191,203,4,50,4,62,mim+praise+value,mim@191 value@192 value@198 praise@203
+BB00268,BB00268,words,191,218,4,50,4,77,mim+praise+value,mim@191 value@192 value@198 praise@203 value@218
+BB00268,BB00268,words,191,227,4,50,4,86,mim+praise+value,mim@191 value@192 value@198 praise@203 value@218 value@227
+BB00268,BB00268,words,191,233,4,50,4,92,mim+praise+value,mim@191 value@192 value@198 praise@203 value@218 value@227 value@233
+BB00268,BB00268,words,191,242,4,50,5,7,mim+praise+value,mim@191 value@192 value@198 praise@203 value@218 value@227 value@233 value@242
+BB00268,BB00268,words,191,250,4,50,5,15,mim+praise+value,mim@191 value@192 value@198 praise@203 value@218 value@227 value@233 value@242 value@250
+BB00344,BB00344,words,465,517,7,9,7,61,name+praise+value,value@465 name@475 value@489 praise@517
+BB00344,BB00344,words,475,517,7,19,7,61,name+praise+value,name@475 value@489 praise@517
+BB00382,BB00382,words,330,387,7,58,9,4,name+praise+remove,praise@330 praise@334 remove@376 remove@378 remove@384 name@387
+BB00382,BB00382,words,334,387,7,62,9,4,name+praise+remove,praise@334 remove@376 remove@378 remove@384 name@387
+BB00382,BB00382,words,376,414,8,30,9,31,name+praise+remove,remove@376 remove@378 remove@384 name@387 praise@414
+BB00382,BB00382,words,378,414,8,32,9,31,name+praise+remove,remove@378 remove@384 name@387 praise@414
+BB00382,BB00382,words,384,414,9,1,9,31,name+praise+remove,remove@384 name@387 praise@414
+BB00677,BB00677,words,943,996,27,9,29,19,mim+praise+remove|mim+praise+value,mim@943 value@960 value@961 value@962 remove@963 praise@996
+BB00677,BB00677,words,943,997,27,9,29,20,mim+praise+value,mim@943 value@960 value@961 value@962 remove@963 praise@996 value@997
+BB00677,BB00677,words,943,1000,27,9,29,23,mim+praise+value,mim@943 value@960 value@961 value@962 remove@963 praise@996 value@997 value@1000
+BH00133,BH00133,words,2448,2459,29,4,29,15,name+mim,name@2448 mim@2459
+BH00133,BH00133,words,2448,2480,29,4,29,36,name+mim,name@2448 mim@2459 name@2475 mim@2480
+BH00133,BH00133,words,2459,2475,29,15,29,31,name+mim,mim@2459 name@2475
+BH00133,BH00133,words,2459,2498,29,15,29,54,name+mim,mim@2459 name@2475 mim@2480 name@2498
+BH00133,BH00133,words,2475,2480,29,31,29,36,name+mim,name@2475 mim@2480
+BH00133,BH00133,words,2480,2498,29,36,29,54,name+mim,mim@2480 name@2498
+BH00133,BH00133,words,3222,3244,39,7,39,29,name+praise+remove,name@3222 remove@3233 remove@3237 praise@3244
+BH00133,BH00133,words,3233,3285,39,18,41,3,name+praise+remove,remove@3233 remove@3237 praise@3244 name@3285
+BH00133,BH00133,words,3233,3287,39,18,41,5,name+praise+remove,remove@3233 remove@3237 praise@3244 name@3285 name@3287
+BH00133,BH00133,words,3237,3285,39,22,41,3,name+praise+remove,remove@3237 praise@3244 name@3285
+BH00133,BH00133,words,3237,3287,39,22,41,5,name+praise+remove,remove@3237 praise@3244 name@3285 name@3287
+BH00166,BH00166,words,2335,2350,26,100,27,6,name+praise+remove,remove@2335 praise@2340 name@2350
+BH00369,BH00369,words,122,172,4,19,5,5,mim+praise+remove,remove@122 praise@148 mim@172
+BH00396,BH00396,words,1087,1125,17,38,18,10,name+mim,name@1087 mim@1125
+BH00498,BH00498,words,8,57,2,1,2,50,name+praise+remove,praise@8 name@42 remove@57
+BH00776,BH00776,words,642,665,7,59,7,82,name+praise+remove,praise@642 remove@652 remove@656 remove@658 name@665
+BH00800,BH00800,words,300,340,8,5,9,32,name+praise+remove,remove@300 name@314 praise@340
+BH00897,BH00897,words,560,603,8,30,10,19,name+praise+remove,remove@560 remove@564 remove@566 remove@570 praise@576 remove@596 name@603
+BH00897,BH00897,words,564,603,8,34,10,19,name+praise+remove,remove@564 remove@566 remove@570 praise@576 remove@596 name@603
+BH00897,BH00897,words,566,603,8,36,10,19,name+praise+remove,remove@566 remove@570 praise@576 remove@596 name@603
+BH00897,BH00897,words,570,603,8,40,10,19,name+praise+remove,remove@570 praise@576 remove@596 name@603
+BH00897,BH00897,words,576,603,8,46,10,19,name+praise+remove,praise@576 remove@596 name@603
+BH01395,BH01395,words,137,157,4,49,5,20,mim+praise+value,mim@137 praise@154 value@157
+BH01624,BH01624,words,195,240,3,108,4,45,name+mim,mim@195 remove@203 name@240
+BH01971,BH01971,words,185,240,6,2,8,2,name+praise+remove,name@185 remove@199 remove@209 remove@217 praise@240
+BH02253,BH02253,words,234,288,5,22,6,31,name+praise+remove,remove@234 remove@255 praise@259 name@288
+BH02253,BH02253,words,255,288,5,43,6,31,name+praise+remove,remove@255 praise@259 name@288
+BH02960,BH02960,words,110,161,5,2,5,53,name+praise+remove,name@110 praise@143 remove@161
+BH03636,BH03636,words,1983,2000,23,2,23,19,name+mim,name@1983 mim@2000
+BH03636,BH03636,words,4737,4789,56,32,56,84,name+mim,name@4737 mim@4789
+BH03636,BH03636,words,6094,6126,82,7,84,1,name+praise+value,name@6094 value@6125 praise@6126
+BH03636,BH03636,words,6125,6173,83,4,84,48,name+praise+value,value@6125 praise@6126 name@6173
+BH03636,BH03636,words,7935,7971,115,2,116,6,name+praise+remove,praise@7935 remove@7944 praise@7960 name@7971
+BH03636,BH03636,words,7935,7976,115,2,116,11,name+praise+remove,praise@7935 remove@7944 praise@7960 name@7971 name@7976
+BH03636,BH03636,words,7944,7971,115,11,116,6,name+praise+remove,remove@7944 praise@7960 name@7971
+BH03636,BH03636,words,7944,7976,115,11,116,11,name+praise+remove,remove@7944 praise@7960 name@7971 name@7976
+BH07035,BH07035,words,4,55,2,1,3,2,name+praise+value,praise@4 value@12 name@55
+BB00075,BB00075,words,5,45,2,1,2,41,name+praise+remove,praise@5 remove@22 name@45
+BB00182,BB00182,words,868,896,13,16,13,44,name+mim,name@868 mim@896
+BB00182,BB00182,words,948,980,13,96,14,17,name+mim,mim@948 mim@954 remove@959 remove@961 name@980
+BB00182,BB00182,words,948,1003,13,96,14,40,mim+praise+remove,mim@948 mim@954 remove@959 remove@961 name@980 praise@1003
+BB00182,BB00182,words,954,980,13,102,14,17,name+mim,mim@954 remove@959 remove@961 name@980
+BB00182,BB00182,words,954,1003,13,102,14,40,mim+praise+remove,mim@954 remove@959 remove@961 name@980 praise@1003
+BB00182,BB00182,words,959,1003,13,107,14,40,name+praise+remove,remove@959 remove@961 name@980 praise@1003
+BB00182,BB00182,words,961,1003,13,109,14,40,name+praise+remove,remove@961 name@980 praise@1003
+BH00004,BB00060,words,60268,60278,576,39,576,49,name+praise+value,value@60268 name@60274 praise@60278
+BH00004,BB00060,words,77823,77851,742,91,743,22,name+praise+value,value@77823 name@77831 praise@77851
+BH00004,BB00060,words,77831,77857,743,2,743,28,name+praise+remove,name@77831 praise@77851 remove@77857
+BH00020,BH00020,words,2298,2301,27,111,27,114,name+mim,mim@2298 name@2301
+BH00020,BH00020,words,2298,2328,27,111,27,141,name+mim,mim@2298 name@2301 value@2307 name@2328
+BH00020,BH00020,words,3685,3724,40,75,41,25,name+mim,mim@3685 value@3689 remove@3691 remove@3697 value@3701 value@3704 name@3724
+BH00020,BH00020,words,3685,3739,40,75,41,40,name+mim,mim@3685 value@3689 remove@3691 remove@3697 value@3701 value@3704 name@3724 remove@3734 name@3739
+BH00025,BH00025,words,3188,3213,30,7,30,32,name+praise+remove,name@3188 remove@3198 praise@3213
+BH00025,BH00025,words,7168,7221,79,6,80,8,name+praise+value,value@7168 praise@7210 name@7221
+BH00025,BH00025,words,7353,7405,80,140,82,31,name+praise+remove,praise@7353 name@7364 remove@7405
+BH00035,BH00035,words,4475,4491,58,9,58,25,name+praise+remove,name@4475 remove@4488 praise@4491
+BH00044,BH00044,words,6239,6278,73,117,74,13,name+praise+remove,praise@6239 remove@6245 remove@6251 remove@6258 name@6278
+BH00152,BH00152,words,1838,1897,29,115,31,8,name+praise+remove,remove@1838 praise@1886 name@1897
+BH00153,BH00153,words,2498,2534,31,92,31,128,name+praise+remove,praise@2498 remove@2515 name@2534
+BH00159,BH00159,words,1514,1552,17,155,18,27,name+praise+remove,remove@1514 name@1529 praise@1552
+BH00159,BH00159,words,2659,2685,43,42,45,4,name+praise+value,praise@2659 name@2678 value@2685
+BH00159,BH00159,words,2659,2687,43,42,46,2,name+praise+value,praise@2659 name@2678 value@2685 name@2687
+BH00177,BH00177,words,2177,2212,29,40,30,4,name+praise+remove,praise@2177 remove@2207 name@2212
+BH00177,BH00177,words,2948,2964,39,28,39,44,name+mim,name@2948 mim@2964
+BH00216,BH00216,words,666,719,8,70,9,39,name+praise+remove,praise@666 remove@669 praise@693 name@719
+BH00216,BH00216,words,669,719,8,73,9,39,name+praise+remove,remove@669 praise@693 name@719
+BH00235,BH00235,words,728,780,8,157,9,44,name+praise+remove,praise@728 remove@755 name@780
+BH00239,BH00239,words,2419,2451,27,70,28,19,mim+praise+value,praise@2419 value@2448 mim@2451
+BH00239,BH00239,words,2448,2461,28,16,28,29,mim+praise+value,value@2448 mim@2451 praise@2461
+BH00252,BH00252,words,949,963,11,33,11,47,name+praise+remove,remove@949 praise@953 name@963
+BH00252,BH00252,words,949,976,11,33,11,60,name+praise+remove,remove@949 praise@953 name@963 praise@976
+BH00261,BH00261,words,789,839,10,26,11,6,name+praise+remove,remove@789 praise@795 name@839
+BH00261,BH00261,words,1100,1155,15,11,16,45,name+praise+remove,praise@1100 name@1138 remove@1155
+BH00261,BH00261,words,1356,1391,20,9,21,8,name+praise+remove,praise@1356 remove@1379 name@1391
+BH00289,BH00289,words,280,314,6,67,7,31,name+praise+remove,praise@280 name@288 remove@314
+BH00356,BH00356,words,149,177,3,94,4,21,mim+praise+remove,remove@149 mim@172 praise@177
+BH00356,BH00356,words,149,207,3,94,4,51,mim+praise+remove,remove@149 mim@172 praise@177 remove@205 praise@207
+BH00356,BH00356,words,172,205,4,16,4,49,mim+praise+remove,mim@172 praise@177 remove@205
+BH00356,BH00356,words,172,207,4,16,4,51,mim+praise+remove,mim@172 praise@177 remove@205 praise@207
+BH00356,BH00356,words,949,1002,14,13,14,66,mim+praise+remove,praise@949 mim@988 remove@1002
+BH00356,BH00356,words,949,1005,14,13,14,69,mim+praise+remove,praise@949 mim@988 remove@1002 remove@1005
+BH00414,BH00414,words,1226,1252,13,50,13,76,name+praise+remove,remove@1226 remove@1237 praise@1244 name@1252
+BH00414,BH00414,words,1237,1252,13,61,13,76,name+praise+remove,remove@1237 praise@1244 name@1252
+BH00414,BH00414,words,1244,1274,13,68,13,98,name+praise+remove,praise@1244 name@1252 remove@1274
+BH00414,BH00414,words,1244,1281,13,68,13,105,name+praise+remove,praise@1244 name@1252 remove@1274 remove@1281
+BH00414,BH00414,words,1244,1298,13,68,13,122,name+praise+remove,praise@1244 name@1252 remove@1274 remove@1281 remove@1298
+BH00426,BH00426,words,1229,1279,21,12,22,16,mim+praise+remove,praise@1229 mim@1269 remove@1279
+BH00426,BH00426,words,1269,1328,22,6,22,65,mim+praise+remove,mim@1269 remove@1279 praise@1328
+BH00458,BH00458,words,677,718,9,71,11,10,name+praise+remove,remove@677 praise@684 name@718
+BH00458,BH00458,words,684,724,10,2,11,16,name+praise+value,praise@684 name@718 value@724
+BH00460,BH00460,words,522,550,8,33,8,61,name+praise+value,name@522 value@539 praise@550
+BH00601,BH00601,words,946,986,17,88,18,25,name+praise+value,praise@946 name@965 value@986
+BH00664,BH00664,words,9,62,2,2,2,55,name+praise+value,praise@9 value@13 name@62
+BH01093,BH01093,words,547,594,7,62,8,6,name+praise+remove,name@547 remove@549 praise@594
+BH01093,BH01093,words,547,596,7,62,8,8,name+praise+remove,name@547 remove@549 praise@594 remove@596
+BH01093,BH01093,words,594,650,8,6,9,12,name+praise+remove,praise@594 remove@596 praise@644 name@650
+BH01093,BH01093,words,596,650,8,8,9,12,name+praise+remove,remove@596 praise@644 name@650
+BH01093,BH01093,words,644,696,9,6,9,58,name+praise+remove,praise@644 name@650 remove@696
+BH01093,BH01093,words,644,700,9,6,9,62,name+praise+remove,praise@644 name@650 remove@696 remove@700
+BH01093,BH01093,words,644,702,9,6,9,64,name+praise+remove,praise@644 name@650 remove@696 remove@700 remove@702
+BH01107,BH01107,words,473,522,11,78,12,1,mim+praise+remove,remove@473 remove@482 remove@485 mim@521 praise@522
+BH01107,BH01107,words,482,522,11,87,12,1,mim+praise+remove,remove@482 remove@485 mim@521 praise@522
+BH01107,BH01107,words,485,522,11,90,12,1,mim+praise+remove,remove@485 mim@521 praise@522
+BH01107,BH01107,words,521,539,11,126,13,10,mim+praise+remove,mim@521 praise@522 remove@539
+BH01124,BH01124,words,363,374,6,4,6,15,name+mim,mim@363 name@374
+BH01182,BH01182,words,68,126,5,25,6,7,name+praise+remove,praise@68 remove@114 name@126
+BH01403,BH01403,words,421,460,6,40,7,14,mim+praise+remove,praise@421 mim@455 remove@460
+BH02026,BH02026,words,9,42,2,5,3,2,name+mim,mim@9 remove@17 name@42
+BH02421,BH02421,words,156,211,3,29,4,6,name+praise+remove,remove@156 praise@180 name@211
+BH03015,BH03015,words,165,220,5,27,6,15,name+praise+remove,remove@165 name@207 praise@220
+BH03253,BH03253,words,233,287,4,2,4,56,name+praise+remove,name@233 remove@272 remove@278 praise@287
+BH03587,BH00022,words,102,142,3,2,4,18,name+praise+remove,name@102 remove@113 praise@142
+BH03974,BH03974,words,333,375,5,20,6,27,name+praise+remove,remove@333 name@355 praise@375
+BH05659,BH05659,words,69,85,2,53,2,69,name+praise+value,value@69 name@79 praise@85
+BH05659,BH05659,words,69,117,2,53,3,3,name+praise+value,value@69 name@79 praise@85 praise@117
+BH06641,BH06641,words,92,144,3,40,4,44,mim+praise+remove,remove@92 mim@95 remove@108 remove@115 praise@144
+BH06641,BH06641,words,95,144,3,43,4,44,mim+praise+remove,mim@95 remove@108 remove@115 praise@144
+BH07539,BH07539,words,13,63,2,12,3,1,mim+praise+remove,mim@13 remove@30 praise@63
+BH10104,BH10104,words,5,42,2,2,2,39,name+praise+remove,name@5 remove@19 praise@42
+BH11871,BH11871,words,971,1028,12,82,14,39,name+praise+remove,remove@971 praise@1001 value@1019 name@1028
+BH11871,BH11871,words,1001,1028,14,12,14,39,name+praise+value,praise@1001 value@1019 name@1028
+BB00342,BB00342,words,423,461,5,104,6,31,name+mim,name@423 remove@449 value@451 value@455 value@459 mim@461
+BB00342,BB00342,words,449,501,6,19,6,71,mim+praise+remove,remove@449 value@451 value@455 value@459 mim@461 remove@465 remove@472 remove@475 praise@501
+BB00342,BB00342,words,451,501,6,21,6,71,mim+praise+value,value@451 value@455 value@459 mim@461 remove@465 remove@472 remove@475 praise@501
+BB00342,BB00342,words,455,501,6,25,6,71,mim+praise+value,value@455 value@459 mim@461 remove@465 remove@472 remove@475 praise@501
+BB00342,BB00342,words,459,501,6,29,6,71,mim+praise+value,value@459 mim@461 remove@465 remove@472 remove@475 praise@501
+BB00342,BB00342,words,461,501,6,31,6,71,mim+praise+remove,mim@461 remove@465 remove@472 remove@475 praise@501
+BH00026,BH00026,words,1871,1902,26,25,27,2,name+praise+remove,remove@1871 praise@1897 name@1902
+BH00026,BH00026,words,1897,1913,26,51,27,13,name+praise+value,praise@1897 name@1902 value@1913
+BH00026,BH00026,words,6278,6324,73,4,73,50,name+praise+remove,remove@6278 remove@6285 remove@6288 remove@6300 remove@6308 praise@6317 name@6324
+BH00026,BH00026,words,6285,6324,73,11,73,50,name+praise+remove,remove@6285 remove@6288 remove@6300 remove@6308 praise@6317 name@6324
+BH00026,BH00026,words,6288,6324,73,14,73,50,name+praise+remove,remove@6288 remove@6300 remove@6308 praise@6317 name@6324
+BH00026,BH00026,words,6300,6324,73,26,73,50,name+praise+remove,remove@6300 remove@6308 praise@6317 name@6324
+BH00026,BH00026,words,6308,6324,73,34,73,50,name+praise+remove,remove@6308 praise@6317 name@6324
+BH00063,BH00063,words,3306,3330,48,51,49,6,name+mim,mim@3306 name@3330
+BH00079,BH00079,words,1462,1469,20,95,20,102,name+mim,mim@1462 name@1469
+BH00079,BH00079,words,1462,1500,20,95,21,6,name+mim,mim@1462 name@1469 remove@1476 name@1500
+BH00079,BH00079,words,2055,2092,32,9,32,46,name+mim,name@2055 name@2059 name@2063 mim@2092
+BH00079,BH00079,words,2059,2092,32,13,32,46,name+mim,name@2059 name@2063 mim@2092
+BH00079,BH00079,words,2063,2092,32,17,32,46,name+mim,name@2063 mim@2092
+BH00139,BH00139,words,1284,1342,16,44,18,4,name+praise+remove,remove@1284 praise@1294 name@1342
+BH00141,BH00141,words,1918,1973,24,43,25,9,mim+praise+remove,remove@1918 praise@1960 mim@1973
+BH00141,BH00141,words,1960,2016,24,85,26,20,mim+praise+remove,praise@1960 mim@1973 remove@2016
+BH00253,BH00253,words,1366,1419,29,145,31,44,name+mim,name@1366 name@1377 remove@1414 mim@1419
+BH00253,BH00253,words,1377,1419,31,2,31,44,name+mim,name@1377 remove@1414 mim@1419
+BH00253,BH00253,words,1533,1588,31,158,34,25,name+praise+remove,name@1533 praise@1535 name@1553 name@1565 remove@1588
+BH00253,BH00253,words,1535,1588,31,160,34,25,name+praise+remove,praise@1535 name@1553 name@1565 remove@1588
+BH00417,BH00417,words,240,294,5,115,6,5,name+praise+remove,remove@240 praise@244 value@247 remove@281 name@294
+BH00417,BH00417,words,244,294,5,119,6,5,name+praise+remove|name+praise+value,praise@244 value@247 remove@281 name@294
+BH00417,BH00417,words,244,303,5,119,7,4,name+praise+value,praise@244 value@247 remove@281 name@294 value@303
+BH00417,BH00417,words,1202,1238,21,210,24,2,name+praise+remove,remove@1202 name@1224 praise@1238
+BH00489,BH00489,words,258,314,10,27,12,5,name+praise+remove,remove@258 name@269 remove@284 praise@314
+BH00489,BH00489,words,269,314,11,2,12,5,name+praise+remove,name@269 remove@284 praise@314
+BH00523,BH00523,words,529,578,10,96,11,5,name+praise+remove,praise@529 name@575 remove@578
+BH00573,BH00573,words,833,875,14,6,14,48,name+praise+remove,name@833 praise@842 name@873 remove@875
+BH00573,BH00573,words,842,875,14,15,14,48,name+praise+remove,praise@842 name@873 remove@875
+BH00663,BH00663,words,676,732,12,2,13,15,name+praise+remove,name@676 remove@724 praise@732
+BH00702,BH00702,words,481,493,12,7,12,19,name+mim,name@481 mim@493
+BH00999,BH00999,words,172,225,3,25,3,78,name+praise+value,praise@172 value@203 name@225
+BH01516,BH01516,words,297,337,5,37,6,16,name+praise+remove,praise@297 name@324 remove@337
+BH01516,BH01516,words,297,344,5,37,6,23,name+praise+remove,praise@297 name@324 remove@337 name@344
+BH01516,BH01516,words,324,366,6,3,6,45,name+praise+remove,name@324 remove@337 name@344 praise@366
+BH01516,BH01516,words,337,366,6,16,6,45,name+praise+remove,remove@337 name@344 praise@366
+BH01747,BH01747,words,2725,2782,44,30,45,13,name+praise+remove,remove@2725 name@2741 remove@2749 praise@2782
+BH01747,BH01747,words,2741,2782,44,46,45,13,name+praise+remove,name@2741 remove@2749 praise@2782
+BH02252,BH02252,words,8,29,2,1,2,22,mim+praise+remove|mim+praise+value,praise@8 value@15 remove@18 remove@21 value@28 mim@29
+BH02252,BH02252,words,8,30,2,1,2,23,mim+praise+remove,praise@8 value@15 remove@18 remove@21 value@28 mim@29 remove@30
+BH02252,BH02252,words,8,42,2,1,2,35,mim+praise+remove|mim+praise+value,praise@8 value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42
+BH02252,BH02252,words,8,54,2,1,2,47,mim+praise+remove,praise@8 value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54
+BH02252,BH02252,words,8,58,2,1,2,51,name+praise+remove|name+praise+value,praise@8 value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,8,64,2,1,2,57,mim+praise+value|name+praise+value,praise@8 value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58 value@64
+BH02252,BH02252,words,15,37,2,8,2,30,mim+praise+value,value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37
+BH02252,BH02252,words,15,42,2,8,2,35,mim+praise+value,value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42
+BH02252,BH02252,words,15,58,2,8,2,51,name+praise+value,value@15 remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,18,37,2,11,2,30,mim+praise+remove,remove@18 remove@21 value@28 mim@29 remove@30 praise@37
+BH02252,BH02252,words,18,42,2,11,2,35,mim+praise+remove,remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42
+BH02252,BH02252,words,18,58,2,11,2,51,name+praise+remove,remove@18 remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,21,37,2,14,2,30,mim+praise+remove,remove@21 value@28 mim@29 remove@30 praise@37
+BH02252,BH02252,words,21,42,2,14,2,35,mim+praise+remove,remove@21 value@28 mim@29 remove@30 praise@37 mim@42
+BH02252,BH02252,words,21,58,2,14,2,51,name+praise+remove,remove@21 value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,28,37,2,21,2,30,mim+praise+value,value@28 mim@29 remove@30 praise@37
+BH02252,BH02252,words,28,42,2,21,2,35,mim+praise+value,value@28 mim@29 remove@30 praise@37 mim@42
+BH02252,BH02252,words,28,58,2,21,2,51,name+praise+value,value@28 mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,29,37,2,22,2,30,mim+praise+remove,mim@29 remove@30 praise@37
+BH02252,BH02252,words,29,54,2,22,2,47,mim+praise+remove,mim@29 remove@30 praise@37 mim@42 remove@54
+BH02252,BH02252,words,29,58,2,22,2,51,name+mim,mim@29 remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,29,64,2,22,2,57,mim+praise+value,mim@29 remove@30 praise@37 mim@42 remove@54 name@58 value@64
+BH02252,BH02252,words,30,42,2,23,2,35,mim+praise+remove,remove@30 praise@37 mim@42
+BH02252,BH02252,words,30,58,2,23,2,51,name+praise+remove,remove@30 praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,37,54,2,30,2,47,mim+praise+remove,praise@37 mim@42 remove@54
+BH02252,BH02252,words,37,58,2,30,2,51,name+praise+remove,praise@37 mim@42 remove@54 name@58
+BH02252,BH02252,words,37,64,2,30,2,57,mim+praise+value|name+praise+value,praise@37 mim@42 remove@54 name@58 value@64
+BH02252,BH02252,words,42,58,2,35,2,51,name+mim,mim@42 remove@54 name@58
+BH02753,BH02753,words,2724,2762,42,97,42,135,name+praise+remove,name@2724 praise@2738 praise@2746 remove@2762
+BH03373,BH03373,words,114,169,3,52,4,9,mim+praise+remove,mim@114 praise@157 remove@169
+BH04677,BH04677,words,112,146,4,21,5,1,mim+praise+value,mim@112 value@139 praise@146
+BH04677,BH04677,words,112,152,4,21,5,7,mim+praise+remove,mim@112 value@139 praise@146 remove@152
+BH04949,BH04949,words,116,167,2,113,3,48,name+praise+value,praise@116 name@128 value@167
+BH11015,BH11015,words,8,42,2,5,2,39,name+praise+remove,remove@8 name@26 remove@35 praise@42
+BH11015,BH11015,words,26,42,2,23,2,39,name+praise+remove,name@26 remove@35 praise@42
+BH11657,BH11657,words,1,11,1,1,2,2,name+praise+remove,praise@1 remove@4 name@11
+BH11657,BH11657,words,1,21,1,1,2,12,name+praise+value,praise@1 remove@4 name@11 value@21
+BB00067,BB00067,words,1092,1093,19,104,19,105,name+mim,name@1092 mim@1093
+BB00067,BB00067,words,1092,1095,19,104,19,107,name+mim,name@1092 mim@1093 mim@1095
+BB00096,BB00096,words,1096,1145,15,25,16,23,name+mim,mim@1096 praise@1124 name@1145
+BB00096,BB00096,words,1124,1175,16,2,16,53,name+praise+remove,praise@1124 name@1145 remove@1175
+BB00096,BB00096,words,1285,1340,18,22,19,6,name+praise+remove|name+praise+value,praise@1285 value@1291 remove@1316 name@1340
+BB00360,BB00360,words,418,451,10,1,10,34,name+praise+remove,remove@418 name@421 praise@451
+BB00360,BB00360,words,418,458,10,1,10,41,name+praise+remove,remove@418 name@421 praise@451 praise@458
+BB00455,BB00455,words,5,47,1,5,4,4,name+praise+remove,praise@5 remove@43 name@47
+BB00456,BB00456,words,224,246,4,14,4,36,name+mim,mim@224 remove@225 value@229 value@244 name@246
+BH00036,BH00036,words,5050,5084,59,5,60,5,name+praise+value,name@5050 praise@5081 value@5084
+BH00058,BH00058,words,1475,1517,21,3,21,45,name+mim,name@1475 mim@1517
+BH00058,BH00058,words,1517,1570,21,45,22,3,name+mim,mim@1517 name@1570
+BH00087,BH00087,words,1227,1284,18,62,20,12,name+praise+value,value@1227 name@1229 remove@1274 praise@1284
+BH00087,BH00087,words,1229,1284,19,2,20,12,name+praise+remove,name@1229 remove@1274 praise@1284
+BH00143,BH00143,words,705,760,12,17,13,2,name+praise+value,value@705 praise@754 name@760
+BH00143,BH00143,words,754,803,12,66,13,45,name+praise+remove,praise@754 name@760 remove@803
+BH00167,BH00167,words,1797,1827,21,7,21,37,name+mim,name@1797 mim@1827
+BH00169,BH00169,words,512,535,8,13,9,4,name+praise+remove,praise@512 remove@519 name@535
+BH00277,BH00277,words,1796,1844,21,28,21,76,name+praise+remove,name@1796 remove@1825 praise@1844
+BH00310,BH00310,words,460,506,8,14,9,3,name+praise+remove,remove@460 praise@484 name@506
+BH00310,BH00310,words,1975,2008,25,92,26,3,name+praise+remove,remove@1975 remove@1983 praise@1998 name@2008
+BH00310,BH00310,words,1983,2008,25,100,26,3,name+praise+remove,remove@1983 praise@1998 name@2008
+BH00496,BH00496,words,363,410,5,16,6,11,name+praise+remove,remove@363 name@405 praise@410
+BH00650,BH00650,words,807,859,10,7,11,6,name+mim,mim@807 name@859
+BH00820,BH00820,words,892,949,21,36,24,2,name+praise+remove,remove@892 praise@917 name@949
+BH01059,BH01059,words,84,130,4,29,6,2,name+praise+remove,praise@84 remove@122 name@130
+BH01296,BH01296,words,443,479,5,76,5,112,name+praise+remove,name@443 remove@450 praise@479
+BH01471,BH01471,words,211,251,5,2,5,42,name+mim,name@211 mim@251
+BH01471,BH01471,words,251,292,5,42,6,2,name+mim,mim@251 name@292
+BH01601,BH01601,words,401,460,7,93,8,21,name+praise+remove,remove@401 remove@417 name@457 praise@460
+BH01601,BH01601,words,417,460,7,109,8,21,name+praise+remove,remove@417 name@457 praise@460
+BH01616,BH01616,words,442,501,9,13,10,22,name+praise+remove,remove@442 remove@450 remove@459 remove@462 remove@464 name@481 praise@501
+BH01616,BH01616,words,450,501,9,21,10,22,name+praise+remove,remove@450 remove@459 remove@462 remove@464 name@481 praise@501
+BH01616,BH01616,words,459,501,9,30,10,22,name+praise+remove,remove@459 remove@462 remove@464 name@481 praise@501
+BH01616,BH01616,words,462,501,9,33,10,22,name+praise+remove,remove@462 remove@464 name@481 praise@501
+BH01616,BH01616,words,464,501,9,35,10,22,name+praise+remove,remove@464 name@481 praise@501
+BH01793,BH01793,words,371,428,6,2,7,4,name+praise+remove,name@371 remove@419 praise@428
+BH02067,BH02067,words,56,96,2,49,3,9,name+praise+remove,praise@56 name@68 name@89 remove@96
+BH02067,BH02067,words,56,101,2,49,3,14,name+praise+remove,praise@56 name@68 name@89 remove@96 remove@101
+BH02067,BH02067,words,56,110,2,49,3,23,name+praise+remove,praise@56 name@68 name@89 remove@96 remove@101 name@110
+BH02067,BH02067,words,89,136,3,2,3,49,name+praise+remove,name@89 remove@96 remove@101 name@110 remove@119 praise@136
+BH02067,BH02067,words,96,136,3,9,3,49,name+praise+remove,remove@96 remove@101 name@110 remove@119 praise@136
+BH02067,BH02067,words,101,136,3,14,3,49,name+praise+remove,remove@101 name@110 remove@119 praise@136
+BH02067,BH02067,words,110,136,3,23,3,49,name+praise+remove,name@110 remove@119 praise@136
+BH04377,BH04377,words,56,86,3,17,4,3,name+praise+value,praise@56 value@65 name@86
+BB00158,BB00158,words,5,25,2,1,2,21,name+praise+remove,praise@5 name@22 remove@25
+BB00573,BB00573,words,13,51,3,1,3,39,name+praise+remove,praise@13 remove@25 praise@35 name@51
+BB00573,BB00573,words,25,51,3,13,3,39,name+praise+remove,remove@25 praise@35 name@51
+BH00040,BH00040,words,3037,3081,45,12,46,6,name+praise+remove,praise@3037 remove@3040 name@3081
+BH00040,BH00040,words,3878,3936,54,43,56,6,name+praise+remove,remove@3878 praise@3891 name@3936
+BH00102,BH00102,words,516,566,9,19,9,69,name+praise+remove,remove@516 name@538 praise@566
+BH00116,BH00116,words,3512,3546,47,26,49,9,mim+praise+remove,mim@3512 praise@3516 remove@3546
+BH00186,BH00186,words,7,28,2,4,4,8,name+praise+value,name@7 praise@21 value@28
+BH00186,BH00186,words,7,47,2,4,4,27,name+praise+remove,name@7 praise@21 value@28 remove@47
+BH00186,BH00186,words,1980,2034,26,191,27,19,name+praise+remove,remove@1980 remove@2006 name@2023 praise@2034
+BH00186,BH00186,words,2006,2034,26,217,27,19,name+praise+remove,remove@2006 name@2023 praise@2034
+BH00186,BH00186,words,2006,2060,26,217,27,45,name+praise+remove,remove@2006 name@2023 praise@2034 name@2060
+BH00202,BH00202,words,1430,1459,26,57,27,26,name+praise+remove,praise@1430 name@1439 remove@1459
+BH00202,BH00202,words,1430,1484,26,57,27,51,name+praise+remove,praise@1430 name@1439 remove@1459 remove@1484
+BH00202,BH00202,words,2016,2062,36,21,37,5,name+praise+value,value@2016 praise@2043 name@2062
+BH00234,BH00234,words,2988,3039,33,22,34,5,name+praise+value,praise@2988 value@3004 name@3039
+BH00234,BH00234,words,8315,8374,102,70,103,28,name+praise+remove,remove@8315 praise@8341 praise@8347 name@8374
+BH00257,BH00257,words,528,583,7,105,8,5,name+praise+remove,remove@528 praise@558 remove@573 name@583
+BH00257,BH00257,words,558,583,7,135,8,5,name+praise+remove,praise@558 remove@573 name@583
+BH00257,BH00257,words,1510,1512,17,3,17,5,name+mim,name@1510 mim@1512
+BH00257,BH00257,words,1968,2013,20,83,20,128,mim+praise+remove,praise@1968 mim@1990 remove@2013
+BH00257,BH00257,words,1968,2015,20,83,20,130,mim+praise+remove,praise@1968 mim@1990 remove@2013 remove@2015
+BH00350,BH00350,words,1498,1552,17,79,19,9,name+praise+value,value@1498 praise@1503 name@1552
+BH00526,BH00526,words,1135,1194,12,120,14,12,name+praise+remove,name@1135 praise@1168 remove@1194
+BH00619,BH00619,words,88,126,3,1,3,39,mim+praise+remove,praise@88 remove@113 mim@126
+BH00731,BH00731,words,996,1029,13,14,15,14,name+praise+remove,remove@996 praise@1006 name@1029
+BH00974,BH00974,words,432,455,7,108,8,10,name+praise+remove,praise@432 name@452 remove@455
+BH00974,BH00974,words,432,465,7,108,8,20,name+praise+remove,praise@432 name@452 remove@455 name@465
+BH00992,BH00992,words,12,63,2,9,3,21,mim+praise+remove,praise@12 mim@43 remove@63
+BH02545,BH02545,words,198,257,6,46,8,7,name+praise+remove,remove@198 remove@202 name@231 praise@257
+BH02545,BH02545,words,202,257,6,50,8,7,name+praise+remove,remove@202 name@231 praise@257
+BH03057,BH03057,words,8,24,1,8,1,24,name+praise+value,praise@8 value@21 name@24
+BH03057,BH03057,words,8,40,1,8,1,40,name+praise+remove,praise@8 value@21 name@24 remove@40
+BH03057,BH03057,words,8,48,1,8,1,48,name+praise+value,praise@8 value@21 name@24 remove@40 value@48
+BH03213,BH03213,words,4,53,2,1,3,2,name+praise+remove,praise@4 remove@43 name@53
+BH06018,BH06018,words,5,43,1,5,3,2,mim+praise+remove,remove@5 praise@8 remove@32 mim@43
+BH06018,BH06018,words,8,43,2,1,3,2,mim+praise+remove,praise@8 remove@32 mim@43
+BH06018,BH06018,words,8,52,2,1,3,11,mim+praise+remove,praise@8 remove@32 mim@43 remove@52
+BH09530,BH09530,words,44,85,2,41,2,82,name+praise+remove,name@44 name@47 remove@61 remove@67 praise@85
+BH09530,BH09530,words,47,85,2,44,2,82,name+praise+remove,name@47 remove@61 remove@67 praise@85
+BB00039,BB00039,words,2352,2408,34,135,34,191,name+praise+remove,remove@2352 remove@2370 praise@2395 name@2408
+BB00039,BB00039,words,2370,2408,34,153,34,191,name+praise+remove,remove@2370 praise@2395 name@2408
+BB00039,BB00039,words,2469,2526,34,252,34,309,name+praise+remove,praise@2469 name@2475 name@2500 praise@2523 remove@2526
+BB00039,BB00039,words,2475,2526,34,258,34,309,name+praise+remove,name@2475 name@2500 praise@2523 remove@2526
+BB00039,BB00039,words,2500,2526,34,283,34,309,name+praise+remove,name@2500 praise@2523 remove@2526
+BB00039,BB00039,words,2500,2539,34,283,34,322,name+praise+remove,name@2500 praise@2523 remove@2526 remove@2539
+BB00039,BB00039,words,4847,4905,61,76,65,21,name+praise+remove,remove@4847 praise@4872 remove@4892 name@4905
+BB00039,BB00039,words,4872,4905,61,101,65,21,name+praise+remove,praise@4872 remove@4892 name@4905
+BB00039,BB00039,words,4872,4914,61,101,65,30,name+praise+remove,praise@4872 remove@4892 name@4905 remove@4914
+BB00039,BB00039,words,5207,5266,70,43,71,53,name+praise+remove,remove@5207 remove@5230 name@5242 remove@5251 name@5257 praise@5266
+BB00039,BB00039,words,5230,5266,71,17,71,53,name+praise+remove,remove@5230 name@5242 remove@5251 name@5257 praise@5266
+BB00039,BB00039,words,5230,5279,71,17,75,1,name+praise+remove,remove@5230 name@5242 remove@5251 name@5257 praise@5266 praise@5279
+BB00039,BB00039,words,5242,5266,71,29,71,53,name+praise+remove,name@5242 remove@5251 name@5257 praise@5266
+BB00039,BB00039,words,5242,5279,71,29,75,1,name+praise+remove,name@5242 remove@5251 name@5257 praise@5266 praise@5279
+BB00039,BB00039,words,5251,5266,71,38,71,53,name+praise+remove,remove@5251 name@5257 praise@5266
+BB00039,BB00039,words,5251,5279,71,38,75,1,name+praise+remove,remove@5251 name@5257 praise@5266 praise@5279
+BB00039,BB00039,words,5257,5313,71,44,75,35,name+praise+remove,name@5257 praise@5266 praise@5279 remove@5313
+BB00039,BB00039,words,5313,5372,75,35,75,94,name+praise+remove,remove@5313 remove@5332 praise@5365 name@5372
+BB00039,BB00039,words,5332,5372,75,54,75,94,name+praise+remove,remove@5332 praise@5365 name@5372
+BB00538,BB00538,words,123,156,5,8,5,41,name+praise+remove,remove@123 name@129 remove@138 praise@156
+BB00538,BB00538,words,129,156,5,14,5,41,name+praise+remove,name@129 remove@138 praise@156
+BH00014,BH00014,words,3247,3303,51,193,52,9,name+praise+value,value@3247 praise@3291 name@3303
+BH00014,BH00014,words,6048,6068,92,2,92,22,name+praise+value,name@6048 praise@6053 value@6068
+BH00030,BH00030,words,4369,4411,59,17,60,7,name+praise+remove,praise@4369 remove@4384 remove@4387 name@4411
+BH00030,BH00030,words,5113,5161,70,103,71,2,name+praise+remove,remove@5113 remove@5118 praise@5156 name@5161
+BH00030,BH00030,words,5118,5161,70,108,71,2,name+praise+remove,remove@5118 praise@5156 name@5161
+BH00030,BH00030,words,5156,5192,70,146,71,33,name+praise+remove,praise@5156 name@5161 remove@5192
+BH00030,BH00030,words,5161,5203,71,2,72,4,name+praise+remove,name@5161 remove@5192 praise@5203
+BH00042,BH00042,words,6001,6007,65,23,65,29,name+mim,mim@6001 name@6007
+BH00059,BH00059,words,1819,1861,21,8,21,50,name+mim,mim@1819 name@1861
+BH00059,BH00059,words,4747,4796,69,114,70,6,mim+praise+remove,remove@4747 praise@4768 mim@4796
+BH00075,BH00075,words,936,991,13,41,14,16,name+praise+value,name@936 value@956 name@987 praise@991
+BH00075,BH00075,words,956,991,13,61,14,16,name+praise+value,value@956 name@987 praise@991
+BH00075,BH00075,words,987,1043,14,12,14,68,name+praise+value,name@987 praise@991 value@1043
+BH00075,BH00075,words,4224,4274,60,110,61,15,mim+praise+value,praise@4224 mim@4265 value@4274
+BH00106,BH00106,words,2575,2614,45,5,47,28,name+mim,name@2575 name@2588 mim@2614
+BH00106,BH00106,words,2588,2614,47,2,47,28,name+mim,name@2588 mim@2614
+BH00106,BH00106,words,2614,2668,47,28,48,4,name+mim,mim@2614 name@2668
+BH00106,BH00106,words,2668,2694,48,4,50,20,name+praise+value,name@2668 value@2680 praise@2694
+BH00106,BH00106,words,2694,2743,50,20,50,69,name+praise+remove,praise@2694 remove@2730 remove@2733 remove@2735 name@2743
+BH00106,BH00106,words,3929,3975,70,2,71,26,name+praise+remove,name@3929 remove@3966 praise@3975
+BH00106,BH00106,words,3966,4017,71,17,74,5,name+praise+remove,remove@3966 praise@3975 remove@4008 name@4017
+BH00106,BH00106,words,3975,4017,71,26,74,5,name+praise+remove,praise@3975 remove@4008 name@4017
+BH00137,BH00137,words,1414,1466,19,52,20,6,name+praise+remove,praise@1414 remove@1450 name@1466
+BH00190,BH00190,words,2777,2822,37,8,38,24,name+mim,name@2777 mim@2822
+BH00190,BH00190,words,2822,2866,38,24,38,68,name+mim,mim@2822 name@2866
+BH00529,BH00529,words,1287,1326,17,19,18,24,name+praise+remove,remove@1287 praise@1290 name@1326
+BH00630,BH00630,words,47,74,2,41,2,68,mim+praise+remove,praise@47 remove@59 mim@74
+BH00630,BH00630,words,47,76,2,41,2,70,mim+praise+remove,praise@47 remove@59 mim@74 remove@76
+BH00630,BH00630,words,47,80,2,41,2,74,mim+praise+remove,praise@47 remove@59 mim@74 remove@76 remove@80
+BH00630,BH00630,words,47,105,2,41,3,15,mim+praise+remove,praise@47 remove@59 mim@74 remove@76 remove@80 remove@105
+BH00857,BH00857,words,447,478,7,28,7,59,name+praise+value,praise@447 value@454 name@478
+BH00857,BH00857,words,447,500,7,28,7,81,name+praise+remove,praise@447 value@454 name@478 remove@500
+BH00862,BH00862,words,403,429,8,27,9,16,name+praise+remove,remove@403 remove@410 name@419 praise@429
+BH00862,BH00862,words,410,429,8,34,9,16,name+praise+remove,remove@410 name@419 praise@429
+BH00862,BH00862,words,419,473,9,6,10,24,name+praise+remove,name@419 praise@429 remove@473
+BH01135,BH01135,words,167,221,4,119,5,2,name+praise+remove,praise@167 remove@207 name@221
+BH01169,BH01169,words,492,545,8,2,8,55,name+praise+remove,name@492 remove@511 praise@545
+BH01213,BH01213,words,102,154,2,95,3,24,name+praise+value,value@102 name@104 remove@116 remove@123 praise@154
+BH01213,BH01213,words,104,154,2,97,3,24,name+praise+remove,name@104 remove@116 remove@123 praise@154
+BH01213,BH01213,words,104,158,2,97,3,28,name+praise+remove,name@104 remove@116 remove@123 praise@154 remove@158
+BH01232,BH01232,words,404,461,5,81,6,17,name+praise+value,praise@404 value@407 name@461
+BH01512,BH01512,words,152,207,2,138,3,26,name+praise+value,value@152 name@189 praise@207
+BH01612,BH01612,words,403,456,9,10,10,28,mim+praise+remove,mim@403 remove@419 remove@421 praise@456
+BH01612,BH01612,words,403,460,9,10,10,32,mim+praise+value,mim@403 remove@419 remove@421 praise@456 value@460
+BH01792,BH01792,words,99,133,3,2,3,36,name+praise+remove,name@99 praise@101 remove@133
+BH02133,BH02133,words,205,258,6,3,6,56,mim+praise+remove,mim@205 remove@231 remove@235 praise@258
+BH02429,BH02429,words,90,147,3,14,4,23,name+praise+remove,praise@90 remove@94 remove@103 remove@141 name@147
+BH02429,BH02429,words,286,345,5,41,5,100,name+praise+remove,name@286 remove@338 praise@345
+BH04120,BH04120,words,2,48,1,2,3,23,name+praise+remove,name@2 praise@28 remove@48
+BH04613,BH04613,words,146,185,3,64,3,103,mim+praise+remove,remove@146 mim@153 praise@185
+BB00124,BB00124,words,1401,1416,29,30,29,45,name+praise+remove,remove@1401 name@1411 praise@1416
+BB00587,BB00587,words,39,98,2,35,4,2,name+praise+remove,remove@39 remove@84 name@87 name@90 remove@91 praise@98
+BB00587,BB00587,words,84,98,3,16,4,2,name+praise+remove,remove@84 name@87 name@90 remove@91 praise@98
+BB00587,BB00587,words,87,98,3,19,4,2,name+praise+remove,name@87 name@90 remove@91 praise@98
+BB00587,BB00587,words,90,98,3,22,4,2,name+praise+remove,name@90 remove@91 praise@98
+BH00017,BB00060,words,1420,1469,15,88,16,46,name+praise+remove,praise@1420 remove@1431 name@1469
+BH00017,BB00060,words,2648,2700,26,219,27,6,name+praise+remove,remove@2648 praise@2669 name@2700
+BH00065,BH00065,words,1759,1814,27,13,28,4,mim+praise+remove,praise@1759 remove@1805 remove@1810 mim@1814
+BH00065,BH00065,words,1991,2005,30,37,31,6,name+praise+remove,praise@1991 remove@1998 name@2005
+BH00065,BH00065,words,1991,2039,30,37,31,40,name+praise+value,praise@1991 remove@1998 name@2005 praise@2021 value@2039
+BH00065,BH00065,words,1998,2021,30,44,31,22,name+praise+remove,remove@1998 name@2005 praise@2021
+BH00065,BH00065,words,2005,2039,31,6,31,40,name+praise+value,name@2005 praise@2021 value@2039
+BH00070,BH00070,words,2571,2585,33,2,33,16,name+praise+remove,name@2571 remove@2574 praise@2585
+BH00070,BH00070,words,2571,2596,33,2,33,27,name+praise+value,name@2571 remove@2574 praise@2585 value@2596
+BH00070,BH00070,words,4367,4415,54,1,55,5,name+praise+remove,praise@4367 remove@4398 name@4415
+BH00090,BH00090,words,502,558,7,77,7,133,name+praise+remove,praise@502 remove@550 name@558
+BH00090,BH00090,words,3284,3290,46,5,46,11,name+mim,name@3284 mim@3290
+BH00094,BH00094,words,763,793,10,17,10,47,name+praise+value,name@763 value@779 praise@793
+BH00094,BH00094,words,763,796,10,17,10,50,name+praise+value,name@763 value@779 praise@793 value@796
+BH00094,BH00094,words,793,846,10,47,11,18,name+praise+value,praise@793 value@796 name@846
+BH00094,BH00094,words,3459,3476,41,64,42,14,name+praise+value,praise@3459 value@3472 name@3476
+BH00094,BH00094,words,3459,3489,41,64,42,27,name+praise+value,praise@3459 value@3472 name@3476 value@3489
+BH00096,BH00096,words,947,953,18,101,18,107,name+mim,name@947 mim@953
+BH00120,BH00120,words,1584,1607,15,62,16,14,name+praise+remove,remove@1584 name@1600 praise@1607
+BH00120,BH00120,words,1600,1636,16,7,16,43,name+praise+remove,name@1600 praise@1607 remove@1636
+BH00136,BH00136,words,166,204,6,2,6,40,name+praise+remove,name@166 remove@178 praise@204
+BH00136,BH00136,words,248,307,7,6,7,65,name+praise+value,name@248 value@291 praise@307
+BH00146,BH00146,words,2660,2687,49,10,49,37,name+praise+remove,name@2660 remove@2684 praise@2687
+BH00146,BH00146,words,2684,2712,49,34,50,7,name+praise+remove,remove@2684 praise@2687 name@2712
+BH00178,BH00178,words,2602,2648,49,2,49,48,name+praise+remove,name@2602 praise@2608 remove@2648
+BH00213,BH00213,words,2423,2482,27,67,28,33,mim+praise+remove,remove@2423 remove@2426 remove@2428 praise@2450 remove@2460 mim@2482
+BH00213,BH00213,words,2426,2482,27,70,28,33,mim+praise+remove,remove@2426 remove@2428 praise@2450 remove@2460 mim@2482
+BH00213,BH00213,words,2428,2482,27,72,28,33,mim+praise+remove,remove@2428 praise@2450 remove@2460 mim@2482
+BH00213,BH00213,words,2450,2482,28,1,28,33,mim+praise+remove,praise@2450 remove@2460 mim@2482
+BH00274,BH00274,words,1701,1753,25,121,26,27,name+praise+remove,remove@1701 name@1733 praise@1753
+BH00274,BH00274,words,1733,1768,26,7,26,42,name+praise+remove,name@1733 praise@1753 remove@1768
+BH00285,BH00285,words,1451,1501,19,111,20,14,mim+praise+remove,remove@1451 remove@1467 praise@1481 mim@1501
+BH00285,BH00285,words,1467,1501,19,127,20,14,mim+praise+remove,remove@1467 praise@1481 mim@1501
+BH00285,BH00285,words,1467,1520,19,127,20,33,name+praise+remove,remove@1467 praise@1481 mim@1501 name@1520
+BH00285,BH00285,words,1501,1520,20,14,20,33,name+mim,mim@1501 name@1520
+BH00370,BH00370,words,796,832,11,2,11,38,name+praise+remove,name@796 remove@805 praise@832
+BH00372,BH00372,words,794,853,10,6,12,29,name+praise+value,name@794 name@826 value@832 praise@853
+BH00372,BH00372,words,826,853,12,2,12,29,name+praise+value,name@826 value@832 praise@853
+BH00378,BH00378,words,1313,1353,14,89,15,29,name+praise+remove,name@1313 remove@1315 praise@1353
+BH00480,BH00480,words,282,320,4,121,6,7,name+praise+remove,remove@282 praise@286 name@320
+BH00480,BH00480,words,282,340,4,121,8,2,name+praise+remove,remove@282 praise@286 name@320 name@340
+BH00480,BH00480,words,577,601,11,20,12,7,name+mim,mim@577 name@601
+BH00480,BH00480,words,577,636,11,20,14,2,name+mim,mim@577 name@601 name@636
+BH00559,BH00559,words,8,48,2,1,2,41,name+praise+value,praise@8 praise@18 name@33 value@48
+BH00559,BH00559,words,18,48,2,11,2,41,name+praise+value,praise@18 name@33 value@48
+BH00571,BH00571,words,339,376,5,2,5,39,name+mim,name@339 mim@376
+BH00644,BH00644,words,668,714,11,20,12,17,name+praise+remove,remove@668 praise@684 name@714
+BH00697,BH00697,words,693,739,10,38,11,1,name+praise+value,value@693 name@696 praise@739
+BH00831,BH00831,words,77,122,2,70,3,18,mim+praise+remove,remove@77 remove@81 remove@84 praise@105 mim@122
+BH00831,BH00831,words,81,122,2,74,3,18,mim+praise+remove,remove@81 remove@84 praise@105 mim@122
+BH00831,BH00831,words,84,122,2,77,3,18,mim+praise+remove,remove@84 praise@105 mim@122
+BH00831,BH00831,words,659,697,10,14,10,52,name+mim,name@659 name@675 name@689 mim@697
+BH00831,BH00831,words,675,697,10,30,10,52,name+mim,name@675 name@689 mim@697
+BH00831,BH00831,words,689,697,10,44,10,52,name+mim,name@689 mim@697
+BH00909,BH00909,words,437,468,7,65,8,14,name+praise+remove,remove@437 praise@442 name@468
+BH00909,BH00909,words,442,481,7,70,8,27,name+praise+remove,praise@442 name@468 remove@481
+BH00966,BH00966,words,771,812,10,77,11,12,mim+praise+remove,mim@771 praise@805 remove@812
+BH00966,BH00966,words,771,815,10,77,11,15,mim+praise+remove,mim@771 praise@805 remove@812 remove@815
+BH00966,BH00966,words,771,819,10,77,11,19,mim+praise+remove,mim@771 praise@805 remove@812 remove@815 remove@819
+BH01056,BH01056,words,639,659,11,8,12,6,name+praise+remove,remove@639 name@655 praise@659
+BH01092,BH01092,words,354,412,4,117,5,11,name+praise+remove,remove@354 name@405 praise@412
+BH01157,BH01157,words,50,95,3,31,4,22,name+praise+remove,remove@50 praise@61 remove@64 name@95
+BH01157,BH01157,words,61,95,3,42,4,22,name+praise+remove,praise@61 remove@64 name@95
+BH01157,BH01157,words,64,115,3,45,4,42,name+praise+remove,remove@64 name@95 praise@115
+BH01226,BH01226,words,6,58,2,1,3,2,mim+praise+remove,praise@6 mim@49 remove@58
+BH01439,BH01439,words,149,163,3,36,3,50,mim+praise+remove,praise@149 remove@156 mim@163
+BH01439,BH01439,words,156,210,3,43,5,11,mim+praise+remove,remove@156 mim@163 praise@210
+BH01751,BH01751,words,2258,2290,31,1,31,33,name+praise+remove,praise@2258 name@2282 remove@2290
+BH01751,BH01751,words,2700,2752,34,114,35,15,name+praise+remove,remove@2700 remove@2704 name@2746 praise@2752
+BH01751,BH01751,words,2704,2752,34,118,35,15,name+praise+remove,remove@2704 name@2746 praise@2752
+BH01751,BH01751,words,4280,4336,53,28,54,25,name+praise+remove,name@4280 remove@4310 remove@4325 praise@4336
+BH01988,BH01988,words,12,52,2,2,2,42,name+praise+value,name@12 name@26 praise@39 value@52
+BH01988,BH01988,words,12,64,2,2,3,9,name+praise+value,name@12 name@26 praise@39 value@52 name@57 value@64
+BH01988,BH01988,words,26,52,2,16,2,42,name+praise+value,name@26 praise@39 value@52
+BH01988,BH01988,words,26,64,2,16,3,9,name+praise+value,name@26 praise@39 value@52 name@57 value@64
+BH01988,BH01988,words,39,57,2,29,3,2,name+praise+value,praise@39 value@52 name@57
+BH01988,BH01988,words,39,64,2,29,3,9,name+praise+value,praise@39 value@52 name@57 value@64
+BH01988,BH01988,words,39,91,2,29,3,36,name+praise+remove,praise@39 value@52 name@57 value@64 remove@91
+BH02185,BH02185,words,83,114,2,15,2,46,mim+praise+remove,mim@83 remove@101 praise@114
+BH02205,BH02205,words,5,60,2,1,2,56,mim+praise+value,praise@5 value@37 mim@60
+BH04117,BH04117,words,7,46,1,7,2,11,name+praise+remove,name@7 remove@30 praise@46
+BH04203,BH04203,words,98,143,2,91,3,43,name+praise+remove,remove@98 praise@120 name@143
+BH04203,BH04203,words,98,149,2,91,3,49,name+praise+remove,remove@98 praise@120 name@143 name@149
+BH04203,BH04203,words,98,153,2,91,3,53,name+praise+remove,remove@98 praise@120 name@143 name@149 name@153
+BH04203,BH04203,words,153,211,3,53,3,111,name+praise+remove,name@153 remove@204 praise@211
+BH04336,BH04336,words,10,54,2,6,2,50,name+praise+remove,name@10 remove@51 praise@54
+BH05420,BH05420,words,32,57,2,29,3,23,name+praise+remove,remove@32 name@37 praise@57
+BH05947,BH05947,words,26,62,2,23,3,13,mim+praise+value,praise@26 value@29 mim@62
+BH08589,BH08589,words,8,64,2,2,2,58,name+praise+remove,name@8 remove@38 remove@43 praise@64
+BH11709,BH11709,words,368,424,7,62,8,34,mim+praise+remove,praise@368 mim@396 remove@424
+BH11709,BH11709,words,368,427,7,62,8,37,mim+praise+value,praise@368 mim@396 remove@424 value@427
+BB00002,BB00002,words,1252,1301,29,5,30,1,mim+praise+remove,remove@1252 mim@1254 remove@1256 remove@1260 remove@1291 praise@1301
+BB00002,BB00002,words,1254,1301,29,7,30,1,mim+praise+remove,mim@1254 remove@1256 remove@1260 remove@1291 praise@1301
+BB00002,BB00002,words,21749,21755,622,22,622,28,name+mim,mim@21749 value@21753 name@21755
+BB00002,BB00002,words,56344,56370,1459,2,1462,5,name+praise+remove,name@56344 praise@56366 remove@56370
+BB00002,BB00002,words,100595,100650,2838,32,2839,40,name+praise+remove,praise@100595 remove@100603 name@100650
+BB00007,BB00007,words,427,457,6,47,8,7,name+praise+remove,remove@427 praise@451 name@457
+BB00007,BB00007,words,14586,14603,199,22,200,7,name+mim,mim@14586 name@14603
+BB00007,BB00007,words,16113,16133,224,3,224,23,name+mim,name@16113 name@16120 name@16128 mim@16133
+BB00007,BB00007,words,16120,16133,224,10,224,23,name+mim,name@16120 name@16128 mim@16133
+BB00007,BB00007,words,16128,16133,224,18,224,23,name+mim,name@16128 mim@16133
+BB00007,BB00007,words,16133,16135,224,23,224,25,name+mim,mim@16133 name@16135
+BB00007,BB00007,words,18238,18294,299,4,300,35,name+praise+value,name@18238 name@18264 name@18279 praise@18292 value@18294
+BB00007,BB00007,words,18264,18294,300,5,300,35,name+praise+value,name@18264 name@18279 praise@18292 value@18294
+BB00007,BB00007,words,18279,18294,300,20,300,35,name+praise+value,name@18279 praise@18292 value@18294
+BB00007,BB00007,words,18292,18312,300,33,301,8,name+praise+value,praise@18292 value@18294 name@18312
+BB00007,BB00007,words,18292,18337,300,33,301,33,name+praise+value,praise@18292 value@18294 name@18312 name@18337
+BB00007,BB00007,words,18759,18808,311,22,314,18,name+praise+value,value@18759 praise@18773 remove@18776 praise@18777 remove@18780 praise@18781 value@18790 name@18808
+BB00007,BB00007,words,18773,18808,313,3,314,18,name+praise+remove|name+praise+value,praise@18773 remove@18776 praise@18777 remove@18780 praise@18781 value@18790 name@18808
+BB00007,BB00007,words,18776,18808,313,6,314,18,name+praise+remove,remove@18776 praise@18777 remove@18780 praise@18781 value@18790 name@18808
+BB00007,BB00007,words,18777,18808,313,7,314,18,name+praise+remove|name+praise+value,praise@18777 remove@18780 praise@18781 value@18790 name@18808
+BB00007,BB00007,words,18780,18808,313,10,314,18,name+praise+remove,remove@18780 praise@18781 value@18790 name@18808
+BB00007,BB00007,words,18781,18808,313,11,314,18,name+praise+value,praise@18781 value@18790 name@18808
+BB00007,BB00007,words,23035,23077,365,93,367,24,name+praise+remove,name@23035 praise@23054 remove@23077
+BB00007,BB00007,words,23035,23093,365,93,368,7,name+praise+remove,name@23035 praise@23054 remove@23077 remove@23093
+BB00007,BB00007,words,23035,23094,365,93,368,8,name+praise+remove,name@23035 praise@23054 remove@23077 remove@23093 remove@23094
+BB00007,BB00007,words,23054,23108,367,1,369,4,name+praise+remove,praise@23054 remove@23077 remove@23093 remove@23094 name@23108
+BB00007,BB00007,words,24283,24311,408,35,408,63,name+praise+remove,name@24283 praise@24291 remove@24311
+BB00007,BB00007,words,24283,24337,408,35,408,89,name+praise+remove,name@24283 praise@24291 remove@24311 remove@24337
+BB00007,BB00007,words,24283,24340,408,35,408,92,name+praise+remove,name@24283 praise@24291 remove@24311 remove@24337 remove@24340
+BB00007,BB00007,words,24848,24878,413,10,413,40,name+mim,mim@24848 name@24878
+BB00007,BB00007,words,29615,29670,482,42,485,30,name+praise+remove,remove@29615 name@29637 name@29640 remove@29644 praise@29670
+BB00007,BB00007,words,29637,29670,484,5,485,30,name+praise+remove,name@29637 name@29640 remove@29644 praise@29670
+BB00007,BB00007,words,29640,29670,484,8,485,30,name+praise+remove,name@29640 remove@29644 praise@29670
+BB00007,BB00007,words,29644,29689,485,4,486,16,name+praise+remove,remove@29644 praise@29670 name@29689
+BB00007,BB00007,words,29644,29697,485,4,486,24,name+praise+remove,remove@29644 praise@29670 name@29689 name@29697
+BB00007,BB00007,words,33708,33764,593,5,594,19,name+mim,name@33708 remove@33742 remove@33758 mim@33764
+BB00007,BB00007,words,46267,46321,824,50,825,16,name+praise+remove,remove@46267 remove@46287 praise@46291 name@46321
+BB00007,BB00007,words,46287,46321,824,70,825,16,name+praise+remove,remove@46287 praise@46291 name@46321
+BB00007,BB00007,words,46287,46335,824,70,825,30,name+praise+remove,remove@46287 praise@46291 name@46321 name@46335
+BB00007,BB00007,words,48617,48638,852,72,852,93,name+mim,name@48617 value@48626 mim@48638
+BB00007,BB00007,words,48638,48641,852,93,852,96,name+mim,mim@48638 name@48641
+BB00010,BB00010,words,9381,9409,129,13,129,41,name+praise+remove,name@9381 remove@9394 remove@9401 praise@9409
+BB00010,BB00010,words,9381,9424,129,13,130,12,name+praise+remove,name@9381 remove@9394 remove@9401 praise@9409 remove@9424
+BB00010,BB00010,words,9381,9430,129,13,130,18,name+praise+remove,name@9381 remove@9394 remove@9401 praise@9409 remove@9424 remove@9430
+BB00045,BB00045,words,666,714,19,26,22,6,name+mim,name@666 value@689 value@692 value@698 value@700 mim@714
+BB00174,BB00174,words,42,99,3,31,4,4,name+praise+remove,praise@42 remove@44 praise@47 praise@50 praise@53 praise@56 name@99
+BB00174,BB00174,words,44,99,3,33,4,4,name+praise+remove,remove@44 praise@47 praise@50 praise@53 praise@56 name@99
+BB00278,BB00278,words,625,674,32,16,33,1,name+praise+remove,remove@625 name@649 name@652 praise@674
+BH00039,BH00039,words,5714,5773,80,49,81,23,name+praise+value,value@5714 name@5752 praise@5773
+BH00039,BH00039,words,5752,5803,81,2,81,53,name+praise+remove,name@5752 praise@5773 remove@5803
+BH00129,BH00129,words,1641,1663,23,33,23,55,mim+praise+value,mim@1641 praise@1648 value@1663
+BH00129,BH00129,words,2312,2360,28,123,29,5,name+praise+value,praise@2312 value@2351 name@2360
+BH00129,BH00129,words,2845,2899,35,53,36,6,name+praise+remove,praise@2845 remove@2875 name@2899
+BH00129,BH00129,words,2845,2903,35,53,36,10,name+praise+remove,praise@2845 remove@2875 name@2899 name@2903
+BH00419,BH00419,words,212,261,2,64,2,113,name+praise+remove,name@212 remove@252 praise@261
+BH00520,BH00520,words,1280,1283,14,25,14,28,name+mim,mim@1280 name@1283
+BH00895,BH00895,words,437,478,8,1,9,6,name+praise+remove,praise@437 remove@471 name@478
+BH00895,BH00895,words,767,791,15,8,16,2,mim+praise+remove,remove@767 mim@783 praise@791
+BH00895,BH00895,words,767,824,15,8,16,35,mim+praise+remove,remove@767 mim@783 praise@791 praise@824
+BH01039,BH01039,words,703,729,10,23,11,17,name+praise+remove,name@703 praise@706 remove@729
+BH01039,BH01039,words,703,730,10,23,11,18,name+praise+remove,name@703 praise@706 remove@729 remove@730
+BH01084,BH01084,words,708,757,9,90,10,46,name+praise+remove,praise@708 name@716 remove@757
+BH01146,BH01146,words,538,581,8,66,8,109,name+praise+remove,praise@538 name@572 remove@581
+BH01146,BH01146,words,572,615,8,100,9,33,name+praise+remove,name@572 remove@581 praise@615
+BH01425,BH01425,words,77,130,2,13,3,24,mim+praise+remove,praise@77 remove@85 mim@130
+BH01649,BH01649,words,456,490,7,24,7,58,name+praise+remove,name@456 remove@483 praise@490
+BH01829,BH01829,words,8,52,2,1,3,22,name+praise+remove,praise@8 remove@42 name@52
+BH01829,BH01829,words,8,55,2,1,3,25,name+praise+value,praise@8 remove@42 name@52 value@55
+BH02182,BH02182,words,100,155,4,10,5,10,mim+praise+remove,remove@100 mim@151 praise@155
+BH02182,BH02182,words,151,180,5,6,5,35,name+mim,mim@151 praise@155 name@180
+BH02182,BH02182,words,155,212,5,10,6,7,name+praise+remove,praise@155 name@180 remove@212
+BH02182,BH02182,words,155,213,5,10,6,8,name+praise+remove,praise@155 name@180 remove@212 remove@213
+BH02182,BH02182,words,180,230,5,35,6,25,name+praise+remove,name@180 remove@212 remove@213 praise@230
+BH02192,BH02192,words,60,116,3,2,4,7,name+praise+remove,name@60 remove@95 praise@116
+BH02304,BH02304,words,197,235,3,128,4,27,name+praise+remove,remove@197 name@213 praise@235
+BH05122,BH05122,words,88,133,3,44,4,32,name+praise+value,value@88 remove@91 name@103 praise@133
+BH05122,BH05122,words,91,133,3,47,4,32,name+praise+remove,remove@91 name@103 praise@133
+BH05755,BH05755,words,110,160,4,26,4,76,mim+praise+remove,praise@110 remove@148 remove@152 remove@156 mim@160
+BH08134,BH08134,words,37,69,3,2,4,1,name+praise+remove,name@37 remove@52 remove@58 praise@69
+BH09695,BH09695,words,5,48,2,2,2,45,name+praise+value,name@5 praise@14 value@48
+BH10388,BH10388,words,17,63,2,14,4,3,name+praise+remove,remove@17 praise@43 name@63
+BH10729,BH10729,words,2,20,1,2,1,20,name+praise+remove,name@2 praise@6 remove@20
+BH10729,BH10729,words,2,47,1,2,1,47,name+praise+remove,name@2 praise@6 remove@20 praise@47
+BB00008,BB00008,words,316,338,6,6,6,28,name+mim,name@316 name@318 value@323 name@324 value@334 mim@338
+BB00008,BB00008,words,316,349,6,6,6,39,name+mim,name@316 name@318 value@323 name@324 value@334 mim@338 value@339 mim@349
+BB00008,BB00008,words,318,338,6,8,6,28,name+mim,name@318 value@323 name@324 value@334 mim@338
+BB00008,BB00008,words,318,349,6,8,6,39,name+mim,name@318 value@323 name@324 value@334 mim@338 value@339 mim@349
+BB00008,BB00008,words,324,338,6,14,6,28,name+mim,name@324 value@334 mim@338
+BB00008,BB00008,words,324,349,6,14,6,39,name+mim,name@324 value@334 mim@338 value@339 mim@349
+BB00008,BB00008,words,2473,2518,33,47,33,92,name+praise+remove,name@2473 remove@2478 praise@2518
+BB00008,BB00008,words,6080,6136,91,58,92,34,name+praise+remove,remove@6080 value@6082 remove@6087 value@6094 praise@6132 name@6136
+BB00008,BB00008,words,6082,6136,91,60,92,34,name+praise+value,value@6082 remove@6087 value@6094 praise@6132 name@6136
+BB00008,BB00008,words,6087,6136,91,65,92,34,name+praise+remove,remove@6087 value@6094 praise@6132 name@6136
+BB00008,BB00008,words,6094,6136,91,72,92,34,name+praise+value,value@6094 praise@6132 name@6136
+BB00008,BB00008,words,13548,13580,228,9,230,6,name+mim,name@13548 mim@13580
+BB00008,BB00008,words,17252,17272,290,30,291,7,name+praise+value,name@17252 praise@17260 value@17272
+BB00008,BB00008,words,17252,17280,290,30,291,15,name+praise+value,name@17252 praise@17260 value@17272 value@17280
+BB00008,BB00008,words,17252,17294,290,30,292,10,name+praise+value,name@17252 praise@17260 value@17272 value@17280 name@17286 value@17294
+BB00008,BB00008,words,17260,17286,290,38,292,2,name+praise+value,praise@17260 value@17272 value@17280 name@17286
+BB00008,BB00008,words,17260,17294,290,38,292,10,name+praise+value,praise@17260 value@17272 value@17280 name@17286 value@17294
+BB00008,BB00008,words,17260,17313,290,38,292,29,name+praise+value,praise@17260 value@17272 value@17280 name@17286 value@17294 value@17313
+BB00008,BB00008,words,33583,33628,582,37,584,6,name+mim,mim@33583 remove@33624 name@33628
+BB00008,BB00008,words,41493,41528,739,11,741,21,name+praise+remove,remove@41493 remove@41504 remove@41509 name@41525 praise@41528
+BB00008,BB00008,words,41504,41528,740,4,741,21,name+praise+remove,remove@41504 remove@41509 name@41525 praise@41528
+BB00008,BB00008,words,41509,41528,741,2,741,21,name+praise+remove,remove@41509 name@41525 praise@41528
+BB00017,BB00017,words,12105,12155,130,94,131,20,name+praise+remove,name@12105 name@12139 name@12142 remove@12146 praise@12155
+BB00017,BB00017,words,12139,12155,131,4,131,20,name+praise+remove,name@12139 name@12142 remove@12146 praise@12155
+BB00017,BB00017,words,12142,12155,131,7,131,20,name+praise+remove,name@12142 remove@12146 praise@12155
+BB00032,BB00032,words,1069,1120,14,3,15,5,name+praise+value,praise@1069 praise@1081 name@1118 value@1120
+BB00032,BB00032,words,1081,1120,14,15,15,5,name+praise+value,praise@1081 name@1118 value@1120
+BB00032,BB00032,words,1118,1171,15,3,16,8,name+praise+value,name@1118 value@1120 praise@1171
+BB00032,BB00032,words,3509,3542,46,65,46,98,mim+praise+remove,praise@3509 praise@3522 praise@3531 remove@3533 mim@3542
+BB00032,BB00032,words,3509,3555,46,65,46,111,name+praise+remove,praise@3509 praise@3522 praise@3531 remove@3533 mim@3542 name@3555
+BB00032,BB00032,words,3509,3556,46,65,46,112,mim+praise+value|name+praise+value,praise@3509 praise@3522 praise@3531 remove@3533 mim@3542 name@3555 value@3556
+BB00032,BB00032,words,3509,3563,46,65,46,119,mim+praise+remove|name+praise+remove,praise@3509 praise@3522 praise@3531 remove@3533 mim@3542 name@3555 value@3556 remove@3563
+BB00032,BB00032,words,3522,3542,46,78,46,98,mim+praise+remove,praise@3522 praise@3531 remove@3533 mim@3542
+BB00032,BB00032,words,3522,3555,46,78,46,111,name+praise+remove,praise@3522 praise@3531 remove@3533 mim@3542 name@3555
+BB00032,BB00032,words,3522,3556,46,78,46,112,mim+praise+value|name+praise+value,praise@3522 praise@3531 remove@3533 mim@3542 name@3555 value@3556
+BB00032,BB00032,words,3522,3563,46,78,46,119,mim+praise+remove|name+praise+remove,praise@3522 praise@3531 remove@3533 mim@3542 name@3555 value@3556 remove@3563
+BB00032,BB00032,words,3531,3542,46,87,46,98,mim+praise+remove,praise@3531 remove@3533 mim@3542
+BB00032,BB00032,words,3531,3555,46,87,46,111,name+praise+remove,praise@3531 remove@3533 mim@3542 name@3555
+BB00032,BB00032,words,3531,3556,46,87,46,112,mim+praise+value|name+praise+value,praise@3531 remove@3533 mim@3542 name@3555 value@3556
+BB00032,BB00032,words,3531,3563,46,87,46,119,mim+praise+remove|name+praise+remove,praise@3531 remove@3533 mim@3542 name@3555 value@3556 remove@3563
+BB00032,BB00032,words,3542,3555,46,98,46,111,name+mim,mim@3542 name@3555
+BB00032,BB00032,words,5282,5332,71,28,71,78,name+praise+value,value@5282 remove@5292 praise@5313 remove@5324 name@5332
+BB00032,BB00032,words,5282,5335,71,28,71,81,name+praise+value,value@5282 remove@5292 praise@5313 remove@5324 name@5332 name@5335
+BB00032,BB00032,words,5282,5338,71,28,71,84,name+praise+value,value@5282 remove@5292 praise@5313 remove@5324 name@5332 name@5335 name@5338
+BB00032,BB00032,words,5292,5332,71,38,71,78,name+praise+remove,remove@5292 praise@5313 remove@5324 name@5332
+BB00032,BB00032,words,5292,5335,71,38,71,81,name+praise+remove,remove@5292 praise@5313 remove@5324 name@5332 name@5335
+BB00032,BB00032,words,5292,5338,71,38,71,84,name+praise+remove,remove@5292 praise@5313 remove@5324 name@5332 name@5335 name@5338
+BB00032,BB00032,words,5313,5332,71,59,71,78,name+praise+remove,praise@5313 remove@5324 name@5332
+BB00032,BB00032,words,5313,5335,71,59,71,81,name+praise+remove,praise@5313 remove@5324 name@5332 name@5335
+BB00032,BB00032,words,5313,5338,71,59,71,84,name+praise+remove,praise@5313 remove@5324 name@5332 name@5335 name@5338
+BB00032,BB00032,words,5332,5387,71,78,73,31,name+mim,name@5332 name@5335 name@5338 remove@5376 mim@5387
+BB00032,BB00032,words,5335,5387,71,81,73,31,name+mim,name@5335 name@5338 remove@5376 mim@5387
+BB00032,BB00032,words,5338,5387,71,84,73,31,name+mim,name@5338 remove@5376 mim@5387
+BB00032,BB00032,words,5338,5396,71,84,73,40,name+mim,name@5338 remove@5376 mim@5387 remove@5391 mim@5396
+BB00032,BB00032,words,5387,5422,73,31,73,66,name+mim,mim@5387 remove@5391 mim@5396 name@5422
+BB00032,BB00032,words,5387,5425,73,31,73,69,name+mim,mim@5387 remove@5391 mim@5396 name@5422 name@5425
+BB00032,BB00032,words,5387,5428,73,31,73,72,name+mim,mim@5387 remove@5391 mim@5396 name@5422 name@5425 name@5428
+BB00032,BB00032,words,5396,5422,73,40,73,66,name+mim,mim@5396 name@5422
+BB00032,BB00032,words,5396,5425,73,40,73,69,name+mim,mim@5396 name@5422 name@5425
+BB00032,BB00032,words,5396,5428,73,40,73,72,name+mim,mim@5396 name@5422 name@5425 name@5428
+BB00076,BB00076,words,2009,2053,31,31,31,75,name+praise+remove,praise@2009 remove@2017 name@2053
+BH00028,BH00028,words,4191,4247,50,60,51,50,mim+praise+remove,remove@4191 praise@4214 mim@4247
+BH00062,BH00062,words,596,649,13,38,15,7,name+praise+remove,praise@596 remove@604 name@649
+BH00062,BH00062,words,2039,2057,29,154,30,4,name+praise+remove,remove@2039 praise@2049 name@2057
+BH00062,BH00062,words,2333,2374,33,69,34,33,name+praise+value,praise@2333 name@2356 value@2374
+BH00062,BH00062,words,3979,4031,53,178,54,20,mim+praise+remove,remove@3979 mim@3993 praise@4031
+BH00067,BH00067,words,4578,4624,79,6,79,52,mim+praise+remove,praise@4578 remove@4595 mim@4624
+BH00068,BH00068,words,2062,2104,27,2,28,4,name+praise+remove,name@2062 remove@2096 praise@2104
+BH00078,BH00078,words,1757,1790,27,2,27,35,name+praise+value,name@1757 value@1764 praise@1790
+BH00078,BH00078,words,1927,1954,29,2,29,29,name+praise+value,name@1927 praise@1931 value@1954
+BH00078,BH00078,words,2366,2409,34,57,35,36,name+praise+remove,remove@2366 name@2375 praise@2409
+BH00086,BH00086,words,4090,4143,50,115,51,7,name+praise+remove,remove@4090 praise@4092 name@4143
+BH00100,BH00100,words,877,927,21,74,23,36,name+praise+remove,praise@877 name@889 name@893 remove@927
+BH00100,BH00100,words,1325,1370,39,14,40,3,name+praise+value,value@1325 praise@1358 name@1370
+BH00100,BH00100,words,1325,1373,39,14,41,2,name+praise+value,value@1325 praise@1358 name@1370 name@1373
+BH00100,BH00100,words,2245,2274,69,51,71,17,name+praise+remove,praise@2245 name@2256 name@2259 remove@2274
+BH00100,BH00100,words,3784,3803,95,2,96,18,name+mim,name@3784 name@3792 remove@3799 mim@3803
+BH00100,BH00100,words,3792,3803,96,7,96,18,name+mim,name@3792 remove@3799 mim@3803
+BH00103,BH00103,words,3242,3280,43,89,44,9,name+mim,name@3242 praise@3271 mim@3280
+BH00189,BH00189,words,1749,1797,22,27,23,40,name+praise+remove,praise@1749 remove@1755 name@1797
+BH00226,BH00226,words,2231,2261,26,64,27,8,name+praise+remove,remove@2231 name@2255 praise@2261
+BH00226,BH00226,words,2571,2620,30,28,31,1,name+praise+remove,remove@2571 remove@2594 praise@2614 name@2620
+BH00226,BH00226,words,2594,2620,30,51,31,1,name+praise+remove,remove@2594 praise@2614 name@2620
+BH00278,BH00278,words,864,878,9,92,10,13,name+praise+remove,remove@864 name@872 praise@878
+BH00278,BH00278,words,872,908,10,7,10,43,name+praise+remove,name@872 praise@878 remove@908
+BH00307,BH00307,words,1984,2024,24,8,24,48,name+praise+remove,name@1984 remove@2010 praise@2024
+BH00484,BH00484,words,796,847,10,2,10,53,name+praise+remove,name@796 praise@799 remove@847
+BH00484,BH00484,words,915,972,10,121,12,6,name+praise+value,value@915 praise@944 name@972
+BH00607,BH00607,words,202,239,3,77,4,2,name+praise+remove,remove@202 remove@204 remove@208 praise@230 name@239
+BH00607,BH00607,words,204,239,3,79,4,2,name+praise+remove,remove@204 remove@208 praise@230 name@239
+BH00607,BH00607,words,208,239,3,83,4,2,name+praise+remove,remove@208 praise@230 name@239
+BH00607,BH00607,words,281,330,5,4,6,2,name+praise+remove,praise@281 remove@312 name@330
+BH00607,BH00607,words,426,479,8,16,10,2,name+praise+value,value@426 name@438 praise@479
+BH00607,BH00607,words,438,486,9,7,10,9,name+praise+value,name@438 praise@479 value@486
+BH00608,BH00608,words,939,987,11,84,12,4,name+praise+remove,remove@939 praise@954 name@987
+BH00725,BH00725,words,880,925,11,9,11,54,mim+praise+remove,praise@880 mim@906 remove@925
+BH00725,BH00725,words,880,931,11,9,11,60,mim+praise+remove,praise@880 mim@906 remove@925 remove@931
+BH00799,BH00799,words,943,993,22,24,26,1,mim+praise+remove,remove@943 remove@948 mim@973 praise@993
+BH00799,BH00799,words,948,993,22,29,26,1,mim+praise+remove,remove@948 mim@973 praise@993
+BH01080,BH01080,words,669,724,7,92,7,147,name+mim,mim@669 name@724
+BH01138,BH01138,words,577,621,12,34,13,29,name+praise+remove,remove@577 praise@614 name@621
+BH01138,BH01138,words,577,631,12,34,13,39,name+praise+remove,remove@577 praise@614 name@621 praise@631
+BH01331,BH01331,words,505,535,11,3,13,9,name+praise+remove,remove@505 remove@514 praise@519 name@535
+BH01331,BH01331,words,514,535,11,12,13,9,name+praise+remove,remove@514 praise@519 name@535
+BH01660,BH01660,words,322,342,5,14,5,34,name+praise+remove,remove@322 praise@338 name@342
+BH01660,BH01660,words,338,382,5,30,5,74,name+praise+value,praise@338 name@342 value@382
+BH01660,BH01660,words,338,393,5,30,5,85,name+praise+remove,praise@338 name@342 value@382 remove@393
+BH02393,BH02393,words,244,293,5,21,6,14,name+praise+remove,remove@244 remove@272 name@282 praise@293
+BH02393,BH02393,words,272,293,5,49,6,14,name+praise+remove,remove@272 name@282 praise@293
+BH02393,BH02393,words,282,323,6,3,6,44,name+praise+remove,name@282 praise@293 remove@323
+BH02393,BH02393,words,282,327,6,3,6,48,name+praise+remove,name@282 praise@293 remove@323 remove@327
+BH02393,BH02393,words,282,338,6,3,6,59,name+praise+remove,name@282 praise@293 remove@323 remove@327 remove@338
+BH03495,BH03495,words,5,41,2,2,2,38,mim+praise+value,praise@5 mim@16 value@41
+BH03571,BH03571,words,182,241,5,8,6,23,name+mim,mim@182 name@241
+BH04368,BH04368,words,8,57,2,1,3,13,name+praise+remove,praise@8 remove@11 name@57
+BH04368,BH04368,words,8,61,2,1,3,17,name+praise+value,praise@8 remove@11 name@57 value@61
+BH04368,BH04368,words,8,63,2,1,3,19,name+praise+value,praise@8 remove@11 name@57 value@61 value@63
+BH09174,BH00104,words,4,44,2,3,2,43,name+praise+remove,praise@4 name@26 remove@44
+BH09174,BH00104,words,4,45,2,3,2,44,name+praise+remove,praise@4 name@26 remove@44 remove@45
+BH09174,BH00104,words,4,47,2,3,2,46,name+praise+remove,praise@4 name@26 remove@44 remove@45 remove@47
+BH09174,BH00104,words,4,48,2,3,2,47,name+praise+remove,praise@4 name@26 remove@44 remove@45 remove@47 remove@48
+BB00025,BB00025,words,6534,6591,135,157,136,48,name+praise+remove,name@6534 remove@6574 praise@6591
+BB00170,BB00003,words,657,702,12,23,12,68,name+mim,name@657 remove@695 mim@702
+BB00367,BB00367,words,393,442,7,57,9,23,name+praise+remove,remove@393 praise@416 name@442
+BB00506,BB00506,words,4707,4743,66,41,68,15,name+mim,name@4707 remove@4713 mim@4743
+BB00506,BB00506,words,4707,4744,66,41,68,16,name+mim,name@4707 remove@4713 mim@4743 mim@4744
+BH00009,BH00009,words,4074,4108,52,17,52,51,name+praise+remove,praise@4074 remove@4084 name@4108
+BH00016,BH00016,words,2967,3002,31,94,32,14,name+praise+remove,remove@2967 remove@2974 remove@2976 name@2992 praise@3002
+BH00016,BH00016,words,2974,3002,31,101,32,14,name+praise+remove,remove@2974 remove@2976 name@2992 praise@3002
+BH00016,BH00016,words,2976,3002,31,103,32,14,name+praise+remove,remove@2976 name@2992 praise@3002
+BH00016,BH00016,words,3111,3166,34,3,35,1,name+praise+remove,name@3111 remove@3113 praise@3166
+BH00182,BH00182,words,1888,1937,24,3,24,52,name+praise+remove,name@1888 praise@1917 remove@1937
+BH00209,BH00209,words,1466,1503,20,29,20,66,name+praise+remove,remove@1466 name@1469 praise@1503
+BH00209,BH00209,words,1469,1520,20,32,20,83,name+praise+value,name@1469 praise@1503 value@1520
+BH00389,BH00389,words,504,539,6,83,7,25,name+praise+remove,remove@504 name@536 praise@539
+BH00470,BH00470,words,1219,1254,14,43,16,7,name+praise+remove,remove@1219 remove@1223 remove@1226 remove@1231 praise@1240 name@1254
+BH00470,BH00470,words,1223,1254,14,47,16,7,name+praise+remove,remove@1223 remove@1226 remove@1231 praise@1240 name@1254
+BH00470,BH00470,words,1226,1254,14,50,16,7,name+praise+remove,remove@1226 remove@1231 praise@1240 name@1254
+BH00470,BH00470,words,1231,1254,14,55,16,7,name+praise+remove,remove@1231 praise@1240 name@1254
+BH00470,BH00470,words,1231,1289,14,55,16,42,name+praise+remove,remove@1231 praise@1240 name@1254 value@1282 name@1289
+BH00470,BH00470,words,1240,1282,14,64,16,35,name+praise+value,praise@1240 name@1254 value@1282
+BH00470,BH00470,words,1240,1289,14,64,16,42,name+praise+value,praise@1240 name@1254 value@1282 name@1289
+BH00744,BH00744,words,400,407,6,2,6,9,name+mim,name@400 mim@407
+BH00840,BH00840,words,359,377,12,11,13,2,name+mim,mim@359 name@377
+BH00840,BH00840,words,512,555,18,3,19,31,name+praise+remove,praise@512 name@526 remove@555
+BH00906,BH00906,words,265,316,4,2,5,13,name+praise+remove,remove@265 praise@267 remove@280 name@316
+BH00906,BH00906,words,267,316,4,4,5,13,name+praise+remove,praise@267 remove@280 name@316
+BH00946,BH00946,words,560,606,10,24,11,34,name+praise+remove,praise@560 name@581 remove@606
+BH03208,BH03208,words,58,93,2,54,3,2,name+praise+value,praise@58 value@66 name@93
+BH03208,BH03208,words,66,94,2,62,3,3,name+praise+value,value@66 name@93 praise@94
+BH03241,BH03241,words,110,138,4,35,4,63,mim+praise+remove,praise@110 remove@126 mim@138
+BH05794,BH05794,words,57,113,2,54,3,5,name+praise+remove,remove@57 remove@93 name@112 praise@113
+BH05794,BH05794,words,93,113,2,90,3,5,name+praise+remove,remove@93 name@112 praise@113
+BH05794,BH05794,words,112,142,3,4,3,34,name+praise+remove,name@112 praise@113 remove@142
+BH05794,BH05794,words,112,146,3,4,3,38,name+praise+remove,name@112 praise@113 remove@142 remove@146
+BB00018,BB00018,words,1034,1047,18,72,18,85,name+praise+remove,name@1034 remove@1037 praise@1047
+BB00018,BB00018,words,1034,1071,18,72,21,1,name+praise+remove,name@1034 remove@1037 praise@1047 praise@1071
+BB00018,BB00018,words,1465,1522,24,43,25,36,mim+praise+remove,praise@1465 remove@1480 mim@1522
+BB00018,BB00018,words,4034,4091,65,1,65,58,name+praise+remove,praise@4034 praise@4047 name@4067 remove@4091
+BB00018,BB00018,words,4047,4091,65,14,65,58,name+praise+remove,praise@4047 name@4067 remove@4091
+BB00018,BB00018,words,4860,4905,76,30,77,1,name+praise+remove,remove@4860 name@4876 praise@4905
+BB00018,BB00018,words,7294,7351,110,115,113,1,name+praise+remove,remove@7294 name@7303 praise@7351
+BB00018,BB00018,words,8184,8227,119,142,122,20,name+praise+remove,name@8184 praise@8187 praise@8208 remove@8227
+BB00018,BB00018,words,10063,10087,150,61,150,85,name+praise+remove,name@10063 name@10066 remove@10067 praise@10087
+BB00018,BB00018,words,10063,10105,150,61,153,1,name+praise+remove,name@10063 name@10066 remove@10067 praise@10087 praise@10105
+BB00018,BB00018,words,10066,10087,150,64,150,85,name+praise+remove,name@10066 remove@10067 praise@10087
+BB00018,BB00018,words,10066,10105,150,64,153,1,name+praise+remove,name@10066 remove@10067 praise@10087 praise@10105
+BB00018,BB00018,words,11354,11410,174,18,175,29,name+praise+remove,remove@11354 remove@11357 praise@11365 value@11380 name@11410
+BB00018,BB00018,words,11357,11410,174,21,175,29,name+praise+remove,remove@11357 praise@11365 value@11380 name@11410
+BB00018,BB00018,words,11365,11410,174,29,175,29,name+praise+value,praise@11365 value@11380 name@11410
+BB00041,BB00041,words,3653,3710,53,3,54,10,mim+praise+remove,remove@3653 remove@3663 praise@3668 remove@3681 mim@3710
+BB00041,BB00041,words,3663,3710,53,13,54,10,mim+praise+remove,remove@3663 praise@3668 remove@3681 mim@3710
+BB00041,BB00041,words,3668,3710,53,18,54,10,mim+praise+remove,praise@3668 remove@3681 mim@3710
+BB00041,BB00041,words,3668,3726,53,18,54,26,mim+praise+remove,praise@3668 remove@3681 mim@3710 remove@3726
+BB00041,BB00041,words,3777,3834,54,77,56,27,mim+praise+remove,praise@3777 mim@3788 remove@3834
+BB00041,BB00041,words,4375,4423,65,111,66,23,name+praise+remove,name@4375 remove@4376 name@4397 name@4400 praise@4423
+BB00041,BB00041,words,4376,4423,65,112,66,23,name+praise+remove,remove@4376 name@4397 name@4400 praise@4423
+BB00084,BB00084,words,1215,1265,20,57,21,25,name+praise+remove,praise@1215 remove@1218 remove@1235 praise@1253 name@1265
+BB00084,BB00084,words,1218,1265,20,60,21,25,name+praise+remove,remove@1218 remove@1235 praise@1253 name@1265
+BB00084,BB00084,words,1235,1265,20,77,21,25,name+praise+remove,remove@1235 praise@1253 name@1265
+BB00084,BB00084,words,1253,1281,21,13,21,41,name+praise+remove,praise@1253 name@1265 remove@1281
+BB00084,BB00084,words,1253,1293,21,13,21,53,name+praise+remove,praise@1253 name@1265 remove@1281 remove@1293
+BB00084,BB00084,words,1253,1302,21,13,21,62,name+praise+value,praise@1253 name@1265 remove@1281 remove@1293 value@1302
+BB00113,BB00113,words,456,492,11,2,11,38,name+praise+remove,praise@456 name@466 remove@492
+BH00052,BH00052,words,5722,5751,65,99,65,128,mim+praise+remove,mim@5722 praise@5732 remove@5751
+BH00187,BH00187,words,695,713,8,139,9,2,name+praise+remove,name@695 remove@700 praise@713
+BH00187,BH00187,words,1804,1844,33,22,34,17,name+praise+remove,remove@1804 remove@1805 remove@1809 name@1836 praise@1844
+BH00187,BH00187,words,1805,1844,33,23,34,17,name+praise+remove,remove@1805 remove@1809 name@1836 praise@1844
+BH00187,BH00187,words,1809,1844,33,27,34,17,name+praise+remove,remove@1809 name@1836 praise@1844
+BH00187,BH00187,words,1836,1854,34,9,34,27,name+praise+remove,name@1836 praise@1844 remove@1854
+BH00228,BH00228,words,1122,1159,16,4,16,41,name+praise+remove,name@1122 praise@1138 remove@1159
+BH00228,BH00228,words,1138,1185,16,20,17,4,name+praise+remove,praise@1138 remove@1159 name@1185
+BH00634,BH00634,words,473,501,6,75,7,3,name+praise+value,name@473 value@476 praise@501
+BH00634,BH00634,words,1131,1169,14,10,14,48,mim+praise+remove,mim@1131 remove@1158 remove@1162 praise@1169
+BH00700,BH00700,words,311,332,9,3,9,24,name+praise+value,name@311 praise@329 value@332
+BH00700,BH00700,words,329,379,9,21,10,2,name+praise+value,praise@329 value@332 name@379
+BH00700,BH00700,words,721,778,15,26,16,2,name+praise+remove,remove@721 praise@760 name@778
+BH00733,BH00733,words,867,922,13,66,15,12,name+praise+remove,remove@867 name@889 praise@922
+BH00993,BH00993,words,615,638,9,15,9,38,name+mim,mim@615 name@638
+BH01261,BH01261,words,246,296,6,1,6,51,name+praise+remove,praise@246 name@266 remove@296
+BH01261,BH01261,words,246,301,6,1,6,56,name+praise+remove,praise@246 name@266 remove@296 name@301
+BH01332,BH01332,words,453,499,6,54,7,43,name+praise+remove,praise@453 remove@462 remove@465 remove@470 name@499
+BH01332,BH01332,words,453,506,6,54,7,50,name+praise+remove,praise@453 remove@462 remove@465 remove@470 name@499 remove@506
+BH01332,BH01332,words,499,544,7,43,7,88,name+praise+remove,name@499 remove@506 praise@544
+BH01382,BH01382,words,414,467,5,43,5,96,name+praise+remove,praise@414 remove@451 name@467
+BH01539,BH01539,words,8,66,2,1,2,59,name+praise+remove|name+praise+value,praise@8 remove@34 value@49 value@56 name@66
+BH01627,BH01627,words,136,171,2,134,3,17,name+mim,mim@136 name@171
+BH02251,BH02251,words,129,152,4,7,4,30,name+mim,name@129 mim@152
+BH03058,BH03058,words,17,72,2,10,3,12,name+praise+remove,remove@17 praise@57 name@72
+BH03058,BH03058,words,57,114,2,50,3,54,name+praise+remove,praise@57 name@72 remove@114
+BH03832,BH03832,words,38,71,2,32,3,31,name+praise+value,value@38 name@42 praise@71
+BH04380,BH04380,words,47,90,4,12,5,4,name+praise+value,name@47 value@67 praise@90
+BH04703,BH04703,words,104,134,2,97,3,4,name+mim,mim@104 name@134
+BH05658,BH05658,words,56,90,2,50,4,2,name+praise+remove,remove@56 name@62 praise@90
+BH07975,BH07975,words,9,24,2,2,2,17,name+praise+value,name@9 praise@19 value@24
+BH11704,BH11704,words,579,634,6,2,6,57,name+praise+remove,name@579 praise@599 remove@634
+BH11704,BH11704,words,579,638,6,2,6,61,name+praise+remove,name@579 praise@599 remove@634 remove@638
+BB00042,BB00042,words,490,533,6,152,7,28,name+praise+remove,name@490 praise@507 remove@533
+BB00042,BB00042,words,490,546,6,152,7,41,name+praise+remove,name@490 praise@507 remove@533 remove@546
+BB00042,BB00042,words,490,547,6,152,7,42,name+praise+remove,name@490 praise@507 remove@533 remove@546 remove@547
+BB00042,BB00042,words,763,810,9,62,10,31,name+praise+remove,remove@763 praise@781 name@810
+BB00214,BB00214,words,13,44,3,1,3,32,name+praise+remove,praise@13 name@29 remove@44
+BB00432,BB00432,words,65,121,2,61,3,11,name+praise+value,praise@65 praise@77 praise@99 value@104 value@106 praise@113 name@121
+BB00432,BB00432,words,65,124,2,61,3,14,name+praise+remove,praise@65 praise@77 praise@99 value@104 value@106 praise@113 name@121 remove@124
+BB00432,BB00432,words,77,121,2,73,3,11,name+praise+value,praise@77 praise@99 value@104 value@106 praise@113 name@121
+BB00432,BB00432,words,77,124,2,73,3,14,name+praise+remove,praise@77 praise@99 value@104 value@106 praise@113 name@121 remove@124
+BB00432,BB00432,words,99,121,2,95,3,11,name+praise+value,praise@99 value@104 value@106 praise@113 name@121
+BB00432,BB00432,words,99,124,2,95,3,14,name+praise+remove,praise@99 value@104 value@106 praise@113 name@121 remove@124
+BB00432,BB00432,words,99,140,2,95,3,30,name+praise+remove,praise@99 value@104 value@106 praise@113 name@121 remove@124 remove@140
+BB00432,BB00432,words,104,121,2,100,3,11,name+praise+value,value@104 value@106 praise@113 name@121
+BB00432,BB00432,words,104,160,2,100,4,6,name+praise+value,value@104 value@106 praise@113 name@121 remove@124 remove@140 name@160
+BB00432,BB00432,words,106,121,2,102,3,11,name+praise+value,value@106 praise@113 name@121
+BB00432,BB00432,words,106,160,2,102,4,6,name+praise+value,value@106 praise@113 name@121 remove@124 remove@140 name@160
+BB00432,BB00432,words,113,124,3,3,3,14,name+praise+remove,praise@113 name@121 remove@124
+BB00432,BB00432,words,113,140,3,3,3,30,name+praise+remove,praise@113 name@121 remove@124 remove@140
+BB00432,BB00432,words,113,160,3,3,4,6,name+praise+remove,praise@113 name@121 remove@124 remove@140 name@160
+BB00432,BB00432,words,203,253,5,8,5,58,name+praise+remove,remove@203 remove@214 remove@219 praise@223 remove@232 name@253
+BB00432,BB00432,words,214,253,5,19,5,58,name+praise+remove,remove@214 remove@219 praise@223 remove@232 name@253
+BB00432,BB00432,words,219,253,5,24,5,58,name+praise+remove,remove@219 praise@223 remove@232 name@253
+BB00432,BB00432,words,223,253,5,28,5,58,name+praise+remove,praise@223 remove@232 name@253
+BB00432,BB00432,words,223,264,5,28,5,69,name+praise+value,praise@223 remove@232 name@253 value@264
+BB00432,BB00432,words,223,267,5,28,5,72,name+praise+value,praise@223 remove@232 name@253 value@264 value@267
+BB00432,BB00432,words,223,274,5,28,5,79,name+praise+value,praise@223 remove@232 name@253 value@264 value@267 value@274
+BB00432,BB00432,words,223,282,5,28,6,7,name+praise+remove|name+praise+value,praise@223 remove@232 name@253 value@264 value@267 value@274 name@282
+BB00432,BB00432,words,274,328,5,79,6,53,name+praise+value,value@274 name@282 remove@303 remove@323 praise@328
+BB00432,BB00432,words,282,328,6,7,6,53,name+praise+remove,name@282 remove@303 remove@323 praise@328
+BH00010,BH00010,words,5668,5697,79,7,79,36,name+praise+remove,name@5668 praise@5678 remove@5697
+BH00010,BH00010,words,5668,5701,79,7,79,40,name+praise+remove,name@5668 praise@5678 remove@5697 remove@5701
+BH00010,BH00010,words,5668,5712,79,7,79,51,name+praise+remove,name@5668 praise@5678 remove@5697 remove@5701 remove@5712
+BH00010,BH00010,words,5678,5730,79,17,80,6,name+praise+remove,praise@5678 remove@5697 remove@5701 remove@5712 name@5730
+BH00010,BH00010,words,5712,5764,79,51,80,40,name+praise+remove,remove@5712 name@5730 praise@5764
+BH00010,BH00010,words,9560,9597,125,96,126,7,name+praise+remove,praise@9560 remove@9594 name@9597
+BH00024,BH00024,words,3056,3109,31,153,32,15,name+praise+remove,remove@3056 remove@3059 remove@3063 remove@3068 remove@3070 name@3101 praise@3109
+BH00024,BH00024,words,3059,3109,31,156,32,15,name+praise+remove,remove@3059 remove@3063 remove@3068 remove@3070 name@3101 praise@3109
+BH00024,BH00024,words,3063,3109,31,160,32,15,name+praise+remove,remove@3063 remove@3068 remove@3070 name@3101 praise@3109
+BH00024,BH00024,words,3068,3109,31,165,32,15,name+praise+remove,remove@3068 remove@3070 name@3101 praise@3109
+BH00024,BH00024,words,3070,3109,31,167,32,15,name+praise+remove,remove@3070 name@3101 praise@3109
+BH00046,BH00046,words,2059,2113,24,69,25,4,name+praise+value,value@2059 remove@2071 name@2086 remove@2106 praise@2113
+BH00046,BH00046,words,2071,2113,24,81,25,4,name+praise+remove,remove@2071 name@2086 remove@2106 praise@2113
+BH00046,BH00046,words,2086,2113,24,96,25,4,name+praise+remove,name@2086 remove@2106 praise@2113
+BH00046,BH00046,words,3545,3583,46,86,47,5,name+praise+remove,name@3545 remove@3553 praise@3583
+BH00046,BH00046,words,3630,3683,48,4,48,57,name+praise+remove,name@3630 name@3654 remove@3680 praise@3683
+BH00046,BH00046,words,3654,3683,48,28,48,57,name+praise+remove,name@3654 remove@3680 praise@3683
+BH00098,BH00098,words,772,822,15,9,16,3,name+praise+remove,name@772 name@777 remove@794 praise@822
+BH00098,BH00098,words,772,825,15,9,16,6,name+praise+value,name@772 name@777 remove@794 praise@822 value@825
+BH00098,BH00098,words,777,822,15,14,16,3,name+praise+remove,name@777 remove@794 praise@822
+BH00098,BH00098,words,777,825,15,14,16,6,name+praise+value,name@777 remove@794 praise@822 value@825
+BH00098,BH00098,words,822,859,16,3,17,2,name+praise+value,praise@822 value@825 name@859
+BH00098,BH00098,words,940,984,17,83,19,2,name+praise+remove,remove@940 name@960 praise@984
+BH00098,BH00098,words,960,993,18,15,19,11,name+praise+value,name@960 praise@984 value@993
+BH00098,BH00098,words,1795,1848,28,35,28,88,name+praise+remove,name@1795 praise@1819 remove@1848
+BH00098,BH00098,words,3679,3715,52,43,53,4,name+praise+remove,remove@3679 praise@3698 name@3715
+BH00196,BH00196,words,1257,1310,14,10,15,7,name+mim,mim@1257 name@1310
+BH00263,BH00263,words,2150,2184,36,42,36,76,name+mim,name@2150 remove@2169 mim@2184
+BH00263,BH00263,words,2184,2232,36,76,37,7,name+mim,mim@2184 name@2232
+BH00264,BH00264,words,883,922,10,1,11,2,name+praise+value,praise@883 value@890 praise@911 name@922
+BH00264,BH00264,words,890,922,10,8,11,2,name+praise+value,value@890 praise@911 name@922
+BH00318,BH00318,words,395,445,5,49,7,32,name+praise+value,value@395 name@415 praise@445
+BH00318,BH00318,words,415,454,7,2,7,41,name+praise+value,name@415 praise@445 value@454
+BH00444,BH00444,words,979,1019,19,51,20,23,name+praise+remove,remove@979 name@998 praise@1019
+BH00476,BH00476,words,175,222,2,15,3,5,name+praise+value,value@175 value@198 remove@210 name@215 praise@222
+BH00476,BH00476,words,198,222,2,38,3,5,name+praise+value,value@198 remove@210 name@215 praise@222
+BH00476,BH00476,words,210,222,2,50,3,5,name+praise+remove,remove@210 name@215 praise@222
+BH00476,BH00476,words,215,236,2,55,5,6,name+praise+remove,name@215 praise@222 remove@236
+BH00521,BH00521,words,897,950,10,31,13,4,name+praise+remove,remove@897 name@912 praise@950
+BH00583,BH00583,words,192,248,3,76,4,44,mim+praise+remove,remove@192 praise@213 remove@224 remove@225 mim@248
+BH00583,BH00583,words,213,248,4,9,4,44,mim+praise+remove,praise@213 remove@224 remove@225 mim@248
+BH00617,BH00617,words,229,282,5,17,6,8,mim+praise+remove,remove@229 praise@254 mim@282
+BH00912,BH00912,words,592,626,7,93,8,30,name+praise+remove,praise@592 name@601 remove@626
+BH00912,BH00912,words,601,655,8,5,9,2,name+praise+remove,name@601 remove@626 praise@655
+BH00964,BH00964,words,129,174,3,6,3,51,name+praise+value,praise@129 name@167 value@174
+BH00964,BH00964,words,167,215,3,44,3,92,name+praise+value,name@167 value@174 praise@215
+BH01142,BH01142,words,346,384,5,8,5,46,name+praise+value,name@346 value@373 praise@384
+BH01142,BH01142,words,621,667,8,5,9,2,name+praise+remove,praise@621 remove@645 remove@658 name@667
+BH01248,BH01248,words,8,37,2,1,2,30,mim+praise+remove,praise@8 remove@13 mim@37
+BH01248,BH01248,words,8,57,2,1,2,50,mim+praise+remove,praise@8 remove@13 mim@37 remove@57
+BH01248,BH01248,words,37,95,2,30,3,25,mim+praise+remove,mim@37 remove@57 praise@95
+BH01344,BH01344,words,72,127,2,64,3,30,name+praise+remove,remove@72 remove@74 remove@96 name@104 name@114 praise@127
+BH01344,BH01344,words,74,127,2,66,3,30,name+praise+remove,remove@74 remove@96 name@104 name@114 praise@127
+BH01344,BH01344,words,96,127,2,88,3,30,name+praise+remove,remove@96 name@104 name@114 praise@127
+BH01344,BH01344,words,220,268,5,10,5,58,name+mim,name@220 value@267 mim@268
+BH01344,BH01344,words,512,541,8,37,8,66,name+mim,name@512 mim@541
+BH01344,BH01344,words,512,554,8,37,9,1,name+praise+value,name@512 mim@541 value@553 praise@554
+BH01344,BH01344,words,541,554,8,66,9,1,mim+praise+value,mim@541 value@553 praise@554
+BH01344,BH01344,words,541,584,8,66,9,31,mim+praise+remove,mim@541 value@553 praise@554 remove@584
+BH01420,BH01420,words,8,42,2,1,2,35,name+praise+value,praise@8 name@39 value@42
+BH01420,BH01420,words,8,47,2,1,2,40,name+praise+remove,praise@8 name@39 value@42 remove@47
+BH01456,BH01456,words,493,550,8,35,8,92,name+praise+remove,name@493 remove@506 remove@520 remove@543 praise@550
+BH01605,BH01605,words,249,308,6,49,8,1,name+praise+remove,remove@249 name@273 value@278 praise@308
+BH01605,BH01605,words,273,308,7,20,8,1,name+praise+value,name@273 value@278 praise@308
+BH01605,BH01605,words,273,318,7,20,8,11,name+praise+value,name@273 value@278 praise@308 praise@318
+BH01681,BH01681,words,6,65,2,2,2,61,name+praise+remove,name@6 praise@24 praise@57 remove@65
+BH02761,BH02761,words,254,291,5,1,5,38,name+praise+remove,praise@254 name@267 remove@291
+BH04640,BH04640,words,158,174,3,77,4,1,mim+praise+remove,mim@158 remove@160 praise@174
+BH04640,BH04640,words,158,177,3,77,4,4,mim+praise+value,mim@158 remove@160 praise@174 value@177
+BH05110,BH05110,words,37,85,3,14,4,22,mim+praise+remove,mim@37 remove@54 remove@65 praise@85
+BH05434,BH05434,words,54,90,2,19,3,18,name+mim,mim@54 name@90
+BH05434,BH05434,words,90,103,3,18,3,31,name+mim,name@90 mim@103
+BH07973,BH07973,words,4,39,1,4,2,35,name+praise+value,value@4 name@6 praise@39
+BH11605,BH11605,words,237,253,6,38,6,54,mim+praise+value,value@237 mim@245 praise@253
+BH11605,BH11605,words,245,273,6,46,7,16,mim+praise+remove,mim@245 praise@253 remove@273
+BH11605,BH11605,words,245,281,6,46,7,24,mim+praise+remove,mim@245 praise@253 remove@273 remove@281
+BH11605,BH11605,words,245,283,6,46,7,26,mim+praise+remove,mim@245 praise@253 remove@273 remove@281 remove@283
+BH11605,BH11605,words,245,285,6,46,7,28,mim+praise+remove,mim@245 praise@253 remove@273 remove@281 remove@283 remove@285
+BH11605,BH11605,words,245,287,6,46,7,30,mim+praise+remove,mim@245 praise@253 remove@273 remove@281 remove@283 remove@285 remove@287
+BH11605,BH11605,words,245,295,6,46,7,38,mim+praise+remove,mim@245 praise@253 remove@273 remove@281 remove@283 remove@285 remove@287 remove@295
+BH11648,BH11648,words,5,61,2,2,2,58,name+praise+value,name@5 value@31 praise@61
+BB00022,BB00022,words,562,574,8,19,8,31,name+mim,name@562 mim@574
+BB00022,BB00022,words,574,592,8,31,8,49,name+mim,mim@574 name@592
+BB00022,BB00022,words,574,603,8,31,8,60,name+mim,mim@574 name@592 name@603
+BB00022,BB00022,words,574,606,8,31,8,63,name+mim,mim@574 name@592 name@603 name@606
+BB00022,BB00022,words,574,609,8,31,8,66,name+mim,mim@574 name@592 name@603 name@606 name@609
+BB00022,BB00022,words,574,612,8,31,8,69,name+mim,mim@574 name@592 name@603 name@606 name@609 name@612
+BB00022,BB00022,words,2176,2225,26,47,27,8,mim+praise+remove,remove@2176 praise@2214 mim@2225
+BB00022,BB00022,words,4858,4879,61,113,62,3,name+mim,name@4858 mim@4879
+BB00022,BB00022,words,4858,4885,61,113,62,9,name+mim,name@4858 mim@4879 mim@4885
+BB00022,BB00022,words,5252,5292,64,104,65,3,name+mim,name@5252 name@5277 mim@5292
+BB00022,BB00022,words,5277,5292,64,129,65,3,name+mim,name@5277 mim@5292
+BB00022,BB00022,words,5277,5313,64,129,65,24,name+mim,name@5277 mim@5292 value@5293 value@5295 name@5297 name@5311 value@5312 mim@5313
+BB00022,BB00022,words,5292,5297,65,3,65,8,name+mim,mim@5292 value@5293 value@5295 name@5297
+BB00022,BB00022,words,5292,5311,65,3,65,22,name+mim,mim@5292 value@5293 value@5295 name@5297 name@5311
+BB00022,BB00022,words,5297,5313,65,8,65,24,name+mim,name@5297 name@5311 value@5312 mim@5313
+BB00022,BB00022,words,5311,5313,65,22,65,24,name+mim,name@5311 value@5312 mim@5313
+BB00022,BB00022,words,8120,8169,87,23,88,5,name+praise+remove,name@8120 remove@8147 praise@8169
+BB00022,BB00022,words,8120,8170,87,23,88,6,name+praise+remove,name@8120 remove@8147 praise@8169 praise@8170
+BB00022,BB00022,words,8293,8340,88,129,89,41,name+praise+value,praise@8293 value@8307 name@8340
+BB00022,BB00022,words,10304,10355,105,73,107,19,name+praise+remove,remove@10304 praise@10324 name@10355
+BB00031,BB00031,words,2548,2583,33,37,34,4,name+praise+remove,remove@2548 praise@2551 remove@2573 remove@2578 name@2583
+BB00031,BB00031,words,2551,2583,33,40,34,4,name+praise+remove,praise@2551 remove@2573 remove@2578 name@2583
+BB00195,BB00195,words,4,41,1,4,2,37,mim+praise+value,mim@4 praise@5 value@41
+BB00307,BB00307,words,539,552,8,78,9,12,name+praise+remove,remove@539 praise@542 name@552
+BH00164,BH00164,words,399,450,5,177,5,228,mim+praise+remove,mim@399 remove@437 praise@450
+BH00172,BH00172,words,2392,2420,32,68,33,11,name+praise+remove,remove@2392 praise@2402 name@2420
+BH00172,BH00172,words,2840,2889,37,21,38,9,name+mim,name@2840 mim@2889
+BH00225,BH00225,words,1232,1285,19,35,21,5,name+mim,name@1232 name@1242 mim@1285
+BH00225,BH00225,words,1242,1285,19,45,21,5,name+mim,name@1242 mim@1285
+BH00225,BH00225,words,2449,2469,33,11,33,31,name+mim,mim@2449 name@2469
+BH00440,BH00440,words,1120,1158,14,80,15,2,name+praise+remove,remove@1120 praise@1150 name@1158
+BH00593,BH00593,words,690,741,9,35,10,34,name+praise+remove,remove@690 praise@730 remove@732 name@741
+BH00593,BH00593,words,730,741,10,23,10,34,name+praise+remove,praise@730 remove@732 name@741
+BH00919,BH00919,words,401,458,6,2,6,59,name+praise+remove,praise@401 remove@416 name@458
+BH00921,BH00921,words,717,767,11,5,12,10,mim+praise+value,value@717 praise@728 praise@754 mim@767
+BH00921,BH00921,words,728,781,11,16,12,24,mim+praise+remove,praise@728 praise@754 mim@767 remove@781
+BH00921,BH00921,words,754,781,11,42,12,24,mim+praise+remove,praise@754 mim@767 remove@781
+BH00921,BH00921,words,754,791,11,42,12,34,mim+praise+remove,praise@754 mim@767 remove@781 remove@791
+BH00921,BH00921,words,754,798,11,42,12,41,mim+praise+remove,praise@754 mim@767 remove@781 remove@791 remove@798
+BH00921,BH00921,words,754,808,11,42,12,51,mim+praise+remove,praise@754 mim@767 remove@781 remove@791 remove@798 remove@808
+BH00935,BH00935,words,631,675,10,41,11,26,name+praise+remove,remove@631 remove@662 value@664 value@665 name@670 praise@675
+BH00935,BH00935,words,662,675,11,13,11,26,name+praise+remove,remove@662 value@664 value@665 name@670 praise@675
+BH00935,BH00935,words,664,675,11,15,11,26,name+praise+value,value@664 value@665 name@670 praise@675
+BH00935,BH00935,words,665,675,11,16,11,26,name+praise+value,value@665 name@670 praise@675
+BH00935,BH00935,words,670,703,11,21,11,54,name+praise+remove,name@670 praise@675 remove@703
+BH01044,BH01044,words,434,448,6,133,7,5,name+praise+remove,remove@434 praise@440 name@448
+BH01044,BH01044,words,728,775,10,32,10,79,name+praise+remove,name@728 remove@746 praise@775
+BH01109,BH01109,words,3,50,1,3,3,35,name+praise+value,name@3 name@7 praise@16 value@50
+BH01109,BH01109,words,7,50,1,7,3,35,name+praise+value,name@7 praise@16 value@50
+BH01463,BH01463,words,470,523,7,26,7,79,name+praise+remove,name@470 praise@487 remove@523
+BH01468,BH01468,words,423,464,6,24,6,65,name+praise+value,name@423 value@445 praise@464
+BH01647,BH01647,words,381,428,6,5,6,52,name+praise+remove,name@381 name@408 praise@419 remove@428
+BH01647,BH01647,words,408,428,6,32,6,52,name+praise+remove,name@408 praise@419 remove@428
+BH01894,BH01894,words,363,418,6,45,8,2,name+praise+remove,remove@363 praise@399 name@418
+BH01909,BH01909,words,347,376,7,14,7,43,name+praise+remove,remove@347 name@361 name@368 praise@376
+BH01909,BH01909,words,361,420,7,28,7,87,name+praise+remove,name@361 name@368 praise@376 remove@420
+BH01909,BH01909,words,368,420,7,35,7,87,name+praise+remove,name@368 praise@376 remove@420
+BH01909,BH01909,words,368,424,7,35,7,91,name+praise+remove,name@368 praise@376 remove@420 remove@424
+BH01909,BH01909,words,368,426,7,35,7,93,name+praise+remove,name@368 praise@376 remove@420 remove@424 remove@426
+BH02159,BH02159,words,262,283,7,30,7,51,name+praise+remove,praise@262 remove@275 name@283
+BH02166,BH02166,words,312,365,7,6,8,42,name+praise+remove,name@312 name@325 praise@347 remove@365
+BH02166,BH02166,words,325,365,8,2,8,42,name+praise+remove,name@325 praise@347 remove@365
+BH02714,BH02714,words,291,317,4,52,4,78,mim+praise+remove,mim@291 remove@308 praise@317
+BH07819,BH07819,words,65,118,3,2,3,55,name+praise+remove,name@65 remove@104 praise@118
+BH11082,BH11082,words,1078,1130,12,2,12,54,name+praise+remove,name@1078 remove@1113 remove@1116 remove@1123 praise@1130
+BH11928,BH11928,words,4954,4998,67,24,68,5,name+mim,mim@4954 name@4998
+BB00003,BB00003,words,96370,96421,1435,85,1438,1,name+praise+remove,name@96370 remove@96393 praise@96421
+BB00003,BB00003,words,167924,167978,2664,51,2665,3,name+praise+remove,remove@167924 remove@167930 remove@167933 name@167939 praise@167978
+BB00003,BB00003,words,167930,167978,2664,57,2665,3,name+praise+remove,remove@167930 remove@167933 name@167939 praise@167978
+BB00003,BB00003,words,167930,167986,2664,57,2665,11,name+praise+remove,remove@167930 remove@167933 name@167939 praise@167978 name@167986
+BB00003,BB00003,words,167933,167978,2664,60,2665,3,name+praise+remove,remove@167933 name@167939 praise@167978
+BB00003,BB00003,words,167933,167986,2664,60,2665,11,name+praise+remove,remove@167933 name@167939 praise@167978 name@167986
+BB00003,BB00003,words,167939,167992,2664,66,2665,17,name+praise+value,name@167939 praise@167978 name@167986 value@167992
+BB00003,BB00003,words,167978,167992,2665,3,2665,17,name+praise+value,praise@167978 name@167986 value@167992
+BB00003,BB00003,words,167978,168003,2665,3,2665,28,name+praise+value,praise@167978 name@167986 value@167992 value@168003
+BB00003,BB00003,words,167978,168005,2665,3,2665,30,name+praise+remove,praise@167978 name@167986 value@167992 value@168003 remove@168005
+BB00003,BB00003,words,167978,168025,2665,3,2665,50,name+praise+value,praise@167978 name@167986 value@167992 value@168003 remove@168005 value@168025
+BB00003,BB00003,words,204545,204586,3250,18,3250,59,name+praise+remove,praise@204545 name@204560 remove@204586
+BB00003,BB00003,words,204560,204615,3250,33,3253,1,name+praise+remove,name@204560 remove@204586 praise@204615
+BB00003,BB00003,words,243155,243162,3881,19,3881,26,name+mim,mim@243155 remove@243156 name@243162
+BB00003,BB00003,words,298508,298553,4759,17,4760,18,name+praise+value,praise@298508 value@298542 name@298553
+BB00003,BB00003,words,298508,298555,4759,17,4760,20,name+praise+value,praise@298508 value@298542 name@298553 value@298555
+BB00220,BB00220,words,843,895,12,166,12,218,name+praise+remove,praise@843 remove@853 remove@867 praise@886 name@895
+BB00220,BB00220,words,853,895,12,176,12,218,name+praise+remove,remove@853 remove@867 praise@886 name@895
+BB00220,BB00220,words,867,895,12,190,12,218,name+praise+remove,remove@867 praise@886 name@895
+BB00279,BB00279,words,212,267,4,64,5,34,name+praise+remove,remove@212 praise@234 name@267
+BB00279,BB00279,words,234,285,5,1,5,52,name+praise+remove,praise@234 name@267 remove@285
+BB00279,BB00279,words,345,401,5,112,6,31,name+praise+remove,remove@345 praise@352 praise@372 praise@390 remove@399 name@401
+BB00279,BB00279,words,352,401,5,119,6,31,name+praise+remove,praise@352 praise@372 praise@390 remove@399 name@401
+BB00279,BB00279,words,372,401,6,2,6,31,name+praise+remove,praise@372 praise@390 remove@399 name@401
+BB00279,BB00279,words,372,412,6,2,6,42,name+praise+remove,praise@372 praise@390 remove@399 name@401 name@412
+BB00279,BB00279,words,390,401,6,20,6,31,name+praise+remove,praise@390 remove@399 name@401
+BB00279,BB00279,words,390,412,6,20,6,42,name+praise+remove,praise@390 remove@399 name@401 name@412
+BB00279,BB00279,words,390,442,6,20,6,72,name+praise+remove,praise@390 remove@399 name@401 name@412 name@442
+BB00279,BB00279,words,651,684,10,6,10,39,name+praise+remove,remove@651 name@670 praise@684
+BB00371,BB00371,words,30,65,2,26,3,10,mim+praise+remove,mim@30 praise@39 remove@65
+BB00646,BB00646,words,3,45,2,1,2,43,name+praise+remove,praise@3 praise@39 remove@40 name@45
+BB00646,BB00646,words,3,48,2,1,2,46,name+praise+remove,praise@3 praise@39 remove@40 name@45 remove@48
+BB00646,BB00646,words,39,45,2,37,2,43,name+praise+remove,praise@39 remove@40 name@45
+BB00646,BB00646,words,39,48,2,37,2,46,name+praise+remove,praise@39 remove@40 name@45 remove@48
+BH00019,BH00019,words,2904,2937,46,58,47,14,name+praise+remove,remove@2904 praise@2913 name@2937
+BH00019,BH00019,words,6835,6890,105,116,106,22,name+praise+value,value@6835 value@6837 name@6873 praise@6890
+BH00019,BH00019,words,6837,6890,105,118,106,22,name+praise+value,value@6837 name@6873 praise@6890
+BH00019,BH00019,words,6873,6896,106,5,106,28,name+praise+remove,name@6873 praise@6890 remove@6896
+BH00022,BH00022,words,5588,5634,89,16,90,3,name+praise+remove,remove@5588 remove@5601 praise@5621 value@5631 name@5634
+BH00022,BH00022,words,5601,5634,89,29,90,3,name+praise+remove,remove@5601 praise@5621 value@5631 name@5634
+BH00022,BH00022,words,5621,5634,89,49,90,3,name+praise+value,praise@5621 value@5631 name@5634
+BH00022,BH00022,words,5631,5670,89,59,90,39,name+praise+value,value@5631 name@5634 praise@5670
+BH00022,BH00022,words,5634,5688,90,3,90,57,name+praise+value,name@5634 praise@5670 value@5688
+BH00022,BH00022,words,6349,6405,100,54,101,4,mim+praise+remove,remove@6349 praise@6363 mim@6405
+BH00022,BH00022,words,6363,6413,100,68,101,12,mim+praise+remove,praise@6363 mim@6405 remove@6413
+BH00027,BH00027,words,3310,3351,48,1,48,42,name+praise+remove,praise@3310 remove@3341 name@3351
+BH00027,BH00027,words,3310,3362,48,1,48,53,name+praise+remove,praise@3310 remove@3341 name@3351 name@3362
+BH00027,BH00027,words,6999,7024,108,36,109,13,name+praise+remove,remove@6999 remove@7001 name@7015 praise@7024
+BH00027,BH00027,words,7001,7024,108,38,109,13,name+praise+remove,remove@7001 name@7015 praise@7024
+BH00107,BH00107,words,2960,2996,44,2,44,38,name+mim,name@2960 mim@2996
+BH00148,BH00148,words,2052,2108,39,75,39,131,name+praise+remove,remove@2052 praise@2092 name@2108
+BH00218,BH00218,words,936,973,12,31,13,18,mim+praise+remove,mim@936 praise@962 remove@973
+BH00315,BH00315,words,1245,1304,15,86,16,6,mim+praise+remove,remove@1245 remove@1253 praise@1262 mim@1304
+BH00315,BH00315,words,1253,1304,15,94,16,6,mim+praise+remove,remove@1253 praise@1262 mim@1304
+BH00315,BH00315,words,1262,1311,15,103,16,13,mim+praise+value,praise@1262 mim@1304 value@1311
+BH00361,BH00361,words,237,280,5,10,6,35,name+praise+remove,remove@237 name@247 remove@274 praise@280
+BH00361,BH00361,words,247,280,6,2,6,35,name+praise+remove,name@247 remove@274 praise@280
+BH00374,BH00374,words,1518,1559,16,58,17,3,name+praise+remove,remove@1518 praise@1530 name@1559
+BH00374,BH00374,words,1530,1579,16,70,17,23,name+praise+remove,praise@1530 name@1559 remove@1579
+BH00398,BH00398,words,807,860,9,79,10,26,mim+praise+remove,remove@807 praise@809 mim@860
+BH00508,BH00508,words,768,825,13,11,14,3,name+mim,mim@768 name@825
+BH00508,BH00508,words,1090,1095,18,8,18,13,name+mim,mim@1090 name@1095
+BH00508,BH00508,words,1090,1135,18,8,19,7,name+mim,mim@1090 name@1095 remove@1123 name@1135
+BH00508,BH00508,words,1095,1153,18,13,19,25,name+praise+remove,name@1095 remove@1123 name@1135 praise@1153
+BH00508,BH00508,words,1123,1153,18,41,19,25,name+praise+remove,remove@1123 name@1135 praise@1153
+BH00667,BH00667,words,659,679,8,18,9,17,name+praise+remove,remove@659 name@668 praise@679
+BH00667,BH00667,words,659,717,8,18,9,55,name+praise+remove,remove@659 name@668 praise@679 name@717
+BH00667,BH00667,words,803,844,10,22,10,63,name+praise+remove,praise@803 remove@821 name@844
+BH00868,BH00868,words,807,843,11,13,11,49,name+praise+value,name@807 name@812 praise@827 value@843
+BH00868,BH00868,words,812,843,11,18,11,49,name+praise+value,name@812 praise@827 value@843
+BH00884,BH00884,words,406,445,7,72,9,2,name+praise+remove,remove@406 remove@409 praise@439 name@445
+BH00884,BH00884,words,409,445,7,75,9,2,name+praise+remove,remove@409 praise@439 name@445
+BH00884,BH00884,words,439,459,8,25,9,16,name+praise+value,praise@439 name@445 value@459
+BH01016,BH01016,words,483,526,6,54,7,38,name+praise+remove,remove@483 name@507 praise@526
+BH01224,BH01224,words,5,61,1,5,2,13,name+praise+remove,name@5 praise@20 name@50 remove@61
+BH01224,BH01224,words,20,61,1,20,2,13,name+praise+remove,praise@20 name@50 remove@61
+BH01581,BH01581,words,123,151,3,27,4,9,name+praise+value,praise@123 praise@126 value@129 name@151
+BH01581,BH01581,words,126,151,3,30,4,9,name+praise+value,praise@126 value@129 name@151
+BH01603,BH01603,words,492,516,9,51,9,75,name+praise+remove,name@492 remove@509 praise@516
+BH02853,BH02853,words,239,296,4,65,5,51,name+praise+remove,remove@239 name@277 praise@296
+BH02929,BH02929,words,1,23,1,1,2,7,name+praise+remove,praise@1 remove@4 remove@12 name@23
+BH02929,BH02929,words,1,60,1,1,2,44,name+praise+remove,praise@1 remove@4 remove@12 name@23 remove@60
+BH03382,BH03382,words,180,210,4,39,5,9,name+praise+remove,remove@180 remove@188 name@203 praise@210
+BH03382,BH03382,words,188,210,4,47,5,9,name+praise+remove,remove@188 name@203 praise@210
+BH04566,BH04566,words,5,49,1,5,3,2,name+praise+remove,remove@5 praise@15 name@49
+BH05202,BH05202,words,117,169,3,16,3,68,name+praise+remove,remove@117 name@155 praise@169
+BH05226,BH05226,words,2,55,1,2,2,25,name+praise+remove,name@2 remove@42 praise@55
+BH09698,BH09698,words,725,739,12,29,12,43,name+mim,name@725 mim@739
+BH09698,BH09698,words,739,781,12,43,12,85,name+mim,mim@739 name@781
+BH09698,BH09698,words,2912,2936,61,5,61,29,mim+praise+remove,praise@2912 remove@2931 mim@2936
+BH09698,BH09698,words,5078,5136,109,30,110,5,name+praise+remove,remove@5078 praise@5114 name@5136
+BH10959,BH10959,words,7,42,2,2,2,37,name+praise+remove,name@7 remove@24 praise@42
+BB00011,BB00011,words,5035,5082,59,39,59,86,name+praise+value,value@5035 name@5050 name@5052 praise@5082
+BB00011,BB00011,words,6500,6523,75,36,75,59,name+mim,name@6500 name@6502 value@6519 mim@6523
+BB00011,BB00011,words,6502,6523,75,38,75,59,name+mim,name@6502 value@6519 mim@6523
+BB00011,BB00011,words,7205,7247,81,26,82,37,name+praise+remove,remove@7205 name@7208 name@7210 value@7212 praise@7247
+BB00011,BB00011,words,7208,7247,81,29,82,37,name+praise+value,name@7208 name@7210 value@7212 praise@7247
+BB00011,BB00011,words,7208,7267,81,29,85,1,name+praise+value,name@7208 name@7210 value@7212 praise@7247 praise@7267
+BB00011,BB00011,words,7210,7247,81,31,82,37,name+praise+value,name@7210 value@7212 praise@7247
+BB00011,BB00011,words,7210,7267,81,31,85,1,name+praise+value,name@7210 value@7212 praise@7247 praise@7267
+BB00011,BB00011,words,16566,16593,201,2,201,29,mim+praise+value,praise@16566 value@16587 mim@16593
+BB00011,BB00011,words,16566,16596,201,2,201,32,mim+praise+value,praise@16566 value@16587 mim@16593 mim@16596
+BB00011,BB00011,words,16566,16598,201,2,201,34,mim+praise+value,praise@16566 value@16587 mim@16593 mim@16596 value@16598
+BB00023,BB00023,words,9969,10008,165,26,166,37,name+praise+value,value@9969 name@9991 praise@10008
+BB00040,BB00040,words,2395,2445,31,104,33,44,mim+praise+remove,mim@2395 praise@2438 remove@2445
+BB00060,BB00060,words,837,893,10,15,10,71,name+mim,mim@837 value@844 value@857 name@893
+BB00091,BB00091,words,1913,1968,18,73,18,128,name+praise+remove,name@1913 remove@1929 remove@1931 remove@1934 praise@1968
+BB00359,BB00359,words,12,20,2,6,2,14,name+praise+remove,praise@12 remove@14 name@20
+BB00359,BB00359,words,12,23,2,6,2,17,name+praise+remove,praise@12 remove@14 name@20 remove@23
+BB00359,BB00359,words,12,47,2,6,2,41,name+praise+remove,praise@12 remove@14 name@20 remove@23 praise@45 remove@47
+BB00359,BB00359,words,14,45,2,8,2,39,name+praise+remove,remove@14 name@20 remove@23 praise@45
+BB00359,BB00359,words,20,45,2,14,2,39,name+praise+remove,name@20 remove@23 praise@45
+BB00359,BB00359,words,20,47,2,14,2,41,name+praise+remove,name@20 remove@23 praise@45 remove@47
+BH00013,BH00013,words,1439,1493,17,92,18,8,name+praise+remove,remove@1439 praise@1479 name@1493
+BH00013,BH00013,words,4883,4905,67,54,69,4,name+praise+value,praise@4883 name@4897 value@4905
+BH00013,BH00013,words,4883,4923,67,54,70,18,name+praise+value,praise@4883 name@4897 value@4905 name@4923
+BH00104,BH00104,words,3692,3732,60,3,60,43,name+praise+remove,praise@3692 name@3714 remove@3732
+BH00104,BH00104,words,3692,3733,60,3,60,44,name+praise+remove,praise@3692 name@3714 remove@3732 remove@3733
+BH00104,BH00104,words,3692,3735,60,3,60,46,name+praise+remove,praise@3692 name@3714 remove@3732 remove@3733 remove@3735
+BH00104,BH00104,words,3692,3736,60,3,60,47,name+praise+remove,praise@3692 name@3714 remove@3732 remove@3733 remove@3735 remove@3736
+BH00115,BH00115,words,2728,2751,174,5,176,16,mim+praise+value,mim@2728 value@2740 praise@2751
+BH00115,BH00115,words,2728,2755,174,5,177,2,mim+praise+value,mim@2728 value@2740 praise@2751 value@2755
+BH00115,BH00115,words,2728,2778,174,5,177,25,mim+praise+value,mim@2728 value@2740 praise@2751 value@2755 value@2778
+BH00142,BH00142,words,1821,1848,23,6,23,33,mim+praise+remove,mim@1821 praise@1838 remove@1848
+BH00142,BH00142,words,1821,1879,23,6,23,64,name+mim,mim@1821 praise@1838 remove@1848 name@1879
+BH00142,BH00142,words,1838,1879,23,23,23,64,name+praise+remove,praise@1838 remove@1848 name@1879
+BH00142,BH00142,words,2584,2638,34,176,36,4,name+praise+remove,remove@2584 praise@2595 name@2638
+BH00162,BH00162,words,2232,2289,33,18,34,6,name+praise+remove,remove@2232 praise@2248 name@2289
+BH00162,BH00162,words,2248,2299,33,34,35,4,name+praise+value,praise@2248 name@2289 value@2299
+BH00230,BH00230,words,652,708,8,31,9,2,name+praise+remove,remove@652 remove@654 value@677 praise@679 name@708
+BH00230,BH00230,words,654,708,8,33,9,2,name+praise+remove,remove@654 value@677 praise@679 name@708
+BH00230,BH00230,words,677,708,8,56,9,2,name+praise+value,value@677 praise@679 name@708
+BH00230,BH00230,words,1206,1249,19,2,20,6,name+praise+remove,praise@1206 remove@1234 name@1249
+BH00247,BH00247,words,2332,2369,35,2,36,17,name+praise+value,praise@2332 name@2357 value@2369
+BH00262,BH00262,words,1293,1352,19,29,20,8,mim+praise+remove,remove@1293 remove@1300 remove@1309 praise@1318 mim@1352
+BH00262,BH00262,words,1300,1352,19,36,20,8,mim+praise+remove,remove@1300 remove@1309 praise@1318 mim@1352
+BH00262,BH00262,words,1309,1352,19,45,20,8,mim+praise+remove,remove@1309 praise@1318 mim@1352
+BH00365,BH00365,words,1304,1350,15,116,16,43,mim+praise+remove,praise@1304 remove@1311 mim@1350
+BH00510,BH00510,words,1098,1136,10,6,10,44,name+praise+remove,name@1098 praise@1120 remove@1136
+BH00613,BH00613,words,485,534,7,169,8,39,name+praise+remove,remove@485 remove@489 remove@490 name@500 name@514 praise@534
+BH00613,BH00613,words,489,534,7,173,8,39,name+praise+remove,remove@489 remove@490 name@500 name@514 praise@534
+BH00613,BH00613,words,490,534,7,174,8,39,name+praise+remove,remove@490 name@500 name@514 praise@534
+BH00676,BH00676,words,504,562,7,9,8,37,name+praise+remove,remove@504 praise@527 name@562
+BH00832,BH00832,words,770,806,15,39,16,5,name+praise+remove,praise@770 name@803 remove@806
+BH01443,BH01443,words,252,307,3,44,4,24,name+praise+remove,remove@252 name@291 praise@307
+BH01477,BH01477,words,193,242,3,24,4,16,name+praise+remove,remove@193 remove@199 remove@210 remove@217 name@231 praise@242
+BH01477,BH01477,words,199,242,3,30,4,16,name+praise+remove,remove@199 remove@210 remove@217 name@231 praise@242
+BH01477,BH01477,words,210,242,3,41,4,16,name+praise+remove,remove@210 remove@217 name@231 praise@242
+BH01477,BH01477,words,217,242,3,48,4,16,name+praise+remove,remove@217 name@231 praise@242
+BH01589,BH01589,words,389,443,7,5,8,32,name+praise+remove,name@389 remove@400 praise@443
+BH01724,BH01724,words,258,311,4,57,5,14,name+praise+remove,remove@258 name@303 praise@311
+BH01951,BH01951,words,382,415,5,74,5,107,name+praise+remove,name@382 praise@400 remove@415
+BH01959,BH01959,words,404,442,6,39,6,77,name+mim,name@404 mim@442
+BH02045,BH00213,words,1,33,1,1,2,21,mim+praise+remove,praise@1 remove@11 mim@33
+BH02371,BH02371,words,8,64,2,1,3,4,name+praise+remove,praise@8 name@29 remove@64
+BH02627,BH02627,words,285,335,5,29,5,79,name+praise+remove,name@285 remove@321 remove@326 remove@330 praise@335
+BH11687,BH11687,words,384,428,6,2,7,1,name+praise+remove,name@384 remove@417 praise@428
+BH11687,BH11687,words,1434,1476,18,26,18,68,name+praise+remove,name@1434 praise@1472 remove@1476
+BH11687,BH11687,words,1434,1478,18,26,18,70,name+praise+remove,name@1434 praise@1472 remove@1476 remove@1478
+BH11687,BH11687,words,1434,1481,18,26,18,73,name+praise+remove,name@1434 praise@1472 remove@1476 remove@1478 remove@1481
+BB00014,BB00014,words,499,554,8,2,8,57,name+praise+value,praise@499 name@525 value@554
+BB00014,BB00014,words,3512,3524,54,4,54,16,name+mim,name@3512 value@3523 mim@3524
+BB00014,BB00014,words,8158,8175,115,99,115,116,name+mim,name@8158 value@8174 mim@8175
+BB00014,BB00014,words,9856,9899,135,19,136,20,name+mim,name@9856 name@9886 name@9892 mim@9899
+BB00014,BB00014,words,9886,9899,136,7,136,20,name+mim,name@9886 name@9892 mim@9899
+BB00014,BB00014,words,9886,9926,136,7,137,6,name+mim,name@9886 name@9892 mim@9899 mim@9926
+BB00014,BB00014,words,9892,9899,136,13,136,20,name+mim,name@9892 mim@9899
+BB00014,BB00014,words,9892,9926,136,13,137,6,name+mim,name@9892 mim@9899 mim@9926
+BB00014,BB00014,words,13393,13443,190,22,191,37,name+mim,name@13393 value@13426 name@13435 name@13439 mim@13443
+BB00014,BB00014,words,13393,13445,190,22,191,39,name+mim,name@13393 value@13426 name@13435 name@13439 mim@13443 mim@13445
+BB00014,BB00014,words,13435,13443,191,29,191,37,name+mim,name@13435 name@13439 mim@13443
+BB00014,BB00014,words,13435,13445,191,29,191,39,name+mim,name@13435 name@13439 mim@13443 mim@13445
+BB00014,BB00014,words,13439,13443,191,33,191,37,name+mim,name@13439 mim@13443
+BB00014,BB00014,words,13439,13445,191,33,191,39,name+mim,name@13439 mim@13443 mim@13445
+BB00136,BB00136,words,1288,1335,20,20,21,33,name+praise+remove,remove@1288 name@1307 praise@1335
+BB00140,BB00140,words,169,226,2,165,3,39,name+praise+remove,praise@169 praise@172 praise@174 name@190 remove@226
+BB00140,BB00140,words,172,226,2,168,3,39,name+praise+remove,praise@172 praise@174 name@190 remove@226
+BB00140,BB00140,words,174,226,2,170,3,39,name+praise+remove,praise@174 name@190 remove@226
+BH00045,BH00045,words,5994,6040,78,2,78,48,name+praise+remove,name@5994 praise@6009 remove@6040
+BH00045,BH00045,words,5994,6045,78,2,78,53,name+praise+remove,name@5994 praise@6009 remove@6040 remove@6045
+BH00051,BH00051,words,5424,5480,64,81,66,18,name+praise+remove,remove@5424 remove@5433 remove@5437 praise@5454 praise@5472 name@5480
+BH00051,BH00051,words,5433,5480,64,90,66,18,name+praise+remove,remove@5433 remove@5437 praise@5454 praise@5472 name@5480
+BH00051,BH00051,words,5437,5480,64,94,66,18,name+praise+remove,remove@5437 praise@5454 praise@5472 name@5480
+BH00117,BH00117,words,859,872,11,43,12,7,name+mim,mim@859 name@872
+BH00119,BH00119,words,1306,1319,16,24,16,37,mim+praise+remove,mim@1306 remove@1311 praise@1319
+BH00224,BH00224,words,629,673,9,30,10,5,name+praise+value,praise@629 value@657 name@673
+BH00313,BH00313,words,1638,1689,20,26,22,2,name+mim,mim@1638 remove@1646 name@1689
+BH00353,BH00353,words,930,980,14,29,15,8,name+praise+remove,praise@930 remove@962 name@980
+BH00353,BH00353,words,1111,1163,16,44,17,2,name+praise+value,praise@1111 value@1144 name@1163
+BH00404,BH00404,words,1529,1580,17,86,19,31,name+praise+remove,remove@1529 remove@1533 praise@1542 name@1580
+BH00404,BH00404,words,1533,1580,17,90,19,31,name+praise+remove,remove@1533 praise@1542 name@1580
+BH00626,BH00626,words,1037,1077,10,134,12,25,name+praise+remove,remove@1037 praise@1048 name@1077
+BH00715,BH00715,words,8,38,2,1,2,31,name+praise+remove,praise@8 name@19 remove@38
+BH00767,BH00767,words,590,601,9,90,10,4,name+praise+remove,remove@590 remove@596 praise@599 name@601
+BH00767,BH00767,words,596,601,9,96,10,4,name+praise+remove,remove@596 praise@599 name@601
+BH00768,BH00768,words,84,128,1,84,1,128,mim+praise+remove,remove@84 mim@94 praise@128
+BH00851,BH00851,words,415,455,8,13,9,6,name+mim,mim@415 remove@440 name@455
+BH00858,BH00858,words,805,838,13,37,14,16,name+praise+remove,remove@805 remove@807 remove@810 remove@814 remove@816 name@824 praise@838
+BH00858,BH00858,words,807,838,13,39,14,16,name+praise+remove,remove@807 remove@810 remove@814 remove@816 name@824 praise@838
+BH00858,BH00858,words,810,838,13,42,14,16,name+praise+remove,remove@810 remove@814 remove@816 name@824 praise@838
+BH00858,BH00858,words,814,838,13,46,14,16,name+praise+remove,remove@814 remove@816 name@824 praise@838
+BH00858,BH00858,words,816,838,13,48,14,16,name+praise+remove,remove@816 name@824 praise@838
+BH01030,BH01030,words,489,528,6,83,6,122,mim+praise+remove,mim@489 remove@490 remove@516 remove@524 praise@528
+BH01030,BH01030,words,489,540,6,83,6,134,name+mim,mim@489 remove@490 remove@516 remove@524 praise@528 name@540
+BH01030,BH01030,words,489,546,6,83,6,140,mim+praise+value,mim@489 remove@490 remove@516 remove@524 praise@528 name@540 value@546
+BH01030,BH01030,words,490,540,6,84,6,134,name+praise+remove,remove@490 remove@516 remove@524 praise@528 name@540
+BH01030,BH01030,words,516,540,6,110,6,134,name+praise+remove,remove@516 remove@524 praise@528 name@540
+BH01030,BH01030,words,524,540,6,118,6,134,name+praise+remove,remove@524 praise@528 name@540
+BH01030,BH01030,words,528,546,6,122,6,140,name+praise+value,praise@528 name@540 value@546
+BH01030,BH01030,words,528,563,6,122,6,157,name+praise+remove,praise@528 name@540 value@546 remove@563
+BH01054,BH01054,words,303,357,6,3,6,57,name+praise+value,name@303 praise@351 value@357
+BH01134,BH01134,words,30,63,2,22,2,55,mim+praise+remove,praise@30 remove@50 mim@63
+BH01196,BH01196,words,41,98,2,36,3,3,name+praise+remove,praise@41 remove@64 name@98
+BH01196,BH01196,words,341,397,8,32,11,2,name+praise+remove,praise@341 praise@370 remove@387 name@397
+BH01196,BH01196,words,370,397,10,4,11,2,name+praise+remove,praise@370 remove@387 name@397
+BH01244,BH01244,words,609,667,9,2,9,60,name+praise+remove,name@609 remove@631 remove@633 praise@667
+BH01260,BH01260,words,303,358,6,16,6,71,name+praise+value,praise@303 name@334 value@358
+BH01260,BH01260,words,303,359,6,16,6,72,name+praise+remove,praise@303 name@334 value@358 remove@359
+BH01818,BH01818,words,322,355,6,54,7,13,name+praise+value,value@322 name@344 praise@355
+BH01818,BH01818,words,344,394,7,2,8,8,name+praise+value,name@344 praise@355 value@394
+BH02075,BH02075,words,118,146,3,39,4,22,name+praise+value,value@118 praise@131 name@146
+BH02075,BH02075,words,118,177,3,39,5,2,name+praise+value,value@118 praise@131 name@146 praise@177
+BH02248,BH02248,words,8,54,2,1,2,47,mim+praise+remove,praise@8 mim@29 remove@54
+BH02298,BH02298,words,227,279,4,2,5,3,name+praise+remove,praise@227 remove@253 remove@256 remove@259 name@279
+BH02577,BH02577,words,282,318,4,94,4,130,name+praise+remove,name@282 remove@311 praise@318
+BH03141,BH03141,words,50,63,2,47,3,13,mim+praise+remove,mim@50 remove@51 praise@63
+BH03141,BH03141,words,50,66,2,47,3,16,mim+praise+value,mim@50 remove@51 praise@63 value@66
+BH03141,BH03141,words,50,68,2,47,3,18,mim+praise+remove,mim@50 remove@51 praise@63 value@66 remove@68
+BH03711,BH03711,words,171,208,3,79,4,4,name+praise+remove,remove@171 praise@201 name@208
+BH03782,BH03782,words,81,138,3,43,4,55,name+praise+remove,remove@81 name@85 remove@91 remove@103 remove@136 praise@138
+BH03782,BH03782,words,85,138,4,2,4,55,name+praise+remove,name@85 remove@91 remove@103 remove@136 praise@138
+BH04594,BH04594,words,5,64,2,2,2,61,name+praise+value,name@5 value@43 praise@64
+BH04594,BH04594,words,43,80,2,40,3,2,name+praise+value,value@43 praise@64 name@80
+BH04594,BH04594,words,64,112,2,61,3,34,name+praise+value,praise@64 name@80 value@112
