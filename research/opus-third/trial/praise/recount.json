@@ -1,0 +1,50 @@
+{
+ "documents": {
+  "AB": 10908,
+  "BB": 651,
+  "BH": 11661,
+  "Quran": 114,
+  "prayers": 10
+ },
+ "entries": {
+  "(1, 'pair')": 175,
+  "(1, 'solo')": 5818,
+  "(2, 'pair')": 175,
+  "(2, 'solo')": 5817
+ },
+ "families": {
+  "AB": {
+   "exact": 0,
+   "openings": 0,
+   "third": {}
+  },
+  "BB": {
+   "exact": 5,
+   "openings": 9,
+   "third": {
+    "-": 1,
+    "B": 1,
+    "T": 1,
+    "W": 6
+   }
+  },
+  "BH": {
+   "exact": 0,
+   "openings": 1,
+   "third": {
+    "-": 1
+   }
+  },
+  "Quran": {
+   "exact": 0,
+   "openings": 0,
+   "third": {}
+  },
+  "prayers": {
+   "exact": 0,
+   "openings": 0,
+   "third": {}
+  }
+ },
+ "spellings": 239705
+}
