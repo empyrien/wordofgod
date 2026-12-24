@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/changed-word-reading/manuscript-check/letters-instructions/">
+<meta name="description" content="The instructions for reading the detached letters of 24 chapters in photographs of INBA 3.">
+<title>Reading task: the detached letters at the head of 24 chapters of an Arabic manuscript · Word of God</title><link rel="stylesheet" href="../../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../../">Study home</a><a href="../../../../report/">Full report</a><a href="../../../../records/index.json">Data index</a><a href="../../../../research.zip">Download research</a></nav></header><main><h1>Reading task: the detached letters at the head of 24 chapters of an Arabic manuscript</h1>
+<p>You are an independent reader. The manuscript is a long Arabic work in 111 chapters. Each chapter opens the same way: a heading line with the chapter&#39;s name; the invocation «بسم الله الرحمن الرحيم» (often inside the heading line); then one verse quoted from the Qur&#39;an&#39;s Sura of Joseph; then, in most chapters, a short group of detached letters like the ones that open some suras of the Qur&#39;an (for example «الم» or «كهيعص»); then the chapter&#39;s own rhymed prose. Your job is to read the detached letters of 24 chapters in photographs of the manuscript and report exactly which letters the scribe wrote.</p>
+<p>For each chapter two readings are offered, labelled A and B in random order. They come from two printed or typed texts that disagree; you are not told which is which, and it does not matter. Either, both or neither may match the manuscript. Report only what you see in the ink. Nobody needs a particular answer.</p>
+<h2>The manuscript</h2>
+<ul>
+<li>A clear naskh hand, about 25 lines to a page, written right to left, with few vowel signs.</li>
+<li>Verses end with a small divider mark like a tiny «ه» or ring. The detached letters usually stand between two such dividers: one after the Joseph verse, one after the letters. The divider is not a letter; do not transcribe it as «ه».</li>
+<li>The detached letters are written joined together as one group, like a word, and often have a horizontal stroke or a wavy madda sign above them. A long vowel sign or stroke above the group is not a letter. Note it, but do not count it as a letter.</li>
+<li>Dots matter: ع / غ, ف / ق, ص / ض, ط / ظ, ر / ز, س / ش, ح / خ / ج differ only by dots. Look closely for dots above and below, and say when you cannot tell.</li>
+<li>The scribe sometimes writes the letter name out, so a group can end in an extra alif (for example «را» for the letter rā&#39;). Report the alif if it is written.</li>
+</ul>
+<h2>How to look</h2>
+<ul>
+<li>Render pages or parts of pages with this command (one line):
+<code>render inba3-facsimile.pdf &lt;PDF page&gt; &lt;out.png&gt; &lt;scale&gt; &lt;x0&gt; &lt;y0&gt; &lt;x1&gt; &lt;y1&gt;</code>
+where x0 y0 x1 y1 are fractions of the page from its top-left corner. Scale 14 gives an overview of a whole text block; scale 30 a readable band of several lines; scale 60–80 a tight crop of one or two lines. On even PDF pages the text block is on the right half of the photograph (x about 0.40–0.87), on odd PDF pages on the left (x about 0.12–0.68); the block runs from about y 0.05 to y 0.92.</li>
+<li>The written page number given for each chapter comes from a typed edition&#39;s page marks and can be off: the chapter heading may stand on the page before or after. Find the heading first (it is written larger or bolder, begins with «سورة», and usually ends with the words «اثنتان واربعون آية»). A heading can share a line with the last words of the chapter before it.</li>
+<li>Then find the end of the Joseph verse using the words given, and make a tight crop (scale 60–80) of the letters with a little of the text on both sides. Decide from the tight crop.</li>
+<li>Write your images under the zoom folder named in your assignment (create it if needed). Use the Read tool to look at images.</li>
+</ul>
+<h2>What to record</h2>
+<p>For every chapter on the list:</p>
+<ul>
+<li><code>letters</code>: the detached letters as you read them, in order, as separate letters with spaces between them (for example <code>ا ل م ر ا</code>). Use <code>?</code> for a letter you cannot identify. If there are no detached letters there at all, write an empty string.</li>
+<li><code>reading</code>: <code>A</code> if the manuscript&#39;s letters are exactly reading A, <code>B</code> if exactly reading B, <code>neither</code> if they are something else, <code>unclear</code> if you cannot decide or could not find the place.</li>
+<li><code>signs</code>: any stroke, madda or other sign above or below the group, and the dots you could or could not see.</li>
+</ul>
+<p>Do not use what you know of the Qur&#39;an&#39;s own letter groups to decide what &quot;should&quot; be there: this work has groups that the Qur&#39;an does not have. Decide from the ink. Do not look at any file other than these instructions and manuscript images you render yourself; other files in that work folder hold other people&#39;s answers, and looking at them would spoil the study. Do not use the web.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path given in your assignment, in this form, and nothing else in that file:</p>
+<pre><code class="language-json">{
+  &quot;reader&quot;: &quot;your reader label&quot;,
+  &quot;places&quot;: [
+    {&quot;id&quot;: &quot;c010&quot;, &quot;letters&quot;: &quot;ا ل م ع&quot;, &quot;reading&quot;: &quot;A&quot;, &quot;signs&quot;: &quot;a horizontal stroke above the group; no dot above the last letter&quot;, &quot;where&quot;: &quot;written page 17, line 9, middle&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;note&quot;: &quot;&quot;}
+  ]
+}
+</code></pre>
+<p><code>places</code> must contain every id exactly once. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Then reply with a short plain-text summary: your answer for each chapter and which were hardest.</p>
+<h2>The chapters</h2>
+<ul>
+<li><strong>c010</strong>: chapter 10, headed «سورة العمآء» in the typed edition; written page 17 (PDF page 21).
+The verse before the letters ends: «تَكُونُوا مِنْ بَعْدِهِ قَوْمًا صَالِحِينَ»
+Reading A: «المغ»
+Reading B: «المع»
+The text after the letters begins: «ذكر اللّه الأَكبر في ذكر»</li>
+<li><strong>c013</strong>: chapter 13, headed «سورة الفردوس» in the typed edition; written page 21 (PDF page 25).
+The verse before the letters ends: «يَلْعَبْ وَ إِنَّا لَهُ لَحَافِظُونَ»
+Reading A: «طهسم»
+Reading B: «طهم»
+The text after the letters begins: «تبارك الّذي لا إِله إِلَّا»</li>
+<li><strong>c017</strong>: chapter 17, headed «سورة الباب» in the typed edition; written page 28 (PDF page 32).
+The verse before the letters ends: «وَ جَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ»
+Reading A: «المعرآ»
+Reading B: «المعر»
+The text after the letters begins: «ذَلِكَ الكِتَابُ لَا رَيْبَ فِيْهِ»</li>
+<li><strong>c018</strong>: chapter 18, headed «سورة الصّراط» in the typed edition; written page 30 (PDF page 34).
+The verse before the letters ends: «لَنَا وَ لَوْ كُنَّا صَادِقِينَ»
+Reading A: «كهيعسن»
+Reading B: «كهيص»
+The text after the letters begins: «الحمد للّه الّذي قد خلق»</li>
+<li><strong>c019</strong>: chapter 19, headed «سورة السّينآء» in the typed edition; written page 31 (PDF page 35).
+The verse before the letters ends: «اللَّهُ الْمُسْتَعَانُ عَلَي مَا تَصِفُونَ»
+Reading A: «المرا»
+Reading B: «المر»
+The text after the letters begins: «اسمع ندآء ربّك عَلَي جبل»</li>
+<li><strong>c022</strong>: chapter 22, headed «سورة المآء» in the typed edition; written page 36 (PDF page 40).
+The verse before the letters ends: «لَكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ»
+Reading A: «طظل»
+Reading B: «(no letters at all: the text runs straight on)»
+The text after the letters begins: «اللّه الّذي لا إِله إِلَّا»</li>
+<li><strong>c026</strong>: chapter 26, headed «سورة الحلّ» in the typed edition; written page 43 (PDF page 47).
+The verse before the letters ends: «أَنْ يُسْجَنَ أَو عَذَابٌ أَلِيمٌ»
+Reading A: «الرا»
+Reading B: «الر»
+The text after the letters begins: «اللّه الّذي لا إِله إِلَّا»</li>
+<li><strong>c032</strong>: chapter 32, headed «سورة الحيّ» in the typed edition; written page 58 (PDF page 64).
+The verse before the letters ends: «إِنْ هَذَا إِلَّا مَلَكٌ كَرِيمٌ»
+Reading A: «كهيعص»
+Reading B: «كهيعق»
+The text after the letters begins: «ذكر قدرة اللّه في الكلمة»</li>
+<li><strong>c034</strong>: chapter 34, headed «سورة الإشارة» in the typed edition; written page 62 (PDF page 60).
+The verse before the letters ends: «إِلَيْهِنَّ وَ أَكُنْ مِنَ الْجَاهِلِينَ»
+Reading A: «حمرا»
+Reading B: «حمر»
+The text after the letters begins: «الحمد للّه الّذي قد أَنزل»</li>
+<li><strong>c037</strong>: chapter 37, headed «سورة التّعبير» in the typed edition; written page 67 (PDF page 71).
+The verse before the letters ends: «بِتَأْوِيلِهِ إِنَّا نَرَاكَ مِنَ الْمُحْسِنِينَ»
+Reading A: «قعسن»
+Reading B: «فعسن»
+The text after the letters begins: «الحمد للّه الّذي أَنزل عَلَي»</li>
+<li><strong>c040</strong>: chapter 40, headed «سورة الإنسان» in the typed edition; written page 73 (PDF page 77).
+The verse before the letters ends: «خَيْرٌ أَمِ اللَّهُ الْوَاحِدُ القَهَّارُ»
+Reading A: «طمه»
+Reading B: «طه»
+The text after the letters begins: «ذكر اللّه ربّكم الّذي لا»</li>
+<li><strong>c042</strong>: chapter 42, headed «سورة العهد» in the typed edition; written page 77 (PDF page 81).
+The verse before the letters ends: «قُضِيَ الأَمر الَّذِي فِيهِ تَستَفِتيَانِ»
+Reading A: «المرا»
+Reading B: «الرا»
+The text after the letters begins: «اللّه قد أَنزل الكتاب من»</li>
+<li><strong>c044</strong>: chapter 44, headed «سورة الرّؤيآء» in the typed edition; written page 81 (PDF page 85).
+The verse before the letters ends: «رُؤْيَايَ إِنْ كُنْتُمْ لِلرُّؤْيَا تَعبَرَونَ»
+Reading A: «طمرا»
+Reading B: «طمس»
+The text after the letters begins: «الحمد للّه الّذي قد نزّل»</li>
+<li><strong>c047</strong>: chapter 47, headed «سورة الحجّة» in the typed edition; written page 86 (PDF page 90).
+The verse before the letters ends: «أَرْجِعُ إِلَي النَّاسِ لَعَلَّهُمْ يَعْلَمُونَ»
+Reading A: «المعصر»
+Reading B: «المعصرآ»
+The text after the letters begins: «اللّه قد أَوْحَي إِلَيَّ أَنَّ»</li>
+<li><strong>c053</strong>: chapter 53, headed «سورة الصّبر» in the typed edition; written page 102 (PDF page 106).
+The verse before the letters ends: «اللَّهَ لَا يَهْدِي كَيْدَ الْخَائِنِينَ»
+Reading A: «كهسم»
+Reading B: «كهم»
+The text after the letters begins: «ذكر وجه ربّك الّذي لا»</li>
+<li><strong>c055</strong>: chapter 55, headed «سورة الرّكن» in the typed edition; written page 108 (PDF page 112).
+The verse before the letters ends: «إِنَّكَ الْيَوْمَ لَدَيْنَا مَكِينٌ أَمِينٌ»
+Reading A: «كهعغ»
+Reading B: «كهمغ»
+The text after the letters begins: «إِنَّا نحن قد أرسلناك بالحقّ»</li>
+<li><strong>c070</strong>: chapter 70, headed «سورة القسط» in the typed edition; written page 141 (PDF page 145).
+The verse before the letters ends: «فَلَا تَبْتَئِسْ بِمَا كَانُواْ يَعْمَلُونَ»
+Reading A: «الم»
+Reading B: «المر»
+The text after the letters begins: «ذَلِكَ الكِتَابُ لَا رَيْبَ فِيْهِ»</li>
+<li><strong>c075</strong>: chapter 75, headed «سورة الشّمس» in the typed edition; written page 152 (PDF page 156).
+The verse before the letters ends: «فَمَا جَزَاؤُهُ إِنْ كُنْتُمْ كَاذِبِينَ»
+Reading A: «المرا»
+Reading B: «المر»
+The text after the letters begins: «اللّه الّذي لا إِله إِلَّا»</li>
+<li><strong>c076</strong>: chapter 76, headed «سورة الورقة» in the typed edition; written page 153 (PDF page 157).
+The verse before the letters ends: «فَهُوَ جَزَاؤُهُ كَذَلِكَ نَجْزِي الظَّالِمِينَ»
+Reading A: «حمرا»
+Reading B: «حمر»
+The text after the letters begins: «قل يا أَهل المُلْكِ اسمعوا»</li>
+<li><strong>c084</strong>: chapter 84, headed «سورة الإِسم» in the typed edition; written page 168 (PDF page 172).
+The verse before the letters ends: «عَيْنَاهُ مِنَ الْحُزْنِ فَهُوَ كَظِيمٌ»
+Reading A: «المر»
+Reading B: «المرآ»
+The text after the letters begins: «تِلْكَ آيَاتُ الكِتَابِ مِنْ لَدُنْ»</li>
+<li><strong>c086</strong>: chapter 86, headed «سورة الطّير» in the typed edition; written page 172 (PDF page 176).
+The verse before the letters ends: «مِنَ اللَّهِ مَا لَا تَعْلَمُونَ»
+Reading A: «الرآ»
+Reading B: «الر»
+The text after the letters begins: «هذا كتاب أَنزلناه بالحقّ لِتَخْرُجَ»</li>
+<li><strong>c087</strong>: chapter 87, headed «سورة النّبأ» in the typed edition; written page 175 (PDF page 179).
+The verse before the letters ends: «رَوْحِ اللَّهِ إِلَّا الْقَوْمُ الكَافِروُنَ»
+Reading A: «المرا»
+Reading B: «الر»
+The text after the letters begins: «يا أَيُّها الكلمة الأَكبر اللّه»</li>
+<li><strong>c091</strong>: chapter 91, headed «سورة التّربيع» in the typed edition; written page 184 (PDF page 188).
+The verse before the letters ends: «عَلَيْنَا وَ إِنْ كُنَّا لَخَاطِئِينَ»
+Reading A: «المرا»
+Reading B: «الر»
+The text after the letters begins: «اللّه لا إِله إِلَّا هو»</li>
+<li><strong>c099</strong>: chapter 99, headed «سورة الجهاد» in the typed edition; written page 202 (PDF page 206).
+The verse before the letters ends: «رَبِّي إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ»
+Reading A: «المرآ»
+Reading B: «المر»
+The text after the letters begins: «يا أَهل الأَرض لا تقولوا»</li>
+</ul>
+</main>
+<footer><a href="../../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
