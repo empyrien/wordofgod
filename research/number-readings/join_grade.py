@@ -18,7 +18,7 @@ def review(panel,out):
         for field in ("whole","tail"):
             t[field+"_clear"]=sum(apply_grade(r,field,"Y")for r in u)
             t[field+"_possible"]=sum(apply_grade(r,field,"YU")for r in u)
-            t[field+"_one_clear"]=sum("Y"in (r[field+"1"],r[field+"2"])for r in u)
+            t[field+"_one_clear"]=sum(any(r[field+str(i)]=="Y" for i in range(1,r["votes"]+1))for r in u)
         groups.append(t)
     save(out/"summary.csv",groups)
     if panel=="join":
