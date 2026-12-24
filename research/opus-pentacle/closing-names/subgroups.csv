@@ -1,0 +1,115 @@
+source,column,scope,kind,number,positions,n,good,pairs,reverse,lis,reverse_lis,increasing,consecutive,tail,permutations,p,qualifies
+PI,noun,all,unit,1,6 9,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,noun,early,unit,1,6 9,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,all,unit,1,3 2 6 17 15 19 7 9 10 11 8 4,12,37,66,29,6,5,4,2,152888031,479001600,0.319180627,0
+PI,closing_1,all,unit,2,21 20 24 33 29 37 31 36,8,23,28,5,5,2,3,0,628,40320,0.0155753968,0
+PI,closing_1,all,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+PI,closing_1,all,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,all,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,all,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,all,unit,10,189 190 186,3,1,3,2,2,2,2,1,5,6,0.8333333333,0
+PI,closing_1,all,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,all,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,all,gate,2,2 21 116,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,all,gate,6,6 158,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,all,gate,7,273 7 102,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,all,gate,8,46 8,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,all,gate,10,10 29 48,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,all,gate,11,49 163 11,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,all,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,all,gate,15,15 186 224,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,all,gate,17,17 131 36,3,2,3,1,2,2,2,0,3,6,0.5,0
+PI,closing_1,all,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,all,gate,19,19 190,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,early,unit,1,3 2 6 7 9 10 8 4,8,20,28,8,5,3,5,2,3606,40320,0.0894345238,0
+PI,closing_1,later,unit,1,17 15 19 11,4,2,6,4,2,3,2,0,20,24,0.8333333333,0
+PI,closing_1,later,unit,2,21 20 24 33 29 37 31 36,8,23,28,5,5,2,3,0,628,40320,0.0155753968,0
+PI,closing_1,later,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+PI,closing_1,later,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,later,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,later,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,later,unit,10,189 190 186,3,1,3,2,2,2,2,1,5,6,0.8333333333,0
+PI,closing_1,later,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,later,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,later,gate,2,21 116,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,later,gate,7,273 102,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,later,gate,10,29 48,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,later,gate,11,49 163 11,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,later,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,later,gate,15,15 186 224,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,later,gate,17,17 131 36,3,2,3,1,2,2,2,0,3,6,0.5,0
+PI,closing_1,later,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+PI,closing_1,later,gate,19,19 190,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,unit,2,21 20 24 29 37 31 36,7,18,21,3,5,2,4,0,76,5040,0.0150793651,0
+PI,closing_1,restricted,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+PI,closing_1,restricted,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,restricted,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,restricted,unit,10,189 190,2,1,1,0,2,1,2,1,1,2,0.5,0
+PI,closing_1,restricted,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,2,21 116,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,7,273 102,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,restricted,gate,10,29 48,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,11,49 163,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+PI,closing_1,restricted,gate,15,15 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+PI,closing_1,restricted,gate,17,131 36,2,0,1,1,1,2,1,0,2,2,1.0,0
+PI,closing_1,restricted,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,noun,all,unit,1,6 9,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,noun,early,unit,1,6 9,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,all,unit,1,3 2 6 17 15 19 7 9 10 11 8 4,12,37,66,29,6,5,4,2,152888031,479001600,0.319180627,0
+page,closing_1,all,unit,2,21 20 24 33 29 37 31 36,8,23,28,5,5,2,3,0,628,40320,0.0155753968,0
+page,closing_1,all,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+page,closing_1,all,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,all,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,all,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,all,unit,10,189 190 186,3,1,3,2,2,2,2,1,5,6,0.8333333333,0
+page,closing_1,all,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,all,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,all,gate,2,2 21 116,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,all,gate,6,6 158,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,all,gate,7,273 7 102,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,all,gate,8,46 8,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,all,gate,10,10 29 48,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,all,gate,11,49 163 11,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,all,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,all,gate,15,15 186 224,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,all,gate,17,17 131 36,3,2,3,1,2,2,2,0,3,6,0.5,0
+page,closing_1,all,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,all,gate,19,19 190,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,early,unit,1,3 2 6 7 9 10 8 4,8,20,28,8,5,3,5,2,3606,40320,0.0894345238,0
+page,closing_1,later,unit,1,17 15 19 11,4,2,6,4,2,3,2,0,20,24,0.8333333333,0
+page,closing_1,later,unit,2,21 20 24 33 29 37 31 36,8,23,28,5,5,2,3,0,628,40320,0.0155753968,0
+page,closing_1,later,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+page,closing_1,later,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,later,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,later,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,later,unit,10,189 190 186,3,1,3,2,2,2,2,1,5,6,0.8333333333,0
+page,closing_1,later,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,later,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,later,gate,2,21 116,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,later,gate,7,273 102,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,later,gate,10,29 48,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,later,gate,11,49 163 11,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,later,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,later,gate,15,15 186 224,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,later,gate,17,17 131 36,3,2,3,1,2,2,2,0,3,6,0.5,0
+page,closing_1,later,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
+page,closing_1,later,gate,19,19 190,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,unit,2,21 20 24 29 37 31 36,7,18,21,3,5,2,4,0,76,5040,0.0150793651,0
+page,closing_1,restricted,unit,3,50 49 46 48,4,1,6,5,2,3,2,0,23,24,0.9583333333,0
+page,closing_1,restricted,unit,7,131 116,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,restricted,unit,8,145 151,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,unit,9,163 158,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,restricted,unit,10,189 190,2,1,1,0,2,1,2,1,1,2,0.5,0
+page,closing_1,restricted,unit,12,210 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,1,20 210,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,2,21 116,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,7,273 102,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,restricted,gate,10,29 48,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,11,49 163,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,12,50 145 31,3,1,3,2,2,2,2,0,5,6,0.8333333333,0
+page,closing_1,restricted,gate,15,15 224,2,1,1,0,2,1,2,0,1,2,0.5,0
+page,closing_1,restricted,gate,17,131 36,2,0,1,1,1,2,1,0,2,2,1.0,0
+page,closing_1,restricted,gate,18,37 151 189,3,3,3,0,3,1,3,0,1,6,0.1666666667,0
