@@ -5,11 +5,11 @@ from shutil import copyfile
 import subprocess
 import argparse
 import sys
-from after import HERE
+from after import HERE, load, h
 from after_replay import check
 
 
-def replay(raw,vol,collection,panels):
+def replay(raw,vol,collection,panels,editions=None):
     with TemporaryDirectory(prefix="words-first-")as td:
         tmp=Path(td)
         count=0
@@ -67,12 +67,64 @@ def replay(raw,vol,collection,panels):
             count+=1
             run("whole_read",raw,tmp/"whole-read",tmp/"new-cards")
             compare("whole-read")
+            run("whole_grade","whole",tmp/"whole-counts")
+            run("whole_editions",raw,vol.parent/"volumes",tmp/"whole-editions")
+            run("whole_ends","make",raw,tmp/"whole-ends",tmp/"end-hidden")
+            run("whole_ends","count",tmp/"whole-ends-review")
+            compare("whole-counts","whole-editions","whole-ends","whole-ends-review")
+        if "opus" in panels:
+            d=tmp/"opus-sample"
+            run("opus_draw",raw,d,tmp/"opus-writer")
+            for f in ("checks.csv","east.psv","west.psv"):
+                copyfile(HERE/"opus-sample"/f,d/f)
+            run("opus_freeze",raw,d)
+            compare("opus-sample")
+            run("first_scan",raw,d,tmp/"opus-lookup")
+            compare("opus-lookup")
+            run("audit_first",collection,d,tmp/"opus-crosscheck.csv")
+            check(HERE/"opus-crosscheck.csv",tmp/"opus-crosscheck.csv")
+            check(tmp/"opus-lookup/expected.csv",tmp/"opus-crosscheck.csv")
+            count+=1
+            run("whole_read",raw,tmp/"opus-read",tmp/"opus-cards","opus")
+            run("whole_grade","opus",tmp/"opus-counts")
+            compare("opus-read","opus-counts")
+        if "joins" in panels:
+            run("join_second",raw,tmp/"first-join",tmp/"joined")
+            run("join_opus",raw,tmp/"first-join-opus",tmp/"extra")
+            run("mineral_check",raw,tmp,tmp)
+            compare("first-join","first-join-opus","first-mineral","first-syntax")
+            for k in ("join","mineral","syntax"):
+                run("join_grade",k,tmp/f"first-{k}-review")
+                compare(f"first-{k}-review")
+            if editions:
+                run("join_editions",raw,editions,tmp/"first-witness")
+                compare("first-witness")
+            else:
+                print("Alternate transcriptions skipped. Pass --editions DIRECTORY.")
+            consult=HERE/"first-consult"
+            packets={a["reader"]:a["digest"]for k in ("first-opus","first-join-opus")
+                     for a in load(HERE/k/"packets.csv")}
+            for row in load(consult/"checks.csv"):
+                k=row["assignment"]
+                if k in packets:
+                    assert row["request"]==packets[k]
+                else:
+                    assert row["request"]==h((consult/f"{k}-prompt.txt").read_text())
+                if row["answer"]:
+                    assert row["status"]=="end_turn"
+                    assert row["answer"]==h((consult/f"{k}.md").read_text())
+                else:
+                    assert row["status"]=="refusal" and not row["received"]
+            print("Claude consultation records verified.")
         print(count,"files verified.")
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("raw","volume","collection"):p.add_argument(k,type=Path)
-    p.add_argument("--panels",nargs="+",choices=("first","whole"),default=["first","whole"])
+    panels=("first","whole","opus","joins")
+    p.add_argument("--panels",nargs="+",choices=panels,default=list(panels))
+    p.add_argument("--editions",type=Path)
     a=p.parse_args()
-    replay(a.raw.resolve(),a.volume.resolve(),a.collection.resolve(),a.panels)
+    replay(a.raw.resolve(),a.volume.resolve(),a.collection.resolve(),a.panels,
+           a.editions.resolve() if a.editions else None)
