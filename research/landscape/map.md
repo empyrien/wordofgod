@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**273 series · 1,702 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**274 series · 1,716 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 212 |
-| No reliable support | 510 |
-| Inconclusive | 246 |
+| No reliable support | 511 |
+| Inconclusive | 250 |
 | Could not test | 91 |
 | Reported only | 5 |
-| Observed | 638 |
+| Observed | 647 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -74,6 +74,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [250](../test-register.md#the-land-its-righteousness-and-the-lord) | 6 | In 25,075 complete pairs of adjacent calls, only the initiating Syria and Bethlehem pair reverses the first content word and repeats the fourth. | [250.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/land-and-lord/tests.md) |
 | [256](../test-register.md#from-two-lights-to-fires) | 4 | The precise slot-six exchange is visible in three copies. The fixed local search in Bahá’u’lláh yielded zero eligible pairs after its one count cue. | [256.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-lights-and-fires/README.md) |
 | [261](../test-register.md#a-letter-worth-two-and-a-rule-for-placing-forty) | 4 | Four manuscripts support bāʾ in both disputed places, giving 1, 2, 4, 8. Rashtí also tells the reader where to put mīm. | [261.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/from-alif-to-ha/pages.md) |
+| [274](../test-register.md#can-changing-only-the-dots-sustain-a-second-reading) | 14 | Two correct continuations shared one formula. A variant in one reference word reversed the gain for one of them. The real shapes had no reading advantage. | [274.12](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md) |
 
 ## What does a passage explicitly tell a reader to do?
 

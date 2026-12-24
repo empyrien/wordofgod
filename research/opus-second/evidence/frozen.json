@@ -1,0 +1,60 @@
+{
+ "plan": {
+  "average": 5,
+  "beat": 95,
+  "controls": 99,
+  "decisive_length": 24,
+  "decisive_share": 0.8,
+  "far": [
+   100,
+   300
+  ],
+  "genuine_least": 6,
+  "leave_out": 3,
+  "lengths": [
+   8,
+   12,
+   16,
+   24,
+   32
+  ],
+  "near": 12,
+  "near_families": 100,
+  "near_pairs": 200,
+  "next": 8,
+  "orders": 999,
+  "others": 999,
+  "others_least": 199,
+  "others_per_family": 20,
+  "planted": 20,
+  "planted_families": 2,
+  "planted_found": 18,
+  "planted_words": 16,
+  "pool": 5000,
+  "prayer": {
+   "first": 5,
+   "last": 324,
+   "pin": "BB00432",
+   "words": 331
+  },
+  "rare": 0.01,
+  "record": 400,
+  "sets": 8,
+  "stretches": 1000
+ },
+ "seed": 20261222,
+ "sha256": {
+  "commentary.py": "b648fc7603cf96cc91a068e337742c2a36c872c4457c0934a12925895b4b7d7e",
+  "components.csv": "561a05168e9da0f65ef91537292abed488c54b4b788ad68b11388b16a587c648",
+  "corpus.py": "f790655c60d77bfa8ada925bf6883b657581f5149b4a4df541f25d53df434122",
+  "coverage.csv": "866c17883611686d209f65cff4c59815559019c45e5e83b030b51af5769cb627",
+  "inventory.py": "630fe11a6ca6a4971bb9b020cc5c5a72316cd7ac3659a151d175a7f6a9d35274",
+  "packet.py": "ec4836050c2557781d4d35023fbe895ccd9881c9208bfcc9210bc0169125bc0c",
+  "predict.py": "fbba9550ea4f448c588b67022bf11a20f2a20886ffc763f35c27f2855cb37adb",
+  "rule.py": "85e6df928704c0a84ed0eb1bc34ee80d5cd258db4265beb58d586aa721dac363",
+  "snapshot.json": "540166d5a15bca3dedceebf28365c79ea5abb9fd7b4b1199f08f24938ef9edc3",
+  "stage.py": "bf73c40f6edacd14d44d2de345e5d29d87fdb58e43147e37516201c63c13de78",
+  "study.py": "1250fc29b61cd0256092855b3068982f67896a2fce1613cea5c19faccfb3e4f0"
+ },
+ "synthetic": false
+}

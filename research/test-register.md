@@ -11143,3 +11143,91 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## Can changing only the dots sustain a second reading?
+
+An Opus study with a separate audit. The new question is whether the same shapes can sustain a coherent reading. Changing points and composing dotless texts are attested practices. The follow-up reuses the discovery material.
+
+### [Do the 320 words of the Báb’s dotless prayer BB00432 sustain a second reading by changing points?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md)
+
+- **No eligible positive score in the specified body.** The original word positions 5–324 agree with the existing boundary. Removing 50 separate conjunctions leaves 270 tokens. Only nine of 211 longer tokens permit a different established lexical form.
+- **Statistical significance** · Rank 1.00 against 999 stretches, also 1.00 after Holm adjustment. Score 0. Calibration for second readings fell below the predeclared sensitivity floor.
+- **Previously known?** A known prayer and an experimental reading rule. The dotless construction is attested. The suggestion of a further reading is separate.
+
+### [Is the highest scoring alternate pointing of a paragraph exceptional among 99 alternative letter groupings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md)
+
+- **Eight controls scored at least as high.** The strongest real interval came from BB00005. Its end was selected with the entire interval visible. The comparison panel has 1,845,076 words against 3,794,081 in the search.
+- **Statistical significance** · Rank .09, Holm .27, unequal comparison sizes and low sensitivity. Maximum 107.605552. Under the other stated way of treating four different lexical changes the paragraph drops out.
+- **Previously known?** A new application of an established literary device. Claude Code Opus 5.6 proposed the procedure. Historical examples of changing points are reviewed separately.
+
+### [Does keeping the actual letter shapes yield more first crossings than matched invented groupings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md)
+
+- **An apparent excess failed adjustment and depended on grammatical substitutions.** The real groupings gave 75 crossings in 30 families after 63 set phrases and five repeats were excluded. The Báb accounted for 66 and Bahá’u’lláh for nine.
+- **Statistical significance** · Rank .04 in the four-test family, Holm .16. The groupings are constructed comparisons.. Three controls produced 100, 105 and 139 crossings. The other 96 yielded nine or fewer. The sensitivity check failed.
+- **Previously known?** Previously examined texts under a new rule. Crossings measure transitions between familiar words. Whether a fragment reads is a separate question.
+
+### [Do lexical alternatives sharing the same letter shapes occur unusually close together?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md)
+
+- **The proximity ratio did not exceed most comparisons.** The planned unit is a distinct pair in a family in a distance class. Near means within 12 places in a paragraph. Far means 100–300 places apart in the same record.
+- **Statistical significance** · Rank .76, Holm 1.00. 870 near and 4,433 far in the discovery search. 525 families had a near pair. The comparison author’s ratio was higher.
+- **Previously known?** Follows known variant readings and historical wordplay. An independent implementation reproduced all 100 sets of family counts. Two alternative ways of counting are descriptive.
+
+### [How sensitive is the threshold to ordinary excerpts and planted readings?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/evidence/calibration.json)
+
+- **The procedure missed too much ordinary prose to draw a general negative conclusion.** The predeclared requirement was at least 800 of 1,000 ordinary 24-word excerpts and 18 of 20 planted double readings.
+- **Statistical significance** · Calibration, with five lengths and a separate synthetic positive control. 558 of 1,000 at 24 words and 696 of 1,000 at 32. No tested length reached 80%. The program recovered 18 of 20 planted examples.
+- **Previously known?** Planned control. Surrogate prose tests this detector under specific assumptions. It gives no general bound on unknown wording.
+
+### [Is the apparent excess robust when no grammatical replacements are allowed under any grouping?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md)
+
+- **One different crossing remains, with 61 controls equalling or exceeding it.** The real grouping can change a verb prefix among ي, ت and ن. The contrast controls exclude such pairs. Recomputing the optimum without grammatical changes removes an important difference in opportunity.
+- **Statistical significance** · Prespecified diagnostic triggered by the unadjusted count rank. 465 of 782 real changes were classified as grammatical against 1,927 of 6,376 control changes. The maximum fell to 57.155416, exceeded or tied by 17 controls.
+- **Previously known?** Pre-run supervisory check. The mechanical affix rule cannot settle the morphology of each word. This diagnostic does not replace the original test.
+
+### [What happens when all 99 comparisons can make exactly the same grammatical changes?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md)
+
+- **The paragraph count became much less exceptional, but the family count remained high.** The new comparison gives every grouping the real grammatical options and keeps its own lexical ones. It works before filtering set phrases or repeated readings. It does not reproduce the selection of 75.
+- **Statistical significance** · Descriptive after the original test. No new p-value.. With 143 real paragraphs, 0 then 22 controls reached that count. For 39 families it was 3 then 3. For the nine Bahá’u’lláh paragraphs it was 3 then 5.
+- **Previously known?** Post-score diagnostic of a known issue. The merged options need not correspond to any single letter map. The count of distinct families still needs an explanation.
+
+### [Can readers agree on a specific claim in the original masked sample and follow it into the next eight words?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/availability.md)
+
+- **No primary judgments were returned.** Two isolated readers each received 78 excerpts across 26 sets. Both reported their responses were stopped by a classifier. No scores or explanations could be used.
+- **Statistical significance** · Missing, including all eight ordinary control passages. The independent reconstruction reproduced all six packet files. No reading or continuation outcome can be inferred from that check.
+- **Previously known?** Primary reading, unassessed. The separate descriptive follow-up withheld entire sets overlapping this material. It cannot replace this sample.
+
+### [Do five very close parallels of the same invocation also agree with the photographed text?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/spelling.md)
+
+- **An unusual particle in two successive sixteenth gates does not survive in Princeton 30.** The inventory contains two examples of يا before يفوت in 213 instances of a specified frame. The IV.16 and V.16 sites both read لا in the photographs. A separate question concerning the placement of a dot is unresolved.
+- **Statistical significance** · Source check only. The apparent alignment by gate was noticed during review.. Three of five particle readings agree. Five additional readings in other scan series cover three of the places. No frozen substitution, count or score was changed.
+- **Previously known?** Post hoc check of a parallel wording in the Báb’s Book of Names. The scans have not been established as independent. Identifying the exemplar and a human collation remain open.
+
+### [Does the real alphabet provide more readable fragments than the invented comparisons in the separate follow-up?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md)
+
+- **Three of eight real proposals and four of nine invented proposals met the reading criterion.** In the eight complete comparisons the invented group still had four. All nine available genuine controls passed. Two real and one invented continuation were offered, all three picked correctly by both readers.
+- **Statistical significance** · Descriptive only. No group passed a new statistical test.. Two masked readers assessed three orders each. A third session compared the assertions. Six of 32 sets were withheld for overlap, including one real Bahá’u’lláh case and the entire restricted sample.
+- **Previously known?** Supplement chosen after the scores and before primary answers. All three sessions used the same model. The real continuations share a formula. A correct choice can coexist with an explanation relying on a changed word.
+
+### [Did the two real continuations depend on different parts of their Tablets?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md)
+
+- **The same twelve retained words supply nearly all the score twice.** BH01421 ¶5 and BH02713 ¶3 share a formula. The program proposes the same changes in both. No other pair of the eight assessed real examples overlaps this much.
+- **Statistical significance** · Post hoc dependency check. Internal joins alone supplied 22.242 of 22.141 and 23.378 points. The source formula occurs in eight families. There was no instance of the complete proposed variant in the discovery panel.
+- **Previously known?** A repeated devotional formula. The internal score contribution is not a separate eligible result. Repeated wording can span otherwise distinct families.
+
+### [Can one variant in the Báb’s Book of Names affect the score across a join in BH02713?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md)
+
+- **A photographed alternative in BB00003 reverses the gain for a continuation in a different text.** In BB00003 ¶1037 word 20 the catalogue and Princeton 30 image 138 have غلام. Bayanic A305 and F400 appear to give علام. A masked check of nine image regions agreed on all three targets and the six comparisons.
+- **Statistical significance** · A selected source sensitivity analysis, with no chance claim. With just the latter spelling in the reference counts, the F11 first score stayed above 22. Gain for the fixed next eight words changed from +2.548826 to −3.451176. Optimizing again changed the next word from الغيوب to العيوب.
+- **Previously known?** A check of how the scoring procedure uses different witnesses. This does not establish an original spelling, textual dependence between authors or a new reading. The photos are of the reference passage. The two target Tablets still need direct collation.
+
+### [Which other families have a decisive influence on the three scored continuations?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md)
+
+- **Only omitting the BB00003 family made the F11 continuation gain nonpositive.** Of the same 8,040 additional family omissions, only BH00310 lowered the F11 opening below 22. Its important join is confirmed in INBA 42 with the conjunction in place. The other two examples kept their continuation signs.
+- **Statistical significance** · A leave-one-family-out check on selected readings. 24,120 recomputations of the fixed first part and continuation, with five-family word eligibility in every condition. No omission is an independent random trial.
+- **Previously known?** Diagnostic prompted by reading comments. The two decisive families affect different transitions. One shows a spelling dependency, the other ordinary clause reuse.
+
+### [Why did three of the 99 invented letter groupings give so many passages?](https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/mechanics.md)
+
+- **Isolating final ه from its partners reduced 344 passages to four.** The control alphabets 11, 16 and 28 allowed switching ك and ه at word ends. Giving the link alone produced 17. Grouping many root letters gave 6, 3 and 3. Joining ه to ي gave 18, 11 and 16.
+- **Statistical significance** · Post hoc explanation on the same groupings. Five expectations met and one unresolved.. 340 of 344 retained passages actually used the direct swap. The nine most widely covering phrases per map left 101, 67 and 70 passages uncovered.
+- **Previously known?** Claude Code follow-up on the original control design. Final-letter choices can mimic pronoun changes. These particular shapes are not interchangeable under the real alphabet. The intervention does not establish a grammatical role for every word.

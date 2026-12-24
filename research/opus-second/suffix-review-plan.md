@@ -1,0 +1,10 @@
+# Review of the three high control counts
+
+These checks test the explanation in [the author's plan](mechanics-plan.md) and were specified after the original scores. They use no additional grouping, threshold, text, candidate or test of significance.
+
+- Enumerate the final and internal links of all 99 controls independently and recover the counts for controls joining ك to ه in either position. Retain the distinction between all paragraphs reaching the threshold and passages left after the filters.
+- For the 344 retained readings in the three selected maps, count how many actually use a change **only** in the final letter, between ك and ه with everything else left the same in the word. Count both directions. Report the proportions before and after excluding changes classified as grammatical. A word classified as lexical by the mechanical affix rule may still be a pronoun change. Count separately the changes that meet that definition in words of exactly three letters. The affix rule requires at least three letters *after* stripping. No automatic assignment of pronoun status is possible.
+- Reconstruct the coverage by nine four-word phrases with the stated greedy rule, taking the first encountered in inventory panel order in a tie and keeping each passage only once. Resolve ambiguity by reporting a sensitivity check if the author's tie rule differs.
+- The shortcut for deleting links requires the set of **all** originally eligible paragraphs, including duplicates and passages that will be filtered. Independently check the positions of the potential paragraphs. Check the single-link count by direct enumeration of all words with an admissible alternative, followed by dynamic programming without pruning paragraphs on the basis of the old scores. Compare the result with the independently written follow-up program.
+
+This describes why a particular family of controls can perform well. The true shape classes do not admit this change. These checks cannot supply evidence for new wording.

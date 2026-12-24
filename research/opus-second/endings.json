@@ -1,0 +1,100 @@
+{
+  "final": {
+    "11": {
+      "passages": 139,
+      "changes": {
+        "all": 1545,
+        "h_to_k": 297,
+        "k_to_h": 755,
+        "lexical": 741,
+        "link": 1052,
+        "link_lexical": 381,
+        "link_lexical_three": 98,
+        "using_lexical_link": 136,
+        "using_link": 138
+      },
+      "removed": [
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "left": 101,
+      "raw": 139
+    },
+    "16": {
+      "passages": 100,
+      "changes": {
+        "all": 1053,
+        "h_to_k": 246,
+        "k_to_h": 522,
+        "lexical": 526,
+        "link": 768,
+        "link_lexical": 313,
+        "link_lexical_three": 82,
+        "using_lexical_link": 99,
+        "using_link": 99
+      },
+      "removed": [
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "left": 67,
+      "raw": 100
+    },
+    "28": {
+      "passages": 105,
+      "changes": {
+        "all": 1151,
+        "h_to_k": 266,
+        "k_to_h": 552,
+        "lexical": 573,
+        "link": 818,
+        "link_lexical": 324,
+        "link_lexical_three": 89,
+        "using_lexical_link": 102,
+        "using_link": 103
+      },
+      "removed": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "left": 70,
+      "raw": 105
+    }
+  },
+  "internal_only": {
+    "9": 4,
+    "14": 1,
+    "32": 1,
+    "45": 1,
+    "67": 0,
+    "98": 0
+  },
+  "largest_other": 9,
+  "raw_intersection": 60,
+  "single_link": {
+    "raw": 17,
+    "counted": 17,
+    "exclusions": {}
+  }
+}

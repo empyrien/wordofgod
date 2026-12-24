@@ -22452,5 +22452,179 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "Can changing only the dots sustain a second reading?",
+    "note": "An Opus study with a separate audit. The new question is whether the same shapes can sustain a coherent reading. Changing points and composing dotless texts are attested practices. The follow-up reuses the discovery material.",
+    "rows": [
+      {
+        "method": "letter-paths",
+        "assessment": "inconclusive",
+        "test": "Do the 320 words of the Báb’s dotless prayer BB00432 sustain a second reading by changing points?",
+        "outcome": "No eligible positive score in the specified body",
+        "observation": "The original word positions 5–324 agree with the existing boundary. Removing 50 separate conjunctions leaves 270 tokens. Only nine of 211 longer tokens permit a different established lexical form.",
+        "significance": "Rank 1.00 against 999 stretches, also 1.00 after Holm adjustment",
+        "statistic": "Score 0. Calibration for second readings fell below the predeclared sensitivity floor.",
+        "prior": "A known prayer and an experimental reading rule",
+        "attribution": "The dotless construction is attested. The suggestion of a further reading is separate.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "inconclusive",
+        "test": "Is the highest scoring alternate pointing of a paragraph exceptional among 99 alternative letter groupings?",
+        "outcome": "Eight controls scored at least as high",
+        "observation": "The strongest real interval came from BB00005. Its end was selected with the entire interval visible. The comparison panel has 1,845,076 words against 3,794,081 in the search.",
+        "significance": "Rank .09, Holm .27, unequal comparison sizes and low sensitivity",
+        "statistic": "Maximum 107.605552. Under the other stated way of treating four different lexical changes the paragraph drops out.",
+        "prior": "A new application of an established literary device",
+        "attribution": "Claude Code Opus 5.6 proposed the procedure. Historical examples of changing points are reviewed separately.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/README.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "inconclusive",
+        "test": "Does keeping the actual letter shapes yield more first crossings than matched invented groupings?",
+        "outcome": "An apparent excess failed adjustment and depended on grammatical substitutions",
+        "observation": "The real groupings gave 75 crossings in 30 families after 63 set phrases and five repeats were excluded. The Báb accounted for 66 and Bahá’u’lláh for nine.",
+        "significance": "Rank .04 in the four-test family, Holm .16. The groupings are constructed comparisons.",
+        "statistic": "Three controls produced 100, 105 and 139 crossings. The other 96 yielded nine or fewer. The sensitivity check failed.",
+        "prior": "Previously examined texts under a new rule",
+        "attribution": "Crossings measure transitions between familiar words. Whether a fragment reads is a separate question.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Do lexical alternatives sharing the same letter shapes occur unusually close together?",
+        "outcome": "The proximity ratio did not exceed most comparisons",
+        "observation": "The planned unit is a distinct pair in a family in a distance class. Near means within 12 places in a paragraph. Far means 100–300 places apart in the same record.",
+        "significance": "Rank .76, Holm 1.00",
+        "statistic": "870 near and 4,433 far in the discovery search. 525 families had a near pair. The comparison author’s ratio was higher.",
+        "prior": "Follows known variant readings and historical wordplay",
+        "attribution": "An independent implementation reproduced all 100 sets of family counts. Two alternative ways of counting are descriptive.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "How sensitive is the threshold to ordinary excerpts and planted readings?",
+        "outcome": "The procedure missed too much ordinary prose to draw a general negative conclusion",
+        "observation": "The predeclared requirement was at least 800 of 1,000 ordinary 24-word excerpts and 18 of 20 planted double readings.",
+        "significance": "Calibration, with five lengths and a separate synthetic positive control",
+        "statistic": "558 of 1,000 at 24 words and 696 of 1,000 at 32. No tested length reached 80%. The program recovered 18 of 20 planted examples.",
+        "prior": "Planned control",
+        "attribution": "Surrogate prose tests this detector under specific assumptions. It gives no general bound on unknown wording.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/evidence/calibration.json"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Is the apparent excess robust when no grammatical replacements are allowed under any grouping?",
+        "outcome": "One different crossing remains, with 61 controls equalling or exceeding it",
+        "observation": "The real grouping can change a verb prefix among ي, ت and ن. The contrast controls exclude such pairs. Recomputing the optimum without grammatical changes removes an important difference in opportunity.",
+        "significance": "Prespecified diagnostic triggered by the unadjusted count rank",
+        "statistic": "465 of 782 real changes were classified as grammatical against 1,927 of 6,376 control changes. The maximum fell to 57.155416, exceeded or tied by 17 controls.",
+        "prior": "Pre-run supervisory check",
+        "attribution": "The mechanical affix rule cannot settle the morphology of each word. This diagnostic does not replace the original test.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "What happens when all 99 comparisons can make exactly the same grammatical changes?",
+        "outcome": "The paragraph count became much less exceptional, but the family count remained high",
+        "observation": "The new comparison gives every grouping the real grammatical options and keeps its own lexical ones. It works before filtering set phrases or repeated readings. It does not reproduce the selection of 75.",
+        "significance": "Descriptive after the original test. No new p-value.",
+        "statistic": "With 143 real paragraphs, 0 then 22 controls reached that count. For 39 families it was 3 then 3. For the nine Bahá’u’lláh paragraphs it was 3 then 5.",
+        "prior": "Post-score diagnostic of a known issue",
+        "attribution": "The merged options need not correspond to any single letter map. The count of distinct families still needs an explanation.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/review.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "inconclusive",
+        "test": "Can readers agree on a specific claim in the original masked sample and follow it into the next eight words?",
+        "outcome": "No primary judgments were returned",
+        "observation": "Two isolated readers each received 78 excerpts across 26 sets. Both reported their responses were stopped by a classifier. No scores or explanations could be used.",
+        "significance": "Missing, including all eight ordinary control passages",
+        "statistic": "The independent reconstruction reproduced all six packet files. No reading or continuation outcome can be inferred from that check.",
+        "prior": "Primary reading, unassessed",
+        "attribution": "The separate descriptive follow-up withheld entire sets overlapping this material. It cannot replace this sample.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/availability.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Do five very close parallels of the same invocation also agree with the photographed text?",
+        "outcome": "An unusual particle in two successive sixteenth gates does not survive in Princeton 30",
+        "observation": "The inventory contains two examples of يا before يفوت in 213 instances of a specified frame. The IV.16 and V.16 sites both read لا in the photographs. A separate question concerning the placement of a dot is unresolved.",
+        "significance": "Source check only. The apparent alignment by gate was noticed during review.",
+        "statistic": "Three of five particle readings agree. Five additional readings in other scan series cover three of the places. No frozen substitution, count or score was changed.",
+        "prior": "Post hoc check of a parallel wording in the Báb’s Book of Names",
+        "attribution": "The scans have not been established as independent. Identifying the exemplar and a human collation remain open.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/spelling.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Does the real alphabet provide more readable fragments than the invented comparisons in the separate follow-up?",
+        "outcome": "Three of eight real proposals and four of nine invented proposals met the reading criterion",
+        "observation": "In the eight complete comparisons the invented group still had four. All nine available genuine controls passed. Two real and one invented continuation were offered, all three picked correctly by both readers.",
+        "significance": "Descriptive only. No group passed a new statistical test.",
+        "statistic": "Two masked readers assessed three orders each. A third session compared the assertions. Six of 32 sets were withheld for overlap, including one real Bahá’u’lláh case and the entire restricted sample.",
+        "prior": "Supplement chosen after the scores and before primary answers",
+        "attribution": "All three sessions used the same model. The real continuations share a formula. A correct choice can coexist with an explanation relying on a changed word.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Did the two real continuations depend on different parts of their Tablets?",
+        "outcome": "The same twelve retained words supply nearly all the score twice",
+        "observation": "BH01421 ¶5 and BH02713 ¶3 share a formula. The program proposes the same changes in both. No other pair of the eight assessed real examples overlaps this much.",
+        "significance": "Post hoc dependency check",
+        "statistic": "Internal joins alone supplied 22.242 of 22.141 and 23.378 points. The source formula occurs in eight families. There was no instance of the complete proposed variant in the discovery panel.",
+        "prior": "A repeated devotional formula",
+        "attribution": "The internal score contribution is not a separate eligible result. Repeated wording can span otherwise distinct families.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/readings/results.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Can one variant in the Báb’s Book of Names affect the score across a join in BH02713?",
+        "outcome": "A photographed alternative in BB00003 reverses the gain for a continuation in a different text",
+        "observation": "In BB00003 ¶1037 word 20 the catalogue and Princeton 30 image 138 have غلام. Bayanic A305 and F400 appear to give علام. A masked check of nine image regions agreed on all three targets and the six comparisons.",
+        "significance": "A selected source sensitivity analysis, with no chance claim",
+        "statistic": "With just the latter spelling in the reference counts, the F11 first score stayed above 22. Gain for the fixed next eight words changed from +2.548826 to −3.451176. Optimizing again changed the next word from الغيوب to العيوب.",
+        "prior": "A check of how the scoring procedure uses different witnesses",
+        "attribution": "This does not establish an original spelling, textual dependence between authors or a new reading. The photos are of the reference passage. The two target Tablets still need direct collation.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Which other families have a decisive influence on the three scored continuations?",
+        "outcome": "Only omitting the BB00003 family made the F11 continuation gain nonpositive",
+        "observation": "Of the same 8,040 additional family omissions, only BH00310 lowered the F11 opening below 22. Its important join is confirmed in INBA 42 with the conjunction in place. The other two examples kept their continuation signs.",
+        "significance": "A leave-one-family-out check on selected readings",
+        "statistic": "24,120 recomputations of the fixed first part and continuation, with five-family word eligibility in every condition. No omission is an independent random trial.",
+        "prior": "Diagnostic prompted by reading comments",
+        "attribution": "The two decisive families affect different transitions. One shows a spelling dependency, the other ordinary clause reuse.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/facsimiles.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Why did three of the 99 invented letter groupings give so many passages?",
+        "outcome": "Isolating final ه from its partners reduced 344 passages to four",
+        "observation": "The control alphabets 11, 16 and 28 allowed switching ك and ه at word ends. Giving the link alone produced 17. Grouping many root letters gave 6, 3 and 3. Joining ه to ي gave 18, 11 and 16.",
+        "significance": "Post hoc explanation on the same groupings. Five expectations met and one unresolved.",
+        "statistic": "340 of 344 retained passages actually used the direct swap. The nine most widely covering phrases per map left 101, 67 and 70 passages uncovered.",
+        "prior": "Claude Code follow-up on the original control design",
+        "attribution": "Final-letter choices can mimic pronoun changes. These particular shapes are not interchangeable under the real alphabet. The intervention does not establish a grammatical role for every word.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/688903edf5083c2a34be2ee300f91b73254fe735/research/opus-second/mechanics.md"
+      }
+    ]
   }
 ]
