@@ -12,7 +12,7 @@ import argparse,gzip,os,sys
 
 HERE=Path(__file__).resolve().parent
 start=monotonic()
-stages="readers setup reverse opening weighted whole transfer reduced divisions phrases sections paragraphs editions".split()
+stages="readers setup reverse opening weighted whole transfer reduced divisions phrases sections paragraphs details editions".split()
 engines="train opening sensitivity mass_scan distance whole transfer phrases sections paragraphs".split()
 
 
@@ -211,6 +211,30 @@ def runall(a):
             py("paragraph_cards",k,raw,D/(k+"-cards"),D/(k+"-private"))
             check(k+"-cards")
 
+    def details():
+        packets("clause")
+        out=D/"provenance"
+        py("provenance",raw,out)
+        check("provenance")
+        html=a.reference.resolve().parent if a.reference else None
+        have=html is not None and (html/"bh00031.html").exists()
+        py("endings",raw,html if have else "-",D/"endings")
+        if have:check("endings")
+        else:
+            # Verify the inventory rows even when the live website is unavailable.
+            import csv
+            for f in (HERE/"endings").glob("*.csv"):
+                with f.open(encoding="utf8")as source,(D/"endings"/f.name).open(encoding="utf8") as actual:
+                    expected=[r for r in csv.DictReader(source) if
+                           r.get("group")!="reference" and r.get("paragraph")!="765819249"]
+                    assert list(csv.DictReader(actual))==expected,f.name
+            progress("MATCH endings inventory rows only")
+        if html is not None and (html/"bh02222.html").exists():
+            py("provenance",raw,html,D/"other-witness")
+            check("other-witness")
+        else:
+            progress("SKIP other-witness, additional Library text absent")
+
     def editions():
         html=a.reference.resolve()
         py("editions",raw,html,D/"editions",D/"edit-readings.txt")
@@ -225,7 +249,7 @@ def runall(a):
         else:
             progress("SKIP nearby, additional reference texts are absent")
 
-    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,paragraphs,editions)}
+    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,paragraphs,details,editions)}
     assert list(funcs)==stages
     queue=a.stage or stages
     if "editions"in queue and not a.reference:
