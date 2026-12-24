@@ -5,7 +5,7 @@ from positions import HERE,h,save,load
 import sys,re,json
 
 # No replacement for a reader who returned only a stop notice.
-EXCLUDE={("reed","reader-bough"),("xenon","reader-palm")}
+EXCLUDE={("reed","reader-bough"),("xenon","reader-palm"),("flax","reader-palm")}
 
 
 def ratings(kind,n):
