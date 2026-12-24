@@ -11143,3 +11143,253 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## Fifty edits and their required jumps
+
+Subtracting successive positions translates a proposed reading into an exact search. The numbers were looked up after the readings were fixed.
+
+### [Can any of fifty Arabic edits of Aqdas §3 come from consecutive whole-word values?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/literal.md)
+
+- **No complete match in either set.** The first position gives the first distance. Each later distance is the difference between consecutive kept positions.
+- **Statistical significance** · Exhaustive search and direct archive cross-check. Across 6,145,662 starts in 12,311 BB and BH records outside the target family, 44 edits matched two initial numbers and six matched one. Each requires at least four successive ones, versus two available.
+- **Previously known?** Positions fixed by hash order after masked evaluation. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can we fix fifty intelligible edits before consulting numbers?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/aqdas-readings.md)
+
+- **The selection was possible.** Three masked AI assessments per item accepted all 64 proposed shortenings. Eight of 64 matched controls also passed unanimously.
+- **Statistical significance** · Eligibility check with repeated model calls. 384 of 384 judgments returned. We retained the first 50 pairs by the predeclared order, including seven unanimously accepted controls.
+- **Previously known?** Artificial deletions for a reading exercise. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [How far does the illustrative sequence 5, 6, 4, 10 get?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/literal.md)
+
+- **The full count stops after two values.** These advances specify words 5, 11, 15 and 25. The demonstration supplies no candidate sentence.
+- **Statistical significance** · Exact prefix counts. 3,032 starting words have value 5, 50 continue with 6 and none then give 4.
+- **Previously known?** Four numbers proposed as an illustration. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Would a single counting or transcription error explain the missing steps?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/literal.md)
+
+- **No edit is close by this measure.** Checked substitutions, insertions, deletions and available textual variants separately. Word-length near matches belong to a different test.
+- **Statistical significance** · Exact numerical distance. Minimum five changes in a source list, median eleven. Two controls reach five. The four source variant checks recover no complete edit.
+- **Previously known?** Follow-up to the zero matches. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can every proposed short reading be evaluated as an eight-word passage in §3?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/literal.md)
+
+- **Only one instruction start fits eight.** There are 58 starts giving five or more words, yielding 54 strings. The apparent five-word choice from BH00027 loses coherence when extended.
+- **Statistical significance** · Length and order constraints. At least as high scores occur for 58 of 60 step orders and 104 of 120 word orders in the five-word example. Only BB00005 at 88,811 supplies eight positions.
+- **Previously known?** Space check after editing. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do other short descriptions recover more edits than controls?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/comparisons.md)
+
+- **An interval rule recovers six edits and seven controls.** Nine alternatives cover lengths, letters, reduced steps, absolute addresses, runs, parity and endpoints. Only intervals reproduce an edit. Alternating runs from reduced values recover two controls.
+- **Statistical significance** · Matched comparison across nine variants. Eight interval starts reproduce six edits and 57 reproduce seven controls. In the 16 exercise extensions ten copy a continuous stretch and six give no words.
+- **Previously known?** Competing representations specified with the primary study. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can the Báb’s shorter counts give the four illustrative steps?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/comparisons.md)
+
+- **Twenty starts give them on the middle count.** One example begins قم و قل الهی and continues to words 35 and 40. The smallest count cannot represent 10.
+- **Statistical significance** · All 24 orders compared. 20 occurrences in 19 records. None ends naturally at four. Seven orders occur at least as often. Neither scale recovers any complete edit or control.
+- **Previously known?** Counting alternatives motivated by the commentary on the Sura of Unity. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does walking by the target words’ own abjad costs recover a whole exercise?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/comparisons.md)
+
+- **Only a control ended as required.** We tried hitting word ends, landing inside a word and restarting the count after a landing. Each was tested under two spellings.
+- **Statistical significance** · Best of six compared with 199 reorderings. Eight natural matches for B01c end at the source limit. No complete exercise. Overall rank 200 of 200.
+- **Previously known?** Additional unit of distance. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [When the selected edit is only the beginning, do the next nineteen words carry meaning?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/comparisons.md)
+
+- **The controls do at least as well.** Fifteen sites reproduce four exercises as prefixes. The only fully accepted exercise panel relies on a cut that removes the preceding possessive construction.
+- **Statistical significance** · Two sets of 4,095 comparisons with a 0.05/15 criterion. Best worse-case rank 139/4,096. Paired readers accepted 1/14 whole exercise panels, 3/15 controls and 2/14 moved-block alternatives. Two of 120 replies were missing.
+- **Previously known?** Follow-up on weighted prefixes. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+## Long selections and real prose controls
+
+A rule may compete on the sense of the extracted words without predicting the content. Genuine passages planted in copies measure how much the searches can miss.
+
+### [Could a 38-word insertion win against the rest of the search?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **Usually, at the specified locations.** Each of 416 long targets received a separate insertion in a temporary copy and faced the same competition.
+- **Statistical significance** · Recovery benchmark. 391 strict wins in 416. For the numbered Aqdas 19 of 20 won. These results test only the chosen sites, lengths and prose samples.
+- **Previously known?** Fixed known-answer controls. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can unchanged counts and short joins conceal a change of sense?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/rehearsal.md)
+
+- **Moving blocks changed how both examples read.** The same sixteen positions and the same words gave different judgments with four blocks moved. A plausible shorter interpretation can still be misleading.
+- **Statistical significance** · Four samples with two readings each. Both intact samples received two complete readings. Neither shuffled version received one. Twelve of fifteen short joins were unchanged.
+- **Previously known?** Newly composed tests of reader sensitivity. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do eight numerical procedures from the Báb’s main records or 361 names supply new coherent language?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **The best opening mostly repeats the source invocation.** Eleven of twelve normalized words match. The exception exchanges حول and الأحد, both 44. Two readers agreed on a span of seven words there.
+- **Statistical significance** · 199 full opening comparisons and up to 4,095 of each continuation type, cutoff 0.05/32. 56,445,648 attempts yielded 10,232,621 eligible paths. None of 28 fully comparable slots passed. Best worse-case rank 59/4,096. Only 211/248 reading assignments returned.
+- **Previously known?** Opening choices saved before evaluating continuations. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Could all 32 opening slots be compared on their continuation?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **Four lack an opening or enough eligible comparison sequences.** The exact procedure on 361 names never reached 24. Three further continuations lacked the 999 eligible reordered instructions required.
+- **Statistical significance** · Recorded eligibility failures. The best exact opening BB00537 to BH00046 supplied 996 eligible alternatives. Only 28 of the planned 32 slots met both requirements.
+- **Previously known?** Unfilled slots remained in the planned correction. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do actual placements always win under the opening procedures?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **Many genuine placements lose.** Recompeted after inserting held-out excerpts at fixed addresses, with the entire continuation checked.
+- **Statistical significance** · Recovery rates for 2,206 insertions per rule. Wins were 862 absolute, 1,240 cumulative, 784 cumulative in nineteen and 1,060 by paragraph.
+- **Previously known?** Known writing inserted in copies only. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can any 38 consecutive values select a sustained reading across the numbered Aqdas?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **The full sequence failed to distinguish itself.** Keep the first destination word fixed and allow any other instruction start that fits the 10,307 words.
+- **Statistical significance** · 199 whole-search comparisons per ordering method. 2,990,560 eligible starts. Best ranked 192 and 193 of 200. Of 2,160 held-out passages, 2,110 scored higher. Only 40 of 64 language responses returned.
+- **Previously known?** Follow-up giving literal values a full book. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the same 38-word procedure work in other main BH texts?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **No advantage over the competing orders.** 416 of 11,416 works have room. No reader pair agreed beyond six consecutive words in the direct cases.
+- **Statistical significance** · 199 whole-search comparisons per method. 62,677,502 eligible routes. Ranks 80 and 86 of 200. 48 of 64 judgments returned.
+- **Previously known?** Transfer to longer destinations. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do two shorter abjad conventions improve 38-word selections?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **Neither passed the competing orders.** These variants apply a sum of reduced letters or the digital root of the whole word. Only two direct language responses returned.
+- **Statistical significance** · Individual, paired and unit-preserving comparisons over all starts. 5,691,651 starts per count. Middle ranks 173, 178 and 177 of 200. Small ranks 30, 38 and 21. Insertions recovered 18 and 17 of 20.
+- **Previously known?** The same shorter counts were tried on the editing exercise. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Would a printed final hamza leave the leading directions intact?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **Most of the addresses move.** Three leading paths overlap in BB00005 ¶1024. Attaching the final hamzas removes all their unit steps. A separate systematic variant joins 1,215 cases in 26 records.
+- **Statistical significance** · Textual check and complete rerun. 8, 0 and 0 of the 38 original addresses survive the print comparison. Revised full search ranks 200 and 199 of 200. Insertions still win 399/416.
+- **Previously known?** Follow-up to the shared instruction passage. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Could each of the nineteen printed expressions ending in all things give one instruction?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md)
+
+- **No preferred sequence under six counts.** Include or leave out the constant words, using three numerical scales. The leading result is BH07324 and only five more words fit.
+- **Statistical significance** · Winner across all six counts in 999 trials per comparison. 24,643 complete applications. Ranks 195, 229 and 204 of 1,000. All six methods recovered 13 of the same 20 inserted examples.
+- **Previously known?** Printed structure noticed during the hamza check. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+## Every numbered section as a source of shorter readings
+
+Once the counting procedure and boundaries are fixed, the program can find every eligible shortening.
+
+### [Do any of the 710 distinct eight-word or longer readings in the Aqdas make sense?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md)
+
+- **Two cleared the initial masked screen.** The screen accepted two selections, no word shuffles and 94 of 96 genuine excerpts. A single screen can miss unfamiliar language.
+- **Statistical significance** · Comparisons over the full set, with overlapping texts. 712 sites from 67 starts in 29 records. Scores ranked 598, 588 and 497 of 1,000. A follow-up accepted 4/13 shortlisted selections and 4/9 shortlisted shuffles.
+- **Previously known?** Positions determined without choosing the words first. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can a selection in a numbered section continue for six words after a reset?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md)
+
+- **No eligible continuation reaches six.** The next section has at most five under the rule that consumes an overshoot. No single section fits fourteen steps either.
+- **Statistical significance** · 190 sections and all 6,145,662 source starts. 1,167,675,780 combinations yield 712 runs with at least eight words. The longest first run has thirteen words.
+- **Previously known?** Boundary convention fixed before the exhaustive search. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do the alphabet and named letters keep the §14 and §173 readings stable?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md)
+
+- **Word divisions and hamzas matter.** In §14 joining two words changes the last two selections. For §173 omitting final hamzas changes seven cumulative positions. Neither reading continues clearly across the boundary.
+- **Statistical significance** · Masked comparison after the first screen. §14 goes from 3/3 approvals to 0/3. §173 goes from 2/3 to 0/3. The sites were selected before comparing editions.
+- **Previously known?** Follow-up on the two prominent fragments. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do additional doubtful readings in §§40, 129 and 148 survive?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md)
+
+- **No defensible continuation.** In §40 joining a conjunction affects seven choices. §129 is sensitive to the same letter names as §173. In §148 two favorable readers also accepted the shuffle.
+- **Statistical significance** · Individual spelling and control checks. The §148 case places two words in the next section. Its last three selections depend on the division of nineteen.
+- **Previously known?** Secondary cases from the enriched panel. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the Reference Library edition of all 190 sections add clear readings?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md)
+
+- **The additional selections do no better than their shuffles.** Twenty section lengths change despite both editions having 10,307 words. A further split variant is recorded separately.
+- **Statistical significance** · Second screen masked to origin. 708 eligible starts, 706 distinct outputs. No clear cases among 200 edition-specific readings or 200 shuffles. 31 of 32 uninterrupted examples passed.
+- **Previously known?** Follow-up in a published edition. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can twelve successive instructions lead to coherent text in other inventory paragraphs?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/twelve.md)
+
+- **The strongest scores do not stand out.** Searched 75,541 paragraphs excluding the Aqdas family and each destination family. The longest shared interpretation of an original reached seven words. A shuffle reached eight.
+- **Statistical significance** · 999 full competitions per control, threshold rank 10/1,000. 14,723 eligible starts in 6,780 paragraphs. Ranks 838, 812, 751. Restricted alphabet 34, 39, 29. Named letters 808, 791, 768. Fourteen of twenty insertions won.
+- **Previously known?** Extensions of the same rule to other paragraphs. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do any of the 485 results of fourteen to sixteen words carry a thought?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/twelve.md)
+
+- **None gave a clear eight-word unit to the masked screen.** One doubtful Persian case in BH00746 changes with an attested dāl and a different paragraph division.
+- **Statistical significance** · Complete screen for the specified lengths. Zero of 485 direct and 485 shuffled cases, versus 123 of 126 intact passages. The Library division ends at 234 and cannot supply word 257.
+- **Previously known?** The ranking did not select the longer examples. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the thought cross the inventory paragraph boundary?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/twelve.md)
+
+- **No shared reading bridges the join.** All twelve eligible cases went to review. Only six reader pairs returned for the direct results. One shared five-word fragment begins after the break.
+- **Statistical significance** · Partial coverage on a fixed test. 66 of 96 assessments returned. Five of seven paired intact examples cleared the threshold. The continuous alternative has 9,257 paths with room and no comprehensive language review.
+- **Previously known?** Separate reset and uninterrupted conventions. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Why do all twelve successful length checks draw on just two sources?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/twelve.md)
+
+- **Few other starts have room.** Eight draw on BB00381, four on BH00132. With both target sizes allowed to vary up to 436 only 43 starts from 16 records remain possible.
+- **Statistical significance** · Descriptive length controls after inspection. Reversing the following lengths gives eight. Shuffling them gives at least twelve in 313 of 999 trials, mean 9.99.
+- **Previously known?** Follows the observed source concentration. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does representing each circular band once change the eligible readings?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/twelve.md)
+
+- **The separated form opens up 89 continuations.** Joined words alone give zero. Masked reading of the new selections found two doubtful cases beginning at the same lām. The additional sixteen alphabet cases gave none.
+- **Statistical significance** · 244 items including reordered and ordinary writing. No clear eight-word unit among 89 selections, 89 shuffles, 16 alphabet cases or 16 corresponding shuffles. All 34 intact excerpts passed.
+- **Previously known?** The inscription appears twice in the catalogue transcription. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+## The six words in the Moses passage
+
+The six-word cut was chosen after inspecting a longer output. The other paragraph and order checks are follow-ups. None establishes the author’s intent.
+
+### [Can six steps from the first lām produce an intelligible sentence about Moses?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md)
+
+- **An isolated reading is plausible.** Starting at the fifth separated letter in BB00381 ¶8 gives BH00031 ¶16 words 30, 60, 65, 66, 96 and 97. The middle object in the original points to My Beauty. The cut was chosen afterward.
+- **Statistical significance** · Descriptive extraction and context check. Six retained and 91 skipped. Both editions agree through twelve. No clear continuation across words six and seven. The prior eight-word minimum was unmet.
+- **Previously known?** Shorter unit noticed in a doubtful result after screening. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Are the six jumps or selected words unique in the inventory?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md)
+
+- **The match depends on the unit of counting.** The one token match comes from individually written letters. Ordinary letter streams contain the sequence frequently. The three new joins are absent from the normalized BB and BH texts.
+- **Statistical significance** · Exhaustive occurrence counts after observation. One exact source among 6,148,723 tokens outside the target family. Removing spaces yields 3,571 starts, 3,205 at the first lām of Allāh. 301 give the same twelve values.
+- **Previously known?** Reverse lookup of a selection already seen. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do the Báb’s own counts justify the starting lām?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md)
+
+- **The count is attested but the start is unexplained.** BB00043 ¶4 discusses a doubled lām and a name. The Persian Bayán uses a second total. Neither directs the proposed word selection.
+- **Statistical significance** · Textual comparison. Two written lāms and hāʾ total 65. An extra lām gives 95. There is no prescribed six-letter cut here.
+- **Previously known?** Earlier study of doubling. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [How often do the six landings produce three words ending in ناه?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md)
+
+- **Only the Moses paragraph from the beginning under the fixed steps.** One other inventory paragraph BH02222 needs a free offset of 14. Its Library division requires 41. It has no clear continuation.
+- **Statistical significance** · Post-selection count, with no calibrated probability. One of 12,817 main BH paragraphs and two of 450,507 possible offsets. Six orders in the Moses paragraph select those same verbs.
+- **Previously known?** The ending was noticed after seeing the candidate. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does a word-transition score prefer the observed order?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md)
+
+- **Other orders do at least as well.** Tested steps, words, positions of unit steps and movement of four original groups. The denominator includes the observed order.
+- **Statistical significance** · Descriptive ranks after selecting the shorter case. 7/60 step orders, 215/720 word orders, 2/3 restricted step orders and 18/24 group orders tie or exceed its score.
+- **Previously known?** Case selected in the 89 band results. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Do readers without the English recover the isolated grammar?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/readers.md)
+
+- **Three of three accepted the sentence while retaining pronoun ambiguity.** The three readings also judged sixteen other jump orders complete unanimously. The sample favors connected clauses, including under alternatives.
+- **Statistical significance** · 288 assessments on 96 different six-word strings. 17/60 step orders, 17/24 group orders and 5/14 ordinary excerpts drew three sentence votes. 13/14 ordinary excerpts had three connected readings.
+- **Previously known?** Fresh masked judgments on a known example. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the unchanged selection beat a random order of its own twelve words?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/library.md)
+
+- **More readings were judged clear than after shuffling.** From 630 eligible paragraphs exclude twelve from known sections and two prior outputs. Four adjacent pairs give the original an advantage in this comparison.
+- **Statistical significance** · Unadjusted descriptive sign comparison under independent exchangeable pairs. 13/616 clear versus 1/616 shuffled and 597/616 intact. Disjoint counts give nominal two-sided 0.00183. Shared readers, shared works and selection across searches prevent a project-wide inference.
+- **Previously known?** First published-volume screen after the individual case. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the inscription beat other forward jump orders preserving the four adjacent pairs?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/library.md)
+
+- **The advantage vanishes with matched alternatives.** Three new sessions read all 616 again. Only two of the first thirteen were marked clear again. The same two cases broke at eighteen.
+- **Statistical significance** · Fresh matched comparison conditioned on the earlier screen. 12/616 original versus 12 and 17 of 616 for the two orders. Paired sign references 1 and 0.458. Of 120 intact examples, 116 passed.
+- **Previously known?** Follow-up chosen after seeing the contrast with unrestricted shuffling. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Can the same rule continue in every published paragraph long enough for eighteen words?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/library.md)
+
+- **No clear sustained reading.** 246 paragraphs allowed six further jumps. The only doubtful reading, AT052 ¶6, drops a negation immediately before accepts. The words after the question remain unresolved.
+- **Statistical significance** · Full coverage of the eligible paragraphs with two matched alternatives. Zero clear in all three sets of 246. One uncertain on the original. 118 of 120 uninterrupted passages and none of 120 shuffles passed.
+- **Previously known?** Every eligible paragraph included, regardless of previous grades. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+### [Does the specific triple ending recur in the published collection?](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/library.md)
+
+- **Only the original paragraph produces it.** Six orders hit the same verbs. The feature was defined after the original observation, so its rarity is descriptive.
+- **Statistical significance** · All sixty step orders at every eligible opening. 3,315 openings in 876 sections of the volume. Zero occurrences among 3,294 openings after excluding four previously examined sections.
+- **Previously known?** Follow-up to the inventory ending count. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
