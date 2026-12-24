@@ -11143,3 +11143,43 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## Does the Arabic read on across the Persian?
+
+Independent Claude Code study, reviewed against the same public source files. The reader check covers overlapping material and is not a second population.
+
+### [Do inferred Arabic stretches across Persian gaps continue one another better in page order?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md)
+
+- **No advantage over reassigning the next stretch nearby.** The fixed test retained 13,071 joins in 1,828 host records from 1,805 text families. The embedding hypothesis requires more than a pair of words that often occur together.
+- **Statistical significance** · One-sided randomization p = .65803 in 99,999 shuffles. Mean advantage −0.004339, above 11 of 99 Arabic controls. Without the three largest hosts it was −0.011410. None of the three support conditions passed.
+- **Previously known?** Test proposed by Claude Code Opus 5.6 on previously studied sources. Persian Hidden Word 51 gives a known split quotation. The interrupted Arabic reading is an experimental rule. See the plan and source references.
+
+### [Can the test detect an artificial Arabic continuation distributed over multiple records?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md)
+
+- **All 60 simulated datasets passed the detection threshold.** In shuffled material, successive slices of ordinary Arabic were placed between the gaps in 5%, 10% or 20% of eligible hosts. The detection criterion concerns each dataset as a whole.
+- **Statistical significance** · Calibration on artificial examples. 20 of 20 at each share. Exact detection of both endpoints at 59,750 of 91,131 planted joins (65.6%) before grouping.
+- **Previously known?** Planned calibration. This does not establish sensitivity to a single short or rare passage.
+
+### [How far does the order contrast move when a piece cannot follow itself?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/supervision.md)
+
+- **The sign changes and both differences remain close to zero.** The independent recount reproduced the score in each group from the saved positions. Excluding assignments with self-joins leaves 552 groups with just the original order.
+- **Statistical significance** · Descriptive sensitivity check specified before scoring. The mean difference changes from −0.004339 to +0.002943. The 552 groups contain 1,104 of 13,071 joins and cannot discriminate between orders after the exclusion.
+- **Previously known?** Supervisor check of the proposed shuffle. This comparison leaves the original statistical decision intact.
+
+### [Did blinded readings of the strongest Arabic runs yield a continuation?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md)
+
+- **One initial preference failed the check with identical excerpts and the next piece.** Both readers preferred the reading of BH01789 over two rearrangements. With the same words visible in all orders, one of two new readers put the page order first. Neither chose the actual continuation.
+- **Statistical significance** · Descriptive follow-up on selected cases. One of 12 met the first reader screen. Each initial reader rated 11 of 12 continuous controls at least 3 out of 4. The next join had already affected selection.
+- **Previously known?** Secondary reader check of the planned packet. Four masked AI sessions used the same model family. Human review and photographs of the two listed manuscripts remain open.
+
+### [Did the language labels keep whole Arabic phrases at the two request boundaries in BH01789?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/readings/README.md)
+
+- **The detector twice omitted the verb نسأل immediately before الله.** In the inventory, paragraphs 2 and 5 both retain the verb. The earlier piece also splits the personal address یا علی حیدر after علی. No editorial repair is needed.
+- **Statistical significance** · Direct audit after the reader screen. The new Arabic piece starts at ¶2 word 62 and ¶5 word 76. In both cases the preceding word in the transcription is نسأل.
+- **Previously known?** Post hoc check of a selected example. This finding concerns automatic segmentation of the pinned text. It supplies no evidence about variants in the manuscripts.
+
+### [How well did the detector place the two boundaries in a sample of 40 other joins?](https://github.com/empyrien/wordofgod/blob/4e82dcdb570d35d9edbab426399daa47496beb2c/research/opus-studies/README.md)
+
+- **One audit accepted both edges in 20 of 40 cases and a masked second reviewer in 12.** Of 40 comparisons outside the reading packet, the auditor marked at least one incorrect edge in 19 and a doubtful edge in one. Boundary errors can weaken a real language test.
+- **Statistical significance** · Descriptive audit of a digest-selected sample. 20 agreed at both ends, 16 disagreed at one end, three disagreed at both and one was uncertain.
+- **Previously known?** Post hoc check of language labels. The two AI assessments agree on 70 of 80 individual boundaries including one judged doubtful. Human adjudication remains open.
