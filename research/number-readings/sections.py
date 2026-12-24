@@ -115,4 +115,68 @@ def make(src,dst,local):
     print([(t["author"],t["length"],t["minimum"])for t in minimum if t["length"]>=12],flush=True)
 
 
-if __name__=="__main__":make(*map(Path,sys.argv[1:]))
+def report(src,dst,local):
+    z={r["id"]:r for r in load(dst/"paths.csv")}
+    rows=load(local/"actual.csv")
+    scores={r["id"]:int(r["score"])for r in rows}
+    mx=load(local/"maxima.csv")
+    assert len(scores)==len(rows)==sum(int(r["valid"])for r in z.values())
+    codes,val=lex(src)
+    aq=next(corpus(src,val,lambda pin:pin=="BH00001"))
+    w={j:aq.words[aq.ends[j-1]:aq.ends[j]] for j in range(1,191)}
+    checks=[];pairs=set()
+    for u in rows+mx:
+        t=z[u["id"]]
+        n=int(t["n"])
+        if "n"in u:assert int(u["n"])in(0,n)
+        v=listnums(t["steps"])
+        p=change(v,u.get("kind","real"),int(u.get("trial","0")))
+        words=tuple(w[int(t["section"])][i-1]for i in p)
+        pairs.update(edges(words))
+        checks.append((words,int(u["score"])))
+    # Include every matched pair under the first fixed comparison for selection.
+    other={}
+    for id in scores:
+        t=z[id]
+        words=tuple(w[int(t["section"])][i-1]for i in change(listnums(t["steps"]),"fixed"))
+        pairs.update(edges(words))
+        other[id]=words
+    link=train(src,codes,val,pairs)
+    assert all(score(words,link)==s for words,s in checks)
+    fixed={id:score(words,link)for id,words in other.items()}
+    ranks=[];selected=[]
+    for length in [0,*sorted({int(q["n"])for q in z.values()if int(q["valid"])})]:
+        keys=[k for k in scores if not length or int(z[k]["n"])==length]
+        subset=[r for r in mx if int(r["n"])==length]
+        assert len(subset)==2998
+        for name,values in (("real",scores),("fixed",fixed)):
+            top=max(keys,key=lambda k:(values[k],-int(k)))
+            check=next(r for r in subset if r["kind"]==name)
+            assert top==check["id"]and values[top]==int(check["score"])
+            if length:selected.append(dict(trial=name,selection="length",rank=length,id=top,score=values[top]))
+        champion=int(subset[0]["score"])
+        comp={arm:1+sum(int(r["score"])>=champion for r in subset if r["kind"]==arm)for arm in ARMS}
+        ranks.append(dict(n=length or "all",count=len(keys),id=subset[0]["id"],score=champion,**comp,of=1000))
+    for name,values in (("real",scores),("fixed",fixed)):
+        sources=set();sections=set()
+        for id in sorted(scores,key=lambda k:(-values[k],int(k))):
+            s,t=z[id]["family"],z[id]["section"]
+            if s in sources or t in sections:continue
+            sources.add(s);sections.add(t)
+            selected.append(dict(trial=name,selection="different",rank=len(sources),id=id,score=values[id]))
+            if len(sources)==6:break
+    for r in selected:
+        t=z[r["id"]]
+        r["addresses"]=string(change(listnums(t["steps"]),r["trial"]))
+        r["section"]=t["section"]
+        r["source"]=t["source"]
+        r["start"]=t["start"]
+    save(dst/"scores.csv",[dict(**r,fixed=fixed[r["id"]])for r in rows])
+    save(dst/"maxima.csv",mx)
+    save(dst/"ranks.csv",ranks)
+    save(dst/"selected.csv",selected)
+    print("Replayed",len(checks),"scores and",len(fixed),"first fixed alternatives.",ranks,flush=True)
+
+
+if __name__=="__main__":
+    {"prepare":make,"results":report}[sys.argv[1]](*map(Path,sys.argv[2:]))
