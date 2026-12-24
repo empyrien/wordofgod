@@ -11393,3 +11393,169 @@ The six-word cut was chosen after inspecting a longer output. The other paragrap
 - **Only the original paragraph produces it.** Six orders hit the same verbs. The feature was defined after the original observation, so its rarity is descriptive.
 - **Statistical significance** · All sixty step orders at every eligible opening. 3,315 openings in 876 sections of the volume. Zero occurrences among 3,294 openings after excluding four previously examined sections.
 - **Previously known?** Follow-up to the inventory ending count. Codex with masked AI reading assessments, December 2026. See the linked study for coverage and limitations.
+
+## The same six jumps from every other source
+
+This follow-up takes the six-word selection as given. The shorter clauses and comparisons arose during inspection. The counts share source text and destination words.
+
+### [Do the next six values after 30 30 5 1 30 1 give a connected twelve-word reading more often than matched orders?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md)
+
+- **The early lead weakened under a stricter comparison.** The 3,571 letter sites outside the destination family yield 1,285 different six-step continuations inside the Tablet. The same selected words recur across many trials.
+- **Statistical significance** · Descriptive paired judgments without an independent-trial probability. At twelve words 187 both clear in source order, 140 in reordered steps, 145 in mixed words. The next comparison fixes three of the additions.
+- **Previously known?** The initial six were known before the follow-up. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Holding the first nine words fixed, do the next three values favor the original source?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md)
+
+- **More comparisons favored the alternative.** The tighter comparison holds the opening and the first three added words fixed. It was designed after inspecting the earlier results.
+- **Statistical significance** · Paired comparison among differing orders. Of 1,022 pairs, 34 favored the original only, 64 the alternative only, nine both and 915 neither.
+- **Previously known?** Follow-up to the twelve-word comparison. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Does the end of a nineteen-letter invocation supply the stopping point?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md)
+
+- **No clear fifteen-word result.** After the initial four letters and the six used for the opening, the nine remaining letters fix a possible ending.
+- **Statistical significance** · Complete qualifying formulas under the stated spelling. 1,204 qualifying invocations gave 233 distinct readings. The first reader judged four uncertain and none clear.
+- **Previously known?** Nineteen as a proposed source boundary. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Can another inscription or formula take the Moses selection to eighteen and then 24 words?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md)
+
+- **No sustained reading.** The first pass found a possible long reading at only a handful of sites. The cases surviving that screen had no jointly clear extension.
+- **Statistical significance** · Screen with fresh review of the possible readings. At eighteen, one clear and eight uncertain among 2,420 supplied paths on the first pass. No clear agreement in the recheck. The unresolved readings failed at 24.
+- **Previously known?** Distinct continuations of the original six jumps. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [How specific is the four-word clause about water and clothing?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after-water.md)
+
+- **The narrow spelling pattern reuses the same four positions.** Six orders gave the same rare four-word shape. The following words did not sustain the clause. The pattern was chosen after inspection.
+- **Statistical significance** · Post-selection spelling count, no valid chance probability. One among 1,285 supplied continuations. All six hits among 628,500 orders reached the same positions.
+- **Previously known?** Follow-up to the longer Moses reading. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Can the six later jumps connected with musk carry the same reading from either zero or 415?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after-musk.md)
+
+- **Neither start sustained the reading.** Holding the later numbers while changing the start is a diagnostic. No source justifies assigning 415 independently.
+- **Statistical significance** · All distinct longer continuations from two offsets. 155 occurrences in 55 works. Two of nine shorter readings clear at either start. None of the 23 longer paths clear at eighteen from either start.
+- **Previously known?** The later numbers and both starts were inspected. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+## Choosing Arabic and Persian phrases before looking for their distances
+
+Editors chose the openings in advance of the lookup. Only what follows can test for continued sense. The number of matching source locations is not the number of independent trials.
+
+### [Can preselected Arabic and Persian fragments be supplied by numerical distances in other texts?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/first.md)
+
+- **Some have exact matches among consecutive letters.** An editor chose 36 openings in each language. Two masked judgments accepted 70 of 72 selected openings and 29 rearrangements. Common short distances produced many overlapping matches.
+- **Statistical significance** · Complete lookup of these positions outside the destination families. 26 of 72 proposed and 23 rearranged openings occurred among letters. No matches among whole-word totals. Five of 36 six-word openings matched.
+- **Previously known?** Opening choices fixed before the numerical search. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Do the exact matches keep producing words that fit the chosen opening?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/first.md)
+
+- **A small early difference did not persist.** Every pair was screened. A second assessment followed if either order was possible. Two openings accounted for 32 of the 43 short positives.
+- **Statistical significance** · Matched steps with shared passages, descriptive only. 2,526 actual sites. At six more words 43 of 1,639 jointly clear against 36 reordered. At twelve more, zero of 2,118 against one.
+- **Previously known?** Earlier editor choices fixed for both orders. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Does a letter named by the Báb supply a full six-word proposal?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/first-letter.md)
+
+- **One heading gives an exact opening.** The name of bāʾ and beginning of the next word explain four values. Two manuscript witnesses support the wording. No instruction connects it with the target and the continuation breaks.
+- **Statistical significance** · All named-letter starts, identified after the wider search. One of 73 heading starts matched a proposal. Other occurrences of the same letter give the same first four values. No reordered proposal matched a heading.
+- **Previously known?** Retrospective check of BB00010 paragraph 155. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Could the initial screen have missed a longer connected passage?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/joins.md)
+
+- **A Persian recheck passed at one length only.** A new pair reviewed every comparison with a clear shorter predecessor on either side. Wording, attribution and later changes in word division limit the result.
+- **Statistical significance** · Targeted reassessment preserving earlier grades. One of 141 supplied continuations clear against none of their comparisons at twelve extra words. The next six failed. Three alternate witnesses retained 1, 3 and 2 of the first 16 selected words.
+- **Previously known?** Subset selected by shorter judgments. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Do new openings composed by Claude before lookup yield a sustained selection?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/opus.md)
+
+- **Six matched and none continued clearly.** The 24 proposed openings were composed without access to supplying sequences. Independent readers judged all 44 and 49 continuations at the two lengths.
+- **Statistical significance** · Second editor and new passages with reordered comparisons. 18 openings clear twice. Six matched letters against two rearrangements. None of 44 and none of 49 full readings clear twice in either order.
+- **Previously known?** Separate composition and reading sessions. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Do common whole-word values help when larger gaps are permitted?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/whole-words.md)
+
+- **Exact matches occur mostly in short formulas.** The editors worked with twelve allowed steps. Two recurring expressions gave 1,317 of the 1,416 matching locations. No six-word proposal matched.
+- **Statistical significance** · Complete paired review of the distinct continuations. 20 of 60 openings matched. Zero of 645 with six further words and zero of 1,103 with twelve cleared both readers in any order.
+- **Previously known?** Different editors and permitted distances. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Do readable endings continue after a broken beginning is set aside?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/tails.md)
+
+- **Plausible fragments did not continue.** The same ending drew different responses after different openings. Reviewers and contexts both varied. Claude judged the endings separately.
+- **Statistical significance** · Selected on at least one plausible earlier context, with new controls. 12 of 17 isolated endings clear to Claude. None of 19 source sites sustained six more steps, or of 18 eligible sites at twelve or eighteen more.
+- **Previously known?** Recheck of shared endings in the whole-word and Claude studies. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+## Addressing letters and reading the enclosing word
+
+Claude chose 48 new openings. The comparison extends them without editing. Only the longer stage has complete coverage. Returning to the first word was proposed after seeing a particular case.
+
+### [Do letter addresses sustain an opening when a whole-word count fails?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land.md)
+
+- **Two initial readings survived twelve steps, one in the comparison.** At each addressed letter take the enclosing word and stop when a word repeats. Across the four selected passages the normalized word divisions agree between editions.
+- **Statistical significance** · All distinct twelve-step continuations, matched block permutations and mixed controls. 48 proposals. Letter counting gave 1,966 sites and 2 of 158 clear against one reordered. Word counting gave 435 sites and 0 of 193 in both orders. Zero mixed in both.
+- **Previously known?** Openings fixed before scanning. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Do the two initially readable letter selections continue as Arabic or Persian?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land-reading.md)
+
+- **Both have a contested join.** The Arabic changes subject and uses a noun from a later paragraph. The Persian retains an uncertain auxiliary. The sole net advantage is the Persian example.
+- **Statistical significance** · Close review after the first reader screen. The Arabic repeated word 435 at the nineteenth selection. No fresh reader accepted the longer Persian version. The remaining 111 comparisons from one opening include one clear reading on each side.
+- **Previously known?** Review of paths 433, 986 and the reordered path 486. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Is the repeated خود required for the Arabic reading secure in the Persian source?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land-reading.md)
+
+- **The repeated word is unresolved.** A separate Persian reader singled out this use among five. The available INBA scan passes over the relevant pages. The original text was kept.
+- **Statistical significance** · Witness check and a hypothetical omission. Looking at the copy without one pronoun changes the twelfth selected word and later positions. No attested correction was found.
+- **Previously known?** Question raised by the apparent repetition in BB00662. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Does reading a multiply marked word once improve continuation?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land.md)
+
+- **The sampled new readings did not pass.** Permitting further marks within the same word kept 1,966 starts. This creates many more possible readings. Most have not been judged.
+- **Statistical significance** · Fixed sample at four destinations and longer versions of earlier candidates. 1,809 paths, 1,651 new. None of 96 sampled new paths or seven further lengths was clear twice in any order. 17 of 18 ordinary excerpts passed.
+- **Previously known?** Alternative to stopping on a repeated word. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Can the same seventeen values give an exact return to فاعلم in another work?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/return.md)
+
+- **No outside return at the same step.** All main BH paragraph openings with this word were eligible. The two within-book cases meeting the distance rule were checked separately.
+- **Statistical significance** · Complete outside transfer at the specified starts. Among 69 starts outside the book, 31 repeated a word, 30 overran the text, eight reached seventeen steps. None of the eight reached the first return as required.
+- **Previously known?** Boundary noticed in the earlier Arabic example. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Can different sources supply a connected passage between two occurrences of فاعلم?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/return.md)
+
+- **No clear supplied example in the assessed comparisons.** Claude supplied 54 openings at the nine eligible boundaries. Six distinct readings reached the second occurrence at step seventeen. An attractive comparison omits a material verb.
+- **Statistical significance** · All primary readings, plus samples from other lengths and cases without chosen openings. 38,451 combinations, eight primary hits giving six distinct readings, zero clear. The samples of 38 other lengths and 82 unrestricted paths gave zero actual and one reordered reading.
+- **Previously known?** New openings fixed before the second scan. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+## When a whole list determines both ends
+
+One Persian example suggested testing complete lists. We excluded this source from the new comparisons. All permutations and equivalent spellings of the initial wording are retrospective checks.
+
+### [Do complete coordinated lists select better language than their reversals?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/lists.md)
+
+- **One supplied and two reversed readings initially clear.** Two separate rules counted from an earlier invocation or the first term. Reversing the main terms kept every separating step of six and the endpoint.
+- **Statistical significance** · All complete distinct comparisons outside the example and destination families. 370 book and method combinations, 358 eligible occurrences, 344 distinct comparisons. One original clear twice against two reversals and zero mixed. No accepted continuation.
+- **Previously known?** The leading example suggested both boundaries and was held out. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Can the seven missing Arabic words at the same positions be explained by one change of spacing?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/lists.md)
+
+- **Yes, the count changes at word 95.** The other edition joins بنور and اللّه. Separating the two in a comparison copy restored the entire normalized sequence. Neither spelling was declared authoritative.
+- **Statistical significance** · Full book comparison, including all later addresses. 10,270 inventory words, 10,269 Reference Library words. One boundary accounts for the discrepancy. The longer language assessment remained negative.
+- **Previously known?** Triggered by path 16 in Gems of Divine Mysteries. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Which part of the appealing Persian reading is fixed by the order of the list?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/orders.md)
+
+- **The last word is fixed by the sum.** Interchanging the first two terms exchanges their contributions before the third address. The last seven words do not change. All continuations beyond the full list coincide.
+- **Statistical significance** · Exhaustive arithmetic over five distinct terms. 120 orders, 60 different final sevens, 20 different final fives and one final word. Two orders give the same selected seven. Six give the same last five.
+- **Previously known?** After observing the seven-word cut. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Are the last seven or all nine words clearer than shuffles ending in the same word?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/orders.md)
+
+- **No advantage in the observed judgments.** A separate group judged each length. Every accepted seven-word order shared its final five positions. Two pairs passed on both sides, one only in order, two only mixed.
+- **Statistical significance** · Descriptive comparison of dependent strings, with ten masked AI readers. Seven words, three of 60 clear in order and four mixed. Nine words, zero in both groups of 120. Ordinary seven and nine word excerpts gave 10 and 11 of 12.
+- **Previously known?** All orders checked after selecting an example. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Is the knowledge reading of علم کتاب attested in the other passages?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/orders.md)
+
+- **Two related uses support this sense.** A printed commentary and a manuscript witness both have the expression in a phrase about a single letter of the knowledge of the Book. At the selected place in the Íqán, علم means a banner.
+- **Statistical significance** · Complete normalized pair count and two source checks. All six pairs occur separately in BH. The final pair occurs twice. None of the five triples occurs within a BB or BH paragraph.
+- **Previously known?** The changed sense became apparent in the original sentence. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+### [Does a different source supply the same Persian words and a new continuation?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/restart.md)
+
+- **The four searches return to one location.** The search allows every occurrence of each normalized word in the Íqán. A second program checked the original archives. All matches recover the same preceding start at BH10307 paragraph 2 word 2.
+- **Statistical significance** · Exhaustive lookup of internal distances for four previously observed strings. 12,311 BB and BH records outside the destination family, 6,120,224 words. One whole-word match for each of five, six, seven and nine words. No individual-letter match and no new continuation.
+- **Previously known?** Retrospective test of the source and alternate positions. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
