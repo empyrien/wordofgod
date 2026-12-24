@@ -44,6 +44,8 @@ Starting from the words, subtract each kept position from the next. A selection 
 | [Use full word values instead](whole-words.md) | Twenty of sixty proposals matched. The [last six words](tails.md) sometimes made sense in isolation even when the whole did not. |
 | [Count letters in the destination](land.md) | Readers accepted two of 158 original continuations and one reordered comparison after twelve extra words. None held through six further words. |
 | [Let the source list fix both ends](lists.md) | One space near the beginning of *Gems of Divine Mysteries* explains why two editions return different words. Restoring that word boundary resolves the count. The grammar remains uncertain. |
+| [Arrange the five terms in all 120 orders](orders.md) | Three of sixty seven-word endings read clearly, compared with four shuffles. All three shared their last five words. Two other texts support the meaning “knowledge of the Book.” |
+| [Allow every occurrence of the same Persian words](restart.md) | Two independent searches found the original source and no other way to continue those words under the same counting rules. |
 
 ## What would change this assessment?
 

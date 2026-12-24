@@ -74,13 +74,24 @@ curl -fLsS https://oceanoflights.org/bahaullah-pub05-085-ar/ -o "$D/alternate/za
 ## Replay the results
 
 ```sh
-python3 -B -m unittest test_land test_lists
+python3 -B -m unittest test_land test_lists test_restart
 python3 -B after_replay.py "$D/raw" "$VOL" "$PI"
 python3 -B first_replay.py "$D/raw" "$VOL" "$PI" --editions "$D/alternate"
 python3 -B land_replay.py "$D/raw" "$VOL" "$PI" --editions "$D/alternate"
 python3 -B lists_replay.py "$D/raw" "$D/volumes" "$PI"
+python3 -B orders_replay.py "$D/raw" --verify "$D/volumes" "$PI"
 ```
 
-The four checks cover 119, 162, 111 and 56 files respectively with the recorded inputs. The last also checks all 724 permitted list traces, including the known example and the reversed orders. Remove both `--editions` arguments and their paths to omit the optional second transcriptions. Record any changed input as a new witness. Keep the original results.
+The five checks cover 119, 162, 111, 56 and 26 files respectively with the recorded inputs. The list check also verifies all 724 permitted traces, including the known example and the reversed orders. Remove both `--editions` arguments and their paths to omit the optional second transcriptions. Record any changed input as a new witness. Keep the original results.
+
+To see how much depends on the order and which other occurrences of the words work, use these shorter commands. Only the prepared text is needed.
+
+```sh
+python3 -B orders_replay.py "$D/raw" --order 12345
+python3 -B orders_replay.py "$D/raw" --order 21345
+python3 -B orders_replay.py "$D/raw" --sites
+```
+
+The first two commands differ only in the order of the first two terms. The last displays every preceding word, the proposed readings and all eighteen subsequent words for each of the [four exact-string searches](restart.md). The independent archive result in [restart-audit.csv](restart-audit.csv) must match [the search from the middle](restart-results/expected.csv) exactly.
 
 The programs regenerate the positions, comparison orders and masked assignments, then use the recorded decisions to check the tables. They compare the contents of compressed files after decompression. The reader responses, editorial proposals and manuscript inspections are evidence to review separately. A matching replay verifies the calculation. It cannot adjudicate an ambiguous sentence. [Original study](reproduce.md) · [All later readings](README.md) · [Reading protocol](../../READING.md)

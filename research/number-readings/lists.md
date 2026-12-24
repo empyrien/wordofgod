@@ -24,6 +24,8 @@ The first two words look like a remarkable pairing, a liar and a truthful person
 
 Claude could account for the Persian after the first pair but found the whole uncertain. A different session rejected the extension. We count this example only as the reason to test other lists. [Nine words, item 1](lists-opus/dawn.md) · [Fifteen words, item 5](lists-opus/noon.md) · [Key and positions](lists-opus/key.csv)
 
+Two follow-ups examined [all 120 orders and the other uses of علم کتاب](orders.md) and [every possible position of the same words](restart.md). They separate three questions. Can the Persian be read? Which part depends on the order? Does any other source give the same words and a new continuation?
+
 ## Give other lists the same chance
 
 We fixed two procedures before reading the new selections. Both take every word in a maximal run of definite forms alternating with the standalone conjunction **و**. “Definite” here means a normalized token of at least four letters beginning alif-lām. A spelling test can miss joined words and can include ordinary prose or a non-noun. It does not establish that every term is a divine attribute.
