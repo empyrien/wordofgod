@@ -73,6 +73,25 @@ def score(panels,out):
 
 if __name__=="__main__":
     dest=Path(sys.argv[1])
-    panels = ([(k,HERE/"land-reading"/k) for k in ("open","long")] if len(sys.argv)==2
-              else [("next",HERE/"land-next")])
-    score(panels,dest)
+    if len(sys.argv)==2:
+        score([(k,HERE/"land-reading"/k) for k in ("open","long")],dest)
+    elif sys.argv[2]=="left":
+        score([("left",HERE/"land-left")],dest)
+    else:
+        k=sys.argv[2]
+        assert k in ("next","second")
+        dest.mkdir()
+        cov,v=graded(k,"land",HERE/("land-"+k))
+        for a in v:
+            assert a["votes"]==3 and len({a[f"reader{j}"] for j in (1,2,3)})==3
+            a["decision"]="".join(a[f"whole{j}"] for j in (1,2,3))
+        save(dest/"coverage.csv",cov)
+        save(dest/"items.csv",v)
+        totals=[]
+        for m,arm in sorted({(int(r["more"]),r["arm"]) for r in v}):
+            g=[r for r in v if int(r["more"])==m and r["arm"]==arm]
+            totals.append(dict(extra=m,arm=arm,count=len(g),
+                               votes3=sum(r["decision"]=="YYY" for r in g),
+                               votes2=sum(r["decision"].count("Y")>=2 for r in g),
+                               possible3=sum("N" not in r["decision"] for r in g)))
+        save(dest/"summary.csv",totals)
