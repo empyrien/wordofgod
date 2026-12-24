@@ -13,7 +13,7 @@ body:
     id: prediction
     attributes:
       label: How does the rule work, and what would count as success?
-      description: Describe how the inputs produce the output, including start, order, choices and stopping point. No visible pattern or particular method is required. For unknown text, leave the words open. How will you assess an Arabic or Persian fragment and its continuation? See READING.md.
+      description: Describe how the inputs produce the output, including start, order, choices and stopping point. No visible pattern or particular method is required. For unknown text, leave the words open. How will you tell whether the words express a connected thought in Arabic or Persian and whether it continues? See READING.md.
     validations:
       required: true
   - type: textarea
