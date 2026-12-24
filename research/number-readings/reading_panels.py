@@ -42,7 +42,7 @@ def ratings(kind,n):
 
 
 def main(kind,dest):
-    n={"whole":38,"extra":22,"reduced":38,"transfer":38}[kind]
+    n={"whole":38,"extra":22,"reduced":38,"transfer":38,"phrase":19}[kind]
     z=list(ratings(kind,n))
     rows=load(HERE/(kind+"-cards/arms.csv"))
     assert len(z)==len(rows)*2
@@ -62,6 +62,9 @@ def main(kind,dest):
         bridge=int((start<=3<end if kind=="extra" else start<=19<end)and start>0)
         if kind=="extra":
             check=len(fresh)>=12 and joins>=2
+        elif kind=="phrase":
+            bridge=0  # no second cycle shown here
+            check=common>=12 and joins>=2
         else:
             check=common>=19 and start<=14 and end>=25
         summary.append(dict(label=a["label"],arm=a["arm"],rank=a["rank"],first=x["status"],
