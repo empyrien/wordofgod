@@ -1,6 +1,6 @@
 // Search all starting windows into one long destination. Whole-book test.
 // No selected word forms enter this program. See whole-plan.md.
-#include "order.hpp"
+#include "source_variant.hpp"
 #include <thread>
 #include <atomic>
 #include <map>
@@ -99,8 +99,9 @@ Result scan(const vector<Source>& input,int groups,const Links& links,const vect
 }
 
 int main(int argc,char** argv){
-    check(argc==4||argc==5,"whole CACHE OUTPUT_DIRECTORY THREADS [REDUCED_VALUES]");
-    bool reduced=argc==5;
+    check(argc>=4&&argc<=6,"whole CACHE OUTPUT_DIRECTORY THREADS [REDUCED_VALUES [REPLACEMENTS]]");
+    bool reduced=argc>=5;
+    const auto changes=overrides(argc==6?argv[5]:nullptr);
     const string root=argv[1],dir=argv[2];
     int threads=stoi(argv[3]);
     check(threads>=1&&threads<=16,"threads");
@@ -146,8 +147,10 @@ int main(int argc,char** argv){
         a.pin=b.pin;a.fam=b.family;
         a.group=group.emplace(a.fam,int(group.size())).first->second;
         int sum=0,bad=0;
-        for(int i=0;i<b.size();i++){
-            int x=lang.dict[b.words[i]].value;
+        auto it=changes.find(b.pin);
+        int size=it==changes.end()?b.size():int(it->second.size());
+        for(int i=0;i<size;i++){
+            int x=it==changes.end()?lang.dict[b.words[i]].value:it->second[i];
             a.vals.push_back(x);
             sum+=x;bad+=x<=0;
             if(i>=K){sum-=a.vals[i-K];bad-=a.vals[i-K]<=0;}

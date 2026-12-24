@@ -19,11 +19,12 @@ def location(r,anchor=False):
     return r["target"],r["source"],int(r["start"])
 
 
-def aggregate(work,dst):
+def aggregate(work,dst,variant=False):
     table=load(work/"extent.csv")
     indexed={r["target"]:r for r in table}
-    assert len(indexed)==len(table)==416
-    assert [sum(int(t[k])for t in table)for k in ("bb","bh")]==[22192230,40485272]
+    count,bb,bh=(map(int,(work/"expected.tsv").read_text().split()) if variant else (416,22192230,40485272))
+    assert len(indexed)==len(table)==count
+    assert [sum(int(t[k])for t in table)for k in ("bb","bh")]==[bb,bh]
     trial=defaultdict(list)
     for row in load(work/"by-target.csv"):
         t=row["target"]
@@ -39,7 +40,7 @@ def aggregate(work,dst):
     best={}
     for name,index,p in variants():
         z=sorted(trial[name,index],key=order)
-        assert {r["target"]for r in z}==set(indexed)and len(z)==416
+        assert {r["target"]for r in z}==set(indexed)and len(z)==count
         for i,r in enumerate(z[:8],1):
             leaders.append(dict(rank=i,**r))
         best[name,index]=int(z[0]["score"])
@@ -56,7 +57,7 @@ def aggregate(work,dst):
     sensitivity=[]
     plants=load(work/"planted.csv")
     actual=sorted(trial["real",0],key=order)
-    assert len(plants)==416 and {r["target"]for r in plants}==set(indexed)
+    assert len(plants)==count and {r["target"]for r in plants}==set(indexed)
     for t in plants:
         k=t["target"]
         q=controls[int(h("transfer-insert-v1/"+k),16)%len(controls)]
@@ -82,7 +83,7 @@ def aggregate(work,dst):
     save(dst/"ranks.csv",ranks)
 
 
-def check(root,dst):
+def check(root,dst,changed=None):
     leaders=load(dst/"searches.csv")
     select=load(dst/"sensitivity.csv")
     indexed={z["target"]:z for z in load(dst/"extent.csv")}
@@ -91,6 +92,9 @@ def check(root,dst):
     codes,values=lex(root)
     db={b.pin:b for b in corpus(root,values,ids.__contains__)}
     assert len(db)==len(ids)
+    if changed:
+        for k,v in changed.items():
+            if k in db:db[k].v=v
     perm={(k,str(i)):p for k,i,p in variants()}
     needed=set()
     examples=[]

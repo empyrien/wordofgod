@@ -44,7 +44,7 @@ def setup(src,work):
                 print(key,val,file=out)
 
 
-def independent(src,dst):
+def independent(src,dst,changed=None):
     rows=[]
     wins={}
     for m in METHODS:
@@ -82,6 +82,7 @@ def independent(src,dst):
                 steps=[middle(t)for t in w]
             else:
                 steps=[((q-1)%9)+1 if q>0 else 0 for q in v]
+            if changed and k in changed[m]:steps=changed[m][k]
             if k in db:lookup[m][k]=steps
             span=bad=0;maximum=0;reachable=0
             for i,t in enumerate(steps):
@@ -128,13 +129,13 @@ def independent(src,dst):
     print("Verified",len(readings),"leaders",len(need),"ordered joins",evidence)
 
 
-def results(src,work,dst):
+def results(src,work,dst,changed=None):
     dst.mkdir()
     for m in METHODS:
         (dst/m).mkdir()
         for path in ("leaders.csv","books.csv","sensitivity.csv"):
             shutil.copyfile(work/m/path,dst/m/path)
-    independent(src,dst)
+    independent(src,dst,changed)
 
 
 if __name__=="__main__":

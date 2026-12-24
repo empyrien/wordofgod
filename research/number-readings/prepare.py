@@ -22,6 +22,9 @@ from original import forms
 from sample import lang
 from predict_pairs import verify_table, rows, val, ab
 
+# Keep this experiment first when another study uses the same module name.
+sys.path.insert(0, str(HERE))
+
 # Same single exceptional character as ../order-clues/refrain.py.
 ab["\u0674"] = 1
 val.cache_clear()

@@ -1,5 +1,5 @@
 // Exact transfer of the 38-instruction search. No words, excerpts or labels in the ranker.
-#include "order.hpp"
+#include "source_variant.hpp"
 #include <numeric>
 #include <atomic>
 #include <chrono>
@@ -60,7 +60,8 @@ struct JoinScores{
 };
 
 int main(int argc,char**argv){
-    check(argc==4,"transfer RAW TRANSFER_WORK THREADS");
+    check(argc==4||argc==5,"transfer RAW TRANSFER_WORK THREADS [REPLACEMENTS]");
+    const auto changes=overrides(argc==5?argv[4]:nullptr);
     const string root=argv[1],dir=argv[2];
     int n=stoi(argv[3]);
     check(n>=1&&n<=12,"thread count");
@@ -92,7 +93,9 @@ int main(int argc,char**argv){
         if(b.pin.substr(0,2)=="BH"&&b.pin==b.family&&b.pin!="BH00001")
             targets.push_back(b);
         Input s;s.source=b.pin;s.family=b.family;
-        for(int id:b.words)s.steps.push_back(model.dict.at(id).value);
+        auto it=changes.find(b.pin);
+        if(it!=changes.end())s.steps=it->second;
+        else for(int id:b.words)s.steps.push_back(model.dict.at(id).value);
         sources.push_back(std::move(s));
     });
     check(targets.size()==11416&&sources.size()==12312,"record count");
@@ -202,7 +205,13 @@ int main(int argc,char**argv){
         if(count%25==0||allowed.size()>=1000000)cout<<count<<" targets, "<<bbc+bhc<<" windows, "
             <<chrono::duration_cast<chrono::seconds>(chrono::steady_clock::now()-start).count()<<" s"<<endl;
     }
-    check(count==416&&bbc==22192230&&bhc==40485272,"mismatch with independent counts");
+    long long expectedBB=22192230,expectedBH=40485272;
+    int expectedCount=416;
+    if(!changes.empty()){
+        ifstream expected(dir+"/expected.tsv");
+        check(bool(expected>>expectedCount>>expectedBB>>expectedBH),"no expected counts");
+    }
+    check(count==expectedCount&&bbc==expectedBB&&bhc==expectedBH,"mismatch with independent counts");
     check(leaders.good()&&plants.good()&&sizes.good(),"file error");
     cout<<"Complete "<<count<<' '<<bbc<<' '<<bhc<<endl;
 }
