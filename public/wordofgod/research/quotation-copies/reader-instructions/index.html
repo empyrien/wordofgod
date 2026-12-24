@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/quotation-copies/reader-instructions/">
+<meta name="description" content="The instructions given to the four readers of Princeton 41 and the Bayanic scan.">
+<title>Reading task: which wording stands in an Arabic manuscript? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading task: which wording stands in an Arabic manuscript?</h1>
+<p>You are an independent reader. Nineteen places in a handwritten Arabic work are listed in <code>places.md</code>. At each place two or three wordings are offered in random order. They come from typed or printed texts; you are not told which, and it does not matter. Find each place in the photographs of <strong>your</strong> manuscript and report which wording the scribe wrote. Nobody needs a particular answer.</p>
+<h2>Looking at the photographs</h2>
+<p>Look at the photographs in the app&#39;s browser pane (<code>mcp__Claude_Browser__*</code> tools). Open your own tab once with <code>tabs_create</code> and pass its <code>tabId</code> in every call, because another reader is using the same browser. Do not download or save the images, and do not open any other website.</p>
+<ul>
+<li><strong>Princeton 41</strong>: each image is an open spread, 3600 pixels wide, with the right-hand page first. The addresses are in <code>princeton-images.txt</code>. Any part can be enlarged by the address itself: <code>&lt;address&gt;/pct:&lt;x&gt;,&lt;y&gt;,&lt;w&gt;,&lt;h&gt;/&lt;pixels wide&gt;,/0/default.jpg</code>, where x, y, w and h are percentages of the spread from its top-left corner. For example <code>/pct:50,0,50,100/1000,/0/default.jpg</code> is the right-hand page, and <code>/pct:50,30,30,12/1400,/0/default.jpg</code> a band of two or three lines.</li>
+<li><strong>Bayanic scan</strong>: <code>https://bayanic.com/lib/scan/sacred/Point/Qayum/QayyumNNN.jpg</code> with a three-figure number. Each is an open spread, 858 by 702 pixels, right-hand page first. Enlarge with the <code>zoom</code> action on a small region of the screenshot. These images are small; say <code>unclear</code> where the letters cannot be made out.</li>
+</ul>
+<p>Take a screenshot after each address loads. First find the line by the words around it, then enlarge that line tightly and decide from the enlargement. The image numbers in <code>places.md</code> are estimates; if the words are not there, try the images just before and after. Verses of the Qur&#39;anic Joseph story and chapter headings, often in red, mark the chapter openings.</p>
+<p>The scribe squeezes words in above the line at line ends, and adds corrections above the line or in the margin. A correction counts as part of the text; mention it in the note.</p>
+<h2>What to record</h2>
+<ul>
+<li><code>A</code>, <code>B</code> or <code>C</code>: the manuscript has that wording here, small habits aside, such as a missing hamza.</li>
+<li><code>neither</code>: the manuscript has something else; say what.</li>
+<li><code>unclear</code>: you could not find the place, or cannot decide.</li>
+</ul>
+<p>Give your own transcription of the few words there, with one or two words before and after. Where the wordings differ only by dots, say which dots you see. Do not decide by meaning, grammar or what the text &quot;ought&quot; to say. Decide from the ink.</p>
+<p>Do not read any file except this one, <code>places.md</code> and <code>princeton-images.txt</code>. Other files hold other people&#39;s answers. Do not search the web.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path in your assignment, and nothing else there:</p>
+<pre><code class="language-json">{&quot;reader&quot;: &quot;&lt;label&gt;&quot;, &quot;manuscript&quot;: &quot;&lt;name&gt;&quot;, &quot;places&quot;: [{&quot;id&quot;: &quot;p01&quot;, &quot;reading&quot;: &quot;A&quot;, &quot;as_read&quot;: &quot;…&quot;, &quot;where&quot;: &quot;image 11, right page, line 7&quot;, &quot;confidence&quot;: &quot;high|medium|low&quot;, &quot;note&quot;: &quot;&quot;}]}
+</code></pre>
+<p>Every id appears exactly once. Then reply with a short summary.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

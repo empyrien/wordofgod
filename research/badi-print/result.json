@@ -1,0 +1,118 @@
+{
+ "targets": {
+  "G1": {
+   "typed": "غريس",
+   "readers": {
+    "A1": "غريس",
+    "A2": "غريس"
+   },
+   "agreed": "غريس",
+   "as_typed": true
+  },
+  "G2": {
+   "typed": "اجبناك",
+   "readers": {
+    "B1": "اجبنا",
+    "B2": "اجبنا"
+   },
+   "agreed": "اجبنا",
+   "as_typed": false
+  },
+  "G3": {
+   "typed": "تسعة",
+   "readers": {
+    "B1": "تسعة",
+    "B2": "تسعة"
+   },
+   "agreed": "تسعة",
+   "as_typed": true
+  },
+  "G4": {
+   "typed": "واحد",
+   "readers": {
+    "C1": "واحد",
+    "C2": "واحد"
+   },
+   "agreed": "واحد",
+   "as_typed": true
+  },
+  "G5": {
+   "typed": "المستغاث",
+   "readers": {
+    "D1": "المستغاث",
+    "D2": "المستغاث"
+   },
+   "agreed": "المستغاث",
+   "as_typed": true
+  },
+  "G6": {
+   "typed": "واحد",
+   "readers": {
+    "D1": "واحد",
+    "D2": "واحد"
+   },
+   "agreed": "واحد",
+   "as_typed": true
+  }
+ },
+ "differences": {
+  "A": {
+   "readers_identical": true,
+   "reader_vs_reader": [],
+   "typed_vs_reader1": [
+    [
+     "insert",
+     "",
+     "[۱۲۶۰]"
+    ],
+    [
+     "insert",
+     "",
+     "ه"
+    ]
+   ],
+   "typed_letters": 136
+  },
+  "B": {
+   "readers_identical": true,
+   "reader_vs_reader": [],
+   "typed_vs_reader1": [
+    [
+     "delete",
+     "ك",
+     ""
+    ]
+   ],
+   "typed_letters": 228
+  },
+  "C": {
+   "readers_identical": true,
+   "reader_vs_reader": [],
+   "typed_vs_reader1": [
+    [
+     "insert",
+     "",
+     "ه"
+    ]
+   ],
+   "typed_letters": 131
+  },
+  "D": {
+   "readers_identical": true,
+   "reader_vs_reader": [],
+   "typed_vs_reader1": [
+    [
+     "delete",
+     "انتهي",
+     ""
+    ],
+    [
+     "insert",
+     "",
+     "ا"
+    ]
+   ],
+   "typed_letters": 424
+  }
+ }
+}

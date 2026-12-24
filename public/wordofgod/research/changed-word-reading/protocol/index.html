@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/changed-word-reading/protocol/">
+<meta name="description" content="The spelling, alignment, span and scoring rules fixed before the held-out chapters were aligned.">
+<title>Protocol: the changed-word reading at full scale (fixed before the held-out chapters were aligned) · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: the changed-word reading at full scale (fixed before the held-out chapters were aligned)</h1>
+<p>Fixed on 12 December 2026 after tuning on the development chapters only (odd-numbered chapters and chapter 14 of the
+Qayyum al-Asma; 57 chapters). The held-out chapters are the 54 even-numbered chapters other than 14. No alignment output
+for a held-out chapter had been produced or read when this file was written.</p>
+<h2>Texts</h2>
+<ul>
+<li>Commentary: Afnan Library typed transcription of INBA 3, <code>textutil</code> export, SHA-256 <code>7d3ac420…7189</code>.</li>
+<li>Qur&#39;an: quran-json 3.1.2, Uthmani spelling, SHA-256 <code>d8a8adff…efd4</code>.</li>
+</ul>
+<h2>Spelling rule (text.py)</h2>
+<p>Vowel signs and Qur&#39;anic recitation marks are removed; alif forms, alif maqsura, ta marbuta and Persian kaf/ya are folded;
+the hamza sign and every alif after a word&#39;s first letter are dropped; doubled ya is written once. Qur&#39;anic spellings with
+waw for alif (salat, zakat, hayat and four others), single-lam layl and relative pronouns, vocative ya joined to its noun,
+medial alif maqsura, and final waw-hamza-alif are converted to the ordinary spelling. A conjunction wa- or fa- at the start
+of a word is ignored when two words are compared. In the commentary a detached wa or fa is joined to the next word.</p>
+<h2>Alignment rule (align.py)</h2>
+<p>Seeds are three consecutive equal words, or four equal words around one free position. A seed is extended along its
+diagonal with +1 for an equal word and -1 for a different word, stopping when the running score is more than 1.5 below its
+best. A segment is retained with at least four equal words that hold at least thirteen letters. Segments are selected
+best score first (then more letters, fewer differences, earlier Qur&#39;an position); a commentary word belongs to at most one
+selected segment.</p>
+<h2>Qualifying span (extract.py)</h2>
+<p>A selected segment qualifies when it has exactly one different word and</p>
+<ol>
+<li>no other segment with three or more equal words lies within eight words of it, in both texts, on the same side (so the
+alignment has no gap and no second difference nearby);</li>
+<li>its commentary side lies inside one typed verse;</li>
+<li>the changed five-word phrase (two words, the changed word, two words) does not stand anywhere in the Qur&#39;an;</li>
+<li>the two words do not differ only in spelling (dots, the letter ya, open or tied final ta, or one added final letter);</li>
+<li>the changed five-word phrase occurs fewer than three times in the whole commentary (it is not one of its stock phrases).</li>
+</ol>
+<h2>Readings to be scored</h2>
+<ul>
+<li>Primary sequence: the commentary&#39;s replacement word from every qualifying span in the held-out chapters, once per span,
+in manuscript order.</li>
+<li>Secondary sequence: the replacement word from every one-difference segment in the held-out chapters, qualifying or not.</li>
+<li>Comparison sequence: the Qur&#39;anic words that the primary sequence replaced, in the same order.</li>
+</ul>
+<h2>Scores</h2>
+<ol>
+<li>Adjacency. T is the number of neighbouring pairs in a sequence that also stand side by side somewhere in the Qur&#39;an or
+in the commentary. The sequence is shuffled 9,999 times with seed 4662; p = (1 + number of shuffles with T at least as
+large) / 10,000. A sequence counts as connected only at p &lt; 0.01.</li>
+<li>Readers. Three independent model readers of Arabic each receive five unlabelled word lists in a seeded random order:
+the primary sequence, three seeded shuffles of it, and the comparison sequence. Each translates every list, says
+whether it states an action and its object, and names the list that reads most like a connected statement. The proposal
+is supported only if at least two readers choose the primary sequence and name the same action and object.
+These are model readers, not people, and are reported as such.</li>
+</ol>
+<h2>Transfer to Baha&#39;u&#39;llah</h2>
+<p>For every qualifying span in all 111 chapters, the changed five-word phrase and the Qur&#39;an&#39;s own five-word phrase are
+searched as five consecutive words (same spelling rule; a word containing a Persian-only letter breaks a window) in each
+original-language text of the Partial Inventory collection (commit c6ce6b9) attributed to Baha&#39;u&#39;llah, and for comparison
+in the texts attributed to &#39;Abdu&#39;l-Baha and in the Bab&#39;s other works. Reported: how many changed phrases and how many
+original phrases occur in each author&#39;s texts, and every match. If three or more changed phrases occur in Baha&#39;u&#39;llah&#39;s
+texts, their replacement words in manuscript order form a further sequence scored like the primary one.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

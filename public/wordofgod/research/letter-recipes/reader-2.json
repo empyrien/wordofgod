@@ -1,0 +1,470 @@
+[
+ {
+  "id": "one-1",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "amount",
+    "item": "حرارة و یبوسة",
+    "amount": 2
+   },
+   {
+    "element": "water",
+    "kind": "amount",
+    "item": "برودة و رطوبة",
+    "amount": 2
+   },
+   {
+    "element": "earth",
+    "kind": "amount",
+    "item": "برودة و یبوسة",
+    "amount": 2
+   },
+   {
+    "element": "air",
+    "kind": "amount",
+    "item": "حرارة و رطوبة",
+    "amount": 2
+   }
+  ],
+  "quote": "صارت من ذلک النّار جزءان حرارة و یبوسة و من المآء جزءان برودة و رطوبة و من الأرض جزءان برودة و یبوسة و من الهوآء جزءان حرارة و رطوبة",
+  "note": "Doubtful: each element is said to have two parts, but these are its two qualities rather than a measured quantity of an ingredient."
+ },
+ {
+  "id": "one-2",
+  "whole": "محمد",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "م",
+    "amount": null
+   }
+  ],
+  "quote": "لأن حرف الميم هو أول حرف المشية فلما ظهر ذلك الحرف في اسمه دل بأنه في ركن عنصر النار",
+  "note": "The letter mim, first letter of the name, is placed in the pillar of the element fire; the other letters are given no element."
+ },
+ {
+  "id": "one-6",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "اللاء",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "letter",
+    "item": "ي",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "ه",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "الممات",
+    "amount": null
+   }
+  ],
+  "quote": "و على النار باسم اللاء محرقها و على الماء باسم الياء مجريها وعلى الهواء باسم الهاء حافظها و على التراب باسم الممات مبعثها",
+  "note": "Part of a long list joining things to letters; fire has 'al-la' as written (perhaps lam-alif) and earth has the word 'al-mamat' where a letter name might be expected."
+ },
+ {
+  "id": "one-8",
+  "whole": "الالف",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "ا",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "ا",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "letter",
+    "item": "ا",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "letter",
+    "item": "ا",
+    "amount": null
+   }
+  ],
+  "quote": "ثمّ النّاريه ثمّ الهوائيه ثمّ المائيه ثمّ الترابيه",
+  "note": "Doubtful: fiery, airy, watery and earthy are four among many named kinds of the one letter alif, not a distribution of different letters."
+ },
+ {
+  "id": "one-14",
+  "whole": "لا اله الا الله محمد رسول الله علی و الأئمة حجج",
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "word",
+    "item": "ﻻ اله الّا الله",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "word",
+    "item": "محمّد رسول الله",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "علی و الأئمّة حجّ البدرکت",
+    "amount": null
+   }
+  ],
+  "quote": "ظهور ما ظهور نار الله بود در قیمت اعنی رکن ﻻ اله الّا الله که مقام بسم است و محمّد رسول الله رکن هواء است و علی و الأئمّة حجّ البدرکت ماء است",
+  "note": "Phrases of the confession of faith as pillars; fire is tied through 'fire of God, that is the pillar of...', the third phrase is corrupt, and no such phrase is stated for earth."
+ },
+ {
+  "id": "one-14",
+  "whole": "بسم الله الرحمن الرحیم",
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "word",
+    "item": "بسم",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "رحمن",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "رحیم",
+    "amount": null
+   }
+  ],
+  "quote": "رکن ﻻ اله الّا الله که مقام بسم است ... ماء است که متعلّق باسم رحمن است و رکن تراب متعلّق باسم رحیم است",
+  "note": "Words of the opening formula are tied to the same pillars; the passage does not state the word for air, and the whole formula is not written out."
+ },
+ {
+  "id": "one-19",
+  "whole": "كن",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "ك",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "ك",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "letter",
+    "item": "ن",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "letter",
+    "item": "ن",
+    "amount": null
+   }
+  ],
+  "quote": "الكاف مركبة من النار و الهواء النار نار الايجاد و الهواء ميله والنون من الماء و التراب الماء ميل القبول والتراب لحفظه الانوجاد",
+  "note": "Clear: kaf is composed of fire and air, nun of water and earth, in the word 'kun'."
+ },
+ {
+  "id": "one-25",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "word",
+    "item": "النّقطة",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "الألف اللینیّة",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "الحروف",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "الکلمة التّامّة",
+    "amount": null
+   }
+  ],
+  "quote": "هو مقام النّقطة و عنصر النّار ... مقام الألف اللینیّة و عنصر الهوآء ... مقام الحروف و عنصر المآء ... مقام الکلمة التّامّة و عنصر التّراب",
+  "note": "Four pillars pair the point, the soft alif, the letters and the complete word with the elements; only the alif is a particular letter."
+ },
+ {
+  "id": "one-25",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "الشّیعة",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "علیّ",
+    "amount": null
+   }
+  ],
+  "quote": "انّ مقام الشّیعة هو مقام التّراب ... و کان مقام علیّ علیه السّلام هو المآء",
+  "note": "Doubtful: the station of the Shia is earth and that of Ali is water; this concerns persons more than the words."
+ },
+ {
+  "id": "one-34",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "air",
+    "kind": "amount",
+    "item": "عدد الماء",
+    "amount": null
+   }
+  ],
+  "quote": "ان یأخذن من عنصر الهواء عدد الماء",
+  "note": "An amount of the element air is to be taken equal to 'the number of water'; no figure is stated, and the sense of 'water' here (word or element) is not explained."
+ },
+ {
+  "id": "one-56",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "الاجل",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "لا اله الا الله",
+    "amount": null
+   }
+  ],
+  "quote": "و ركن منها رتبة الاجل و هو عنصر الماء ... و كلمة التهليل ... احرف لا اله الا الله",
+  "note": "The pillar called 'the term' is the element water and is also the word of tahlil; the text AFTER calls the rank of 'the book' (الكتاب) the element earth."
+ },
+ {
+  "id": "one-60",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "earth",
+    "kind": "letter",
+    "item": "هذه الحرف",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "هذه الحرف",
+    "amount": null
+   }
+  ],
+  "quote": "و کذلک یجری علیها حکم الهوآء ... اذاً تمّ عناصر الوجودیّة من هذه الحرف المقدّسة الأزلیّة",
+  "note": "One letter, not named in the excerpt, bears the rule of air (and of earth, in the text BEFORE); all the elements are said to be completed from it, but fire and water are not separately tied here."
+ },
+ {
+  "id": "one-62",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "هذه الحرف",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "letter",
+    "item": "هذه الحرف",
+    "amount": null
+   }
+  ],
+  "quote": "فاعرف بأنّ مقام ظاهر هذه الحرف ... و فی العناصر عن النّار ... فی حین الّذی یحکی عن النّار یحکی عن المآء",
+  "note": "A letter not named in the excerpt stands for fire among the elements; it is added that while telling of fire it also tells of water."
+ },
+ {
+  "id": "one-64",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "یکبرونه",
+    "amount": null
+   }
+  ],
+  "quote": "اذ کل بماء واحد بعد هواء واحد الذي قبله نار واحد یسبحون الله و یحمدونه و یوحدون الله ثم بطین واحد لیکبرونه",
+  "note": "Doubtful: clay (طین) is tied to saying 'God is great'; water, air and fire stand before three other acts of praise, without a clear one-to-one match."
+ },
+ {
+  "id": "one-67",
+  "whole": "كل الحروف",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "رتبة الاحاد",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "letter",
+    "item": "العشرات",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "letter",
+    "item": "المأت",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "letter",
+    "item": "الالوف",
+    "amount": null
+   }
+  ],
+  "quote": "فلتجعلن رتبة الاحاد للنار ثم العشرات للهـوآء ثم المأت للمآء ثم الالوف للتراب",
+  "note": "Clear: the letters are given to the elements by numerical rank: units, tens, hundreds and thousands; single letters are not listed."
+ },
+ {
+  "id": "one-71",
+  "whole": "الكاف والنون",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "ك",
+    "amount": null
+   },
+   {
+    "element": "fire",
+    "kind": "letter",
+    "item": "ن",
+    "amount": null
+   }
+  ],
+  "quote": "وَمِنْ هَوَائِهِ أَثَرُ النَّارِ وَبِجَذْوَةٍ مِنْها ظَهَرَ حُكْمُ الْكافِ وَالنُّوْنِ",
+  "note": "Doubtful: the rule of kaf and nun appears from an ember of the fire; this is an origin, not a statement that the letters are fire."
+ },
+ {
+  "id": "one-75",
+  "whole": "كلمة",
+  "whole_is_explicit": true,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "word",
+    "item": "كلمة",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "كلمة",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "word",
+    "item": "كلمة",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "كلمة",
+    "amount": null
+   }
+  ],
+  "quote": "انّ قلت انّها هي هي ناريّة ترابيّة و انّ قلت انّها هي هي ترابيّة هوآئيّة و انّ قلت انّها هي هي هوآئيّة مآئيّة و انّ قلت انّها هي هي مآئيّة هوآئيّة",
+  "note": "Doubtful: 'word' (listed under the letter kaf) is called in turn fiery-earthy, earthy-airy, airy-watery and watery-airy; its letters are not distributed."
+ },
+ {
+  "id": "one-78",
+  "whole": null,
+  "whole_is_explicit": false,
+  "ties": [
+   {
+    "element": "fire",
+    "kind": "word",
+    "item": "تسبيحه",
+    "amount": null
+   },
+   {
+    "element": "air",
+    "kind": "word",
+    "item": "تحميده",
+    "amount": null
+   },
+   {
+    "element": "water",
+    "kind": "word",
+    "item": "توحيده",
+    "amount": null
+   },
+   {
+    "element": "earth",
+    "kind": "word",
+    "item": "تكبيره",
+    "amount": null
+   }
+  ],
+  "quote": "اركان كلّ نار من ارتفاع تسبيحه و اركان كلّ هواء من امتناع تحميده و اركان كلّ مآء من علوّ توحيده و اركان كلّ طين من سمو تكبيره",
+  "note": "The four acts of praise are matched one to one with fire, air, water and clay (طين, standing for earth); doubtful whether this counts as a tie to words."
+ }
+]

@@ -1,0 +1,28 @@
+{
+ "test": {
+  "as predicted": 2,
+  "as typed": 0,
+  "other": 2,
+  "unresolved": 1,
+  "places": 5
+ },
+ "replication": {
+  "as predicted": 4,
+  "as typed": 0,
+  "other": 0,
+  "unresolved": 0,
+  "places": 4
+ },
+ "control": {
+  "as predicted": 0,
+  "as typed": 6,
+  "other": 1,
+  "unresolved": 3,
+  "places": 10
+ },
+ "control_bound": {
+  "resolved": 7,
+  "manuscript_differs": 1,
+  "one_sided_95_upper_share": 0.521
+ }
+}

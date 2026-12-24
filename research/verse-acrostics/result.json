@@ -1,0 +1,5515 @@
+{
+ "letters": {
+  "VF": 4269,
+  "VF-control": 4269,
+  "VW": 4269,
+  "VW-control": 4269,
+  "VL": 4269,
+  "VL-control": 4269
+ },
+ "test1": [
+  {
+   "family": "VF",
+   "control": false,
+   "score": 16.84,
+   "null_mean": 14.48,
+   "p": 0.102,
+   "direction": -1,
+   "decoding": "plain",
+   "letters": 9,
+   "start": [
+    2,
+    24
+   ],
+   "end": [
+    2,
+    16
+   ],
+   "reading": "متيفيالاع",
+   "holm_p": 0.306
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "score": 14.23,
+   "null_mean": 16.63,
+   "p": 0.942,
+   "direction": 1,
+   "decoding": "mirror",
+   "letters": 1,
+   "start": [
+    1,
+    40
+   ],
+   "end": [
+    1,
+    40
+   ],
+   "reading": "ا"
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "score": 13.42,
+   "null_mean": 14.13,
+   "p": 0.594,
+   "direction": -1,
+   "decoding": "qayyum 0",
+   "letters": 5,
+   "start": [
+    109,
+    36
+   ],
+   "end": [
+    109,
+    32
+   ],
+   "reading": "ينورا",
+   "holm_p": 1
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "score": 14.23,
+   "null_mean": 17.07,
+   "p": 0.978,
+   "direction": 1,
+   "decoding": "mirror",
+   "letters": 1,
+   "start": [
+    1,
+    40
+   ],
+   "end": [
+    1,
+    40
+   ],
+   "reading": "ا"
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "score": 2.98,
+   "null_mean": 3.03,
+   "p": 0.97,
+   "direction": 1,
+   "decoding": "qayyum 2",
+   "letters": 1,
+   "start": [
+    6,
+    15
+   ],
+   "end": [
+    6,
+    15
+   ],
+   "reading": "ا",
+   "holm_p": 1
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "score": 17.6,
+   "null_mean": 18.4,
+   "p": 0.589,
+   "direction": -1,
+   "decoding": "mirror",
+   "letters": 5,
+   "start": [
+    13,
+    40
+   ],
+   "end": [
+    13,
+    36
+   ],
+   "reading": "ومقول"
+  }
+ ],
+ "test2": [
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 1,
+   "verses": 38,
+   "score": 3.33,
+   "p": 0.652
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 2,
+   "verses": 39,
+   "score": 16.84,
+   "p": 0.001,
+   "p_9999": 0.0003,
+   "holm_p": 0.0999
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 3,
+   "verses": 39,
+   "score": 3.28,
+   "p": 0.984
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 4,
+   "verses": 37,
+   "score": 8.14,
+   "p": 0.29
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 5,
+   "verses": 39,
+   "score": 5.21,
+   "p": 0.51
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 6,
+   "verses": 38,
+   "score": 5.62,
+   "p": 0.596
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 7,
+   "verses": 36,
+   "score": 7.43,
+   "p": 0.213
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 8,
+   "verses": 37,
+   "score": 6.37,
+   "p": 0.503
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 9,
+   "verses": 38,
+   "score": 4.09,
+   "p": 0.89
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 10,
+   "verses": 37,
+   "score": 6.09,
+   "p": 0.619
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 11,
+   "verses": 37,
+   "score": 4.88,
+   "p": 0.726
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 12,
+   "verses": 39,
+   "score": 5.9,
+   "p": 0.721
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 13,
+   "verses": 37,
+   "score": 6.7,
+   "p": 0.321
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 14,
+   "verses": 39,
+   "score": 8.86,
+   "p": 0.194
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 15,
+   "verses": 38,
+   "score": 6.25,
+   "p": 0.608
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 16,
+   "verses": 40,
+   "score": 6.72,
+   "p": 0.252
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 17,
+   "verses": 40,
+   "score": 4.53,
+   "p": 0.753
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 18,
+   "verses": 38,
+   "score": 6.52,
+   "p": 0.311
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 19,
+   "verses": 38,
+   "score": 2.4,
+   "p": 0.722
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 20,
+   "verses": 40,
+   "score": 6.65,
+   "p": 0.523
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 21,
+   "verses": 39,
+   "score": 6.54,
+   "p": 0.372
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 22,
+   "verses": 39,
+   "score": 7.7,
+   "p": 0.196
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 23,
+   "verses": 35,
+   "score": 5.7,
+   "p": 0.855
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 24,
+   "verses": 38,
+   "score": 6.12,
+   "p": 0.462
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 25,
+   "verses": 37,
+   "score": 4.48,
+   "p": 0.88
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 26,
+   "verses": 40,
+   "score": 3.87,
+   "p": 0.903
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 27,
+   "verses": 41,
+   "score": 4.06,
+   "p": 0.862
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 28,
+   "verses": 40,
+   "score": 4.48,
+   "p": 0.21
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 29,
+   "verses": 42,
+   "score": 4.98,
+   "p": 0.311
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 30,
+   "verses": 39,
+   "score": 6.41,
+   "p": 0.774
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 31,
+   "verses": 39,
+   "score": 6.45,
+   "p": 0.164
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 32,
+   "verses": 33,
+   "score": 6.89,
+   "p": 0.686
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 33,
+   "verses": 38,
+   "score": 5.68,
+   "p": 0.629
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 34,
+   "verses": 37,
+   "score": 3.05,
+   "p": 0.969
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 35,
+   "verses": 36,
+   "score": 8.73,
+   "p": 0.099
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 36,
+   "verses": 39,
+   "score": 4.43,
+   "p": 0.926
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 37,
+   "verses": 38,
+   "score": 3.92,
+   "p": 0.505
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 38,
+   "verses": 38,
+   "score": 7.89,
+   "p": 0.247
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 39,
+   "verses": 39,
+   "score": 5.68,
+   "p": 0.928
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 40,
+   "verses": 37,
+   "score": 6.66,
+   "p": 0.17
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 41,
+   "verses": 38,
+   "score": 8.64,
+   "p": 0.482
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 42,
+   "verses": 39,
+   "score": 9.48,
+   "p": 0.078
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 43,
+   "verses": 37,
+   "score": 6.46,
+   "p": 0.538
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 44,
+   "verses": 38,
+   "score": 4.59,
+   "p": 0.968
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 45,
+   "verses": 37,
+   "score": 4.69,
+   "p": 0.814
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 46,
+   "verses": 35,
+   "score": 10.08,
+   "p": 0.075
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 47,
+   "verses": 41,
+   "score": 8.4,
+   "p": 0.237
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 48,
+   "verses": 40,
+   "score": 4.03,
+   "p": 0.709
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 49,
+   "verses": 38,
+   "score": 6.74,
+   "p": 0.614
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 50,
+   "verses": 37,
+   "score": 5.97,
+   "p": 0.664
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 51,
+   "verses": 39,
+   "score": 6.43,
+   "p": 0.606
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 52,
+   "verses": 40,
+   "score": 3.99,
+   "p": 0.97
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 53,
+   "verses": 40,
+   "score": 7.97,
+   "p": 0.074
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 54,
+   "verses": 40,
+   "score": 9.25,
+   "p": 0.267
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 55,
+   "verses": 40,
+   "score": 4.8,
+   "p": 0.629
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 56,
+   "verses": 38,
+   "score": 4.55,
+   "p": 0.735
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 57,
+   "verses": 37,
+   "score": 5.16,
+   "p": 0.94
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 58,
+   "verses": 40,
+   "score": 7.95,
+   "p": 0.317
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 59,
+   "verses": 38,
+   "score": 5.79,
+   "p": 0.653
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 60,
+   "verses": 38,
+   "score": 7.47,
+   "p": 0.436
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 61,
+   "verses": 39,
+   "score": 5.98,
+   "p": 0.474
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 62,
+   "verses": 38,
+   "score": 6.19,
+   "p": 0.793
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 63,
+   "verses": 40,
+   "score": 4.48,
+   "p": 0.332
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 64,
+   "verses": 41,
+   "score": 6.4,
+   "p": 0.932
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 65,
+   "verses": 37,
+   "score": 4.31,
+   "p": 0.68
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 66,
+   "verses": 39,
+   "score": 5.36,
+   "p": 0.686
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 67,
+   "verses": 44,
+   "score": 4.87,
+   "p": 0.458
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 68,
+   "verses": 40,
+   "score": 7.3,
+   "p": 0.427
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 69,
+   "verses": 36,
+   "score": 7.05,
+   "p": 0.175
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 70,
+   "verses": 38,
+   "score": 6.25,
+   "p": 0.395
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 71,
+   "verses": 39,
+   "score": 6.93,
+   "p": 0.597
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 72,
+   "verses": 39,
+   "score": 3.45,
+   "p": 0.649
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 73,
+   "verses": 40,
+   "score": 5.58,
+   "p": 0.898
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 74,
+   "verses": 40,
+   "score": 5.71,
+   "p": 0.713
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 75,
+   "verses": 39,
+   "score": 5.29,
+   "p": 0.391
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 76,
+   "verses": 38,
+   "score": 7.79,
+   "p": 0.302
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 77,
+   "verses": 40,
+   "score": 5.31,
+   "p": 0.977
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 78,
+   "verses": 36,
+   "score": 4.28,
+   "p": 0.159
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 79,
+   "verses": 38,
+   "score": 8.75,
+   "p": 0.024
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 80,
+   "verses": 38,
+   "score": 9.01,
+   "p": 0.054
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 81,
+   "verses": 39,
+   "score": 5.19,
+   "p": 0.785
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 82,
+   "verses": 38,
+   "score": 8.6,
+   "p": 0.191
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 83,
+   "verses": 39,
+   "score": 9.73,
+   "p": 0.035
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 84,
+   "verses": 41,
+   "score": 3.5,
+   "p": 0.974
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 85,
+   "verses": 36,
+   "score": 3.81,
+   "p": 0.879
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 86,
+   "verses": 36,
+   "score": 6.83,
+   "p": 0.344
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 87,
+   "verses": 39,
+   "score": 7.49,
+   "p": 0.511
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 88,
+   "verses": 39,
+   "score": 5.07,
+   "p": 0.331
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 89,
+   "verses": 38,
+   "score": 5.57,
+   "p": 0.722
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 90,
+   "verses": 38,
+   "score": 3.33,
+   "p": 0.858
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 91,
+   "verses": 36,
+   "score": 4.48,
+   "p": 0.703
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 92,
+   "verses": 39,
+   "score": 10.59,
+   "p": 0.039
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 93,
+   "verses": 36,
+   "score": 3.54,
+   "p": 0.776
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 94,
+   "verses": 38,
+   "score": 4.36,
+   "p": 0.933
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 95,
+   "verses": 37,
+   "score": 9.91,
+   "p": 0.044
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 96,
+   "verses": 39,
+   "score": 5.79,
+   "p": 0.699
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 97,
+   "verses": 36,
+   "score": 5.22,
+   "p": 0.754
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 98,
+   "verses": 40,
+   "score": 4.42,
+   "p": 0.846
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 99,
+   "verses": 40,
+   "score": 3.28,
+   "p": 0.847
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 100,
+   "verses": 37,
+   "score": 7.09,
+   "p": 0.26
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 101,
+   "verses": 39,
+   "score": 7.54,
+   "p": 0.187
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 102,
+   "verses": 38,
+   "score": 2.93,
+   "p": 0.934
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 103,
+   "verses": 37,
+   "score": 3.33,
+   "p": 0.769
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 104,
+   "verses": 38,
+   "score": 7.11,
+   "p": 0.054
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 105,
+   "verses": 40,
+   "score": 4.58,
+   "p": 0.492
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 106,
+   "verses": 38,
+   "score": 2.96,
+   "p": 0.393
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 107,
+   "verses": 33,
+   "score": 12.94,
+   "p": 0.03
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 108,
+   "verses": 42,
+   "score": 3.17,
+   "p": 0.545
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 109,
+   "verses": 41,
+   "score": 13.42,
+   "p": 0.075
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 110,
+   "verses": 42,
+   "score": 4.12,
+   "p": 0.961
+  },
+  {
+   "family": "VF",
+   "control": false,
+   "chapter": 111,
+   "verses": 43,
+   "score": 9.89,
+   "p": 0.237
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 1,
+   "verses": 38,
+   "score": 14.23,
+   "p": 0.708
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 2,
+   "verses": 39,
+   "score": 4.46,
+   "p": 0.697
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 3,
+   "verses": 39,
+   "score": 3.32,
+   "p": 0.472
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 4,
+   "verses": 37,
+   "score": 12.87,
+   "p": 0.036
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 5,
+   "verses": 39,
+   "score": 6.9,
+   "p": 0.751
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 6,
+   "verses": 38,
+   "score": 11.24,
+   "p": 0.011
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 7,
+   "verses": 36,
+   "score": 4.19,
+   "p": 0.812
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 8,
+   "verses": 37,
+   "score": 6.43,
+   "p": 0.422
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 9,
+   "verses": 38,
+   "score": 8.64,
+   "p": 0.276
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 10,
+   "verses": 37,
+   "score": 9.37,
+   "p": 0.049
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 11,
+   "verses": 37,
+   "score": 3.06,
+   "p": 0.165
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 12,
+   "verses": 39,
+   "score": 6.68,
+   "p": 0.635
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 13,
+   "verses": 37,
+   "score": 3.85,
+   "p": 0.819
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 14,
+   "verses": 39,
+   "score": 8.01,
+   "p": 0.675
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 15,
+   "verses": 38,
+   "score": 7.01,
+   "p": 0.775
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 16,
+   "verses": 40,
+   "score": 7.24,
+   "p": 0.235
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 17,
+   "verses": 40,
+   "score": 3.94,
+   "p": 0.487
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 18,
+   "verses": 38,
+   "score": 5.72,
+   "p": 0.493
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 19,
+   "verses": 38,
+   "score": 9.88,
+   "p": 0.108
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 20,
+   "verses": 40,
+   "score": 5.95,
+   "p": 0.735
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 21,
+   "verses": 39,
+   "score": 8.41,
+   "p": 0.247
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 22,
+   "verses": 39,
+   "score": 8.49,
+   "p": 0.204
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 23,
+   "verses": 35,
+   "score": 9.73,
+   "p": 0.123
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 24,
+   "verses": 38,
+   "score": 12.16,
+   "p": 0.119
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 25,
+   "verses": 37,
+   "score": 4.27,
+   "p": 0.853
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 26,
+   "verses": 40,
+   "score": 4.83,
+   "p": 0.708
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 27,
+   "verses": 41,
+   "score": 4.26,
+   "p": 0.757
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 28,
+   "verses": 40,
+   "score": 3.61,
+   "p": 0.9
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 29,
+   "verses": 42,
+   "score": 8.18,
+   "p": 0.271
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 30,
+   "verses": 39,
+   "score": 7.06,
+   "p": 0.322
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 31,
+   "verses": 39,
+   "score": 9.05,
+   "p": 0.045
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 32,
+   "verses": 33,
+   "score": 6.26,
+   "p": 0.476
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 33,
+   "verses": 38,
+   "score": 5.57,
+   "p": 0.961
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 34,
+   "verses": 37,
+   "score": 7.41,
+   "p": 0.843
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 35,
+   "verses": 36,
+   "score": 6.2,
+   "p": 0.81
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 36,
+   "verses": 39,
+   "score": 9.53,
+   "p": 0.402
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 37,
+   "verses": 38,
+   "score": 7.8,
+   "p": 0.639
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 38,
+   "verses": 38,
+   "score": 9.42,
+   "p": 0.072
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 39,
+   "verses": 39,
+   "score": 9.56,
+   "p": 0.059
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 40,
+   "verses": 37,
+   "score": 8.18,
+   "p": 0.236
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 41,
+   "verses": 38,
+   "score": 8.77,
+   "p": 0.155
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 42,
+   "verses": 39,
+   "score": 9.99,
+   "p": 0.082
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 43,
+   "verses": 37,
+   "score": 7.09,
+   "p": 0.637
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 44,
+   "verses": 38,
+   "score": 8.94,
+   "p": 0.385
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 45,
+   "verses": 37,
+   "score": 12.28,
+   "p": 0.062
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 46,
+   "verses": 35,
+   "score": 10.22,
+   "p": 0.088
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 47,
+   "verses": 41,
+   "score": 5.94,
+   "p": 0.024
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 48,
+   "verses": 40,
+   "score": 7.85,
+   "p": 0.016
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 49,
+   "verses": 38,
+   "score": 6.48,
+   "p": 0.593
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 50,
+   "verses": 37,
+   "score": 3.39,
+   "p": 0.251
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 51,
+   "verses": 39,
+   "score": 5.32,
+   "p": 0.9
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 52,
+   "verses": 40,
+   "score": 8.69,
+   "p": 0.586
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 53,
+   "verses": 40,
+   "score": 6.04,
+   "p": 0.931
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 54,
+   "verses": 40,
+   "score": 10.59,
+   "p": 0.055
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 55,
+   "verses": 40,
+   "score": 7.17,
+   "p": 0.379
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 56,
+   "verses": 38,
+   "score": 6.73,
+   "p": 0.768
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 57,
+   "verses": 37,
+   "score": 2.04,
+   "p": 0.876
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 58,
+   "verses": 40,
+   "score": 6.8,
+   "p": 0.698
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 59,
+   "verses": 38,
+   "score": 3.11,
+   "p": 0.982
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 60,
+   "verses": 38,
+   "score": 6.04,
+   "p": 0.329
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 61,
+   "verses": 39,
+   "score": 4.71,
+   "p": 0.503
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 62,
+   "verses": 38,
+   "score": 9.39,
+   "p": 0.416
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 63,
+   "verses": 40,
+   "score": 8.84,
+   "p": 0.482
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 64,
+   "verses": 41,
+   "score": 11.18,
+   "p": 0.071
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 65,
+   "verses": 37,
+   "score": 3.12,
+   "p": 0.313
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 66,
+   "verses": 39,
+   "score": 10.63,
+   "p": 0.282
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 67,
+   "verses": 44,
+   "score": 10.84,
+   "p": 0.14
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 68,
+   "verses": 40,
+   "score": 4.74,
+   "p": 0.416
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 69,
+   "verses": 36,
+   "score": 3.83,
+   "p": 0.989
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 70,
+   "verses": 38,
+   "score": 10.94,
+   "p": 0.26
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 71,
+   "verses": 39,
+   "score": 8.97,
+   "p": 0.087
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 72,
+   "verses": 39,
+   "score": 10.0,
+   "p": 0.148
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 73,
+   "verses": 40,
+   "score": 6.8,
+   "p": 0.917
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 74,
+   "verses": 40,
+   "score": 2.84,
+   "p": 0.845
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 75,
+   "verses": 39,
+   "score": 9.47,
+   "p": 0.121
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 76,
+   "verses": 38,
+   "score": 7.01,
+   "p": 0.475
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 77,
+   "verses": 40,
+   "score": 4.48,
+   "p": 0.813
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 78,
+   "verses": 36,
+   "score": 5.18,
+   "p": 0.107
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 79,
+   "verses": 38,
+   "score": 10.19,
+   "p": 0.108
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 80,
+   "verses": 38,
+   "score": 7.78,
+   "p": 0.138
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 81,
+   "verses": 39,
+   "score": 3.22,
+   "p": 0.896
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 82,
+   "verses": 38,
+   "score": 10.11,
+   "p": 0.05
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 83,
+   "verses": 39,
+   "score": 2.05,
+   "p": 0.823
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 84,
+   "verses": 41,
+   "score": 2.16,
+   "p": 0.034
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 85,
+   "verses": 36,
+   "score": 1.73,
+   "p": 0.535
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 86,
+   "verses": 36,
+   "score": 11.74,
+   "p": 0.322
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 87,
+   "verses": 39,
+   "score": 11.76,
+   "p": 0.241
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 88,
+   "verses": 39,
+   "score": 7.79,
+   "p": 0.367
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 89,
+   "verses": 38,
+   "score": 4.03,
+   "p": 0.081
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 90,
+   "verses": 38,
+   "score": 7.17,
+   "p": 0.309
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 91,
+   "verses": 36,
+   "score": 11.07,
+   "p": 0.018
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 92,
+   "verses": 39,
+   "score": 7.06,
+   "p": 0.242
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 93,
+   "verses": 36,
+   "score": 5.79,
+   "p": 0.28
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 94,
+   "verses": 38,
+   "score": 3.49,
+   "p": 0.843
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 95,
+   "verses": 37,
+   "score": 8.84,
+   "p": 0.408
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 96,
+   "verses": 39,
+   "score": 4.17,
+   "p": 0.797
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 97,
+   "verses": 36,
+   "score": 6.8,
+   "p": 0.467
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 98,
+   "verses": 40,
+   "score": 10.82,
+   "p": 0.065
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 99,
+   "verses": 40,
+   "score": 3.84,
+   "p": 0.591
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 100,
+   "verses": 37,
+   "score": 2.43,
+   "p": 0.647
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 101,
+   "verses": 39,
+   "score": 4.82,
+   "p": 0.886
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 102,
+   "verses": 38,
+   "score": 7.17,
+   "p": 0.432
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 103,
+   "verses": 37,
+   "score": 8.97,
+   "p": 0.152
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 104,
+   "verses": 38,
+   "score": 8.48,
+   "p": 0.237
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 105,
+   "verses": 40,
+   "score": 6.99,
+   "p": 0.535
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 106,
+   "verses": 38,
+   "score": 10.75,
+   "p": 0.422
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 107,
+   "verses": 33,
+   "score": 7.01,
+   "p": 0.224
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 108,
+   "verses": 42,
+   "score": 2.86,
+   "p": 0.254
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 109,
+   "verses": 41,
+   "score": 7.25,
+   "p": 0.132
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 110,
+   "verses": 42,
+   "score": 11.07,
+   "p": 0.176
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapter": 111,
+   "verses": 43,
+   "score": 7.06,
+   "p": 0.577
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 1,
+   "verses": 38,
+   "score": 3.33,
+   "p": 0.686
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 2,
+   "verses": 39,
+   "score": 6.18,
+   "p": 0.534
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 3,
+   "verses": 39,
+   "score": 3.28,
+   "p": 0.968
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 4,
+   "verses": 37,
+   "score": 8.14,
+   "p": 0.299
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 5,
+   "verses": 39,
+   "score": 5.21,
+   "p": 0.51
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 6,
+   "verses": 38,
+   "score": 5.62,
+   "p": 0.615
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 7,
+   "verses": 36,
+   "score": 10.23,
+   "p": 0.037
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 8,
+   "verses": 37,
+   "score": 6.81,
+   "p": 0.346
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 9,
+   "verses": 38,
+   "score": 4.09,
+   "p": 0.744
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 10,
+   "verses": 37,
+   "score": 8.26,
+   "p": 0.269
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 11,
+   "verses": 37,
+   "score": 4.88,
+   "p": 0.672
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 12,
+   "verses": 39,
+   "score": 8.66,
+   "p": 0.217
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 13,
+   "verses": 37,
+   "score": 6.7,
+   "p": 0.325
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 14,
+   "verses": 39,
+   "score": 8.03,
+   "p": 0.294
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 15,
+   "verses": 38,
+   "score": 4.97,
+   "p": 0.817
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 16,
+   "verses": 40,
+   "score": 7.98,
+   "p": 0.171
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 17,
+   "verses": 40,
+   "score": 6.05,
+   "p": 0.184
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 18,
+   "verses": 38,
+   "score": 6.22,
+   "p": 0.363
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 19,
+   "verses": 38,
+   "score": 1.94,
+   "p": 0.687
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 20,
+   "verses": 40,
+   "score": 6.65,
+   "p": 0.346
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 21,
+   "verses": 39,
+   "score": 9.16,
+   "p": 0.088
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 22,
+   "verses": 39,
+   "score": 6.41,
+   "p": 0.3
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 23,
+   "verses": 35,
+   "score": 8.2,
+   "p": 0.29
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 24,
+   "verses": 38,
+   "score": 6.12,
+   "p": 0.382
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 25,
+   "verses": 37,
+   "score": 4.48,
+   "p": 0.881
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 26,
+   "verses": 40,
+   "score": 3.87,
+   "p": 0.868
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 27,
+   "verses": 41,
+   "score": 4.91,
+   "p": 0.297
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 28,
+   "verses": 40,
+   "score": 2.29,
+   "p": 0.39
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 29,
+   "verses": 42,
+   "score": 4.98,
+   "p": 0.31
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 30,
+   "verses": 39,
+   "score": 6.41,
+   "p": 0.789
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 31,
+   "verses": 39,
+   "score": 6.45,
+   "p": 0.102
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 32,
+   "verses": 33,
+   "score": 7.45,
+   "p": 0.584
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 33,
+   "verses": 38,
+   "score": 4.91,
+   "p": 0.745
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 34,
+   "verses": 37,
+   "score": 3.05,
+   "p": 0.969
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 35,
+   "verses": 36,
+   "score": 6.81,
+   "p": 0.375
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 36,
+   "verses": 39,
+   "score": 3.45,
+   "p": 0.987
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 37,
+   "verses": 38,
+   "score": 4.72,
+   "p": 0.27
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 38,
+   "verses": 38,
+   "score": 8.49,
+   "p": 0.127
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 39,
+   "verses": 39,
+   "score": 5.89,
+   "p": 0.863
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 40,
+   "verses": 37,
+   "score": 3.57,
+   "p": 0.726
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 41,
+   "verses": 38,
+   "score": 8.31,
+   "p": 0.427
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 42,
+   "verses": 39,
+   "score": 6.55,
+   "p": 0.385
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 43,
+   "verses": 37,
+   "score": 6.46,
+   "p": 0.364
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 44,
+   "verses": 38,
+   "score": 5.58,
+   "p": 0.865
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 45,
+   "verses": 37,
+   "score": 6.45,
+   "p": 0.409
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 46,
+   "verses": 35,
+   "score": 10.08,
+   "p": 0.056
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 47,
+   "verses": 41,
+   "score": 8.4,
+   "p": 0.249
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 48,
+   "verses": 40,
+   "score": 4.03,
+   "p": 0.727
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 49,
+   "verses": 38,
+   "score": 6.74,
+   "p": 0.612
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 50,
+   "verses": 37,
+   "score": 5.97,
+   "p": 0.637
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 51,
+   "verses": 39,
+   "score": 6.43,
+   "p": 0.638
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 52,
+   "verses": 40,
+   "score": 3.57,
+   "p": 0.949
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 53,
+   "verses": 40,
+   "score": 4.76,
+   "p": 0.245
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 54,
+   "verses": 40,
+   "score": 6.87,
+   "p": 0.489
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 55,
+   "verses": 40,
+   "score": 4.8,
+   "p": 0.639
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 56,
+   "verses": 38,
+   "score": 3.96,
+   "p": 0.758
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 57,
+   "verses": 37,
+   "score": 5.76,
+   "p": 0.887
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 58,
+   "verses": 40,
+   "score": 7.95,
+   "p": 0.27
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 59,
+   "verses": 38,
+   "score": 7.82,
+   "p": 0.176
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 60,
+   "verses": 38,
+   "score": 7.47,
+   "p": 0.381
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 61,
+   "verses": 39,
+   "score": 5.98,
+   "p": 0.38
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 62,
+   "verses": 38,
+   "score": 4.53,
+   "p": 0.955
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 63,
+   "verses": 40,
+   "score": 4.89,
+   "p": 0.113
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 64,
+   "verses": 41,
+   "score": 6.41,
+   "p": 0.882
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 65,
+   "verses": 37,
+   "score": 4.31,
+   "p": 0.468
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 66,
+   "verses": 39,
+   "score": 4.8,
+   "p": 0.685
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 67,
+   "verses": 44,
+   "score": 3.83,
+   "p": 0.744
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 68,
+   "verses": 40,
+   "score": 5.67,
+   "p": 0.622
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 69,
+   "verses": 36,
+   "score": 5.21,
+   "p": 0.454
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 70,
+   "verses": 38,
+   "score": 6.25,
+   "p": 0.397
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 71,
+   "verses": 39,
+   "score": 6.93,
+   "p": 0.6
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 72,
+   "verses": 39,
+   "score": 3.45,
+   "p": 0.685
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 73,
+   "verses": 40,
+   "score": 4.33,
+   "p": 0.981
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 74,
+   "verses": 40,
+   "score": 5.87,
+   "p": 0.464
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 75,
+   "verses": 39,
+   "score": 3.75,
+   "p": 0.452
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 76,
+   "verses": 38,
+   "score": 6.59,
+   "p": 0.416
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 77,
+   "verses": 40,
+   "score": 5.31,
+   "p": 0.897
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 78,
+   "verses": 36,
+   "score": 4.28,
+   "p": 0.161
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 79,
+   "verses": 38,
+   "score": 4.34,
+   "p": 0.763
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 80,
+   "verses": 38,
+   "score": 3.93,
+   "p": 0.81
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 81,
+   "verses": 39,
+   "score": 5.19,
+   "p": 0.708
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 82,
+   "verses": 38,
+   "score": 6.0,
+   "p": 0.669
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 83,
+   "verses": 39,
+   "score": 6.5,
+   "p": 0.153
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 84,
+   "verses": 41,
+   "score": 3.5,
+   "p": 0.976
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 85,
+   "verses": 36,
+   "score": 3.52,
+   "p": 0.788
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 86,
+   "verses": 36,
+   "score": 6.83,
+   "p": 0.347
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 87,
+   "verses": 39,
+   "score": 5.78,
+   "p": 0.747
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 88,
+   "verses": 39,
+   "score": 2.49,
+   "p": 0.968
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 89,
+   "verses": 38,
+   "score": 6.66,
+   "p": 0.321
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 90,
+   "verses": 38,
+   "score": 3.33,
+   "p": 0.826
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 91,
+   "verses": 36,
+   "score": 2.85,
+   "p": 0.92
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 92,
+   "verses": 39,
+   "score": 8.21,
+   "p": 0.11
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 93,
+   "verses": 36,
+   "score": 3.54,
+   "p": 0.8
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 94,
+   "verses": 38,
+   "score": 4.36,
+   "p": 0.906
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 95,
+   "verses": 37,
+   "score": 9.91,
+   "p": 0.038
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 96,
+   "verses": 39,
+   "score": 6.05,
+   "p": 0.556
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 97,
+   "verses": 36,
+   "score": 3.49,
+   "p": 0.968
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 98,
+   "verses": 40,
+   "score": 4.48,
+   "p": 0.742
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 99,
+   "verses": 40,
+   "score": 3.28,
+   "p": 0.774
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 100,
+   "verses": 37,
+   "score": 3.33,
+   "p": 0.899
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 101,
+   "verses": 39,
+   "score": 7.13,
+   "p": 0.248
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 102,
+   "verses": 38,
+   "score": 2.86,
+   "p": 0.876
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 103,
+   "verses": 37,
+   "score": 3.33,
+   "p": 0.613
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 104,
+   "verses": 38,
+   "score": 4.5,
+   "p": 0.262
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 105,
+   "verses": 40,
+   "score": 4.58,
+   "p": 0.458
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 106,
+   "verses": 38,
+   "score": 2.96,
+   "p": 0.415
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 107,
+   "verses": 33,
+   "score": 11.36,
+   "p": 0.064
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 108,
+   "verses": 42,
+   "score": 3.17,
+   "p": 0.534
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 109,
+   "verses": 41,
+   "score": 13.42,
+   "p": 0.06
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 110,
+   "verses": 42,
+   "score": 7.63,
+   "p": 0.396
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapter": 111,
+   "verses": 43,
+   "score": 8.43,
+   "p": 0.363
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 1,
+   "verses": 38,
+   "score": 14.23,
+   "p": 0.708
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 2,
+   "verses": 39,
+   "score": 4.24,
+   "p": 0.757
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 3,
+   "verses": 39,
+   "score": 3.55,
+   "p": 0.549
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 4,
+   "verses": 37,
+   "score": 10.28,
+   "p": 0.233
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 5,
+   "verses": 39,
+   "score": 6.9,
+   "p": 0.718
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 6,
+   "verses": 38,
+   "score": 8.67,
+   "p": 0.132
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 7,
+   "verses": 36,
+   "score": 4.28,
+   "p": 0.971
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 8,
+   "verses": 37,
+   "score": 8.11,
+   "p": 0.227
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 9,
+   "verses": 38,
+   "score": 8.64,
+   "p": 0.247
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 10,
+   "verses": 37,
+   "score": 4.75,
+   "p": 0.836
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 11,
+   "verses": 37,
+   "score": 3.06,
+   "p": 0.186
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 12,
+   "verses": 39,
+   "score": 5.81,
+   "p": 0.876
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 13,
+   "verses": 37,
+   "score": 3.85,
+   "p": 0.794
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 14,
+   "verses": 39,
+   "score": 7.19,
+   "p": 0.87
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 15,
+   "verses": 38,
+   "score": 8.0,
+   "p": 0.905
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 16,
+   "verses": 40,
+   "score": 10.26,
+   "p": 0.155
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 17,
+   "verses": 40,
+   "score": 6.28,
+   "p": 0.508
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 18,
+   "verses": 38,
+   "score": 7.16,
+   "p": 0.417
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 19,
+   "verses": 38,
+   "score": 9.88,
+   "p": 0.083
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 20,
+   "verses": 40,
+   "score": 5.95,
+   "p": 0.794
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 21,
+   "verses": 39,
+   "score": 7.89,
+   "p": 0.298
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 22,
+   "verses": 39,
+   "score": 9.11,
+   "p": 0.286
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 23,
+   "verses": 35,
+   "score": 9.73,
+   "p": 0.171
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 24,
+   "verses": 38,
+   "score": 12.16,
+   "p": 0.144
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 25,
+   "verses": 37,
+   "score": 4.27,
+   "p": 0.856
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 26,
+   "verses": 40,
+   "score": 4.83,
+   "p": 0.619
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 27,
+   "verses": 41,
+   "score": 6.07,
+   "p": 0.645
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 28,
+   "verses": 40,
+   "score": 3.61,
+   "p": 0.907
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 29,
+   "verses": 42,
+   "score": 8.18,
+   "p": 0.246
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 30,
+   "verses": 39,
+   "score": 7.06,
+   "p": 0.359
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 31,
+   "verses": 39,
+   "score": 9.05,
+   "p": 0.033
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 32,
+   "verses": 33,
+   "score": 12.89,
+   "p": 0.017
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 33,
+   "verses": 38,
+   "score": 5.57,
+   "p": 0.976
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 34,
+   "verses": 37,
+   "score": 7.41,
+   "p": 0.846
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 35,
+   "verses": 36,
+   "score": 5.31,
+   "p": 0.933
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 36,
+   "verses": 39,
+   "score": 6.67,
+   "p": 0.843
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 37,
+   "verses": 38,
+   "score": 7.01,
+   "p": 0.594
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 38,
+   "verses": 38,
+   "score": 9.42,
+   "p": 0.073
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 39,
+   "verses": 39,
+   "score": 9.35,
+   "p": 0.12
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 40,
+   "verses": 37,
+   "score": 11.45,
+   "p": 0.036
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 41,
+   "verses": 38,
+   "score": 9.16,
+   "p": 0.581
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 42,
+   "verses": 39,
+   "score": 3.76,
+   "p": 0.791
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 43,
+   "verses": 37,
+   "score": 7.95,
+   "p": 0.522
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 44,
+   "verses": 38,
+   "score": 12.67,
+   "p": 0.067
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 45,
+   "verses": 37,
+   "score": 12.92,
+   "p": 0.069
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 46,
+   "verses": 35,
+   "score": 10.22,
+   "p": 0.247
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 47,
+   "verses": 41,
+   "score": 5.94,
+   "p": 0.023
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 48,
+   "verses": 40,
+   "score": 7.85,
+   "p": 0.015
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 49,
+   "verses": 38,
+   "score": 6.48,
+   "p": 0.589
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 50,
+   "verses": 37,
+   "score": 3.39,
+   "p": 0.253
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 51,
+   "verses": 39,
+   "score": 5.32,
+   "p": 0.915
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 52,
+   "verses": 40,
+   "score": 9.96,
+   "p": 0.569
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 53,
+   "verses": 40,
+   "score": 5.92,
+   "p": 0.983
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 54,
+   "verses": 40,
+   "score": 8.58,
+   "p": 0.65
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 55,
+   "verses": 40,
+   "score": 7.17,
+   "p": 0.374
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 56,
+   "verses": 38,
+   "score": 6.73,
+   "p": 0.757
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 57,
+   "verses": 37,
+   "score": 2.04,
+   "p": 0.947
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 58,
+   "verses": 40,
+   "score": 6.8,
+   "p": 0.704
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 59,
+   "verses": 38,
+   "score": 3.11,
+   "p": 0.983
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 60,
+   "verses": 38,
+   "score": 6.04,
+   "p": 0.306
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 61,
+   "verses": 39,
+   "score": 7.75,
+   "p": 0.359
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 62,
+   "verses": 38,
+   "score": 9.39,
+   "p": 0.498
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 63,
+   "verses": 40,
+   "score": 8.84,
+   "p": 0.459
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 64,
+   "verses": 41,
+   "score": 11.18,
+   "p": 0.089
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 65,
+   "verses": 37,
+   "score": 3.12,
+   "p": 0.87
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 66,
+   "verses": 39,
+   "score": 10.63,
+   "p": 0.489
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 67,
+   "verses": 44,
+   "score": 8.11,
+   "p": 0.474
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 68,
+   "verses": 40,
+   "score": 6.3,
+   "p": 0.313
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 69,
+   "verses": 36,
+   "score": 5.36,
+   "p": 0.976
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 70,
+   "verses": 38,
+   "score": 10.94,
+   "p": 0.278
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 71,
+   "verses": 39,
+   "score": 8.97,
+   "p": 0.089
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 72,
+   "verses": 39,
+   "score": 10.0,
+   "p": 0.126
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 73,
+   "verses": 40,
+   "score": 6.8,
+   "p": 0.937
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 74,
+   "verses": 40,
+   "score": 5.76,
+   "p": 0.316
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 75,
+   "verses": 39,
+   "score": 9.47,
+   "p": 0.163
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 76,
+   "verses": 38,
+   "score": 7.01,
+   "p": 0.323
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 77,
+   "verses": 40,
+   "score": 4.48,
+   "p": 0.944
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 78,
+   "verses": 36,
+   "score": 5.18,
+   "p": 0.11
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 79,
+   "verses": 38,
+   "score": 10.19,
+   "p": 0.001,
+   "p_9999": 0.001,
+   "holm_p": 0.333
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 80,
+   "verses": 38,
+   "score": 7.78,
+   "p": 0.107
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 81,
+   "verses": 39,
+   "score": 3.22,
+   "p": 0.918
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 82,
+   "verses": 38,
+   "score": 10.11,
+   "p": 0.068
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 83,
+   "verses": 39,
+   "score": 2.05,
+   "p": 0.852
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 84,
+   "verses": 41,
+   "score": 2.16,
+   "p": 0.031
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 85,
+   "verses": 36,
+   "score": 1.62,
+   "p": 0.852
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 86,
+   "verses": 36,
+   "score": 11.74,
+   "p": 0.331
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 87,
+   "verses": 39,
+   "score": 11.76,
+   "p": 0.289
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 88,
+   "verses": 39,
+   "score": 9.26,
+   "p": 0.142
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 89,
+   "verses": 38,
+   "score": 4.4,
+   "p": 0.171
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 90,
+   "verses": 38,
+   "score": 8.87,
+   "p": 0.169
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 91,
+   "verses": 36,
+   "score": 11.07,
+   "p": 0.07
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 92,
+   "verses": 39,
+   "score": 7.06,
+   "p": 0.243
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 93,
+   "verses": 36,
+   "score": 5.79,
+   "p": 0.291
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 94,
+   "verses": 38,
+   "score": 3.52,
+   "p": 0.728
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 95,
+   "verses": 37,
+   "score": 9.88,
+   "p": 0.242
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 96,
+   "verses": 39,
+   "score": 4.17,
+   "p": 0.791
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 97,
+   "verses": 36,
+   "score": 6.8,
+   "p": 0.745
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 98,
+   "verses": 40,
+   "score": 10.82,
+   "p": 0.033
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 99,
+   "verses": 40,
+   "score": 3.84,
+   "p": 0.605
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 100,
+   "verses": 37,
+   "score": 2.43,
+   "p": 0.687
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 101,
+   "verses": 39,
+   "score": 4.77,
+   "p": 0.855
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 102,
+   "verses": 38,
+   "score": 7.17,
+   "p": 0.234
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 103,
+   "verses": 37,
+   "score": 8.97,
+   "p": 0.154
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 104,
+   "verses": 38,
+   "score": 8.47,
+   "p": 0.358
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 105,
+   "verses": 40,
+   "score": 8.68,
+   "p": 0.153
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 106,
+   "verses": 38,
+   "score": 10.75,
+   "p": 0.433
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 107,
+   "verses": 33,
+   "score": 7.01,
+   "p": 0.275
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 108,
+   "verses": 42,
+   "score": 2.86,
+   "p": 0.251
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 109,
+   "verses": 41,
+   "score": 7.25,
+   "p": 0.113
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 110,
+   "verses": 42,
+   "score": 7.62,
+   "p": 0.463
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapter": 111,
+   "verses": 43,
+   "score": 7.06,
+   "p": 0.662
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 1,
+   "verses": 38,
+   "score": 1.12,
+   "p": 0.969
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 2,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 3,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 4,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 5,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 6,
+   "verses": 38,
+   "score": 2.98,
+   "p": 0.889
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 7,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 8,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 9,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 10,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 11,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 12,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 13,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 14,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 15,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 16,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 17,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 18,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 19,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 20,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 21,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 22,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 23,
+   "verses": 35,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 24,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 25,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 26,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 27,
+   "verses": 41,
+   "score": 2.87,
+   "p": 0.946
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 28,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 29,
+   "verses": 42,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 30,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 31,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 32,
+   "verses": 33,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 33,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 34,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 35,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 36,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 37,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 38,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 39,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 40,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 41,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 42,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 43,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 44,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 45,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 46,
+   "verses": 35,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 47,
+   "verses": 41,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 48,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 49,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 50,
+   "verses": 37,
+   "score": 1.43,
+   "p": 0.028
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 51,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 52,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 53,
+   "verses": 40,
+   "score": 1.19,
+   "p": 0.949
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 54,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 55,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 56,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 57,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 58,
+   "verses": 40,
+   "score": 1.86,
+   "p": 0.939
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 59,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 60,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 61,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 62,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 63,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 64,
+   "verses": 41,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 65,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 66,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 67,
+   "verses": 44,
+   "score": 2.39,
+   "p": 0.945
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 68,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 69,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 70,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 71,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 72,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 73,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 74,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 75,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 76,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 77,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 78,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 79,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 80,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 81,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 82,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 83,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 84,
+   "verses": 41,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 85,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 86,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 87,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 88,
+   "verses": 39,
+   "score": 2.19,
+   "p": 0.96
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 89,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 90,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 91,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 92,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 93,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 94,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 95,
+   "verses": 37,
+   "score": 1.19,
+   "p": 0.941
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 96,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 97,
+   "verses": 36,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 98,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 99,
+   "verses": 40,
+   "score": 1.19,
+   "p": 0.963
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 100,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 101,
+   "verses": 39,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 102,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 103,
+   "verses": 37,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 104,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 105,
+   "verses": 40,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 106,
+   "verses": 38,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 107,
+   "verses": 33,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 108,
+   "verses": 42,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 109,
+   "verses": 41,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 110,
+   "verses": 42,
+   "score": 0.72,
+   "p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapter": 111,
+   "verses": 43,
+   "score": 1.19,
+   "p": 0.992
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 1,
+   "verses": 38,
+   "score": 16.75,
+   "p": 0.16
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 2,
+   "verses": 39,
+   "score": 7.31,
+   "p": 0.275
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 3,
+   "verses": 39,
+   "score": 7.72,
+   "p": 0.444
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 4,
+   "verses": 37,
+   "score": 10.28,
+   "p": 0.175
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 5,
+   "verses": 39,
+   "score": 13.02,
+   "p": 0.035
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 6,
+   "verses": 38,
+   "score": 14.39,
+   "p": 0.476
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 7,
+   "verses": 36,
+   "score": 5.0,
+   "p": 0.499
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 8,
+   "verses": 37,
+   "score": 11.1,
+   "p": 0.057
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 9,
+   "verses": 38,
+   "score": 6.85,
+   "p": 0.612
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 10,
+   "verses": 37,
+   "score": 5.51,
+   "p": 0.501
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 11,
+   "verses": 37,
+   "score": 4.95,
+   "p": 0.763
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 12,
+   "verses": 39,
+   "score": 7.32,
+   "p": 0.303
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 13,
+   "verses": 37,
+   "score": 16.92,
+   "p": 0.088
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 14,
+   "verses": 39,
+   "score": 5.91,
+   "p": 0.754
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 15,
+   "verses": 38,
+   "score": 4.46,
+   "p": 0.4
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 16,
+   "verses": 40,
+   "score": 4.93,
+   "p": 0.675
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 17,
+   "verses": 40,
+   "score": 5.04,
+   "p": 0.956
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 18,
+   "verses": 38,
+   "score": 15.31,
+   "p": 0.223
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 19,
+   "verses": 38,
+   "score": 7.28,
+   "p": 0.477
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 20,
+   "verses": 40,
+   "score": 6.68,
+   "p": 0.746
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 21,
+   "verses": 39,
+   "score": 6.74,
+   "p": 0.205
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 22,
+   "verses": 39,
+   "score": 9.09,
+   "p": 0.645
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 23,
+   "verses": 35,
+   "score": 13.48,
+   "p": 0.039
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 24,
+   "verses": 38,
+   "score": 4.7,
+   "p": 0.754
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 25,
+   "verses": 37,
+   "score": 6.39,
+   "p": 0.384
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 26,
+   "verses": 40,
+   "score": 12.03,
+   "p": 0.041
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 27,
+   "verses": 41,
+   "score": 15.38,
+   "p": 0.165
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 28,
+   "verses": 40,
+   "score": 7.61,
+   "p": 0.203
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 29,
+   "verses": 42,
+   "score": 9.15,
+   "p": 0.593
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 30,
+   "verses": 39,
+   "score": 8.16,
+   "p": 0.399
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 31,
+   "verses": 39,
+   "score": 9.2,
+   "p": 0.099
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 32,
+   "verses": 33,
+   "score": 9.71,
+   "p": 0.575
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 33,
+   "verses": 38,
+   "score": 13.75,
+   "p": 0.002,
+   "p_9999": 0.002,
+   "holm_p": 0.666
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 34,
+   "verses": 37,
+   "score": 5.23,
+   "p": 0.927
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 35,
+   "verses": 36,
+   "score": 5.63,
+   "p": 0.72
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 36,
+   "verses": 39,
+   "score": 12.31,
+   "p": 0.039
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 37,
+   "verses": 38,
+   "score": 12.97,
+   "p": 0.132
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 38,
+   "verses": 38,
+   "score": 9.58,
+   "p": 0.449
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 39,
+   "verses": 39,
+   "score": 5.66,
+   "p": 0.891
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 40,
+   "verses": 37,
+   "score": 5.42,
+   "p": 0.548
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 41,
+   "verses": 38,
+   "score": 3.84,
+   "p": 0.976
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 42,
+   "verses": 39,
+   "score": 6.46,
+   "p": 0.3
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 43,
+   "verses": 37,
+   "score": 10.34,
+   "p": 0.25
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 44,
+   "verses": 38,
+   "score": 10.86,
+   "p": 0.102
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 45,
+   "verses": 37,
+   "score": 10.4,
+   "p": 0.207
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 46,
+   "verses": 35,
+   "score": 6.31,
+   "p": 0.899
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 47,
+   "verses": 41,
+   "score": 5.13,
+   "p": 0.964
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 48,
+   "verses": 40,
+   "score": 11.08,
+   "p": 0.174
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 49,
+   "verses": 38,
+   "score": 12.93,
+   "p": 0.057
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 50,
+   "verses": 37,
+   "score": 7.74,
+   "p": 0.868
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 51,
+   "verses": 39,
+   "score": 9.56,
+   "p": 0.604
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 52,
+   "verses": 40,
+   "score": 10.79,
+   "p": 0.326
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 53,
+   "verses": 40,
+   "score": 7.6,
+   "p": 0.322
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 54,
+   "verses": 40,
+   "score": 9.18,
+   "p": 0.328
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 55,
+   "verses": 40,
+   "score": 15.72,
+   "p": 0.046
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 56,
+   "verses": 38,
+   "score": 9.44,
+   "p": 0.245
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 57,
+   "verses": 37,
+   "score": 8.81,
+   "p": 0.309
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 58,
+   "verses": 40,
+   "score": 10.38,
+   "p": 0.078
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 59,
+   "verses": 38,
+   "score": 7.41,
+   "p": 0.685
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 60,
+   "verses": 38,
+   "score": 13.3,
+   "p": 0.146
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 61,
+   "verses": 39,
+   "score": 7.08,
+   "p": 0.411
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 62,
+   "verses": 38,
+   "score": 8.79,
+   "p": 0.047
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 63,
+   "verses": 40,
+   "score": 7.1,
+   "p": 0.675
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 64,
+   "verses": 41,
+   "score": 7.55,
+   "p": 0.668
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 65,
+   "verses": 37,
+   "score": 6.73,
+   "p": 0.167
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 66,
+   "verses": 39,
+   "score": 5.41,
+   "p": 0.799
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 67,
+   "verses": 44,
+   "score": 7.31,
+   "p": 0.994
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 68,
+   "verses": 40,
+   "score": 9.84,
+   "p": 0.086
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 69,
+   "verses": 36,
+   "score": 9.11,
+   "p": 0.215
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 70,
+   "verses": 38,
+   "score": 10.77,
+   "p": 0.167
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 71,
+   "verses": 39,
+   "score": 15.42,
+   "p": 0.034
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 72,
+   "verses": 39,
+   "score": 4.62,
+   "p": 0.967
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 73,
+   "verses": 40,
+   "score": 6.11,
+   "p": 0.813
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 74,
+   "verses": 40,
+   "score": 6.79,
+   "p": 0.557
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 75,
+   "verses": 39,
+   "score": 10.82,
+   "p": 0.607
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 76,
+   "verses": 38,
+   "score": 7.37,
+   "p": 0.783
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 77,
+   "verses": 40,
+   "score": 10.76,
+   "p": 0.266
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 78,
+   "verses": 36,
+   "score": 14.95,
+   "p": 0.005
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 79,
+   "verses": 38,
+   "score": 7.99,
+   "p": 0.06
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 80,
+   "verses": 38,
+   "score": 8.13,
+   "p": 0.354
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 81,
+   "verses": 39,
+   "score": 5.33,
+   "p": 0.936
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 82,
+   "verses": 38,
+   "score": 9.47,
+   "p": 0.284
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 83,
+   "verses": 39,
+   "score": 5.03,
+   "p": 0.887
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 84,
+   "verses": 41,
+   "score": 14.75,
+   "p": 0.037
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 85,
+   "verses": 36,
+   "score": 7.0,
+   "p": 0.746
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 86,
+   "verses": 36,
+   "score": 6.78,
+   "p": 0.519
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 87,
+   "verses": 39,
+   "score": 10.87,
+   "p": 0.062
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 88,
+   "verses": 39,
+   "score": 7.3,
+   "p": 0.87
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 89,
+   "verses": 38,
+   "score": 11.07,
+   "p": 0.092
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 90,
+   "verses": 38,
+   "score": 6.88,
+   "p": 0.558
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 91,
+   "verses": 36,
+   "score": 7.26,
+   "p": 0.577
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 92,
+   "verses": 39,
+   "score": 7.05,
+   "p": 0.545
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 93,
+   "verses": 36,
+   "score": 9.53,
+   "p": 0.08
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 94,
+   "verses": 38,
+   "score": 7.27,
+   "p": 0.41
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 95,
+   "verses": 37,
+   "score": 4.49,
+   "p": 0.97
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 96,
+   "verses": 39,
+   "score": 5.32,
+   "p": 0.871
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 97,
+   "verses": 36,
+   "score": 6.31,
+   "p": 0.667
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 98,
+   "verses": 40,
+   "score": 16.15,
+   "p": 0.086
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 99,
+   "verses": 40,
+   "score": 3.57,
+   "p": 0.988
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 100,
+   "verses": 37,
+   "score": 3.68,
+   "p": 0.963
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 101,
+   "verses": 39,
+   "score": 8.33,
+   "p": 0.436
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 102,
+   "verses": 38,
+   "score": 7.67,
+   "p": 0.163
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 103,
+   "verses": 37,
+   "score": 4.71,
+   "p": 0.817
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 104,
+   "verses": 38,
+   "score": 5.77,
+   "p": 0.807
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 105,
+   "verses": 40,
+   "score": 15.1,
+   "p": 0.014
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 106,
+   "verses": 38,
+   "score": 11.96,
+   "p": 0.209
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 107,
+   "verses": 33,
+   "score": 7.04,
+   "p": 0.437
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 108,
+   "verses": 42,
+   "score": 5.77,
+   "p": 0.525
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 109,
+   "verses": 41,
+   "score": 8.66,
+   "p": 0.437
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 110,
+   "verses": 42,
+   "score": 3.37,
+   "p": 0.954
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapter": 111,
+   "verses": 43,
+   "score": 6.53,
+   "p": 0.348
+  }
+ ],
+ "test2_summary": [
+  {
+   "family": "VF",
+   "control": false,
+   "chapters": 111,
+   "at_or_below_01": 1,
+   "expected": 1.11,
+   "binomial_p": 0.6723
+  },
+  {
+   "family": "VF",
+   "control": true,
+   "chapters": 111,
+   "at_or_below_01": 0,
+   "expected": 1.11,
+   "binomial_p": 1.0
+  },
+  {
+   "family": "VW",
+   "control": false,
+   "chapters": 111,
+   "at_or_below_01": 0,
+   "expected": 1.11,
+   "binomial_p": 1.0
+  },
+  {
+   "family": "VW",
+   "control": true,
+   "chapters": 111,
+   "at_or_below_01": 1,
+   "expected": 1.11,
+   "binomial_p": 0.6723
+  },
+  {
+   "family": "VL",
+   "control": false,
+   "chapters": 111,
+   "at_or_below_01": 0,
+   "expected": 1.11,
+   "binomial_p": 1.0
+  },
+  {
+   "family": "VL",
+   "control": true,
+   "chapters": 111,
+   "at_or_below_01": 2,
+   "expected": 1.11,
+   "binomial_p": 0.3048
+  }
+ ]
+}

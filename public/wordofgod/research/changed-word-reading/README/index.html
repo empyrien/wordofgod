@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/changed-word-reading/README/">
+<meta name="description" content="Read the Báb’s single changed words across all 111 chapters of the commentary on Joseph, and see where Bahá’u’lláh quotes it.">
+<title>Reading the Báb’s changed words across the whole commentary on Joseph · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading the Báb’s changed words across the whole commentary on Joseph</h1>
+<p>The Báb’s commentary on the Sura of Joseph, the <em>Qayyúmu’l-Asmá’</em>, repeats Qur’ánic sentences and changes a word here and there. <a href="../../frontiers/">Frontier 5</a> asked whether those replacement words, read one after another in the order of the manuscript, spell out a sentence. It set a rule: keep the places where a Qur’ánic passage is repeated with exactly one word changed and nothing added or dropped, take the Báb’s word from each, and test the result on chapters nobody had looked at. An <a href="../../changed-words/README/">earlier study</a> tried six such places. This one applies the rule to all 111 chapters.</p>
+<p><strong>Result.</strong> The replacement words do not form a sentence, and Bahá’u’lláh does not reuse the changed phrases.</p>
+<ul>
+<li><p>The rule was fixed on 57 chapters and then run once on the other 54. It gave 28 replacement words. Three of the 27 neighbouring pairs also stand side by side somewhere in the Qur’án or the commentary. Shuffled orders of the same words give 4.0 on average (p = 0.86).</p>
+</li>
+<li><p>Three language-model readers were given the sequence, three shuffles of it and a comparison list, without labels. None picked the true order. Two found no list more connected than the others, and the third preferred the comparison list.</p>
+</li>
+<li><p>None of the 55 changed phrases in the whole commentary occurs in 11,661 original-language texts of Bahá’u’lláh. Four of the Qur’án’s own versions of those phrases do.</p>
+</li>
+<li><p>A second text of the commentary has the same changed word at 54 of the 55 places, and the Qur’án’s word at none.</p>
+</li>
+<li><p>Photographs of INBA 3 were then read at 56 places by two model readers each, who were not told which wording came from where. They chose the same answer at 55. The typed transcription is right at 45 of the 56. In three places it has the Qur’án’s usual words where the scribe wrote the Báb’s changed ones.</p>
+</li>
+<li><p>Where Bahá’u’lláh and ‘Abdu’l-Bahá quote the commentary, the quotations differ from INBA 3 at 16 places. The second text sides with the quotation at 11 of them.</p>
+</li>
+</ul>
+<p>The work leaves reference tables that later studies can use: every place where the commentary repeats four or more Qur’ánic words in a row, every place where Bahá’u’lláh’s writings repeat the commentary word for word, and the differences between two texts of the commentary.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written after tuning on the odd-numbered chapters and chapter 14, and before any even-numbered chapter was aligned. Chapters 14 and 27 hold the two comparisons that Frontier 5 asked to keep in the development sample (Qur’án 48:23 and 17:42). The protocol fixes the spelling rule that makes the Qur’án’s ʿUthmání spelling comparable with the typed transcription, the alignment rule, the definition of a qualifying span, the three word sequences to score, both scores and the search in Bahá’u’lláh’s writings. <a href="../frozen.sha256"><code>frozen.sha256</code></a> lists the hashes of the scripts as they stood before the held-out run. Two published scripts differ from those versions only in how the transcription’s location is passed to them: <code>text.py</code> and <a href="../../forty-two-verses/qa_parse.py"><code>qa_parse.py</code></a>. The published scripts reproduce the frozen alignment, sequence and scores byte for byte.</p>
+<p>A span qualifies when a Qur’ánic passage is repeated with exactly one different word and</p>
+<ol>
+<li>the alignment does not continue after a gap or a second difference within eight words;</li>
+<li>the commentary’s side lies inside one typed verse;</li>
+<li>the changed five-word phrase is not itself Qur’ánic wording from somewhere else;</li>
+<li>the two words differ by more than spelling;</li>
+<li>the changed phrase is not a stock phrase that the commentary uses three or more times.</li>
+</ol>
+<h2>How much of the commentary is the Qur’án word for word</h2>
+<p>The typed transcription has 97,999 words after the detached <em>wa</em> is joined to the next word. Ninety-one per cent of them are word forms that occur in the Qur’án. Runs of at least four equal words holding at least thirteen letters cover 11,178 words (11.4%) in 1,873 segments.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Segments</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Identical to the Qur’án</td>
+<td>1,683</td>
+</tr>
+<tr>
+<td>One word different</td>
+<td>171</td>
+</tr>
+<tr>
+<td>Two words different</td>
+<td>19</td>
+</tr>
+</tbody></table></div>
+<p><a href="../concordance.csv"><code>concordance.csv</code></a> lists every segment with its chapter, typed verse, Qur’ánic reference and both wordings. In 66 of the 111 chapters the sura that supplies most of the uniquely placed segments is the sura listed for that chapter in the <a href="../../verse-spans/map.csv">earlier chapter map</a>. Most of the others are chapters with few such segments.</p>
+<h2>The single changed words</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Of the 171 segments with one different word</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Qualify</td>
+<td>55</td>
+</tr>
+<tr>
+<td>Stock phrase of the commentary</td>
+<td>55</td>
+</tr>
+<tr>
+<td>Cross a verse end in the commentary</td>
+<td>28</td>
+</tr>
+<tr>
+<td>Alignment continues after a gap</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Spelling or ending only</td>
+<td>14</td>
+</tr>
+</tbody></table></div>
+<p>The largest group set aside is a closing formula. The commentary ends verse after verse with words such as «الله قد كان بكلّ شيء عليماً», and 51 of the 55 stock phrases are this formula aligned with Qur’án 65:12, with <em>aḥáṭa</em> (“encompasseth”) changed to <em>kána</em> (“hath been”). <a href="../changed-words.csv"><code>changed-words.csv</code></a> lists all 171 with the reason each was kept or set aside.</p>
+<p>Several of the 55 qualifying changes are deliberate. Eight put a title that the commentary uses for its author or for the Hidden Imám in place of a word for God, His servant, His guidance, His light, His Messengers or the Prophet.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Qur’án</th>
+<th>The Qur’án’s wording</th>
+<th>The commentary’s wording</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7</td>
+<td>25:1</td>
+<td>sent down the Criterion upon <strong>His servant</strong></td>
+<td>upon <strong>Our Remembrance</strong> (ذكرنا)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>4:171</td>
+<td>say not of <strong>God</strong> aught but the truth</td>
+<td>of <strong>Our servant</strong> (عبدنا)</td>
+</tr>
+<tr>
+<td>39</td>
+<td>2:120</td>
+<td>the <strong>guidance</strong> of God is the guidance</td>
+<td>the <strong>Remnant</strong> of God (بقيّة الله)</td>
+</tr>
+<tr>
+<td>62</td>
+<td>5:41</td>
+<td>O <strong>Messenger</strong>, let them not grieve thee</td>
+<td>O <strong>Beloved</strong> (الحبيب)</td>
+</tr>
+<tr>
+<td>65</td>
+<td>4:48</td>
+<td>God forgiveth not that partners be set up with <strong>Him</strong></td>
+<td>with <strong>the Remembrance</strong> (بالذكر)</td>
+</tr>
+<tr>
+<td>68</td>
+<td>9:32</td>
+<td>God will perfect His <strong>light</strong></td>
+<td>His <strong>Remembrance</strong> (ذكره)</td>
+</tr>
+<tr>
+<td>90</td>
+<td>16:35</td>
+<td>is aught laid upon the <strong>Messengers</strong> but the clear message</td>
+<td>upon <strong>the Remembrance</strong> (الذكر)</td>
+</tr>
+<tr>
+<td>97</td>
+<td>8:65</td>
+<td>O <strong>Prophet</strong>, rouse the believers to fight</td>
+<td>O <strong>Beloved</strong> (الحبيب)</td>
+</tr>
+</tbody></table></div>
+<p>Others move the address to the commentary’s own audience. In chapter 111 the people of Yathrib in Qur’án 33:13 become the people of the Euphrates, and in chapter 62 the People of the Book in 5:68 become the People of the Criterion. These are paraphrase in plain sight. They show what the Báb changes. They do not by themselves carry a second text.</p>
+<h2>Do the replacement words read as a sentence?</h2>
+<p>The 28 replacement words from the 54 held-out chapters, in manuscript order:</p>
+<blockquote>
+<p>رؤياك · منكم · السموات · فاتبعوه · المحرّك · بالله · أحد · يعبدون · ما · بالله · الرسل · أن · الخلق · الحبيب · الفرقان · تبغي · ذكره · الصراط · الكتاب · فاطر · مغفرة · بالحقّ · الذكر · الله · قد · لهو · اتّكل · إن</p>
+</blockquote>
+<p>Word for word: thy vision · of you · the heavens · so follow him · the mover · in God · one · they worship · what · in God · the Messengers · that · creation · the Beloved · the Criterion · thou seekest · His remembrance · the path · the Book · Maker · forgiveness · with the truth · the Remembrance · God · indeed · is surely · relied · if.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sequence</th>
+<th>Words</th>
+<th>Neighbouring pairs attested</th>
+<th>Mean over 9,999 shuffles</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Primary: qualifying spans</td>
+<td>28</td>
+<td>3 of 27</td>
+<td>4.00</td>
+<td>0.86</td>
+</tr>
+<tr>
+<td>Secondary: every one-word change</td>
+<td>99</td>
+<td>29 of 98</td>
+<td>30.22</td>
+<td>0.71</td>
+</tr>
+<tr>
+<td>Comparison: the Qur’ánic words that were replaced</td>
+<td>28</td>
+<td>6 of 27</td>
+<td>4.65</td>
+<td>0.28</td>
+</tr>
+</tbody></table></div>
+<p>A pair is attested when the two words stand side by side anywhere in the Qur’án or the commentary. A hidden sentence would raise the count for the true order above the shuffles. It is slightly below them.</p>
+<p>Three language-model readers each received five unlabelled lists: the primary sequence, three shuffles of it and the comparison sequence. Each translated every list, said whether it states an action and its object, rated it from 0 (unconnected words) to 3 (a connected sentence), and named the most connected list. Two readers rated every list 0 or 1 and named none as more connected than the rest. The third gave 2 to one shuffle and to the comparison list, gave 1 to the true order, and chose the comparison list. No reader chose the true order. <a href="../readers/">Their answers</a> are given in full. These are model readers. A test with people who read Arabic remains open, though the adjacency score gives it little to find.</p>
+<p>Five of the 28 words passed the fixed rule through a conjunction, a prefix or a spelling it did not anticipate: <em>wa-má</em> for <em>má</em>, <em>wa-in</em> for <em>fa-in</em>, <em>an</em> for <em>bi-an</em>, <em>la-huwa</em> for <em>huwa</em>, and a hamza spelling of <em>ru’yáka</em>. They are reported as run. Removing them would shorten the sequence without connecting it.</p>
+<h2>Does Bahá’u’lláh use the changed phrases?</h2>
+<p>For each of the 55 qualifying spans in all 111 chapters, the changed five-word phrase and the Qur’án’s own five words were searched in every eligible original-language text of the <a href="../../partial-inventory/README/">Partial Inventory collection</a>, commit <code>c6ce6b9</code>.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th>Texts searched</th>
+<th>Changed phrases found</th>
+<th>Qur’ánic originals found</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bahá’u’lláh</td>
+<td>11,661</td>
+<td>0 of 55</td>
+<td>4 of 55, in 5 texts</td>
+</tr>
+<tr>
+<td>‘Abdu’l-Bahá</td>
+<td>10,908</td>
+<td>0 of 55</td>
+<td>3 of 55, in 12 texts</td>
+</tr>
+<tr>
+<td>The Báb, other works</td>
+<td>650</td>
+<td>1 of 55</td>
+<td>15 of 55, in 60 texts</td>
+</tr>
+</tbody></table></div>
+<p>The one changed phrase found is the Báb’s own. His <em>Kitáb al-Rúḥ</em> repeats the commentary’s version of Qur’án 22:73, with “those whom they <strong>worship</strong> besides God” for “those upon whom ye <strong>call</strong>” (<a href="https://portlandiator.github.io/PI_browser/?id=BB00009&amp;paragraph=412&amp;lang=original">BB00009, ¶412</a>). The search therefore finds a reused changed phrase when one exists. With no match in Bahá’u’lláh’s texts there are no replacement words for His writings to select, and the further sequence allowed for in the protocol does not exist.</p>
+<h2>Where Bahá’u’lláh does quote the commentary</h2>
+<p>A second search asked a plainer question: where do Bahá’u’lláh’s writings repeat seven or more consecutive words of the commentary? Wording that is itself Qur’ánic was left out. The search found 158 runs in 111 texts. Most of the short ones are formulas of praise that both authors use, such as «الله يفعل ما يشاء ويحكم ما يريد». Thirty-six runs in 21 texts contain at least one word form that never occurs in the Qur’án. Twenty-four of those have ten or more words. They stand in ten texts and come from eight chapters.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Longest shared run</th>
+<th>Opening of the longest run</th>
+<th>Where it stands in Bahá’u’lláh’s writings</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4, typed verses 37–38</td>
+<td>28 words</td>
+<td>يَشرَبُ المآء في الكأسين هما قد كانا بإِذن …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00135&amp;paragraph=2&amp;lang=original">BH00135 Commentary on a verse from the Qayyumu&#39;l-Asma, ¶2</a></td>
+</tr>
+<tr>
+<td>24, typed verse 24</td>
+<td>12 words</td>
+<td>مِنَ الزّوال في حول المآء عَلَي المآء حول …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00073&amp;paragraph=49&amp;lang=original">BH00073 Tafsir-i-Hu, ¶49</a></td>
+</tr>
+<tr>
+<td>28, typed verse 34</td>
+<td>28 words</td>
+<td>الإِبرة في الطّور الأَكبر ليموتنّ الطّوريّون في السّينآءِ …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00006&amp;paragraph=31&amp;lang=original">BH00006 Lawh-i-Sarraj, ¶31</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00127&amp;paragraph=34&amp;lang=original">BH00127 Suriy-i-Qahir, ¶34</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00670&amp;paragraph=5&amp;lang=original">BH00670, ¶5</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00705&amp;paragraph=11&amp;lang=original">BH00705, ¶11</a></td>
+</tr>
+<tr>
+<td>29, typed verse 19</td>
+<td>10 words</td>
+<td>تَاْللَّهِ الحقّ إِنِّي لحوريّة قد ولدتني البهآء في …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00367&amp;paragraph=16&amp;lang=original">BH00367 Suriy-i-Husayn, ¶16</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH06412&amp;paragraph=3&amp;lang=original">BH06412, ¶3</a></td>
+</tr>
+<tr>
+<td>54, typed verse 21</td>
+<td>17 words</td>
+<td>الغلام فهو من نار الشّجرة الخضرآء الموقدة من …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00006&amp;paragraph=237&amp;lang=original">BH00006 Lawh-i-Sarraj, ¶237</a></td>
+</tr>
+<tr>
+<td>57, typed verse 9</td>
+<td>25 words</td>
+<td>لقد خلق اللّه في حول ذلك الباب بحوراً …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00004&amp;paragraph=438&amp;lang=original">BH00004 Kitab-i-Badi&#39;, ¶438</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00006&amp;paragraph=234&amp;lang=original">BH00006 Lawh-i-Sarraj, ¶234</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00097&amp;paragraph=21&amp;lang=original">BH00097, ¶21</a></td>
+</tr>
+<tr>
+<td>58, typed verses 37–39</td>
+<td>18 words</td>
+<td>يَا سَيّدِ الأَكبر مَا أَنَا بشيءٍ إِلَّا قَدْ …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00002&amp;paragraph=259&amp;lang=original">BH00002 Kitab-i-Iqan (The Book of Certitude), ¶259</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00033&amp;paragraph=3&amp;lang=original">BH00033, ¶3</a></td>
+</tr>
+<tr>
+<td>93, typed verse 19</td>
+<td>11 words</td>
+<td>البهآء بالحقّ الأَكبر قد كنت فوق مطلع ياقوتة …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00006&amp;paragraph=233&amp;lang=original">BH00006 Lawh-i-Sarraj, ¶233</a></td>
+</tr>
+</tbody></table></div>
+<p>Four more chapters share only shorter runs of that kind.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Longest shared run</th>
+<th>Opening of the longest run</th>
+<th>Where it stands in Bahá’u’lláh’s writings</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30, typed verse 39</td>
+<td>8 words</td>
+<td>الشّجرة المُخرجة في الباب عَلَي الأَرض بغير الحقّ …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00367&amp;paragraph=14&amp;lang=original">BH00367 Suriy-i-Husayn, ¶14</a></td>
+</tr>
+<tr>
+<td>47, typed verses 11–20</td>
+<td>9 words</td>
+<td>لا إِله إِلَّا هو الفرد الواحد الأحد الصّمد …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00026&amp;paragraph=75&amp;lang=original">BH00026, ¶75</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00593&amp;paragraph=5&amp;lang=original">BH00593, ¶5</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH01334&amp;paragraph=2&amp;lang=original">BH01334, ¶2</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH03657&amp;paragraph=3&amp;lang=original">BH03657, ¶3</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH05979&amp;paragraph=2&amp;lang=original">BH05979, ¶2</a></td>
+</tr>
+<tr>
+<td>64, typed verse 7</td>
+<td>8 words</td>
+<td>لا إِله إِلَّا أَنت وحدك لا شريك لك …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00769&amp;paragraph=8&amp;lang=original">BH00769, ¶8</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH00775&amp;paragraph=4&amp;lang=original">BH00775 Lawh-i-Hamd-i-Musha&#39;sha&#39;, ¶4</a> · <a href="https://portlandiator.github.io/PI_browser/?id=BH06400&amp;paragraph=2&amp;lang=original">BH06400, ¶2</a></td>
+</tr>
+<tr>
+<td>80, typed verse 8</td>
+<td>7 words</td>
+<td>يا ملأ الأَنوار اسمعوا نِداء اللّه من …</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH01126&amp;paragraph=3&amp;lang=original">BH01126, ¶3</a></td>
+</tr>
+</tbody></table></div>
+<p>The rows for chapters 47 and 64 are doxologies (“no God is there but Him, the Single, the One, the Peerless, the Eternal” and “no God is there but Thee, alone, without partner”). Wording like this is common in devotional Arabic, so these rows show a shared formula and are not evidence that the commentary is being quoted. The two addresses that open “O peoples of the earth, hear my call” and “O concourse of lights, hear the call of God” each stand more than once in the commentary.</p>
+<p><a href="../quotations.csv"><code>quotations.csv</code></a> lists every run for Bahá’u’lláh and ‘Abdu’l-Bahá. Three things stand out.</p>
+<ul>
+<li>The Tablet catalogued as a “Commentary on a verse from the Qayyúmu’l-Asmá’” (BH00135) quotes typed verses 37 and 38 of chapter 4 in full, which places the verse in the commentary. The Tablet of ‘Abdu’l-Bahá catalogued under the same description (AB00017) quotes the same two verses phrase by phrase. The catalogue gives neither Tablet a chapter reference.</li>
+<li>The longest quotations are from chapters 4, 28, 54, 57 and 58. Chapter 28 is the verse that warns of a needle’s eye of the mystery appearing on Sinai. Chapter 57 is the passage about the ark and the people of Bahá. Chapter 58 is the address to the Remnant of God that the <em>Kitáb-i-Íqán</em> quotes.</li>
+<li>The <em>Lawḥ-i-Sarráj</em> quotes the commentary most often, with seven runs from chapters 28, 54, 57 and 93. The <em>Kitáb-i-Badí‘</em> follows with four runs, all from chapter 57.</li>
+</ul>
+<p>Several of these quotations were already on record. A <a href="../../text-families/cross.csv">comparison of witnesses</a> had linked the second text of the commentary to the quotations in chapters 4, 28, 57 and 58 through exact stretches of 21 words or more. The quotations from chapters 24, 29, 30, 54 and 93 were not in that list.</p>
+<p>These are the passages where a reading rule that links the two authors has verbatim text on both sides. Any future cross-author test on the commentary can start from this list instead of from a search.</p>
+<h2>How exactly do the quotations follow the commentary?</h2>
+<p><a href="../collate.py"><code>collate.py</code></a> lines up each quoting passage with the commentary, word against word. A passage is a paragraph that holds one of the runs above with at least one word form the Qur’án lacks. There are 30 of them, 25 in Bahá’u’lláh’s writings and five in ‘Abdu’l-Bahá’s, and together they cover 738 words of the commentary. Twenty passages follow the typed transcription of INBA 3 without any difference. The other ten differ from it at 16 places. <a href="../quotation-variants.csv"><code>quotation-variants.csv</code></a> lists every difference in every passage.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter, typed verse</th>
+<th>INBA 3 as typed</th>
+<th>Quotation</th>
+<th>Quoted in</th>
+<th>Second text</th>
+<th>INBA 3 in the photographs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4, 37</td>
+<td>مرتفعين</td>
+<td>المرتفعين</td>
+<td>BH00135</td>
+<td>neither (مرتفعاً)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>4, 38</td>
+<td>لصاحبيه</td>
+<td>لصاحبه</td>
+<td>BH00135</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>28, 34</td>
+<td>بالحقّ هنالك</td>
+<td>بالحقّ الأكبر هنالك</td>
+<td>BH00006, BH00127, BH00670</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>28, 34</td>
+<td>سمّ من الإبرة</td>
+<td>سمّ الإبرة</td>
+<td>BH00006, BH00127, BH00670</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>28, 34</td>
+<td>على الحقّ بالحقّ</td>
+<td>بالحقّ على الحقّ</td>
+<td>BH00006, BH00670</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>29, 19</td>
+<td>على نفس</td>
+<td>لنفس</td>
+<td>BH06412</td>
+<td>as INBA 3</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>30, 39</td>
+<td>هذا</td>
+<td>هذه</td>
+<td>BH00367</td>
+<td>as the quotation</td>
+<td>as the quotation</td>
+</tr>
+<tr>
+<td>54, 21</td>
+<td>لما قدّر</td>
+<td>لما قد قدّر</td>
+<td>BH00006</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>54, 21</td>
+<td>أبواه</td>
+<td>ابويه</td>
+<td>BH00006</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>57, 9</td>
+<td>في</td>
+<td>من</td>
+<td>BH00004</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>57, 9</td>
+<td>فوق</td>
+<td>مافوق</td>
+<td>BH00004</td>
+<td>as INBA 3</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>57, 9</td>
+<td>السّرّ</td>
+<td>السّتر</td>
+<td>BH00004</td>
+<td>as the quotation</td>
+<td>not settled</td>
+</tr>
+<tr>
+<td>57, 10</td>
+<td>الأنفس في</td>
+<td>في الأنفس</td>
+<td>BH00004</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>57, 11</td>
+<td>فيومئذ</td>
+<td>فسوف</td>
+<td>BH00004</td>
+<td>as INBA 3</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>57, 11</td>
+<td>زمراً</td>
+<td>رمزاً</td>
+<td>BH00004</td>
+<td>as INBA 3</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>58, 39</td>
+<td>أفديت</td>
+<td>فديت</td>
+<td>AB00003, BH00002</td>
+<td>as the quotation</td>
+<td>as typed</td>
+</tr>
+</tbody></table></div>
+<p>The last two columns come from the two checks described in the next sections: a second text of the commentary, and a blind reading of the photographs of INBA 3 at each of these places.</p>
+<p>At 14 of the 16 places the scribe of INBA 3 wrote what the transcription has. These are real differences between this copy and the quotations, and not typing errors. At nine of the 14 the second text agrees with the quotation. One difference disappears: in chapter 30 the manuscript has «هذه», as the <em>Súriy-i-Ḥusayn</em> quotes it. One was not settled. In chapter 57, verse 9, one reader saw «السرّ» with medium confidence and the other «السّتر» with low confidence.</p>
+<p>The pattern suggests that the copy which Bahá’u’lláh’s quotations follow was closer to the second text than to INBA 3. It is not a test of that. The places are few, several stand in the same sentence, and most are small words. The printed or typed texts of the quotations have their own history too. An earlier study had found the first of these differences in <a href="../../text-families/witnesses/">chapter 4</a>.</p>
+<p>A <a href="../../quotation-copies/README/">later study</a> looked up these places in two photographed copies, Princeton 41 and the Bayanic scan. Both have the quotation’s wording at all eleven places where the second text does. The same study read the quoted passages of Princeton 41 in full and found other differences there, so that copy is not shown to be the one the quotations follow either.</p>
+<h2>A second text of the commentary</h2>
+<p>Everything above rests on one typed transcription of one manuscript. The Partial Inventory collection holds its own original-language text of the commentary under BB00002. It is not a copy of the INBA 3 transcription, since its wording differs from it in every chapter. The collection does not say which manuscript or edition it follows. An <a href="../../text-families/endings/">earlier comparison</a> found that it shares long doubled passages with Princeton 41 and the Bayanic scan that INBA 3 has once. <a href="../second_text.py"><code>second_text.py</code></a> finds its 111 chapters by their headings and compares them with INBA 3 under the same spelling rule. This comparison was added after the held-out score. Nothing in it was fixed in advance.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 3 as typed</td>
+<td>97,999</td>
+</tr>
+<tr>
+<td>Second text</td>
+<td>96,587</td>
+</tr>
+<tr>
+<td>Words of INBA 3 that stand at the same place in the second text</td>
+<td>91,621 (93.5%)</td>
+</tr>
+<tr>
+<td>Words that differ only in word division, a conjunction, alif, the article, spelling or an ending</td>
+<td>4,053</td>
+</tr>
+<tr>
+<td>A different word at the same place</td>
+<td>824</td>
+</tr>
+<tr>
+<td>Words in a stretch that is worded differently</td>
+<td>801</td>
+</tr>
+<tr>
+<td>Words that the second text lacks at that place</td>
+<td>700</td>
+</tr>
+</tbody></table></div>
+<p>The share of matched words runs from 86% in chapter 57 to 97% in chapter 34. Five chapters have a passage that stands at a different place in the second text. In chapter 30 the verse that the <em>Súriy-i-Ḥusayn</em> quotes is followed by three more typed verses in INBA 3 and is the last verse in the second text.</p>
+<h3>The changed words are in both texts</h3>
+<p>The second text was read at each place where INBA 3 changes one word of a Qur’ánic phrase (<a href="../second-text-changed-words.csv"><code>second-text-changed-words.csv</code></a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>One-word differences in INBA 3</th>
+<th>Number</th>
+<th>Same word in the second text</th>
+<th>The Qur’án’s word</th>
+<th>Another word</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Qualifying</td>
+<td>55</td>
+<td>54</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Set aside as spelling or ending only</td>
+<td>14</td>
+<td>9</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Set aside for another reason</td>
+<td>102</td>
+<td>100</td>
+<td>0</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p>At the one qualifying place that differs, chapter 66 on Qur’án 6:114, both texts depart from the Qur’án’s <em>abtaghí</em> (“shall I seek”). INBA 3 has <em>tabghí</em> and the second text <em>nabtaghí</em>. Twenty-seven of the 28 words of the held-out sequence are the same in the second text. The five places where the second text has the Qur’án’s word are all ones that the rule had already set aside as spelling. One is the slip in chapter 101 noted under Limits, where the second text reads <em>nazagha</em> with the Qur’án. The two other differences in the last row are the same word printed without a space before its neighbour. The photographs of INBA 3 have <em>tabghí</em>, as typed. The null result above therefore does not come from one typist’s slips.</p>
+<h3>The census of changed words depends on the text</h3>
+<p>The comparison also runs the other way. INBA 3 has 1,683 runs that repeat the Qur’án exactly. The second text has the same wording at 1,604 of them and differs only in spelling, an ending or the article at 23. One run could not be placed. At the other 55 the second text differs by at least one word, so that INBA 3 has the Qur’án’s plain wording and the second text does not (<a href="../second-text-runs.csv"><code>second-text-runs.csv</code></a>). Some of these are changes of the kind this study looks for. Fourteen of them were looked up in the photographs of INBA 3: ten of the twelve runs where one word differs (the other two differ only in the form of the same word), and four reworded runs where a word is added or replaced.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Qur’án</th>
+<th>INBA 3 as typed</th>
+<th>Second text</th>
+<th>INBA 3 in the photographs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4</td>
+<td>22:17</td>
+<td>witness over all things (شهيداً)</td>
+<td>encompassing all things (محيطاً)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>40</td>
+<td>14:9</td>
+<td>the story of those who (الّذين)</td>
+<td>the story of the former peoples (الأوّلين)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>56</td>
+<td>2:165</td>
+<td>besides God (من دون الله)</td>
+<td>besides the Gate (من دون الباب)</td>
+<td>neither: «من دون انداداً», with no noun</td>
+</tr>
+<tr>
+<td>70</td>
+<td>9:31</td>
+<td>worship one God</td>
+<td>worship God, one God</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>81</td>
+<td>2:104</td>
+<td>O ye who believe</td>
+<td>O believers</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>84</td>
+<td>4:105</td>
+<td>the Book (الكتاب)</td>
+<td>the verses (الآيات)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>90</td>
+<td>6:108</td>
+<td>those who call, besides</td>
+<td>those who call the Gate, besides</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>92</td>
+<td>22:5</td>
+<td>a drop (نطفة)</td>
+<td>a point (نقطة)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>97</td>
+<td>9:5</td>
+<td>the <strong>sacred</strong> months (الحرم)</td>
+<td>the <strong>known</strong> months (المعلومات)</td>
+<td>as the second text</td>
+</tr>
+<tr>
+<td>97</td>
+<td>2:190</td>
+<td>fight in the path of <strong>God</strong></td>
+<td>in the path of <strong>the Remembrance of God</strong> (ذكر الله)</td>
+<td>as the second text</td>
+</tr>
+<tr>
+<td>105</td>
+<td>4:94</td>
+<td>what ye do (تعملون)</td>
+<td>what ye know (تعلمون)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>107</td>
+<td>5:3</td>
+<td>consecrated (أهلّ)</td>
+<td>made lawful (أحلّ)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>108</td>
+<td>41:37</td>
+<td>Him (إيّاه)</td>
+<td>Us (إيّانا)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>110</td>
+<td>20:14</td>
+<td>I am <strong>God</strong> (الله)</td>
+<td>I am <strong>the Truth</strong> (الحقّ)</td>
+<td>as the second text</td>
+</tr>
+</tbody></table></div>
+<p>Both readers agreed at all fourteen places. In the two runs of chapter 97 and the one of chapter 110, the scribe of INBA 3 wrote the changed word, and the typed transcription has the Qur’án’s. In chapter 56 the scribe left out a word and the typist supplied it. In all four the typed text is the familiar verse. A typist who knows the Qur’án by heart could easily restore it without noticing, and a search for changed words run on such a transcription will miss some.</p>
+<p>The rule was therefore run again on a copy of the transcription corrected at these four places, at the chapter 30 place above and at the slip in chapter 101 noted under Limits. One more span qualifies, the “known months” of chapter 97, which makes 56 in all. That chapter is in the development half. The 28 held-out words and their scores are unchanged. The other corrections do not produce a span that the rule accepts: the one in chapter 110 leaves too few equal words around it. The published tables keep the transcription as typed.</p>
+<h3>The detached letters</h3>
+<p>Most chapters open with a group of detached letters after the verse of the Sura of Joseph. The typed transcription sets such a group apart in 106 chapters. The second text has the same letters in 82 of them (<a href="../second-text-letters.csv"><code>second-text-letters.csv</code></a>).</p>
+<p>In ten chapters (17, 19, 26, 34, 47, 75, 76, 84, 86 and 99) INBA 3 as typed adds a final alif that the second text lacks. In thirteen the letters differ, and in chapter 22 the second text has none. All 24 were looked up in the photographs.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>INBA 3 as typed</th>
+<th>Second text</th>
+<th>INBA 3 in the photographs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td>المغ</td>
+<td>المع</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>13</td>
+<td>طهم</td>
+<td>طهسم</td>
+<td>طهسم, as the second text</td>
+</tr>
+<tr>
+<td>18</td>
+<td>كهيص</td>
+<td>كهيعسن</td>
+<td>neither: كهيعس</td>
+</tr>
+<tr>
+<td>22</td>
+<td>طظل</td>
+<td>(none)</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>32</td>
+<td>كهيعص</td>
+<td>كهيعق</td>
+<td>كهيعق, as the second text</td>
+</tr>
+<tr>
+<td>37</td>
+<td>فعسن</td>
+<td>قعسن</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>40</td>
+<td>طه</td>
+<td>طمه</td>
+<td>طمه, as the second text (one reader was close to undecided)</td>
+</tr>
+<tr>
+<td>42</td>
+<td>المرا</td>
+<td>الرا</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>44</td>
+<td>طمرا</td>
+<td>طمس</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>53</td>
+<td>كهم</td>
+<td>كهسم</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>55</td>
+<td>كهعغ</td>
+<td>كهمغ</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>70</td>
+<td>الم</td>
+<td>المر</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>87</td>
+<td>المرا</td>
+<td>الر</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>91</td>
+<td>المرا</td>
+<td>الر</td>
+<td>as typed</td>
+</tr>
+<tr>
+<td>The ten with a final alif</td>
+<td></td>
+<td>no alif</td>
+<td>as typed in all ten</td>
+</tr>
+</tbody></table></div>
+<p>Both readers gave the same letters in all 24 chapters. The final alif is the scribe’s own. Chapters 13, 18, 32 and 40 of the typed transcription need correcting.</p>
+<p>This bears on a lead listed in <a href="../../frontiers/">Frontier 3</a>. An earlier count found three distinct openings of INBA 3 whose letters add up to a multiple of 171. <a href="../opening_letters.py"><code>opening_letters.py</code></a> repeats that count with the same null models (<a href="../opening-letters.json"><code>opening-letters.json</code></a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Openings</th>
+<th>Distinct strings</th>
+<th>Multiples of 171</th>
+<th>Expected</th>
+<th>p</th>
+<th>Among <em>alif–lām–mīm</em> with a suffix</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 3 as typed</td>
+<td>52</td>
+<td>3</td>
+<td>0.47</td>
+<td>.012</td>
+<td>3 of 25</td>
+<td>.052</td>
+</tr>
+<tr>
+<td>Second text</td>
+<td>56</td>
+<td>3</td>
+<td>0.52</td>
+<td>.015</td>
+<td>3 of 26</td>
+<td>.057</td>
+</tr>
+<tr>
+<td>INBA 3 corrected from the photographs</td>
+<td>53</td>
+<td>3</td>
+<td>0.49</td>
+<td>.013</td>
+<td>3 of 25</td>
+<td>.052</td>
+</tr>
+</tbody></table></div>
+<p>The same three strings, المق, الميص and المعرا, appear each time. In the second text one of the two chapters with المعرا (chapter 17) has المعر instead. The lead survives a better reading of INBA 3 and a second text, and gets no stronger. The three counts share nearly all their letters, so they are not three pieces of evidence. The photographs were read only in the 24 chapters where the two texts differ. A slip that both texts share would not be found.</p>
+<h2>What the photographs of INBA 3 have</h2>
+<p>The sections above report a <a href="../manuscript-check/results.csv">blind reading of the photographs</a> at 56 places. They are the 16 differences between quotations and INBA 3, 16 differences between the two texts of the commentary, and the 24 groups of detached letters. Each place was given to two language-model readers with both wordings, labelled A and B in random order. They were told to decide from the ink, and were not told which wording came from which text (<a href="../manuscript-check/wording-instructions-1/">first wording list</a>, <a href="../manuscript-check/wording-instructions-2/">second list</a>, <a href="../manuscript-check/letters-instructions/">letters</a>, <a href="../manuscript-check/rescan-instructions/">three places read in the rescan</a>). A wording counts only where both chose it.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Places</th>
+<th>Number</th>
+<th>As typed</th>
+<th>As the other text</th>
+<th>Neither</th>
+<th>Readers differ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quotation against INBA 3</td>
+<td>16</td>
+<td>14</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Second text against INBA 3</td>
+<td>16</td>
+<td>11</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Detached letters</td>
+<td>24</td>
+<td>20</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p>The places were chosen because two texts differ there, so eleven places out of 56 is not the transcription’s error rate. It shows what kind of error to expect.</p>
+<p>Page 10 of the manuscript, which holds three of the places, is out of order in the standard facsimile. The <a href="../../text-families/order/">page concordance</a> says where it is. Those three places were read in the library’s rescan. A place in chapter 57 was listed by mistake and is left out of the count.</p>
+<h2>Limits</h2>
+<ul>
+<li>The main run used one typed transcription of one manuscript, INBA 3. The transcription has slips. In chapter 101 it reads <em>nazaʿa</em> where Qur’án 12:100 has <em>nazagha</em>, and the photographs have <em>nazagha</em>. At the places listed above it has the Qur’án’s wording where the manuscript does not. Places where the typed transcription and the second text agree on the Qur’án’s wording were checked later in a <a href="../../restored-runs/README/">sample of 36</a>, and none departs from the Qur’án in the photographs.</li>
+<li>The <a href="../../forty-two-verses/README/">verse-mark study</a> found that the manuscript lacks some of the typed verse marks. A span rule that depends on typed verse ends inherits that.</li>
+<li>The rule sees only runs with at least four equal words in a row on one side of a change, or two on each side. Looser paraphrase is invisible to it. The reworking of Qur’án 17:42 in chapter 27, where several words change, is an example.</li>
+<li>The readers were language models. Claude Opus 5.5 read the photographs, except that Claude Fable 5.2 was one of the two readers for the first wording list. Two readers of the same family may make the same mistake. A person who reads Arabic manuscripts should confirm the corrections.</li>
+<li>Five consecutive words is a strict test of reuse. A looser search might find echoes that this one misses. It would also find more formulas.</li>
+<li>The collection holds the texts its compilers could transcribe. A text absent from it was not searched.</li>
+</ul>
+<h2>Rerun</h2>
+<p>The scripts need Python 3.9 or later and no packages. <code>inba3.txt</code> is the <code>textutil</code> export of the Afnan Library’s typed transcription of INBA 3 (SHA-256 <code>7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189</code>). <code>quran.json</code> is quran-json 3.1.2 (SHA-256 <code>d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4</code>). <code>COLLECTION</code> is the <code>data/collection</code> folder of the PI Browser repository at the commit above.</p>
+<pre><code class="language-sh">python3 align.py inba3.txt quran.json dev.json --chapters dev
+python3 align.py inba3.txt quran.json held.json --chapters held
+python3 align.py inba3.txt quran.json all.json --chapters all
+python3 extract.py inba3.txt held.json held_rows.json
+python3 score.py inba3.txt quran.json held_rows.json held-out-score.json reader-lists.txt reader-key.json
+python3 tables.py inba3.txt all.json .
+python3 transfer.py inba3.txt quran.json COLLECTION ../partial-inventory transfer.json dev.json held.json
+python3 quotes.py inba3.txt quran.json COLLECTION ../partial-inventory quotations.json
+python3 collate.py inba3.txt COLLECTION ../partial-inventory quotations.json quotation-variants.csv quotation-variants.json
+python3 second_text.py inba3.txt COLLECTION ../partial-inventory concordance.csv changed-words.csv quotation-variants.csv .
+python3 manuscript-check/check.py manuscript-check/key.json manuscript-check/readings.json manuscript-check/results.csv manuscript-check/results.json
+python3 opening_letters.py inba3.txt second-text-letters.csv manuscript-check/results.csv opening-letters.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

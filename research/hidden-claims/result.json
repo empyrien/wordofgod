@@ -1,0 +1,125 @@
+{
+ "agreement_claim": [
+  0.954,
+  0.907
+ ],
+ "either_reader": 183,
+ "agreement_where": [
+  0.965,
+  0.95
+ ],
+ "agreement_which": [
+  0.855,
+  0.749
+ ],
+ "agreement_told": [
+  0.948,
+  0.902
+ ],
+ "agreement_means": [
+  0.867,
+  0.805
+ ],
+ "BB": {
+  "places": 47,
+  "claims": 31,
+  "texts": 11,
+  "where": {
+   "work": 22,
+   "word": 3,
+   "sentence": 2,
+   "letter": 2,
+   "readers differ": 1,
+   "all": 1
+  },
+  "which": {
+   "other": 21,
+   "this": 4,
+   "readers differ": 4,
+   "general": 2
+  },
+  "told": {
+   "particular": 15,
+   "general": 12,
+   "no": 3,
+   "readers differ": 1
+  },
+  "means": {
+   "none": 19,
+   "letters": 4,
+   "plain": 3,
+   "readers differ": 3,
+   "gift": 2
+  },
+  "letters_first": 4,
+  "letters_second": 4
+ },
+ "BH": {
+  "places": 235,
+  "claims": 142,
+  "texts": 128,
+  "where": {
+   "all": 70,
+   "work": 33,
+   "word": 15,
+   "sentence": 10,
+   "letter": 9,
+   "readers differ": 5
+  },
+  "which": {
+   "general": 79,
+   "other": 31,
+   "readers differ": 21,
+   "this": 11
+  },
+  "told": {
+   "general": 93,
+   "no": 27,
+   "particular": 14,
+   "readers differ": 8
+  },
+  "means": {
+   "none": 57,
+   "gift": 31,
+   "readers differ": 20,
+   "withheld": 13,
+   "reflection": 10,
+   "plain": 9,
+   "letters": 2
+  },
+  "letters_first": 2,
+  "letters_second": 3
+ },
+ "test_authors": {
+  "BB": {
+   "letters": 4,
+   "of": 28,
+   "interval": [
+    0.057,
+    0.315
+   ]
+  },
+  "BH": {
+   "letters": 2,
+   "of": 122,
+   "interval": [
+    0.005,
+    0.058
+   ]
+  },
+  "p": 0.0114,
+  "adjusted": 0.0343
+ },
+ "test_first": {
+  "targets": 13,
+  "mean_rank": 0.44,
+  "p": 0.7646,
+  "adjusted": 0.7646
+ },
+ "test_last": {
+  "targets": 13,
+  "mean_rank": 0.586,
+  "p": 0.144,
+  "adjusted": 0.288
+ }
+}
