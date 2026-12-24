@@ -1,11 +1,9 @@
 """Fresh review of every original or reversed list with no outright initial rejection."""
-from collections import Counter,defaultdict
+from collections import Counter
 from pathlib import Path
 import sys
 from after import HERE,readzip,load,save,savezip,h,string,listnums,shuffled,phrase
-from lists import texts
-from lists import inv
-tnorm=inv.normalize
+from lists import texts, inv
 from whole_editions import library
 from first_cards import pack
 from first_grade import graded
@@ -31,7 +29,7 @@ def make(raw,volumes,root,out,hidden,asks):
                 q=p+plus[:size]
                 a,b=books[c],books[c+"lib"]
                 changed=[j+1 for j,i in enumerate(q) if i>len(b) or
-                         (i<=len(b) and tnorm(a[i-1])!=tnorm(b[i-1]))]
+                         (i<=len(b) and inv.normalize(a[i-1])!=inv.normalize(b[i-1]))]
                 changes.append(dict(site=t["site"],path=r["path"],more=size,order=r["arm"],
                                      original=r["decision"],length=len(q),changes=string(changed),
                                      retained=len(q)-len(changed)))
