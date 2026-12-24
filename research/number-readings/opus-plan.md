@@ -1,0 +1,9 @@
+# Independent selection by Claude
+
+Can a separate editor supply original, connected phrases that other readers can follow when the numbers continue? The first series of proposals has already been assessed. The separate whole-word matches have been counted. We know where those two studies tend to fail. Neither model is being asked to reproduce a known sentence.
+
+* Take one more paragraph per language from the same deterministic draw as the first 72 phrases, continuing down the ranked list. Remove every destination used in either of these two studies. Keep the first eligible paragraph per language and require 1,800 available words as before. Prior corpus-wide scans may have included its words. This is a new selection exercise.
+* Give Claude Code only the numbered words and the writing constraints. Ask for up to four five-word and eight six-word selections per language and a gloss for each. Preserve every reply. Reject mechanical failures, without retrying them. Record an empty response as missing. A maximum of two internal advances of one and at least two longer internal advances remain mandatory. Freeze the written positions before testing the sequences. Include the same fixed-effort reordering comparison.
+* On the independently proposed openings and their reordered versions, repeat the exact search by both letters and words excluding the target family. Retain every distinct continuation of a proposed opening after six and twelve more steps. Use two masked reading assignments with positive and negative comparisons. Follow any case the readers can both explain after twelve steps. Include the actual text and the reason a proposed connection fails in the account of any serious candidate.
+
+The two prior editorial panels do not enter these counts. There is no change to the interpretation standard if the new editor finds no usable phrases.
