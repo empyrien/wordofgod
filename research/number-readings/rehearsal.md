@@ -4,7 +4,7 @@
 
 We wrote two short sentences for this exercise. **Neither sentence comes from the Writings.** The Arabic describes carrying water to a village until a canal was repaired. The Persian describes children planting trees so birds could find shade. The exercise tests a reader, not a historical hypothesis.
 
-The same 16 steps visit exactly the same positions in the two versions of each list. Even the **selected words** are identical as multisets. Both versions preserve 12 of the original 15 joins. Only the order of four chunks changes.
+The same 16 steps visit exactly the same positions in the two versions of each list. Even the **selected words** are identical as multisets. Twelve of the original 15 joins survive each rearrangement. Only the order of four chunks changes.
 
 | Version | Full readings | Longest span in each response |
 |---|---:|---|
