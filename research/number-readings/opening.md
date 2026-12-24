@@ -1,0 +1,9 @@
+# The shortlist before any continuation scores or readings
+
+[Plan](opening-plan.md) · [Search program and verification](opening-implementation.md) · [Counts](opening/census.csv) · [All 200 orders](opening/shortlist.csv) · [Ranks](opening/opening-ranks.csv) · [Frozen traces](opening/choices.csv)
+
+This checkpoint contains **no interpretation of a passage**. The 617 source records and the additional list of names were applied to 11,417 destination records by each of eight procedures. The 56,445,648 attempts yielded 18,352,338 openings of at least twelve words, 11,236,531 paths of at least 24 words and 10,232,621 that also met the positional conditions. Paths and input records overlap. The denominators count opportunities, not independent messages.
+
+One unrestricted opening, the exact-value method from BB00537 to BH00046, ranked first against all 199 reordered searches on this screening score. The other seven unrestricted openings ranked 26th or lower with ties counted against them. This score selects what to check. In particular, exact values can reproduce words from the source itself. The score does not show whether it did so or whether the result makes sense. The 361 names supplied three twelve-word paths for this exact rule and none of length 24. That slot stays empty.
+
+Before this checkpoint the C++ run completed and the independent Python program verified all **6,273** filled selections, recalculating the order score from 45,301 distinct ordered joins. The saved address file contains the first two trials (original and designated comparison), not a translation. The second twelve words are determined by the rule. Their addresses were checked for eligibility. Their linguistic quality has not been used. Recompute the ranks after the numerical scan with `python3 -B opening_ranks.py "$D/full"`.
