@@ -17,7 +17,7 @@ def assess(label,out):
         who[q["digest"]].append((q["reader"],q["item"]))
     assert len(answers)==sum(map(len,who.values()))
     assert set(who)=={r["digest"]for r in raw}
-    copies=2 if label in ("extend","musk")else 1
+    copies=2 if label in ("extend","musk","offset")else 1
     for r in raw:
         a=who[r["digest"]]
         assert len(a)==copies
