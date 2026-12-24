@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import Counter,defaultdict
 from statistics import mean
 import sys
-from after import HERE, load, readzip, listnums, save, savezip
+from after import HERE, string, load, readzip, listnums, save, savezip
 from after_review import responses
 from after_agree import joined
 
