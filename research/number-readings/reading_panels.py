@@ -5,8 +5,8 @@ from positions import HERE,h,save,load
 import sys,re,json
 
 # No replacement for a reader who returned only a stop notice.
-EXCLUDE={("reed","reader-bough"),("xenon","reader-palm"),("flax","reader-palm"),("gorse","reader-bough"),
-         ("willow","reader-lake")}
+EXCLUDE={("whole","reed","reader-bough"),("extra","xenon","reader-palm"),("reduced","flax","reader-palm"),("phrase","gorse","reader-bough"),
+         ("adjacent","willow","reader-lake")}
 
 
 def ratings(kind,n):
@@ -18,9 +18,9 @@ def ratings(kind,n):
         assert seal["card"]==row["hash"] and not seal["additional_tools"]
         labels=row["labels"].split()
         answer=out/(batch+"-"+role+".txt")
-        if seal["status"]!="sealed" or (batch,role)in EXCLUDE:
+        if seal["status"]!="sealed" or (kind,batch,role) in EXCLUDE:
             assert not answer.exists()
-            if (batch,role)in EXCLUDE:assert len(seal["reply"])==64
+            if (kind,batch,role) in EXCLUDE:assert len(seal["reply"])==64
             else:assert seal["status"]=="provider stopped" and seal["reply"]is None
             lines=[None]*len(labels)
         else:
