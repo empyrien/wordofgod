@@ -11143,3 +11143,19 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## How long a hidden passage must be to escape a search of every text
+
+A null result covers these rules in these typed texts, for passages of the stated length or longer. It does not cover other rules, a changed alphabet, or the lines and pages of manuscripts.
+
+### [Do letters at fixed skips, set places in paragraphs, key-word steps or growing steps spell a hidden passage in any text?](https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md)
+
+- **No stretch passed in 12,309 texts.** Planted passages of 38 to 66 letters are found 95 times in 100 if the text is typed exactly. If one letter in 1,000 is dropped or added, 100 letters at a fixed skip are found 35 times in 100.
+- **Statistical significance** · No open stretch over the threshold in the four letter groups. Planned false-alarm rate .00125 a group. 1.34 billion letter streams. Thresholds from 20 rearranged copies of every text, checked on 10 more copies and on rules nobody would propose. Letter skips of 2 to 400. Room for 51 letters at every 100th letter in 734 texts.
+- **Previously known?** Rules, folds and threshold formula fixed before any real stream was scored. Two later changes to the score used rearranged copies only.. Claude Opus 5.6. No person has checked it.
+
+### [Do words at fixed skips, set places in paragraphs, key-word steps or growing steps give a hidden passage in any text?](https://github.com/empyrien/wordofgod/blob/ad06d420fb149c6df1d2e12c247b6df37c38b1b6/research/search-limits/README.md)
+
+- **Two stretches passed the threshold, neither passed the blind readers.** BB00011 at every 7th word gives the changing name in «وحدك لا اله الا انت وانت …». BB00161 at every 30th word, backward, follows a formula of 30 or 31 words.
+- **Statistical significance** · Scores 43.94 and 28.53 against 27.26. The copies break such formulas, so the planned false-alarm rate does not hold for word skips in litanies. 182 million word streams, word skips of 2 to 120. Every k-th word: 95 in 100 found from 28 words (Bahá’u’lláh, Arabic), 90 in 100 at 60 words (the Báb, Arabic). Two readings of 76 strings by the same model: both hits 0 of 2, planted passages 12 of 16, rearranged copies 0 of 26.
+- **Previously known?** Rules, folds, threshold formula and the readers’ test fixed beforehand. The measure of repeated formulas was added after the hits were seen.. Claude Opus 5.6. No person has checked it.
