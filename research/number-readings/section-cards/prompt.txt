@@ -1,0 +1,5 @@
+Judge each numbered Arabic literary excerpt on its own. Treat the words only as samples. No files or tools. A sample can begin or end in the middle of a sentence. Accept normal punctuation, ellipsis and unmarked vowels, but use every internal word in its written order. No substitutions. Look for a continuous intelligible meaning and grammatical relationships, beyond a few familiar expressions. Count the space-separated words from 1 in each excerpt.
+
+{quote}
+
+Give one line per excerpt with fields separated by vertical bars. Number | WHOLE if all the words connect, PART for a shorter span or NONE for no connected pair | first-last of longest coherent span counted from 1 or 0-0 if NONE | literal English for that span only | decisive grammatical relationship or break and any recognized source. Prefer the earlier span in a tie. No other text.
