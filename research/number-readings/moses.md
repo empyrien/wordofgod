@@ -23,9 +23,13 @@ The first four letters are ب س م ا. Start at the **fifth letter**, the first
 | 9 | ل | 30 | 29 | 96 | اشرقناه | We made him shine |
 | 10 | أ | 1 | 0 | 97 | بالحقّ | in truth |
 
-**91 words pass over, six remain.** The first 97 words contain two pairs already together, at 65–66 and 96–97. The selection makes three new joins, 30→60, 60→65 and 66→96. None of the three new word pairs was found in immediate succession anywhere in the normalized BB/BH records. No length-three piece of the selection was found verbatim [under that convention](provenance/overlap.csv). A rare join can reflect a missing grammatical link, too.
+**The procedure skips 91 words and keeps six.** The first 97 words contain two pairs already together, at 65–66 and 96–97. The selection makes three new joins, 30→60, 60→65 and 66→96. None of the three new word pairs was found in immediate succession anywhere in the normalized BB/BH records. No length-three piece of the selection was found verbatim [under that convention](provenance/overlap.csv). A rare join can reflect a missing grammatical link, too.
 
 The rule made no special prediction about Allāh, Moses, the fifth letter or a six-word stopping point. An [earlier search](paragraphs-plan.md) considered all starting words and paragraphs. [A follow-up](more-words-plan.md) tested every eligible result after counting each of three letter bands once. In a [masked reading](more-marks.csv) of the longer texts, item 142 was marked **unclear**. We noticed this shorter, attractive opening after that. It is [case 55](space/band-results.csv) among 89 two-paragraph results. The [assignment key](more-reads.csv) records its origin. The search did not begin by choosing this English sentence.
+
+### Does the Báb give a reason for this starting point?
+
+The first three written letters here form لله, worth 30 + 30 + 5 = 65. In [a reply to Dayyán](https://portlandiator.github.io/PI_browser/?id=BB00043&paragraph=4&lang=original) the Báb explicitly considers that expression without counting the doubled lām again. In [the Persian Bayán, VI.7](../persian-bayan-vi-7.md) He associates it with 95, consistent with counting an extra lām. [How the readings differ](../doubled-letters/README.md). The reply explains a name. Neither example tells us to begin on this lām inside the inscription, to read it across another text, or to end a selection at six.
 
 ## Reopening the gaps
 
@@ -39,7 +43,7 @@ The translator [Afaf A. Stevens](https://bahai-library.com/bahaullah_stevens_sur
 | Unveiled → and by that | A reference to beauty, an addressee and a question |
 | By that → made to shine | A favor, a blessing, the fire of love, a rod and a hand |
 
-These are genuine differences in what is being said. Reading all three objects as Moses creates a smooth second sense precisely where the original text supplies additional information. Independent readers can ask whether that sense arises naturally from the retained Arabic.
+These are genuine differences in what is being said. Reading all three objects as Moses creates a smooth second sense precisely where the original text supplies additional information. Three [masked Claude Code readings](readers.md) all construed a sentence without seeing the English. All retained uncertainty about “him” or “it”. In the same assessment **17 of 60 jump orders**, including this one, received three votes for a sentence. The resulting language is intelligible under a possible reading. The evidence does not single it out.
 
 ## Why not stop at six?
 
@@ -49,7 +53,7 @@ The next six **unchanged** steps are 100, 4, 60, 1, 30, 1. They give 197, 201, 2
 
 There are recognizable pieces. A singular command is followed by a plural address, and the last word is a conjunction. A fragment can perfectly well end with a conjunction. The difficulty is connecting the pieces *inside* the reading and across the join from the first six. We have no defensible sustained reading yet. Six by itself also falls short of the previously specified eight-word minimum for an initial fragment.
 
-The [two editions](nearby/editions.csv) agree on all twelve selected words. After that they part company. The next step is 70, reaching position 363. The inventory paragraph ends at 318. The [Reference Library paragraph](https://www.bahai.org/r/765819249) continues to 802. The original text continues to 26 selected words in that division. Review [both sequences and their next paragraphs](nearby/sites.csv) with the local command below. No boundary in either edition ends the procedure at six.
+The [two editions](nearby/editions.csv) agree on all twelve selected words. After that they part company. The next step is 70, reaching position 363. The inventory paragraph ends at 318. The [Reference Library paragraph](https://www.bahai.org/r/765819249) continues to 802. The original text continues to 26 selected words in that division. Review [both sequences and their next paragraphs](nearby/sites.csv) with the local command below. No boundary in either edition ends the procedure at six. A [fresh masked assessment of the twelve](library-review/items.csv) marked the six clear and the twelve uncertain. Search for paragraph 765819249, reader birch, item 519.
 
 ## What can be checked independently?
 
