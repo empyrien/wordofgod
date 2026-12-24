@@ -1,0 +1,13 @@
+# What this branch does and where it stops
+
+**No connected new passage emerged here.** Recovering a known word, explaining a distribution or finding a variant in another copy answers a question about a visible passage. These results have no independent standing as evidence of new guidance. The project now prioritizes procedures whose outputs can themselves be read, following the [research protocol](https://github.com/empyrien/wordofgod/blob/research/order-clues/READING.md#what-does-it-say).
+
+## Record at the change of direction
+
+* [Two directions in the Book of Names](paired-directions.md) and the related copying evidence concern explicit enumerations. The count depends on the witness and on what counts as a word.
+* [Masked allocations](division-plan.md), [results](division-results/) and the [comparison with other shares](other-shares-plan.md) concern completing **known** wording. Different readings of one example by one model do not multiply the number of independent examples. See the saved attempts, including missing answers.
+* The [dispatch plan](dispatch-plan.md) specified a catalogue comparison, then a much more demanding search for matching documents. Only the catalogue stage ran here. Among 11,752 entries with sources in the pinned catalogue, 54 including BH00037 share the place, two including BH00037 share the full date, and only BH00037 has both. The other record on that date, BH10050, lacks a place entry. No entry occurred on either adjacent date under the same full-date filter. This proxy fails to identify six companion documents. Missing dates and descriptions limit that inference. The [counts](dispatch-dates/matches.csv), [other records](dispatch-dates/neighbours.csv) and [shelf list](dispatch-dates/shelf.csv) are not evidence that any particular enclosures survive or are absent.
+* For the catalogue name list, the initial substring search for Júd returned an unrelated English “Judge” in BH00047. Requiring a word boundary removed only that row, leaving 56 candidates. Neither the date counts nor the place counts changed. Reproduce with `python3 -B dispatch_dates.py /path/to/collection NEW_DIRECTORY` and compare with [the five files](dispatch-dates/).
+* **Unrun** work includes inspecting the shelf neighbours as a physically delimited consignment and the proposed BH00743 comparison with Júd correspondence. Neither is a negative result. Preserve the plan without extending this search for correspondences.
+
+Counts and predictions apply to the cited records and spellings. This branch is a working archive. It does not replace the reviewed register or the active instructions on the research branch.
