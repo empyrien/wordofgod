@@ -55,7 +55,10 @@ Claude Code was asked for Opus 5.6 at maximum effort. Its local CLI emitted an u
 | Read seventeen isolated endings and twelve controls | 1 | [Isolated readings](tail-answers/terrace.psv) |
 | Read the complete five-term example, its comparison and the next six words separately | 2 | [First example](lists-opus/) |
 | Assess the strongest new list readings in either order and their continuations | 2 | [Independent grammar assessments](lists-grammar/) |
+| Review the distinct seven-word endings alongside control readings | 1 | [Grammar check](orders-grammar/reed.md) |
+| Read three contexts for علم and audit the paired acceptance counts separately | 2 | [Language and arithmetic reviews](orders-consult/) |
+| Compare the two programs for the reverse lookup | 1 | [Code review](orders-consult/coverage.md) |
 
-That is **24 completed assignments** in these studies, including nine composition sessions for 126 proposed openings. Four additional earlier assignments returned no answer, recorded as refusals. They are missing judgments and carry no evidentiary weight. Separate sessions using one model family can share errors. None of these reviews is a substitute for a qualified human reader.
+That is **28 completed assignments** in these studies, including nine composition sessions for 126 proposed openings. The code review reports both Opus 5.6 and 4.8 in its usage metadata. One [additional design request](orders-consult/README.md) returned only a partial proposal. Four additional earlier assignments returned no answer, recorded as refusals. Neither the partial design nor the missing judgments count as evidence. Separate sessions using one model family can share errors. None of these reviews is a substitute for a qualified human reader.
 
 [Compare the first editor](first.md) · [Try common whole-word values](whole-words.md) · [Switch to letter positions](land.md) · [Repeat the calculations](first-reproduce.md)

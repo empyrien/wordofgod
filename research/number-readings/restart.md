@@ -17,7 +17,7 @@ For example, start at **any** occurrence of ظهور. In the source text, take t
 | Seven, including کتاب | 1,584 | 6, 113, 6, 340, 6, 64 | 1 | 0 |
 | Complete nine | 1,313 | 6, 265, 6, 113, 6, 340, 6, 64 | 1 | 0 |
 
-A distance of six selects the sixth following word. There are five intervening words. **No source supplied the first position as a single advance immediately before any of the four matches.** We therefore checked whether a longer series immediately preceding the first internal distance would add exactly to the required starting position. All four led back to word 5 in the supplying record, paragraph 2 word 2. With positive values there can be at most one such start for each occurrence.
+A distance of six selects the sixth following word. There are five intervening words. **No source supplied the first position as a single advance immediately before any of the four matches.** We therefore checked whether a longer series immediately preceding the first internal distance would add exactly to the required starting position. All four led back to word 5 in the supplying record, paragraph 2 word 2. Counting begins before the first word of the destination, four words into the supplying record. The source start is a result of the lookup. With positive values there can be at most one such start for each occurrence.
 
 ## Keep the whole reading visible
 
@@ -36,5 +36,7 @@ Even before we look at a supplying text, the values available to a single letter
 ## Scope of the negative result
 
 The scan includes 651 BB and 11,660 BH records, 6,120,224 words in total. Blank records supply no steps. It preserves duplicate copies and excludes the family of the destination. All four earlier selections, every preceding position and the eighteen following addresses agree in normalized spelling with the Reference Library text. This is a result about these particular strings, editions, value table, forward direction and counting units. It does not exclude other procedures or unknown words.
+
+The [outside code review](orders-consult/coverage.md) raised two checks on shared conventions. The [replay](orders_replay.py) confirms that both implementations agree on the family assignments for all 12,312 records before exclusion and on all 37 letter values. The first implementation rules out the letter readings by checking all possible letter values. The second scans the archived letters directly.
 
 [Coverage](restart-results/coverage.csv) · [All locations and further steps](restart-results/sites.csv) · [Letter possibilities](restart-results/letters.csv) · [Independent table](restart-audit.csv) · [Reproduce or inspect](first-reproduce.md)

@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import argparse
 
-from after import HERE, load, listnums, phrase, h
+from after import HERE, GROUPS, ab, load, listnums, phrase, h
 from after_replay import check
 from land_replay import copy_replies
 from lists import texts
@@ -37,6 +37,14 @@ def show(raw, order=None):
 
 
 def verify(raw, volumes, collection):
+    # The two implementations take their family and letter assignments from different modules.
+    families = {r["pin"]:r["main"] for r in load(HERE.parent/"text-families/components.csv")}
+    with (raw/"records.tsv").open(encoding="utf8") as fh:
+        actual = dict(line.split(None, 2)[:2] for line in fh if line.startswith(("BB", "BH")))
+    assert len(actual) == 12312 and actual == families == {k:v["main"] for k,v in GROUPS.items()}
+    assert [k for k, v in actual.items() if v == restart.PIN] == [restart.PIN]
+    assert len(ab) == 37 and ab == audit_restart.TABLE
+    print("Both tables agree on all 12,312 record assignments and 37 letter values.")
     with TemporaryDirectory(prefix="writings-orders-") as td:
         root = Path(td)
         orders.generate(raw, root/"orders-open", root/"cards")

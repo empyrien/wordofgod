@@ -32,6 +32,8 @@ All three accepted seven-word endings shared **ظهور حقیقت و علم ک�
 
 Among the 60 matched pairs, both versions passed twice, only the ordered version once, only the shuffle twice, and neither version 55 times. The motivating phrase was one of the two pairs in which both passed. The mixed version read **خلق حقیقت میان ظهور علم و کتاب**, with a possible rendering “the creation of truth amid the manifestation of knowledge and the Book.” Its syntax was accepted even though its meaning is less clear.
 
+Set that pair aside and the counts become two of 59 ordered and three of 59 mixed. Only three pairs differ in their decisions. These observations cannot establish equivalence or a benefit from shuffling. [Independent count check](orders-consult/paired.md)
+
 In a separate session Claude read the four seven-word selections that both readers considered at least possible, plus nine controls. It found only the motivating selection clear among the four. It accepted one of three unbroken passages and one of three shuffles of unbroken passages. It gave the other two unbroken passages uncertain ratings. Treat this as a grammatical opinion. The final word was conspicuous throughout. Neither the short cut nor the five-word feature was specified before the earlier readings.
 
 [All judgments](orders-review/grades.csv) · [Agreement and disagreement](orders-review/summary.csv) · [Grammar, item 10](orders-grammar/reed.md) · [Grammar key](orders-grammar/key.csv)
@@ -49,6 +51,8 @@ There are two other exact **علم کتاب** pairs in the normalized BH paragra
 2. In [INBA 8, p. 359, right-hand page, line 6](https://www.datocms-assets.com/74307/1659043788-inba_v008.pdf#page=29), the phrase parallels failing to grasp a single mystery of divine wisdom. [BH00141 ¶2, words 183–184](https://portlandiator.github.io/PI_browser/?id=BH00141&paragraph=2&lang=original)
 
 Both passages support the Persian construction. In context, a letter and a drop illustrate how little has been attained. Neither passage tells the reader to count words. The two records reuse a formula. We do not know that the copies are independent of the inventory witnesses. See [the catalogue for both works](https://bahai-library.com/pdf/p/phelps_loom_reality_2024_1-of-2.pdf#page=20).
+
+A [separate reader of the three original contexts](orders-consult/senses.md) also distinguished the two senses and cautioned that the text does not specify which Book or whether the knowledge is about the Book or contained in it.
 
 Each of the six neighboring word pairs in the proposed reading occurs somewhere in the inventory of Bahá’u’lláh’s Writings. No uninterrupted run of three words from it occurs within any BB or BH paragraph under this normalization. In [BH10748](https://portlandiator.github.io/PI_browser/?id=BH10748&paragraph=1&lang=original), for example, the adjacent words **خلق ظهور** straddle different parts of the sentence. An adjacent pair can recur without expressing the same relationship. Novel wording by itself is weak evidence when words have been taken from distant places.
 
