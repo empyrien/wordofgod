@@ -17,7 +17,7 @@ def assess(label,out):
         who[q["digest"]].append((q["reader"],q["item"]))
     assert len(answers)==sum(map(len,who.values()))
     assert set(who)=={r["digest"]for r in raw}
-    copies=2 if label=="extend"else 1
+    copies=2 if label in ("extend","musk")else 1
     for r in raw:
         a=who[r["digest"]]
         assert len(a)==copies
@@ -119,6 +119,34 @@ def extend(root):
         assert len(a)==2 and a[0]["digest"]==a[1]["digest"]
 
 
+def musk(root):
+    out=root/"after-musk-review"
+    rows=assess("musk",out)
+    # Preserve the votes once per written string and separately by numerical path.
+    sites={x["site"]:x for x in load(HERE/"after-musk/locations.csv")}
+    for x in rows:
+        if x["arm"] in ("actual","rival","mix"):
+            x["path"]=string(listnums(sites[x["source"]]["steps"])[:int(x["length"])-6])
+        else:x["path"]=x["positions"]
+    seen=set();distinct=[]
+    for x in rows:
+        key=x["edition"],x["arm"],x["path"]
+        if key in seen:continue
+        seen.add(key);distinct.append(x)
+    save(out/"review.csv",distinct)
+    table=[]
+    for kind,base in (("origins",rows),("paths",distinct)):
+        for e,n,a in sorted({(x["edition"],x["length"],x["arm"]) for x in base}):
+            group=[x for x in base if (x["edition"],x["length"],x["arm"])==(e,n,a)]
+            z=dict(unit=kind,edition=e,n=n,arm=a,count=len(group),different=len({r["digest"]for r in group}))
+            for field in ("whole","tail"):
+                z[field+"_YY"]=sum(x[field]==x["other_"+field]=="Y" for x in group)
+                z[field+"_both_YU"]=sum("N" not in (x[field],x["other_"+field])for x in group)
+            table.append(z)
+            if kind=="paths" and e=="lib":print(*z.values())
+    save(out/"summary.csv",table)
+
+
 if __name__=="__main__":
     root=Path(sys.argv[1])
-    prefix(root);extend(root)
+    prefix(root);extend(root);musk(root)
