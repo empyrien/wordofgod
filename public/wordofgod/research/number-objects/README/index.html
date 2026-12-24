@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/number-objects/README/">
+<meta name="description" content="See whose words Bahá’u’lláh works on where he gives a word’s number value with «عدد»: his own, or numbers the Báb set.">
+<title>Whose words Bahá’u’lláh counts by number · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Whose words Bahá’u’lláh counts by number</h1>
+<p><strong>Result.</strong> Where Bahá’u’lláh writes «عدد», “number”, beside a word and works with its value, the word is usually his own. Two blind readers agreed on 65 number steps in 168 passages, and 11 of them are on words of the Báb (share .17, one-sided 95% upper bound .27, p = .0025 for a share below a third, Holm .005). So the Báb’s words are not a usual object here either. All eleven are numbers that the Báb set himself: al-Mustagháth as 2001, the Váḥid as 19, the nine between al-Qá’im and al-Qayyúm, the years of «الغريس», and the end of his temples at al-Mustaghíth. None brings out a word that the Báb did not state. This completes the <a href="../../letter-objects/README/">letter-objects study</a>, whose frame caught named letters only, and confirms its prediction. <a href="../protocol/">Protocol</a> · <a href="../reader-instructions/">Reader instructions</a></p>
+<h2>Why this was asked</h2>
+<p>The letter-objects study read all 546 passages where Bahá’u’lláh names a letter and found that the Báb’s words were 6 of 86 letter steps. It left out number values given without a letter’s name, “such as «عدد» before a word”, and predicted what they would show: numbers the Báb set himself. If Bahá’u’lláh used a reading rule of the Báb’s to draw something from the Báb’s words, the numbers he takes from them are one place where it should show.</p>
+<h2>What was done</h2>
+<p>The <a href="../protocol/">protocol</a> was written and hashed (<a href="../frozen.sha256"><code>frozen.sha256</code></a>) before any passage was drawn. Only the size of the frame was known: 246 cue words in 137 texts.</p>
+<ul>
+<li><strong>Frame.</strong> In all 11,661 texts of Bahá’u’lláh in the pinned Partial Inventory collection, every form of «عدد» (عدد, بعدد, العدد, عدده …), «ابجد» and «حساب الجمل», with 12 words before and 25 after, merged where they overlap. Thirteen passages that overlap the letter-meanings frame were left out, as already read. <strong>168 passages in 133 texts</strong> remain, and all were read. <a href="../extract.py"><code>extract.py</code></a> · <a href="../places.csv"><code>places.csv</code></a></li>
+<li><strong>Test 1, by machine.</strong> Do these passages share a run of five or more words with a text of the Báb more often than other windows of the same texts? The matcher and chance model are those of the letter-objects study. <a href="../test1.json"><code>test1.json</code></a></li>
+<li><strong>Test 2, by readers.</strong> Four reading sheets of 42 passages, each read by two fresh model readers (Claude Opus 5.5) who were not told the author, the question or that the Báb was of interest. For each passage they said whether the writer works with the number value of a particular word, which word, what number, and whose word it is. <a href="../readers-A.jsonl"><code>readers-A.jsonl</code></a> · <a href="../readers-B.jsonl"><code>readers-B.jsonl</code></a> · <a href="../score.py"><code>score.py</code></a> · <a href="../codes.csv"><code>codes.csv</code></a> · <a href="../result.json"><code>result.json</code></a></li>
+</ul>
+<h2>Results</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right"></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Passages read</td>
+<td align="right">168</td>
+</tr>
+<tr>
+<td>Steps, reader A / reader B</td>
+<td align="right">66 / 65</td>
+</tr>
+<tr>
+<td>Agreed steps</td>
+<td align="right">65</td>
+</tr>
+<tr>
+<td>Agreed source: writer’s own (W)</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td>Agreed source: the Báb (A)</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td>Agreed source: Qur’an / names / cannot tell</td>
+<td align="right">2 / 2 / 1</td>
+</tr>
+<tr>
+<td>Readers disagree on source</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>Kappa, step / source</td>
+<td align="right">.99 / .89</td>
+</tr>
+</tbody></table></div>
+<p><strong>Test 2.</strong> 11 of 65, share .17, upper bound .27 against a third. Decision fixed in advance: <strong>not a usual object</strong>. Binomial p = .0025, Holm .005.</p>
+<p><strong>Test 1.</strong> 15 of 165 testable passages touch a match with the Báb, against 9.9 expected (p = .054, Holm .054). Not shown to be more than chance. Five of the agreed steps touch a match; four of them are quotations of the Báb on his numbers, and one is the House of Justice “to the number of Bahá” in the <em>Aqdas</em>.</p>
+<p><strong>What his own numbers are.</strong> Of the 46 steps on Bahá’u’lláh’s own words, 23 give the number nine: the Most Great Name, or Bahá, by its value. Others are the value of a divine name chosen to match a count, such as Wahháb or Javád for 14, and the Váḥid for 19 as a unit of his own sentences. These are open statements of a number, not a reading of hidden words.</p>
+<h2>The prediction</h2>
+<p>The letter-objects study predicted that a frame of numbers would find, on the Báb’s side, “numbers he set himself”. I read all eleven agreed steps with source A (<a href="../checks.csv"><code>checks.csv</code></a>). Each is a number the Báb stated:</p>
+<ul>
+<li><strong>al-Mustagháth, 2001</strong>, as the most guests at one gathering, the gifts to believers and the lamps before him (BH00004 ¶608, BH04609 ¶1, BH00830 ¶6).</li>
+<li><strong>al-Mustaghíth</strong> as the end of the Báb’s series of temples, beyond which no divine name has a greater number (BH00132 ¶¶18, 26, 31). This is the same scheme as one of the six letter-object steps.</li>
+<li><strong>The Váḥid, 19</strong>, in the Báb’s ordinance on crystal (BH00004 ¶608) and in Bahá’u’lláh’s own sentence on the Bayán (BH00004 ¶532).</li>
+<li><strong>Nine between al-Qá’im and al-Qayyúm</strong>, and between a‘ẓam and ‘aẓím, quoted from the Báb (BH00004 ¶224, BH00060 ¶33).</li>
+<li><strong>«عدد الغريس»</strong>, the years given to the Qur’an (BH00004 ¶346). The Báb writes this phrase in the Book of Names, BB00003 ¶¶3986, 4150 and 4262. The readers differ on its value, 1260 or 1270.</li>
+</ul>
+<p>The prediction holds at 11 of 11. In none of them does Bahá’u’lláh take a number from the Báb’s words that the Báb did not give.</p>
+<h2>Where I differ from the readers</h2>
+<p>The decision uses the readers’ codes. I would add four places to A: the person whose name equals Nabíl (BH06472 ¶15, A and N), the eleven lines of the Báb’s temples that equal هو and بهّاج (BH00132 ¶¶26, 28, A and W), and the Báb’s eight Váḥids for Quddús (BH00006 ¶209, which one reader did not take as a step). With these, the count is 15 of 66, upper bound .33, still just below a third (p = .04). The decision would not change, but it would be close. All four are again numbers the Báb stated.</p>
+<h2>The article</h2>
+<p>The <a href="../../article-rule/README/">article rule</a> found that the Báb gives a word’s number without «ال». Among the agreed steps, four objects written with the article have a number that can be checked: البهاء (9), الحبّ (10), المستغاث (2001) and النبيل (92). All four fit the word without the article. This is a count and not a test, and in all four the number is a well-known one.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>One cue word.</strong> The frame catches «عدد», «ابجد» and «حساب الجمل». A value given without any of them, such as “X, which is Y” where both have one value, is outside it.</li>
+<li><strong>Overlap with the earlier frame.</strong> Thirteen passages near a named letter were left out, as already read. Some number steps may be in them; the letter-objects study counted those.</li>
+<li><strong>Few texts.</strong> The eleven steps on the Báb’s words come from five texts, six of them from the <em>Kitáb-i-Badí‘</em> (BH00004) and three from one tablet on the temples (BH00132). They are closer to five witnesses than to eleven.</li>
+<li><strong>Model readers.</strong> All readers and the investigator are the same model, Claude Opus 5.5. No person who reads Arabic and Persian has checked the codes.</li>
+<li><strong>Typed texts only.</strong> No manuscript was read. The value of «الغريس» depends on its spelling, which the typed texts give with ي.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>The <em>Kitáb-i-Badí‘</em> gives six of the eleven steps. Its manuscript would settle «الغريس» or «الغرس» at ¶346. <em>Added 15 December 2026:</em> a <a href="../../badi-print/README/">printed edition</a> has the typed words at all six steps, and spells «غریس» with yá’ (1270), with the editors’ figure 1260 beside it. The Báb gives the same moment as 1260 of the Hijra and 1270 from the Call, so both readers’ values fit. The manuscript has still not been read.</li>
+<li>A frame for values given with no cue word would need a different method: pairs of words with equal value that the text sets side by side. It should be tried on passages with a known answer first.</li>
+<li>The question of whose words Bahá’u’lláh takes apart by letters or numbers need not be asked again of this collection. Both frames give the same answer.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>, and <code>QURAN_JSON</code> the file used in the <a href="../../changed-word-reading/README/">changed-word study</a>.</p>
+<pre><code>python3 extract.py COLLECTION QURAN_JSON --write FOLDER
+python3 score.py
+</code></pre>
+<p><code>extract.py</code> prints test 1 and writes the four reading sheets to <code>FOLDER</code>. <code>score.py</code> reads the two reader files and writes <code>codes.csv</code> and <code>result.json</code>.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

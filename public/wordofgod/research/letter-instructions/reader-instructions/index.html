@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-instructions/reader-instructions/">
+<meta name="description" content="The instructions for judging whether a text tells somebody to do something with letters or numbers.">
+<title>Instructions for the readers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions for the readers</h1>
+<p>You get places from Arabic and Persian religious texts. Vowel marks and punctuation have been removed. In each, one word stands between ⟦ ⟧. Decide for each place whether the writer tells or invites somebody to do something with <strong>letters or numbers</strong>, and copy what he says about it. Judge each place by itself, from the Arabic or Persian. Do not look the text up. Use no other file. Do not judge by a script: read each place.</p>
+<p>Write one JSON object per line, with these keys.</p>
+<ul>
+<li><code>id</code></li>
+<li><code>instruction</code>: <code>yes</code> if the reader or somebody else is told, invited or shown by a conditional (“if you take … you get”) to carry out a step with the letters, dots or number values of a word, name or text: to take, count, add, drop, multiply, change, reorder or join them. <code>writer</code> if the writer only says that he himself or God has done such a step. <code>no</code> otherwise: for example “look at the point of the Bayán” as praise, “first” in “the first letter” as a title of a person, writing a copy or a talisman without any step on letters, or an ordinary count of people, days or prayers. <code>unsure</code> if you cannot tell.</li>
+</ul>
+<p>For <code>yes</code>, <code>writer</code> and <code>unsure</code> also give:</p>
+<ul>
+<li><code>source</code>: what the letters or numbers are taken from. <code>word</code> (one name, word or short phrase that he names), <code>passage</code> (a verse, chapter, prayer or text, or every word or line of one), <code>alphabet</code> (the letters or numbers as such), <code>person</code> (the name of the user or of someone not named), or <code>none</code>.</li>
+<li><code>source_words</code>: the words, copied exactly, that name it. Empty if none.</li>
+<li><code>steps</code>: the steps in order, in short English.</li>
+<li><code>result</code>: <code>stated</code> if the outcome is given here, <code>hinted</code>, or <code>open</code> if it is left to the reader.</li>
+<li><code>result_words</code>: the words, copied exactly, that give it. Empty if none.</li>
+<li><code>reach</code>: <code>general</code> if he says or clearly implies that the step works on other words or texts too, <code>single</code> if it is only for this one.</li>
+<li><code>purpose</code>: <code>meaning</code> (to show what a word or text means), <code>name</code> (to find or prove a name or person), <code>date</code>, <code>talisman</code> (for protection, healing or a wish), <code>law</code> (shares, sums of money, times), or <code>other</code>.</li>
+<li><code>quote</code>: up to 15 words, copied exactly, that show the instruction.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

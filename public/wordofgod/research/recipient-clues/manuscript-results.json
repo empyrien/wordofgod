@@ -1,0 +1,27 @@
+{
+ "silent": {
+  "places": 22,
+  "found": 22,
+  "verdicts": {
+   "heading without a name": 1,
+   "hit": 1,
+   "miss": 2,
+   "no heading": 18
+  },
+  "named": 3,
+  "hits": 1
+ },
+ "control": {
+  "places": 12,
+  "found": 11,
+  "verdicts": {
+   "hit": 6,
+   "name code": 2,
+   "no heading": 3,
+   "not found": 1
+  },
+  "named": 6,
+  "hits": 6,
+  "named_sharing_a_name_with_catalogue": 6
+ }
+}

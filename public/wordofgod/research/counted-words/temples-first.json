@@ -1,0 +1,2595 @@
+{
+ "cells": 203,
+ "word_has_number": 135,
+ "unaligned": [],
+ "one_prediction": 2,
+ "with_second": 1,
+ "confirmed": 1,
+ "faulty": [
+  {
+   "row": 2,
+   "column": 7,
+   "word": "مسك",
+   "number": 130,
+   "value": 120,
+   "second": "ماسك",
+   "second_value": 121,
+   "predicted": []
+  },
+  {
+   "row": 2,
+   "column": 10,
+   "word": "نافس",
+   "number": 192,
+   "value": 191,
+   "second": "فانس",
+   "second_value": 191,
+   "predicted": []
+  },
+  {
+   "row": 3,
+   "column": 2,
+   "word": "عفد",
+   "number": 174,
+   "value": 154,
+   "second": "عقد",
+   "second_value": 174,
+   "predicted": [
+    "عقد"
+   ]
+  },
+  {
+   "row": 3,
+   "column": 4,
+   "word": "مكين",
+   "number": 130,
+   "value": 120,
+   "second": "مكبر",
+   "second_value": 262,
+   "predicted": []
+  },
+  {
+   "row": 4,
+   "column": 1,
+   "word": "بقي",
+   "number": 113,
+   "value": 112,
+   "second": "بقي",
+   "second_value": 112,
+   "predicted": []
+  },
+  {
+   "row": 5,
+   "column": 5,
+   "word": "صفر",
+   "number": 180,
+   "value": 370,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 6,
+   "column": 5,
+   "word": "رائي",
+   "number": 212,
+   "value": 221,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 6,
+   "column": 8,
+   "word": "كتيب",
+   "number": 442,
+   "value": 432,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 1,
+   "word": "صادق",
+   "number": 196,
+   "value": 195,
+   "second": "صارف",
+   "second_value": 371,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 5,
+   "word": "مرهب",
+   "number": 248,
+   "value": 247,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 10,
+   "word": "زكان",
+   "number": 671,
+   "value": 78,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 2,
+   "word": "موتحر",
+   "number": 464,
+   "value": 654,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 6,
+   "word": "فروق",
+   "number": 384,
+   "value": 386,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 10,
+   "word": "ينبوز",
+   "number": 768,
+   "value": 75,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 9,
+   "column": 2,
+   "word": "شيهولا",
+   "number": 521,
+   "value": 352,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 9,
+   "column": 9,
+   "word": "ذهبان",
+   "number": 756,
+   "value": 758,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 1,
+   "word": "رازق",
+   "number": 391,
+   "value": 308,
+   "second": "رازق",
+   "second_value": 308,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 2,
+   "word": "خازل",
+   "number": 440,
+   "value": 638,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 4,
+   "word": "مكشف",
+   "number": 638,
+   "value": 440,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 5,
+   "word": "شافي",
+   "number": 308,
+   "value": 391,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 1,
+   "word": "مصور",
+   "number": 428,
+   "value": 336,
+   "second": "مصور",
+   "second_value": 336,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 2,
+   "word": "خفوي",
+   "number": 480,
+   "value": 696,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 3,
+   "word": "فارق",
+   "number": 384,
+   "value": 381,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 4,
+   "word": "متم",
+   "number": 696,
+   "value": 480,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 5,
+   "word": "كتوب",
+   "number": 336,
+   "value": 428,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 8,
+   "word": "متكاتب",
+   "number": 864,
+   "value": 863,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 10,
+   "word": "ناظر",
+   "number": 1152,
+   "value": 1151,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 1,
+   "word": "يفوع",
+   "number": 463,
+   "value": 166,
+   "second": "ريفوع",
+   "second_value": 366,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 2,
+   "word": "نابذ",
+   "number": 520,
+   "value": 753,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 3,
+   "word": "كيشوف",
+   "number": 316,
+   "value": 416,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 4,
+   "word": "شكر",
+   "number": 754,
+   "value": 520,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 5,
+   "word": "مكاتب",
+   "number": 3641,
+   "value": 463,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 6,
+   "word": "تبوح",
+   "number": 424,
+   "value": 416,
+   "second": null,
+   "second_value": null,
+   "predicted": [
+    "تيوح"
+   ]
+  },
+  {
+   "row": 13,
+   "column": 7,
+   "word": "سنفر",
+   "number": 800,
+   "value": 390,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 10,
+   "word": "مرغوب",
+   "number": 1348,
+   "value": 1248,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 11,
+   "word": "مستذرء",
+   "number": 1404,
+   "value": 1401,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 1,
+   "word": "نصران",
+   "number": 500,
+   "value": 391,
+   "second": "نصران",
+   "second_value": 391,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 2,
+   "word": "خبير",
+   "number": 560,
+   "value": 812,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 4,
+   "word": "ثني",
+   "number": 812,
+   "value": 560,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 5,
+   "word": "متين",
+   "number": 392,
+   "value": 500,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 6,
+   "word": "متبلر",
+   "number": 673,
+   "value": 672,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 1,
+   "word": "كتب",
+   "number": 540,
+   "value": 422,
+   "second": "كتب",
+   "second_value": 422,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 2,
+   "word": "خرع",
+   "number": 600,
+   "value": 870,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 4,
+   "word": "متمتع",
+   "number": 930,
+   "value": 950,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 5,
+   "word": "شيكور",
+   "number": 720,
+   "value": 536,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 7,
+   "word": "ذكر",
+   "number": 930,
+   "value": 920,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 8,
+   "word": "فرنس",
+   "number": 1080,
+   "value": 390,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 9,
+   "word": "غريس",
+   "number": 1370,
+   "value": 1270,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 11,
+   "word": "مستظهر",
+   "number": 1620,
+   "value": 1605,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 1,
+   "word": "حتم",
+   "number": 572,
+   "value": 448,
+   "second": "حتم",
+   "second_value": 448,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 2,
+   "word": "ذكور",
+   "number": 640,
+   "value": 926,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 4,
+   "word": "مشرق",
+   "number": 926,
+   "value": 640,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 5,
+   "word": "بعث",
+   "number": 448,
+   "value": 572,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 6,
+   "word": "حينئذ",
+   "number": 768,
+   "value": 778,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 11,
+   "word": "متغفر",
+   "number": 1728,
+   "value": 1720,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 1,
+   "word": "سيرور",
+   "number": 608,
+   "value": 476,
+   "second": "سيروي",
+   "second_value": 286,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 2,
+   "word": "وعيظ",
+   "number": 680,
+   "value": 986,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 4,
+   "word": "ترف",
+   "number": 986,
+   "value": 680,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 5,
+   "word": "رتح",
+   "number": 476,
+   "value": 608,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 1,
+   "word": "رشد",
+   "number": 644,
+   "value": 504,
+   "second": "رشد",
+   "second_value": 504,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 2,
+   "word": "مضرب",
+   "number": 720,
+   "value": 1042,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 4,
+   "word": "خليف",
+   "number": 1042,
+   "value": 720,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 5,
+   "word": "دخيل",
+   "number": 504,
+   "value": 644,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 8,
+   "word": "تيروع",
+   "number": 1296,
+   "value": 686,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 1,
+   "word": "قاتل",
+   "number": 680,
+   "value": 531,
+   "second": "فاتل",
+   "second_value": 511,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 2,
+   "word": "مسترت",
+   "number": 760,
+   "value": 1100,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 4,
+   "word": "مخلص",
+   "number": 1102,
+   "value": 760,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 5,
+   "word": "ترف",
+   "number": 531,
+   "value": 680,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  }
+ ],
+ "all": [
+  {
+   "row": 1,
+   "column": 1,
+   "word": "وحيد",
+   "number": 28,
+   "value": 28,
+   "second": "اوحيد",
+   "second_value": 29
+  },
+  {
+   "row": 1,
+   "column": 2,
+   "word": "محبوب",
+   "number": 58,
+   "value": 58,
+   "second": "محبوب",
+   "second_value": 58
+  },
+  {
+   "row": 1,
+   "column": 3,
+   "word": "بيدوي",
+   "number": 32,
+   "value": 32,
+   "second": "بيدوي",
+   "second_value": 32
+  },
+  {
+   "row": 1,
+   "column": 4,
+   "word": "جزل",
+   "number": 40,
+   "value": 40,
+   "second": "جزل",
+   "second_value": 40
+  },
+  {
+   "row": 1,
+   "column": 5,
+   "word": "اله",
+   "number": 36,
+   "value": 36,
+   "second": "اله",
+   "second_value": 36
+  },
+  {
+   "row": 1,
+   "column": 6,
+   "word": "ليوب",
+   "number": 48,
+   "value": 48,
+   "second": "ماجد",
+   "second_value": 48
+  },
+  {
+   "row": 1,
+   "column": 7,
+   "word": "دويم",
+   "number": 60,
+   "value": 60,
+   "second": "ه ش",
+   "second_value": 305
+  },
+  {
+   "row": 1,
+   "column": 8,
+   "word": "بساط",
+   "number": 72,
+   "value": 72,
+   "second": "باسط",
+   "second_value": 72
+  },
+  {
+   "row": 1,
+   "column": 9,
+   "word": "عزز",
+   "number": 84,
+   "value": 84,
+   "second": "وازع",
+   "second_value": 84
+  },
+  {
+   "row": 1,
+   "column": 10,
+   "word": "ملوك",
+   "number": 96,
+   "value": 96,
+   "second": "ملوك",
+   "second_value": 96
+  },
+  {
+   "row": 1,
+   "column": 11,
+   "word": "حق",
+   "number": 108,
+   "value": 108,
+   "second": "حق",
+   "second_value": 108
+  },
+  {
+   "row": 2,
+   "column": 1,
+   "word": "هالك",
+   "number": 56,
+   "value": 56,
+   "second": "هالك",
+   "second_value": 56
+  },
+  {
+   "row": 2,
+   "column": 2,
+   "word": "قوي",
+   "number": 116,
+   "value": 116,
+   "second": "قوي",
+   "second_value": 116
+  },
+  {
+   "row": 2,
+   "column": 3,
+   "word": "دين",
+   "number": 64,
+   "value": 64,
+   "second": "دين",
+   "second_value": 64
+  },
+  {
+   "row": 2,
+   "column": 4,
+   "word": "حسيب",
+   "number": 80,
+   "value": 80,
+   "second": "حسيب",
+   "second_value": 80
+  },
+  {
+   "row": 2,
+   "column": 5,
+   "word": "باسط",
+   "number": 72,
+   "value": 72,
+   "second": "باسط",
+   "second_value": 72
+  },
+  {
+   "row": 2,
+   "column": 6,
+   "word": "وفي",
+   "number": 96,
+   "value": 96,
+   "second": "ولي",
+   "second_value": 46
+  },
+  {
+   "row": 2,
+   "column": 7,
+   "word": "مسك",
+   "number": 130,
+   "value": 120,
+   "second": "ماسك",
+   "second_value": 121,
+   "predicted": []
+  },
+  {
+   "row": 2,
+   "column": 8,
+   "word": "صميد",
+   "number": 144,
+   "value": 144,
+   "second": "حميد",
+   "second_value": 62
+  },
+  {
+   "row": 2,
+   "column": 9,
+   "word": "حفف",
+   "number": 168,
+   "value": 168,
+   "second": "حافف",
+   "second_value": 169
+  },
+  {
+   "row": 2,
+   "column": 10,
+   "word": "نافس",
+   "number": 192,
+   "value": 191,
+   "second": "فانس",
+   "second_value": 191,
+   "predicted": []
+  },
+  {
+   "row": 2,
+   "column": 11,
+   "word": "طرز",
+   "number": 216,
+   "value": 216,
+   "second": "خارف",
+   "second_value": 881
+  },
+  {
+   "row": 3,
+   "column": 1,
+   "word": "مديل",
+   "number": 84,
+   "value": 84,
+   "second": "مديل",
+   "second_value": 84
+  },
+  {
+   "row": 3,
+   "column": 2,
+   "word": "عفد",
+   "number": 174,
+   "value": 154,
+   "second": "عقد",
+   "second_value": 174,
+   "predicted": [
+    "عقد"
+   ]
+  },
+  {
+   "row": 3,
+   "column": 3,
+   "word": "وفي",
+   "number": 96,
+   "value": 96,
+   "second": "وازع",
+   "second_value": 84
+  },
+  {
+   "row": 3,
+   "column": 4,
+   "word": "مكين",
+   "number": 130,
+   "value": 120,
+   "second": "مكبر",
+   "second_value": 262,
+   "predicted": []
+  },
+  {
+   "row": 3,
+   "column": 5,
+   "word": "عدل",
+   "number": 104,
+   "value": 104,
+   "second": "هدا",
+   "second_value": 10
+  },
+  {
+   "row": 3,
+   "column": 6,
+   "word": "مدق",
+   "number": 144,
+   "value": 144,
+   "second": "مدف",
+   "second_value": 124
+  },
+  {
+   "row": 3,
+   "column": 7,
+   "word": "منيف",
+   "number": 180,
+   "value": 180,
+   "second": "منيف",
+   "second_value": 180
+  },
+  {
+   "row": 3,
+   "column": 8,
+   "word": "حارز",
+   "number": 216,
+   "value": 216,
+   "second": "حارز",
+   "second_value": 216
+  },
+  {
+   "row": 3,
+   "column": 9,
+   "word": "مبير",
+   "number": 252,
+   "value": 252,
+   "second": "مبير",
+   "second_value": 252
+  },
+  {
+   "row": 3,
+   "column": 10,
+   "word": "فرح",
+   "number": 288,
+   "value": 288,
+   "second": "فرح",
+   "second_value": 288
+  },
+  {
+   "row": 3,
+   "column": 11,
+   "word": "شيدود",
+   "number": 324,
+   "value": 324,
+   "second": "شيدور",
+   "second_value": 520
+  },
+  {
+   "row": 4,
+   "column": 1,
+   "word": "بقي",
+   "number": 113,
+   "value": 112,
+   "second": "بقي",
+   "second_value": 112,
+   "predicted": []
+  },
+  {
+   "row": 4,
+   "column": 2,
+   "word": "كبير",
+   "number": 232,
+   "value": 232,
+   "second": "كبير",
+   "second_value": 232
+  },
+  {
+   "row": 4,
+   "column": 3,
+   "word": "نازع",
+   "number": 128,
+   "value": 128,
+   "second": "فازع",
+   "second_value": 158
+  },
+  {
+   "row": 4,
+   "column": 4,
+   "word": "نعم",
+   "number": 160,
+   "value": 160,
+   "second": "نعم",
+   "second_value": 160
+  },
+  {
+   "row": 4,
+   "column": 5,
+   "word": "قدم",
+   "number": 144,
+   "value": 144,
+   "second": "علم",
+   "second_value": 140
+  },
+  {
+   "row": 4,
+   "column": 6,
+   "word": "قصب",
+   "number": 192,
+   "value": 192,
+   "second": "قصب",
+   "second_value": 192
+  },
+  {
+   "row": 4,
+   "column": 7,
+   "word": "قصيم",
+   "number": 240,
+   "value": 240,
+   "second": "قرفصم",
+   "second_value": 510
+  },
+  {
+   "row": 4,
+   "column": 8,
+   "word": "فرح",
+   "number": 288,
+   "value": 288,
+   "second": "فرح",
+   "second_value": 288
+  },
+  {
+   "row": 4,
+   "column": 9,
+   "word": "مصور",
+   "number": 336,
+   "value": 336,
+   "second": "مصور",
+   "second_value": 336
+  },
+  {
+   "row": 4,
+   "column": 10,
+   "word": "فارق",
+   "number": 381,
+   "value": 381,
+   "second": "فارف",
+   "second_value": 361
+  },
+  {
+   "row": 4,
+   "column": 11,
+   "word": "كتيب",
+   "number": 432,
+   "value": 432,
+   "second": "كتيب",
+   "second_value": 432
+  },
+  {
+   "row": 5,
+   "column": 1,
+   "word": "علم",
+   "number": 140,
+   "value": 140,
+   "second": "عليم",
+   "second_value": 150
+  },
+  {
+   "row": 5,
+   "column": 2,
+   "word": "فرود",
+   "number": 290,
+   "value": 290,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 3,
+   "word": "قيدوم",
+   "number": 160,
+   "value": 160,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 4,
+   "word": "منعم",
+   "number": 200,
+   "value": 200,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 5,
+   "word": "صفر",
+   "number": 180,
+   "value": 370,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 5,
+   "column": 6,
+   "word": "قصيم",
+   "number": 240,
+   "value": 240,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 7,
+   "word": "منير",
+   "number": 300,
+   "value": 300,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 8,
+   "word": "رفيع",
+   "number": 360,
+   "value": 360,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 9,
+   "word": "مفرق",
+   "number": 420,
+   "value": 420,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 10,
+   "word": "تمم",
+   "number": 480,
+   "value": 480,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 5,
+   "column": 11,
+   "word": "مقت",
+   "number": 540,
+   "value": 540,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 1,
+   "word": "قبوس",
+   "number": 168,
+   "value": 168,
+   "second": "قيوس",
+   "second_value": 176
+  },
+  {
+   "row": 6,
+   "column": 2,
+   "word": "مرازق",
+   "number": 348,
+   "value": 348,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 3,
+   "word": "قصب",
+   "number": 192,
+   "value": 192,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 4,
+   "word": "قصيم",
+   "number": 240,
+   "value": 240,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 5,
+   "word": "رائي",
+   "number": 212,
+   "value": 221,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 6,
+   "column": 6,
+   "word": "فرح",
+   "number": 288,
+   "value": 288,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 7,
+   "word": "رفيع",
+   "number": 360,
+   "value": 360,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 8,
+   "word": "كتيب",
+   "number": 442,
+   "value": 432,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 6,
+   "column": 9,
+   "word": "رشد",
+   "number": 504,
+   "value": 504,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 10,
+   "word": "شروع",
+   "number": 576,
+   "value": 576,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 6,
+   "column": 11,
+   "word": "مرتح",
+   "number": 648,
+   "value": 648,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 1,
+   "word": "صادق",
+   "number": 196,
+   "value": 195,
+   "second": "صارف",
+   "second_value": 371,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 2,
+   "word": "كشوف",
+   "number": 406,
+   "value": 406,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 3,
+   "word": "كرد",
+   "number": 224,
+   "value": 224,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 4,
+   "word": "قصص",
+   "number": 280,
+   "value": 280,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 5,
+   "word": "مرهب",
+   "number": 248,
+   "value": 247,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 6,
+   "word": "مصور",
+   "number": 336,
+   "value": 336,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 7,
+   "word": "مكشف",
+   "number": 440,
+   "value": 440,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 8,
+   "word": "رشد",
+   "number": 504,
+   "value": 504,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 9,
+   "word": "بيعوث",
+   "number": 588,
+   "value": 588,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 7,
+   "column": 10,
+   "word": "زكان",
+   "number": 671,
+   "value": 78,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 7,
+   "column": 11,
+   "word": "جذبان",
+   "number": 756,
+   "value": 756,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 1,
+   "word": "ريدود",
+   "number": 224,
+   "value": 224,
+   "second": "ريدور",
+   "second_value": 420
+  },
+  {
+   "row": 8,
+   "column": 2,
+   "word": "موتحر",
+   "number": 464,
+   "value": 654,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 3,
+   "word": "نور",
+   "number": 256,
+   "value": 256,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 4,
+   "word": "مرعي",
+   "number": 320,
+   "value": 320,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 5,
+   "word": "فاجر",
+   "number": 284,
+   "value": 284,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 6,
+   "word": "فروق",
+   "number": 384,
+   "value": 386,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 7,
+   "word": "متين",
+   "number": 500,
+   "value": 500,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 8,
+   "word": "عتوق",
+   "number": 576,
+   "value": 576,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 9,
+   "word": "ساخط",
+   "number": 670,
+   "value": 670,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 8,
+   "column": 10,
+   "word": "ينبوز",
+   "number": 768,
+   "value": 75,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 8,
+   "column": 11,
+   "word": "ساخر",
+   "number": 861,
+   "value": 861,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 1,
+   "word": "مبير",
+   "number": 252,
+   "value": 252,
+   "second": "مبير",
+   "second_value": 252
+  },
+  {
+   "row": 9,
+   "column": 2,
+   "word": "شيهولا",
+   "number": 521,
+   "value": 352,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 9,
+   "column": 3,
+   "word": "فرح",
+   "number": 288,
+   "value": 288,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 4,
+   "word": "رفيع",
+   "number": 360,
+   "value": 360,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 5,
+   "word": "قيدور",
+   "number": 320,
+   "value": 320,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 6,
+   "word": "كتيب",
+   "number": 432,
+   "value": 432,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 7,
+   "word": "ثني",
+   "number": 560,
+   "value": 560,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 8,
+   "word": "مرتح",
+   "number": 648,
+   "value": 648,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 9,
+   "word": "ذهبان",
+   "number": 756,
+   "value": 758,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 9,
+   "column": 10,
+   "word": "متكاتب",
+   "number": 863,
+   "value": 863,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 9,
+   "column": 11,
+   "word": "وعظ",
+   "number": 976,
+   "value": 976,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 10,
+   "column": 1,
+   "word": "قصمان",
+   "number": 281,
+   "value": 281,
+   "second": "قصمان",
+   "second_value": 281
+  },
+  {
+   "row": 10,
+   "column": 2,
+   "word": "شرف",
+   "number": 580,
+   "value": 580,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 10,
+   "column": 3,
+   "word": "قيدور",
+   "number": 320,
+   "value": 320,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 10,
+   "column": 4,
+   "word": "كشف",
+   "number": 400,
+   "value": 400,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 10,
+   "column": 5,
+   "word": "ناشد",
+   "number": 355,
+   "value": 355,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 1,
+   "word": "رازق",
+   "number": 391,
+   "value": 308,
+   "second": "رازق",
+   "second_value": 308,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 2,
+   "word": "خازل",
+   "number": 440,
+   "value": 638,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 3,
+   "word": "مبطش",
+   "number": 351,
+   "value": 351,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 4,
+   "word": "مكشف",
+   "number": 638,
+   "value": 440,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 5,
+   "word": "شافي",
+   "number": 308,
+   "value": 391,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 11,
+   "column": 6,
+   "word": "مفتح",
+   "number": 528,
+   "value": 528,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 7,
+   "word": "ترف",
+   "number": 680,
+   "value": 680,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 8,
+   "word": "مستبصر",
+   "number": 792,
+   "value": 792,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 9,
+   "word": "ذاكر",
+   "number": 921,
+   "value": 921,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 10,
+   "word": "رضوان",
+   "number": 1057,
+   "value": 1057,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 11,
+   "column": 11,
+   "word": "منظر",
+   "number": 1190,
+   "value": 1190,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 12,
+   "column": 1,
+   "word": "مصور",
+   "number": 428,
+   "value": 336,
+   "second": "مصور",
+   "second_value": 336,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 2,
+   "word": "خفوي",
+   "number": 480,
+   "value": 696,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 3,
+   "word": "فارق",
+   "number": 384,
+   "value": 381,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 4,
+   "word": "متم",
+   "number": 696,
+   "value": 480,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 5,
+   "word": "كتوب",
+   "number": 336,
+   "value": 428,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 6,
+   "word": "عتوق",
+   "number": 576,
+   "value": 576,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 12,
+   "column": 7,
+   "word": "خليق",
+   "number": 740,
+   "value": 740,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 12,
+   "column": 8,
+   "word": "متكاتب",
+   "number": 864,
+   "value": 863,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 9,
+   "word": "ضروب",
+   "number": 1008,
+   "value": 1008,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 12,
+   "column": 10,
+   "word": "ناظر",
+   "number": 1152,
+   "value": 1151,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 12,
+   "column": 11,
+   "word": "غيفور",
+   "number": 1296,
+   "value": 1296,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 13,
+   "column": 1,
+   "word": "يفوع",
+   "number": 463,
+   "value": 166,
+   "second": "ريفوع",
+   "second_value": 366,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 2,
+   "word": "نابذ",
+   "number": 520,
+   "value": 753,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 3,
+   "word": "كيشوف",
+   "number": 316,
+   "value": 416,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 4,
+   "word": "شكر",
+   "number": 754,
+   "value": 520,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 5,
+   "word": "مكاتب",
+   "number": 3641,
+   "value": 463,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 6,
+   "word": "تبوح",
+   "number": 424,
+   "value": 416,
+   "second": null,
+   "second_value": null,
+   "predicted": [
+    "تيوح"
+   ]
+  },
+  {
+   "row": 13,
+   "column": 7,
+   "word": "سنفر",
+   "number": 800,
+   "value": 390,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 8,
+   "word": "مصروخ",
+   "number": 936,
+   "value": 936,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 13,
+   "column": 9,
+   "word": "ختمان",
+   "number": 1091,
+   "value": 1091,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 13,
+   "column": 10,
+   "word": "مرغوب",
+   "number": 1348,
+   "value": 1248,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 13,
+   "column": 11,
+   "word": "مستذرء",
+   "number": 1404,
+   "value": 1401,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 1,
+   "word": "نصران",
+   "number": 500,
+   "value": 391,
+   "second": "نصران",
+   "second_value": 391,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 2,
+   "word": "خبير",
+   "number": 560,
+   "value": 812,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 3,
+   "word": "حتم",
+   "number": 448,
+   "value": 448,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 14,
+   "column": 4,
+   "word": "ثني",
+   "number": 812,
+   "value": 560,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 5,
+   "word": "متين",
+   "number": 392,
+   "value": 500,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 6,
+   "word": "متبلر",
+   "number": 673,
+   "value": 672,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 14,
+   "column": 7,
+   "word": "سخر",
+   "number": 860,
+   "value": 860,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 14,
+   "column": 8,
+   "word": "ضروب",
+   "number": 1008,
+   "value": 1008,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 14,
+   "column": 9,
+   "word": "منظر",
+   "number": 1190,
+   "value": 1190,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 14,
+   "column": 10,
+   "word": "خذيل",
+   "number": 1340,
+   "value": 1340,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 14,
+   "column": 11,
+   "word": "ذخير",
+   "number": 1510,
+   "value": 1510,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 15,
+   "column": 1,
+   "word": "كتب",
+   "number": 540,
+   "value": 422,
+   "second": "كتب",
+   "second_value": 422,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 2,
+   "word": "خرع",
+   "number": 600,
+   "value": 870,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 3,
+   "word": "تمم",
+   "number": 480,
+   "value": 480,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 15,
+   "column": 4,
+   "word": "متمتع",
+   "number": 930,
+   "value": 950,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 5,
+   "word": "شيكور",
+   "number": 720,
+   "value": 536,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 6,
+   "word": "مستكر",
+   "number": 720,
+   "value": 720,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 15,
+   "column": 7,
+   "word": "ذكر",
+   "number": 930,
+   "value": 920,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 8,
+   "word": "فرنس",
+   "number": 1080,
+   "value": 390,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 9,
+   "word": "غريس",
+   "number": 1370,
+   "value": 1270,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 15,
+   "column": 10,
+   "word": "مستشمخ",
+   "number": 1440,
+   "value": 1440,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 15,
+   "column": 11,
+   "word": "مستظهر",
+   "number": 1620,
+   "value": 1605,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 1,
+   "word": "حتم",
+   "number": 572,
+   "value": 448,
+   "second": "حتم",
+   "second_value": 448,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 2,
+   "word": "ذكور",
+   "number": 640,
+   "value": 926,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 3,
+   "word": "شريب",
+   "number": 512,
+   "value": 512,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 16,
+   "column": 4,
+   "word": "مشرق",
+   "number": 926,
+   "value": 640,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 5,
+   "word": "بعث",
+   "number": 448,
+   "value": 572,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 6,
+   "word": "حينئذ",
+   "number": 768,
+   "value": 778,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 16,
+   "column": 7,
+   "word": "مشمخ",
+   "number": 980,
+   "value": 980,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 16,
+   "column": 8,
+   "word": "ناظر",
+   "number": 1151,
+   "value": 1151,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 16,
+   "column": 9,
+   "word": "بذخان",
+   "number": 1353,
+   "value": 1353,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 16,
+   "column": 10,
+   "word": "مستبلغ",
+   "number": 1532,
+   "value": 1532,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 16,
+   "column": 11,
+   "word": "متغفر",
+   "number": 1728,
+   "value": 1720,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 1,
+   "word": "سيرور",
+   "number": 608,
+   "value": 476,
+   "second": "سيروي",
+   "second_value": 286,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 2,
+   "word": "وعيظ",
+   "number": 680,
+   "value": 986,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 3,
+   "word": "مرشد",
+   "number": 544,
+   "value": 544,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 4,
+   "word": "ترف",
+   "number": 986,
+   "value": 680,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 5,
+   "word": "رتح",
+   "number": 476,
+   "value": 608,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 17,
+   "column": 6,
+   "word": "منبذ",
+   "number": 792,
+   "value": 792,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 7,
+   "word": "ضمر",
+   "number": 1040,
+   "value": 1040,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 8,
+   "word": "ريغوب",
+   "number": 1218,
+   "value": 1218,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 9,
+   "word": "مستشمخ",
+   "number": 1440,
+   "value": 1440,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 10,
+   "word": "مستظهر",
+   "number": 1605,
+   "value": 1605,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 17,
+   "column": 11,
+   "word": "مستبذخ",
+   "number": 1802,
+   "value": 1802,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 1,
+   "word": "رشد",
+   "number": 644,
+   "value": 504,
+   "second": "رشد",
+   "second_value": 504,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 2,
+   "word": "مضرب",
+   "number": 720,
+   "value": 1042,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 3,
+   "word": "عتوق",
+   "number": 576,
+   "value": 576,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 4,
+   "word": "خليف",
+   "number": 1042,
+   "value": 720,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 5,
+   "word": "دخيل",
+   "number": 504,
+   "value": 644,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 6,
+   "word": "مخير",
+   "number": 850,
+   "value": 850,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 7,
+   "word": "مغني",
+   "number": 1100,
+   "value": 1100,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 8,
+   "word": "تيروع",
+   "number": 1296,
+   "value": 686,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 18,
+   "column": 9,
+   "word": "ذيخور",
+   "number": 1516,
+   "value": 1516,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 10,
+   "word": "مسترغب",
+   "number": 1702,
+   "value": 1702,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 18,
+   "column": 11,
+   "word": "متذخر",
+   "number": 1940,
+   "value": 1940,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 1,
+   "word": "قاتل",
+   "number": 680,
+   "value": 531,
+   "second": "فاتل",
+   "second_value": 511,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 2,
+   "word": "مسترت",
+   "number": 760,
+   "value": 1100,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 3,
+   "word": "رتح",
+   "number": 608,
+   "value": 608,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 4,
+   "word": "مخلص",
+   "number": 1102,
+   "value": 760,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 5,
+   "word": "ترف",
+   "number": 531,
+   "value": 680,
+   "second": null,
+   "second_value": null,
+   "predicted": []
+  },
+  {
+   "row": 19,
+   "column": 6,
+   "word": "ضامن",
+   "number": 891,
+   "value": 891,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 7,
+   "word": "نظير",
+   "number": 1160,
+   "value": 1160,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 8,
+   "word": "بذخان",
+   "number": 1353,
+   "value": 1353,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 9,
+   "word": "مستظهر",
+   "number": 1605,
+   "value": 1605,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 10,
+   "word": "مستبذخ",
+   "number": 1802,
+   "value": 1802,
+   "second": null,
+   "second_value": null
+  },
+  {
+   "row": 19,
+   "column": 11,
+   "word": "هو المستغيث",
+   "number": 2052,
+   "value": 2052,
+   "second": null,
+   "second_value": null
+  }
+ ]
+}

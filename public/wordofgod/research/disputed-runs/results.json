@@ -1,0 +1,49 @@
+{
+ "places": 47,
+ "unplaced": 1,
+ "tally": {
+  "unread": {
+   "unresolved: readers differ": 7,
+   "as typed": 26,
+   "departs from the Qur'an": 6,
+   "unresolved: not found by a reader": 2
+  },
+  "positive control": {
+   "departs from the Qur'an": 4
+  },
+  "negative control": {
+   "unresolved: not found by a reader": 1,
+   "as typed": 1
+  }
+ },
+ "positive_controls_detected": 4,
+ "negative_controls_with_departure": 0,
+ "reliable": true,
+ "unread_without_lone_marks": {
+  "as typed": 33,
+  "departs from the Qur'an": 6,
+  "unresolved: not found by a reader": 2
+ },
+ "departures_by_kind": {
+  "as the second text": 6,
+  "other": 0
+ },
+ "resolved": 32,
+ "departures": 6,
+ "unresolved": 9,
+ "rate": 0.1875,
+ "interval_95": [
+  0.0721,
+  0.3644
+ ],
+ "with_earlier_fourteen": {
+  "departures": 10,
+  "resolved": 46,
+  "interval_95": [
+   0.1095,
+   0.3636
+  ]
+ },
+ "prediction": "1 to 6 departures",
+ "prediction_met": true
+}

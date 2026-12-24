@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/article-rule/protocol/">
+<meta name="description" content="The sieve, the chance control, the readers and the planned tests of both stages, written before each run.">
+<title>Protocol: is a stated number taken without the article? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: is a stated number taken without the article?</h1>
+<p>Written on 14 December 2026, before any of the places below was searched for or read.</p>
+<h2>Question</h2>
+<p>The <a href="../../counted-words/README/">study of counted words</a> found that where the Báb gives the number of a word written with «ال», “the”, the number fits the word without it in eight of nine cases. That was noticed afterwards, on figures written in digits. This study tests the same rule on places not used before, chosen by a fixed rule. Most of them state the number in words, such as «تسعة عشر», which the earlier study did not search at all.</p>
+<p><strong>Prediction.</strong> Where a number stated near «عدد» (“number”) fits a nearby word with the article in one form only, it fits the form without the article more often than chance gives. Tested for the Báb, and separately for Bahá’u’lláh.</p>
+<p><strong>Already known to the investigator.</strong> The 16 figures of the earlier study, the riddles of the <a href="../../number-riddles/README/">number-riddles study</a>, the Báb’s usual numbers for واحد (19) and كل شيء (361), and that he gives مستغاث both as 2001 and with the article. Every paragraph that an earlier study of this project links to is therefore left out of the main test (rule 3).</p>
+<h2>Rules</h2>
+<ol>
+<li><strong>Sample.</strong> Every paragraph of every original text in the pinned Partial Inventory collection, BB for the Báb and BH for Bahá’u’lláh. A digit that opens a paragraph is dropped, as a verse number.</li>
+<li><strong>Anchor.</strong> Any word that contains the letters «عدد» after normalisation (عدد, بعدد, عدده, عددها, الأعداد is not included since it lacks the run). The window is the ten words before the anchor and the ten after it, the anchor not counted. Windows of one paragraph that overlap are joined.</li>
+<li><strong>Left out.</strong> Paragraphs linked from any earlier file of this project (<code>id=…&amp;paragraph=…</code> in <code>research/**/*.md</code> and <code>*.csv</code>), and the tables named in the earlier protocol: BB00005 ¶¶1424–1435 and 1509–1527, BB00047 ¶23, all of BB00108. They are counted again, separately, as a description.</li>
+<li><strong>Numbers.</strong> In the window: every run of digits (Western or Arabic-Indic); and every number written in Arabic or Persian words, read by the parser in <code>run.py</code>. A run of number words joined by «و» is read as one number, and each single number word also counts on its own. The parser’s word list is fixed in the script before the run.</li>
+<li><strong>Words.</strong> In the window: every word that begins with «ال», or with one of و ف ب ك ل followed by «ال», or with «لل». The prefix letter is dropped. The stem after «ال» must have at least two letters, and the word must not itself be read as a number word. Its two values are the stem alone and «ال» plus the stem. Standard abjad with the letter values of the earlier study’s script, <code>figures.py</code>: ة = 5; ؤ, ئ and ء count as و, ي and ا; Persian letters are folded to their Arabic forms. «الله» is left out of the main test, since its article cannot be dropped from the name and its number 66 is widely known; its votes are reported apart. The anchor word itself is not a candidate.</li>
+<li><strong>Hit.</strong> A number in the window equals one of the two values of a word in the window. A <em>without</em> hit equals the stem; a <em>with</em> hit equals «ال» plus the stem. Words of the number itself are not candidates.</li>
+<li><strong>Unit.</strong> One vote for each different author, stem and number. A repeat elsewhere does not add.</li>
+<li><strong>Chance.</strong> The same windows are searched with false targets: each value moved by d, for d = ±1 … ±15. For each form this gives the number of votes that a near miss of the true value finds. The share expected for <em>without</em>, p0, is the mean of these counts for <em>without</em> divided by the sum of the means for both forms. This allows for small numbers being commoner than large ones.</li>
+<li><strong>Test.</strong> For each author, the number k of <em>without</em> votes among the n votes that fit a form is compared with a binomial (n, p0), one-sided. Two tests, Holm’s correction at .05. If n is below 5 for an author, that test is reported as not testable.</li>
+<li><strong>A second condition.</strong> The rule is said to be in use only if, beside a pass in 9, the <em>without</em> votes are at least three times the chance mean for that form. Otherwise the result is a difference between two kinds of chance.</li>
+</ol>
+<h2>Reading</h2>
+<p>Every vote that fits a form is read afterwards by the investigator, who knows the hypothesis. Each is classed as <em>stated</em> (the text says that the number is that word’s number), <em>other</em> (the number and the word stand together by chance) or <em>unclear</em>. This reading is descriptive and is labelled so. If time allows, two readers who are not told the hypothesis classify the same places, without the two values.</p>
+<h2>What would count against the rule</h2>
+<p>A failure in 9 or 10 for the Báb. A run of <em>with</em> votes read as <em>stated</em>, beyond the cases already known in the Book of Five Modes. Either would mean that a test on a name should not assume the shorter form.</p>
+<h2>What this cannot show</h2>
+<p>It can show how the authors count. It cannot show that any number hides a word, and it recovers no text.</p>
+<h2>Stage 2, written after stage 1 and before it was run</h2>
+<p>Stage 1 gave 4 votes for the Báb and none for Bahá’u’lláh, so its test was not testable. Its chance control also showed that a coincidence fits the shorter form about 13 times in 14, so no count of coincidences can decide the question. What matters is the numbers that a text states. Stage 1 was read by two blind readers, and three of its votes were found to be stated, all without the article. One sentence, BB00005 ¶1151, was noticed in reading. This stage widens the sieve and lets readers decide.</p>
+<ol>
+<li><strong>Anchors.</strong> Words that contain «عدد» or «حساب», and words that are «اسم», «اسمه», «اسمها», «اسمي» or «اسمك» after dropping one first letter و, ب, ف or ل. All other rules of stage 1 stay: window, sample, numbers, words, «الله» apart.</li>
+<li><strong>Readers.</strong> Every vote of the main sample that stage 1 did not already have goes to two readers who are not told the hypothesis or the two values. Each classes it as stated, other or unclear, as in stage 1.</li>
+<li><strong>Count.</strong> A vote counts as stated when both readers say so. Stage 1’s stated vote in the main sample is added.</li>
+<li><strong>Test.</strong> Among stated votes, the share that fits without the article, against one half, one-sided. A stated number is not a coincidence, so the two forms are equally open to an author. A pass needs at least 5 stated votes and p &lt; .05. Bahá’u’lláh is tested too if he has 5; then Holm over the two.</li>
+<li><strong>Against.</strong> Fewer than 5 stated votes means not testable. Stated votes with the article, beyond the uses of the Book of Five Modes that the text marks, count against the rule.</li>
+</ol>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

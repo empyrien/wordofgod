@@ -1,0 +1,153 @@
+{
+ "as run": {
+  "words_compared": {
+   "BH00004 s08": "113 of 113",
+   "BH00159 s10": "13 of 13",
+   "BH00127 s03": "34 of 59",
+   "BH06412 s05": "12 of 12",
+   "BH00006 s03": "34 of 59",
+   "BH00006 s11": "11 of 11",
+   "BH00006 s08": "40 of 40",
+   "BH00006 s07": "36 of 37",
+   "BH01154 s10": "17 of 17",
+   "BH00367 s06": "15 of 15",
+   "BH00367 s04": "10 of 10",
+   "BH00073 s02": "11 of 12",
+   "BH00670 s03": "34 of 59",
+   "AB00003 s10": "22 of 22",
+   "BH00033 s09": "27 of 27",
+   "BH00135 s01": "88 of 91",
+   "BH00002 s10": "22 of 22",
+   "BH00097 s08": "40 of 40"
+  },
+  "passages_without_a_transcription": [],
+  "totals": {
+   "inba3_verdict": {
+    "same": 7,
+    "differs": 14,
+    "divided": 1
+   },
+   "second_text_verdict": {
+    "same": 12,
+    "differs": 9,
+    "divided": 1
+   },
+   "princeton_verdict": {
+    "unsettled": 1,
+    "differs": 11,
+    "same": 9,
+    "divided": 1
+   }
+  },
+  "differences_by_chapter": {
+   "4": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 3,
+    "princeton_verdict": 3
+   },
+   "28": {
+    "inba3_verdict": 1,
+    "second_text_verdict": 0,
+    "princeton_verdict": 2
+   },
+   "29": {
+    "inba3_verdict": 1,
+    "second_text_verdict": 1,
+    "princeton_verdict": 2
+   },
+   "54": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 0,
+    "princeton_verdict": 0
+   },
+   "57": {
+    "inba3_verdict": 6,
+    "second_text_verdict": 3,
+    "princeton_verdict": 2
+   },
+   "58": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 2,
+    "princeton_verdict": 2
+   }
+  }
+ },
+ "after checking": {
+  "words_compared": {
+   "BH00004 s08": "113 of 113",
+   "BH00159 s10": "13 of 13",
+   "BH00127 s03": "59 of 59",
+   "BH06412 s05": "12 of 12",
+   "BH00006 s03": "59 of 59",
+   "BH00006 s11": "11 of 11",
+   "BH00006 s08": "40 of 40",
+   "BH00006 s07": "37 of 37",
+   "BH01154 s10": "17 of 17",
+   "BH00367 s06": "15 of 15",
+   "BH00367 s04": "10 of 10",
+   "BH00073 s02": "12 of 12",
+   "BH00670 s03": "59 of 59",
+   "AB00003 s10": "22 of 22",
+   "BH00033 s09": "27 of 27",
+   "BH00135 s01": "91 of 91",
+   "BH00002 s10": "22 of 22",
+   "BH00097 s08": "40 of 40"
+  },
+  "passages_without_a_transcription": [],
+  "totals": {
+   "inba3_verdict": {
+    "same": 9,
+    "differs": 15,
+    "divided": 1
+   },
+   "second_text_verdict": {
+    "same": 15,
+    "differs": 9,
+    "divided": 1
+   },
+   "princeton_verdict": {
+    "unsettled": 1,
+    "differs": 12,
+    "same": 11,
+    "divided": 1
+   }
+  },
+  "differences_by_chapter": {
+   "4": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 3,
+    "princeton_verdict": 3
+   },
+   "24": {
+    "inba3_verdict": 0,
+    "second_text_verdict": 0,
+    "princeton_verdict": 1
+   },
+   "28": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 0,
+    "princeton_verdict": 2
+   },
+   "29": {
+    "inba3_verdict": 1,
+    "second_text_verdict": 1,
+    "princeton_verdict": 2
+   },
+   "54": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 0,
+    "princeton_verdict": 0
+   },
+   "57": {
+    "inba3_verdict": 6,
+    "second_text_verdict": 3,
+    "princeton_verdict": 2
+   },
+   "58": {
+    "inba3_verdict": 2,
+    "second_text_verdict": 2,
+    "princeton_verdict": 2
+   }
+  }
+ }
+}

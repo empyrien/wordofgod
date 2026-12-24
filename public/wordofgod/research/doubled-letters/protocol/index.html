@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/doubled-letters/protocol/">
+<meta name="description" content="The searches, readers and planned test of both stages, written before each was run.">
+<title>Protocol: is a doubled letter counted once or twice? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: is a doubled letter counted once or twice?</h1>
+<p>Written on 15 December 2026, before any of the searches below was run and before any of their places was read.</p>
+<h2>Question</h2>
+<p>Frontier 7 asks that the treatment of the shadda, the mark of a doubled consonant, be fixed before any number is computed. Two places are known in which the Báb himself names the choice. In the <em>Persian Bayán</em> VI.7 للّه is 95, which counts a third lām for the doubled one (<a href="../../persian-bayan-vi-7/">verified example</a>). In BB00043 ¶4 he gives the number of «لله» “if the doubled Lám is not counted”, which is 65 (<a href="../../number-riddles/README/">number riddles</a>). This study asks which count the two authors use when they do not say.</p>
+<p><strong>Prediction 1 (stated numbers).</strong> Where a text states the number of a word that has a doubled consonant, and the two counts differ, the number fits the word with the doubled letter counted once, as it is written. Tested for the Báb on all such numbers together; for Bahá’u’lláh if he has five.</p>
+<p><strong>Prediction 2 (named doubling).</strong> Where an author counts a doubled letter twice, he says so in the same passage, as in the two places above.</p>
+<p><strong>Already known to the investigator.</strong> The two places above. The numbers listed in earlier studies of this project: محمد 92, علي 110, حق 108, الرب 202 for علي محمد, «الله رب» 268, البهي 17, ديان 65, and the others in the datasets named under Sample A. These were collected for other questions. That they mostly fit the single count was noticed while choosing this question, before this protocol was written. So Sample A is a description, and only Samples B and C test the predictions.</p>
+<h2>Samples</h2>
+<p><strong>A. Numbers already collected (descriptive).</strong> Every pair of a word and the number a text states for it in <code>counted-words/stated.csv</code>, <code>letter-instructions/sums.json</code>, <code>article-rule/readings.json</code> and the two riddle tables of <code>number-riddles/README.md</code>, where one side is a word or words with a doubled consonant. Each is classed <em>once</em>, <em>twice</em>, <em>both</em> (the counts agree) or <em>neither</em>.</p>
+<p><strong>B. New stated numbers (test of prediction 1).</strong></p>
+<ol>
+<li>Every paragraph of every original text in the pinned Partial Inventory collection. A digit that opens a paragraph is dropped. Paragraphs linked from any earlier file of the project are kept apart as a descriptive sample, as in the <a href="../../article-rule/protocol/">article rule</a>.</li>
+<li><strong>Anchors</strong>, as in stage 2 of the article rule: words that contain «عدد» or «حساب», and «اسم», «اسمه», «اسمها», «اسمي», «اسمك» after dropping one first letter و, ب, ف or ل. The window is the ten words on each side.</li>
+<li><strong>Numbers</strong> are read by the parser of <code>article-rule/run.py</code>: digit runs, and numbers in Arabic or Persian words.</li>
+<li><strong>Words.</strong> Every word in the window, other than the anchor and the number words, whose typed form carries a shadda (U+0651) on a letter that is not the first letter after a written «ال». A shadda right after «ال» is the article assimilated to a sun letter, and the article is a different question. A leading و, ف, ب, ك or ل and a written «ال» are dropped. Its <em>once</em> value counts the letters as written; its <em>twice</em> value adds the value of each letter that carries a shadda. A shadda on «الله» or «لله» counts like any other, but these two words (with a first و, ف, ب or ت dropped) are kept whole, valued 66/96 and 65/95, and reported as a separate group, since their article cannot be dropped.</li>
+<li><strong>Vote.</strong> A number in the window equals the once value or the twice value of a word, and the two differ. One vote for each author, word and number.</li>
+<li><strong>Readers.</strong> Every vote goes to two readers who are not told the hypothesis, the two values or which count the number fits. Each sees the window and a wider passage and says whether the text states that the number is the number of that word (<em>stated</em>), whether they merely stand together (<em>other</em>), or <em>unclear</em>. A vote is stated when both readers say so.</li>
+<li><strong>Test.</strong> Among stated votes of the main sample, the share that fits the once value, against one half, one-sided binomial. A pass needs at least five stated votes and p &lt; .05. Bahá’u’lláh is tested too if he has five; Holm’s correction then applies over the two.</li>
+<li><strong>Chance</strong>, reported only: the same windows with each value moved by ±1 … ±15.</li>
+</ol>
+<p><strong>C. Named doubling (test of prediction 2).</strong></p>
+<ol>
+<li>Every paragraph of both authors that contains, after removing marks, a word with «تشديد», «شدة» or «شده» right after a letter name or «حرف», «مشدد», «مشدده», «مشددة», or «مضاعف» or «مكرر» within three words of a letter name or «حرف». Letter names: الف الباء باء التاء ... the 28 names as listed in <code>doubled.py</code> before the run.</li>
+<li>Each place is read by two readers, who say whether it concerns counting letters or a number, and if so whether the doubled letter is counted once, twice or neither is said.</li>
+<li>Prediction 2 fails if a place read by both readers as counting a doubled letter twice is found where the text does not name the doubling. Since every place in this sample names a doubled letter, this sample can only show how often the authors raise the question and which way they decide it. Prediction 2 is tested in full by the stated votes of Sample B that fit the twice value: each is checked for a named doubling within the paragraph.</li>
+</ol>
+<h2>What would count against the single count</h2>
+<p>A pass in B.7 for the <em>twice</em> value, or two or more stated twice votes in B where the paragraph does not name the doubling. Fewer than five stated votes makes prediction 1 not testable, and then Samples A and C give the description.</p>
+<h2>What this cannot show</h2>
+<p>It shows how the authors count when they state a number. It cannot show that any number hides a word, and it recovers no text.</p>
+<h2>Stage 2, written after stage 1 and before it was run</h2>
+<p>Stage 1 found three stated numbers in the main sample, all of Bahá’u’lláh and all counted once, so its test is not testable. While reading one of its places (BB00090 ¶19) the investigator saw, in the paragraph before, two more stated numbers that stage 1 missed: the anchor there is «عدّة», and «الجواد» is typed without a shadda. Stage 2 widens the search in these two ways and in no other.</p>
+<ol>
+<li><strong>Anchors.</strong> Those of stage 1, and every word that is «عدة», «عده», «عدته», «عدتها», «عدتهم» after dropping one first letter و, ب, ف or ل. («عده» can also be a verb; the readers decide.)</li>
+<li><strong>Doubled words by lexicon.</strong> A word counts as having a doubled letter if its stem, after the prefix and article are dropped as in stage 1, is typed with a shadda (not the article’s sun-letter shadda) in at least half of its occurrences in the whole collection, with at least three such occurrences. The doubled letters are those of the stem’s most frequent marked form. «الله» and «لله» stay apart as before.</li>
+<li><strong>Sample.</strong> Votes that stage 1 already gave to the readers are not read again. The rest go to two new blind readers with the same instructions. A vote is stated when both say so.</li>
+<li><strong>Test.</strong> As in stage 1, on the stated votes of the main sample of both stages together: the share that fits the once value, against one half, one-sided binomial, at least five stated votes, p &lt; .05, for each author with Holm’s correction if both can be tested.</li>
+<li><strong>Against.</strong> As before. The “seen” sample is the same as in stage 1 (files of this study do not count as earlier links), with BB00090 ¶18 and ¶19 added, since the investigator has read them. The two numbers of ¶18 are reported in Sample A as noticed afterwards whatever stage 2 gives.</li>
+</ol>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

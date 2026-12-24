@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/restored-runs/reader-instructions/">
+<meta name="description" content="The instructions given to the four readers of 39 places in INBA 3.">
+<title>Instructions given to each reader · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions given to each reader</h1>
+<p>You are reading photographs of an Arabic manuscript written in naskh by a nineteenth-century scribe. Each place in your list gives:</p>
+<ul>
+<li><code>images</code>: one or two page images, each cut into three overlapping horizontal bands (<code>band1</code> top, <code>band2</code> middle, <code>band3</code> bottom). Look at the bands in order until you find the place.</li>
+<li><code>before</code>: up to four words that a typist read just before the place.</li>
+<li><code>after</code>: up to four words that the typist read just after it. An empty <code>before</code> means the place begins a chapter; an empty <code>after</code> means it ends one.</li>
+<li><code>expected_words</code>: about how many words stand between them.</li>
+</ul>
+<p>The typist’s words are there only to help you find the place. They may themselves be wrong.</p>
+<p>For each place, find the anchors and transcribe <strong>every word written between them, as the ink has it</strong>, in Arabic script, without vowel marks. This scribe often departs from wording a reader may know by heart, so do not supply or correct anything from memory. If a word is written differently from what you would expect, write what is there. If a letter is unclear, write your best reading and say which letter in <code>note</code>. If you cannot find the place, say so.</p>
+<p>Return a JSON list, one object per place:</p>
+<pre><code class="language-json">{&quot;id&quot;: &quot;P01&quot;, &quot;found&quot;: true, &quot;reads&quot;: &quot;…words between the anchors…&quot;, &quot;confidence&quot;: &quot;high | medium | low&quot;, &quot;note&quot;: &quot;…&quot;}
+</code></pre>
+<p>Do not open any file other than the images named in your list and the list itself.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

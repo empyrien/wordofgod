@@ -1,0 +1,41 @@
+{
+ "texts": 6869,
+ "by_author": {
+  "BB": 194,
+  "BH": 6675
+ },
+ "names": 231,
+ "deals": 9999,
+ "results": {
+  "A": {
+   "texts_that_hit": 3316,
+   "hits": 3947,
+   "different_recipients": 286,
+   "score": 9518.22,
+   "chance_mean": 1693.64,
+   "chance_sd": 53.32,
+   "p": 0.0001,
+   "adjusted_p": null
+  },
+  "B": {
+   "texts_that_hit": 1,
+   "hits": 1,
+   "different_recipients": 1,
+   "score": 7.45,
+   "chance_mean": 6.3,
+   "chance_sd": 6.16,
+   "p": 0.6078,
+   "adjusted_p": null
+  },
+  "B2": {
+   "texts_that_hit": 2,
+   "hits": 2,
+   "different_recipients": 2,
+   "score": 15.59,
+   "chance_mean": 6.75,
+   "chance_sd": 6.43,
+   "p": 0.1247,
+   "adjusted_p": null
+  }
+ }
+}

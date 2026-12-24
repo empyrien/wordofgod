@@ -1,0 +1,36 @@
+{
+ "dropped": {
+  "bab not words": 79,
+  "bab short": 15,
+  "bab source": 58,
+  "quran not words": 21,
+  "quran short": 8,
+  "quran source": 68
+ },
+ "verdicts": {
+  "bab": {
+   "not found": 71,
+   "found": 16,
+   "unclear": 21
+  },
+  "quran": {
+   "found": 21,
+   "not found": 1,
+   "unclear": 1
+  }
+ },
+ "share_not_found": {
+  "bab": 0.387,
+  "quran": 0.027
+ },
+ "p": 0.0001,
+ "not_found_in_other_texts_of_his": {
+  "bab": 21,
+  "quran": 0
+ },
+ "agreement": {
+  "source": 0.966,
+  "kind": 0.942,
+  "letters": 0.987
+ }
+}

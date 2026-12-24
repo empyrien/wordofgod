@@ -1,0 +1,61 @@
+{
+ "places": 150,
+ "marked": 8,
+ "quoted_by_reader": [
+  {
+   "A": 11,
+   "W": 116,
+   "Q": 9,
+   "U": 10,
+   "T": 4
+  },
+  {
+   "A": 10,
+   "W": 122,
+   "Q": 10,
+   "U": 4,
+   "T": 4
+  }
+ ],
+ "both_A": 10,
+ "both_W": 116,
+ "both_quoted": 18,
+ "explained": 10,
+ "means_by_reader": [
+  {
+   "P": 18,
+   "0": 130,
+   "M": 2
+  },
+  {
+   "P": 19,
+   "0": 127,
+   "M": 4
+  }
+ ],
+ "kappa": {
+  "quoted": 0.87,
+  "explains": 0.889,
+  "means": 0.894
+ },
+ "test1": {
+  "unmarked_explained": 10,
+  "letter_score_sum": 0.0,
+  "holds": true,
+  "places": []
+ },
+ "test2": {
+  "marked_explained": 0,
+  "decided": false,
+  "reason": "fewer than three marked explained quotations"
+ },
+ "any_M_or_L": [
+  "P045",
+  "P070",
+  "P089",
+  "P116"
+ ],
+ "qayyum_explained": [
+  "P032"
+ ]
+}

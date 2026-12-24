@@ -1,0 +1,39 @@
+{
+ "texts": {
+  "BB": 102,
+  "BH": 4160
+ },
+ "months": 247,
+ "tests": {
+  "opening line": {
+   "mean": 1.23,
+   "needed": 5,
+   "additional hits for 80% power": 5
+  },
+  "first 20 words": {
+   "mean": 216.12,
+   "needed": 246,
+   "additional hits for 80% power": 40
+  },
+  "last 20 words": {
+   "mean": 219.88,
+   "needed": 251,
+   "additional hits for 80% power": 42
+  },
+  "later short lines": {
+   "mean": 2.18,
+   "needed": 7,
+   "additional hits for 80% power": 6
+  },
+  "after a date word": {
+   "mean": 7.27,
+   "needed": 15,
+   "additional hits for 80% power": 10
+  },
+  "single word, year less 1200": {
+   "mean": 155.12,
+   "needed": 178,
+   "additional hits for 80% power": 31
+  }
+ }
+}
