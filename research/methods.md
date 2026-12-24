@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1706 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,9 +12,9 @@ The register covers 1702 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 24 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
+| Quotation, vocabulary and passage retrieval | 74 | 148 | 57 | 24 | 0 | 211 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
-| Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
+| Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 80 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 5 | 5 | 0 | 4 | 2 |
@@ -2534,6 +2534,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Inconclusive.** [Do the bearer and letter screens identify the eight luminous letters?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/eight-bearers/counts.md) The candidate Name remains possible and unassigned. The conjecture counts the written characters of two words including hamza. The Kitáb-i-Badí‘ arithmetic takes one word and leaves out hamza. Other screened passages have different referents.
 
+- **Inconclusive.** [Can wording put a date on the undated tablets?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md) 615 of 2,985 get an interval of at most 8 years. Three tablets naming the King of Martyrs fit. The Book of the Covenant is dated too early.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
@@ -3000,6 +3002,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Observed.** [Do the explicit turn markers occur with both title orders?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) The markers are found only in the Tablet to Hardegg. The visible turn describes recognition and rank. The letter-number discussion occurs later. The omitted BH05200 case lacks the pair and the opening.
 
+- **Observed.** [Does a tablet's wording date it better than its recipient, place, length or language?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md) Median error 1.60 years against 4.25. Tablets of the same month, text family, manuscript volume and printed volume were held out. Estimates are pulled to the middle and cannot separate 1303 from 1307.
+
+- **Observed.** [Does the interval from wording hold the dates the catalogue marks with a question mark?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md) 2,163 of 2,683. The date “1307 ?” reaches 45%, all others together 91%.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -3421,6 +3427,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [What operation explains the written 66 in al-Ḥamd?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/middle-zero/README.md) Two copies state the multiplication. INBA 14 and 69 both give 66 and the operation 11 × 6. Their earlier 102 gives a written middle zero for comparison. A separate witr passage explicitly subtracts the value of dāl.
 
 - **Observed.** [What do the table and named letters establish about the three consecutive 320s?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/README.md) Two entries follow the ordinary product and the middle entry departs by four. The names in figures 8–10 also sum to 320. The Báb names mīm and ḥāʾ for the 48 entry. Their product gives 320, and 4 × 80 gives the same result at another opening sum.
+
+- **Observed.** [Do undated or queried tablets state their own year?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md) 31 queried tablets do, no undated one does. 29 of the 31 agree with the catalogue's year. BH00014 and BH00304 differ. BH00250, read by eye, says 1290 where the catalogue has 1298 ?.
 
 ## Abjad tables as model weights
 

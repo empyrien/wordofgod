@@ -11143,3 +11143,31 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## When was this tablet revealed?
+
+The first attempt in this register to date tablets. The answer key is the catalogue, right or wrong.
+
+### [Does a tablet's wording date it better than its recipient, place, length or language?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md)
+
+- **Median error 1.60 years against 4.25.** Tablets of the same month, text family, manuscript volume and printed volume were held out. Estimates are pulled to the middle and cannot separate 1303 from 1307.
+- **Statistical significance** · p = .001, 999 deals of block dates. 2,147 held-out tablets in 101 blocks. The 80% interval covers 87% of them, but none of 1290, 1308 or 1309.
+- **Previously known?** Plan committed before the held-out half was scored. Claude Opus 5.6. No person has checked it.
+
+### [Does the interval from wording hold the dates the catalogue marks with a question mark?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md)
+
+- **2,163 of 2,683.** The date “1307 ?” reaches 45%, all others together 91%.
+- **Statistical significance** · Descriptive check against scholars' inferences. 80.6%, against 64.9% for a constant interval twice as wide
+- **Previously known?** Planned outside check. Claude Opus 5.6. No person has checked it.
+
+### [Do undated or queried tablets state their own year?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md)
+
+- **31 queried tablets do, no undated one does.** 29 of the 31 agree with the catalogue's year. BH00014 and BH00304 differ. BH00250, read by eye, says 1290 where the catalogue has 1298 ?.
+- **Statistical significance** · Fixed rule, 239 of 240 right on held-out tablets. 40 stated years listed with words and positions
+- **Previously known?** Rule fixed on the development half. Claude Opus 5.6. No person has checked it.
+
+### [Can wording put a date on the undated tablets?](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md)
+
+- **615 of 2,985 get an interval of at most 8 years.** Three tablets naming the King of Martyrs fit. The Book of the Covenant is dated too early.
+- **Statistical significance** · Accuracy on undated tablets is not measured. 339 intervals of at most 6 years, 276 of 6 to 8
+- **Previously known?** Publishing rule fixed in the plan. Claude Opus 5.6. No person has checked it.

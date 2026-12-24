@@ -1,0 +1,412 @@
+{
+ "half": "test",
+ "tablets": 2147,
+ "wording": {
+  "tablets": 2147,
+  "median": 1.6,
+  "mean": 2.02,
+  "within_1": 0.34,
+  "within_2": 0.602,
+  "within_3": 0.779,
+  "mean_by_block": 2.1
+ },
+ "estimate": {
+  "tablets": 2147,
+  "median": 1.58,
+  "mean": 2.01,
+  "within_1": 0.342,
+  "within_2": 0.608,
+  "within_3": 0.781,
+  "mean_by_block": 2.08
+ },
+ "baselines": {
+  "constant": {
+   "tablets": 2147,
+   "median": 4.25,
+   "mean": 4.52,
+   "within_1": 0.128,
+   "within_2": 0.256,
+   "within_3": 0.392,
+   "mean_by_block": 4.83
+  },
+  "recipient": {
+   "tablets": 2147,
+   "median": 4.49,
+   "mean": 4.7,
+   "within_1": 0.123,
+   "within_2": 0.251,
+   "within_3": 0.374,
+   "mean_by_block": 4.74,
+   "known_for": 696
+  },
+  "place": {
+   "tablets": 2147,
+   "median": 5.2,
+   "mean": 5.14,
+   "within_1": 0.123,
+   "within_2": 0.248,
+   "within_3": 0.335,
+   "mean_by_block": 5.12,
+   "known_for": 1185
+  },
+  "length and language": {
+   "tablets": 2147,
+   "median": 4.4,
+   "mean": 4.81,
+   "within_1": 0.127,
+   "within_2": 0.263,
+   "within_3": 0.354,
+   "mean_by_block": 5.2
+  },
+  "all four together": {
+   "tablets": 2147,
+   "median": 4.4,
+   "mean": 4.82,
+   "within_1": 0.103,
+   "within_2": 0.224,
+   "within_3": 0.34,
+   "mean_by_block": 4.79
+  }
+ },
+ "best_baseline": "constant",
+ "reference_manuscript_neighbours": {
+  "tablets": 1902,
+  "median": 0.52,
+  "mean": 1.54,
+  "within_1": 0.632,
+  "within_2": 0.756,
+  "within_3": 0.829,
+  "mean_by_block": 1.69,
+  "wording_on_the_same": 1.59
+ },
+ "gain_in_mean_error": {
+  "mean": 2.49,
+  "low": 1.82,
+  "high": 3.16
+ },
+ "chance": {
+  "deals": 999,
+  "median_of_medians": 4.21,
+  "lowest": 2.55,
+  "p": 0.001
+ },
+ "before_1291": {
+  "trained_on": [
+   1238,
+   1875
+  ],
+  "earlier": {
+   "tablets": 1145,
+   "above": 0.021,
+   "below": 0.797
+  },
+  "1290 or earlier": {
+   "tablets": 443,
+   "above": 0.018,
+   "below": 0.711
+  },
+  "Adrianople": {
+   "tablets": 389,
+   "above": 0.008,
+   "below": 0.92
+  },
+  "Baghdad": {
+   "tablets": 136,
+   "above": 0.0,
+   "below": 0.875
+  },
+  "early 'Akká": {
+   "tablets": 177,
+   "above": 0.073,
+   "below": 0.678
+  },
+  "later": {
+   "tablets": 2106,
+   "above": 0.938,
+   "below": 0.001
+  },
+  "dated_1290": {
+   "tablets": 41,
+   "above": 0.659,
+   "below": 0.024
+  }
+ },
+ "interval": {
+  "all": {
+   "tablets": 2147,
+   "coverage": 0.87,
+   "by_block": 0.734,
+   "median_width": 8.48
+  },
+  "publishable": {
+   "tablets": 894,
+   "coverage": 0.855,
+   "by_block": 0.672,
+   "median_width": 6.34,
+   "median": 1.51,
+   "mean": 1.68,
+   "within_1": 0.357,
+   "within_2": 0.657,
+   "within_3": 0.861,
+   "mean_by_block": 1.95
+  },
+  "narrower": {
+   "tablets": 392,
+   "coverage": 0.89,
+   "by_block": 0.589,
+   "median_width": 5.05
+  },
+  "withheld": {
+   "interval wider than 8 years": 1023,
+   "undecided whether before 1291": 120,
+   "fewer than 70 words": 93,
+   "wording too unfamiliar": 14,
+   "reads as 1290 or earlier": 3
+  },
+  "by_year": {
+   "1290": {
+    "tablets": 41,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 7.63
+   },
+   "1291": {
+    "tablets": 135,
+    "coverage": 0.356,
+    "by_block": 0.356,
+    "median_width": 7.63
+   },
+   "1292": {
+    "tablets": 129,
+    "coverage": 0.922,
+    "by_block": 0.894,
+    "median_width": 8.64
+   },
+   "1293": {
+    "tablets": 169,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 9.17
+   },
+   "1294": {
+    "tablets": 43,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 9.17
+   },
+   "1295": {
+    "tablets": 13,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 7.55
+   },
+   "1296": {
+    "tablets": 93,
+    "coverage": 0.989,
+    "by_block": 0.989,
+    "median_width": 9.33
+   },
+   "1297": {
+    "tablets": 101,
+    "coverage": 0.98,
+    "by_block": 0.984,
+    "median_width": 9.33
+   },
+   "1298": {
+    "tablets": 285,
+    "coverage": 0.93,
+    "by_block": 0.934,
+    "median_width": 10.21
+   },
+   "1299": {
+    "tablets": 177,
+    "coverage": 0.949,
+    "by_block": 0.953,
+    "median_width": 9.92
+   },
+   "1300": {
+    "tablets": 131,
+    "coverage": 0.916,
+    "by_block": 0.889,
+    "median_width": 9.92
+   },
+   "1301": {
+    "tablets": 103,
+    "coverage": 0.883,
+    "by_block": 0.852,
+    "median_width": 8.47
+   },
+   "1302": {
+    "tablets": 69,
+    "coverage": 0.913,
+    "by_block": 0.913,
+    "median_width": 6.76
+   },
+   "1303": {
+    "tablets": 99,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 6.39
+   },
+   "1304": {
+    "tablets": 147,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 5.58
+   },
+   "1305": {
+    "tablets": 125,
+    "coverage": 0.976,
+    "by_block": 0.984,
+    "median_width": 5.55
+   },
+   "1306": {
+    "tablets": 170,
+    "coverage": 0.912,
+    "by_block": 0.926,
+    "median_width": 5.29
+   },
+   "1307": {
+    "tablets": 82,
+    "coverage": 0.659,
+    "by_block": 0.654,
+    "median_width": 5.23
+   },
+   "1308": {
+    "tablets": 21,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 5.02
+   },
+   "1309": {
+    "tablets": 14,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 5.19
+   }
+  },
+  "by_length": {
+   "0-69": {
+    "tablets": 93,
+    "coverage": 0.806,
+    "by_block": 0.774,
+    "median_width": 9.33
+   },
+   "70-99": {
+    "tablets": 280,
+    "coverage": 0.836,
+    "by_block": 0.85,
+    "median_width": 9.17
+   },
+   "100-199": {
+    "tablets": 923,
+    "coverage": 0.882,
+    "by_block": 0.823,
+    "median_width": 8.72
+   },
+   "200-499": {
+    "tablets": 454,
+    "coverage": 0.859,
+    "by_block": 0.775,
+    "median_width": 7.63
+   },
+   "500-999999": {
+    "tablets": 397,
+    "coverage": 0.892,
+    "by_block": 0.787,
+    "median_width": 6.68
+   }
+  },
+  "constant": {
+   "tablets": 2147,
+   "coverage": 0.869,
+   "by_block": 0.733,
+   "median_width": 15.78
+  }
+ },
+ "naive": {
+  "tablets": 2123,
+  "median": 1.53,
+  "mean": 1.89,
+  "within_1": 0.347,
+  "within_2": 0.624,
+  "within_3": 0.803,
+  "mean_by_block": 2.0
+ },
+ "blocks_only": {
+  "tablets": 2147,
+  "median": 1.49,
+  "mean": 1.84,
+  "within_1": 0.361,
+  "within_2": 0.631,
+  "within_3": 0.812,
+  "mean_by_block": 1.98
+ },
+ "checks": {
+  "spelling as typed": {
+   "tablets": 2147,
+   "median": 1.62,
+   "mean": 2.05,
+   "within_1": 0.34,
+   "within_2": 0.596,
+   "within_3": 0.774,
+   "mean_by_block": 2.12,
+   "trained_on": 2099,
+   "wording_on_the_same": 1.6,
+   "constant": 4.25
+  },
+  "without the first 12 words": {
+   "tablets": 2147,
+   "median": 1.64,
+   "mean": 2.14,
+   "within_1": 0.322,
+   "within_2": 0.585,
+   "within_3": 0.745,
+   "mean_by_block": 2.2,
+   "trained_on": 2099,
+   "wording_on_the_same": 1.6,
+   "constant": 4.25
+  },
+  "300 commonest words only": {
+   "tablets": 2147,
+   "median": 2.17,
+   "mean": 2.65,
+   "within_1": 0.252,
+   "within_2": 0.468,
+   "within_3": 0.646,
+   "mean_by_block": 2.59,
+   "trained_on": 2099,
+   "wording_on_the_same": 1.6,
+   "constant": 4.25
+  },
+  "British Library to others": {
+   "tablets": 564,
+   "median": 2.04,
+   "mean": 2.52,
+   "within_1": 0.277,
+   "within_2": 0.486,
+   "within_3": 0.667,
+   "mean_by_block": 2.41,
+   "trained_on": 1369,
+   "wording_on_the_same": 1.7,
+   "constant": 6.0
+  },
+  "others to British Library": {
+   "tablets": 1583,
+   "median": 1.86,
+   "mean": 2.37,
+   "within_1": 0.289,
+   "within_2": 0.526,
+   "within_3": 0.696,
+   "mean_by_block": 2.4,
+   "trained_on": 730,
+   "wording_on_the_same": 1.55,
+   "constant": 4.09
+  }
+ },
+ "success": {
+  "S1": true,
+  "S2": true,
+  "S3": true
+ }
+}

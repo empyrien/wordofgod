@@ -22452,5 +22452,59 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "When was this tablet revealed?",
+    "note": "The first attempt in this register to date tablets. The answer key is the catalogue, right or wrong.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Does a tablet's wording date it better than its recipient, place, length or language?",
+        "outcome": "Median error 1.60 years against 4.25",
+        "observation": "Tablets of the same month, text family, manuscript volume and printed volume were held out. Estimates are pulled to the middle and cannot separate 1303 from 1307.",
+        "significance": "p = .001, 999 deals of block dates",
+        "statistic": "2,147 held-out tablets in 101 blocks. The 80% interval covers 87% of them, but none of 1290, 1308 or 1309.",
+        "prior": "Plan committed before the held-out half was scored",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Does the interval from wording hold the dates the catalogue marks with a question mark?",
+        "outcome": "2,163 of 2,683",
+        "observation": "The date “1307 ?” reaches 45%, all others together 91%.",
+        "significance": "Descriptive check against scholars' inferences",
+        "statistic": "80.6%, against 64.9% for a constant interval twice as wide",
+        "prior": "Planned outside check",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Do undated or queried tablets state their own year?",
+        "outcome": "31 queried tablets do, no undated one does",
+        "observation": "29 of the 31 agree with the catalogue's year. BH00014 and BH00304 differ. BH00250, read by eye, says 1290 where the catalogue has 1298 ?.",
+        "significance": "Fixed rule, 239 of 240 right on held-out tablets",
+        "statistic": "40 stated years listed with words and positions",
+        "prior": "Rule fixed on the development half",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "Can wording put a date on the undated tablets?",
+        "outcome": "615 of 2,985 get an interval of at most 8 years",
+        "observation": "Three tablets naming the King of Martyrs fit. The Book of the Covenant is dated too early.",
+        "significance": "Accuracy on undated tablets is not measured",
+        "statistic": "339 intervals of at most 6 years, 276 of 6 to 8",
+        "prior": "Publishing rule fixed in the plan",
+        "attribution": "Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md"
+      }
+    ]
   }
 ]
