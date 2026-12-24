@@ -27,6 +27,18 @@ struct Source{
 struct Held {string id,language;int pos;Window words;};
 struct Result {vector<Choice> top,books;};
 
+// Additional control for the later experiment in reduced-plan.md.
+inline void retain_ones(const int* v,const Window& perm,Window& result){
+    int j=0;
+    for(int i=0;i<K;i++){
+        if(v[i]==1)result[i]=i;
+        else{
+            while(v[perm[j]]==1)++j;
+            result[i]=perm[j++];
+        }
+    }
+}
+
 struct Links {
     vector<int> local;
     vector<int16_t> values;
@@ -62,14 +74,16 @@ struct Links {
 };
 
 Result scan(const vector<Source>& input,int groups,const Links& links,const vector<int>& dst,const Trial& trial){
-    bool detail=trial.tag=="real";
+    bool detail=trial.tag=="real",preserve=trial.tag=="keep";
     vector<Choice> best(groups);
     Result out;
     for(int m=0;m<int(input.size());m++){
         auto& b=input[m];
         Choice win;
         for(int i:b.eligible){
-            int q=links.evaluate(dst,b.vals.data()+i,trial.perm);
+            Window kept;
+            if(preserve)retain_ones(b.vals.data()+i,trial.perm,kept);
+            int q=links.evaluate(dst,b.vals.data()+i,preserve?kept:trial.perm);
             if(q>win.score){
                 win.score=q;win.src=m;win.start=i;
             }
@@ -85,11 +99,22 @@ Result scan(const vector<Source>& input,int groups,const Links& links,const vect
 }
 
 int main(int argc,char** argv){
-    check(argc==4,"whole CACHE OUTPUT_DIRECTORY THREADS");
+    check(argc==4||argc==5,"whole CACHE OUTPUT_DIRECTORY THREADS [REDUCED_VALUES]");
+    bool reduced=argc==5;
     const string root=argv[1],dir=argv[2];
     int threads=stoi(argv[3]);
     check(threads>=1&&threads<=16,"threads");
     Language lang(root);
+    if(reduced){
+        ifstream choices(argv[4]);
+        int j,x,index=0;
+        while(choices>>j>>x){
+            check(j==++index && j<int(lang.dict.size()),"bad index");
+            check((x>0)==(lang.dict[j].value>0),"unexpected reduced count");
+            lang.dict[j].value=x;
+        }
+        check(index+1==int(lang.dict.size()),"missing count");
+    }
     vector<Trial> trials;
     vector<Held> examples;
     ifstream orders(dir+"/orders.tsv"),ctrl(dir+"/controls.tsv");
@@ -106,7 +131,7 @@ int main(int argc,char** argv){
         for(auto& i:h.words)ctrl>>i;
         examples.push_back(h);
     }
-    check(trials.size()==399&&examples.size()==2160,"input counts");
+    check(trials.size()==(reduced?598U:399U)&&examples.size()==2160,"input counts");
     vector<int> bank;
     vector<Source> sources;
     map<string,int> group;
@@ -131,7 +156,7 @@ int main(int argc,char** argv){
         total+=a.eligible.size();
         sources.push_back(std::move(a));
     });
-    check(int(bank.size())==M && sources.size()==12311 && total==2990560,"eligible addresses");
+    check(int(bank.size())==M && sources.size()==12311 && (reduced?total>5000000:total==2990560),"eligible addresses");
     sort(sources.begin(),sources.end(),[](auto& a,auto& b){return a.pin<b.pin;});
     cout<<total<<" complete instruction windows from "<<sources.size()<<" books"<<endl;
     Links links(lang,bank,examples);
