@@ -6,8 +6,8 @@ from after import HERE, load, save, readzip, savezip, string, listnums, h
 from after_review import responses
 
 
-def open_answers(src):
-    d=HERE/"first-answers";answers={};coverage=[]
+def open_answers(src,kind='first'):
+    d=HERE/(kind+"-answers");answers={};coverage=[]
     for r in load(src/"packets.csv"):
         reader=r["reader"]
         body=(d/(reader+".psv")).read_text()
@@ -19,10 +19,10 @@ def open_answers(src):
     return coverage,answers
 
 
-def graded(panel,kind="first"):
-    src=HERE/(kind+"-"+panel)
+def graded(panel,kind="first",src=None):
+    if src is None:src=HERE/(kind+"-"+panel)
     p=load(src/"packets.csv")
-    cov,v=open_answers(src)if panel=="open"else responses(p,HERE/(kind+"-answers"))
+    cov,v=open_answers(src,kind)if panel=="open"else responses(p,HERE/(kind+"-answers"))
     base=readzip(src/"items.csv.gz")
     key=load(src/"key.csv")
     assert set(v)=={(t["reader"],t["item"])for t in key}
