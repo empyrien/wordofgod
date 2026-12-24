@@ -1,7 +1,8 @@
 """Offline replication. Build a new directory for each run. No network or model calls.
 
 python3 -B replay.py /absolute/path/to/PI_browser/data/collection NEW_DIRECTORY
-Optional final arguments choose stages, e.g. setup reverse.
+Pass --reference LOCAL_HTML for the official Arabic edition comparisons.
+Optional positional arguments choose stages, e.g. setup reverse.
 A later stage uses only the published inputs whose names it cites and the new cache.
 """
 from pathlib import Path
@@ -11,8 +12,8 @@ import argparse,gzip,os,sys
 
 HERE=Path(__file__).resolve().parent
 start=monotonic()
-stages="readers setup reverse opening weighted whole transfer reduced divisions phrases".split()
-engines="train opening sensitivity mass_scan distance whole transfer phrases".split()
+stages="readers setup reverse opening weighted whole transfer reduced divisions phrases sections editions".split()
+engines="train opening sensitivity mass_scan distance whole transfer phrases sections".split()
 
 
 def progress(*args):
@@ -56,10 +57,12 @@ def runall(a):
             out="aqdas-review"if name=="edit"else "forward-review"
             py("grade",name,D/out)
             check(out)
-        for name in ("whole","extra","transfer","reduced","phrase"):
+        for name in ("whole","extra","transfer","reduced","phrase","section"):
             out=name+"-review"
             py("reading_panels",name,D/out)
             check(out)
+        py("fragment_grade",D/"fragment-review")
+        check("fragment-review")
 
     def setup():
         for name in engines:
@@ -106,6 +109,8 @@ def runall(a):
         py("opening_ranks",out)
         py("tails",raw,out)
         check("opening",out)
+        py("opening_more",raw,D/"opening-more.csv")
+        check("opening-more.csv")
         py("placement",raw,D/"planted")
         shell(D/"sensitivity",raw,D/"planted")
         check("sensitivity",D/"planted")
@@ -168,13 +173,40 @@ def runall(a):
         check("phrases",D/"phrase-out")
         packets("phrase")
 
-    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases)}
+    def sections():
+        scratch=D/"section-work"
+        out=D/"section-out"
+        py("sections","prepare",raw,out,scratch)
+        shell(D/"sections",raw,scratch)
+        py("sections","results",raw,out,scratch)
+        check("sections",out)
+        packets("section")
+        py("sweep","assign",raw,D/"inspection.txt")
+        py("sweep","show",raw,D/"sweep.csv")
+        check("sweep.csv")
+        packets("fragment")
+
+    def editions():
+        html=a.reference.resolve()
+        py("editions",raw,html,D/"editions",D/"edit-readings.txt")
+        check("editions")
+        py("edition_reads",raw,html,D/"editions",D/"edition-reads.csv")
+        check("edition-reads.csv")
+        py("fragment_checks",raw,html,D/"fragments")
+        check("fragments")
+
+    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,editions)}
     assert list(funcs)==stages
-    for name in a.stage or stages:
+    queue=a.stage or stages
+    if "editions"in queue and not a.reference:
+        if a.stage:raise ValueError("editions needs --reference LOCAL_HTML")
+        progress("SKIP editions, use --reference to include the reference edition checks")
+        queue=queue[:-1]
+    for name in queue:
         progress("BEGIN",name)
         funcs[name]()
         progress("END",name)
-    progress("PASS",nfiles,"reference files",*(a.stage or stages))
+    progress("PASS",nfiles,"reference files",*queue)
 
 
 if __name__=="__main__":
@@ -183,6 +215,7 @@ if __name__=="__main__":
     parser.add_argument("dest",type=Path)
     parser.add_argument("stage",nargs="*",help=", ".join(stages))
     parser.add_argument("--threads",type=int,default=4)
+    parser.add_argument("--reference",type=Path)
     args=parser.parse_args()
     if any(name not in stages for name in args.stage)or args.threads<1:parser.error("invalid stage or thread count")
     runall(args)

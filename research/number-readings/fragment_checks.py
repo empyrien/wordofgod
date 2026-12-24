@@ -1,4 +1,4 @@
-"""Cross-edition, continuous-reading and ordinary-language checks for three leads."""
+"""Cross-edition, continuous-reading and ordinary-language checks for five leads."""
 from collections import Counter,defaultdict
 from itertools import permutations,accumulate
 from pathlib import Path
@@ -9,13 +9,14 @@ from audit_literal import total
 from whole import direct
 from fragment_cards import cases
 
-KEYS=("42","559","655")
+# 191 and 488 added after rereading all uncertain samples, separate from the first three.
+KEYS=("42","191","488","559","655")
 
 
 def instructions(x,ends,w):
     i=int(x["start"])-1
     v=[total(y) for y in w[i:i+64]]
-    assert tuple(v[:8])==listnums(x["steps"])
+    assert tuple(v[:int(x["n"])])==listnums(x["steps"])
     yield "inventory",v
     if x["id"]=="42":
         assert w[i:i+8]==list("هوزحطيكل")
@@ -27,6 +28,12 @@ def instructions(x,ends,w):
         assert all(len(t)==1 for u in (j,ends[8])for t in w[u:u+19])
         yield "bands",[total(t) for u in (j,ends[8])for t in w[u:u+19]]
         yield "connected",[total(t)for u in (7,8)for t in w[ends[u]+19:ends[u+1]]]
+    if x["id"]=="191":
+        assert w[i:i+8]=="و احباي او و اما از احباي او".split()
+        yield "reference_source",v
+    if x["id"]=="488":
+        assert w[i:i+10]=="و زاء و واو و هاء و دال و جيم".split()
+        yield "unexpanded",[total(t.rstrip("ء"))for t in w[i:i+10]]+v[10:]
     if x["id"]=="655":
         assert w[i-1:i+12]=="طاء و حاء و زاء و واو و هاء و دال و جيم".split()
         yield "unexpanded",[total(t.rstrip("ء"))for t in w[i:i+12]]+v[12:]
@@ -35,29 +42,34 @@ def instructions(x,ends,w):
 
 
 def readings(src,data,rows):
-    chosen={a["source"]:a for a in rows if a["id"]in KEYS}
+    chosen=defaultdict(list)
+    for a in rows:
+        if a["id"]in KEYS:chosen[a["source"]].append(a)
     traces=[];flat=[]
     for k,_,ends,w,_ in rawbook(src):
         if k not in chosen:continue
-        a=chosen[k];first=int(a["section"])
-        for source,v in instructions(a,ends,w):
-            for edition,book in data.items():
-                p=0
-                for j,seg in enumerate(("positions","following","thereafter")):
-                    size=len(book[first+j])
-                    i=p
-                    idx,p,status=apply(v,i,size,"sum")
-                    if source=="inventory" and edition=="inventory":assert idx==listnums(a[seg])
-                    terms=[book[first+j][pos-1]for pos in idx]
-                    traces.append(dict(id=a["id"],input=source,edition=edition,
-                        section=first+j,size=size,begin=i+1,steps=string(v[i:i+len(idx)]),
-                        consumed=p-i,next_number=v[p-1]if status=="past"else "",stop=status,
-                        positions=string(idx),digest=h(string(terms))))
-                n=sum(len(book[t])for t in range(first,191))
-                path=direct(v[:38],n)
-                body=[word for sec in range(first,191)for word in book[sec]]
-                flat.append(dict(id=a["id"],input=source,edition=edition,section=first,length=len(path),
-                    steps=string(v[:len(path)]),positions=string(path),digest=h(string(body[i-1]for i in path))))
+        for a in chosen[k]:
+            first=int(a["section"])
+            for source,v in instructions(a,ends,w):
+                for edition,book in data.items():
+                    p=0
+                    for j,seg in enumerate(("positions","following","thereafter")):
+                        size=len(book[first+j])
+                        i=p
+                        idx,p,status=apply(v,i,size,"sum")
+                        if source=="inventory" and edition=="inventory":assert idx==listnums(a[seg])
+                        terms=[book[first+j][pos-1]for pos in idx]
+                        traces.append(dict(id=a["id"],input=source,edition=edition,
+                            section=first+j,size=size,begin=i+1,steps=string(v[i:i+len(idx)]),
+                            consumed=p-i,next_number=v[p-1]if status=="past"else "",stop=status,
+                            positions=string(idx),digest=h(string(terms))))
+                    n=sum(len(book[t])for t in range(first,191))
+                    path=direct(v[:38],n)
+                    body=[word for sec in range(first,191)for word in book[sec]]
+                    flat.append(dict(id=a["id"],input=source,edition=edition,section=first,length=len(path),
+                        steps=string(v[:len(path)]),positions=string(path),digest=h(string(body[i-1]for i in path))))
+    assert {r["id"]for r in flat}==set(KEYS)
+    assert len(traces)==3*len(flat)
     # Independently check surface variants put in the masked review.
     for x in cases(src):
         if x["arm"]!="variant":continue
@@ -73,8 +85,8 @@ def overlaps(src,d,selected):
     for v in selected:
         key=v["id"]
         t=folded(d[int(v["section"])][j-1]for j in listnums(v["positions"]))
-        for n in range(2,9):
-            for i in range(9-n):
+        for n in range(2,len(t)+1):
+            for i in range(len(t)+1-n):
                 patterns[" "+string(t[i:i+n])+" "].append((key,i+1,n))
     counts=Counter()
     docs=Counter()
@@ -83,7 +95,7 @@ def overlaps(src,d,selected):
     with (src/"records.tsv").open()as f:
         for line in f:
             z=line.split();k=z[0];u=" "+string(vocab[int(x)]for x in z[6+int(z[4]):])+" "
-            arm="target"if k=="BH00001"else "source"if k in ("BB00005","BH01964","BB00381")else k[:2]
+            arm="target"if k=="BH00001"else "source"if k in ("BB00005","BH01964","BB00381","BH00331")else k[:2]
             for patt in patterns:
                 j=u.find(patt)
                 if j<0:continue
