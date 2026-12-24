@@ -1,16 +1,16 @@
 # Which methods have been tested?
 
-The register covers 1766 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1774 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 5 | 82 | 16 | 10 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
-| Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
+| Letter skips, paragraph endings and repeating keys | 15 | 69 | 2 | 4 | 0 | 37 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 30 | 9 | 43 | 13 | 0 | 101 |
+| Manuscript diagrams, marks and spacing | 31 | 9 | 43 | 14 | 0 | 103 |
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
-| Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
+| Name forms, letter changes and order | 25 | 50 | 36 | 18 | 0 | 68 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
 | Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
@@ -820,6 +820,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) 107 correct against 109. The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies. No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
 
+- **No reliable support.** [Do two passages share a series of letters where their words differ?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/README.md#the-letter-search) Only alphabets, month names and copies of the 361 names pass the threshold. 279 segments follow the abjad or the ا ب ت ث order. The other 66 are interrupted alphabets, the month names in different forms, or the same list of names. The planned shuffles were not run, since no segment lacked an ordinary explanation. Thresholds fixed from control letters before the real comparison. 345 of 424 segments pass and none is unexplained. Planted series were found 79–95% of the time at 16 letters and 18–55% at 10.
+
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
 - **Inconclusive.** [Do the four named positions determine how to reflect all abjad letters?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) Two incompatible models agree at all four. Reflecting within a decimal family or across the full alphabet gives different answers for every remaining letter.
@@ -1002,6 +1004,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Exact prediction missed.** [Does Berlin 3655 give the intervening name and forty examples?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) Berlin lacks the expected name. The forecast placed الآنية immediately after المقامية and predicted forty examples in Berlin 3655 f. 39v. The named insertion is absent and the count depends on a disputed stroke.
 
+- **Exact prediction missed.** [Does BB00003 have a note of blank space at three of the empty gates?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md) Only IV.4 has the predicted note. The forecast placed a note of blank space in BB00003 at III.10, IV.4 and IV.13 and none at III.12. The notes at III.10 and IV.13 do not exist.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **No reliable support.** [Do the two six-work paths survive substituting official electronic copies?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Two links lost on the Pen route. The fourth work changes an incoming interval from 775 to 774. With two replacements the third work has 90 tied choices, with broader substitution 89. The other route survives limited coverage. Local comparisons only. See the report for the test family, selection and controls.. 596 whole works among 787 candidates. One covered work on each path.
@@ -1131,6 +1135,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Could not test.** [Can manuscript headings in VIII–XI supply enough independent joins?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md) Too few usable neighbors. The 53 readings were recorded before extraction. Only 15 usable gates remained and the sample minimum was ten joins.
 
 - **Could not test.** [Can an independently transmitted chart check all twelve cells?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/seven-meets-eight/other-copies.md) No suitable new chart was confirmed. Princeton 3 is a known partial witness. A BnF catalogue lead did not supply verifiable pages with the necessary numbered chart.
+
+- **Could not test.** [Does the St Petersburg manuscript lack XV.12, XV.13 and XVI.7?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md) No list of its gates or images could be reached. If the leaves of the book were divided once, the part in St Petersburg should lack the three gates of XII–XVIII that the other copies have. The missing input is the unit and gate number on each heading of that manuscript.
 
 - **Observed.** [The Báb’s circle, Cambridge B.6](geometry/circle/README.md) Matched both counts. 19 sectors, each with one sign group in the third ring.
 
@@ -1333,6 +1339,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Which words does the Tayyibi treatise assign to the signs?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/reading-the-signs/README.md) It explicitly gives a five-word declaration. The opening seal supplies the final hā in الله, and the text groups the signs into five words. It also compares the signs with the four-word testimony. Some internal assignments remain implicit.
 
 - **Observed.** [Does Princeton 14 give the intervening name and forty examples?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) Princeton supplies the name at position 19. The manuscript spells it الانية. Count the initial example and each new label introduced by ثم.
+
+- **Observed.** [Do separate copies of the long Book of Names lack the same gates?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md) Ten gates are empty in every compared copy that reaches them. BB00003 and BBF. 10 lack III.10, III.13, IV.4, IV.13 and V.3. BB00003, BBF. 9 and INBA 29 lack IX.17, XI.7 and XI.17–19. Of units XII–XIX, BBF. 9 and INBA 29 have the same eleven gates. A St Petersburg manuscript in the hand of the Báb’s secretary is reported to have units XII–XVIII.
+
+- **Observed.** [Does Bayanic A lack the same gates and keep III.12?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md) No text at the four gates, and III.12 is present. III.10 has the remark that the chapter was not written. III.13 is passed over. IV.4 and IV.13 have a bare numbered heading. The plan counted a gate’s own number against the forecast, so those two cells conflict with its wording.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -1904,6 +1914,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Inconclusive.** [Does stating a word length favor one-letter changes at that length?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-lights-and-fires/counts.md) Rates overlap with comparisons at other lengths. The descriptive matrix uses the sixteen-word windows before and after length cues, with the seven-letter prompting case excluded. Common forms and quoted material make overlapping hits.
 
+- **Inconclusive.** [Were the 361 names originally all different?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/names.md) Four of six predicted readings agree with Browne’s index. V.3, XIII.3, XIV.3 and XVIII.10 agree. XI.18 and XIX.2 do not. Browne gives a scribe’s index at these places because his copies have no text there.
+
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
 - **Could not test.** [Does the Book of Names word order recur in Bahá’u’lláh’s Additional Tablets?](names-transfer/README.md) Zero exact triples in 875 entries. The scanner found 60 occurrences across 49 roots in INBA 29 when each triple had to fit on one transcription line. It found none in 914,029 words in the target collection.
@@ -2071,6 +2083,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Do the two nouns agree in six written positions?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-lights-and-fires/README.md) Only slot six changes. In BB00002 ¶2189 the article makes both nouns seven letters and one word intervenes. Three manuscripts agree on yāʾ and alif at slot six. The first yāʾ’s doubling belongs to a different position.
 
 - **Observed.** [What numerical operations accompany the written name of hamza?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/all-records/README.md) The joint cue finds one numerical omission and the concordance finds other uses. The accepted cue hit is Bahá without hamza in BH00004. The other joint hit concerns spelling names and an incidental phrase. BH00060 assigns hamza six by its shape in sites outside the operation flag.
+
+- **Observed.** [Does a second list of the 361 names support the project’s index?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/names.md) The lists agree at 345 places and IV.18–19 need correction. BB00352 gives other names at IV.18 and IV.19, where BB00016 repeats the words of I.18 and I.19. BB00003 supports BB00352 there. The cells used for the six titles and the two highest names are unchanged.
+
+- **Observed.** [Does the Book of Names tell a reader to draw forms from every name?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md#an-instruction-found-on-the-way) IX.16 recalls such a command to one unnamed person. BB00003 ¶3903 and the typed INBA 29, p. 205, say that he was commanded before to draw out from every name whatever can be drawn out of it. The stated aim is to multiply the origins of the names. The passage fits the open root forms of the book and mentions no concealment.
 
 ## Calendar order and groups of nineteen
 

@@ -11559,3 +11559,59 @@ One Persian example suggested testing complete lists. We excluded this source fr
 - **The four searches return to one location.** The search allows every occurrence of each normalized word in the Íqán. A second program checked the original archives. All matches recover the same preceding start at BH10307 paragraph 2 word 2.
 - **Statistical significance** · Exhaustive lookup of internal distances for four previously observed strings. 12,311 BB and BH records outside the destination family, 6,120,224 words. One whole-word match for each of five, six, seven and nine words. No individual-letter match and no new continuation.
 - **Previously known?** Retrospective test of the source and alternate positions. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+## Where the missing gates of the Book of Names went
+
+The overlap between BB00003 and Browne’s list was noticed before any forecast. Later forecasts were committed before each source was opened. The manuscript readings have one reader.
+
+### [Do separate copies of the long Book of Names lack the same gates?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md)
+
+- **Ten gates are empty in every compared copy that reaches them.** BB00003 and BBF. 10 lack III.10, III.13, IV.4, IV.13 and V.3. BB00003, BBF. 9 and INBA 29 lack IX.17, XI.7 and XI.17–19. Of units XII–XIX, BBF. 9 and INBA 29 have the same eleven gates. A St Petersburg manuscript in the hand of the Báb’s secretary is reported to have units XII–XVIII.
+- **Statistical significance** · Post hoc overlap. It shows common descent and gives no independent evidence that a gate was never written. 5 of 5 shared among 86 gates, about 2 in 10 million by random draw, and 5 of 5 among 76, about 5 in 100 million. Browne’s volumes have 182 of 361 gates.
+- **Previously known?** Browne printed his scribe’s notes in 1892. Ioannesyan noted that the St Petersburg units are missing from Browne’s copy, and the 2018 inventory lists the eleven gates for F.16. We found no earlier comparison of the empty gates. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Does BB00003 have a note of blank space at three of the empty gates?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md)
+
+- **Only IV.4 has the predicted note.** The text runs on without a note at III.10 and IV.13. III.12 has none, as forecast. The check also showed that the text labelled III.13 is III.12.
+- **Statistical significance** · Four cells fixed before reading. No significance calculation. 2 of 4 cells right.
+- **Previously known?** The note at V.3 was already known and was excluded. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Does Bayanic A lack the same gates and keep III.12?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md)
+
+- **No text at the four gates, and III.12 is present.** III.10 has the remark that the chapter was not written. III.13 is passed over. IV.4 and IV.13 have a bare numbered heading. The plan counted a gate’s own number against the forecast, so those two cells conflict with its wording.
+- **Statistical significance** · Five cells fixed before the images were opened. One reader who knew the forecast. 3 of 5 cells right and 2 in conflict by the plan’s wording. 0 of 4 gates have text.
+- **Previously known?** The forecast followed from the lists already compared. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Does the St Petersburg manuscript lack XV.12, XV.13 and XVI.7?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/gap-plan.md)
+
+- **No list of its gates or images could be reached.** If the leaves of the book were divided once, the part in St Petersburg should lack the three gates of XII–XVIII that the other copies have. The missing input is the unit and gate number on each heading of that manuscript.
+- **Statistical significance** · Forecast recorded for a later check. 0 of 3 cells examined. Up to 130 gates of XII–XVIII could be recovered.
+- **Previously known?** The extent in units was known from Ioannesyan’s description, and XII.1 from Dorn’s printing. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Does a second list of the 361 names support the project’s index?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/names.md)
+
+- **The lists agree at 345 places and IV.18–19 need correction.** BB00352 gives other names at IV.18 and IV.19, where BB00016 repeats the words of I.18 and I.19. BB00003 supports BB00352 there. The cells used for the six titles and the two highest names are unchanged.
+- **Statistical significance** · Five forecasts fixed before comparison. The lists may share an ancestor. 332 with the same letters and 13 differing in dots, 95.6%. In Browne’s table each list is supported 13 times where they differ.
+- **Previously known?** BB00352 had not been used here as a witness. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Were the 361 names originally all different?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/names.md)
+
+- **Four of six predicted readings agree with Browne’s index.** V.3, XIII.3, XIV.3 and XVIII.10 agree. XI.18 and XIX.2 do not. Browne gives a scribe’s index at these places because his copies have no text there.
+- **Statistical significance** · Five or six would have supported the rule and three or fewer counted against it. 4 of 6. Guessing between two readings gives at least four about 34% of the time.
+- **Previously known?** Forecast before Browne’s table was opened for these names. Claude Opus 5.6, single reader. See the linked study record.
+
+### [Does the Book of Names tell a reader to draw forms from every name?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md#an-instruction-found-on-the-way)
+
+- **IX.16 recalls such a command to one unnamed person.** BB00003 ¶3903 and the typed INBA 29, p. 205, say that he was commanded before to draw out from every name whatever can be drawn out of it. The stated aim is to multiply the origins of the names. The passage fits the open root forms of the book and mentions no concealment.
+- **Statistical significance** · Found while checking another point. No forecast. One passage in two related texts. The earlier command it refers to has not been located.
+- **Previously known?** No mention found in this archive. The wider literature was not searched beyond one query. Claude Opus 5.6, single reader. See the linked study record.
+
+## Do two passages carry the same letters in different words?
+
+Alphabetical prayers and the month names were known and served as positive controls. Thresholds came from scoring the neighbouring letter in the same words.
+
+### [Do two passages share a series of letters where their words differ?](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/README.md#the-letter-search)
+
+- **Only alphabets, month names and copies of the 361 names pass the threshold.** 279 segments follow the abjad or the ا ب ت ث order. The other 66 are interrupted alphabets, the month names in different forms, or the same list of names. The planned shuffles were not run, since no segment lacked an ordinary explanation.
+- **Statistical significance** · Thresholds fixed from control letters before the real comparison. 345 of 424 segments pass and none is unexplained. Planted series were found 79–95% of the time at 16 letters and 18–55% at 10.
+- **Previously known?** No earlier register entry compares letter order between passages whose words differ. Claude Opus 5.6, single reader. See the linked study record.
