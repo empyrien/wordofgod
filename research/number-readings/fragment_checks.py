@@ -28,10 +28,10 @@ def instructions(x,ends,w):
         yield "bands",[total(t) for u in (j,ends[8])for t in w[u:u+19]]
         yield "connected",[total(t)for u in (7,8)for t in w[ends[u]+19:ends[u+1]]]
     if x["id"]=="655":
-        assert w[i-1:i+11]=="طاء و حاء و زاء و واو و هاء و دال و جيم".split()
-        yield "unexpanded",[total(t.rstrip("ء"))for t in w[i:i+11]]+v[11:]
-        yield "named_with_and",[total(t[0])for t in w[i:i+11]]
-        yield "whole_list",[total(t[0])for t in w[i-1:i+11:2]]
+        assert w[i-1:i+12]=="طاء و حاء و زاء و واو و هاء و دال و جيم".split()
+        yield "unexpanded",[total(t.rstrip("ء"))for t in w[i:i+12]]+v[12:]
+        yield "named_with_and",[total(t[0])for t in w[i:i+12]]
+        yield "whole_list",[total(t[0])for t in w[i-1:i+12:2]]
 
 
 def readings(src,data,rows):
