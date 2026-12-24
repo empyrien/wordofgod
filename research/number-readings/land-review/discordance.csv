@@ -1,0 +1,13 @@
+scope,method,extra,compare,total,equal,only_actual,only_other,both,neither
+new,letter,6,rival,123,0,2,6,0,115
+new,letter,6,mix,123,,2,1,0,120
+new,letter,12,rival,68,0,2,0,0,66
+new,letter,12,mix,68,,2,0,0,66
+new,word,6,rival,66,0,2,1,0,63
+new,word,6,mix,66,,2,1,0,63
+new,word,12,rival,57,0,0,0,0,57
+new,word,12,mix,57,,0,0,0,57
+known,word,6,rival,40,0,1,0,1,38
+known,word,6,mix,40,,2,0,0,38
+known,word,12,rival,40,0,0,0,0,40
+known,word,12,mix,40,,0,0,0,40

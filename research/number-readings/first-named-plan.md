@@ -1,0 +1,7 @@
+# A match at the name of a letter
+
+One six-step lead stood out after looking at the eight origins because it starts at the bāʾ of the word for bāʾ. BB00010 ¶155 calls it the seventy-second letter. The fact that this candidate is also one of 72 proposed openings was forced by the number of selections requested in our experiment. The Báb is numbering letters of a text. We have no evidence for using that ordinal to select one of our openings.
+
+Check the whole run of letter headings in this same commentary, including the first nineteen already transcribed in [the earlier study](../nineteen-positions/list-commentary-headings.csv). Preserve the ordinal and actual word from each. Take the first letter of the name following the article. If a heading is ambiguous, show it separately. Compare every start to the 72 fixed numerical sequences and the same number of reordered controls, at all three lengths. Repeat from the article as a sensitivity check. Trace every exact match and show when connecting words would have to be supplied. Compare the exact stem to all other starts in the same paragraphs for context. This comparison was proposed after seeing the match, so it cannot establish that the location is significant.
+
+Check the six-word results against corresponding text where identifiable in the Bahá’í Reference Library volume, both at the matching wording and from the published paragraph boundary. An editor’s word split can shift every later selection.

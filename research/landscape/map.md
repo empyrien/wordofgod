@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**273 series · 1,702 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**281 series · 1,766 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 212 |
-| No reliable support | 510 |
-| Inconclusive | 246 |
-| Could not test | 91 |
+| Exact prediction missed | 213 |
+| No reliable support | 543 |
+| Inconclusive | 252 |
+| Could not test | 94 |
 | Reported only | 5 |
-| Observed | 638 |
+| Observed | 659 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -74,6 +74,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [250](../test-register.md#the-land-its-righteousness-and-the-lord) | 6 | In 25,075 complete pairs of adjacent calls, only the initiating Syria and Bethlehem pair reverses the first content word and repeats the fourth. | [250.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/land-and-lord/tests.md) |
 | [256](../test-register.md#from-two-lights-to-fires) | 4 | The precise slot-six exchange is visible in three copies. The fixed local search in Bahá’u’lláh yielded zero eligible pairs after its one count cue. | [256.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-lights-and-fires/README.md) |
 | [261](../test-register.md#a-letter-worth-two-and-a-rule-for-placing-forty) | 4 | Four manuscripts support bāʾ in both disputed places, giving 1, 2, 4, 8. Rashtí also tells the reader where to put mīm. | [261.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/from-alif-to-ha/pages.md) |
+| [277](../test-register.md#the-six-words-in-the-moses-passage) | 10 | The three verbs can read together, although the middle object in context is My Beauty. Seventeen of sixty orders received unanimous sentence judgments and the next six words broke the reading. | [277.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md) |
+| [279](../test-register.md#choosing-arabic-and-persian-phrases-before-looking-for-their-distances) | 7 | Of 72 chosen openings, 26 occurred among consecutive letters. None of the 2,118 twelve-step extensions passed the first shared test. One Persian recheck passed and then broke. | [279.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/first.md) |
+| [281](../test-register.md#when-a-whole-list-determines-both-ends) | 6 | One of 344 new readings and two reversals passed the first check. A Persian fragment is grammatical in isolation. All 120 arrangements of its five terms give the same last word. | [281.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/lists.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -252,6 +255,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [220](../test-register.md#replaying-the-request-and-pronoun-comparisons) | 1 | All 21 outputs from the two latest groups reproduced twice, bringing the four groups to 143 checked outputs. | [220.1](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/reproduction.md) |
 | [231](../test-register.md#a-written-hamza-at-an-open-boundary) | 2 | AI readers recognized “we read” 30 times with a hamza and 23 times without it. Just three reader pairs account for the change. | [231.2](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/word-endings/README.md) |
 | [267](../test-register.md#what-one-record-per-family-leaves-out) | 6 | A representative per family removes 196,350 distinct seven-word strings and had omitted the known Kitáb-i-Badí‘ explanation of eight. | [267.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/all-records/README.md) |
+| [275](../test-register.md#long-selections-and-real-prose-controls) | 10 | Inserting real prose won 391 of 416 searches across long texts. No original 38-word reading showed a reliable advantage over reordered directions. | [275.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -317,6 +321,10 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [230](../test-register.md#when-a-pronoun-explains-a-word) | 5 | One eight-word fragment could be read three ways. No second block was available to distinguish them. | [230.5](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/fragment.md) |
 | [237](../test-register.md#can-an-image-predict-a-missing-consonant) | 3 | The five cue rules recover every shīn but raise 48 false alarms and lose to always choosing ḍād. One reversal led to the manuscript-backed mountain echo. | [237.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/voice-and-mountain/README.md) |
 | [269](../test-register.md#the-proposed-deletion-of-a-middle-zero) | 4 | Three tables pair the proposed numbers, and the commentary itself explains 66 as eleven times six. | [269.3](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/middle-zero/counts.md) |
+| [274](../test-register.md#fifty-edits-and-their-required-jumps) | 9 | No consecutive whole-word values reproduce the 50 shortened readings. Every one needs at least four steps of one in a row, and the longest available run is two. | [274.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/literal.md) |
+| [276](../test-register.md#every-numbered-section-as-a-source-of-shorter-readings) | 10 | Among 710 distinct Aqdas selections, two initial eight-word fragments merited inspection. Both depended on the text used and neither continued in the next section. | [276.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/fragments.md) |
+| [278](../test-register.md#the-same-six-jumps-from-every-other-source) | 6 | Among 1,285 different continuations of the six words, an early advantage disappeared when both orders shared the first nine words. No source carried a clear reading through 24. | [278.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md) |
+| [280](../test-register.md#addressing-letters-and-reading-the-enclosing-word) | 6 | Two of 158 letter-addressed continuations and one reordered comparison passed initially. None sustained six additional words. Other occurrences of the opening word supplied no confirmed stopping rule. | [280.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land.md) |
 
 ## Scope and updates
 

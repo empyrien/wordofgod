@@ -1,0 +1,7 @@
+# Does the same rule work in the other transcriptions?
+
+This is an audit of selected readings. I have already inspected the openings of the two Ocean of Lights pages, including differences in word division. Keep all the earlier grades, with no corrections to either edition. Start both transcriptions at the same words. For BH00343 begin at the address to Dhabíḥ (¶2), and for BH00212 begin at the paragraph discussing the little world (¶9). Count Arabic-script tokens by the original rule. Use every available word up to the closing text. Exclude titles and following metadata. Keep the extracted text local. Save its hash.
+
+For first paths 133, 2325 and 2917, compare identical numerical positions up to 4, 10, 16, 22 and 28 words, where possible. Mark unavailable positions rather than trimming outputs and retaining the comparison. Also compare the letters without spaces and identify which local spelling or spacing differences happen first. Report alternate locations of unchanged words as an explanation, never as replacement positions.
+
+As a separate check, count all source locations for the two four-step openings through the 16th step and distinguish spelling of the shared five-letter sequence in the Persian cases. In each Persian case drop just the autonomous hamza in the fifth place as a counterfactual sensitivity check, without changing the principal count. Do not call this a corrected source or grade a new reading as a replication.

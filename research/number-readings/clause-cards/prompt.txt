@@ -1,0 +1,8 @@
+Read the four independent short Arabic samples as they stand. No files or other tools. Judge each on its own. Every internal word has to work where it is. Allow normal unmarked vowels, pauses and grammatical ellipsis, including an antecedent available in prior context. Do not add, skip, move or respell words. A topic in common alone is insufficient. Mark one of these statuses.
+SENTENCE means all six words together can express a complete coherent proposition.
+FRAGMENT means all six words together make sense but need a continuation or a missing beginning.
+BROKEN means there is a break somewhere inside the six words.
+
+{quote}
+
+Return one line per sample, sorted by item number, in four fields separated by vertical bars. Item number | SENTENCE or FRAGMENT or BROKEN | very literal English rendering with uncertainty retained | strongest grammatical reason, including any uncertain references. On broken items translate only the readable pieces and identify the break. Record recognition if any. No general observations or other text.

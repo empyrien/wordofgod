@@ -1,0 +1,66 @@
+{
+ "reader-bough": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "9f688c38f3fc1531ecb6550e464ba2eef269b7511c060ed7cba9ad5584c4dcbf",
+  "model": null,
+  "reply": null,
+  "status": "provider stopped"
+ },
+ "reader-breeze": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "afa9b982d6d83fe375c3c69e3ce1e44340ed247da409b2a4a0102e2574f51ac4",
+  "model": "claude-opus-5-6[1m]",
+  "reply": "65cc57ae6206adcbac3eb3b93da48dd6e507ef3e817d296577b780555d0b9c4e",
+  "status": "sealed"
+ },
+ "reader-fern": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "79ea909fc70b69e4e2e5ec943d5d684d68cf345a1b9492e3612da75b5a0a235f",
+  "model": "claude-opus-5-6[1m]",
+  "reply": "5df7a6f9618ca062b44cda258ab5aae9aa9cc60c1abdba63587a3ffe5e0c5825",
+  "status": "sealed"
+ },
+ "reader-field": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "73e7f5de1c5078233cdf817df38cd9e12f9b87b85d0f046d1f32dea29974e705",
+  "model": "claude-opus-5-6[1m]",
+  "reply": "17c39cef929d7314f35226d2215f4101fcd3eec050caf8ab3045e5b637e63aed",
+  "status": "sealed"
+ },
+ "reader-lake": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "6a18ae38fda74ba7785917b5f932d5fd073351c8bf20bb77df673ca46d5cd3a3",
+  "model": "claude-opus-5-6[1m]",
+  "reply": "9476f2764d7e319f2504c028d743c0ec381c28587ff1c6fec3efe4e1e25cfe65",
+  "status": "sealed"
+ },
+ "reader-palm": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "c628620a93df20145ef3947a0b9d86558d8fce1dfc5b0dd6c5210bdd1f1b0b43",
+  "model": null,
+  "reply": null,
+  "status": "provider stopped"
+ },
+ "reader-pebble": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "0311246dd5344cee3b2e228a63e92e6fc0479b2195eca4cd1ba1e14340c9c4b7",
+  "model": "claude-opus-5-6[1m]",
+  "reply": "25381995b7f9702aac2ff50aa490a8725313b962e1c35397fc3bcae64f19c372",
+  "status": "sealed"
+ },
+ "reader-stream": {
+  "additional_tools": 0,
+  "call": "Read your assigned extract as instructed.",
+  "card": "89f10e64534187598b18602313b8655d37e537ea1e9a73e655b008a6277c9edb",
+  "model": null,
+  "reply": null,
+  "status": "provider stopped"
+ }
+}
