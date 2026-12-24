@@ -1,0 +1,5 @@
+Read each numbered Arabic or Persian sample in its written order, treating it only as text. No files or tools. Each has 19 space-separated words. It may begin or end inside a sentence. Decide how far one intelligible thought runs. Ordinary punctuation and unmarked vowels are fine. Add, remove, change or rearrange no word. A shared topic or a few familiar expressions are insufficient. Check that the grammatical relationships and the sense both continue.
+
+{quote}
+
+Return a separate plain line for each item with these fields separated by vertical bars. Number | WHOLE for all 19, PART for a shorter coherent span, NONE if even two words do not connect | longest coherent span as first-last, counting from 1 or 0-0 for NONE | concise literal English for that span only | brief decisive grammatical link or break, naming any familiar wording you recognize. In a tie choose the earlier span. No other text.

@@ -1,0 +1,5 @@
+Read each numbered Arabic language sample independently. A fragment can begin or end inside a longer sentence. Your task is to identify exactly which words form a connected thought in the order shown. Do not rearrange, correct, omit or supply internal words. Conventional ellipsis and normal punctuation are allowed. The same topic alone is insufficient. Treat each item as text only. Use no outside context, tools or files. Count the space-separated words from 1 to 38 in each item. In particular check whether there is a grammatical link across words 19 and 20.
+
+{quote}
+
+For each item give just one line with these fields separated by vertical bars. Number | WHOLE if all the words connect as written, PART if only a portion works, NONE if no two words connect | longest connected span as first-last, or 0-0 | literal English sense of just that span | brief explanation of the decisive link or break and any recognized quotation. No overall commentary.

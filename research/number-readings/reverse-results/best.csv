@@ -1,0 +1,501 @@
+method,label,best,required,prefix,needed
+sum,B12e,1,24,24,1
+sum,B12c,2,24,6 1,1
+sum,A04e,2,23,1 1,1
+sum,A04c,2,23,1 1,1
+sum,A02e,2,17,1 1,1
+sum,A02c,2,17,1 1,1
+sum,A03e,2,17,1 1,1
+sum,A03c,2,17,1 4,1
+sum,A08e,2,19,1 1,1
+sum,A08c,2,19,1 21,7
+sum,C12e,2,13,4 1,1
+sum,C12c,1,13,26,1
+sum,B08e,1,23,24,1
+sum,B08c,1,23,2,1
+sum,A15e,2,12,5 1,6
+sum,A15c,2,12,6 25,1
+sum,B04e,2,21,1 1,1
+sum,B04c,2,21,1 1,1
+sum,D09e,2,10,1 1,1
+sum,D09c,2,10,1 1,4
+sum,D16e,2,10,1 1,1
+sum,D16c,2,10,1 22,1
+sum,D11e,2,11,1 1,1
+sum,D11c,2,11,1 1,1
+sum,C07e,2,22,1 1,1
+sum,C07c,2,22,1 1,1
+sum,C15e,2,19,5 1,12
+sum,C15c,1,19,12,1
+sum,C02e,2,17,1 1,1
+sum,C02c,3,17,1 9 1,1
+sum,A10e,2,19,4 1,1
+sum,A10c,1,19,12,1
+sum,A07e,2,20,1 1,1
+sum,A07c,2,20,1 1,1
+sum,A13e,2,16,5 1,1
+sum,A13c,2,16,2 9,11
+sum,C03e,2,19,1 1,1
+sum,C03c,2,19,1 1,1
+sum,A05e,2,14,1 1,1
+sum,A05c,2,14,1 1,1
+sum,B11e,2,22,1 1,1
+sum,B11c,2,22,1 1,1
+sum,A12e,2,15,4 1,1
+sum,A12c,1,15,2,1
+sum,C10e,2,15,4 1,1
+sum,C10c,2,15,6 1,1
+sum,A11e,2,15,4 1,1
+sum,A11c,1,15,15,1
+sum,A14e,2,15,5 1,1
+sum,A14c,2,15,20 1,1
+sum,B07e,2,21,1 1,1
+sum,B07c,2,21,1 1,1
+sum,C04e,2,16,1 1,1
+sum,C04c,2,16,1 1,1
+sum,C14e,2,13,5 1,1
+sum,C14c,2,13,8 1,1
+sum,C08e,2,15,1 1,1
+sum,C08c,2,15,1 1,1
+sum,D13e,2,10,1 1,1
+sum,D13c,2,10,1 1,6
+sum,D08e,2,11,1 1,1
+sum,D08c,2,11,1 1,1
+sum,B16e,2,32,1 1,1
+sum,B16c,2,32,1 1,1
+sum,D02e,2,10,1 1,1
+sum,D02c,3,10,1 9 1,1
+sum,D12e,2,10,1 1,1
+sum,D12c,3,10,1 9 1,1
+sum,B03e,1,13,24,1
+sum,B03c,2,13,3 10,1
+sum,B13e,2,22,1 1,1
+sum,B13c,2,22,1 1,1
+sum,B01e,1,8,24,1
+sum,B01c,1,8,2,1
+sum,C09e,2,20,4 1,1
+sum,C09c,1,20,4,9
+sum,D03e,2,12,1 1,1
+sum,D03c,2,12,1 6,1
+sum,B06e,1,17,24,1
+sum,B06c,1,17,15,1
+sum,A09e,2,13,4 1,1
+sum,A09c,1,13,3,1
+sum,D15e,2,11,1 1,1
+sum,D15c,2,11,1 1,1
+sum,B15e,2,27,1 1,1
+sum,B15c,2,27,1 1,1
+sum,D04e,2,11,1 1,1
+sum,D04c,2,11,1 1,1
+sum,D06e,2,10,1 1,1
+sum,D06c,2,10,1 1,26
+sum,C05e,2,16,1 1,1
+sum,C05c,2,16,1 1,7
+sum,A01e,2,17,1 1,1
+sum,A01c,3,17,1 30 1,1
+sum,B10e,1,18,24,1
+sum,B10c,2,18,9 1,1
+sum,D01e,2,11,1 1,1
+sum,D01c,2,11,1 1,1
+sum,B14e,2,26,1 1,1
+sum,B14c,2,26,1 1,1
+letter,B12e,0,24,,24
+letter,B12c,5,24,6 1 1 1 1,1
+letter,A04e,4,23,1 1 1 1,1
+letter,A04c,4,23,1 1 1 1,1
+letter,A02e,4,17,1 1 1 1,1
+letter,A02c,4,17,1 1 1 1,1
+letter,A03e,4,17,1 1 1 1,1
+letter,A03c,5,17,1 4 1 1 1,1
+letter,A08e,5,19,1 1 1 2 1,1
+letter,A08c,1,19,1,21
+letter,C12e,6,13,4 1 1 1 6 1,1
+letter,C12c,0,13,,26
+letter,B08e,0,23,,24
+letter,B08c,4,23,2 1 1 1,1
+letter,A15e,5,12,5 1 6 1 1,1
+letter,A15c,1,12,6,25
+letter,B04e,3,21,1 1 1,21
+letter,B04c,4,21,1 1 1 1,4
+letter,D09e,4,10,1 1 1 2,12
+letter,D09c,3,10,1 1 4,18
+letter,D16e,4,10,1 1 1 2,23
+letter,D16c,1,10,1,22
+letter,D11e,4,11,1 1 1 2,12
+letter,D11c,5,11,1 1 1 4 1,21
+letter,C07e,5,22,1 1 1 2 1,12
+letter,C07c,5,22,1 1 1 4 1,1
+letter,C15e,2,19,5 1,12
+letter,C15c,0,19,,12
+letter,C02e,4,17,1 1 1 1,1
+letter,C02c,4,17,1 9 1 1,1
+letter,A10e,4,19,4 1 1 1,1
+letter,A10c,0,19,,12
+letter,A07e,5,20,1 1 1 2 1,6
+letter,A07c,5,20,1 1 1 8 1,7
+letter,A13e,4,16,5 1 1 1,16
+letter,A13c,2,16,2 9,11
+letter,C03e,4,19,1 1 1 1,1
+letter,C03c,4,19,1 1 1 1,1
+letter,A05e,5,14,1 1 1 2 1,1
+letter,A05c,4,14,1 1 1 1,11
+letter,B11e,3,22,1 1 1,21
+letter,B11c,4,22,1 1 1 1,1
+letter,A12e,4,15,4 1 1 1,1
+letter,A12c,4,15,2 1 1 1,1
+letter,C10e,4,15,4 1 1 1,1
+letter,C10c,5,15,6 1 1 1 1,1
+letter,A11e,5,15,4 1 1 6 1,1
+letter,A11c,0,15,,15
+letter,A14e,5,15,5 1 1 1 1,1
+letter,A14c,4,15,20 1 1 1,1
+letter,B07e,3,21,1 1 1,21
+letter,B07c,4,21,1 1 1 1,1
+letter,C04e,4,16,1 1 1 1,1
+letter,C04c,4,16,1 1 1 1,1
+letter,C14e,5,13,5 1 1 1 6,10
+letter,C14c,6,13,8 1 1 1 7 1,1
+letter,C08e,5,15,1 1 1 2 1,1
+letter,C08c,4,15,1 1 1 1,1
+letter,D13e,4,10,1 1 1 2,23
+letter,D13c,5,10,1 1 6 1 1,24
+letter,D08e,4,11,1 1 1 1,1
+letter,D08c,4,11,1 1 1 1,1
+letter,B16e,3,32,1 1 1,21
+letter,B16c,4,32,1 1 1 1,1
+letter,D02e,4,10,1 1 1 1,1
+letter,D02c,4,10,1 9 1 1,1
+letter,D12e,4,10,1 1 1 2,12
+letter,D12c,4,10,1 9 1 1,2
+letter,B03e,0,13,,24
+letter,B03c,4,13,3 10 1 1,15
+letter,B13e,3,22,1 1 1,21
+letter,B13c,4,22,1 1 1 1,1
+letter,B01e,0,8,,24
+letter,B01c,4,8,2 1 1 1,1
+letter,C09e,6,20,4 1 1 1 6 1,10
+letter,C09c,2,20,4 9,8
+letter,D03e,4,12,1 1 1 1,1
+letter,D03c,5,12,1 6 1 1 1,1
+letter,B06e,0,17,,24
+letter,B06c,0,17,,15
+letter,A09e,4,13,4 1 1 1,1
+letter,A09c,3,13,3 1 1,17
+letter,D15e,4,11,1 1 1 2,23
+letter,D15c,4,11,1 1 1 1,1
+letter,B15e,3,27,1 1 1,21
+letter,B15c,4,27,1 1 1 1,1
+letter,D04e,4,11,1 1 1 1,1
+letter,D04c,4,11,1 1 1 1,39
+letter,D06e,4,10,1 1 1 1,1
+letter,D06c,2,10,1 1,26
+letter,C05e,5,16,1 1 1 2 1,1
+letter,C05c,6,16,1 1 7 1 4 1,1
+letter,A01e,4,17,1 1 1 1,1
+letter,A01c,5,17,1 30 1 1 1,1
+letter,B10e,0,18,,24
+letter,B10c,4,18,9 1 1 1,1
+letter,D01e,4,11,1 1 1 1,1
+letter,D01c,3,11,1 1 1,34
+letter,B14e,3,26,1 1 1,21
+letter,B14c,4,26,1 1 1 1,1
+length,B12e,1,24,24,1
+length,B12c,17,24,6 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,24
+length,A04e,9,23,1 1 1 1 1 1 1 1 3,1
+length,A04c,6,23,1 1 1 1 1 1,7
+length,A02e,11,17,1 1 1 1 1 1 1 1 1 1 5,1
+length,A02c,7,17,1 1 1 1 1 1 1,28
+length,A03e,6,17,1 1 1 1 1 1,6
+length,A03c,5,17,1 4 1 1 1,1
+length,A08e,5,19,1 1 1 2 1,1
+length,A08c,1,19,1,21
+length,C12e,5,13,4 1 1 1 6,1
+length,C12c,0,13,,26
+length,B08e,1,23,24,1
+length,B08c,20,23,2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1,29
+length,A15e,5,12,5 1 6 1 1,1
+length,A15c,1,12,6,25
+length,B04e,3,21,1 1 1,21
+length,B04c,5,21,1 1 1 1 4,1
+length,D09e,4,10,1 1 1 2,12
+length,D09c,3,10,1 1 4,18
+length,D16e,4,10,1 1 1 2,23
+length,D16c,1,10,1,22
+length,D11e,4,11,1 1 1 2,12
+length,D11c,5,11,1 1 1 4 1,21
+length,C07e,5,22,1 1 1 2 1,12
+length,C07c,5,22,1 1 1 4 1,1
+length,C15e,4,19,5 1 12 2,1
+length,C15c,2,19,12 1,1
+length,C02e,8,17,1 1 1 1 1 1 1 1,6
+length,C02c,4,17,1 9 1 1,1
+length,A10e,7,19,4 1 1 1 1 1 1,14
+length,A10c,2,19,12 1,1
+length,A07e,5,20,1 1 1 2 1,6
+length,A07c,3,20,1 1 1,8
+length,A13e,4,16,5 1 1 1,16
+length,A13c,3,16,2 9 11,1
+length,C03e,6,19,1 1 1 1 1 1,12
+length,C03c,7,19,1 1 1 1 1 1 5,1
+length,A05e,5,14,1 1 1 2 1,1
+length,A05c,4,14,1 1 1 1,11
+length,B11e,3,22,1 1 1,21
+length,B11c,9,22,1 1 1 1 1 1 1 1 1,8
+length,A12e,6,15,4 1 1 1 1 3,1
+length,A12c,7,15,2 1 1 1 1 1 1,2
+length,C10e,5,15,4 1 1 1 1,6
+length,C10c,11,15,6 1 1 1 1 1 1 1 1 1 1,19
+length,A11e,4,15,4 1 1 6,1
+length,A11c,2,15,15 1,18
+length,A14e,7,15,5 1 1 1 1 1 5,1
+length,A14c,1,15,20,1
+length,B07e,3,21,1 1 1,21
+length,B07c,14,21,1 1 1 1 1 1 1 1 1 1 1 1 1 1,15
+length,C04e,7,16,1 1 1 1 1 1 1,6
+length,C04c,11,16,1 1 1 1 1 1 1 1 1 1 1,33
+length,C14e,4,13,5 1 1 1,6
+length,C14c,4,13,8 1 1 1,7
+length,C08e,5,15,1 1 1 2 1,1
+length,C08c,6,15,1 1 1 1 1 1,27
+length,D13e,4,10,1 1 1 2,23
+length,D13c,4,10,1 1 6 1,1
+length,D08e,5,11,1 1 1 1 1,23
+length,D08c,6,11,1 1 1 1 1 1,18
+length,B16e,3,32,1 1 1,21
+length,B16c,9,32,1 1 1 1 1 1 1 1 1,21
+length,D02e,5,10,1 1 1 1 1,12
+length,D02c,4,10,1 9 1 1,1
+length,D12e,4,10,1 1 1 2,12
+length,D12c,4,10,1 9 1 1,2
+length,B03e,1,13,24,1
+length,B03c,3,13,3 10 1,1
+length,B13e,3,22,1 1 1,21
+length,B13c,7,22,1 1 1 1 1 1 1,6
+length,B01e,1,8,24,1
+length,B01c,6,8,2 1 1 1 1 1,6
+length,C09e,5,20,4 1 1 1 6,1
+length,C09c,4,20,4 9 8 1,1
+length,D03e,5,12,1 1 1 1 1,12
+length,D03c,6,12,1 6 1 1 1 1,1
+length,B06e,1,17,24,1
+length,B06c,2,17,15 1,1
+length,A09e,5,13,4 1 1 1 1,16
+length,A09c,3,13,3 1 1,17
+length,D15e,4,11,1 1 1 2,23
+length,D15c,6,11,1 1 1 1 1 1,8
+length,B15e,3,27,1 1 1,21
+length,B15c,11,27,1 1 1 1 1 1 1 1 1 1 1,16
+length,D04e,5,11,1 1 1 1 1,12
+length,D04c,4,11,1 1 1 1,39
+length,D06e,5,10,1 1 1 1 1,23
+length,D06c,2,10,1 1,26
+length,C05e,5,16,1 1 1 2 1,1
+length,C05c,4,16,1 1 7 1,4
+length,A01e,8,17,1 1 1 1 1 1 1 1,7
+length,A01c,1,17,1,30
+length,B10e,1,18,24,1
+length,B10c,3,18,9 1 1,1
+length,D01e,5,11,1 1 1 1 1,12
+length,D01c,3,11,1 1 1,34
+length,B14e,3,26,1 1 1,21
+length,B14c,19,26,1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 5,1
+sum19,B12e,0,24,,24
+sum19,B12c,5,24,6 1 1 1 1,1
+sum19,A04e,5,23,1 1 1 1 1,1
+sum19,A04c,5,23,1 1 1 1 1,1
+sum19,A02e,5,17,1 1 1 1 1,1
+sum19,A02c,5,17,1 1 1 1 1,1
+sum19,A03e,5,17,1 1 1 1 1,1
+sum19,A03c,4,17,1 4 1 1,1
+sum19,A08e,4,19,1 1 1 2,1
+sum19,A08c,1,19,1,21
+sum19,C12e,5,13,4 1 1 1 6,1
+sum19,C12c,0,13,,26
+sum19,B08e,0,23,,24
+sum19,B08c,4,23,2 1 1 1,1
+sum19,A15e,4,12,5 1 6 1,1
+sum19,A15c,1,12,6,25
+sum19,B04e,3,21,1 1 1,21
+sum19,B04c,4,21,1 1 1 1,4
+sum19,D09e,4,10,1 1 1 2,12
+sum19,D09c,4,10,1 1 4 18,1
+sum19,D16e,4,10,1 1 1 2,23
+sum19,D16c,1,10,1,22
+sum19,D11e,4,11,1 1 1 2,12
+sum19,D11c,4,11,1 1 1 4,1
+sum19,C07e,4,22,1 1 1 2,1
+sum19,C07c,4,22,1 1 1 4,1
+sum19,C15e,4,19,5 1 12 2,1
+sum19,C15c,5,19,12 1 1 1 1,1
+sum19,C02e,5,17,1 1 1 1 1,1
+sum19,C02c,4,17,1 9 1 1,1
+sum19,A10e,4,19,4 1 1 1,1
+sum19,A10c,5,19,12 1 1 1 1,1
+sum19,A07e,4,20,1 1 1 2,1
+sum19,A07c,4,20,1 1 1 8,1
+sum19,A13e,5,16,5 1 1 1 16,1
+sum19,A13c,4,16,2 9 11 1,1
+sum19,C03e,5,19,1 1 1 1 1,1
+sum19,C03c,5,19,1 1 1 1 1,1
+sum19,A05e,4,14,1 1 1 2,1
+sum19,A05c,4,14,1 1 1 1,11
+sum19,B11e,3,22,1 1 1,21
+sum19,B11c,5,22,1 1 1 1 1,1
+sum19,A12e,4,15,4 1 1 1,1
+sum19,A12c,4,15,2 1 1 1,1
+sum19,C10e,4,15,4 1 1 1,1
+sum19,C10c,5,15,6 1 1 1 1,1
+sum19,A11e,5,15,4 1 1 6 1,1
+sum19,A11c,5,15,15 1 18 1 1,1
+sum19,A14e,4,15,5 1 1 1,1
+sum19,A14c,0,15,,20
+sum19,B07e,3,21,1 1 1,21
+sum19,B07c,5,21,1 1 1 1 1,1
+sum19,C04e,5,16,1 1 1 1 1,1
+sum19,C04c,5,16,1 1 1 1 1,1
+sum19,C14e,5,13,5 1 1 1 6,10
+sum19,C14c,5,13,8 1 1 1 7,1
+sum19,C08e,4,15,1 1 1 2,1
+sum19,C08c,5,15,1 1 1 1 1,1
+sum19,D13e,4,10,1 1 1 2,23
+sum19,D13c,4,10,1 1 6 1,1
+sum19,D08e,5,11,1 1 1 1 1,23
+sum19,D08c,5,11,1 1 1 1 1,1
+sum19,B16e,3,32,1 1 1,21
+sum19,B16c,5,32,1 1 1 1 1,1
+sum19,D02e,5,10,1 1 1 1 1,12
+sum19,D02c,4,10,1 9 1 1,1
+sum19,D12e,4,10,1 1 1 2,12
+sum19,D12c,4,10,1 9 1 1,2
+sum19,B03e,0,13,,24
+sum19,B03c,4,13,3 10 1 1,15
+sum19,B13e,3,22,1 1 1,21
+sum19,B13c,5,22,1 1 1 1 1,1
+sum19,B01e,0,8,,24
+sum19,B01c,4,8,2 1 1 1,1
+sum19,C09e,5,20,4 1 1 1 6,1
+sum19,C09c,4,20,4 9 8 1,1
+sum19,D03e,5,12,1 1 1 1 1,12
+sum19,D03c,5,12,1 6 1 1 1,1
+sum19,B06e,0,17,,24
+sum19,B06c,5,17,15 1 1 1 12,1
+sum19,A09e,4,13,4 1 1 1,1
+sum19,A09c,4,13,3 1 1 17,1
+sum19,D15e,4,11,1 1 1 2,23
+sum19,D15c,5,11,1 1 1 1 1,1
+sum19,B15e,3,27,1 1 1,21
+sum19,B15c,5,27,1 1 1 1 1,1
+sum19,D04e,5,11,1 1 1 1 1,12
+sum19,D04c,4,11,1 1 1 1,39
+sum19,D06e,5,10,1 1 1 1 1,23
+sum19,D06c,2,10,1 1,26
+sum19,C05e,4,16,1 1 1 2,1
+sum19,C05c,4,16,1 1 7 1,4
+sum19,A01e,5,17,1 1 1 1 1,1
+sum19,A01c,1,17,1,30
+sum19,B10e,0,18,,24
+sum19,B10c,4,18,9 1 1 1,1
+sum19,D01e,5,11,1 1 1 1 1,12
+sum19,D01c,3,11,1 1 1,34
+sum19,B14e,3,26,1 1 1,21
+sum19,B14c,5,26,1 1 1 1 1,1
+address,B12e,2,24,24 25,26
+address,B12c,5,24,6 7 8 9 10,11
+address,A04e,2,23,1 2,3
+address,A04c,2,23,1 2,3
+address,A02e,2,17,1 2,3
+address,A02c,2,17,1 2,3
+address,A03e,2,17,1 2,3
+address,A03c,2,17,1 5,6
+address,A08e,2,19,1 2,3
+address,A08c,2,19,1 22,29
+address,C12e,1,13,4,5
+address,C12c,2,13,26 27,31
+address,B08e,2,23,24 25,26
+address,B08c,1,23,2,3
+address,A15e,2,12,5 6,12
+address,A15c,3,12,6 31 32,33
+address,B04e,2,21,1 2,3
+address,B04c,2,21,1 2,3
+address,D09e,2,10,1 2,3
+address,D09c,2,10,1 2,6
+address,D16e,2,10,1 2,3
+address,D16c,2,10,1 23,24
+address,D11e,2,11,1 2,3
+address,D11c,2,11,1 2,3
+address,C07e,2,22,1 2,3
+address,C07c,2,22,1 2,3
+address,C15e,2,19,5 6,18
+address,C15c,2,19,12 13,14
+address,C02e,2,17,1 2,3
+address,C02c,2,17,1 10,11
+address,A10e,1,19,4,5
+address,A10c,2,19,12 13,14
+address,A07e,2,20,1 2,3
+address,A07c,2,20,1 2,3
+address,A13e,4,16,5 6 7 8,24
+address,A13c,1,16,2,11
+address,C03e,2,19,1 2,3
+address,C03c,2,19,1 2,3
+address,A05e,2,14,1 2,3
+address,A05c,2,14,1 2,3
+address,B11e,2,22,1 2,3
+address,B11c,2,22,1 2,3
+address,A12e,1,15,4,5
+address,A12c,1,15,2,3
+address,C10e,1,15,4,5
+address,C10c,5,15,6 7 8 9 10,11
+address,A11e,1,15,4,5
+address,A11c,2,15,15 16,34
+address,A14e,6,15,5 6 7 8 9 10,15
+address,A14c,2,15,20 21,22
+address,B07e,2,21,1 2,3
+address,B07c,2,21,1 2,3
+address,C04e,2,16,1 2,3
+address,C04c,2,16,1 2,3
+address,C14e,4,13,5 6 7 8,14
+address,C14c,3,13,8 9 10,11
+address,C08e,2,15,1 2,3
+address,C08c,2,15,1 2,3
+address,D13e,2,10,1 2,3
+address,D13c,2,10,1 2,8
+address,D08e,2,11,1 2,3
+address,D08c,2,11,1 2,3
+address,B16e,2,32,1 2,3
+address,B16c,2,32,1 2,3
+address,D02e,2,10,1 2,3
+address,D02c,2,10,1 10,11
+address,D12e,2,10,1 2,3
+address,D12c,2,10,1 10,11
+address,B03e,2,13,24 25,26
+address,B03c,2,13,3 13,14
+address,B13e,2,22,1 2,3
+address,B13c,2,22,1 2,3
+address,B01e,2,8,24 25,26
+address,B01c,1,8,2,3
+address,C09e,1,20,4,5
+address,C09c,2,20,4 13,21
+address,D03e,2,12,1 2,3
+address,D03c,2,12,1 7,8
+address,B06e,2,17,24 25,26
+address,B06c,2,17,15 16,17
+address,A09e,1,13,4,5
+address,A09c,2,13,3 4,5
+address,D15e,2,11,1 2,3
+address,D15c,2,11,1 2,3
+address,B15e,2,27,1 2,3
+address,B15c,2,27,1 2,3
+address,D04e,2,11,1 2,3
+address,D04c,2,11,1 2,3
+address,D06e,2,10,1 2,3
+address,D06c,2,10,1 2,28
+address,C05e,2,16,1 2,3
+address,C05c,2,16,1 2,9
+address,A01e,2,17,1 2,3
+address,A01c,2,17,1 31,32
+address,B10e,2,18,24 25,26
+address,B10c,2,18,9 10,11
+address,D01e,2,11,1 2,3
+address,D01c,2,11,1 2,3
+address,B14e,2,26,1 2,3
+address,B14c,2,26,1 2,3

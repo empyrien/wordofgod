@@ -1,0 +1,7 @@
+# Can a reader distinguish these word orders?
+
+This is a **constructed teaching example**, not a discovery or a test of the Writings. Both short passages were composed for this exercise. They have no spiritual attribution. The first describes neighbours fetching water during a repair. The second concerns two children planting trees to give birds shade.
+
+Each pair of 77-word lists uses the same numbers and contains exactly the same words with the same frequencies. Starting just before the first word, take successive steps beginning 5, 6, 4, 10. In one list we deliberately placed an intact sentence at the resulting 16 positions. In the other we moved four chunks of four words into the order 3, 1, 4, 2. This preserves even 12 of the 15 joins within each output. Could readers tell where the sense breaks, even though the ingredients and topic remain?
+
+Two separate sessions of the same model get each of the four outputs. Give each only one excerpt, with the same [question](rehearsal/prompt.txt) and no information about source, comparison, word choices or intended answer. Record all eight attempts. A whole reading requires WHOLE, span 1–16 and a literal grammatical connection across the middle. Record any intelligible partial spans, differences in interpretation and missing replies. No p-value or independent human confirmation. Short, modern examples with known answers cannot establish performance on historical fragments. No results are available at the time of writing this plan.

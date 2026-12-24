@@ -1,0 +1,25 @@
+# Does the same reading work in other paragraphs of the published collection?
+
+The [Moses case](moses.md) survives an edition check through its first twelve words. Could the same letters at the same starting point produce other intelligible language, without picking a new place to stop? Use **all the paragraphs** from the same Bahá’í Reference Library volume. This is a transfer to other passages and paragraph boundaries. It is not an independent corpus. The study follows inspection of the individual example and other texts in several projects.
+
+## What is known already
+
+We have examined BB00381, examples of the inventory results, the Library paragraphs of BH00031, BH00431, BH00746 and BH02222, and the earlier [procedures for these volumes](../alignments/paragraphs.py). We already know that the twelve positions fit 630 of 10,190 prose paragraph elements in 876 sections, out of 3,315 giving six. This count comes from a rough size check omitting footnote markers and the interior of ten other inline elements. Include actual body text of inline spans in the definitive count. We have not read new selections from this volume in this study. Some identical or similar passages may have appeared previously.
+
+## Freeze the interpretation
+
+Use the exact [XHTML file](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml) in the [manifest](../alignments/volumes.json), retaining the printed body divisions with nine-digit anchors as in study D. Exclude bracketed groups and footnote superscripts and link labels. Count words as in the initial study, including initial formulae. Start all paragraphs at zero. No free offset. Use letters 5 to 16 of BB00381 ¶8, by position. The first six landing positions are 30, 60, 65, 66, 96, 97. The rest must be **197, 201, 261, 262, 292, 293**. We cannot break or restart the rule after six.
+
+Before reading the new samples, set aside all four sections containing the known anchors 765819249, 749828845, 685567086 and 638812966. Also flag exact matches of the first twelve normalized output words with previously eligible inventory outputs, including the 89 separate-band results. Count an identical result only once for primary comparisons, retaining the first eligible occurrence in collection order. Keep all locations, including those already seen. This procedure reduces recurrence. It cannot guarantee first exposure.
+
+## Read first
+
+Give each twelve-word selection a whole-word shuffle of the same twelve words and an uninterrupted twelve-word positive control from the same paragraph. Sort zero-based indexes i on SHA-256 of UTF-8 `library-mix-v1/anchor/i`. Take the intact start from the integer SHA-256 of `library-plain-v1/anchor` modulo (paragraph size − 11) in zero-based indexing. Use three fresh masked AI readers. Send each wording from a given paragraph to a different reader. Balance assignment by rotating the three presentations in a fixed hash order of paragraphs, and reordering each reader's packet separately. Hide the source, goal, labels and other ratings. Record the generator and packet digests before sending any text.
+
+Question one is whether **all twelve** selected words sustain a connected reading in order, allowing the beginning and end to fall within a longer passage. Record a tentative literal account explaining how word six relates to what follows. Mark genuine uncertainty separately. Question two is whether the first six alone give an intelligible fragment. This is descriptive. Record a split after six on all presentations, including controls. A single model assessment can miss sense or find it too easily. Keep a coverage record and every discrepancy.
+
+Primary summary is the number of clear readings across all twelve on the eligible new selections and their reordered alternatives, controlling for the opportunity to notice any entire sentence. For comparison show the paired discordant counts, and the intact positive control rate. One possible connected passage merits follow-up even without a group difference. An unknown message has no required subject. Reread clear and doubtful cases with their literal meaning and corresponding unaltered continuations. If at least eighteen words fit, inspect the next six steps from the same band order, continuing to the next inward band after letter nineteen. Do not borrow the inventory's second rendering of the same band. If fewer than six words fit, report the limitation. There is no general claim that this band-to-band move is prescribed.
+
+## Count the alternate ways to see the ending
+
+For all 3,315 or more first-six opportunities, repeat the [ending diagnostic](endings-plan.md) across all 60 step orders. Report both inclusion of the known tablet and exclusion of the four previously examined works. Do not require any word ending for language review. Save all cases of the specific ناه ending at least three times. No formal significance can be assigned to a pattern chosen from the original words.

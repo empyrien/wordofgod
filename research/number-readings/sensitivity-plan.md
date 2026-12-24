@@ -1,0 +1,17 @@
+# How much intact language could the search miss?
+
+Supplement to the [opening plan](opening-plan.md). First scan in progress. We have seen the duration and the number of destinations processed, no winners, ranks, census of eligible paths or continuation scores.
+
+## A test with a known answer
+
+Use one intact 24-word segment per record of ‘Abdu’l-Bahá in the unused fifth (split zero) having enough words. Its start is the integer SHA-256 of `plain-control-24/` followed by the record ID, reduced modulo the number of possible starts, zero-based. Include titles and paragraph boundaries. Compare the first twelve words with a permutation moving four groups of three into the order 3, 1, 4, 2. Record strict wins, ties and losses, including by the existing language labels.
+
+Ask whether the intact openings beat the **strongest** original BB competitor for each method. This score-only exercise is diagnostic. It does not make arbitrary words compatible with conditions on their values. Then run a literal recovery experiment wherever the addresses do not depend on the output words. Use address, sum, sum19 and paragraph. For each, use the first eligible source and destination in ascending inventory ID order with 24 different positions, excluding the original best destination so the best outside rival survives. Replace exactly those positions in a separate working copy with each 24-word segment in turn. Do not modify the underlying cache. Try every BB record again in that modified destination. For the unrestricted slot the highest competitor elsewhere is the original recorded maximum. Combine the two competitions with the same tie rule. Count how often the designated pair wins, and verify the exact continuation whenever it does. Count no alternative routes as correct. This measures power for one designated passage and one location per rule. It cannot test unknown languages or ambiguous spelling. Do not compare names or restricted-language slots here.
+
+## Further details for the first continuation test
+
+Use the full 4,095 orders for each kind of comparison on each eligible observed slot. Start a Python 3.9+ Random generator from the UTF-8 SHA-256 integer of `tail-v1/method/slot/type` with type `words` or `instructions`. Shuffle a fresh copy of the sequence on each draw. Retain duplicates. Separate the eligibility rate for the second comparison from the conditional tail rank. For the planned strongest follow-up per method, choose the smallest worse tail rank among sufficiently supported slots, then highest continuation score, then the predefined slot order. If none qualifies for assessing both comparisons, still inspect the highest raw continuation score. Keep all missing cases.
+
+For a masked continuous control start at SHA-256 integer of `ordinary-24/method/slot/pin` modulo the number of possible starts. Where a replacement destination is needed take the first other main BH record in catalogue ID order of the same language and sufficient size. If a comparison slot is empty, mark it untested. Use the same question for actual text and controls. Do not present an unblinded near reading as independent evidence.
+
+A sensitivity failure will justify testing longer sustained readings directly on the same methods as a **new, disclosed experiment**, even if none of the first openings continues. Keep the initial outcome. Reversing a result by changing the metric on the same outputs would require fresh controls and independent confirmation.

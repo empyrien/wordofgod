@@ -2,6 +2,22 @@
 
 **When looking for previously unknown language, leave the words and the subject open.** Fix how to read, then ask whether the result makes sense in Arabic or Persian. A recognizable sentence can be a discovery even if no one anticipated a single word. A correct guess about a familiar formula can be useful even if it reveals no new text. Keep those two results separate.
 
+## What does it say?
+
+For the search for new guidance, prioritize experiments that can actually produce a passage. A perfect symmetry in numbers, words or shapes can be studied as composition. By itself it tells us nothing about the content of a proposed message. Pursue such a clue here only when it specifies how to read.
+
+In a progress report, say whether any connected thought emerged. If it did, show the original words, a literal reading, what is being asserted or asked, where the sense breaks down, and what happened on the next stretch. If readers supplied the thought from context, or the method recovered an existing quotation, say so. Test whether the **idea** is new separately from whether the **wording** is new. Neither finding would by itself establish religious authority.
+
+## Why start with a procedure?
+
+Suppose the same word occurs at positions 12 and 407 in a Tablet. Two different numbers can select the same word. Conversely, a repeated step can reach different words each time. **The relationship could be visible only when one sequence acts on another.** Neither sequence needs to look unusual by itself. This explains why the experiment is worth doing. It gives no evidence on its own that a second text exists.
+
+Try genuinely different ways of producing a reading. One text could supply positions in another, a choice within each successive line, or a condition determining which word qualifies. For example, with steps 5, 6, 4, 10 and a start just before word one, cumulative counting selects words 5, 11, 15, 25. Counting is one illustration. No single operation, starting number, geometry or pairing of authors is required. Varying a parameter of one method tests variants of that method.
+
+**Keep discovery and testing separate.** Start a search for unknown language without requiring repeated words, an unusual sum, a familiar sentence or a subject. If a pattern or a passage suggested the method, say which material helped design it. Keep that observation as a lead and test the fixed procedure on unused material. A result about composition or transcription can stand on its own. To claim a new reading, show what the procedure produces, including the awkward parts, and how far the sense continues.
+
+For a proposal involving two texts, explain which source supplies the instructions and which supplies the words. Let an alternative set of instructions compete with the same access to words and the same number of attempts. Also ask whether the selected words still seem as coherent out of order. These comparisons test different possibilities. Keep a previously unseen continuation apart from the opening used to choose a candidate.
+
 ## What to record before reading
 
 1. **Where and why.** Cite the source passage, author, language, edition or manuscript and revision. Explain why the source suggests this operation. Mark any interpretive choice. Identify material already examined and reserve a different passage or text family for confirmation.
