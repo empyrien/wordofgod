@@ -126,3 +126,113 @@ def prepare(root,out,scratch):
                 continuous_six=sum(len(listnums(r["continuous"]))>=18 for r in sel)))
     save(out/"coverage.csv",z)
     print("All eligible counts",len(data),within-len(data),"same family excluded",flush=True)
+
+def hold(root,values):
+    z=[]
+    for b in corpus(root,values,lambda pin:pin.startswith("AB")):
+        if b.split==0 and len(b.words)>=38:
+            i=int(h("plain-control-38/"+b.pin),16)%(len(b.words)-37)
+            z.append((b.pin,i+1,b.words[i:i+N]))
+    assert len(z)==2160
+    return sorted(z,key=lambda a:h("insert-38/"+a[0]))
+
+def best(data):
+    return min(data,key=lambda x:(-int(x["score"]),int(x["id"])))
+
+def get(root,rows):
+    codes,values=lex(root)
+    keep={a[t]for a in rows for t in ("target","source")}
+    books={b.pin:b for b in corpus(root,values,keep.__contains__)}
+    return codes,values,books
+
+def results(root,out,scratch):
+    rows=readzip(out/"sites.csv.gz")
+    codes,values,books=get(root,rows)
+    ctrl=hold(root,values)
+    need=set()
+    for _,_,words in ctrl:need.update(edges(words))
+    real=load(scratch/"real.csv")
+    maxima=load(scratch/"maxima.csv")
+    assert len(real)==len(rows)
+    assert len(maxima)==2998*3
+    notes=[];check=[];examples=[];site_groups=defaultdict(list)
+    perms={(m,j):p for m,j,p in trials()}
+    for a,r in zip(rows,real):
+        assert a["id"]==r["id"]
+        a["score"]=int(r["score"])
+        b=books[a["target"]];src=books[a["source"]]
+        assert src.fam!=b.fam and b.pin==b.fam
+        t=int(a["paragraph"])-1;u=int(a["start"])-1
+        lo=b.ends[t-1] if t else 0
+        assert lo==int(a["base"])
+        s=listnums(a["steps"])
+        assert s==src.v[u:u+len(s)]
+        for trial in ("real","fixed","words"):
+            j=0 if trial=="real"else 1
+            idx=path(s,trial,perms[trial,j])
+            if trial=="real":assert idx==listnums(a["positions"])[:N]
+            w=tuple(b.words[lo+i-1]for i in idx)
+            if trial=="real":
+                check.append((a["score"],w))
+                need.update(edges(w))
+        site_groups[a["target"],a["paragraph"]].append(a)
+    for x in maxima:
+        r=rows[int(x["id"])-1]
+        j=int(x["j"])
+        m=x["trial"]
+        assert int(x["group"])in (0,which(r))
+        idx=path(listnums(r["steps"]),m,perms[m,j])
+        b=books[r["target"]]
+        w=tuple(b.words[int(r["base"])+i-1]for i in idx)
+        need.update(edges(w));check.append((int(x["score"]),w))
+    # Plant each reserved opening at the same first site. Only the destination
+    # changes, so competing sites in that paragraph are the only others to rescore.
+    a=rows[0]
+    run=site_groups[a["target"],a["paragraph"]]
+    leader=best(rows[len(run):])
+    winner=best(rows)
+    p0=listnums(a["positions"])[:N]
+    inserts=[]
+    for pin,loc,chunk in ctrl[:20]:
+        alt={}
+        repl=dict(zip(p0,chunk))
+        for r in run:
+            pp=listnums(r["positions"])[:N]
+            if pp in alt:continue
+            w=tuple(repl.get(i,books[a["target"]].words[int(a["base"])+i-1])for i in pp)
+            alt[pp]=w;need.update(edges(w))
+        inserts.append((pin,loc,alt))
+    link=train(root,codes,values,need)
+    assert all(score(w,link)==s for s,w in check)
+    held=[score(w,link)for _,_,w in ctrl]
+    recovered=[]
+    for pin,loc,alt in inserts:
+        scores={k:score(w,link)for k,w in alt.items()}
+        real_score=scores.pop(p0)
+        competitor=max([leader["score"],*scores.values()])
+        recovered.append(dict(record=pin,start=loc,target=a["target"],paragraph=a["paragraph"],positions=string(p0),
+                              score=real_score,competitor=competitor,strict=int(real_score>competitor)))
+    save(out/"insertions.csv",recovered)
+    assert winner["score"]==int(maxima[0]["score"])
+    for g,category in enumerate(CATEGORIES):
+        comp=[a for a in maxima if int(a["group"])==g]
+        assert len(comp)==2998
+        chosen=best(r for r in rows if g==0 or g==which(r))
+        assert comp[0]["id"]==chosen["id"] and int(comp[0]["score"])==chosen["score"]
+        real_score=int(comp[0]["score"])
+        ranks={m:1+sum(q["trial"]==m and int(q["score"])>=real_score for q in comp)for m in METHODS}
+        notes.append(dict(scope=category,id=chosen["id"],score=real_score,**ranks,of=1000,
+                          better_prose=sum(t>real_score for t in held),reserved=len(held)))
+    save(out/"ranks.csv",notes)
+    savezip(out/"maxima.csv.gz",maxima);savezip(out/"real.csv.gz",real)
+    seen=set();leaders=[]
+    for a in sorted(rows,key=lambda x:(-x["score"],int(x["id"]))):
+        if a["family"]in seen or a["target"]in seen:continue
+        seen.update((a["target"],a["family"]))
+        leaders.append(a)
+        if len(leaders)==12:break
+    save(out/"leaders.csv",leaders)
+    print(len(check),"scores checked",len(leaders),"selected",sum(x["strict"]for x in recovered),"strict")
+
+if __name__=="__main__":
+    {"prepare":prepare,"results":results}[sys.argv[1]](*map(Path,sys.argv[2:]))
