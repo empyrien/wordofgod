@@ -12,8 +12,8 @@ import argparse,gzip,os,sys
 
 HERE=Path(__file__).resolve().parent
 start=monotonic()
-stages="readers setup reverse opening weighted whole transfer reduced divisions phrases sections editions".split()
-engines="train opening sensitivity mass_scan distance whole transfer phrases sections".split()
+stages="readers setup reverse opening weighted whole transfer reduced divisions phrases sections paragraphs editions".split()
+engines="train opening sensitivity mass_scan distance whole transfer phrases sections paragraphs".split()
 
 
 def progress(*args):
@@ -63,6 +63,10 @@ def runall(a):
             check(out)
         py("fragment_grade",D/"fragment-review")
         check("fragment-review")
+        for kind in ("adjacent","ranked"):
+            name=kind+"-review"
+            py("paragraph_grade",kind,D/name)
+            check(name)
 
     def setup():
         for name in engines:
@@ -186,6 +190,27 @@ def runall(a):
         check("sweep.csv")
         packets("fragment")
 
+    def paragraphs():
+        py("origins",raw,D/"origins")
+        check("origins")
+        out=D/"paragraph-results"
+        scratch=D/"paragraph-work"
+        py("paragraphs","prepare",raw,out,scratch)
+        shell(D/"paragraphs",raw,scratch)
+        py("paragraphs","results",raw,out,scratch)
+        check("paragraphs",out)
+        py("space",raw,D/"space")
+        check("space")
+        py("six","scores",raw,D/"six")
+        check("six")
+        for k in ("long","more"):
+            py("long_readings","assign",k,raw,D/(k+".txt"))
+            py("long_readings","reveal",k,raw,D/(k+"-reads.csv"))
+            check(k+"-reads.csv")
+        for k in ("adjacent","ranked"):
+            py("paragraph_cards",k,raw,D/(k+"-cards"),D/(k+"-private"))
+            check(k+"-cards")
+
     def editions():
         html=a.reference.resolve()
         py("editions",raw,html,D/"editions",D/"edit-readings.txt")
@@ -194,8 +219,13 @@ def runall(a):
         check("edition-reads.csv")
         py("fragment_checks",raw,html,D/"fragments")
         check("fragments")
+        if all((html.parent/(k+".html")).is_file()for k in ("bh00031","bh00431","bh00746")):
+            py("six","witness",raw,html.parent,D/"nearby")
+            check("nearby")
+        else:
+            progress("SKIP nearby, additional reference texts are absent")
 
-    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,editions)}
+    funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,paragraphs,editions)}
     assert list(funcs)==stages
     queue=a.stage or stages
     if "editions"in queue and not a.reference:
