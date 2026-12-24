@@ -4,6 +4,8 @@ We study how letters, numbers and visual arrangements work in the Arabic and Per
 
 [Ranked findings](research/landscape/README.md) · [One line per series](research/landscape/map.md) · [Plans](research/landscape/plans.md) · [Reading protocol](READING.md) · [What counts as a breakthrough](research/continuation/README.md#threshold-for-a-major-breakthrough)
 
+Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
+
 ## Start in the working branch
 
 Use `research/order-clues` for research and as your pull request base. The default branch `main` publishes a curated archive. The website download contains only part of the work. No chat history, private workspace or account is needed to read or run the examples.

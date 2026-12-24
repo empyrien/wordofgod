@@ -13,13 +13,13 @@ body:
     id: prediction
     attributes:
       label: How does the rule work, and what would count as success?
-      description: Give the source positions, direction, start and stop. For an unknown text, leave the words open. Describe how readers could evaluate the Arabic or Persian in order, allowing fragments. See READING.md.
+      description: Describe how the inputs produce the output, including start, order, choices and stopping point. No visible pattern or particular method is required. For unknown text, leave the words open. How will you assess an Arabic or Persian fragment and its continuation? See READING.md.
     validations:
       required: true
   - type: textarea
     id: comparison
     attributes:
       label: How could another reader test this?
-      description: Give comparisons and a result that would count against the rule. Consider shuffled words, similar passages and genuine prose in a blind reading. Note what you have seen. Link related work in research/methods.md.
+      description: What helped you choose the method? What will you keep unseen? Give alternatives with the same search opportunities, blind comparisons and a result that would count against your reading. Link related work in research/methods.md.
     validations:
       required: true
