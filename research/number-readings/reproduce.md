@@ -2,6 +2,8 @@
 
 Start from a checkout of this research branch. The complete run uses Python 3.9 or newer, a C++17 compiler, several GB of working space and about half an hour on the machine used here. The small lookups need only Python and the source collection. No third-party Python packages, translation engine, API keys or model calls. Leave Python assertions enabled.
 
+Two clean archive runs checked the work in stages. [Revision 2cc48859](https://github.com/empyrien/wordofgod/commit/2cc48859) matched 187 reference files. [Revision 67c40d8c](https://github.com/empyrien/wordofgod/commit/67c40d8c) matched 103 across readers, setup, paragraphs, details and editions, including the new Library work. Accounting for overlaps gives 227 distinct reference files. [Coverage by stage](replay-coverage.csv). The comparison covers deterministic outputs, not new model calls.
+
 ## Short route to the Arabic
 
 From the repository root, use a new private workspace. If you already have the [pinned PI collection](../partial-inventory/snapshot.json), use its absolute path as `PI` and omit `--fetch`. The download and optional Library requests below are the only network steps.
