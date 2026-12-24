@@ -1,0 +1,33 @@
+panel,scope,reading,accept,paths,actual_only,other_only,both,neither,prefixes,more,same,fewer,equal_weight_difference
+both_first,all,whole,Y,1285,160,113,27,985,439,67,323,49,0.040297
+both_first,2 5 10,whole,Y,240,50,24,12,154,1,1,0,0,0.108333
+both_first,20 2 200,whole,Y,101,16,10,4,71,1,1,0,0,0.059406
+both_first,others,whole,Y,944,94,79,11,760,437,65,323,49,0.040098
+both_first,all,whole,YU,1285,262,186,80,757,439,98,257,84,0.042317
+both_first,2 5 10,whole,YU,240,88,33,29,90,1,1,0,0,0.229167
+both_first,20 2 200,whole,YU,101,16,12,11,62,1,1,0,0,0.039604
+both_first,others,whole,YU,944,158,141,40,605,437,96,257,84,0.041896
+both_first,all,tail,Y,1285,197,139,42,907,439,76,301,62,0.029227
+both_first,2 5 10,tail,Y,240,60,29,16,135,1,1,0,0,0.129167
+both_first,20 2 200,tail,Y,101,16,12,7,66,1,1,0,0,0.039604
+both_first,others,tail,Y,944,121,98,19,706,437,74,301,62,0.028974
+both_first,all,tail,YU,1285,271,194,89,731,439,102,251,86,0.045451
+both_first,2 5 10,tail,YU,240,88,32,33,87,1,1,0,0,0.233333
+both_first,20 2 200,tail,YU,101,17,14,11,59,1,1,0,0,0.029703
+both_first,others,tail,YU,944,166,148,45,585,437,100,251,86,0.045057
+fixed_nine,all,whole,Y,1022,34,64,9,915,259,8,231,20,-0.036887
+fixed_nine,2 5 10,whole,Y,228,13,20,2,193,1,0,0,1,-0.030702
+fixed_nine,20 2 200,whole,Y,94,8,23,6,57,1,0,0,1,-0.159574
+fixed_nine,others,whole,Y,700,13,21,1,665,257,8,231,18,-0.036434
+fixed_nine,all,whole,YU,1022,72,89,26,835,259,19,220,20,-0.019534
+fixed_nine,2 5 10,whole,YU,228,37,36,14,141,1,1,0,0,0.004386
+fixed_nine,20 2 200,whole,YU,94,8,26,10,50,1,0,0,1,-0.191489
+fixed_nine,others,whole,YU,700,27,27,2,644,257,18,220,19,-0.018958
+fixed_nine,all,tail,Y,1022,77,101,25,819,259,19,217,23,-0.022457
+fixed_nine,2 5 10,tail,Y,228,30,38,9,151,1,0,0,1,-0.035088
+fixed_nine,20 2 200,tail,Y,94,8,23,6,57,1,0,0,1,-0.159574
+fixed_nine,others,tail,Y,700,39,40,10,611,257,19,217,21,-0.021875
+fixed_nine,all,tail,YU,1022,104,122,56,740,259,25,203,31,-0.022434
+fixed_nine,2 5 10,tail,YU,228,48,44,21,115,1,1,0,0,0.017544
+fixed_nine,20 2 200,tail,YU,94,9,27,11,47,1,0,0,1,-0.191489
+fixed_nine,others,tail,YU,700,47,51,24,578,257,24,203,30,-0.021932
