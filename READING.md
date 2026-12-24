@@ -2,6 +2,12 @@
 
 **When looking for previously unknown language, leave the words and the subject open.** Fix how to read, then ask whether the result makes sense in Arabic or Persian. A recognizable sentence can be a discovery even if no one anticipated a single word. A correct guess about a familiar formula can be useful even if it reveals no new text. Keep those two results separate.
 
+## What does it say?
+
+For the search for new guidance, prioritize experiments that can actually produce a passage. A perfect symmetry in numbers, words or shapes can be studied as composition. By itself it tells us nothing about the content of a proposed message. Pursue such a clue here only when it specifies how to read.
+
+In a progress report, say whether any connected thought emerged. If it did, show the original words, a literal reading, what is being asserted or asked, where the sense breaks down, and what happened on the next stretch. If readers supplied the thought from context, or the method recovered an existing quotation, say so. Test whether the **idea** is new separately from whether the **wording** is new. Neither finding would by itself establish religious authority.
+
 ## Why start with a procedure?
 
 Suppose the same word occurs at positions 12 and 407 in a Tablet. Two different numbers can select the same word. Conversely, a repeated step can reach different words each time. **The relationship could be visible only when one sequence acts on another.** Neither sequence needs to look unusual by itself. This explains why the experiment is worth doing. It gives no evidence on its own that a second text exists.
