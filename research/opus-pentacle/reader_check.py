@@ -35,6 +35,7 @@ def load(d,study,module):
             p={s["items"][q["id"]]["pin"]:q for q in ans}
             assert set(p)=={i,c}
             z=p[c]["text"]
+            c-=getattr(module,"CONTROL_OFFSET",0)
             ok=int(closed(CONTROL[c]) in closed(z))
             clear=int(closed(CONTROL[c]) in "".join(confident(z)))
             receipts.append(dict(tag=tag,page=i,confidence=p[i]["confidence"],control=c,literal=ok,clear=clear))
