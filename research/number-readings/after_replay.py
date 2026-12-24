@@ -44,6 +44,31 @@ def check(source,target):
     else:assert source.read_bytes()==target.read_bytes(),source
 
 
+def check_supplements():
+    missing=set()
+    for name in ("sample","second","focus","long"):
+        src=HERE/("after-"+name)
+        packets={r["reader"]:r for r in load(src/"packets.csv")}
+        for kind in (("answers","syntax")if name=="long"else ("answers",)):
+            directory=HERE/f"after-{name}-{kind}"
+            sums=load(directory/"checks.csv")
+            assert set(packets)=={r["reader"]for r in sums}
+            for a in sums:
+                user=a["reader"];packet=packets[user]
+                assert a["request"]==packet["digest"]and a["items"]==packet["n"]
+                path=directory/(user+".psv")
+                if not a["answer"]:
+                    assert not path.exists()
+                    missing.add((name,kind,user))
+                    continue
+                body=path.read_text()
+                assert h(body)==a["answer"]
+                rows=[s.split("|",2)for s in body.splitlines()]
+                assert [int(r[0])for r in rows]==list(range(1,int(a["items"])+1))
+                assert all(r[1]in ("Y","U","N")and r[2].strip()for r in rows)
+    assert missing=={("long","answers","field"),("focus","answers","vale")}
+
+
 def replay(raw,volume,collection,panels):
     with TemporaryDirectory(prefix="directions-")as td:
         tmp=Path(td)
@@ -76,6 +101,30 @@ def replay(raw,volume,collection,panels):
             folder=f"after-review{n}"
             run("after_review",n,tmp/folder)
             compare(folder)
+        if set(panels)=={12,15,18}:
+            run("after_second",raw,volume,tmp/"after-second",tmp/"second-cards")
+            compare("after-second")
+            run("after_water",raw,volume,tmp/"after-water",tmp/"water-cards")
+            run("after_water_grade",tmp/"after-water-review")
+            compare("after-water");compare("after-water-review")
+            for n in (12,18):
+                run("after_again",raw,volume,n,tmp/f"after-again{n}",tmp/f"again-cards{n}")
+                compare(f"after-again{n}")
+            run("after_agree",tmp)
+            compare("after-agree12");compare("after-agree18")
+            run("after_focus",raw,volume,tmp,tmp)
+            compare("after-focus");compare("after-long")
+            check_supplements()
+            run("after_prefix",raw,volume,tmp,tmp)
+            compare("after-prefix");compare("after-extend")
+            run("after_musk",raw,volume,tmp/"after-musk",tmp/"musk-cards")
+            compare("after-musk")
+            run("after_prefix_grade",tmp)
+            for k in ("prefix","extend","musk"):compare(f"after-{k}-review")
+            run("after_offset",raw,volume,tmp/"after-offset",tmp/"offset-cards")
+            run("after_offset_grade",tmp/"after-offset-review")
+            compare("after-offset");compare("after-offset-review")
+            run("after_day",raw,tmp/"after-day");compare("after-day")
         print("Matched",count,"files.")
 
 
