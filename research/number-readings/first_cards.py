@@ -24,9 +24,9 @@ def destinations(raw):
     return texts
 
 
-def pack(raw,records,count,names,out,private,salt,split):
+def pack(raw,records,count,names,out,private,salt,split,books=None):
     out.mkdir();private.mkdir(mode=0o700)
-    books=destinations(raw)
+    if books is None:books=destinations(raw)
     message=MORE if split else OPEN
     for dest in [out,private]:(dest/"instructions.txt").write_text(message+"\n")
     slots=defaultdict(dict)

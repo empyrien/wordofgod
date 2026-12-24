@@ -65,18 +65,20 @@ def requests(folder):
                        size=int(a["available"]),target=a["target"],q=bytes(q))
 
 
-def collect(raw,req):
+def collect(raw,req,methods=METHODS):
     by=defaultdict(list)
     for r in req:by[r["q"]].append(r)
     pref=sorted({q[:i]for q in by for i in range(1,len(q))})
     totals=Counter();seen=Counter()
     exclusions={r["target"]for r in req}
     hits=[]
+    ceiling=max(max(r['q'])for r in req)
     for pin,fam,ends,stops,data in inputs(raw):
         seen[pin[:2],"records"]+=1
         for method,v in data.items():
+            if method not in methods:continue
             seen[pin[:2],method]+=len(v)
-            s=bytes(x if 0<x<=90 else 0 for x in v)
+            s=bytes(x if 0<x<=ceiling else 0 for x in v)
             for q in pref:
                 cnt=counter(s,q)
                 if cnt:
@@ -108,12 +110,12 @@ def collect(raw,req):
     return hits,totals
 
 
-def summaries(req,hits,totals):
+def summaries(req,hits,totals,methods=METHODS):
     which=defaultdict(list)
     for a in hits:which[a["id"],a["arm"],a["method"]].append(a)
     rows=[];paths=[];audit=[]
     for r in req:
-        for method in METHODS:
+        for method in methods:
             group=which[r["id"],r["arm"],method]
             q=r["q"]
             counts=[totals[method,q[:i],"all"]-totals[method,q[:i],r["target"]]for i in range(1,len(q))]
