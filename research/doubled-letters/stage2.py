@@ -37,11 +37,8 @@ def stem_marks(raw):
 
 
 def seen_set():
-    out = set()
-    for path in HERE.parent.rglob("*"):
-        if path.suffix in (".md", ".csv") and HERE not in path.parents:
-            out |= {(p, int(k)) for p, k in article_run.LINK.findall(path.read_text(encoding="utf-8", errors="ignore"))}
-    return out | {("BB00090", 18), ("BB00090", 19)}
+    # Changed on 18 December 2026: read from ../article-rule/seen-places.csv. See the addendum in protocol.md.
+    return article_run.seen_places("doubled-letters stage 2") | {("BB00090", 18), ("BB00090", 19)}
 
 
 def main(folder):

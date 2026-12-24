@@ -44,3 +44,15 @@ Stage 1 gave 4 votes for the Báb and none for Bahá’u’lláh, so its test wa
 3. **Count.** A vote counts as stated when both readers say so. Stage 1’s stated vote in the main sample is added.
 4. **Test.** Among stated votes, the share that fits without the article, against one half, one-sided. A stated number is not a coincidence, so the two forms are equally open to an author. A pass needs at least 5 stated votes and p < .05. Bahá’u’lláh is tested too if he has 5; then Holm over the two.
 5. **Against.** Fewer than 5 stated votes means not testable. Stated votes with the article, beyond the uses of the Book of Five Modes that the text marks, count against the rule.
+
+## Addendum of 18 December 2026: the list of places cited before is now a file
+
+Written after both stages had been run and read. It changes no rule and no number.
+
+**What was wrong.** Rule 3 leaves out the paragraphs that an earlier study had linked to. `run.py` collected them by reading every `.md` and `.csv` file in the repository at the moment of the run, and the list was not saved. Every study added later made the list longer, so a rerun moved places from the new sample to the sample cited before. On 18 December a rerun gave 550 and 341 windows in new places where this study reports 556 and 353, and 140 and 70 in places cited before where it reports 134 and 58. The votes and the chance means were the same.
+
+**How the list was recovered.** It did not have to be guessed. The studies of 12 to 16 December were made one after another in one working folder, and the log of the runs gives their order. That folder stood at commit `64eb8db` all that time, so the list is every link in that commit, and every link in the 26 studies made there before this one, as commit `504107f` has them. `two-names` was published elsewhere on 14 December and was not in the folder, so its links do not belong to the list. [`recover_seen.py`](recover_seen.py) builds the list from the two commits.
+
+**How it was checked.** With this list, `run.py`, `stage2.py` and `statements.py` write every data file of this study again byte for byte. The doubled-letters study, which uses the same function, also comes out byte for byte. With the links of `two-names` added, two windows of the Báb’s fall on the wrong side. The check has a limit: only 158 of the 15,921 places have a window of this study. If a later edit to an older study added or removed a link to any other place, the outputs could not show it, and it would make no difference to them.
+
+**What changed.** `seen_places()` reads [`seen-places.csv`](seen-places.csv) and nothing else. The column `seen_from` names the first search for which a place counted as cited before: this study, stage 1 of [doubled letters](../doubled-letters/protocol.md), or its stage 2. Each later list contains the earlier ones.

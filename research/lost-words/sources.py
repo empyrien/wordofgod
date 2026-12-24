@@ -80,7 +80,7 @@ def main():
         w = csv.DictWriter(f, list(out[0]))
         w.writeheader()
         w.writerows(out)
-    res = dict(sayings=len(out), by_source=dict(Counter(r["source"] for r in out)), places_by_source={c: sum(r["places"] for r in out if r["source"] == c) for c in {r["source"] for r in out}},
+    res = dict(sayings=len(out), by_source=dict(Counter(r["source"] for r in out)), places_by_source={c: sum(r["places"] for r in out if r["source"] == c) for c in sorted({r["source"] for r in out})},
                passages={k: dict(v) for k, v in count.items()}, agreement=round(sum(J[0][k] == J[1][k] for k in J[0]) / len(J[0]), 3),
                speeches=sorted(i for i in speech[0] if speech[0][i] == speech[1][i] == "S"))
     (H / "sources.json").write_text(json.dumps(res, indent=1) + "\n")

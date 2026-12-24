@@ -45,7 +45,7 @@ out["last_letter_rule_same_text"], out["last_letter_rule_surname"] = same_text()
 score.matches = real
 # Letters used, by author, in texts
 use = {a: collections.Counter(l for r in rows if r[0][:2] == a for l in {x[0] for _, x in r[3]}) for a in ("BB", "BH")}
-out["texts_by_first_letter"] = {a: dict(c.most_common()) for a, c in use.items()}
+out["texts_by_first_letter"] = {a: dict(sorted(c.items(), key=lambda x: (-x[1], x[0]))) for a, c in use.items()}
 # A town written within four words of the letter that stands for it
 beside = []
 for pin, row, w, c in rows:
