@@ -6,6 +6,7 @@ from after import HERE
 from after_replay import check
 from land_replay import copy_replies
 import tail, land_double, lists, audit_lists, lists_read, lists_known, lists_follow, lists_editions
+import lists_show
 
 
 def replay(raw,vols,collection):
@@ -34,6 +35,13 @@ def replay(raw,vols,collection):
         folder=tmp/"lists-lookup"
         lists.save_all(raw,vols,folder)
         compare("lists-lookup")
+        inputs = [r for r in lists_show.readzip(folder / "sites.csv.gz")
+                  if r["status"] in ("complete", "known")]
+        records = lists_show.books(raw, {r[k] for r in inputs for k in ("source", "destination")})
+        for r in inputs:
+            for reverse in (False, True):
+                lists_show.trace(r, records, reverse)
+        print(2*len(inputs), "list traces checked", flush=True)
         audit=tmp/"lists-crosscheck.csv"
         audit_lists.run(collection,audit)
         compare("lists-crosscheck.csv")

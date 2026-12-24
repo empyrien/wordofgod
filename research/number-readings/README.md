@@ -1,6 +1,16 @@
 # Can one passage select a new reading in another?
 
-**We found a six-word selection that can be read as an Arabic sentence. It did not continue.** Two reordered procedures that keep the same neighboring pairs did as well or better on other passages. We have no basis for attributing the new sentence to Bahá’u’lláh or for treating it as additional guidance.
+**A fixed sequence of numbers can pick out intelligible Arabic and Persian fragments. We have yet to find one that carries a thought forward reliably.** The readings here are experimental. We have no basis for attributing a new sentence to Bahá’u’lláh or for treating it as guidance.
+
+## Three cases to examine
+
+| What appeared | Who chose the words? | What happened next? |
+|---|---|---|
+| [Six words about Moses](moses.md) | We noticed a shorter reading inside a longer one. Its jumps occur at [3,571 locations](after.md). | No sustained reading through 24 words. Changing only the last three of twelve steps removed an apparent advantage. |
+| [An account of opposition in Arabic](land-reading.md) | Claude proposed five opening words. The next twelve came from consecutive letters of the Báb. | The first word returned at the end. Two steps then landed in the same word. [Other passages with that return](return.md) produced no clear reading in the specified order. |
+| [A Persian phrase about truth and knowledge](lists.md) | No editor chose those seven words. We selected the appealing portion after seeing a longer reading. | The next words broke the thought. Using complete lists in 344 new comparisons gave one initially clear reading and reversing the terms gave two. |
+
+For a quick check use the [step-by-step commands](first-reproduce.md). The [reader protocol](../../READING.md) distinguishes finding a phrase, showing it is unusual and explaining what its words mean.
 
 ## Start with the words
 
@@ -28,6 +38,12 @@ Starting from the words, subtract each kept position from the next. A selection 
 | [Give the numbers a longer text](wide.md) | Eight opening rules and searches of up to 62.7 million 38-word routes produced no reliable continuation. Printed word divisions changed several leading results. |
 | [Test every other inventory paragraph](twelve.md) | 14,723 eligible twelve-word starts. Removing the inscription’s duplicate representation led to the Moses case among 89 two-paragraph results. |
 | [Hold the letters fixed across the Reference Library volume](library.md) | Twelve clear readings in 616 on reassessment, versus twelve and seventeen with reordered jumps. None of 246 sustained a clear eighteen-word reading. |
+| [Find every source for the six jumps](after.md) | The first three usually spell the end of Allāh. [Two exact matches](after-examples.md) lead to different next words. The [candidate about water](after-water.md) and [another about musk](after-musk.md) did not continue. |
+| [Select 72 new phrases before looking up the jumps](first.md) | 26 have exact sources. One is in [the Báb’s discussion of a particular letter](first-letter.md). The [best candidates](joins.md) broke on further reading. |
+| [Give Claude the editor’s role](opus.md) | Six of 24 openings could be read with consecutive letter values. No complete continuation cleared both readers. |
+| [Use full word values instead](whole-words.md) | Twenty of sixty proposals matched. The [last six words](tails.md) sometimes made sense in isolation even when the whole did not. |
+| [Count letters in the destination](land.md) | Readers accepted two of 158 original continuations and one reordered comparison after twelve extra words. None held through six further words. |
+| [Let the source list fix both ends](lists.md) | One space near the beginning of *Gems of Divine Mysteries* explains why two editions return different words. Restoring that word boundary resolves the count. The grammar remains uncertain. |
 
 ## What would change this assessment?
 
@@ -35,6 +51,6 @@ An independent textual reason for the **start, destination, unit and stopping po
 
 The limits are specific to the cited editions, procedures and panels. A screen can miss unfamiliar or elliptical language. The [uninterrupted alternative](paragraphs/sites.csv.gz) contains 9,257 paths with room for six additional words after twelve. It is a set of addresses available for a future blinded study. It has not received comprehensive reading review.
 
-[Reproduction guide](reproduce.md) · [Original input and revision](prepared.json) · [Masked-reader rehearsal](rehearsal.md) · [Register](../test-register.md)
+[Original calculations](reproduce.md) · [All sources of the six jumps](after-reproduce.md) · [Later calculations and reading traces](first-reproduce.md) · [Original input and revision](prepared.json) · [Masked-reader rehearsal](rehearsal.md) · [Register](../test-register.md)
 
 All English glosses of extracted material are experimental. The records preserve missing answers, contrary readings, selection criteria and word positions. The original text and private reading packets stay with the reader.

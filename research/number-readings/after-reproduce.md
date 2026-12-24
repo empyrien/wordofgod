@@ -1,5 +1,7 @@
 # Check the search from position 97
 
+For the trials that began with other Arabic and Persian selections, see [reproducing the new openings, letter positions and complete lists](first-reproduce.md).
+
 Use the [inventory preparation](reproduce.md#short-route-to-the-arabic) and [Library download](reproduce.md#optional-edition-checks) in this directory on the research branch. Those steps define `PI`, `D` and `VOL`. The only required text inputs are the pinned inventory and the one XHTML volume. No training, translation or model call is needed. For a fresh directory, the minimal setup from the repository root is
 
 ```sh

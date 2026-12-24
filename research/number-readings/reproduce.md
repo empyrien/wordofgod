@@ -1,5 +1,7 @@
 # Reproduce the readings
 
+For the later work, see [all sources for the six jumps](after-reproduce.md) and [new openings, letter counts and the five-term list](first-reproduce.md).
+
 Start from a checkout of this research branch. The complete run uses Python 3.9 or newer, a C++17 compiler, several GB of working space and about half an hour on the machine used here. The small lookups need only Python and the source collection. No third-party Python packages, translation engine, API keys or model calls. Leave Python assertions enabled.
 
 Two clean archive runs checked the work in stages. [Revision 2cc48859](https://github.com/empyrien/wordofgod/commit/2cc48859) matched 187 reference files. [Revision 67c40d8c](https://github.com/empyrien/wordofgod/commit/67c40d8c) matched 103 across readers, setup, paragraphs, details and editions, including the new Library work. Accounting for overlaps gives 227 distinct reference files. [Coverage by stage](replay-coverage.csv). The comparison covers deterministic outputs, not new model calls.

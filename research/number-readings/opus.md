@@ -51,7 +51,11 @@ Claude Code was asked for Opus 5.6 at maximum effort. Its local CLI emitted an u
 | Read Arabic and Persian candidates for grammar | 2 | [Masked items and answers](land-opus/) |
 | Propose 54 openings in nine further passages | 3 | [Checks](return-sample/checks.csv) |
 | Review six framed candidates, controls and the effect of a missing verb | 3 | [Follow-up assessments](return-opus/) |
+| Assess five repetitions of the Persian pronoun خود in context | 1 | [Persian contexts](land-pronoun/violet.md) |
+| Read seventeen isolated endings and twelve controls | 1 | [Isolated readings](tail-answers/terrace.psv) |
+| Read the complete five-term example, its comparison and the next six words separately | 2 | [First example](lists-opus/) |
+| Assess the strongest new list readings in either order and their continuations | 2 | [Independent grammar assessments](lists-grammar/) |
 
-That is **18 completed assignments**, including nine composition sessions for 126 proposed openings. Four additional earlier assignments returned no answer, recorded as refusals. They are missing judgments and carry no evidentiary weight. Separate sessions using one model family can share errors. None of these reviews is a substitute for a qualified human reader.
+That is **24 completed assignments** in these studies, including nine composition sessions for 126 proposed openings. Four additional earlier assignments returned no answer, recorded as refusals. They are missing judgments and carry no evidentiary weight. Separate sessions using one model family can share errors. None of these reviews is a substitute for a qualified human reader.
 
 [Compare the first editor](first.md) · [Try common whole-word values](whole-words.md) · [Switch to letter positions](land.md) · [Repeat the calculations](first-reproduce.md)

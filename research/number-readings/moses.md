@@ -69,6 +69,8 @@ Among 450,507 places in main BH paragraphs where this shape fits, only one addit
 
 ## Inspect the evidence
 
+The [search for every other source of the same six jumps](after.md) found 3,571 letter locations. The next words vary. [See a second example](after-examples.md) or [inspect any occurrence](after-reproduce.md).
+
 After [preparing the local cache](reproduce.md), run from this directory.
 
 ```sh
