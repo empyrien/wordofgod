@@ -19,10 +19,10 @@ def open_answers(src):
     return coverage,answers
 
 
-def graded(panel):
-    src=HERE/("first-"+panel)
+def graded(panel,kind="first"):
+    src=HERE/(kind+"-"+panel)
     p=load(src/"packets.csv")
-    cov,v=open_answers(src)if panel=="open"else responses(p,HERE/"first-answers")
+    cov,v=open_answers(src)if panel=="open"else responses(p,HERE/(kind+"-answers"))
     base=readzip(src/"items.csv.gz")
     key=load(src/"key.csv")
     assert set(v)=={(t["reader"],t["item"])for t in key}
