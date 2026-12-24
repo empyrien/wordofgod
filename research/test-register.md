@@ -11143,3 +11143,25 @@ The table runs were known before the arithmetic extensions. The external search 
 - **The text gives a series of worlds and no worked total.** Each named alif is applied across eight worlds, then the text gives further operations with partly disputed wording. The enumerated names are open-ended. Different witnesses count 39 or 40 examples.
 - **Statistical significance** · Source interpretation and witness-dependent arithmetic. A tally of one per combination gives 312 or 320. Neither total is stated. The two inspected INBA manuscripts read the shorter list.
 - **Previously known?** The 320 association was proposed after studying the figures. Codex with separate AI research assignments. See the linked study record.
+
+## What the scribes' headings say above tablets with no recipient
+
+A name in a heading says who the scribe believed the tablet was for. It does not identify the person among others of the same name.
+
+### [Do scribes' headings name a recipient where the catalogue gives none?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md)
+
+- **10 of 260 silent tablets have a heading, 6 of them name a person.** Mullá Ja'far of Káshán, Shams-i-Jahán, the wife of Afnán Abu'l-Ḥasan, Mírzá Naṣru'lláh, Jamáliyyih and a name left half blank. Four more give an occasion or a title.
+- **Statistical significance** · Descriptive. A second instance of the same model, without the first readings, found headings at the same places. 263 of the 768 silent tablets with a photographed page were looked for and 3 not found. Second reading: 41 of 41 places agree on whether there is a heading.
+- **Previously known?** 22 other silent tablets were read in the recipient-clues study. Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.
+
+### [In volumes with headings, do silent tablets have them less often than tablets with a known recipient?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md)
+
+- **7 of 96 against 46 of 70.** INBA 19, 18 and 36 without the pilot pages. The catalogue's blank is usually a blank in the manuscript too. INBA 92 has hardly any headings: 1 of 112 against 2 of 51.
+- **Statistical significance** · p = .0001, labels shuffled within each page, 10,000 rounds. One two-sided test fixed in advance. The volumes were chosen by a pilot on controls.
+- **Previously known?** Noticed in the recipient-clues study and not tested there. Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.
+
+### [Where a heading names someone, does it fit the catalogue's recipient?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md)
+
+- **90 of 90 comparable controls, 47 the same and 43 in part.** Five of the partial fits are weak. The catalogue may have taken recipients from these very headings.
+- **Statistical significance** · By program 55 of 56 share a name, against about 7 by chance, p = .0001. Second batch only. Exact 95% interval from 96%, or from 87.5% if the weak fits count as wrong. Compared with the key open.
+- **Previously known?** 6 of 6 in the recipient-clues study. Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.

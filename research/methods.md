@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1702 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1705 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The register covers 1702 distinct questions or screening decisions in 14 method 
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
 | Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
-| Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
+| Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 21 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
@@ -3067,6 +3067,12 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Is “mirror of my generosity” a name that the Báb gave to Siyyid Javád-i-Karbilá’í?](lost-words/README.md) Yes. BB00107 ¶12 calls him the mirror of that Name. Bahá’u’lláh names him as the recipient of the sentence in BH00005 ¶234 and BH00006 ¶70. The play is on Javád and júd.
 
 - **Observed.** [Does the order of the fourteen in the prayers agree with the first Persian Bayán unit?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md) Thirteen names and one title. After the Point, the names and patronymics match. The last four Gates are given as ordinals. The Arabic Bayán gives a collective account.
+
+- **Observed.** [Do scribes' headings name a recipient where the catalogue gives none?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md) 10 of 260 silent tablets have a heading, 6 of them name a person. Mullá Ja'far of Káshán, Shams-i-Jahán, the wife of Afnán Abu'l-Ḥasan, Mírzá Naṣru'lláh, Jamáliyyih and a name left half blank. Four more give an occasion or a title.
+
+- **Observed.** [In volumes with headings, do silent tablets have them less often than tablets with a known recipient?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md) 7 of 96 against 46 of 70. INBA 19, 18 and 36 without the pilot pages. The catalogue's blank is usually a blank in the manuscript too. INBA 92 has hardly any headings: 1 of 112 against 2 of 51.
+
+- **Observed.** [Where a heading names someone, does it fit the catalogue's recipient?](https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md) 90 of 90 comparable controls, 47 the same and 43 in part. Five of the partial fits are weak. The catalogue may have taken recipients from these very headings.
 
 ## Author-stated numbers, names and units
 

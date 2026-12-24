@@ -1,0 +1,773 @@
+{
+ "page_views": 200,
+ "silent_all": {
+  "tablets": 150,
+  "found": 148,
+  "naming": 9,
+  "names_someone": 6,
+  "share": 0.061,
+  "wilson_95": [
+   0.032,
+   0.112
+  ],
+  "classes": {
+   "none": 121,
+   "occasion": 3,
+   "other": 18,
+   "person": 6
+  }
+ },
+ "control_all": {
+  "tablets": 191,
+  "found": 188,
+  "naming": 91,
+  "names_someone": 90,
+  "share": 0.484,
+  "wilson_95": [
+   0.414,
+   0.555
+  ],
+  "classes": {
+   "group": 1,
+   "letters": 2,
+   "none": 86,
+   "occasion": 1,
+   "other": 11,
+   "person": 87
+  }
+ },
+ "step_2": {
+  "silent": {
+   "tablets": 97,
+   "found": 96,
+   "naming": 7,
+   "names_someone": 4,
+   "share": 0.073,
+   "wilson_95": [
+    0.036,
+    0.143
+   ],
+   "classes": {
+    "none": 81,
+    "occasion": 3,
+    "other": 8,
+    "person": 4
+   }
+  },
+  "control": {
+   "tablets": 71,
+   "found": 70,
+   "naming": 46,
+   "names_someone": 46,
+   "share": 0.657,
+   "wilson_95": [
+    0.54,
+    0.758
+   ],
+   "classes": {
+    "group": 1,
+    "letters": 2,
+    "none": 20,
+    "other": 4,
+    "person": 43
+   }
+  }
+ },
+ "pilot_tablets": {
+  "tablets": 107,
+  "found": 106,
+  "naming": 39,
+  "names_someone": 39,
+  "share": 0.368,
+  "wilson_95": [
+   0.282,
+   0.463
+  ],
+  "classes": {
+   "none": 60,
+   "other": 7,
+   "person": 39
+  }
+ },
+ "other_tablets_on_pilot_pages": {
+  "silent": {
+   "tablets": 53,
+   "found": 52,
+   "naming": 2,
+   "names_someone": 2,
+   "share": 0.038,
+   "wilson_95": [
+    0.011,
+    0.13
+   ],
+   "classes": {
+    "none": 40,
+    "other": 10,
+    "person": 2
+   }
+  },
+  "control": {
+   "tablets": 13,
+   "found": 12,
+   "naming": 6,
+   "names_someone": 5,
+   "share": 0.5,
+   "wilson_95": [
+    0.254,
+    0.746
+   ],
+   "classes": {
+    "none": 6,
+    "occasion": 1,
+    "person": 5
+   }
+  }
+ },
+ "by_volume": {
+  "inba_v071": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 6,
+    "found": 6,
+    "naming": 3,
+    "names_someone": 3,
+    "share": 0.5,
+    "wilson_95": [
+     0.188,
+     0.812
+    ]
+   }
+  },
+  "inba_v034": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v051": {
+   "silent": {
+    "tablets": 2,
+    "found": 2,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.658
+    ]
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v073": {
+   "silent": {
+    "tablets": 8,
+    "found": 8,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.324
+    ]
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v036": {
+   "silent": {
+    "tablets": 47,
+    "found": 47,
+    "naming": 6,
+    "names_someone": 3,
+    "share": 0.128,
+    "wilson_95": [
+     0.06,
+     0.252
+    ]
+   },
+   "control": {
+    "tablets": 17,
+    "found": 17,
+    "naming": 8,
+    "names_someone": 8,
+    "share": 0.471,
+    "wilson_95": [
+     0.262,
+     0.69
+    ]
+   }
+  },
+  "inba_v019": {
+   "silent": {
+    "tablets": 44,
+    "found": 43,
+    "naming": 1,
+    "names_someone": 1,
+    "share": 0.023,
+    "wilson_95": [
+     0.004,
+     0.121
+    ]
+   },
+   "control": {
+    "tablets": 54,
+    "found": 53,
+    "naming": 39,
+    "names_someone": 39,
+    "share": 0.736,
+    "wilson_95": [
+     0.604,
+     0.836
+    ]
+   }
+  },
+  "inba_v038": {
+   "silent": {
+    "tablets": 3,
+    "found": 2,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.658
+    ]
+   },
+   "control": {
+    "tablets": 6,
+    "found": 6,
+    "naming": 1,
+    "names_someone": 1,
+    "share": 0.167,
+    "wilson_95": [
+     0.03,
+     0.564
+    ]
+   }
+  },
+  "inba_v023": {
+   "silent": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   },
+   "control": {
+    "tablets": 10,
+    "found": 10,
+    "naming": 5,
+    "names_someone": 5,
+    "share": 0.5,
+    "wilson_95": [
+     0.237,
+     0.763
+    ]
+   }
+  },
+  "inba_v032": {
+   "silent": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 1,
+    "names_someone": 1,
+    "share": 0.25,
+    "wilson_95": [
+     0.046,
+     0.699
+    ]
+   },
+   "control": {
+    "tablets": 9,
+    "found": 9,
+    "naming": 7,
+    "names_someone": 6,
+    "share": 0.778,
+    "wilson_95": [
+     0.453,
+     0.937
+    ]
+   }
+  },
+  "inba_v041": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v048": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v049": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v035": {
+   "silent": {
+    "tablets": 8,
+    "found": 8,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.324
+    ]
+   },
+   "control": {
+    "tablets": 5,
+    "found": 5,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.434
+    ]
+   }
+  },
+  "inba_v065": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v015": {
+   "silent": {
+    "tablets": 5,
+    "found": 5,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.434
+    ]
+   },
+   "control": {
+    "tablets": 7,
+    "found": 6,
+    "naming": 4,
+    "names_someone": 4,
+    "share": 0.667,
+    "wilson_95": [
+     0.3,
+     0.903
+    ]
+   }
+  },
+  "inba_v026": {
+   "silent": {
+    "tablets": 3,
+    "found": 3,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.561
+    ]
+   },
+   "control": {
+    "tablets": 6,
+    "found": 6,
+    "naming": 4,
+    "names_someone": 4,
+    "share": 0.667,
+    "wilson_95": [
+     0.3,
+     0.903
+    ]
+   }
+  },
+  "inba_v061": {
+   "silent": {
+    "tablets": 0,
+    "found": 0,
+    "naming": 0,
+    "names_someone": 0,
+    "share": null,
+    "wilson_95": null
+   },
+   "control": {
+    "tablets": 5,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v030": {
+   "silent": {
+    "tablets": 3,
+    "found": 3,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.561
+    ]
+   },
+   "control": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   }
+  },
+  "inba_v084": {
+   "silent": {
+    "tablets": 1,
+    "found": 1,
+    "naming": 1,
+    "names_someone": 1,
+    "share": 1.0,
+    "wilson_95": [
+     0.207,
+     1
+    ]
+   },
+   "control": {
+    "tablets": 6,
+    "found": 6,
+    "naming": 3,
+    "names_someone": 3,
+    "share": 0.5,
+    "wilson_95": [
+     0.188,
+     0.812
+    ]
+   }
+  },
+  "inba-v027": {
+   "silent": {
+    "tablets": 4,
+    "found": 4,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.49
+    ]
+   },
+   "control": {
+    "tablets": 7,
+    "found": 7,
+    "naming": 3,
+    "names_someone": 3,
+    "share": 0.429,
+    "wilson_95": [
+     0.158,
+     0.75
+    ]
+   }
+  },
+  "inba_v018": {
+   "silent": {
+    "tablets": 14,
+    "found": 14,
+    "naming": 0,
+    "names_someone": 0,
+    "share": 0.0,
+    "wilson_95": [
+     0,
+     0.215
+    ]
+   },
+   "control": {
+    "tablets": 21,
+    "found": 21,
+    "naming": 14,
+    "names_someone": 14,
+    "share": 0.667,
+    "wilson_95": [
+     0.454,
+     0.828
+    ]
+   }
+  }
+ },
+ "agreement_by_reading": {
+  "all": {
+   "same": 47,
+   "partly": 43,
+   "cannot compare": 1,
+   "different": 0,
+   "weak": 5,
+   "agree": [
+    90,
+    90
+   ],
+   "exact_95": [
+    0.96,
+    1.0
+   ],
+   "if_weak_counts_as_different": [
+    85,
+    90
+   ],
+   "exact_95_then": [
+    0.875,
+    0.982
+   ]
+  },
+  "step_2_only": {
+   "partly": 23,
+   "same": 23,
+   "different": 0,
+   "weak": 5,
+   "agree": [
+    46,
+    46
+   ],
+   "exact_95": [
+    0.923,
+    1.0
+   ],
+   "if_weak_counts_as_different": [
+    41,
+    46
+   ],
+   "exact_95_then": [
+    0.764,
+    0.964
+   ]
+  }
+ },
+ "agreement_by_program": {
+  "all": {
+   "comparable": 56,
+   "sharing": 55,
+   "not_sharing": [
+    "p026-001"
+   ],
+   "dealt_out_mean": 6.97,
+   "p": 0.0001
+  },
+  "step_2_only": {
+   "comparable": 31,
+   "sharing": 31,
+   "not_sharing": [],
+   "dealt_out_mean": 6.05,
+   "p": 0.0001
+  }
+ },
+ "silent_minus_control": {
+  "difference": -0.584,
+  "p_two_sided": 0.0001,
+  "rounds": 10000,
+  "seed": 20261221,
+  "pages": 73,
+  "pages_with_both_kinds": 40
+ },
+ "rest": {
+  "silent_tablets_with_a_page": 768,
+  "read": {
+   "batch two": 150,
+   "earlier study": 22,
+   "batch one": 113
+  },
+  "not_read": 483,
+  "ratio_silent_to_control": 0.111,
+  "rate_by_volume": {
+   "inba_v071": 0.0556,
+   "inba_v034": 0.0,
+   "inba_v051": 0.0,
+   "inba_v073": 0.0,
+   "inba_v036": 0.128,
+   "inba_v019": 0.023,
+   "inba_v038": 0.0186,
+   "inba_v023": 0.0556,
+   "inba_v032": 0.0741,
+   "inba_v041": 0.0,
+   "inba_v048": 0.0,
+   "inba_v049": 0.0,
+   "inba_v035": 0.0,
+   "inba_v065": 0.0,
+   "inba_v015": 0.0741,
+   "inba_v026": 0.0741,
+   "inba_v061": 0.0,
+   "inba_v030": 0.0,
+   "inba_v084": 0.0556,
+   "inba-v027": 0.0556,
+   "inba_v018": 0.0,
+   "inba_v092-dark": 0.0
+  },
+  "with_a_tested_volume": 422,
+  "expected_there": 7.6,
+  "with_no_tested_volume": 61,
+  "typical_rate": 0.0409,
+  "expected_there_at_the_typical_rate": 2.5
+ },
+ "both_batches": {
+  "silent": {
+   "tablets": 263,
+   "found": 260,
+   "naming": 10,
+   "names_someone": 6,
+   "share": 0.038,
+   "wilson_95": [
+    0.021,
+    0.069
+   ],
+   "classes": {
+    "none": 230,
+    "occasion": 4,
+    "other": 20,
+    "person": 6
+   }
+  },
+  "control": {
+   "tablets": 242,
+   "found": 239,
+   "naming": 93,
+   "names_someone": 92,
+   "share": 0.389,
+   "wilson_95": [
+    0.33,
+    0.452
+   ],
+   "classes": {
+    "group": 1,
+    "letters": 2,
+    "none": 135,
+    "occasion": 1,
+    "other": 11,
+    "person": 89
+   }
+  },
+  "share_of_the_768_read_here": 0.342,
+  "share_read_with_the_earlier_study": 0.371
+ },
+ "predictions": {
+  "1 at least 7 of 21 volumes reach a pilot share of one in three": [
+   10,
+   21
+  ],
+  "2 in step 2 fewer than one in four silent tablets, but at least one in twenty": true,
+  "3 at least half of the controls in step 2": true,
+  "4 by program at least four in five comparable controls share a name": true,
+  "5 lower for silent tablets, p below 0.05": true
+ }
+}
