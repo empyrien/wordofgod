@@ -26,7 +26,7 @@ In the original, **فلمّا** introduces the completion of the days of Moses. 
 | Position | 760 | 1360 | 1390 | 1470 | 1471 | 1521 |
 | Choice | و | بدایع | انا | فی | هذه | فی |
 
-The first new word is “and”. **فی هذه** already forms a pair in the published text. The intervening “wonders” and “I” and the second “in” do not give a clear connection. Neither adding words at the front nor picking up with a different occurrence can be counted as a successful continuation of this one.
+In the inventory, the first new word is “and”. **فی هذه** already forms a pair in the published text. The intervening “wonders” and “I” and the second “in” do not give a clear connection. Neither adding words at the front nor picking up with a different occurrence can be counted as a successful continuation of this one.
 
 Three other locations agree through word 350. [BB00010 ¶162](https://portlandiator.github.io/PI_browser/?id=BB00010&paragraph=162&lang=original) then gives a nūn, advancing 50 to **و** at 400. [BB00002 ¶40](https://portlandiator.github.io/PI_browser/?id=BB00002&paragraph=40&lang=original) and [¶1359](https://portlandiator.github.io/PI_browser/?id=BB00002&paragraph=1359&lang=original) instead give a tāʾ, advancing 400 to **عن** at 750. These are separate readings.
 
@@ -41,7 +41,7 @@ We noticed the clause after a wide search and then [specified a comparison](afte
 
 Both rows include the observed clause. An alternative at 157, 159, 160, 360 gives **و بنار اللّه البسناه**, “And with the fire of God We clothed him.” This is also an extraction. It has no priority over the other readings. In a check with scrambled four-word excerpts, the same three readers unanimously accepted 4 of 24 as statements and 15 as connected fragments or statements. At four words the judgments allow considerable latitude.
 
-The six introductions to the same four-word ending illustrate the problem. Among other orders, switching just the first two jumps gives **جعلناه بقوّة** before the four, roughly “We made him with power”. All three accepted that six-word selection as a statement. The order in the Báb’s text gives **فیه بقوّة**. It received no complete-statement votes. Changing the order to improve the reading would break the proposed rule.
+The six possible introductions to the same four-word ending illustrate the problem. Among other orders, switching just the first two jumps gives **جعلناه بقوّة** before the four, roughly “We made him with power”. All three accepted that six-word selection as a statement. The order in the Báb’s text gives **فیه بقوّة**. It received no complete-statement votes. Changing the order to improve the reading would break the proposed rule.
 
 ## One rare grammatical detail
 
