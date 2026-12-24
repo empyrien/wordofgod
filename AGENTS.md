@@ -4,6 +4,8 @@
 
 For an existing checkout on `main`, run `git fetch origin refs/heads/research/order-clues` and read `git show FETCH_HEAD:START_HERE.md` before choosing a study. Preserve the current worktree and follow the setup guide in a new worktree.
 
+**Search from a procedure to its output.** Give methods that start with ordinary-looking numbers or text a fair test even when neither source shows a pattern. Try distinct approaches across the project. No particular method, number, pair of authors or expected message is required. A recurrence, a striking sum or a rule fitted to a phrase already seen can motivate an experiment. Record it as exploration and test the unchanged procedure on unused material before claiming a new reading.
+
 When searching for additional Arabic or Persian text, use the [standing reading protocol](READING.md). Fix the extraction rule and comparisons before examining the output. Leave its words, order of ideas and subject open. Test whether the original sequence conveys an intelligible thought, including a fragment of a longer sentence. Preserve the complete result and source positions. Compare blinded readings with shuffled words, matched alternatives and genuine prose. Record exact predictions about familiar wording separately.
 
 When a result comes close, check available manuscripts, editions or parallels for small differences. Record the original score and every attested reading. Distinguish a readable result from evidence for novelty, intentional encoding or authorship. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the research record.

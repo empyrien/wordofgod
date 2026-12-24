@@ -4,7 +4,9 @@
 
 Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
 
-For a possible new passage, use the [reading protocol](READING.md). Describe the rule and how you would test intelligibility. You can leave the words, translation and subject unknown. Include fragments, all original positions and the comparisons that could give a similar impression by chance. Keep predictions of known wording as a separate check.
+A new reading can start with ordinary numbers and two unremarkable passages. Show what a fixed procedure produces without choosing the desired words first. [Why start with a procedure?](READING.md#why-start-with-a-procedure) explains why no visible pattern is required and why cumulative counting is only one example. If the wording helped you choose the procedure, identify that exploration and set aside fresh material for testing.
+
+Use the [reading protocol](READING.md) to evaluate intelligibility. Include fragments, all original positions and the comparisons that could give a similar impression by chance. Keep predictions of known wording as a separate check.
 
 To propose a cross-author cipher, identify the Báb’s passage that supplies the key and Bahá’u’lláh’s passage to decode. Publish the full original-script output, including uncertain letters, and explain how independent readers can check the proposed meaning. [Decipherment criteria](research/decipherment.md) · [Reviewed experiments from the contributor handoff](research/handoff-review.md)
 
