@@ -32,7 +32,7 @@ print('Checked',sum(counts.values()),sorted(counts.items()))
 """
 
 
-def cuts(raw):
+def cuts(raw,limit=3,skip=()):
     m=json.loads((HERE/"prepared.json").read_text())
     assert sha256((raw/"forms.tsv").read_bytes()).hexdigest()==m["sha256"]["forms.tsv"]
     meta={r["pin"]:r for r in load(raw/"records.csv") if r["panel"]=="BH" and
@@ -42,7 +42,7 @@ def cuts(raw):
     with (raw/"forms.tsv").open() as f:
         for row in f:
             key=row.partition("\t")[0]
-            if key not in meta:continue
+            if key not in meta or key in skip:continue
             _,n,*z=row.rstrip().split("\t")
             count=len(z)
             left=int(meta[key]["words"])-seen[key]
@@ -56,12 +56,12 @@ def cuts(raw):
     used=set();records=set();nums=Counter()
     for a in sorted(pool,key=lambda r:(r["language"],r["rank"])):
         code=a["language"]
-        if a["norm"]in used or a["target"]in records or nums[code]>=3:continue
+        if a["norm"]in used or a["target"]in records or nums[code]>=limit:continue
         nums[code]+=1
         used.add(a["norm"]);records.add(a["target"])
         a["code"]=code+str(nums[code])
         yield a
-    assert nums=={"ar":3,"fa":3}
+    assert nums=={"ar":limit,"fa":limit}
 
 
 def make(raw,out,p):
