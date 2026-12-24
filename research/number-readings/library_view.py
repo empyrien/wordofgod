@@ -2,6 +2,7 @@
 from positions import h,HERE,load
 from library import volume,phrase,listnums,SLOTS,selections
 from pathlib import Path
+from neighbors import lists
 import sys
 
 
@@ -29,6 +30,8 @@ def main(src,requests):
         if len(pos)>=12:
             for arm,p in selections(x,w).items():
                 print(arm,phrase(w,p))
+            for name,p in lists().items():
+                print(name,phrase(w,p+pos[12:18]))
 
 
 if __name__=="__main__":main(Path(sys.argv[1]),sys.argv[2:])

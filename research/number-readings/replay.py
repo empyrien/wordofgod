@@ -68,6 +68,10 @@ def runall(a):
             py("paragraph_grade",kind,D/name)
             check(name)
 
+        for kind in ("clause","library","neighbors"):
+            py(kind+"_grade",D/(kind+"-review"))
+            check(kind+"-review")
+
     def setup():
         for name in engines:
             shell(os.environ.get("CXX","c++"),"-std=c++17","-O3","-pthread",name+".cpp","-o",D/name)
@@ -248,6 +252,15 @@ def runall(a):
             check("nearby")
         else:
             progress("SKIP nearby, additional reference texts are absent")
+
+        volume=html.parent/"additional-tablets-bahaullah.xhtml"
+        if volume.is_file():
+            py("library",raw,volume,D/"library",D/"library-private")
+            check("library")
+            py("neighbors",volume,D/"neighbors",D/"neighbors-private")
+            check("neighbors")
+        else:
+            progress("SKIP library, XHTML volume is absent")
 
     funcs={fn.__name__:fn for fn in (readers,setup,reverse,opening,weighted,whole,transfer,reduced,divisions,phrases,sections,paragraphs,details,editions)}
     assert list(funcs)==stages

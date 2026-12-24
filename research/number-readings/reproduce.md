@@ -45,9 +45,15 @@ for source in bh00031/138668289 bh00431/138668778 bh00746/138668794 bh02222/1386
 do
   curl -fLsS "$library/additional-tablets-bahaullah/${source#*/}/1" -o "$D/${source%/*}.html"
 done
+VOL="$D/additional-tablets-bahaullah.xhtml"
+curl -fLsS "$library/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml" -o "$VOL"
+python3 -B library_view.py "$VOL" 765819249
+python3 -B library_view.py "$VOL" revisit
 python3 -B show_words.py "$D/raw" moses --reference "$HTML"
 python3 -B show_words.py "$D/raw" section 42 --reference "$HTML"
 ```
+
+For the volume experiment, [library.py](library.py) checks the complete file against the [pinned digest](../alignments/volumes.json). The [matched orders](neighbors-plan.md) and all three fixed selections use this same volume. The first command for this file shows the Moses case. The second prints all original twelve-word selections graded clear or uncertain and everything that follows under the same rule. You can substitute any anchor in [openings.csv](library/openings.csv).
 
 ## Full numerical check
 
@@ -80,6 +86,6 @@ python3 -B replay.py "$PI" "$D/parts" setup sections paragraphs details editions
 | phrases | Nineteen fixed expressions and their controls |
 | sections, paragraphs | All 190 sections, the other inventory paragraphs and reading sheets |
 | details | Origins, direction and ending counts for the six words |
-| editions | Published word and paragraph divisions |
+| editions | Published word and paragraph divisions and the twelve and eighteen-word comparisons in the Library volume |
 
 **What stays local.** `raw`, unmasked packets, unabridged source text, Library pages and temporary outputs belong outside version control. The public record includes coordinates, hashes, analyses and the answers used for judgments. The [source project](https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9) supplies original texts with its own provenance and limitations. BB and BH are inventory categories. The catalogue includes related versions, quotations, headings and editorial material. Neither the category nor a match in it authenticates a text.
