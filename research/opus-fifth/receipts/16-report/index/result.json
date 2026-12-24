@@ -1,0 +1,79 @@
+{
+ "counts": {
+  "all items": {
+   "enough": false,
+   "false": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "passed": [],
+   "unknown": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "unknown against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "valid": false
+  },
+  "without items that may be known or quoted": {
+   "enough": false,
+   "false": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "passed": [],
+   "unknown": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "unknown against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "valid": false
+  }
+ },
+ "found outside afterwards": [],
+ "passed": [],
+ "result": "inconclusive",
+ "result before the last look-up": "inconclusive",
+ "sentences": [
+  "Test 1 has not decided whether explained words return in their own order.",
+  "Tests that rest on it decide nothing, and the reading is descriptive."
+ ],
+ "test 1": "inconclusive",
+ "test 2": "inconclusive",
+ "test 3": "not counted, test 1 has not passed",
+ "verdicts": {
+  "all items": "no verdict",
+  "without items that may be known or quoted": "no verdict"
+ }
+}

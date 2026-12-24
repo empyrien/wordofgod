@@ -1,0 +1,186 @@
+{
+ "test 1": {
+  "found": {
+   "0": 0,
+   "10": 0,
+   "15": 0,
+   "20": 0,
+   "30": 0,
+   "5": 0
+  },
+  "mean habit": {
+   "0": -8152529182,
+   "10": 92508898837,
+   "15": 153970474173,
+   "20": 200605283108,
+   "30": 289020730359,
+   "5": 60222783288
+  },
+  "passed": false,
+  "trials": 100,
+  "whole works, deciding nothing": {
+   "found": {
+    "0": 0,
+    "10": 0,
+    "15": 0,
+    "20": 0,
+    "30": 0,
+    "5": 0
+   },
+   "mean habit": {
+    "0": 6334542688,
+    "10": 90954850994,
+    "15": 150906890016,
+    "20": 188397248487,
+    "30": 298061254390,
+    "5": 48571711406
+   }
+  },
+  "works": 95
+ },
+ "test 2": {
+  "added": {
+   "found": {
+    "0": 0,
+    "10": 0,
+    "15": 0,
+    "5": 0
+   },
+   "mean result": {
+    "0": {
+     "dealt": 3673063269,
+     "pooled": -7900989743
+    },
+    "10": {
+     "dealt": 90572336530,
+     "pooled": 79022147652
+    },
+    "15": {
+     "dealt": 157098157179,
+     "pooled": 145523718825
+    },
+    "5": {
+     "dealt": 54421392161,
+     "pooled": 42857775721
+    }
+   },
+   "of every line word": {
+    "0": {
+     "blanked as quoted": 0,
+     "other words lost": 0,
+     "overwritten": 0,
+     "set": 0,
+     "stand afterwards": 0
+    },
+    "10": {
+     "blanked as quoted": 374531835,
+     "other words lost": 0,
+     "overwritten": 374531835,
+     "set": 92509363295,
+     "stand afterwards": 91760299625
+    },
+    "15": {
+     "blanked as quoted": 1476014760,
+     "other words lost": 369003690,
+     "overwritten": 0,
+     "set": 154243542435,
+     "stand afterwards": 152767527675
+    },
+    "5": {
+     "blanked as quoted": 0,
+     "other words lost": 0,
+     "overwritten": 0,
+     "set": 54401993355,
+     "stand afterwards": 54401993355
+    }
+   },
+   "passed": false
+  },
+  "passed": false,
+  "rows": 80,
+  "trials": 100,
+  "tried": {
+   "found": {
+    "0": 0,
+    "10": 0,
+    "15": 0,
+    "5": 0
+   },
+   "mean result": {
+    "0": {
+     "dealt": 712711990,
+     "pooled": -10851124107
+    },
+    "10": {
+     "dealt": 91451287560,
+     "pooled": 79879358830
+    },
+    "15": {
+     "dealt": 150202835745,
+     "pooled": 138655321142
+    },
+    "5": {
+     "dealt": 50687865265,
+     "pooled": 39093665871
+    }
+   },
+   "of every line word": {
+    "0": {
+     "blanked as quoted": 0,
+     "other words lost": 0,
+     "overwritten": 0,
+     "set": 0,
+     "stand afterwards": 0
+    },
+    "10": {
+     "blanked as quoted": 1359927470,
+     "other words lost": 453309156,
+     "overwritten": 0,
+     "set": 88848594741,
+     "stand afterwards": 87488667271
+    },
+    "15": {
+     "blanked as quoted": 0,
+     "other words lost": 0,
+     "overwritten": 1273885350,
+     "set": 153715498938,
+     "stand afterwards": 152441613588
+    },
+    "5": {
+     "blanked as quoted": 0,
+     "other words lost": 0,
+     "overwritten": 0,
+     "set": 42717656631,
+     "stand afterwards": 42717656631
+    }
+   },
+   "passed": false
+  },
+  "units": 63
+ },
+ "test 3": {
+  "back": 47,
+  "hidden": 60,
+  "passed": false,
+  "planted": 60,
+  "results": {
+   "hosts share an unannounced run": 8,
+   "in step": 47,
+   "not in step": 5
+  },
+  "sets in random order": {
+   "conditions met": 0,
+   "explained sets": 108,
+   "mean in step": {
+    "explained": 698000000000,
+    "plain": 1566000000000
+   },
+   "plain sets": 222,
+   "trials": 1000
+  },
+  "why not": {
+   "pairs of records skipped, unannounced run": 8,
+   "pairs of records with five listed words": 60
+  }
+ }
+}

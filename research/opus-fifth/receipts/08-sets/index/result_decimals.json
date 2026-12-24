@@ -1,0 +1,211 @@
+{
+ "agree with support": {
+  "followed runs erased whole": false,
+  "plain windows that overlap like the others": false,
+  "sets compared with sets of the same size": false,
+  "without sets beside a pair of windows too much alike": false,
+  "without sets whose other words share their order": false,
+  "without the three busiest works, in four ways": false,
+  "works drawn again, lower limit above 1": false
+ },
+ "because": "fewer than 40 explanation sets in step or fewer than 200 plain sets",
+ "by size": {
+  "5": {
+   "explained": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 86
+   },
+   "plain": {
+    "in step": 1,
+    "mirrored": 2,
+    "sets": 181
+   }
+  },
+  "6": {
+   "explained": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 18
+   },
+   "plain": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 31
+   }
+  },
+  "7": {
+   "explained": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 3
+   },
+   "plain": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 5
+   }
+  },
+  "8": {
+   "explained": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 1
+   },
+   "plain": {
+    "in step": 0,
+    "mirrored": 0,
+    "sets": 5
+   }
+  }
+ },
+ "counts": false,
+ "cross-checks": {
+  "followed runs erased whole": {
+   "agrees": false,
+   "explained in step": 0,
+   "explained mirrored": 0,
+   "explained sets": 108,
+   "p": "1.00000",
+   "plain in step": 1,
+   "plain sets": 222,
+   "ratio": "0.0000"
+  },
+  "plain windows that overlap like the others": {
+   "agrees": false,
+   "explained in step": 2,
+   "explained mirrored": 3,
+   "explained sets": 247,
+   "p": "0.81329",
+   "plain in step": 4,
+   "plain sets": 326,
+   "ratio": "0.6599"
+  },
+  "without sets beside a pair of windows too much alike": {
+   "agrees": false,
+   "explained in step": 0,
+   "explained mirrored": 0,
+   "explained sets": 108,
+   "p": "1.00000",
+   "plain in step": 1,
+   "plain sets": 222,
+   "ratio": "0.0000"
+  },
+  "without sets whose other words share their order": {
+   "agrees": false,
+   "explained in step": 0,
+   "explained mirrored": 0,
+   "explained sets": 103,
+   "p": "1.00000",
+   "plain in step": 0,
+   "plain sets": 210,
+   "ratio": null
+  }
+ },
+ "decision": "inconclusive",
+ "explained": {
+  "in step": 0,
+  "mirrored": 0,
+  "neither": 108,
+  "sets": 108
+ },
+ "groups linked by a common work": {
+  "explained": {
+   "groups": 27,
+   "half or more in step": 0,
+   "largest": 53
+  },
+  "p": "1.00000",
+  "plain": {
+   "groups": 61,
+   "half or more in step": 0,
+   "largest": 128
+  }
+ },
+ "high": "no upper bound",
+ "high_one_sided": "no upper bound",
+ "in step if order were random": {
+  "expected explained": "0.7423",
+  "expected plain": "1.5525"
+ },
+ "low": "0.0000",
+ "order shared by the other words": {
+  "highest without a common order": "0.4242",
+  "limit": "0.2048",
+  "sets above the limit": {
+   "explained": "0.0000",
+   "plain": "0.0000"
+  }
+ },
+ "p": "1.00000",
+ "plain": {
+  "in step": 1,
+  "mirrored": 2,
+  "neither": 219,
+  "sets": 222
+ },
+ "ratio": "0.0000",
+ "ratio among sets of one size": {
+  "ratio": "0.0000"
+ },
+ "sequences": {
+  "in no common order": 108,
+  "in step": 0,
+  "of these kept by hash": 108,
+  "sha256 of local/sequences.json": "1a93c3ae2a201350e903b1a58d0ef63ace9d8f71b4800bc74636d069ff9b55d8"
+ },
+ "sets that may join two versions of one text": {
+  "explained": "0.0000",
+  "plain": "0.0000"
+ },
+ "without busiest": {
+  "most explanation sets": {
+   "explained in step": 0,
+   "explained sets": 79,
+   "plain in step": 1,
+   "plain sets": 212,
+   "same direction": false,
+   "works": [
+    "BH00047",
+    "BH00108",
+    "BH00113"
+   ]
+  },
+  "most explanation sets, repetitions dropped anew": {
+   "explained in step": 1,
+   "explained sets": 80,
+   "plain in step": 1,
+   "plain sets": 212,
+   "same direction": true,
+   "works": [
+    "BH00047",
+    "BH00108",
+    "BH00113"
+   ]
+  },
+  "most sets": {
+   "explained in step": 0,
+   "explained sets": 79,
+   "plain in step": 1,
+   "plain sets": 212,
+   "same direction": false,
+   "works": [
+    "BH00047",
+    "BH00108",
+    "BH00113"
+   ]
+  },
+  "most sets, repetitions dropped anew": {
+   "explained in step": 1,
+   "explained sets": 80,
+   "plain in step": 1,
+   "plain sets": 212,
+   "same direction": true,
+   "works": [
+    "BH00047",
+    "BH00108",
+    "BH00113"
+   ]
+  }
+ }
+}

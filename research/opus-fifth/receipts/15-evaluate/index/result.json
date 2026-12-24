@@ -1,0 +1,109 @@
+{
+ "counts": {
+  "all items": {
+   "enough": false,
+   "false": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "passed": [],
+   "unknown": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "unknown against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "valid": false
+  },
+  "without items that may be known or quoted": {
+   "enough": false,
+   "false": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "genuine against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "passed": [],
+   "unknown": {
+    "items": 0,
+    "might have read": 0,
+    "read": 0
+   },
+   "unknown against false": {
+    "more": false,
+    "p": null,
+    "p with absent answers against it": null
+   },
+   "valid": false
+  }
+ },
+ "kinds": {
+  "false": {
+   "both call it one statement and rate it 3 or 4": 0,
+   "flagged, copied": 0,
+   "flagged, familiar": 0,
+   "flagged, loose": 0,
+   "flagged, unanswered": 0,
+   "go on": 0,
+   "items": 0,
+   "items with an absent answer": 0,
+   "read": 0,
+   "read and go on": 0,
+   "right when it was not": 0,
+   "right when the last piece was on offer": 0
+  },
+  "genuine": {
+   "both call it one statement and rate it 3 or 4": 0,
+   "flagged, copied": 0,
+   "flagged, familiar": 0,
+   "flagged, loose": 0,
+   "flagged, unanswered": 0,
+   "go on": 0,
+   "items": 0,
+   "items with an absent answer": 0,
+   "read": 0,
+   "read and go on": 0,
+   "right when it was not": 0,
+   "right when the last piece was on offer": 0
+  },
+  "unknown": {
+   "both call it one statement and rate it 3 or 4": 0,
+   "flagged, copied": 0,
+   "flagged, familiar": 0,
+   "flagged, loose": 0,
+   "flagged, unanswered": 0,
+   "go on": 0,
+   "items": 0,
+   "items with an absent answer": 0,
+   "read": 0,
+   "read and go on": 0,
+   "right when it was not": 0,
+   "right when the last piece was on offer": 0
+  }
+ },
+ "passed": []
+}
