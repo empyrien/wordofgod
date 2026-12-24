@@ -42,7 +42,7 @@ def ratings(kind,n):
 
 
 def main(kind,dest):
-    n={"whole":38,"extra":22}[kind]
+    n={"whole":38,"extra":22,"reduced":38,"transfer":38}[kind]
     z=list(ratings(kind,n))
     rows=load(HERE/(kind+"-cards/arms.csv"))
     assert len(z)==len(rows)*2
