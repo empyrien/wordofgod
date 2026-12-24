@@ -6,6 +6,12 @@ import csv, json, re, sys
 from positions import HERE, h, load, save
 
 
+# Two sealed replies stated that no judgment was available. A third
+# mentioned a prior stop. Retain the digests and leave that entire sheet
+# unscored too. No replacements and no use of the acknowledged second reading.
+OMITTED = {("hill","reader-lake"),("hill","reader-bough"),("meadow","reader-bough")}
+
+
 def answers(folder, kind):
     tags=load(folder/"assignment.csv")
     dest=HERE/("aqcards-answers"if kind=="edit"else"fwdcards-answers")
@@ -17,6 +23,9 @@ def answers(folder, kind):
         nums=t["labels"].split()
         if seal["status"]!="sealed":
             assert not seal["reply"]
+            data=[None]*len(nums)
+        elif kind=="forward" and (batch,role) in OMITTED:
+            assert len(seal["reply"])==64
             data=[None]*len(nums)
         else:
             a=(dest/(batch+"-"+role+".txt")).read_text(encoding="utf8")
@@ -85,8 +94,8 @@ def forward(out):
         end=min(x["end"],y["end"])
         full=int(x["status"]==y["status"]=="WHOLE"and start==1 and end==24)
         partial=int(end-start+1>=12 and start<=9 and end>=16)
-        results.append(dict(**a,first=x["status"],second=y["status"],start=start if end>=start else "",
-                            end=end if end>=start else "",common=max(0,end-start+1)if start else 0,
+        results.append(dict(**a,first=x["status"],second=y["status"],start=start if end>=start and start else "",
+                            end=end if end>=start and start else "",common=max(0,end-start+1)if start else 0,
                             complete_span=full,check_meaning=partial))
     print("Full spans and spans to inspect before agreement check")
     print(Counter((v["arm"],v["complete_span"],v["check_meaning"])for v in results))
