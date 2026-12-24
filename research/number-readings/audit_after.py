@@ -75,6 +75,7 @@ def scan(stream, stops, groups, single_letter=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('repo', type=Path)
+    parser.add_argument('--collection',type=Path)
     args = parser.parse_args()
     repo = args.repo.resolve()
     sys.path.insert(0, str(repo / 'research' / 'number-readings'))
@@ -91,7 +92,7 @@ def main():
 
     groups = defaultdict(lambda: (Counter(), defaultdict(set)))
     records = Counter()
-    for pin, paragraphs in prepare.get(repo / '.work' / 'collection'):
+    for pin, paragraphs in prepare.get(args.collection or repo / '.work' / 'collection'):
         if pin[:2] not in ('BB', 'BH'):
             continue
         names = ['BH00031', 'BH_all', 'all_incl_BH00031'] if pin == 'BH00031' else [pin[:2], 'main', 'all_incl_BH00031']
