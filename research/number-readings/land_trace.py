@@ -18,7 +18,11 @@ def trace(raw,volume,path,frame=False,rival=False,extra=0,radius=2,base=HERE):
     r=choices[path-1]
     assert int(r["path"])==path
     if rival and not r["rival_steps"]:
-        raise ValueError("No paired order was made for that path")
+        if frame or r["more"]!="12" or r["code"]=="known":
+            raise ValueError("No paired order was made for that path")
+        saved=next(v for v in readzip(base/"land-left/items.csv.gz")
+                   if v["path"]==str(path) and v["arm"]=="rival")
+        r.update(rival_steps=saved["steps"],rival=saved["positions"])
     site=int(r["first"])
     a=readzip(base/lookup/"sites.csv.gz")[site-1]
     assert a["site"]==str(site)
@@ -51,14 +55,24 @@ def trace(raw,volume,path,frame=False,rival=False,extra=0,radius=2,base=HERE):
     assert tuple(ab.get(v[0],0)for v in ss[:m])==original
     assert tuple(map(int,(a["paragraph"],a["word"],a["letter"])))==tuple(map(int,ss[0][1:4]))
     assert [word[0]for word in target[:len(book.w[0])]]==book.w[0]
-    d=other+tuple(ab.get(v[0],0)for v in ss[m:])
+    applied=tuple(ab.get(v[0],0)for v in ss[m:])
+    if rival and not frame and extra:
+        for f in ("land-second","land-next"):
+            record=next((v for v in readzip(base/f/"items.csv.gz") if v["path"]==str(path)
+                         and v["arm"]=="rival" and int(v["more"])==int(r["more"])+6),None)
+            if record is not None:
+                total=listnums(record["steps"])
+                assert total[:m]==other and sorted(total[m:])==sorted(ab.get(v[0],0)for v in source[k+m:k+m+6])
+                applied=total[m:m+extra]
+                break
+    d=other+applied
     p,q,n,reason=book.read(method,d)
     assert tuple(p[:m])==listnums(r["rival" if rival else "positions"])
     assert len(p)>=m and (n>=m or code=="known")
     rows=[]
     for j,at in enumerate(accumulate(d),1):
         letter,para,wi,idx,original_word=ss[j-1]
-        moved=d[j-1]!=original[j-1] if j<=m else False
+        moved=d[j-1]!=ab.get(letter,0)
         state="read" if j<=n else reason if j==n+1 else "after_stop"
         visible=bisect_left(book.b[method][0],at)
         row=dict(step=j,stage="held" if j<=int(r["n"]) else "continuation" if j<=m else "further",
