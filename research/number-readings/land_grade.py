@@ -75,8 +75,9 @@ if __name__=="__main__":
     dest=Path(sys.argv[1])
     if len(sys.argv)==2:
         score([(k,HERE/"land-reading"/k) for k in ("open","long")],dest)
-    elif sys.argv[2]=="left":
-        score([("left",HERE/"land-left")],dest)
+    elif sys.argv[2] in ("left","mark","later"):
+        k=sys.argv[2]
+        score([(k,HERE/("land-"+k))],dest)
     else:
         k=sys.argv[2]
         assert k in ("next","second")
