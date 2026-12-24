@@ -42,5 +42,53 @@ class Checks(unittest.TestCase):
         self.assertEqual(found,sorted(set(found)))
 
 
+    def test_multiple_marks(self):
+        from land_mark import walk
+        p,q,steps,pieces,stop=walk(self.book,2,[2,1,4,3,1,4,3],limit=3)
+        self.assertEqual(p,[1,2,4,5,6])
+        self.assertEqual(q,p)
+        self.assertEqual(steps,[2,1,4,3,1,4,3])
+        self.assertEqual(pieces,[(2,),(1,4),(3,),(1,4),(3,)])
+        self.assertEqual(stop,"limit")
+
+    def test_markers(self):
+        from return_scan import span_tests,exact17,classify
+        from return_select import WORD
+        b=Book(dict(target="A",code="c"),[WORD]+["و"]*19+[WORD,"نور"],[WORD]+["و"]*19+[WORD,"نور"])
+        books={"c":b}
+        info={"c":dict(next=21,final_letter=29)}
+        allowed=span_tests(info,books)
+        self.assertEqual(sorted(allowed),[25,26,27,28,29])
+        dx=[5]+[1]*15+[5]
+        self.assertEqual(classify(b,21,dx),("primary",17))
+        self.assertEqual(classify(b,21,[5]+[1]*14+[6]),("secondary",16))
+        self.assertEqual(classify(b,21,[5]+[1]*8+[12]),("early",10))
+        self.assertEqual(classify(b,21,[5]+[1]*8+[17]),("past_marker",10))
+        self.assertEqual(classify(b,21,[5]+[1]*8+[0]),("unknown",9))
+        values=[2,1,0,3,1,4]+dx+[0]+dx+[1]*17+[5]*7
+        expected=[]
+        for i in range(len(values)-16):
+            p=b.read("letter",values[i:i+17])[0]
+            if len(p)==17 and p[0]==1 and p[-1]==21:expected.append((i,"c",p))
+        self.assertEqual(len(expected),2)
+        self.assertEqual(list(exact17(values,"B",allowed,books,info)),expected)
+        self.assertEqual(list(exact17(values,"A",allowed,books,info)),[])
+
+    def test_reorder_partial_block(self):
+        from return_read import arrange
+        from land_read import near
+        b=Book(dict(target="T",code="t"),["نور"]*29,["نور"]*29)
+        dx=(3,)*5+(3,6,3,3,6,3,9,3,3)
+        p=tuple(b.read("letter",dx)[0])
+        alt,t,counts=arrange(b,dx)
+        self.assertEqual(len(counts),2)
+        self.assertNotEqual(p,t)
+        self.assertEqual(p[:5],t[:5])
+        for j in (5,11):
+            self.assertEqual(sorted(alt[j:j+6]),sorted(dx[j:j+6]))
+            self.assertEqual(near(p[j-1],p[j:j+6]),near(t[j-1],t[j:j+6]))
+            self.assertEqual(p[j:j+6][-1],t[j:j+6][-1])
+
+
 if __name__=="__main__":
     unittest.main()
