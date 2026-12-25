@@ -201,6 +201,8 @@ def read_parse(path, size):
         need(len(row) in (3, 4), "initial.tsv row %d needs four fields" % i)
         need(row[0] == str(i), "initial.tsv row %d is out of order" % i)
         conjunction = "-" if row[1] in DASHES else row[1]
+        # The blind parse used the transliterated labels documented in parse.md.
+        conjunction = {"waw": WAW, "fa": FA}.get(conjunction, conjunction)
         need(conjunction in ("-",) + CONJUNCTIONS, "row %d: bad conjunction" % i)
         need(row[2] in ("0", "1"), "row %d: article must be 0 or 1" % i)
         parse.append((conjunction, int(row[2])))
