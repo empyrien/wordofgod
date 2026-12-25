@@ -1,0 +1,1681 @@
+{
+  "different_recipients": {
+    "all": {
+      "clusters": 29,
+      "reader_address": {
+        "clusters": 8,
+        "change_rate": 0.0964,
+        "rate_after_shifting": 0.0709,
+        "excess": 0.0256,
+        "p": 0.243
+      },
+      "address_to_god": {
+        "clusters": 3,
+        "change_rate": 0.0,
+        "rate_after_shifting": 0.0691,
+        "excess": -0.0691,
+        "p": 1.0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0238,
+      "classes": {
+        "other_words": {
+          "words": 2045,
+          "changed": 132,
+          "clusters": 29,
+          "mean_rate_per_cluster": 0.0596,
+          "absent_from_other": 14,
+          "replaced_same_kind": 108,
+          "replaced_other_kind": 10,
+          "dated_omitted_later": 0,
+          "dated_added_later": 1
+        },
+        "filler": {
+          "words": 1513,
+          "changed": 54,
+          "clusters": 29,
+          "mean_rate_per_cluster": 0.0393,
+          "absent_from_other": 16,
+          "replaced_same_kind": 26,
+          "replaced_other_kind": 12,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 12,
+          "changed": 2,
+          "clusters": 5,
+          "mean_rate_per_cluster": 0.2667,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 12,
+          "changed": 1,
+          "clusters": 6,
+          "mean_rate_per_cluster": 0.0556,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 46,
+          "changed": 11,
+          "clusters": 6,
+          "mean_rate_per_cluster": 0.0929,
+          "absent_from_other": 1,
+          "replaced_same_kind": 10,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 43,
+          "changed": 0,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 67,
+          "changed": 1,
+          "clusters": 14,
+          "mean_rate_per_cluster": 0.0714,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 1,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {
+        "kept D-D": {
+          "calls": 3,
+          "clusters": 3
+        },
+        "kept N-N": {
+          "calls": 1,
+          "clusters": 1
+        },
+        "one_side_only --D": {
+          "calls": 2,
+          "clusters": 2
+        }
+      },
+      "second_person": {
+        "absent": 1,
+        "kept": 35,
+        "same_number_other_words": 10
+      },
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 2,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 28,
+        "N-P": 1
+      },
+      "words_set_aside": 476
+    },
+    "ar": {
+      "clusters": 3,
+      "reader_address": {
+        "clusters": 2,
+        "change_rate": 0.0,
+        "rate_after_shifting": 0.0503,
+        "excess": -0.0503,
+        "p": 1.0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": -0.0595,
+      "classes": {
+        "other_words": {
+          "words": 161,
+          "changed": 11,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0672,
+          "absent_from_other": 0,
+          "replaced_same_kind": 7,
+          "replaced_other_kind": 4,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 122,
+          "changed": 8,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.06,
+          "absent_from_other": 0,
+          "replaced_same_kind": 6,
+          "replaced_other_kind": 2,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 6,
+          "changed": 0,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 4,
+          "changed": 0,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 7,
+          "changed": 0,
+          "clusters": 1,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 15,
+          "changed": 0,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {
+        "kept D-D": {
+          "calls": 2,
+          "clusters": 2
+        }
+      },
+      "second_person": {
+        "kept": 7
+      },
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 1,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 2,
+        "N-P": 1
+      },
+      "words_set_aside": 345
+    },
+    "fa": {
+      "clusters": 1,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 28,
+          "changed": 0,
+          "clusters": 1,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 34,
+          "changed": 0,
+          "clusters": 1,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 1
+      },
+      "words_set_aside": 0
+    },
+    "other": {
+      "clusters": 25,
+      "reader_address": {
+        "clusters": 6,
+        "change_rate": 0.1286,
+        "rate_after_shifting": 0.0777,
+        "excess": 0.0508,
+        "p": 0.142
+      },
+      "address_to_god": {
+        "clusters": 3,
+        "change_rate": 0.0,
+        "rate_after_shifting": 0.0691,
+        "excess": -0.0691,
+        "p": 1.0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0516,
+      "classes": {
+        "other_words": {
+          "words": 1856,
+          "changed": 121,
+          "clusters": 25,
+          "mean_rate_per_cluster": 0.0611,
+          "absent_from_other": 14,
+          "replaced_same_kind": 101,
+          "replaced_other_kind": 6,
+          "dated_omitted_later": 0,
+          "dated_added_later": 1
+        },
+        "filler": {
+          "words": 1357,
+          "changed": 46,
+          "clusters": 25,
+          "mean_rate_per_cluster": 0.0384,
+          "absent_from_other": 16,
+          "replaced_same_kind": 20,
+          "replaced_other_kind": 10,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 6,
+          "changed": 2,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.4444,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 8,
+          "changed": 1,
+          "clusters": 4,
+          "mean_rate_per_cluster": 0.0833,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 39,
+          "changed": 11,
+          "clusters": 5,
+          "mean_rate_per_cluster": 0.1114,
+          "absent_from_other": 1,
+          "replaced_same_kind": 10,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 43,
+          "changed": 0,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 52,
+          "changed": 1,
+          "clusters": 11,
+          "mean_rate_per_cluster": 0.0909,
+          "absent_from_other": 1,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 1,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {
+        "kept D-D": {
+          "calls": 1,
+          "clusters": 1
+        },
+        "kept N-N": {
+          "calls": 1,
+          "clusters": 1
+        },
+        "one_side_only --D": {
+          "calls": 2,
+          "clusters": 2
+        }
+      },
+      "second_person": {
+        "absent": 1,
+        "kept": 28,
+        "same_number_other_words": 10
+      },
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 1,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 25
+      },
+      "words_set_aside": 131
+    },
+    "sensitivity": {
+      "without_near_copies": {
+        "clusters": 8,
+        "change_rate": 0.0964,
+        "rate_after_shifting": 0.0709,
+        "excess": 0.0256,
+        "p": 0.239
+      },
+      "without_recitation_cue": {
+        "clusters": 6,
+        "change_rate": 0.1286,
+        "rate_after_shifting": 0.0805,
+        "excess": 0.0481,
+        "p": 0.148
+      }
+    }
+  },
+  "same_recipient": {
+    "all": {
+      "clusters": 3,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 349,
+          "changed": 16,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0464,
+          "absent_from_other": 9,
+          "replaced_same_kind": 7,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 230,
+          "changed": 6,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0241,
+          "absent_from_other": 1,
+          "replaced_same_kind": 4,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 3
+      },
+      "words_set_aside": 100
+    },
+    "ar": {
+      "clusters": 0,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {},
+      "words_set_aside": 0
+    },
+    "fa": {
+      "clusters": 0,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {},
+      "words_set_aside": 0
+    },
+    "other": {
+      "clusters": 3,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 349,
+          "changed": 16,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0464,
+          "absent_from_other": 9,
+          "replaced_same_kind": 7,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 230,
+          "changed": 6,
+          "clusters": 3,
+          "mean_rate_per_cluster": 0.0241,
+          "absent_from_other": 1,
+          "replaced_same_kind": 4,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 3
+      },
+      "words_set_aside": 100
+    },
+    "sensitivity": {
+      "without_near_copies": {
+        "clusters": 0
+      },
+      "without_recitation_cue": {
+        "clusters": 0
+      }
+    }
+  },
+  "different_minus_same": {
+    "different": 8,
+    "same": 0
+  },
+  "the_bab_different_recipients_descriptive": {
+    "all": {
+      "clusters": 4,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 2,
+        "change_rate": 0.075,
+        "rate_after_shifting": 0.05,
+        "excess": 0.025,
+        "p": 0.18
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 254,
+          "changed": 12,
+          "clusters": 4,
+          "mean_rate_per_cluster": 0.0526,
+          "absent_from_other": 7,
+          "replaced_same_kind": 4,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 212,
+          "changed": 7,
+          "clusters": 4,
+          "mean_rate_per_cluster": 0.0329,
+          "absent_from_other": 3,
+          "replaced_same_kind": 2,
+          "replaced_other_kind": 2,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 21,
+          "changed": 3,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0882,
+          "absent_from_other": 3,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 8,
+          "changed": 0,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 4
+      },
+      "words_set_aside": 244
+    },
+    "ar": {
+      "clusters": 2,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 2,
+        "change_rate": 0.075,
+        "rate_after_shifting": 0.05,
+        "excess": 0.025,
+        "p": 0.1715
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 42,
+          "changed": 2,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0625,
+          "absent_from_other": 2,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 64,
+          "changed": 2,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0333,
+          "absent_from_other": 2,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 21,
+          "changed": 3,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0882,
+          "absent_from_other": 3,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 2
+      },
+      "words_set_aside": 0
+    },
+    "fa": {
+      "clusters": 0,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {},
+      "words_set_aside": 0
+    },
+    "other": {
+      "clusters": 2,
+      "reader_address": {
+        "clusters": 0
+      },
+      "address_to_god": {
+        "clusters": 0
+      },
+      "names_outside_calls": {
+        "clusters": 0
+      },
+      "reader_address_against_similar_frequency": 0.0,
+      "classes": {
+        "other_words": {
+          "words": 212,
+          "changed": 10,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0428,
+          "absent_from_other": 5,
+          "replaced_same_kind": 4,
+          "replaced_other_kind": 1,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "filler": {
+          "words": 148,
+          "changed": 5,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0325,
+          "absent_from_other": 1,
+          "replaced_same_kind": 2,
+          "replaced_other_kind": 2,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_word": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "call_term": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "address_to_god": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "second_person_unresolved": {
+          "words": 8,
+          "changed": 0,
+          "clusters": 2,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "name_outside_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        },
+        "other_call": {
+          "words": 0,
+          "changed": 0,
+          "clusters": 0,
+          "mean_rate_per_cluster": 0.0,
+          "absent_from_other": 0,
+          "replaced_same_kind": 0,
+          "replaced_other_kind": 0,
+          "dated_omitted_later": 0,
+          "dated_added_later": 0
+        }
+      },
+      "calls": {},
+      "second_person": {},
+      "gender_mark_on_kept_forms": {},
+      "grade_kept": {
+        "clusters": 0
+      },
+      "number_agreement": {
+        "call_and_pronoun_change": 0,
+        "call_only": 0,
+        "pronoun_only": 0,
+        "neither": 0,
+        "p_one_sided": "too_few"
+      },
+      "calls_just_before_passage": {
+        "---": 2
+      },
+      "words_set_aside": 244
+    },
+    "sensitivity": {
+      "without_near_copies": {
+        "clusters": 0
+      },
+      "without_recitation_cue": {
+        "clusters": 0
+      }
+    }
+  }
+}

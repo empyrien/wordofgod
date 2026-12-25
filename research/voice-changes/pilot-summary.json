@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "can_detect_planted_changes": true,
+  "known_repetition_recovered": true,
+  "settings": {
+    "seed": 20261224,
+    "seed_words": 6,
+    "max_families": 8,
+    "max_occurrences": 16,
+    "min_seeds": 8,
+    "min_matched": 40,
+    "max_step": 40,
+    "max_skew": 15,
+    "local_gap": 12,
+    "draws": 1999,
+    "min_clusters": 20,
+    "alpha": 0.01,
+    "min_auc": 0.6,
+    "reserved_splits": [
+      3,
+      4
+    ],
+    "known": [
+      "BB00461",
+      "BB00674",
+      "BB00675",
+      "BH00223",
+      "BH00475",
+      "BH00653"
+    ],
+    "skipped": [
+      "BB00373"
+    ]
+  },
+  "corpus": {
+    "records": 23210,
+    "scored_tokens": 7486625,
+    "word_counts_that_disagree_with_records_csv": 0,
+    "passages": 446,
+    "clusters": 173,
+    "largest_cluster_passages": 57,
+    "passages_with_clear_date_order": 129
+  },
+  "clusters": {
+    "BB explore also_in_another_author": 1,
+    "BB explore different": 4,
+    "BB explore unclear": 27,
+    "BB reserved also_in_another_author": 1,
+    "BB reserved different": 6,
+    "BB reserved same": 1,
+    "BB reserved unclear": 17,
+    "BH explore also_in_another_author": 2,
+    "BH explore different": 29,
+    "BH explore same": 3,
+    "BH explore unclear": 41,
+    "BH known excluded": 1,
+    "BH reserved also_in_another_author": 3,
+    "BH reserved different": 14,
+    "BH reserved same": 1,
+    "BH reserved unclear": 22
+  },
+  "planted_copies": {
+    "windows": 60,
+    "address": {
+      "clusters": 59,
+      "change_rate": 0.2622,
+      "rate_after_shifting": 0.07,
+      "excess": 0.1921,
+      "p": 0.0005,
+      "aligned": 60
+    },
+    "anywhere": {
+      "clusters": 58,
+      "change_rate": 0.0616,
+      "rate_after_shifting": 0.0574,
+      "excess": 0.0042,
+      "p": 0.3135,
+      "aligned": 60
+    },
+    "sensitive": true
+  },
+  "read_next": [
+    "explore.json",
+    "reserved.json",
+    "known.json"
+  ]
+}

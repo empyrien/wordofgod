@@ -1,0 +1,389 @@
+{
+  "comparison_works": 310,
+  "copying": {
+    "comparison_pairs": 47895,
+    "comparison_pairs_in_two_or_more_sources": 6583,
+    "comparison_pairs_that_are_manuscript_neighbours": 93,
+    "manuscript_neighbours": true,
+    "of_those_in_both_orders": 3856,
+    "orders": {
+      "BH00018>BH00085": 5,
+      "BH00085>BH00018": 2
+    },
+    "sources_with_both": 7
+  },
+  "direction_from_edges": "NOT_READ",
+  "edges": {
+    "carry": {
+      "BH00018>BH00085": {
+        "answer": "CANNOT_TELL",
+        "cuts_caught": 0.11,
+        "cuts_told_from_pairs": 0.624849,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 87,
+        "long_works": {
+          "at_least_as_high": 3643,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.292359,
+        "p_among_pairs": 0.964119,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 92353,
+        "same_item_distance": {
+          "at_least_as_high": 219,
+          "pairs": 230
+        },
+        "score": 0.003928
+      },
+      "BH00085>BH00018": {
+        "answer": "CANNOT_TELL",
+        "cuts_caught": 0.11,
+        "cuts_told_from_pairs": 0.624849,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 200,
+        "long_works": {
+          "at_least_as_high": 716,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.667774,
+        "p_among_pairs": 0.197035,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 18874,
+        "same_item_distance": {
+          "at_least_as_high": 42,
+          "pairs": 230
+        },
+        "score": 0.474359
+      }
+    },
+    "join": {
+      "BH00018>BH00085": {
+        "answer": "CANNOT_TELL",
+        "cuts_caught": 0.406667,
+        "cuts_told_from_pairs": 0.932136,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 28,
+        "long_works": {
+          "at_least_as_high": 393,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.096346,
+        "p_among_pairs": 0.205262,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 19662,
+        "same_item_distance": {
+          "at_least_as_high": 45,
+          "pairs": 230
+        },
+        "score": -4.053602
+      },
+      "BH00085>BH00018": {
+        "answer": "LOOKS_SEPARATE",
+        "cuts_caught": 0.406667,
+        "cuts_told_from_pairs": 0.932136,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 0,
+        "long_works": {
+          "at_least_as_high": 1755,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.003322,
+        "p_among_pairs": 0.650089,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 62272,
+        "same_item_distance": {
+          "at_least_as_high": 150,
+          "pairs": 230
+        },
+        "score": -21.244354
+      }
+    }
+  },
+  "edges_with_headings_described_only": {
+    "carry": {
+      "BH00018>BH00085": {
+        "answer": "CANNOT_TELL",
+        "cuts_caught": 0.096667,
+        "cuts_told_from_pairs": 0.596808,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 174,
+        "long_works": {
+          "at_least_as_high": 1282,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.581395,
+        "p_among_pairs": 0.306608,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 29370,
+        "same_item_distance": {
+          "at_least_as_high": 69,
+          "pairs": 230
+        },
+        "score": 0.242695
+      },
+      "BH00085>BH00018": {
+        "answer": "CANNOT_TELL",
+        "cuts_caught": 0.096667,
+        "cuts_told_from_pairs": 0.596808,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 203,
+        "long_works": {
+          "at_least_as_high": 1005,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.677741,
+        "p_among_pairs": 0.227195,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 21763,
+        "same_item_distance": {
+          "at_least_as_high": 48,
+          "pairs": 230
+        },
+        "score": 0.474359
+      }
+    },
+    "join": {
+      "BH00018>BH00085": {
+        "answer": "LOOKS_SEPARATE",
+        "cuts_caught": 0.59,
+        "cuts_told_from_pairs": 0.967623,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 10,
+        "long_works": {
+          "at_least_as_high": 303,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.036545,
+        "p_among_pairs": 0.209761,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 20093,
+        "same_item_distance": {
+          "at_least_as_high": 46,
+          "pairs": 230
+        },
+        "score": -11.0606
+      },
+      "BH00085>BH00018": {
+        "answer": "LOOKS_SEPARATE",
+        "cuts_caught": 0.59,
+        "cuts_told_from_pairs": 0.967623,
+        "known_cuts": 300,
+        "known_cuts_at_most_as_high": 0,
+        "long_works": {
+          "at_least_as_high": 1138,
+          "pairs": 3782
+        },
+        "p_among_cuts": 0.003322,
+        "p_among_pairs": 0.577419,
+        "pairs": 95790,
+        "pairs_at_least_as_high": 55311,
+        "same_item_distance": {
+          "at_least_as_high": 135,
+          "pairs": 230
+        },
+        "score": -29.225655
+      }
+    }
+  },
+  "explicit_link": "NOT_TESTED_HERE",
+  "heading": {
+    "words_1_2": {
+      "BH_families": 187,
+      "both_tablets": true,
+      "in_comparison": 3
+    },
+    "words_1_2_5": {
+      "BH_families": 4,
+      "both_tablets": true,
+      "in_comparison": 2
+    }
+  },
+  "inputs_sha256": {
+    "catalog.csv": "af54663527ff1cfa5efbd140981f0780556754c38e5534fecd06562807df9f35",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0"
+  },
+  "inventory": {
+    "seen": {
+      "Date": 8788,
+      "Manuscripts": 10318,
+      "Recipient": 9210,
+      "Title": 379,
+      "rows": 11907
+    },
+    "stated": {
+      "Date": 8788,
+      "Manuscripts": 10318,
+      "Recipient": 9210,
+      "Title": 379,
+      "rows": 11907
+    }
+  },
+  "known_order": {
+    "all_similar_works_described_only": {
+      "blocks_carry": {
+        "p": 0.023778,
+        "readable": false,
+        "right": 606,
+        "share": 0.52568,
+        "ties": 180,
+        "wrong": 538
+      },
+      "blocks_join": {
+        "p": 0.009728,
+        "readable": false,
+        "right": 705,
+        "share": 0.532477,
+        "ties": 0,
+        "wrong": 619
+      },
+      "halves_carry": {
+        "p": 0.0,
+        "readable": false,
+        "right": 1173,
+        "share": 0.568677,
+        "ties": 370,
+        "wrong": 845
+      },
+      "halves_join": {
+        "p": 0.0,
+        "readable": true,
+        "right": 2233,
+        "share": 0.935092,
+        "ties": 0,
+        "wrong": 155
+      }
+    },
+    "same_collection": {
+      "blocks_carry": {
+        "p": 0.417248,
+        "readable": false,
+        "right": 105,
+        "share": 0.508658,
+        "ties": 25,
+        "wrong": 101
+      },
+      "blocks_join": {
+        "p": 0.073799,
+        "readable": false,
+        "right": 127,
+        "share": 0.549784,
+        "ties": 0,
+        "wrong": 104
+      },
+      "halves_carry": {
+        "p": 2e-06,
+        "readable": true,
+        "right": 165,
+        "share": 0.625,
+        "ties": 45,
+        "wrong": 90
+      },
+      "halves_join": {
+        "p": 0.0,
+        "readable": true,
+        "right": 280,
+        "share": 0.933333,
+        "ties": 0,
+        "wrong": 20
+      }
+    }
+  },
+  "problems": [],
+  "records": {
+    "faults": {
+      "label_without_record": 0
+    },
+    "read": 23220,
+    "tokens": 8260110
+  },
+  "references": {
+    "Manuscripts_not_read": 1039,
+    "Manuscripts_read": 21948,
+    "Publications_not_read": 1703,
+    "Publications_read": 27723
+  },
+  "same_recipient": false,
+  "settings": {
+    "alpha": 0.0125,
+    "max_families": 3,
+    "min_auc": 0.8,
+    "min_right": 0.6,
+    "min_shared": 20,
+    "min_works": 20,
+    "min_years": 2,
+    "room": 60,
+    "run": 5,
+    "skip": 6,
+    "window": 24
+  },
+  "shared_wording": {
+    "dated_pairs": {
+      "later_narrower": 0,
+      "later_wider": 0,
+      "p_two_sided": null,
+      "pairs": 1,
+      "readable": false
+    },
+    "lean_from_dated_pairs": "NOT_READ",
+    "rank_of_partner": {
+      "BH00018": {
+        "ahead_of_partner": 0,
+        "level_with_partner": 308,
+        "others": 309
+      },
+      "BH00085": {
+        "ahead_of_partner": 35,
+        "level_with_partner": 273,
+        "others": 309
+      }
+    },
+    "runs": 0,
+    "same_order": false,
+    "use": "places to look only",
+    "words": 0
+  },
+  "tablets": {
+    "BH00018": {
+      "catalogue_row_names_partner": false,
+      "coordinates_agree": true,
+      "date": "ca. 1307 [1889-1890]",
+      "item": 221,
+      "item_as_stated": true,
+      "language": "-",
+      "opening_in_catalogue": false,
+      "opening_in_text": true,
+      "paragraphs": 91,
+      "recipient_given": true,
+      "record": "BH00018",
+      "split": 0,
+      "words": 8320,
+      "years": [
+        1889,
+        1890
+      ]
+    },
+    "BH00085": {
+      "catalogue_row_names_partner": false,
+      "coordinates_agree": true,
+      "date": "1307-04-05 [1889-Nov-29]",
+      "item": 210,
+      "item_as_stated": true,
+      "language": "-",
+      "opening_in_catalogue": false,
+      "opening_in_text": true,
+      "paragraphs": 58,
+      "recipient_given": true,
+      "record": "BH00085",
+      "split": 1,
+      "words": 4738,
+      "years": [
+        1889,
+        1889
+      ]
+    }
+  },
+  "training_families": 2390,
+  "usable": true
+}
