@@ -1,0 +1,438 @@
+{
+ "long": {
+  "addresses_with_a_section": 141,
+  "earlier_anchor": {
+   "adjacent": {
+    "neutral annahu / old rule earlier": 1,
+    "neutral annahu / old rule same": 20,
+    "neutral no ending / old rule no neutral ending": 7,
+    "neutral no ending / old rule none": 1,
+    "neutral rule gives the three Summary words": 20,
+    "old rule gives the three Summary words": 19
+   },
+   "rest": {
+    "neutral annahu / old rule same": 70,
+    "neutral no ending / old rule no neutral ending": 21,
+    "neutral no ending / old rule none": 6,
+    "neutral rule gives the three Summary words": 54,
+    "old rule gives the three Summary words": 54
+   },
+   "target": {
+    "neutral annahu / old rule same": 8,
+    "neutral no ending / old rule no neutral ending": 7,
+    "neutral rule gives the three Summary words": 7,
+    "old rule gives the three Summary words": 7
+   }
+  },
+  "exposed_sections": 1,
+  "mixed_sections": 0,
+  "notes": {
+   "ambiguous name": 4,
+   "name not in Summary": 30,
+   "neighbouring sections": 141,
+   "neighbouring sections in Summary order": 134,
+   "printed numbers: absent": 142,
+   "repeat section": 1,
+   "sections": 176
+  },
+  "primary": {
+   "an": 0,
+   "an_or_annahu": 99,
+   "by_group": {
+    "adjacent": {
+     "annahu": 21,
+     "no ending": 8
+    },
+    "rest": {
+     "annahu": 70,
+     "no ending": 27
+    },
+    "target": {
+     "annahu": 8,
+     "no ending": 7
+    }
+   },
+   "by_slot": {
+    "1": {
+     "annahu": 7,
+     "no ending": 1
+    },
+    "10": {
+     "annahu": 6,
+     "no ending": 3
+    },
+    "11": {
+     "annahu": 5,
+     "no ending": 4
+    },
+    "12": {
+     "annahu": 6,
+     "no ending": 4
+    },
+    "13": {
+     "annahu": 4,
+     "no ending": 3
+    },
+    "14": {
+     "annahu": 4,
+     "no ending": 2
+    },
+    "15": {
+     "annahu": 3,
+     "no ending": 3
+    },
+    "16": {
+     "annahu": 8,
+     "no ending": 1
+    },
+    "17": {
+     "annahu": 6,
+     "no ending": 1
+    },
+    "18": {
+     "annahu": 7
+    },
+    "19": {
+     "annahu": 4,
+     "no ending": 2
+    },
+    "2": {
+     "annahu": 6
+    },
+    "3": {
+     "annahu": 3,
+     "no ending": 3
+    },
+    "4": {
+     "annahu": 3,
+     "no ending": 1
+    },
+    "5": {
+     "annahu": 5,
+     "no ending": 3
+    },
+    "6": {
+     "annahu": 6,
+     "no ending": 1
+    },
+    "7": {
+     "annahu": 5,
+     "no ending": 4
+    },
+    "8": {
+     "annahu": 6,
+     "no ending": 2
+    },
+    "9": {
+     "annahu": 5,
+     "no ending": 4
+    }
+   },
+   "correct": {
+    "always annahu": 99,
+    "gate": 91,
+    "word before": 99
+   },
+   "exact_tail": 1.0,
+   "neighbours": {
+    "target annahu, neighbour annahu": 11
+   },
+   "outcome": "too few endings",
+   "pair_rank": {
+    "at_least_as_large": 171,
+    "gap": 0.0,
+    "pairs": 171
+   },
+   "target_endings": 8,
+   "word_before_known_from_summary": 31
+  },
+  "waw_by_slot": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "13": 0,
+   "14": 0,
+   "15": 0,
+   "16": 0,
+   "17": 0,
+   "18": 0,
+   "19": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "without_exposed_mixed_or_repeated": {
+   "an": 0,
+   "an_or_annahu": 97,
+   "by_group": {
+    "adjacent": {
+     "annahu": 20,
+     "no ending": 8
+    },
+    "rest": {
+     "annahu": 70,
+     "no ending": 27
+    },
+    "target": {
+     "annahu": 7,
+     "no ending": 7
+    }
+   },
+   "by_slot": {
+    "1": {
+     "annahu": 7,
+     "no ending": 1
+    },
+    "10": {
+     "annahu": 6,
+     "no ending": 3
+    },
+    "11": {
+     "annahu": 4,
+     "no ending": 4
+    },
+    "12": {
+     "annahu": 5,
+     "no ending": 4
+    },
+    "13": {
+     "annahu": 4,
+     "no ending": 3
+    },
+    "14": {
+     "annahu": 4,
+     "no ending": 2
+    },
+    "15": {
+     "annahu": 3,
+     "no ending": 3
+    },
+    "16": {
+     "annahu": 8,
+     "no ending": 1
+    },
+    "17": {
+     "annahu": 6,
+     "no ending": 1
+    },
+    "18": {
+     "annahu": 7
+    },
+    "19": {
+     "annahu": 4,
+     "no ending": 2
+    },
+    "2": {
+     "annahu": 6
+    },
+    "3": {
+     "annahu": 3,
+     "no ending": 3
+    },
+    "4": {
+     "annahu": 3,
+     "no ending": 1
+    },
+    "5": {
+     "annahu": 5,
+     "no ending": 3
+    },
+    "6": {
+     "annahu": 6,
+     "no ending": 1
+    },
+    "7": {
+     "annahu": 5,
+     "no ending": 4
+    },
+    "8": {
+     "annahu": 6,
+     "no ending": 2
+    },
+    "9": {
+     "annahu": 5,
+     "no ending": 4
+    }
+   },
+   "correct": {
+    "always annahu": 97,
+    "gate": 90,
+    "word before": 97
+   },
+   "exact_tail": 1.0,
+   "neighbours": {
+    "target annahu, neighbour annahu": 9
+   },
+   "outcome": "too few endings",
+   "pair_rank": {
+    "at_least_as_large": 171,
+    "gap": 0.0,
+    "pairs": 171
+   },
+   "target_endings": 7,
+   "word_before_known_from_summary": 31
+  }
+ },
+ "others": {
+  "all_cognate_endings_by_panel": {
+   "BB": {
+    "an": 0,
+    "annahu": 18,
+    "other": 1
+   },
+   "BH": {
+    "an": 0,
+    "annahu": 0,
+    "other": 4
+   }
+  },
+  "by_group": {
+   "adjacent": {
+    "annahu": 2
+   },
+   "rest": {
+    "annahu": 8
+   },
+   "target": {
+    "annahu": 1
+   }
+  },
+  "enough_to_compare": false,
+  "notes": {
+   "ambiguous name": 3,
+   "counted": 11,
+   "name not in Summary": 15,
+   "no ending": 5,
+   "repeat in family": 10,
+   "starts": 44
+  },
+  "target_families": 1,
+  "target_names": 1
+ },
+ "rule_finds_target_endings_in_summary": 38,
+ "status": "too few endings",
+ "summary": {
+  "against_rows_csv": {
+   "reading agrees": 361,
+   "waw agrees": 342,
+   "waw differs": 19
+  },
+  "by_slot": {
+   "1": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "10": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "11": {
+    "an": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "12": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "13": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "14": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "15": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "16": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "17": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "18": {
+    "annahu": 19,
+    "ending found by rule": 18,
+    "with waw": 0
+   },
+   "19": {
+    "annahu": 19,
+    "ending found by rule": 18,
+    "with waw": 0
+   },
+   "2": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "3": {
+    "an": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "4": {
+    "annahu": 19,
+    "ending found by rule": 17,
+    "with waw": 0
+   },
+   "5": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "6": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "7": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   },
+   "8": {
+    "annahu": 19,
+    "ending found by rule": 18,
+    "with waw": 0
+   },
+   "9": {
+    "annahu": 19,
+    "ending found by rule": 19,
+    "with waw": 0
+   }
+  },
+  "names_at_more_than_one_address": 6,
+  "words_before_both": 1,
+  "words_only_before_an": 0
+ },
+ "summary_addresses_found": 361,
+ "word_totals": {
+  "BB00003": {
+   "forms": 340129,
+   "records.csv": 340129
+  },
+  "BB00016": {
+   "forms": 15307,
+   "records.csv": 15307
+  }
+ }
+}
