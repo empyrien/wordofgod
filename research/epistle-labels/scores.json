@@ -1,0 +1,283 @@
+{
+  "first": {
+    "items": 14,
+    "matched_pairs": 6,
+    "unmatched": [
+      "R002",
+      "R010"
+    ],
+    "level_agreement": 10,
+    "both_level_four": [
+      "R002",
+      "R003",
+      "R007",
+      "R010",
+      "R011"
+    ],
+    "both_level_four_author": [
+      "R002",
+      "R003",
+      "R007",
+      "R011"
+    ],
+    "disagreements": {
+      "R001": {
+        "recognised": [
+          "Y",
+          "N"
+        ]
+      },
+      "R004": {
+        "level": [
+          1,
+          3
+        ],
+        "guess": [
+          "N",
+          "Y"
+        ]
+      },
+      "R005": {
+        "level": [
+          1,
+          4
+        ]
+      },
+      "R006": {
+        "level": [
+          3,
+          2
+        ],
+        "recognised": [
+          "Y",
+          "N"
+        ]
+      },
+      "R008": {
+        "level": [
+          0,
+          1
+        ]
+      },
+      "R010": {
+        "speaker": [
+          "author",
+          "quoted"
+        ]
+      },
+      "R012": {
+        "guess": [
+          "N",
+          "Y"
+        ]
+      },
+      "R014": {
+        "recognised": [
+          "Y",
+          "N"
+        ]
+      }
+    },
+    "readers": {
+      "first": {
+        "level_counts": {
+          "0": 2,
+          "1": 3,
+          "2": 3,
+          "3": 1,
+          "4": 5
+        },
+        "recognised": [
+          "R001",
+          "R006",
+          "R008",
+          "R009",
+          "R014"
+        ],
+        "all_matches": {
+          "excluded_pairs": [],
+          "correct": 11,
+          "total": 12,
+          "pass_mark": 10,
+          "fair_guess_tail": 0.003173828125,
+          "passed": true
+        },
+        "reader_exclusions": {
+          "excluded_pairs": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "correct": 4,
+          "total": 4,
+          "pass_mark": null,
+          "fair_guess_tail": 0.0625,
+          "passed": false
+        },
+        "shared_exclusions": {
+          "excluded_pairs": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "correct": 4,
+          "total": 4,
+          "pass_mark": null,
+          "fair_guess_tail": 0.0625,
+          "passed": false
+        }
+      },
+      "second": {
+        "level_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 4,
+          "3": 1,
+          "4": 6
+        },
+        "recognised": [
+          "R008",
+          "R009"
+        ],
+        "all_matches": {
+          "excluded_pairs": [],
+          "correct": 9,
+          "total": 12,
+          "pass_mark": 10,
+          "fair_guess_tail": 0.072998046875,
+          "passed": false
+        },
+        "reader_exclusions": {
+          "excluded_pairs": [
+            5,
+            7
+          ],
+          "correct": 6,
+          "total": 8,
+          "pass_mark": 7,
+          "fair_guess_tail": 0.14453125,
+          "passed": false
+        },
+        "shared_exclusions": {
+          "excluded_pairs": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "correct": 3,
+          "total": 4,
+          "pass_mark": null,
+          "fair_guess_tail": 0.3125,
+          "passed": false
+        }
+      }
+    }
+  },
+  "reserved": {
+    "items": 2,
+    "matched_pairs": 1,
+    "unmatched": [],
+    "level_agreement": 1,
+    "both_level_four": [],
+    "both_level_four_author": [],
+    "disagreements": {
+      "V001": {
+        "level": [
+          0,
+          1
+        ],
+        "guess": [
+          "N",
+          "Y"
+        ]
+      },
+      "V002": {
+        "recognised": [
+          "Y",
+          "N"
+        ]
+      }
+    },
+    "readers": {
+      "first": {
+        "level_counts": {
+          "0": 1,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "recognised": [
+          "V002"
+        ],
+        "all_matches": {
+          "excluded_pairs": [],
+          "correct": 2,
+          "total": 2,
+          "pass_mark": null,
+          "fair_guess_tail": 0.25,
+          "passed": false
+        },
+        "reader_exclusions": {
+          "excluded_pairs": [
+            1
+          ],
+          "correct": 0,
+          "total": 0,
+          "pass_mark": null,
+          "fair_guess_tail": 1.0,
+          "passed": false
+        },
+        "shared_exclusions": {
+          "excluded_pairs": [
+            1
+          ],
+          "correct": 0,
+          "total": 0,
+          "pass_mark": null,
+          "fair_guess_tail": 1.0,
+          "passed": false
+        }
+      },
+      "second": {
+        "level_counts": {
+          "0": 0,
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "recognised": [],
+        "all_matches": {
+          "excluded_pairs": [],
+          "correct": 1,
+          "total": 2,
+          "pass_mark": null,
+          "fair_guess_tail": 0.75,
+          "passed": false
+        },
+        "reader_exclusions": {
+          "excluded_pairs": [],
+          "correct": 1,
+          "total": 2,
+          "pass_mark": null,
+          "fair_guess_tail": 0.75,
+          "passed": false
+        },
+        "shared_exclusions": {
+          "excluded_pairs": [
+            1
+          ],
+          "correct": 0,
+          "total": 0,
+          "pass_mark": null,
+          "fair_guess_tail": 1.0,
+          "passed": false
+        }
+      }
+    }
+  }
+}
