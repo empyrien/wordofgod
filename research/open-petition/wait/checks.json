@@ -1,0 +1,244 @@
+[
+ {
+  "check": "sentences of study.py",
+  "expected": [],
+  "found": [],
+  "agrees": true
+ },
+ {
+  "check": "أَسْأَلُكَ بِرَحْمَتِكَ وَ بِجُودِكَ أَنْ تَغْفِرَ لِي",
+  "expected": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    1,
+    "request"
+   ]
+  ],
+  "found": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    1,
+    "request"
+   ]
+  ],
+  "agrees": true
+ },
+ {
+  "check": "اسئلک برحمتک و جودک ان تغفر لی",
+  "expected": [
+   [
+    "other",
+    "thy",
+    false,
+    2,
+    1,
+    "request"
+   ]
+  ],
+  "found": [
+   [
+    "other",
+    "thy",
+    false,
+    2,
+    1,
+    "request"
+   ]
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك باسمك الذي خلقت و بالنور أن ترزقني",
+  "expected": [
+   [
+    "by",
+    "the",
+    true,
+    4,
+    1,
+    "request"
+   ]
+  ],
+  "found": [
+   [
+    "by",
+    "the",
+    true,
+    4,
+    1,
+    "request"
+   ]
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك برحمتك و بجودك يا إلهي",
+  "expected": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    32,
+    "end of paragraph"
+   ]
+  ],
+  "found": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    32,
+    "end of paragraph"
+   ]
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك برحمتك و بجودك و أسألك بعزك أن تغفر لي",
+  "expected": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    32,
+    "asking verb"
+   ],
+   "request before any 'and'"
+  ],
+  "found": [
+   [
+    "by",
+    "thy",
+    false,
+    2,
+    32,
+    "asking verb"
+   ],
+   "request before any 'and'"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك برحمتك و أسألك بجودك أن تغفر لي",
+  "expected": [
+   "asking verb right after 'and'",
+   "request before any 'and'"
+  ],
+  "found": [
+   "asking verb right after 'and'",
+   "request before any 'and'"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك برحمتك أن تغفر لي و أسألك بجودك أن ترزقني",
+  "expected": [
+   "request before any 'and'",
+   "request before any 'and'"
+  ],
+  "found": [
+   "request before any 'and'",
+   "request before any 'and'"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك برحمتك وبجودك أن تغفر لي",
+  "expected": [
+   "'and by' written as one word"
+  ],
+  "found": [
+   "'and by' written as one word"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك باسمك الذي به خلقت و به رزقت أن تغفر لي",
+  "expected": [
+   "unclear by-word after 'and'"
+  ],
+  "found": [
+   "unclear by-word after 'and'"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "أسألك أن تغفر لي برحمتك و بجودك",
+  "expected": [
+   "no by-phrase of its own"
+  ],
+  "found": [
+   "no by-phrase of its own"
+  ],
+  "agrees": true
+ },
+ {
+  "check": "six petitions by hand: any open petition, same distance",
+  "expected": -0.75,
+  "found": -0.75,
+  "agrees": true
+ },
+ {
+  "check": "six petitions by hand: 'and' + another word, any distance",
+  "expected": 1,
+  "found": 1.0,
+  "agrees": true
+ },
+ {
+  "check": "six petitions by hand: 'and' + another word, same distance",
+  "expected": 1,
+  "found": 1.0,
+  "agrees": true
+ },
+ {
+  "check": "six petitions by hand: 'and' + another word, same distance, kind and clause",
+  "expected": 1,
+  "found": 1.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds nothing: 'and' + another word, any distance",
+  "expected": 6,
+  "found": 6.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds nothing: 'and' + another word, same distance",
+  "expected": 2,
+  "found": 2.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds nothing: 'and' + another word, same distance, kind and clause",
+  "expected": 0,
+  "found": 0.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds five words: 'and' + another word, any distance",
+  "expected": 11,
+  "found": 11.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds five words: 'and' + another word, same distance",
+  "expected": 7,
+  "found": 7.0,
+  "agrees": true
+ },
+ {
+  "check": "'and by' adds five words: 'and' + another word, same distance, kind and clause",
+  "expected": 5,
+  "found": 5.0,
+  "agrees": true
+ }
+]

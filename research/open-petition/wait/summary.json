@@ -1,0 +1,2033 @@
+{
+ "status": "known material: both parts were examined before this question was framed",
+ "settings": {
+  "own by-phrase within": 8,
+  "'and' within": 64,
+  "wait followed for": 32,
+  "margin in words": 3,
+  "fewest on each side": 30,
+  "fewest works on each side": 10,
+  "resamples": 1000,
+  "seed": "first and"
+ },
+ "source files": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+ },
+ "text": {
+  "initial": {
+   "BB": {
+    "works in the other part": 245,
+    "works in this part": 369,
+    "works set aside as examples": 3,
+    "paragraphs": 11893,
+    "words": 630055,
+    "repeated passages left out": 13
+   },
+   "BH": {
+    "works in this part": 6820,
+    "works in the other part": 4596,
+    "works set aside as examples": 1,
+    "paragraphs": 44452,
+    "words": 2484046
+   },
+   "AB": {
+    "works in the other part": 4400,
+    "works in this part": 6508,
+    "paragraphs": 23902,
+    "words": 1190516
+   }
+  },
+  "reserved": {
+   "BB": {
+    "works in this part": 245,
+    "works in the other part": 369,
+    "works set aside as examples": 3,
+    "paragraphs": 14004,
+    "words": 871497
+   },
+   "BH": {
+    "works in the other part": 6820,
+    "works in this part": 4596,
+    "works set aside as examples": 1,
+    "paragraphs": 31241,
+    "words": 1783779
+   },
+   "AB": {
+    "works in this part": 4400,
+    "works in the other part": 6508,
+    "paragraphs": 17786,
+    "words": 913617
+   }
+  }
+ },
+ "asking verbs found": {
+  "now": {
+   "initial": {
+    "BB": 459,
+    "BH": 3118,
+    "AB": 72
+   },
+   "reserved": {
+    "BB": 509,
+    "BH": 2233,
+    "AB": 42
+   }
+  },
+  "earlier runs": {
+   "initial": {
+    "BB": 459,
+    "BH": 3118,
+    "AB": 72
+   },
+   "reserved": {
+    "BB": 509,
+    "BH": 2233,
+    "AB": 42
+   }
+  },
+  "same": true
+ },
+ "authors": {
+  "BB": {
+   "both": {
+    "main comparison, in words": {
+     "and by": 22.0,
+     "comparison": 26.5,
+     "difference": -4.5,
+     "cases": 3,
+     "comparators": 3,
+     "low": -27.0,
+     "high": 0.0,
+     "resamples used": 841,
+     "works among cases": 3,
+     "works among comparators": 3
+    },
+    "reading": "too few to say",
+    "asking verbs": 968,
+    "where each asking verb went": {
+     "no by-phrase of its own": 197,
+     "request before any 'and'": 487,
+     "compared: 'and' + another word": 143,
+     "unclear by-word after 'and'": 5,
+     "compared: 'and by'": 15,
+     "end of paragraph before any 'and'": 106,
+     "asking verb before any 'and'": 3,
+     "no 'and' within reach": 5,
+     "'and by' written as one word": 7
+    },
+    "word after 'and'": {
+     "other, other": 121,
+     "by, thy": 7,
+     "other, thy": 11,
+     "by, other": 8,
+     "other, the": 11
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 22.0,
+      "comparison": 15.329,
+      "difference": 6.671,
+      "cases": 3,
+      "comparators": 739,
+      "different verbs among comparators": 622
+     },
+     "'and' + another word, any distance": {
+      "and by": 22.0,
+      "comparison": 22.392,
+      "difference": -0.392,
+      "cases": 3,
+      "comparators": 143
+     },
+     "'and' + another word, same distance": {
+      "and by": 22.0,
+      "comparison": 16.37,
+      "difference": 5.63,
+      "cases": 3,
+      "comparators": 27
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 22.0,
+      "comparison": 26.5,
+      "difference": -4.5,
+      "cases": 3,
+      "comparators": 3
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.333,
+      "comparison": 0.167,
+      "difference": 0.167,
+      "cases": 3,
+      "comparators": 3
+     },
+     "8 words": {
+      "and by": 0.333,
+      "comparison": 0.167,
+      "difference": 0.167,
+      "cases": 3,
+      "comparators": 3
+     },
+     "16 words": {
+      "and by": 0.333,
+      "comparison": 0.167,
+      "difference": 0.167,
+      "cases": 3,
+      "comparators": 3
+     },
+     "32 words": {
+      "and by": 0.333,
+      "comparison": 0.333,
+      "difference": 0.0,
+      "cases": 3,
+      "comparators": 3
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.333,
+      "comparison": 0.333,
+      "difference": 0.0,
+      "cases": 3,
+      "comparators": 3
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 3,
+      "comparators": 3
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 3,
+      "comparators": 3
+     },
+     "still open": {
+      "and by": 0.667,
+      "comparison": 0.667,
+      "difference": 0.0,
+      "cases": 3,
+      "comparators": 3
+     }
+    },
+    "cases without a comparator": {
+     "cases": 4,
+     "mean wait": 22.25
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 11.333,
+      "comparison": 13.667,
+      "difference": -2.333,
+      "cases": 3,
+      "comparators": 3
+     },
+     "next 64 words": {
+      "and by": 33.333,
+      "comparison": 40.5,
+      "difference": -7.167,
+      "cases": 3,
+      "comparators": 3
+     },
+     "a returning verb does not end the wait": {
+      "and by": 22.0,
+      "comparison": 26.5,
+      "difference": -4.5,
+      "cases": 3,
+      "comparators": 3
+     },
+     "a paragraph's end stops the count": {
+      "and by": 22.0,
+      "comparison": 26.5,
+      "difference": -4.5,
+      "cases": 3,
+      "comparators": 3
+     },
+     "cell weights of study.py": {
+      "and by": 17.0,
+      "comparison": 23.75,
+      "difference": -6.75,
+      "cases": 3,
+      "comparators": 3
+     },
+     "every kind of word, same distance only": {
+      "and by": 14.571,
+      "comparison": 19.096,
+      "difference": -4.525,
+      "cases": 14,
+      "comparators": 81
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 22.0,
+      "comparison": 26.5,
+      "difference": -4.5,
+      "cases": 3,
+      "comparators": 3
+     },
+     "the": null,
+     "who": null,
+     "other": {
+      "and by": 10.125,
+      "comparison": 16.07,
+      "difference": -5.945,
+      "cases": 8,
+      "comparators": 57
+     }
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "BB00449",
+      "difference": -13.5
+     },
+     "highest": {
+      "left out": "BB00062",
+      "difference": 0.0
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "جلالك",
+      "difference": -27.0
+     },
+     "highest": {
+      "left out": "حقك",
+      "difference": 0.0
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 2,
+     "different words in the comparison": 2,
+     "words found on both sides": 1,
+     "commonest after 'and by'": {
+      "اسمك": 2,
+      "حقك": 1
+     },
+     "commonest in the comparison": {
+      "جلالك": 2,
+      "اسمك": 1
+     }
+    }
+   },
+   "initial": {
+    "main comparison, in words": {
+     "and by": 32.0,
+     "comparison": 32.0,
+     "difference": 0.0,
+     "cases": 1,
+     "comparators": 1,
+     "low": 0.0,
+     "high": 0.0,
+     "resamples used": 383,
+     "works among cases": 1,
+     "works among comparators": 1
+    },
+    "asking verbs": 459,
+    "where each asking verb went": {
+     "no by-phrase of its own": 95,
+     "request before any 'and'": 259,
+     "compared: 'and' + another word": 48,
+     "end of paragraph before any 'and'": 43,
+     "compared: 'and by'": 8,
+     "asking verb before any 'and'": 2,
+     "'and by' written as one word": 2,
+     "unclear by-word after 'and'": 2
+    },
+    "word after 'and'": {
+     "other, other": 37,
+     "other, thy": 6,
+     "by, other": 5,
+     "by, thy": 3,
+     "other, the": 5
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 32.0,
+      "comparison": 10.311,
+      "difference": 21.689,
+      "cases": 1,
+      "comparators": 103,
+      "different verbs among comparators": 103
+     },
+     "'and' + another word, any distance": {
+      "and by": 32.0,
+      "comparison": 16.292,
+      "difference": 15.708,
+      "cases": 1,
+      "comparators": 48
+     },
+     "'and' + another word, same distance": {
+      "and by": 32.0,
+      "comparison": 17.75,
+      "difference": 14.25,
+      "cases": 1,
+      "comparators": 4
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 32.0,
+      "comparison": 32.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "8 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "16 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "32 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "still open": {
+      "and by": 1.0,
+      "comparison": 1.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "cases without a comparator": {
+     "cases": 2,
+     "mean wait": 17.0
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 16.0,
+      "comparison": 16.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "next 64 words": {
+      "and by": 45.0,
+      "comparison": 53.0,
+      "difference": -8.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "a returning verb does not end the wait": {
+      "and by": 32.0,
+      "comparison": 32.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "a paragraph's end stops the count": {
+      "and by": 32.0,
+      "comparison": 32.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "cell weights of study.py": {
+      "and by": 32.0,
+      "comparison": 32.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "every kind of word, same distance only": {
+      "and by": 16.25,
+      "comparison": 14.113,
+      "difference": 2.137,
+      "cases": 8,
+      "comparators": 24
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 32.0,
+      "comparison": 32.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "the": null,
+     "who": null,
+     "other": {
+      "and by": 12.8,
+      "comparison": 12.183,
+      "difference": 0.617,
+      "cases": 5,
+      "comparators": 16
+     }
+    },
+    "one work left out": null,
+    "one word left out": null,
+    "words compared": {
+     "different words after 'and by'": 1,
+     "different words in the comparison": 1,
+     "words found on both sides": 0,
+     "commonest after 'and by'": {
+      "اسمك": 1
+     },
+     "commonest in the comparison": {
+      "جلالك": 1
+     }
+    }
+   },
+   "reserved": {
+    "main comparison, in words": null,
+    "asking verbs": 509,
+    "where each asking verb went": {
+     "unclear by-word after 'and'": 3,
+     "no by-phrase of its own": 102,
+     "compared: 'and' + another word": 95,
+     "request before any 'and'": 228,
+     "compared: 'and by'": 7,
+     "end of paragraph before any 'and'": 63,
+     "asking verb before any 'and'": 1,
+     "no 'and' within reach": 5,
+     "'and by' written as one word": 5
+    },
+    "word after 'and'": {
+     "other, other": 84,
+     "by, thy": 4,
+     "other, thy": 5,
+     "other, the": 6,
+     "by, other": 3
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": null,
+     "'and' + another word, any distance": null,
+     "'and' + another word, same distance": null,
+     "'and' + another word, same distance, kind and clause": null
+    },
+    "request begun within": {
+     "4 words": null,
+     "8 words": null,
+     "16 words": null,
+     "32 words": null
+    },
+    "how the wait ended": {
+     "request": null,
+     "asking verb": null,
+     "end of paragraph": null,
+     "still open": null
+    },
+    "cases without a comparator": {
+     "cases": 4,
+     "mean wait": 22.25
+    },
+    "one choice changed": {
+     "next 16 words": null,
+     "next 64 words": null,
+     "a returning verb does not end the wait": null,
+     "a paragraph's end stops the count": null,
+     "cell weights of study.py": null,
+     "every kind of word, same distance only": {
+      "and by": 12.333,
+      "comparison": 20.617,
+      "difference": -8.283,
+      "cases": 6,
+      "comparators": 14
+     }
+    },
+    "each kind of word": {
+     "thy": null,
+     "the": null,
+     "who": null,
+     "other": {
+      "and by": 5.667,
+      "comparison": 10.0,
+      "difference": -4.333,
+      "cases": 3,
+      "comparators": 4
+     }
+    },
+    "one work left out": null,
+    "one word left out": null,
+    "words compared": {
+     "different words after 'and by'": 0,
+     "different words in the comparison": 0,
+     "words found on both sides": 0,
+     "commonest after 'and by'": {},
+     "commonest in the comparison": {}
+    }
+   }
+  },
+  "BH": {
+   "both": {
+    "main comparison, in words": {
+     "and by": 10.189,
+     "comparison": 8.031,
+     "difference": 2.158,
+     "cases": 365,
+     "comparators": 666,
+     "low": 0.886,
+     "high": 3.346,
+     "resamples used": 1000,
+     "works among cases": 336,
+     "works among comparators": 596
+    },
+    "reading": "unclear",
+    "asking verbs": 5351,
+    "where each asking verb went": {
+     "compared: 'and' + another word": 2211,
+     "no by-phrase of its own": 1603,
+     "compared: 'and by'": 589,
+     "request before any 'and'": 797,
+     "unclear by-word after 'and'": 109,
+     "end of paragraph before any 'and'": 6,
+     "asking verb before any 'and'": 11,
+     "'and by' written as one word": 24,
+     "asking verb right after 'and'": 1
+    },
+    "word after 'and'": {
+     "other, other": 1515,
+     "by, thy": 237,
+     "by, other": 207,
+     "other, thy": 384,
+     "other, the": 308,
+     "by, the": 129,
+     "by, who": 16,
+     "other, who": 4
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 10.189,
+      "comparison": 9.298,
+      "difference": 0.891,
+      "cases": 365,
+      "comparators": 22122,
+      "different verbs among comparators": 3379
+     },
+     "'and' + another word, any distance": {
+      "and by": 10.189,
+      "comparison": 8.238,
+      "difference": 1.951,
+      "cases": 365,
+      "comparators": 2211
+     },
+     "'and' + another word, same distance": {
+      "and by": 10.189,
+      "comparison": 8.548,
+      "difference": 1.641,
+      "cases": 365,
+      "comparators": 2205
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 10.189,
+      "comparison": 8.031,
+      "difference": 2.158,
+      "cases": 365,
+      "comparators": 666
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.203,
+      "comparison": 0.412,
+      "difference": -0.209,
+      "cases": 365,
+      "comparators": 666
+     },
+     "8 words": {
+      "and by": 0.556,
+      "comparison": 0.674,
+      "difference": -0.118,
+      "cases": 365,
+      "comparators": 666
+     },
+     "16 words": {
+      "and by": 0.816,
+      "comparison": 0.875,
+      "difference": -0.059,
+      "cases": 365,
+      "comparators": 666
+     },
+     "32 words": {
+      "and by": 0.967,
+      "comparison": 0.971,
+      "difference": -0.004,
+      "cases": 365,
+      "comparators": 666
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.967,
+      "comparison": 0.971,
+      "difference": -0.004,
+      "cases": 365,
+      "comparators": 666
+     },
+     "asking verb": {
+      "and by": 0.005,
+      "comparison": 0.007,
+      "difference": -0.001,
+      "cases": 365,
+      "comparators": 666
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.008,
+      "difference": -0.008,
+      "cases": 365,
+      "comparators": 666
+     },
+     "still open": {
+      "and by": 0.027,
+      "comparison": 0.014,
+      "difference": 0.014,
+      "cases": 365,
+      "comparators": 666
+     }
+    },
+    "cases without a comparator": {
+     "cases": 17,
+     "mean wait": 12.941
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 8.888,
+      "comparison": 7.077,
+      "difference": 1.81,
+      "cases": 365,
+      "comparators": 666
+     },
+     "next 64 words": {
+      "and by": 10.962,
+      "comparison": 8.853,
+      "difference": 2.109,
+      "cases": 365,
+      "comparators": 666
+     },
+     "a returning verb does not end the wait": {
+      "and by": 10.11,
+      "comparison": 8.023,
+      "difference": 2.087,
+      "cases": 365,
+      "comparators": 666
+     },
+     "a paragraph's end stops the count": {
+      "and by": 10.189,
+      "comparison": 7.949,
+      "difference": 2.24,
+      "cases": 365,
+      "comparators": 666
+     },
+     "cell weights of study.py": {
+      "and by": 10.653,
+      "comparison": 8.1,
+      "difference": 2.553,
+      "cases": 365,
+      "comparators": 666
+     },
+     "every kind of word, same distance only": {
+      "and by": 10.095,
+      "comparison": 8.514,
+      "difference": 1.582,
+      "cases": 589,
+      "comparators": 2209
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 9.784,
+      "comparison": 8.119,
+      "difference": 1.665,
+      "cases": 232,
+      "comparators": 377
+     },
+     "the": {
+      "and by": 10.795,
+      "comparison": 7.86,
+      "difference": 2.936,
+      "cases": 127,
+      "comparators": 285
+     },
+     "who": {
+      "and by": 13.0,
+      "comparison": 8.25,
+      "difference": 4.75,
+      "cases": 6,
+      "comparators": 4
+     },
+     "other": {
+      "and by": 9.68,
+      "comparison": 8.645,
+      "difference": 1.035,
+      "cases": 206,
+      "comparators": 1504
+     }
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "BH00858",
+      "difference": 2.03
+     },
+     "highest": {
+      "left out": "BH00525",
+      "difference": 2.478
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "رحمتك",
+      "difference": 1.97
+     },
+     "highest": {
+      "left out": "سلطانك",
+      "difference": 2.743
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 109,
+     "different words in the comparison": 222,
+     "words found on both sides": 63,
+     "commonest after 'and by'": {
+      "اسمك": 62,
+      "امرك": 24,
+      "سلطانك": 18,
+      "الكلمه": 13,
+      "اياتك": 13,
+      "الاسرار": 10,
+      "النور": 9,
+      "رحمتك": 8,
+      "ندايك": 8,
+      "النار": 7,
+      "اقتدارك": 6,
+      "نورك": 6,
+      "فضلك": 6,
+      "عنايتك": 6,
+      "الاسم": 6
+     },
+     "commonest in the comparison": {
+      "السماء": 44,
+      "الشهود": 25,
+      "اصفيايك": 22,
+      "اسمك": 20,
+      "سلطانك": 19,
+      "صفاتك": 17,
+      "اقتدارك": 14,
+      "البيان": 13,
+      "امرك": 12,
+      "الارض": 12,
+      "جبروتك": 11,
+      "نباك": 11,
+      "الاسرار": 11,
+      "اياتك": 9,
+      "قدرتك": 9
+     }
+    }
+   },
+   "initial": {
+    "main comparison, in words": {
+     "and by": 9.893,
+     "comparison": 8.317,
+     "difference": 1.576,
+     "cases": 224,
+     "comparators": 404,
+     "low": -0.759,
+     "high": 3.231,
+     "resamples used": 1000,
+     "works among cases": 208,
+     "works among comparators": 359
+    },
+    "asking verbs": 3118,
+    "where each asking verb went": {
+     "compared: 'and' + another word": 1305,
+     "no by-phrase of its own": 888,
+     "compared: 'and by'": 352,
+     "unclear by-word after 'and'": 69,
+     "request before any 'and'": 483,
+     "end of paragraph before any 'and'": 2,
+     "asking verb before any 'and'": 8,
+     "'and by' written as one word": 10,
+     "asking verb right after 'and'": 1
+    },
+    "word after 'and'": {
+     "other, other": 873,
+     "by, thy": 145,
+     "other, thy": 237,
+     "by, other": 114,
+     "other, the": 192,
+     "by, the": 82,
+     "by, who": 11,
+     "other, who": 3
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 9.893,
+      "comparison": 9.063,
+      "difference": 0.829,
+      "cases": 224,
+      "comparators": 12592,
+      "different verbs among comparators": 2005
+     },
+     "'and' + another word, any distance": {
+      "and by": 9.893,
+      "comparison": 8.054,
+      "difference": 1.838,
+      "cases": 224,
+      "comparators": 1305
+     },
+     "'and' + another word, same distance": {
+      "and by": 9.893,
+      "comparison": 8.028,
+      "difference": 1.865,
+      "cases": 224,
+      "comparators": 1287
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 9.893,
+      "comparison": 8.317,
+      "difference": 1.576,
+      "cases": 224,
+      "comparators": 404
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.21,
+      "comparison": 0.425,
+      "difference": -0.215,
+      "cases": 224,
+      "comparators": 404
+     },
+     "8 words": {
+      "and by": 0.567,
+      "comparison": 0.654,
+      "difference": -0.087,
+      "cases": 224,
+      "comparators": 404
+     },
+     "16 words": {
+      "and by": 0.848,
+      "comparison": 0.861,
+      "difference": -0.012,
+      "cases": 224,
+      "comparators": 404
+     },
+     "32 words": {
+      "and by": 0.96,
+      "comparison": 0.979,
+      "difference": -0.019,
+      "cases": 224,
+      "comparators": 404
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.96,
+      "comparison": 0.979,
+      "difference": -0.019,
+      "cases": 224,
+      "comparators": 404
+     },
+     "asking verb": {
+      "and by": 0.009,
+      "comparison": 0.007,
+      "difference": 0.002,
+      "cases": 224,
+      "comparators": 404
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.003,
+      "difference": -0.003,
+      "cases": 224,
+      "comparators": 404
+     },
+     "still open": {
+      "and by": 0.031,
+      "comparison": 0.011,
+      "difference": 0.02,
+      "cases": 224,
+      "comparators": 404
+     }
+    },
+    "cases without a comparator": {
+     "cases": 14,
+     "mean wait": 11.0
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 8.661,
+      "comparison": 7.37,
+      "difference": 1.291,
+      "cases": 224,
+      "comparators": 404
+     },
+     "next 64 words": {
+      "and by": 11.04,
+      "comparison": 8.882,
+      "difference": 2.158,
+      "cases": 224,
+      "comparators": 404
+     },
+     "a returning verb does not end the wait": {
+      "and by": 9.763,
+      "comparison": 8.317,
+      "difference": 1.447,
+      "cases": 224,
+      "comparators": 404
+     },
+     "a paragraph's end stops the count": {
+      "and by": 9.893,
+      "comparison": 8.29,
+      "difference": 1.603,
+      "cases": 224,
+      "comparators": 404
+     },
+     "cell weights of study.py": {
+      "and by": 10.353,
+      "comparison": 7.924,
+      "difference": 2.428,
+      "cases": 224,
+      "comparators": 404
+     },
+     "every kind of word, same distance only": {
+      "and by": 9.804,
+      "comparison": 8.027,
+      "difference": 1.777,
+      "cases": 352,
+      "comparators": 1293
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 9.507,
+      "comparison": 9.077,
+      "difference": 0.43,
+      "cases": 140,
+      "comparators": 229
+     },
+     "the": {
+      "and by": 10.278,
+      "comparison": 6.939,
+      "difference": 3.34,
+      "cases": 79,
+      "comparators": 172
+     },
+     "who": {
+      "and by": 14.6,
+      "comparison": 8.8,
+      "difference": 5.8,
+      "cases": 5,
+      "comparators": 3
+     },
+     "other": {
+      "and by": 9.482,
+      "comparison": 8.152,
+      "difference": 1.33,
+      "cases": 114,
+      "comparators": 847
+     }
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "BH00858",
+      "difference": 1.112
+     },
+     "highest": {
+      "left out": "BH00525",
+      "difference": 2.154
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "رحمتك",
+      "difference": 1.176
+     },
+     "highest": {
+      "left out": "سلطانك",
+      "difference": 2.906
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 83,
+     "different words in the comparison": 166,
+     "words found on both sides": 47,
+     "commonest after 'and by'": {
+      "اسمك": 44,
+      "سلطانك": 14,
+      "امرك": 12,
+      "النور": 8,
+      "اياتك": 7,
+      "الكلمه": 6,
+      "الاسرار": 6,
+      "النار": 6,
+      "ندايك": 5,
+      "الذي": 5,
+      "الاسم": 5,
+      "فضلك": 4,
+      "اقتدارك": 3,
+      "الدماء": 3,
+      "النداء": 3
+     },
+     "commonest in the comparison": {
+      "السماء": 23,
+      "الشهود": 20,
+      "اصفيايك": 14,
+      "سلطانك": 13,
+      "جبروتك": 10,
+      "اسمك": 10,
+      "صفاتك": 9,
+      "اقتدارك": 9,
+      "امرك": 8,
+      "الاسرار": 8,
+      "البيان": 7,
+      "الارض": 7,
+      "اياتك": 6,
+      "نباك": 6,
+      "قدرتك": 5
+     }
+    }
+   },
+   "reserved": {
+    "main comparison, in words": {
+     "and by": 10.824,
+     "comparison": 8.003,
+     "difference": 2.821,
+     "cases": 136,
+     "comparators": 233,
+     "low": 0.808,
+     "high": 4.51,
+     "resamples used": 1000,
+     "works among cases": 123,
+     "works among comparators": 214
+    },
+    "asking verbs": 2233,
+    "where each asking verb went": {
+     "no by-phrase of its own": 715,
+     "compared: 'and' + another word": 906,
+     "request before any 'and'": 314,
+     "compared: 'and by'": 237,
+     "unclear by-word after 'and'": 40,
+     "'and by' written as one word": 14,
+     "asking verb before any 'and'": 3,
+     "end of paragraph before any 'and'": 4
+    },
+    "word after 'and'": {
+     "other, other": 642,
+     "by, other": 93,
+     "other, thy": 147,
+     "other, the": 116,
+     "by, thy": 92,
+     "by, the": 47,
+     "by, who": 5,
+     "other, who": 1
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 10.824,
+      "comparison": 9.626,
+      "difference": 1.198,
+      "cases": 136,
+      "comparators": 8373,
+      "different verbs among comparators": 1374
+     },
+     "'and' + another word, any distance": {
+      "and by": 10.824,
+      "comparison": 8.503,
+      "difference": 2.32,
+      "cases": 136,
+      "comparators": 906
+     },
+     "'and' + another word, same distance": {
+      "and by": 10.824,
+      "comparison": 9.499,
+      "difference": 1.324,
+      "cases": 136,
+      "comparators": 888
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 10.824,
+      "comparison": 8.003,
+      "difference": 2.821,
+      "cases": 136,
+      "comparators": 233
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.191,
+      "comparison": 0.384,
+      "difference": -0.193,
+      "cases": 136,
+      "comparators": 233
+     },
+     "8 words": {
+      "and by": 0.529,
+      "comparison": 0.71,
+      "difference": -0.18,
+      "cases": 136,
+      "comparators": 233
+     },
+     "16 words": {
+      "and by": 0.757,
+      "comparison": 0.887,
+      "difference": -0.13,
+      "cases": 136,
+      "comparators": 233
+     },
+     "32 words": {
+      "and by": 0.978,
+      "comparison": 0.944,
+      "difference": 0.034,
+      "cases": 136,
+      "comparators": 233
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.978,
+      "comparison": 0.944,
+      "difference": 0.034,
+      "cases": 136,
+      "comparators": 233
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.007,
+      "difference": -0.007,
+      "cases": 136,
+      "comparators": 233
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.026,
+      "difference": -0.026,
+      "cases": 136,
+      "comparators": 233
+     },
+     "still open": {
+      "and by": 0.022,
+      "comparison": 0.024,
+      "difference": -0.002,
+      "cases": 136,
+      "comparators": 233
+     }
+    },
+    "cases without a comparator": {
+     "cases": 8,
+     "mean wait": 12.125
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 9.36,
+      "comparison": 6.798,
+      "difference": 2.563,
+      "cases": 136,
+      "comparators": 233
+     },
+     "next 64 words": {
+      "and by": 11.007,
+      "comparison": 9.664,
+      "difference": 1.344,
+      "cases": 136,
+      "comparators": 233
+     },
+     "a returning verb does not end the wait": {
+      "and by": 10.824,
+      "comparison": 7.98,
+      "difference": 2.843,
+      "cases": 136,
+      "comparators": 233
+     },
+     "a paragraph's end stops the count": {
+      "and by": 10.824,
+      "comparison": 7.751,
+      "difference": 3.072,
+      "cases": 136,
+      "comparators": 233
+     },
+     "cell weights of study.py": {
+      "and by": 11.138,
+      "comparison": 8.534,
+      "difference": 2.604,
+      "cases": 136,
+      "comparators": 233
+     },
+     "every kind of word, same distance only": {
+      "and by": 10.527,
+      "comparison": 9.271,
+      "difference": 1.256,
+      "cases": 237,
+      "comparators": 902
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 10.344,
+      "comparison": 7.26,
+      "difference": 3.085,
+      "cases": 90,
+      "comparators": 134
+     },
+     "the": {
+      "and by": 11.761,
+      "comparison": 9.456,
+      "difference": 2.305,
+      "cases": 46,
+      "comparators": 99
+     },
+     "who": null,
+     "other": {
+      "and by": 9.769,
+      "comparison": 9.425,
+      "difference": 0.345,
+      "cases": 91,
+      "comparators": 629
+     }
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "BH03033",
+      "difference": 2.647
+     },
+     "highest": {
+      "left out": "BH05750",
+      "difference": 3.086
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "انبيايك",
+      "difference": 2.582
+     },
+     "highest": {
+      "left out": "اصفيايك",
+      "difference": 3.125
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 63,
+     "different words in the comparison": 129,
+     "words found on both sides": 32,
+     "commonest after 'and by'": {
+      "اسمك": 17,
+      "امرك": 12,
+      "رحمتك": 6,
+      "الكلمه": 6,
+      "اياتك": 6,
+      "سلطانك": 4,
+      "عنايتك": 4,
+      "الصدور": 3,
+      "السفينه": 3,
+      "نورك": 3,
+      "الاراضي": 3,
+      "الاسرار": 3,
+      "ندايك": 3,
+      "اقتدارك": 3,
+      "انبيايك": 3
+     },
+     "commonest in the comparison": {
+      "السماء": 18,
+      "اسمك": 10,
+      "اصفيايك": 8,
+      "صفاتك": 7,
+      "سلطانك": 5,
+      "الملكوت": 5,
+      "اقتدارك": 5,
+      "البيان": 5,
+      "ارضك": 5,
+      "الارض": 4,
+      "نباك": 4,
+      "الشهود": 4,
+      "رسلك": 4,
+      "ارادتك": 3,
+      "المخلصين": 3
+     }
+    }
+   }
+  },
+  "AB": {
+   "both": {
+    "main comparison, in words": {
+     "and by": 17.0,
+     "comparison": 7.8,
+     "difference": 9.2,
+     "cases": 2,
+     "comparators": 12,
+     "low": -8.7,
+     "high": 30.0,
+     "resamples used": 833,
+     "works among cases": 2,
+     "works among comparators": 12
+    },
+    "reading": "too few to say",
+    "asking verbs": 114,
+    "where each asking verb went": {
+     "no by-phrase of its own": 29,
+     "compared: 'and' + another word": 60,
+     "compared: 'and by'": 5,
+     "request before any 'and'": 16,
+     "unclear by-word after 'and'": 2,
+     "'and by' written as one word": 1,
+     "end of paragraph before any 'and'": 1
+    },
+    "word after 'and'": {
+     "other, other": 32,
+     "other, thy": 20,
+     "by, the": 1,
+     "other, the": 8,
+     "by, thy": 3,
+     "by, other": 1
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 17.0,
+      "comparison": 12.11,
+      "difference": 4.89,
+      "cases": 2,
+      "comparators": 135,
+      "different verbs among comparators": 76
+     },
+     "'and' + another word, any distance": {
+      "and by": 17.0,
+      "comparison": 10.717,
+      "difference": 6.283,
+      "cases": 2,
+      "comparators": 60
+     },
+     "'and' + another word, same distance": {
+      "and by": 17.0,
+      "comparison": 9.125,
+      "difference": 7.875,
+      "cases": 2,
+      "comparators": 30
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 17.0,
+      "comparison": 7.8,
+      "difference": 9.2,
+      "cases": 2,
+      "comparators": 12
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.5,
+      "comparison": 0.3,
+      "difference": 0.2,
+      "cases": 2,
+      "comparators": 12
+     },
+     "8 words": {
+      "and by": 0.5,
+      "comparison": 0.6,
+      "difference": -0.1,
+      "cases": 2,
+      "comparators": 12
+     },
+     "16 words": {
+      "and by": 0.5,
+      "comparison": 0.95,
+      "difference": -0.45,
+      "cases": 2,
+      "comparators": 12
+     },
+     "32 words": {
+      "and by": 0.5,
+      "comparison": 1.0,
+      "difference": -0.5,
+      "cases": 2,
+      "comparators": 12
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.5,
+      "comparison": 1.0,
+      "difference": -0.5,
+      "cases": 2,
+      "comparators": 12
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 2,
+      "comparators": 12
+     },
+     "end of paragraph": {
+      "and by": 0.5,
+      "comparison": 0.0,
+      "difference": 0.5,
+      "cases": 2,
+      "comparators": 12
+     },
+     "still open": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 2,
+      "comparators": 12
+     }
+    },
+    "cases without a comparator": {
+     "cases": 2,
+     "mean wait": 25.0
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 9.0,
+      "comparison": 7.6,
+      "difference": 1.4,
+      "cases": 2,
+      "comparators": 12
+     },
+     "next 64 words": {
+      "and by": 33.0,
+      "comparison": 7.8,
+      "difference": 25.2,
+      "cases": 2,
+      "comparators": 12
+     },
+     "a returning verb does not end the wait": {
+      "and by": 17.0,
+      "comparison": 7.8,
+      "difference": 9.2,
+      "cases": 2,
+      "comparators": 12
+     },
+     "a paragraph's end stops the count": {
+      "and by": 6.0,
+      "comparison": 7.8,
+      "difference": -1.8,
+      "cases": 2,
+      "comparators": 12
+     },
+     "cell weights of study.py": {
+      "and by": 14.692,
+      "comparison": 7.923,
+      "difference": 6.769,
+      "cases": 2,
+      "comparators": 12
+     },
+     "every kind of word, same distance only": {
+      "and by": 22.8,
+      "comparison": 10.917,
+      "difference": 11.883,
+      "cases": 5,
+      "comparators": 36
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 17.0,
+      "comparison": 7.8,
+      "difference": 9.2,
+      "cases": 2,
+      "comparators": 12
+     },
+     "the": null,
+     "who": null,
+     "other": {
+      "and by": 30.0,
+      "comparison": 32.0,
+      "difference": -2.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "AB00005",
+      "difference": -6.6
+     },
+     "highest": {
+      "left out": "AB12559",
+      "difference": 25.0
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "ذكرك",
+      "difference": -6.6
+     },
+     "highest": {
+      "left out": "عفوك",
+      "difference": 25.0
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 2,
+     "different words in the comparison": 12,
+     "words found on both sides": 0,
+     "commonest after 'and by'": {
+      "ذكرك": 1,
+      "عفوك": 1
+     },
+     "commonest in the comparison": {
+      "توفيقاتك": 1,
+      "مثلك": 1,
+      "نورك": 1,
+      "موهبتك": 1,
+      "رسلك": 1,
+      "قوتك": 1,
+      "رايتك": 1,
+      "رقك": 1,
+      "ملكوتك": 1,
+      "لمعتك": 1,
+      "جمالك": 1,
+      "فضلك": 1
+     }
+    }
+   },
+   "initial": {
+    "main comparison, in words": {
+     "and by": 2.0,
+     "comparison": 8.0,
+     "difference": -6.0,
+     "cases": 1,
+     "comparators": 5,
+     "low": -7.8,
+     "high": -4.0,
+     "resamples used": 648,
+     "works among cases": 1,
+     "works among comparators": 5
+    },
+    "asking verbs": 72,
+    "where each asking verb went": {
+     "no by-phrase of its own": 22,
+     "compared: 'and' + another word": 37,
+     "unclear by-word after 'and'": 1,
+     "request before any 'and'": 9,
+     "compared: 'and by'": 2,
+     "'and by' written as one word": 1
+    },
+    "word after 'and'": {
+     "other, other": 23,
+     "other, thy": 12,
+     "other, the": 2,
+     "by, other": 1,
+     "by, thy": 1
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 2.0,
+      "comparison": 12.2,
+      "difference": -10.2,
+      "cases": 1,
+      "comparators": 40,
+      "different verbs among comparators": 40
+     },
+     "'and' + another word, any distance": {
+      "and by": 2.0,
+      "comparison": 11.216,
+      "difference": -9.216,
+      "cases": 1,
+      "comparators": 37
+     },
+     "'and' + another word, same distance": {
+      "and by": 2.0,
+      "comparison": 10.0,
+      "difference": -8.0,
+      "cases": 1,
+      "comparators": 13
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 1.0,
+      "comparison": 0.0,
+      "difference": 1.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "8 words": {
+      "and by": 1.0,
+      "comparison": 0.8,
+      "difference": 0.2,
+      "cases": 1,
+      "comparators": 5
+     },
+     "16 words": {
+      "and by": 1.0,
+      "comparison": 1.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "32 words": {
+      "and by": 1.0,
+      "comparison": 1.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 1.0,
+      "comparison": 1.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "end of paragraph": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "still open": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 5
+     }
+    },
+    "cases without a comparator": {
+     "cases": 0,
+     "mean wait": null
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "next 64 words": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "a returning verb does not end the wait": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "a paragraph's end stops the count": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "cell weights of study.py": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "every kind of word, same distance only": {
+      "and by": 2.0,
+      "comparison": 10.0,
+      "difference": -8.0,
+      "cases": 1,
+      "comparators": 13
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 2.0,
+      "comparison": 8.0,
+      "difference": -6.0,
+      "cases": 1,
+      "comparators": 5
+     },
+     "the": null,
+     "who": null,
+     "other": null
+    },
+    "one work left out": {
+     "lowest": {
+      "left out": "AB01760",
+      "difference": -6.75
+     },
+     "highest": {
+      "left out": "AB10202",
+      "difference": -5.25
+     }
+    },
+    "one word left out": {
+     "lowest": {
+      "left out": "فضلك",
+      "difference": -6.75
+     },
+     "highest": {
+      "left out": "موهبتك",
+      "difference": -5.25
+     }
+    },
+    "words compared": {
+     "different words after 'and by'": 1,
+     "different words in the comparison": 5,
+     "words found on both sides": 0,
+     "commonest after 'and by'": {
+      "عفوك": 1
+     },
+     "commonest in the comparison": {
+      "مثلك": 1,
+      "موهبتك": 1,
+      "رايتك": 1,
+      "رقك": 1,
+      "فضلك": 1
+     }
+    }
+   },
+   "reserved": {
+    "main comparison, in words": {
+     "and by": 32.0,
+     "comparison": 12.0,
+     "difference": 20.0,
+     "cases": 1,
+     "comparators": 1,
+     "low": 20.0,
+     "high": 20.0,
+     "resamples used": 394,
+     "works among cases": 1,
+     "works among comparators": 1
+    },
+    "asking verbs": 42,
+    "where each asking verb went": {
+     "compared: 'and' + another word": 23,
+     "compared: 'and by'": 3,
+     "request before any 'and'": 7,
+     "no by-phrase of its own": 7,
+     "unclear by-word after 'and'": 1,
+     "end of paragraph before any 'and'": 1
+    },
+    "word after 'and'": {
+     "other, thy": 8,
+     "by, the": 1,
+     "other, other": 9,
+     "other, the": 6,
+     "by, thy": 2
+    },
+    "same cases, four comparison groups": {
+     "any open petition, same distance": {
+      "and by": 32.0,
+      "comparison": 12.08,
+      "difference": 19.92,
+      "cases": 1,
+      "comparators": 25,
+      "different verbs among comparators": 25
+     },
+     "'and' + another word, any distance": {
+      "and by": 32.0,
+      "comparison": 9.913,
+      "difference": 22.087,
+      "cases": 1,
+      "comparators": 23
+     },
+     "'and' + another word, same distance": {
+      "and by": 32.0,
+      "comparison": 5.6,
+      "difference": 26.4,
+      "cases": 1,
+      "comparators": 5
+     },
+     "'and' + another word, same distance, kind and clause": {
+      "and by": 32.0,
+      "comparison": 12.0,
+      "difference": 20.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "request begun within": {
+     "4 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "8 words": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "16 words": {
+      "and by": 0.0,
+      "comparison": 1.0,
+      "difference": -1.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "32 words": {
+      "and by": 0.0,
+      "comparison": 1.0,
+      "difference": -1.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "how the wait ended": {
+     "request": {
+      "and by": 0.0,
+      "comparison": 1.0,
+      "difference": -1.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "asking verb": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "end of paragraph": {
+      "and by": 1.0,
+      "comparison": 0.0,
+      "difference": 1.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "still open": {
+      "and by": 0.0,
+      "comparison": 0.0,
+      "difference": 0.0,
+      "cases": 1,
+      "comparators": 1
+     }
+    },
+    "cases without a comparator": {
+     "cases": 2,
+     "mean wait": 25.0
+    },
+    "one choice changed": {
+     "next 16 words": {
+      "and by": 16.0,
+      "comparison": 12.0,
+      "difference": 4.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "next 64 words": {
+      "and by": 64.0,
+      "comparison": 12.0,
+      "difference": 52.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "a returning verb does not end the wait": {
+      "and by": 32.0,
+      "comparison": 12.0,
+      "difference": 20.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "a paragraph's end stops the count": {
+      "and by": 10.0,
+      "comparison": 12.0,
+      "difference": -2.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "cell weights of study.py": {
+      "and by": 32.0,
+      "comparison": 12.0,
+      "difference": 20.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "every kind of word, same distance only": {
+      "and by": 27.333,
+      "comparison": 8.311,
+      "difference": 19.022,
+      "cases": 3,
+      "comparators": 9
+     }
+    },
+    "each kind of word": {
+     "thy": {
+      "and by": 32.0,
+      "comparison": 12.0,
+      "difference": 20.0,
+      "cases": 1,
+      "comparators": 1
+     },
+     "the": null,
+     "who": null,
+     "other": null
+    },
+    "one work left out": null,
+    "one word left out": null,
+    "words compared": {
+     "different words after 'and by'": 1,
+     "different words in the comparison": 1,
+     "words found on both sides": 0,
+     "commonest after 'and by'": {
+      "ذكرك": 1
+     },
+     "commonest in the comparison": {
+      "لمعتك": 1
+     }
+    }
+   }
+  }
+ }
+}
