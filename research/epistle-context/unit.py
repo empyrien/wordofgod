@@ -115,16 +115,19 @@ def main(raw, out, d15, d26):
     assert list(index_runs('abcdxefgh', 3)('abczefgh'))==[(0,0,3),(5,4,4)]
     out.mkdir()
     paras = {}
+    nwords = 0
     for line in (raw/'forms.tsv').open(encoding='utf8'):
         if line.startswith(PIN+'\t'):
             _,p,*w = line.split()
             if 37<=int(p)<=77:
                 if int(p)==77:
                     assert letters(w.pop())==letters('انتهی')
+                nwords += len(w)
                 paras[int(p)] = letters(''.join(w))
     assert list(paras) == list(range(37,78))
     query = ''.join(paras.values())
-    result = {'words':2782, 'catalogue_opening':catalogue(raw,out), 'word_runs':compare(raw,out)}
+    assert nwords == 2782
+    result = {'words':nwords, 'catalogue_opening':catalogue(raw,out), 'word_runs':compare(raw,out)}
     for v,path in ((15,d15),(26,d26)):
         result[str(v)] = volume(out,v,path,paras,query)
     (out/'summary.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
