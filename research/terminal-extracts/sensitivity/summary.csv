@@ -1,0 +1,92 @@
+section,item,value,expected
+check,records_csv_rows,23220,
+check,records_tsv_rows,23220,
+check,records_where_the_two_files_differ,0,0
+check,words,8260110,
+check,word_ids_missing_from_index,0,0
+check,families_whose_split_is_not_the_expected_hash,0,0
+check,records_whose_panel_is_not_their_prefix,0,
+check,exact_passages_that_differ_on_rereading,0,0
+bridges,near_occurrence_cap_used,24,
+bridges,near_seeds_left_out_by_cap,584,
+groups_by_exact,groups_of_two_or_more_families,140,
+groups_by_exact,groups_across_splits,119,
+groups_by_exact,families_in_groups,747,
+groups_by_exact,largest_group_families,398,
+groups_by_exact,largest_group_words,2037561,
+groups_by_exact,largest_group_share_of_all_words,0.246675,
+groups_by_exact_or_near,groups_of_two_or_more_families,164,
+groups_by_exact_or_near,groups_across_splits,138,
+groups_by_exact_or_near,families_in_groups,895,
+groups_by_exact_or_near,largest_group_families,504,
+groups_by_exact_or_near,largest_group_words,2248364,
+groups_by_exact_or_near,largest_group_share_of_all_words,0.272195,
+check,records_not_used_by_the_audit,0,0
+sets,works_in_sets,1092,1092
+sets,works_sharing_a_passage_with_another_work_in_sets,35,35
+sets,blocks_holding_such_a_work,22,
+sets,reference_words,4808986,
+sets,reference_words_hidden_in_local_words,80617,
+sets,reference_families,13886,
+sets,reference_text_groups,13485,
+sets,reference_words_in_its_largest_text_group,1181447,
+sets,works_with_a_direct_match_in_the_reference,57,
+sets,works_with_a_direct_match_in_another_split,64,
+sets,works_whose_group_crosses_splits,66,
+sets,drawn_works,3310,
+sets,drawn_works_whose_group_crosses_splits,148,
+sets,drawn_works_left_in_disjoint,3160,
+check,exact_bridges_left_in_disjoint_works,0,0
+sets,of_the_matched_works_by_20_identical_words,31,
+check,set_works_on_which_the_two_exact_searches_differ,0,0
+step_local_words,written_sets_losing_support,1,
+check,local_words_written_sets_gaining_support,0,0
+step_local_words,exchanged_sets_losing_support,0,
+check,local_words_exchanged_sets_gaining_support,0,0
+step_disjoint_groups,written_sets_losing_support,0,
+check,disjoint_groups_written_sets_gaining_support,0,0
+step_disjoint_groups,exchanged_sets_losing_support,0,
+check,disjoint_groups_exchanged_sets_gaining_support,0,0
+check,blocks_where_the_quick_count_differs,0,0
+above_zero_in_both_splits,audit written_minus_exchanged_fixed_order,True,
+above_zero_in_both_splits,audit written_minus_exchanged_best_of_24,True,
+above_zero_in_both_splits,local_sets written_minus_exchanged_fixed_order,True,
+above_zero_in_both_splits,local_sets written_minus_exchanged_best_of_24,True,
+above_zero_in_both_splits,local_words written_minus_exchanged_fixed_order,True,
+above_zero_in_both_splits,local_words written_minus_exchanged_best_of_24,True,
+above_zero_in_both_splits,disjoint_works written_minus_exchanged_fixed_order,True,
+above_zero_in_both_splits,disjoint_works written_minus_exchanged_best_of_24,True,
+above_zero_in_both_splits,disjoint_groups written_minus_exchanged_fixed_order,True,
+above_zero_in_both_splits,disjoint_groups written_minus_exchanged_best_of_24,True,
+rating,pairs,24,24
+rating,excerpts,168,168
+rating,excerpts_touching_a_repeated_passage,0,0
+rating,works,168,
+rating,works_whose_group_crosses_splits,4,
+rating,pairs_without_such_a_work,22,
+works_in_audit,1 BB ar,66,
+median_words_of_works_in_audit,1 BB ar,930.0,
+works_in_audit,1 BH ar,330,
+median_words_of_works_in_audit,1 BH ar,163.5,
+works_in_audit,1 BH fa,156,
+median_words_of_works_in_audit,1 BH fa,137.5,
+works_in_audit,3 BB ar,66,
+median_words_of_works_in_audit,3 BB ar,1019.5,
+works_in_audit,3 BH ar,306,
+median_words_of_works_in_audit,3 BH ar,160.0,
+works_in_audit,3 BH fa,168,
+median_words_of_works_in_audit,3 BH fa,154.5,
+works_in_disjoint,1 BB ar,48,
+median_words_of_works_in_disjoint,1 BB ar,623.5,
+works_in_disjoint,1 BH ar,318,
+median_words_of_works_in_disjoint,1 BH ar,156.0,
+works_in_disjoint,1 BH fa,150,
+median_words_of_works_in_disjoint,1 BH fa,137.0,
+works_in_disjoint,3 BB ar,42,
+median_words_of_works_in_disjoint,3 BB ar,500.5,
+works_in_disjoint,3 BH ar,294,
+median_words_of_works_in_disjoint,3 BH ar,154.5,
+works_in_disjoint,3 BH fa,162,
+median_words_of_works_in_disjoint,3 BH fa,151.5,
+run,cpu_seconds,24.4,
+run,peak_memory_mb,649,
