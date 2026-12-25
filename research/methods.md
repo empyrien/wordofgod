@@ -1,12 +1,12 @@
 # Which methods have been tested?
 
-The register covers 1777 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1781 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 5 | 87 | 16 | 10 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
-| Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
+| Letter skips, paragraph endings and repeating keys | 15 | 70 | 2 | 4 | 0 | 39 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 30 | 9 | 43 | 13 | 0 | 101 |
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
@@ -830,6 +830,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) 107 correct against 109. The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies. No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
 
+- **No reliable support.** [Can each letter select a word in the same sector of the Báb’s outer prayer?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) Two consecutive matches at most. BB00381 ¶¶8–10 matched 7, 4 and 3 of 19 positions. The longest runs were 2, 1 and 2. Eight were required to start reading. Exploratory rotation ranks. 8, 7 and 18 of 19 orientations were at least as full as recorded. 286/361 joint turns equalled or beat the last two bands.
+
+- **No reliable support.** [Would a small shift of the prayer’s divisions rescue a run?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) No run longer than three. Allowing every internal cut to shift by two joined words left maxima of 2, 1 and 2. Giving doubtful letters the most favorable reading yielded 3, 3 and 2. Exact conditional limits. The first ring requires a shift of at least 31 units at some boundary to reach eight, or 17 with doubtful letters free.
+
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
 - **Inconclusive.** [Do the four named positions determine how to reflect all abjad letters?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) Two incompatible models agree at all four. Reflecting within a decimal family or across the full alphabet gives different answers for every remaining letter.
@@ -915,6 +919,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [How much did excluding إذ before كل cost the three-position vote?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/sensitivity.json) Three positions recovered after inspection. Recognizing this connector restored first-position candidates in Yellow and a useful first position in Red. Three of four prayers then supplied 28 correct letters. Red retained one gap and one error.
 
 - **Observed.** [Does a vote across three written words preserve both digital gaps in BB00038?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) Both transitions disappear. Voting loses ر and ع. Keeping both outer initials on mismatch gives the known six headings. The ends also disagree in three positions in the other prayers, so keeping both can insert extra letters.
+
+- **Observed.** [Could the second and third rings supply eight consecutive matches under any division?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) Both remain too short. At most five and four sectors in succession could match, or seven and four with every uncertain letter free. The first band could reach nine or eleven under fitted divisions.
+
+- **Observed.** [Does the method recover the reported alignment in the Cambridge drawing?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) 18 matches out of 19. The longest run had 17 names and the second-best turn had five matches. The accompanying Throne Verse matched four places.
 
 ## Square grids imposed on prose
 

@@ -11637,3 +11637,31 @@ Read the original order and a matched order at every site, including low-scoring
 - **All 19 exact starts missed.** BB00381 supplied all 81 occurrences within these openings. The near miss at BH00002 ¶29 starts one letter earlier. Its first substantial break precedes the catalogue expansion.
 - **Statistical significance** · Descriptive overlap with earlier searches. Two AI readers disagreed on the grammatical subject. All 35,753 Íqán token forms agreed between PI and the pinned Reference Library edition.
 - **Previously known?** The six steps were the motivating example. No independent manuscript claim.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+## Do radial letters select the outer prayer?
+
+Separate the Cambridge example, where matching initials are reported, from a new proposal for the radial sectors in BB00381. One guided division of the prayer was available.
+
+### [Can each letter select a word in the same sector of the Báb’s outer prayer?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md)
+
+- **Two consecutive matches at most.** BB00381 ¶¶8–10 matched 7, 4 and 3 of 19 positions. The longest runs were 2, 1 and 2. Eight were required to start reading.
+- **Statistical significance** · Exploratory rotation ranks. 8, 7 and 18 of 19 orientations were at least as full as recorded. 286/361 joint turns equalled or beat the last two bands.
+- **Previously known?** The alignment of this drawing was already studied. Only one guided division was used.. Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.
+
+### [Would a small shift of the prayer’s divisions rescue a run?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md)
+
+- **No run longer than three.** Allowing every internal cut to shift by two joined words left maxima of 2, 1 and 2. Giving doubtful letters the most favorable reading yielded 3, 3 and 2.
+- **Statistical significance** · Exact conditional limits. The first ring requires a shift of at least 31 units at some boundary to reach eight, or 17 with doubtful letters free.
+- **Previously known?** Follow-up after observing the short runs.. Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.
+
+### [Could the second and third rings supply eight consecutive matches under any division?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md)
+
+- **Both remain too short.** At most five and four sectors in succession could match, or seven and four with every uncertain letter free. The first band could reach nine or eleven under fitted divisions.
+- **Statistical significance** · Exact bound, no probability claim. All 125,288,932,441,604,200 divisions into nonempty parts covered. Two algorithms agreed and checked 5,184 and 13,760 artificial examples.
+- **Previously known?** Bound planned after the initial run. Order, start and parse held fixed.. Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.
+
+### [Does the method recover the reported alignment in the Cambridge drawing?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md)
+
+- **18 matches out of 19.** The longest run had 17 names and the second-best turn had five matches. The accompanying Throne Verse matched four places.
+- **Statistical significance** · Known control. 1/19 orientations as full for names, 13/19 for the verse.
+- **Previously known?** Known before this run. The one exception remains unchanged.. Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.

@@ -23419,5 +23419,59 @@
         "assessment": "no-support"
       }
     ]
+  },
+  {
+    "title": "Do radial letters select the outer prayer?",
+    "note": "Separate the Cambridge example, where matching initials are reported, from a new proposal for the radial sectors in BB00381. One guided division of the prayer was available.",
+    "rows": [
+      {
+        "test": "Can each letter select a word in the same sector of the Báb’s outer prayer?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md",
+        "outcome": "Two consecutive matches at most",
+        "observation": "BB00381 ¶¶8–10 matched 7, 4 and 3 of 19 positions. The longest runs were 2, 1 and 2. Eight were required to start reading.",
+        "significance": "Exploratory rotation ranks",
+        "statistic": "8, 7 and 18 of 19 orientations were at least as full as recorded. 286/361 joint turns equalled or beat the last two bands.",
+        "prior": "The alignment of this drawing was already studied. Only one guided division was used.",
+        "attribution": "Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.",
+        "method": "letter-paths",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Would a small shift of the prayer’s divisions rescue a run?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md",
+        "outcome": "No run longer than three",
+        "observation": "Allowing every internal cut to shift by two joined words left maxima of 2, 1 and 2. Giving doubtful letters the most favorable reading yielded 3, 3 and 2.",
+        "significance": "Exact conditional limits",
+        "statistic": "The first ring requires a shift of at least 31 units at some boundary to reach eight, or 17 with doubtful letters free.",
+        "prior": "Follow-up after observing the short runs.",
+        "attribution": "Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.",
+        "method": "letter-paths",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Could the second and third rings supply eight consecutive matches under any division?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md",
+        "outcome": "Both remain too short",
+        "observation": "At most five and four sectors in succession could match, or seven and four with every uncertain letter free. The first band could reach nine or eleven under fitted divisions.",
+        "significance": "Exact bound, no probability claim",
+        "statistic": "All 125,288,932,441,604,200 divisions into nonempty parts covered. Two algorithms agreed and checked 5,184 and 13,760 artificial examples.",
+        "prior": "Bound planned after the initial run. Order, start and parse held fixed.",
+        "attribution": "Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.",
+        "method": "letter-paths",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the method recover the reported alignment in the Cambridge drawing?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md",
+        "outcome": "18 matches out of 19",
+        "observation": "The longest run had 17 names and the second-best turn had five matches. The accompanying Throne Verse matched four places.",
+        "significance": "Known control",
+        "statistic": "1/19 orientations as full for names, 13/19 for the verse.",
+        "prior": "Known before this run. The one exception remains unchanged.",
+        "attribution": "Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.",
+        "method": "letter-paths",
+        "assessment": "observed"
+      }
+    ]
   }
 ]
