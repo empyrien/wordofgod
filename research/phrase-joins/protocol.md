@@ -13,7 +13,7 @@ Run the fixed generator with **python3 -B test.py RAW OUT**. All judgments follo
 * **Novelty is built in, not judged after the fact.** Every seam in a candidate is required to
   be an **unattested** `2k`-gram: the concatenation of its two chunks occurs verbatim nowhere in
   the main-record corpus (§5). A reader who finds such a seam connected is reading language that
-  no source contains. This operationalises "genuinely novel language that can pass multiple
+  the specified reference does not contain as a normalized eight-word span. This checks split 2 only at generation. This operationalises "genuinely novel language that can pass multiple
   internal joins."
 * **Recovery (a lead):** a candidate whose *multiple* seams are read as grammatically connected
   by independent readers, above the matched controls, whose sense **continues** into a withheld
@@ -29,8 +29,7 @@ Run the fixed generator with **python3 -B test.py RAW OUT**. All judgments follo
 
 A candidate is `m` intact chunks of `k` written words each, concatenated in a **fixed**
 digest-given order, from `m` **distinct** main records in one language. Readers see the
-`m·k`-word original-script string and nothing else. Because each chunk is a genuine consecutive
-run it is internally grammatical; the only places the sense can break are the seams. The whole
+`m·k`-word original-script string and nothing else. Each chunk is a genuine consecutive run. Its edges can interrupt a construction or leave it without its governing word. Inspect the interior as well as the seams. The whole
 design asks one question the single-word apparatus cannot: *do intact phrases from unrelated
 places join into connected language at a rate above chance?*
 

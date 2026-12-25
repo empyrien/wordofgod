@@ -1,0 +1,18 @@
+Each line holds a card number and twelve written words in Arabic or Persian.
+Some cards may be ordinary prose. Some may have no connected sense.
+
+Read the words in the order given. Do not reorder, remove, add or respell any.
+A card may begin or end in the middle of a sentence. The conjunction waw may
+stand alone or be attached to the next word. Neither counts as an error.
+Work alone and do not look anything up.
+
+Return every card once, one line each, with five fields separated by tabs:
+
+card   the card number
+mark   clear     at least eight consecutive words, the last of them word 12,
+                 read together and you can explain every join between them
+       doubtful  the same, with exactly one uncertain join
+       none      anything else
+first  the number of the word where that stretch begins, blank for none
+gloss  a literal English rendering that shows who does what, blank for none
+known  any quotation or set formula you recognize, otherwise blank
