@@ -1,0 +1,13 @@
+# Second reading and continuation rules
+
+The first results are fixed in [the tally](counts/roles.csv). They include one ten-word passage marked clear in the original order and another clear ending among the mixed controls. This refinement follows the counts, card numbers and span lengths, before inspecting the selected passages or any continuations.
+
+Use all 65 pairs for which either side was classified Y or U to the end. For diagnostics include the two earlier endings and 16 additional pairs with neither side flagged, chosen by a digest of the site number. Give both versions and both sets of words with their runs permuted. Every comparison keeps words together where the original steps visited consecutive words. An exact string is one card, even if it has several roles. For calibration use 32 more ordinary stretches, their shuffled versions and their versions with the last eight unbroken. Avoid the previous control sites.
+
+Obscure the labels and assign cards to 16 decks. Keep different versions at the same site in different decks. Two fresh AI readers per deck get only the quotations and [reading question](second.txt). If one model returns no marks for a deck, another independent reader can supply that assignment. A partial answer remains partial. Include all failures. No change of a valid mark. Check every identifier and all span lengths.
+
+* Clear requires Y from both, reaching the twelfth word with at least the last eight covered. Two jumps of more than one place must occur within their common span in the original or rival. Check the glosses for agreement on dependencies. Count such pairs before and after that check. Ignore any inferences that depend on putting words back.
+* To avoid prematurely dismissing a near miss, send all pairs with even one Y, or two marks of at least U for one arm, to the six-word continuation check. Also include the single first-screen Y even if it fails this time. Label this wider set separately. The later words cannot rescue a disqualified opening for purposes of the primary test.
+* If no pair meets the above criteria, or if a few doubtful readings alone remain, include a descriptive account of the other pairs. Keep the co-occurrence ranker's shortlist separate. No score may change the first decisions.
+
+A longer reading must be intelligible from at least word five through word eighteen without losing any word, bridge the old ending, include at least two more jumps, and use the unchanged definitions. Show both step orders with the identical later six. Compare with the same six in another order. Reader assessments of the next part must come from new sessions. Keep the paired result and any outcome that also works in a different order.
