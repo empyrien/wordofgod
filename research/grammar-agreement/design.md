@@ -142,7 +142,7 @@ Even the strongest result would show only that connected prose stays connected w
 
 ## Run and check
 
-`python3 -B study.py RAW OUT`. It uses `records.csv` and `forms.tsv` and does not need the other two files. It first tries the rules on the invented house and tree sentences and stops if any fails. [test.py](test.py) imports an earlier `study.py` that is not in this folder, so keep the two apart.
+`python3 -B study.py RAW OUT`. It uses `records.csv` and `forms.tsv` and does not need the other two files. It first tries the rules on the invented house and tree sentences and stops if any fails. [test.py](../paired-leaves/test.py) imports an earlier `study.py` that is not in this folder, so keep the two apart.
 
 | Output | Contents |
 |---|---|
