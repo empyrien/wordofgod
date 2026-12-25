@@ -1,0 +1,18 @@
+# Which earlier prayers would a reader have known?
+
+This is a source check following [the one-volume comparison](../one-volume/README.md). The prior programs were committed at 2bb30936 before their initial runs. They address older drafts of the manuscript question. The following comparisons are new follow-ups.
+
+## Observed before this check
+
+* The prayer finder ignored documents grouped in the same family. Its closest external hit for BH00018 ¶76 was AB00003 ¶¶157–158, 95 shared words and a 52-word uninterrupted match in that measure. The **preceding** paragraph in the latter addresses a sovereign. The work is ‘Abdu’l-Bahá's *A Traveller’s Narrative*. The inventory lists a work of Bahá’u’lláh to the Sháh, BH00038. BH00018 and BH00038 are grouped in the large BB00060 family. This grouping can suppress a genuine instance of reuse. It is designed to protect against counting related items as independent successes.
+* For BH00085 ¶¶42–58 there was no qualifying external copy. ¶38 names a prayer and ¶42 begins a fresh invocation. A similar repentance scene is familiar from the *Epistle to the Son of the Wolf*. No match to it is presumed. Check the **whole** prayer, plus separate shorter portions, retaining all omissions.
+* Two apparent addressee matches for the earlier direction about keeping Tablets were found. In BH00551 ¶11 the immediate address is to ‘Abdu’l-Ghaní. BH00554 ¶14 addresses Mihdí, and the expression refers to the Preserved Tablet. A catalogue recipient alone cannot validate an address.
+
+## What to check next
+
+1. My expectation, **before comparing the passages**, is that the substantive prayer in BH00018 ¶76 is part of the Tablet to the Sháh. Require a direct comparison to BH00038, with at least 80% coverage of the words in order in one stretch of at most 125% of the query length. Require the same topic and opening and closing petitions. Include both spellings and every edit before drawing a conclusion. Also check AB00003's introduction and an edition independent of the electronic inventory. Count these as textual witnesses, never independent successes. If the quoted prayer has been modified, determine whether the edition and context support an intentional change.
+2. Test BH00085, preserving its heading as a separate unit, with the same test. Search all other records with at least one exact six-word match for each prayer, including members of the same family. Report the leading partial overlaps even where the whole-text requirement fails. Use formulae and identical extracts as controls. The point is to distinguish reuse from ordinary liturgical phrasing.
+3. Check a proposed date floor from references to killings in the lands of Ṣád and ‘Ishq (BH00383 ¶12). Do other texts with explicit dates and independent dated accounts corroborate those place names? An inferred floor cannot establish the identity of a letter. Check the timeline against Ibn-i-Abhar's movements and imprisonment. Treat the suggestion of a visit and a report that one actually took place separately.
+4. Look for other copies or independently dated editorial remarks that explicitly give either opening or both names together. In particular examine the INBA 61 extract, the source behind the BH00383 inventory entry if accessible, the earliest printed ordering, the context of the alleged direction to take these works, and the distinction between Ḥaydar-‘Alí Uskú’í and Ḥaydar-‘Alí Iṣfahání. An explicit contradictory date or different name takes priority over a similarity of wording.
+
+None of these comparisons can authenticate a further message. A traceable reuse matters as a test of what an actual cross-reference does.
