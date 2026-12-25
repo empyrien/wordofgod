@@ -472,7 +472,14 @@ def write_rows(path, header, rows):
 def study(raw, out, problems, notes):
     result = {}
     tablets, sources = load(raw, problems, notes)
+    # A family name may belong to a different panel. Retain the whole
+    # family for rarity counts, always score the identified focal text.
     for name in (A, B):
+        hits = [f for f, group in tablets.items() if any(r[0] == name for r in group)]
+        if len(hits) == 1 and hits[0] != name:
+            assert name not in tablets
+            notes.append(f"Represent {hits[0]} by {name} for the named comparison.")
+            tablets[name] = tablets.pop(hits[0])
         if name not in tablets:
             problems.append("%s is missing" % name)
     if not sources:
@@ -487,7 +494,7 @@ def study(raw, out, problems, notes):
     # One text per family is compared. Every text counts when asking who has a run.
     pins, texts, ends = {}, {}, {}
     for name in names:
-        pin, stops, words = min(tablets[name], key=lambda row: (-len(row[2]), row[0]))
+        pin, stops, words = min(tablets[name], key=lambda row: (name in (A,B) and row[0] != name, -len(row[2]), row[0]))
         i = place_of[name]
         pins[i], ends[i], texts[i] = pin, stops, words
     known = {name: (ends[place_of[name]], texts[place_of[name]]) for name in (A, B)}
