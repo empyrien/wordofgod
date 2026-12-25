@@ -1,0 +1,155 @@
+{
+  "pilot": {
+    "paired": {
+      "OP_both": [
+        0,
+        6,
+        0.03125
+      ],
+      "OP_opening": [
+        0,
+        7,
+        0.015625
+      ],
+      "OR_both": [
+        0,
+        0,
+        1.0
+      ],
+      "OR_opening": [
+        0,
+        0,
+        1.0
+      ]
+    },
+    "pairs": 12,
+    "signed_rank": [
+      0.0,
+      1.0
+    ],
+    "upper_bounds": {
+      "O": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      },
+      "P": {
+        "added": 0,
+        "both": 6,
+        "later": 9,
+        "open": 7
+      },
+      "R": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      },
+      "W": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      }
+    }
+  },
+  "primary": {
+    "paired": {
+      "OP_both": [
+        0,
+        20,
+        1.9073486328125e-06
+      ],
+      "OP_opening": [
+        0,
+        20,
+        1.9073486328125e-06
+      ],
+      "OR_both": [
+        0,
+        0,
+        1.0
+      ],
+      "OR_opening": [
+        0,
+        0,
+        1.0
+      ]
+    },
+    "pairs": 24,
+    "signed_rank": [
+      0.0,
+      1.0
+    ],
+    "upper_bounds": {
+      "O": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      },
+      "P": {
+        "added": 120,
+        "both": 20,
+        "later": 23,
+        "open": 20
+      },
+      "R": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      }
+    }
+  },
+  "restricted": {
+    "paired": {
+      "OP_both": [
+        0,
+        17,
+        1.52587890625e-05
+      ],
+      "OP_opening": [
+        0,
+        17,
+        1.52587890625e-05
+      ],
+      "OR_both": [
+        0,
+        0,
+        1.0
+      ],
+      "OR_opening": [
+        0,
+        0,
+        1.0
+      ]
+    },
+    "pairs": 21,
+    "signed_rank": [
+      0.0,
+      1.0
+    ],
+    "upper_bounds": {
+      "O": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      },
+      "P": {
+        "added": 102,
+        "both": 17,
+        "later": 20,
+        "open": 17
+      },
+      "R": {
+        "added": 0,
+        "both": 0,
+        "later": 0,
+        "open": 0
+      }
+    }
+  }
+}
