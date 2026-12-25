@@ -1,0 +1,5 @@
+# Packet preparation before reading
+
+The first build computed sizes and stopped at an identifier collision, before writing a card. Use sequential IDs after sorting by the digest of each string, 112 packets and the [short reading sheet](read.txt). No input, method, threshold or comparison changed. The size check shows 5,207 sites and 10,510 distinct sheets including checks. Aim for two separately prompted, masked readings of all. One pass uses packet order, the other a fresh session in reverse card order with new local numbers to remove cues. Neither reader sees the labels or another's answer. No further requests to a reader that declines. Use other readers for missing work and report coverage. Repeated sessions of one model are repeated assessments, not independent expert opinions. Where voices differ give all doubtful readings to another model for a separate check. Preserve the first decisions.
+
+The pilot assignments in paths through each old paragraph have been seen previously, except for the new continuation. No interpretation of any corrected output was used in assigning the cards.
