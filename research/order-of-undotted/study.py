@@ -74,8 +74,9 @@ a tab after the id and a tab before its meaning in English. This line only shows
 
 P00\tرسم الولد الماهر دارا وسماء\tThe skilful boy drew a house and a sky.
 
-Put plants.tsv in RAW and run study.py again with a new OUT. Every passage is checked. If one
-fails, the report names the passage and the problem, and no packet is made.
+Return plants.tsv to whoever sent you this. It goes in RAW for the next run of study.py, which
+needs a new OUT. Every passage is checked. If one fails, the report names the passage and the
+problem, and no packet is made.
 """
 
 Card = namedtuple("Card", "source kind runs order half side")
@@ -186,6 +187,12 @@ def classify(token):
 def fold(token):
     """One key for one wording, whatever its marks and typing."""
     return plain(token).translate(FOLD)
+
+
+def inner_maksura(token):
+    """Is there a U+0649 before another letter? There it may be a typist's form of dotted ya."""
+    s = plain(token)
+    return any(c == MAKSURA and s[i + 1:i + 2] not in ("", ZWNJ, HAMZA) for i, c in enumerate(s))
 
 
 def describe(c):
@@ -335,11 +342,14 @@ def scan(path, meta, barred):
                 panel, lang, family, pin, n, [sys.intern(w) for w in words], stretches(flags)))
         fate[panel][why] += 1
 
-    classes, strange = {p: Counter() for p in PANELS}, Counter()
+    classes, strange, inner = {p: Counter() for p in PANELS}, Counter(), Counter()
     for p in PANELS:
         for token, count in forms[p].items():
-            classes[p][classify(token)] += count
-            if classify(token) == "unlisted":
+            kind = classify(token)
+            classes[p][kind] += count
+            if kind == "undotted" and inner_maksura(token):
+                inner[p] += count
+            elif kind == "unlisted":
                 s = plain(token)
                 for i in range(len(s)):
                     if letter(s, i) == "unlisted":
@@ -350,6 +360,7 @@ def scan(path, meta, barred):
         "words": sum(sum(c.values()) for c in forms.values()),
         "skipped": skipped,
         "words_by_class": classes,
+        "undotted_words_with_U+0649_inside": inner,
         "characters_outside_the_letter_table": dict(strange.most_common(40)),
         "paragraphs_by_first_unmet_condition": fate,
         "families_with_an_eligible_paragraph": {p: len(eligible[p]) for p in PANELS},
@@ -657,6 +668,36 @@ def shown(card):
     return (altered, original) if card.side else (original, altered)
 
 
+def audit(cards):
+    """Recheck every finished card against the design. Returns the problems."""
+    problems, halves = [], defaultdict(set)
+    for n, c in enumerate(cards, 1):
+        s = c.source
+        at = s.placed if c.kind == "comparison" else s.runs
+        before = [tuple(map(fold, r)) for r in c.runs]
+        after = [before[i] for i in c.order]
+        kinds = {classify(w) for r in c.runs for w in r}
+        if c.kind == "comparison":
+            right_words = kinds <= CHOOSABLE and kinds != {"undotted"}
+        else:
+            right_words = kinds == {"undotted"}
+        a, b = shown(c)
+        holds = {
+            "first run first": c.order[0] == 0,
+            "every run used once": sorted(c.order) == list(range(len(c.runs))),
+            "no original join left": not set(zip(before, before[1:])) & set(zip(after, after[1:])),
+            "same words in two orders": a != b and sorted(a.split()) == sorted(b.split()),
+            "run lengths of the undotted stream": [len(r) for r in c.runs] == [k for _, k in s.runs],
+            "a gap between runs": all(x + k < y for (x, k), (y, _) in zip(at, at[1:])),
+            "the right kind of words": right_words,
+        }
+        problems += [f"Card {n} fails the check: {what}." for what, ok in holds.items() if not ok]
+        if c.kind != "planted":
+            halves[s.name].add(c.half)
+    problems += [f"{name}: both cards are in one half." for name, h in halves.items() if len(h) < 2]
+    return problems
+
+
 def packet(cards):
     """The cards as text, and a code that ties answers to them."""
     lines = ["# Reading cards", "", READER, ""]
@@ -701,6 +742,8 @@ def profile(items):
         "languages": Counter(f"{s.panel} {s.lang}" for s in items),
         "undotted_streams_that_change_if_final_ya_is_dotted":
             sum(any(YA & set(plain(w)) for w in stream) for stream in streams),
+        "undotted_streams_with_U+0649_inside_a_word":
+            sum(any(map(inner_maksura, stream)) for stream in streams),
         "undotted_streams_worded_like_another":
             len(streams) - len({tuple(map(fold, stream)) for stream in streams}),
         "undotted_streams_that_reach_the_paragraph_end":
@@ -762,7 +805,7 @@ def decide(number, cards, readers):
         outcome = "pass"
     else:
         outcome = "not supported"
-    return {
+    result = {
         "outcome": outcome,
         "planted_judgments_right": f"{right['planted']} of {asked['planted']}",
         "mean_score_BB_and_BH": mean_test, "families_BB_and_BH": len(test),
@@ -772,6 +815,9 @@ def decide(number, cards, readers):
         "family_scores": dict(sorted(scores.items())),
         "note": NOTE,
     }
+    if number == 1 and outcome == "pass":
+        result["next"] = "Support is claimed only if the repeat also passes."
+    return result
 
 
 def published(cards, readers):
@@ -804,7 +850,7 @@ def run(raw, summary):
     failed = [f"Check {c['check']} ({c['word']}) must be {c['required']} but is {c['got']}."
               for c in checks if not c["passes"]] + specimen["failures"]
     if failed:
-        raise Stop([f"The letter rules failed, so nothing was extracted. "
+        raise Stop(["The letter rules failed, so nothing was extracted. "
                     f"{sum(c['passes'] for c in checks)} of {len(checks)} spellings passed, and "
                     f"{specimen['undotted']} of {specimen['required']} specimen words are undotted.",
                     *failed])
@@ -814,24 +860,30 @@ def run(raw, summary):
     eligible, forms, lengths, census = scan(raw / "forms.tsv", meta, barred)
     rounds, passed_over = select(eligible)
     attested, words = vocabulary(forms)
+    agreement = compare_lengths(raw / "records.tsv", lengths)
     families = {family for family, _, _ in meta.values()}
     census["families_left_out"] = Counter(why for f, why in barred.items() if f in families)
-    census["listed_ids_not_in_records_csv"] = unknown
     census["families_passed_over_because_no_order_was_allowed"] = len(passed_over)
     census["undotted_word_forms"] = len(words)
-    census["paragraph_lengths_against_records_tsv"] = compare_lengths(raw / "records.tsv", lengths)
-    summary["census"] = census
+    census["paragraph_lengths_against_records_tsv"] = agreement
 
-    summary["shortfalls"] = shortfalls = []
+    summary["notices"] = notices = []
+    if not (raw / "reserved.txt").is_file():
+        notices.append("reserved.txt is absent, so the sample may overlap the prior trial.")
+    if unknown:
+        notices.append(f"Listed for exclusion but not in records.csv: {', '.join(unknown)}.")
+    if isinstance(agreement, str) or agreement["records_that_differ"]:
+        notices.append("records.tsv does not confirm every paragraph length. See the census.")
     for number, (items, spares) in enumerate(rounds, 1):
         have = Counter(s.panel for s in items)
-        shortfalls += [f"Round {number}: {have[p]} of {PER_PANEL} families in {p}."
-                       for p in PANELS if have[p] < PER_PANEL]
+        notices += [f"Round {number}: only {have[p]} of {PER_PANEL} families in {p}."
+                    for p in PANELS if have[p] < PER_PANEL]
         if len(spares) < PLANTS:
-            shortfalls.append(f"Round {number}: {len(spares)} of {PLANTS} spare paragraphs.")
-    # The same in every run on the same corpus, so the planted passages cannot change the sample.
+            notices.append(f"Round {number}: only {len(spares)} of {PLANTS} spare paragraphs.")
+    # Unchanged while the corpus and exclusions are, so planted passages cannot alter the sample.
     chosen = "".join(coordinates(*r) for r in rounds)
     summary["selection_sha256"] = hashlib.sha256(chosen.encode()).hexdigest()
+    summary["census"] = census
 
     if not (raw / "plants.tsv").is_file():
         summary["status"] = "preparation written, no packet"
@@ -852,7 +904,7 @@ def run(raw, summary):
         if not source.is_file():
             break
         if number == 2 and outcome != "pass":
-            summary["repeat"] = f"Not made: {source.name} is present, but round 1 has not passed."
+            notices.append(f"{source.name} was not used, because round 1 has not passed.")
             break
         plants, report, problems = verify(read_plants(source), spares, attested, listed,
                                           raw / "forms.tsv", used)
@@ -860,6 +912,10 @@ def run(raw, summary):
         if problems:
             raise Stop([f"{source.name} failed its checks, so no packet was made.", *problems])
         cards = deal(number, items, [plants[s.name] for s in spares])
+        problems = audit(cards)
+        if problems:
+            raise Stop(["The finished cards do not meet the design, so none were written.",
+                        *problems])
         text, code = packet(cards)
         files[folder + "packet/cards.md"] = text
         for reader in range(1, READERS + 1):
