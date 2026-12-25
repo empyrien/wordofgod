@@ -38,11 +38,11 @@ class Index:
         self.scores=defaultdict(list)
         self.probe=defaultdict(list)
 
-    def build(self,raw,docs):
+    def build(self,raw,docs,provider=sources):
         source_ids={x['pin'] for x in self.rows}
         texts={p:''.join(words) for p,words in read(raw) if p in source_ids}
         copies={r['v'] for r in self.rows}
-        for v,words in sources(docs):
+        for v,words in provider(docs):
             if v not in copies:continue
             w=[s for s,n,k in words]
             t=''.join(w)
@@ -149,15 +149,15 @@ class Index:
         print(totals)
 
 
-def main(raw,docs,screen,out):
+def main(raw,docs,screen,out,provider=sources,reference=None):
     rows=[{k:(int(v) if k!='pin' else v) for k,v in r.items()} for r in csv.DictReader((screen/'locations.csv').open())]
     index=Index(raw,rows)
-    index.build(raw,docs)
+    index.build(raw,docs,provider)
     print('index built',len(index.gaps),len(index.probe),len(index.windows),flush=True)
     for p,forms in read(raw):
         index.search(p,''.join(forms),True)
     print('records checked',flush=True)
-    for v,data in sources(docs):
+    for v,data in (reference or provider)(docs):
         index.search(v,''.join(s for s,n,k in data),False)
     out.mkdir()
     index.finish(out)

@@ -164,14 +164,14 @@ def fixture():
                      ' '.join(map(str,sorted(set(r['added'] for r in new))))])
     return rows
 
-def main(raw,docs,out):
+def main(raw,docs,out,provider=sources):
     if not __debug__:
         raise ValueError('run without -O')
     rows=fixture()
     out.mkdir()
     U.write(out,'artificial.csv','case source_words copy_words old_screen new_screen inserted_lengths',rows)
     print('controls passed',flush=True)
-    lib=Library(sources(docs))
+    lib=Library(provider(docs))
     (out/'volumes.json').write_text(json.dumps(lib.sizes,indent=2)+'\n')
     print('volumes loaded',len(lib.text),flush=True)
     records=Counter()
