@@ -500,10 +500,12 @@ def load_corpus(raw, meta, keep):
     c, bad, unknown, loaded = Corpus(vocab), [], 0, set()
     with open(os.path.join(raw, 'records.tsv'), encoding='utf-8') as f:
         for line in f:
-            pin = line.split('\t', 1)[0].strip()
+            if not line.strip():
+                continue
+            pin = line.split(None, 1)[0]
             if pin not in keep:
                 continue                        # sealed records are never parsed
-            part = line.rstrip('\r\n').split('\t')
+            part = line.split()
             try:
                 n = int(part[4])
                 ends = [int(v) for v in part[5:5 + n]]
