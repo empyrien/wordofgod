@@ -8,7 +8,7 @@ Written 24 December 2026, before any run. The program has not been executed.
 
 ## What the sources support
 
-I read two study reports, [six.md](six.md) and [commentary.md](commentary.md). I did not read the Tablets themselves or the manuscript images.
+I read two study reports, [six.md](../letter-streams/six.md) and [commentary.md](../constraints/commentary.md). I did not read the Tablets themselves or the manuscript images.
 
 | Kind of support | What it is |
 |---|---|
