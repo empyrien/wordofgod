@@ -87,7 +87,14 @@ def window(mask,y,size,upper):
     return best,loc
 
 
+def segment(e,words,aa,bb):
+    assert 1 <= aa <= bb <= len(e)
+    return words[(e[aa-2] if aa>1 else 0):e[bb-1]]
+
+
 def check():
+    assert segment([2,3,6],list(range(6)),1,2)==[0,1,2]
+    assert segment([2,3,6],list(range(6)),2,3)==[2,3,4,5]
     r=random.Random(3907)
     for i in range(260):
         a=[r.randrange(-1,7) for _ in range(r.randint(1,23))]
@@ -135,7 +142,8 @@ def main(raw,out):
     task={};report={}; results=[]; changes=[]
     for name,(pin,aa,bb) in QUERIES.items():
         f,e,words=src[pin]
-        q=words[e[aa-2]:e[bb-1]]
+        q=segment(e,words,aa,bb)
+        assert len(q)>=6,(name,aa,bb)
         task[name]=(q,index(q),bits(q))
         report[name]={'source':pin,'size':len(q),'family':f,'windows_at_most':5*len(q)//4,
                       'other_records':0,'six_word_hits':0,'in_family_hits':0,'passes':[],

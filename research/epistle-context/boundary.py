@@ -38,6 +38,7 @@ def least(q,s):
     best=dist=len(q)
     stop=0
     top=1<<(dist-1)
+    width=(top<<1)-1
     for i,x in enumerate(s,1):
         eq=mask.get(x,0)
         vertical=eq|down
@@ -49,8 +50,8 @@ def least(q,s):
             best,stop=dist,i
         pos<<=1
         neg<<=1
-        up=neg|~(vertical|pos)
-        down=pos&vertical
+        up=(neg|~(vertical|pos))&width
+        down=(pos&vertical)&width
     return best,stop
 
 
