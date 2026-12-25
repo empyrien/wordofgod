@@ -525,7 +525,7 @@ def write_outputs(out, selected, cards, stats, models):
     # coordinates.csv (positions only, no text)
     with open(os.path.join(out, "coordinates.csv"), "w", encoding="utf-8",
               newline="") as fh:
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")
         w.writerow(["card", "arm", "section", "pin", "paragraph", "word"])
         for c in cards:
             for coord in c["open_coord"]:

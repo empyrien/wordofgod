@@ -500,9 +500,9 @@ def main(argv):
 
     def record_coords(iid, arm, lang, slots, role="slot"):
         for s_i, (pin, pidx, off, length) in enumerate(slots):
-            fp_count = ""
+            fp_count = "-"
             if length == K:
-                fp_count = kcount[lang].get(gram_fp(slot_ids(pin, pidx, off, length)), "")
+                fp_count = kcount[lang].get(gram_fp(slot_ids(pin, pidx, off, length)), "-")
             coords.append({
                 "internal_id": iid,
                 "role": role,
