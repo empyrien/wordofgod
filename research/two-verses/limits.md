@@ -1,0 +1,9 @@
+# Objections to the two-verse survey
+
+The [independent review](independent/review.md) identified three material limits. A complete verse and its closest in-paragraph window can score differently. A requirement of fourteen letters per half excludes two real comparisons containing a short cell in the second version. Keeping only the closest location per paragraph could conceal another occurrence. We know all outcomes so far and this is a sensitivity check.
+
+1. Check every catalogue row for the length and position of each paragraph, keeping zero-length rows as zeros. Explain the sixty warnings in the secondary check or stop if any is a missing token, work or boundary. Check every original token through the corpus preparation function. Keep the findings for the two inventory lines as queries, including their closest distances to other works across paragraph boundaries.
+2. Retain the quarter-distance test with the fixed crude transcriptions. Include all pairs, even when they contain fewer than fourteen letters on one side. Keep the original set of displaced comparisons. Search the entire record at once, allowing a quotation to cross a paragraph boundary. Emit every passing start and end, including nested shorter occurrences. Count additional works and whether the entire known lines pass separately. Check that the old winning locations reappear. Verify the all-window output against direct comparison for both target paragraphs taken together.
+3. Examine the odd half-line difference in the second version. The photographs have already been inspected. Two additional readers get the two photographs without the inventory text. Look for evidence of where the rhyme moves, not a number rule. Keep physical distances and metrical interpretation separate.
+
+This still does not search for paraphrase, a single allusion, or a quotation of any length in a work outside these files.
