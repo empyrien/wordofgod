@@ -83,6 +83,8 @@ def main(raw, out, v23, v39, v61):
     assert letters(docs[23][480]) == letters('خط حضرت بهاءالله')
     refs = {r[1]:{} for r in CASES}
     for line in (raw/'forms.tsv').open(encoding='utf8'):
+        if not line.strip():
+            continue
         p, k, *words = line.split()
         if p in refs:
             refs[p][int(k)] = words
