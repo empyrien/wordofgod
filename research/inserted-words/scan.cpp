@@ -16,7 +16,7 @@
 using namespace std;
 using Words = vector<int>;
 struct Para {
-    string pin;
+    string pin, family;
     int no;
     Words w;
 };
@@ -77,7 +77,8 @@ struct Flow {
 };
 int main(int argc,char **argv) {
     selfcheck();
-    if(argc!=3) throw runtime_error("usage: scan RAW/records.tsv NEW_DIR");
+    const bool copies=argc==4 && string(argv[3])=="--all-copies";
+    if(argc!=3 && !copies) throw runtime_error("usage: scan RAW/records.tsv NEW_DIR [--all-copies]");
     ifstream input(argv[1]);
     string dir=argv[2];
     ofstream out(dir+"/paths.tsv"), tab(dir+"/funnel.tsv"), end(dir+"/stops.tsv"), data(dir+"/inventory.tsv");
@@ -92,7 +93,7 @@ int main(int argc,char **argv) {
         string pin,fam,lang;
         int split,n,sz;
         if(!(row>>pin>>fam>>lang>>split>>n)) throw runtime_error("record");
-        if(pin!=fam || pin=="BH00002" || pin=="BH00012" || pin=="BH00031" || pin=="BH10307") continue;
+        if((!copies && pin!=fam) || fam=="BH00002" || fam=="BH00012" || fam=="BH00031" || fam=="BH10307") continue;
         vector<int> edges(n+1);
         for(int x=1;x<=n;x++) row>>edges[x];
         row>>sz;
@@ -108,7 +109,7 @@ int main(int argc,char **argv) {
                 uint64_t key=(uint64_t(w[j])<<36) | (uint64_t(w[j+1])<<18) | w[j+2];
                 loc.push_back({key,int(v.size()),j});
             }
-            v.push_back({pin,x,std::move(w)});
+            v.push_back({pin,fam,x,std::move(w)});
         }
     }
     sort(loc.begin(),loc.end());
@@ -128,7 +129,7 @@ int main(int argc,char **argv) {
             for(size_t t=x;t<y;t++) {
                 auto &b=v[loc[t].p];
                 int j=loc[t].j;
-                if(a.pin==b.pin) continue;
+                if(a.family==b.family) continue;
                 auto &f=funnel[{a.pin.substr(0,2),b.pin.substr(0,2)}];
                 ++f.pairs;
                 if(i>0 && j>0 && a.w[i-1]==b.w[j-1]) {++f.internal;continue;}
