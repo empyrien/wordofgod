@@ -122,7 +122,7 @@ def main(raw,out):
                 if p in ('BH00085','BH01084') and q in ('BH00018','BH09984','BH00085') and p!=q:
                     copies[p+' to '+q].append([shelf,j-i])
     write(out,'neighbors.csv','anchor anchor_locator delta pin locator tied fragment same_day',orders)
-    family=Counter(p[:2] for p in qa)
+    family=Counter(p[:2] for p in sorted(qa, reverse=True))
     table={
         'scope':{'numbered_BH':len(held),'with_text':len(present & held.keys()),'catalogue_name':len(named&held.keys()),
                  'qaini_catalogue_name':dict(family),'qaini_pins':sorted(qa),'same_day_BH':len(same_day),
