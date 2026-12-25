@@ -11687,3 +11687,41 @@ An intact reading control brought the first and second verse problem to attentio
 - **Only the known entry qualified.** 492 successive half-line pairs and 492 displaced alternatives against 148,554 paragraphs. The shorter winning windows for line two omit its last word in two versions.
 - **Statistical significance** · Retrieval diagnostic. Six locations, all in BB00675, none in displaced pairs. 4,320 constructed and 1,968 direct comparisons agree with the optimized search.
 - **Previously known?** Follow-up after the two known lines. The first nine-letter filter missed one of them. Coverage and wording limits apply.. Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.
+
+## Which two epistles should be gathered together?
+
+Follow-up to the physical instruction in BH00383 ¶6. The archive evidence, question and explanatory parallels concern the transmitted text. The ordering and the identification with this exact instruction remain open.
+
+### [Does a manuscript group two epistles matching the names in BH00383?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md)
+
+- **One confirmed physical pairing.** BH00085 ends on the same page where BH00018 opens under a repeated red heading in INBA 39. The detailed contents treat each as two units.
+- **Statistical significance** · Material evidence. 2 adjacent indexed starts among 370 same-shelf occurrences. 1 pair verified on the page. The attribution to the letter stays open.
+- **Previously known?** Catalogue and copy known. The proposed identification needs independent evidence.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Does a second Tablet give a unique answer to the question about the Book of the Temple?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md)
+
+- **Two direct answers.** All three readers identified BH00018 and BH00132. Two preferred BH00018, one tied them. No explicit reference back to this letter.
+- **Statistical significance** · Exploratory masked reading. 3 sessions, 9 passages, 2 direct answers. Both leading answers known before the check.
+- **Previously known?** A challenge to a previously observed parallel. Excerpt length and order vary.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Can these paragraph breaks be treated as stable across editions?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md)
+
+- **Same normalized wording, different divisions.** BH00085 has 58 and 20 paragraphs. BH00018 has 91 and 49. The two normalized strings match their counterparts in full.
+- **Statistical significance** · Direct edition check. 10 and 42 shared internal breaks. 47,879 normalized letters overall for the pair.
+- **Previously known?** Two related electronic editions. Their historical independence is unproved.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+## When an opening sounds right
+
+Two language checks from the parallel studies. The source dependence in the first and the calibration failure in the second limit interpretation.
+
+### [Can readers distinguish entire passages from exchanged pieces at five joins?](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/phrase-joins/README.md)
+
+- **Helpful for calibration.** 15 of 24 genuine passages and none of their 24 counterparts passed the full check. A separate accidental four-piece opening failed at the next word.
+- **Statistical significance** · Dependence-sensitive calibration. Two-sided sign probability 0.000061 for separate pairs, 0.125 if calls move together by source.
+- **Previously known?** Matched test after an accidental assembly. No new text inferred.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Do successive paragraph endings give a connected thought?](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/cadence/README.md)
+
+- **No accepted candidate and weak sensitivity.** No reader marked any of 24 focal or 121 other groups connected. None of the same-word permutations passed either.
+- **Statistical significance** · Sensitivity gate failed. 7 of 12 intact positives against 9 required. No significance test.
+- **Previously known?** An exploratory test of the inventory divisions of two selected writings and 40 others.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.

@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**286 series · 1,784 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**288 series · 1,789 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 213 |
-| No reliable support | 555 |
-| Inconclusive | 252 |
+| No reliable support | 556 |
+| Inconclusive | 253 |
 | Could not test | 95 |
 | Reported only | 5 |
-| Observed | 664 |
+| Observed | 667 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -80,6 +80,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [284](../test-register.md#every-opening-with-room-for-six-more-words) | 4 | Of 9,257 numerical paths, 29 had possible endings and 38 rearrangements did too. No full reading survived. | [284.1](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) |
 | [285](../test-register.md#do-radial-letters-select-the-outer-prayer) | 4 | The known name alignment is recovered. Two other rings cannot give eight consecutive matches even with arbitrary cuts and doubtful letters free. | [285.1](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) |
 | [286](../test-register.md#two-separated-verses-appear-together-on-one-page) | 3 | Both lines of BB00675 have precise locations in three versions of the Jaljalūtiyya. The second line has important variants. Why these two, and whether the instruction below refers to them, remain open. | [286.1](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md) |
+| [287](../test-register.md#which-two-epistles-should-be-gathered-together) | 3 | One 1892 copy gives the two candidates matching headings on pp. 59 and 90. Another work also answers the question. Paragraph breaks vary dramatically across two editions with the same normalized wording. | [287.1](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -259,6 +260,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [231](../test-register.md#a-written-hamza-at-an-open-boundary) | 2 | AI readers recognized “we read” 30 times with a hamza and 23 times without it. Just three reader pairs account for the change. | [231.2](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/word-endings/README.md) |
 | [267](../test-register.md#what-one-record-per-family-leaves-out) | 6 | A representative per family removes 196,350 distinct seven-word strings and had omitted the known Kitáb-i-Badí‘ explanation of eight. | [267.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/all-records/README.md) |
 | [275](../test-register.md#long-selections-and-real-prose-controls) | 10 | Inserting real prose won 391 of 416 searches across long texts. No original 38-word reading showed a reliable advantage over reordered directions. | [275.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md) |
+| [288](../test-register.md#when-an-opening-sounds-right) | 2 | The continuation exposed a convincing artificial opening. A fixed sequence of paragraph endings had no connected readings and the reading procedure also missed some real prose. | [288.1](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/phrase-joins/README.md) |
 
 ## Which attractive routes weakened or stopped?
 

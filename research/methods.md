@@ -1,10 +1,10 @@
 # Which methods have been tested?
 
-The register covers 1784 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1789 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 5 | 87 | 16 | 10 | 0 | 27 |
+| Numerical word positions and shared openings | 5 | 87 | 17 | 10 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
 | Letter skips, paragraph endings and repeating keys | 15 | 70 | 2 | 4 | 0 | 39 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
@@ -12,7 +12,7 @@ The register covers 1784 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 153 | 56 | 25 | 0 | 212 |
+| Quotation, vocabulary and passage retrieval | 74 | 154 | 56 | 25 | 0 | 215 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -249,6 +249,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Inconclusive.** [Do the two initially readable letter selections continue as Arabic or Persian?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land-reading.md) Both have a contested join. The Arabic changes subject and uses a noun from a later paragraph. The Persian retains an uncertain auxiliary. The sole net advantage is the Persian example.
 
 - **Inconclusive.** [Is the repeated خود required for the Arabic reading secure in the Persian source?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land-reading.md) The repeated word is unresolved. A separate Persian reader singled out this use among five. The available INBA scan passes over the relevant pages. The original text was kept.
+
+- **Inconclusive.** [Do successive paragraph endings give a connected thought?](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/cadence/README.md) No accepted candidate and weak sensitivity. No reader marked any of 24 focal or 121 other groups connected. None of the same-word permutations passed either.
 
 - **Could not test.** [Does a letter stand for the position of a different letter inside a named word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) No second strict opportunity after BB00204. Only removing the article makes ج as 3 select ر in ثمر. In eleven broader cases six were out of range, three unscored and two misses.
 
@@ -2578,6 +2580,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do other inventory paragraphs preserve long passages of the same poem?](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md) Only the known entry qualified. 492 successive half-line pairs and 492 displaced alternatives against 148,554 paragraphs. The shorter winning windows for line two omit its last word in two versions. Retrieval diagnostic. Six locations, all in BB00675, none in displaced pairs. 4,320 constructed and 1,968 direct comparisons agree with the optimized search.
 
+- **No reliable support.** [Does a second Tablet give a unique answer to the question about the Book of the Temple?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md) Two direct answers. All three readers identified BH00018 and BH00132. Two preferred BH00018, one tied them. No explicit reference back to this letter. Exploratory masked reading. 3 sessions, 9 passages, 2 direct answers. Both leading answers known before the check.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -3163,6 +3167,12 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Why did the largest chain stop at 360?](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md) The last of 361 starts does not open another interval. The alternating formulas occur throughout BB00016, including both at the last entry.
 
 - **Observed.** [Are the two rows of BB00675 separated passages of the same poem?](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md) Both located, in the same order. Each of three versions in the Princeton codex gives both places. The differences in starting positions are 52, 27 and 68 half-line cells. There is a new basmala between the two rows and BB00674.
+
+- **Observed.** [Does a manuscript group two epistles matching the names in BH00383?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md) One confirmed physical pairing. BH00085 ends on the same page where BH00018 opens under a repeated red heading in INBA 39. The detailed contents treat each as two units.
+
+- **Observed.** [Can these paragraph breaks be treated as stable across editions?](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md) Same normalized wording, different divisions. BH00085 has 58 and 20 paragraphs. BH00018 has 91 and 49. The two normalized strings match their counterparts in full.
+
+- **Observed.** [Can readers distinguish entire passages from exchanged pieces at five joins?](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/phrase-joins/README.md) Helpful for calibration. 15 of 24 genuine passages and none of their 24 counterparts passed the full check. A separate accidental four-piece opening failed at the next word.
 
 ## Initials and personal identifications
 
