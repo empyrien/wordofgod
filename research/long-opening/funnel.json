@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "displayed_items": 12,
+    "dropped_for_missing_text": 0,
+    "forms_index_entries": 171620,
+    "long_works": 1029
+  },
+  "corpus": {
+    "available_starting_windows_18": 5947039,
+    "cited_paragraph_ceiling": 436,
+    "content_fraction_in_long_works": 0.6767,
+    "max_paragraph_observed": 1858,
+    "tokens_in_long_works": 3619022
+  },
+  "pairs": {
+    "candidate_pairs_reach12": 298374,
+    "candidate_pairs_reach18": 156517,
+    "candidate_pairs_reach24": 92027,
+    "reach18_cross_panel": 64206,
+    "reach18_same_panel": 92311
+  },
+  "parameters": {
+    "aqdas_family": "BH00001",
+    "display_n": 12,
+    "far": 24,
+    "mid": 18,
+    "min_words": 1000,
+    "panels": [
+      "BH",
+      "BB"
+    ],
+    "unit": 12
+  },
+  "reference_old_study": {
+    "available_starting_words": 5947039,
+    "fit_through_18_steps": 186,
+    "lexical_of_those": 19
+  },
+  "starts": {
+    "by_panel": {
+      "BB": 205,
+      "BH": 824
+    },
+    "long_works": 1029,
+    "openings_fit_paragraph_cited436": 0,
+    "openings_fit_paragraph_observed": 8,
+    "openings_lexical_rough": 1012,
+    "openings_viable_and_lexical_reach18": 1012,
+    "openings_viable_wholework_reach12": 1029,
+    "openings_viable_wholework_reach18": 1029,
+    "openings_viable_wholework_reach24": 1028,
+    "openings_with_18_step_run": 1029
+  }
+}
