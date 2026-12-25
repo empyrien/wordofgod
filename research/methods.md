@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1771 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1773 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ The register covers 1771 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 151 | 56 | 24 | 0 | 210 |
+| Quotation, vocabulary and passage retrieval | 74 | 151 | 56 | 25 | 0 | 211 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -2718,6 +2718,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Could not test.** [Can independent exact matches to the opening estimate the probability of the repair?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/beside-the-star/README.md) No independent exact opening remains for comparison. Both occurrences of فيك لم come from the records used to propose the repair. One is interrupted by the bracket and the other continues with displaced text.
 
+- **Could not test.** [Are there enough alternating, varied clauses to test one side on its own?](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md) Four works remained for a test requiring 24. Two different pairs of words alternate with each other across seven or more rounds. Every chosen piece must contain two words particular to itself.
+
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
 - **Observed.** [Can repeated words restore the local order of two Hidden Words?](hidden-words-order/README.md) 23 wins, 8 losses and 6 ties in 37 local choices. Among decided cases, Arabic gave 10 wins in 13 and Persian gave 13 in 18. Each choice kept the outside sayings fixed.
@@ -3137,6 +3139,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Do the explicit turn markers occur with both title orders?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) The markers are found only in the Tablet to Hardegg. The visible turn describes recognition and rank. The letter-number discussion occurs later. The omitted BH05200 case lacks the pair and the opening.
 
 - **Observed.** [Do the selected words reproduce a contiguous quotation?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) No intact example in either order within the checked paragraphs. The full source window in four BH examples also occurred in the Reference Library. The selected words do not form an intact quotation there.
+
+- **Observed.** [Why did the largest chain stop at 360?](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md) The last of 361 starts does not open another interval. The alternating formulas occur throughout BB00016, including both at the last entry.
 
 ## Initials and personal identifications
 

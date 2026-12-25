@@ -2,7 +2,7 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**282 series · 1,771 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**283 series · 1,773 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
@@ -11,9 +11,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | Exact prediction missed | 213 |
 | No reliable support | 547 |
 | Inconclusive | 252 |
-| Could not test | 94 |
+| Could not test | 95 |
 | Reported only | 5 |
-| Observed | 660 |
+| Observed | 661 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -326,6 +326,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [278](../test-register.md#the-same-six-jumps-from-every-other-source) | 6 | Among 1,285 different continuations of the six words, an early advantage disappeared when both orders shared the first nine words. No source carried a clear reading through 24. | [278.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/after.md) |
 | [280](../test-register.md#addressing-letters-and-reading-the-enclosing-word) | 6 | Two of 158 letter-addressed continuations and one reordered comparison passed initially. None sustained six additional words. Other occurrences of the opening word supplied no confirmed stopping rule. | [280.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land.md) |
 | [282](../test-register.md#do-separated-additions-make-a-second-reading) | 5 | The selection makes an answer appear to rise. Two of 21 originals and two reversals passed both marked joins. No receiving passage of Bahá’u’lláh gave a fourth gap. | [282.1](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) |
+| [283](../test-register.md#can-alternate-clauses-be-read-on-their-own) | 2 | Nine works qualified before checking shared words. Four remained. The 360 intervals in the longest match separate the 361 already catalogued entries in the Summary. | [283.1](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md) |
 
 ## Scope and updates
 

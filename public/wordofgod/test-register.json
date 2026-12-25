@@ -23335,5 +23335,35 @@
         "assessment": "no-support"
       }
     ]
+  },
+  {
+    "title": "Can alternate clauses be read on their own?",
+    "note": "This proposal uses two recurring expressions in a single work as the only markers for separating clauses. The minimum was 24 independent examples.",
+    "rows": [
+      {
+        "test": "Are there enough alternating, varied clauses to test one side on its own?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md",
+        "outcome": "Four works remained for a test requiring 24",
+        "observation": "Two different pairs of words alternate with each other across seven or more rounds. Every chosen piece must contain two words particular to itself.",
+        "significance": "Too few works to assess the effect on language",
+        "statistic": "Of 18,228 records, 9 passed. Five share twelve words with an excluded work or a selection already included. All nine belong to the Báb.",
+        "prior": "A prayer where each half independently carries a series of initials motivated the test.",
+        "attribution": "Claude Code proposed this study. Codex ran it and audited all the matches, December 2026.",
+        "method": "text-links",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Why did the largest chain stop at 360?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md",
+        "outcome": "The last of 361 starts does not open another interval",
+        "observation": "The alternating formulas occur throughout BB00016, including both at the last entry.",
+        "significance": "Descriptive recovery of known structure",
+        "statistic": "361 occurrences of each pair and 360 complete intervals between first markers. BB00016 dropped out on overlap with BB00005.",
+        "prior": "The 361 entries were known and had already been indexed in the project.",
+        "attribution": "Claude Code proposed this study. Codex ran it and audited all the matches, December 2026.",
+        "method": "text-links",
+        "assessment": "observed"
+      }
+    ]
   }
 ]

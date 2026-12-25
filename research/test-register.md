@@ -11593,3 +11593,19 @@ A shorter parallel supplies every break. A fresh review marked both joins, with 
 - **No extra BH continuation under either check.** Including other records changed which beginnings met the frequency cutoff. Seven of eight BB gains trace to one letter in a prayer.
 - **Statistical significance** · Sensitivity to copy coverage and two separate allowances at the stopping point. All 26 BH paths in the larger scan stopped at three gaps. Neither allowance added a fourth in the 25 original cases. The visual reading of BB00231 is tentative.
 - **Previously known?** The three-gap stopping point prompted these checks.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.
+
+## Can alternate clauses be read on their own?
+
+This proposal uses two recurring expressions in a single work as the only markers for separating clauses. The minimum was 24 independent examples.
+
+### [Are there enough alternating, varied clauses to test one side on its own?](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md)
+
+- **Four works remained for a test requiring 24.** Two different pairs of words alternate with each other across seven or more rounds. Every chosen piece must contain two words particular to itself.
+- **Statistical significance** · Too few works to assess the effect on language. Of 18,228 records, 9 passed. Five share twelve words with an excluded work or a selection already included. All nine belong to the Báb.
+- **Previously known?** A prayer where each half independently carries a series of initials motivated the test.. Claude Code proposed this study. Codex ran it and audited all the matches, December 2026.
+
+### [Why did the largest chain stop at 360?](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md)
+
+- **The last of 361 starts does not open another interval.** The alternating formulas occur throughout BB00016, including both at the last entry.
+- **Statistical significance** · Descriptive recovery of known structure. 361 occurrences of each pair and 360 complete intervals between first markers. BB00016 dropped out on overlap with BB00005.
+- **Previously known?** The 361 entries were known and had already been indexed in the project.. Claude Code proposed this study. Codex ran it and audited all the matches, December 2026.
