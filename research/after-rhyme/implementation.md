@@ -1,0 +1,7 @@
+# Before extracting words
+
+The source plan from Claude Code uses a **written ending**, an approximation to rhyme. A recurring suffix or a whole function word can give the same match. There is no phonological annotation. The first draft of the code admitted one-letter endings, used the first chain of each size regardless of variance within a key, fell back on a prohibited word where no onset existed, and displayed numbers in construction order. Before running, we require exactly two letters, compare every chain in the stated tie order (then earliest), stop at an absent onset and replace the sequential numbers by digest labels. A minimum spacing of three applies to the stops. The selected words themselves can be closer.
+
+Use the first 36 qualifying main records. The same-word controls and the shift go to separate decks. A failed rotation supplies no paired comparison. Give neither a win nor a loss for the absent partner. Require two independent readers and a connected ending of at least eight words on the nine-word cards, including at least two jumps. Send any candidate or comparison with one clear reading or two doubtful readings to inspection of all available follow-up material. Only a complete 9+9 candidate can support the main claim. Preserve doubtful and failed readings. Check how many of the shifted and ordinary passages have the same reading success. Where modes tie, the candidate gets no advantage.
+
+The source notes called ordering.md and refrain.md are [Voice order](../voice-order/README.md) and [Refrain endings](../refrain-endings/README.md).

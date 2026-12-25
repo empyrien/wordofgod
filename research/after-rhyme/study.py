@@ -18,6 +18,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 from random import Random
+from hashlib import sha256
 
 # ----------------------------------------------------------------------------
 # Pre-registered parameters (fixed before any result; see plan.md)
@@ -59,7 +60,7 @@ def skeleton(tok: str) -> str:
 
 def rhyme_key(tok: str) -> str:
     s = skeleton(tok)
-    return s[-RHYME_LEN:] if len(s) >= RHYME_LEN else s
+    return s[-RHYME_LEN:] if len(s) >= RHYME_LEN else ""
 
 
 _PROCLITIC_SK = {skeleton(p) for p in PROCLITICS}
@@ -190,25 +191,24 @@ def best_chain(keys):
         if len(ps) < STOPS_MIN:
             continue
         run = [ps[0]]
-        best_run = [ps[0]]
+        runs = []
         for a, b in zip(ps, ps[1:]):
             if GAP_MIN <= (b - a) <= GAP_MAX:
                 run.append(b)
             else:
-                if len(run) > len(best_run):
-                    best_run = run
+                runs.append(run)
                 run = [b]
-        if len(run) > len(best_run):
-            best_run = run
-        if len(best_run) < STOPS_MIN:
-            continue
-        gaps = [b - a for a, b in zip(best_run, best_run[1:])]
-        mean = sum(gaps) / len(gaps) if gaps else 0.0
-        var = sum((g - mean) ** 2 for g in gaps) / len(gaps) if gaps else 0.0
-        score = (len(best_run), -var)
-        if (best_score is None or score > best_score
-                or (score == best_score and k < best_key)):
-            best_score, best_key, best_run_out, best_var = score, k, best_run, var
+        runs.append(run)
+        for chain in runs:
+            if len(chain) < STOPS_MIN:
+                continue
+            gaps = [b - a for a, b in zip(chain, chain[1:])]
+            n = len(gaps)
+            var = (n * sum(x*x for x in gaps) - sum(gaps)**2) / (n*n)
+            score = (len(chain), -var)
+            if (best_score is None or score > best_score
+                    or (score == best_score and k < best_key)):
+                best_score, best_key, best_run_out, best_var = score, k, chain, var
     if best_run_out is None:
         return None
     return best_run_out, best_var, best_key
@@ -229,11 +229,8 @@ def onsets_from_stops(stops, normalized, limit):
             if not is_proclitic(normalized[j]):
                 pick = j
                 break
-        if pick is None:          # colon is all proclitics before the next stop
-            if start < end:
-                pick = start
-            else:
-                continue
+        if pick is None:
+            break  # do not add a prohibited word or bypass a missing onset
         chosen.append(pick)
         if len(chosen) >= limit:
             break
@@ -321,7 +318,7 @@ def main():
         return 2
     raw = Path(sys.argv[1])
     out = Path(sys.argv[2])
-    out.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=False)
     (out / "cards").mkdir(exist_ok=True)
     (out / "continuation").mkdir(exist_ok=True)
     (out / "continuation" / "reserved").mkdir(exist_ok=True)
@@ -392,11 +389,12 @@ def main():
     def add_card(tokens, kind, rec, idx_field, deck):
         nonlocal nxt
         nxt += 1
-        cid = nxt
+        cid = 10000000 + int(sha256(("onset/%d" % nxt).encode()).hexdigest(), 16) % 90000000
+        assert str(cid) not in key
         decks[deck].append((cid, tokens))
         key[str(cid)] = {"deck": deck, "kind": kind, "pin": rec["pin"],
                          "lang": rec["lang"], "split": rec["split"],
-                         "rhyme_key": rec["rhyme_key"], "idx": idx_field}
+                         "rhyme_key": rec["rhyme_key"], "stops": rec["stops"], "idx": idx_field}
         coords[str(cid)] = {"deck": deck, "idx": idx_field}
         return cid
 
