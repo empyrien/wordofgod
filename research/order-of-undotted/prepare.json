@@ -1,0 +1,250 @@
+{
+  "status": "preparation written, no packet",
+  "sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+    "reserved.txt": "05f98ff884eac4c0cf4d490fab23a5599fe75f3277cc5bddddcae2489c8978c2",
+    "study.py": "38ca68b2a12220576891bd80872da7ec7f9218800c58cee5702d80b4e58985cb"
+  },
+  "spelling_checks": [
+    {
+      "check": "1",
+      "word": "اگر",
+      "code_points": "0627 06AF 0631",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "2",
+      "word": "گفت",
+      "code_points": "06AF 0641 062A",
+      "required": "mixed",
+      "got": "mixed",
+      "passes": true
+    },
+    {
+      "check": "3",
+      "word": "علی",
+      "code_points": "0639 0644 06CC",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "3a",
+      "word": "على",
+      "code_points": "0639 0644 0649",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "3b",
+      "word": "علي",
+      "code_points": "0639 0644 064A",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "4",
+      "word": "ای",
+      "code_points": "0627 06CC",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "5",
+      "word": "ماحي",
+      "code_points": "0645 0627 062D 064A",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "6",
+      "word": "في",
+      "code_points": "0641 064A",
+      "required": "mixed",
+      "got": "mixed",
+      "passes": true
+    },
+    {
+      "check": "7",
+      "word": "عليه",
+      "code_points": "0639 0644 064A 0647",
+      "required": "mixed",
+      "got": "mixed",
+      "passes": true
+    },
+    {
+      "check": "8",
+      "word": "می‌رود",
+      "code_points": "0645 06CC 200C 0631 0648 062F",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "8a",
+      "word": "میرود",
+      "code_points": "0645 06CC 0631 0648 062F",
+      "required": "mixed",
+      "got": "mixed",
+      "passes": true
+    },
+    {
+      "check": "9",
+      "word": "أولئك",
+      "code_points": "0623 0648 0644 0626 0643",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "9a",
+      "word": "أولئك",
+      "code_points": "0623 0648 0644 064A 0654 0643",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "9b",
+      "word": "أولیٔك",
+      "code_points": "0623 0648 0644 06CC 0654 0643",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "10",
+      "word": "رحمة",
+      "code_points": "0631 062D 0645 0629",
+      "required": "mixed",
+      "got": "mixed",
+      "passes": true
+    },
+    {
+      "check": "11",
+      "word": "همۀ",
+      "code_points": "0647 0645 06C0",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "11a",
+      "word": "همهٔ",
+      "code_points": "0647 0645 0647 0654",
+      "required": "undotted",
+      "got": "undotted",
+      "passes": true
+    },
+    {
+      "check": "12",
+      "word": "يقين",
+      "code_points": "064A 0642 064A 0646",
+      "required": "dotted",
+      "got": "dotted",
+      "passes": true
+    }
+  ],
+  "specimen": {
+    "pin": "BB00432",
+    "words": "5-324",
+    "words_in_record": 331,
+    "undotted": 320,
+    "required": 320,
+    "passes": true,
+    "failures": [],
+    "longest_undotted_run": "2-324"
+  },
+  "census": {
+    "records": 23211,
+    "paragraphs": 148554,
+    "words": 8260110,
+    "skipped": {
+      "rows without words": 154
+    },
+    "words_by_class": {
+      "BB": {
+        "mixed": 1109812,
+        "undotted": 521187,
+        "dotted": 8404,
+        "unlisted": 267
+      },
+      "BH": {
+        "mixed": 3148547,
+        "undotted": 1321437,
+        "unlisted": 19939,
+        "dotted": 26384
+      },
+      "AB": {
+        "undotted": 602243,
+        "mixed": 1457325,
+        "dotted": 21356,
+        "unlisted": 23209
+      }
+    },
+    "characters_outside_the_letter_table": {
+      "U+0674 ARABIC LETTER HIGH HAMZA": 43241,
+      "U+06BE ARABIC LETTER HEH DOACHASHMEE": 146,
+      "U+06E5 ARABIC SMALL WAW": 12,
+      "U+06C1 ARABIC LETTER HEH GOAL": 6,
+      "U+06D2 ARABIC LETTER YEH BARREE": 4,
+      "U+06C3 ARABIC LETTER TEH MARBUTA GOAL": 3,
+      "U+06E6 ARABIC SMALL YEH": 2,
+      "U+200D ZERO WIDTH JOINER": 1
+    },
+    "paragraphs_by_first_unmet_condition": {
+      "BB": {
+        "fewer than 8 undotted words": 3938,
+        "eligible": 3833,
+        "more than 16 undotted words": 7506,
+        "more than half undotted": 91,
+        "family left out": 12715,
+        "fewer than four runs": 11
+      },
+      "BH": {
+        "fewer than 8 undotted words": 22962,
+        "more than 16 undotted words": 31698,
+        "eligible": 21000,
+        "more than half undotted": 161,
+        "fewer than four runs": 46,
+        "family left out": 3015
+      },
+      "AB": {
+        "more than 16 undotted words": 14247,
+        "eligible": 13667,
+        "fewer than 8 undotted words": 13419,
+        "more than half undotted": 101,
+        "fewer than four runs": 10,
+        "family left out": 134
+      }
+    },
+    "families_with_an_eligible_paragraph": {
+      "BB": 499,
+      "BH": 7622,
+      "AB": 7570
+    },
+    "families_left_out": {
+      "named in the plan": 5,
+      "reserved by the prior trial": 49,
+      "in more than one panel": 2
+    },
+    "listed_ids_not_in_records_csv": [],
+    "families_passed_over_because_no_order_was_allowed": 11,
+    "undotted_word_forms": 10691,
+    "paragraph_lengths_against_records_tsv": {
+      "records_compared": 23220,
+      "records_that_differ": 0,
+      "examples": []
+    }
+  },
+  "shortfalls": [],
+  "selection_sha256": "cc1674b3bddbe5818b3094ac46880685c89045a659b832d4571b201044847d2b"
+}
