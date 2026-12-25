@@ -23269,5 +23269,71 @@
         "assessment": "no-support"
       }
     ]
+  },
+  {
+    "title": "Do separated additions make a second reading?",
+    "note": "A shorter parallel supplies every break. A fresh review marked both joins, with separate checks on other copies and the point where the match stopped.",
+    "rows": [
+      {
+        "test": "Can a continuous parallel isolate three pieces that read better in their actual order?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md",
+        "outcome": "Little separation from reversing the intact pieces",
+        "observation": "Keep every word at three uniquely bracketed interruptions of a shared passage. Two AI readers judged each distinct string.",
+        "significance": "Descriptive paired comparison across related texts",
+        "statistic": "259 qualifying starts across three authors. Among the 21 BH readings, 9 originals, 8 reversed groups, 1 individual shuffle, 6 shifted selections and 20 ordinary excerpts passed both readers.",
+        "prior": "Expansions of a single break in a verse inspired this new search.",
+        "attribution": "Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can both grammatical joins be defended independently?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md",
+        "outcome": "Two originals and two reversals passed both cuts",
+        "observation": "The answer could take the verb for rising, but neither fresh reader endorsed the next transition clearly.",
+        "significance": "Follow-up after knowing the first votes",
+        "statistic": "All 21 BH cases assessed in three conditions. Of the two originals with four favorable judgments, the readers attached one adjunct differently. Twenty intact controls passed.",
+        "prior": "Prompted by the observed glosses.",
+        "attribution": "Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.",
+        "method": "word-pointers",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does another three-gap reading continue the thought?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md",
+        "outcome": "Two lists continued in the Báb. Neither distinguished the right order by grammaticality.",
+        "observation": "One sequence restates names and the other identifies fathers. Both orders of each following selection read fluently.",
+        "significance": "No fourth interruption in the 25 qualifying BH paths",
+        "statistic": "Two of 39 sampled cases supplied three further gaps. Both continuations and both reversed groups passed twice. No independent continuing statement.",
+        "prior": "The longer name sequences had been examined before.",
+        "attribution": "Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Do the selected words reproduce a contiguous quotation?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md",
+        "outcome": "No intact example in either order within the checked paragraphs",
+        "observation": "The full source window in four BH examples also occurred in the Reference Library. The selected words do not form an intact quotation there.",
+        "significance": "Lookup under one normalization in PI and the Additional Tablets volume",
+        "statistic": "Zero complete matches for each order across 39 openings and two extensions. In the inventory 54 of 78 original boundary pairs and 49 of 78 reversed pairs occurred consecutively.",
+        "prior": "Retrospective wording and witness check.",
+        "attribution": "Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can another copy or one different letter supply the next gap?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md",
+        "outcome": "No extra BH continuation under either check",
+        "observation": "Including other records changed which beginnings met the frequency cutoff. Seven of eight BB gains trace to one letter in a prayer.",
+        "significance": "Sensitivity to copy coverage and two separate allowances at the stopping point",
+        "statistic": "All 26 BH paths in the larger scan stopped at three gaps. Neither allowance added a fourth in the 25 original cases. The visual reading of BB00231 is tentative.",
+        "prior": "The three-gap stopping point prompted these checks.",
+        "attribution": "Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.",
+        "method": "text-links",
+        "assessment": "no-support"
+      }
+    ]
   }
 ]

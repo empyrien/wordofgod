@@ -11559,3 +11559,37 @@ One Persian example suggested testing complete lists. We excluded this source fr
 - **The four searches return to one location.** The search allows every occurrence of each normalized word in the Íqán. A second program checked the original archives. All matches recover the same preceding start at BH10307 paragraph 2 word 2.
 - **Statistical significance** · Exhaustive lookup of internal distances for four previously observed strings. 12,311 BB and BH records outside the destination family, 6,120,224 words. One whole-word match for each of five, six, seven and nine words. No individual-letter match and no new continuation.
 - **Previously known?** Retrospective test of the source and alternate positions. Codex with masked AI readers and Claude Code, December 2026. The linked studies distinguish editorial decisions and independent calculations.
+
+## Do separated additions make a second reading?
+
+A shorter parallel supplies every break. A fresh review marked both joins, with separate checks on other copies and the point where the match stopped.
+
+### [Can a continuous parallel isolate three pieces that read better in their actual order?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md)
+
+- **Little separation from reversing the intact pieces.** Keep every word at three uniquely bracketed interruptions of a shared passage. Two AI readers judged each distinct string.
+- **Statistical significance** · Descriptive paired comparison across related texts. 259 qualifying starts across three authors. Among the 21 BH readings, 9 originals, 8 reversed groups, 1 individual shuffle, 6 shifted selections and 20 ordinary excerpts passed both readers.
+- **Previously known?** Expansions of a single break in a verse inspired this new search.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.
+
+### [Can both grammatical joins be defended independently?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md)
+
+- **Two originals and two reversals passed both cuts.** The answer could take the verb for rising, but neither fresh reader endorsed the next transition clearly.
+- **Statistical significance** · Follow-up after knowing the first votes. All 21 BH cases assessed in three conditions. Of the two originals with four favorable judgments, the readers attached one adjunct differently. Twenty intact controls passed.
+- **Previously known?** Prompted by the observed glosses.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.
+
+### [Does another three-gap reading continue the thought?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md)
+
+- **Two lists continued in the Báb. Neither distinguished the right order by grammaticality..** One sequence restates names and the other identifies fathers. Both orders of each following selection read fluently.
+- **Statistical significance** · No fourth interruption in the 25 qualifying BH paths. Two of 39 sampled cases supplied three further gaps. Both continuations and both reversed groups passed twice. No independent continuing statement.
+- **Previously known?** The longer name sequences had been examined before.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.
+
+### [Do the selected words reproduce a contiguous quotation?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md)
+
+- **No intact example in either order within the checked paragraphs.** The full source window in four BH examples also occurred in the Reference Library. The selected words do not form an intact quotation there.
+- **Statistical significance** · Lookup under one normalization in PI and the Additional Tablets volume. Zero complete matches for each order across 39 openings and two extensions. In the inventory 54 of 78 original boundary pairs and 49 of 78 reversed pairs occurred consecutively.
+- **Previously known?** Retrospective wording and witness check.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.
+
+### [Can another copy or one different letter supply the next gap?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md)
+
+- **No extra BH continuation under either check.** Including other records changed which beginnings met the frequency cutoff. Seven of eight BB gains trace to one letter in a prayer.
+- **Statistical significance** · Sensitivity to copy coverage and two separate allowances at the stopping point. All 26 BH paths in the larger scan stopped at three gaps. Neither allowance added a fourth in the 25 original cases. The visual reading of BB00231 is tentative.
+- **Previously known?** The three-gap stopping point prompted these checks.. Codex, Claude Code and separate AI readers, December 2026. The cited report distinguishes the initial readings, join judgments and source checks.

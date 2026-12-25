@@ -1,10 +1,10 @@
 # Which methods have been tested?
 
-The register covers 1766 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1771 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 5 | 82 | 16 | 10 | 0 | 27 |
+| Numerical word positions and shared openings | 5 | 83 | 16 | 10 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
 | Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
@@ -12,7 +12,7 @@ The register covers 1766 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 74 | 148 | 56 | 24 | 0 | 209 |
+| Quotation, vocabulary and passage retrieval | 74 | 151 | 56 | 24 | 0 | 210 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 21 | 24 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -207,6 +207,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **No reliable support.** [Are the last seven or all nine words clearer than shuffles ending in the same word?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/orders.md) No advantage in the observed judgments. A separate group judged each length. Every accepted seven-word order shared its final five positions. Two pairs passed on both sides, one only in order, two only mixed. Descriptive comparison of dependent strings, with ten masked AI readers. Seven words, three of 60 clear in order and four mixed. Nine words, zero in both groups of 120. Ordinary seven and nine word excerpts gave 10 and 11 of 12.
 
 - **No reliable support.** [Does a different source supply the same Persian words and a new continuation?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/restart.md) The four searches return to one location. The search allows every occurrence of each normalized word in the Íqán. A second program checked the original archives. All matches recover the same preceding start at BH10307 paragraph 2 word 2. Exhaustive lookup of internal distances for four previously observed strings. 12,311 BB and BH records outside the destination family, 6,120,224 words. One whole-word match for each of five, six, seven and nine words. No individual-letter match and no new continuation.
+
+- **No reliable support.** [Can both grammatical joins be defended independently?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) Two originals and two reversals passed both cuts. The answer could take the verb for rising, but neither fresh reader endorsed the next transition clearly. Follow-up after knowing the first votes. All 21 BH cases assessed in three conditions. Of the two originals with four favorable judgments, the readers attached one adjunct differently. Twenty intact controls passed.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -2550,6 +2552,12 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do independent texts direct multiplication of mīm by ḥāʾ?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/operands.md) The closest instructions give five repetitions of ḥāʾ to produce mīm. Candidates included named and isolated letters, number words and digits. Three standalone 320s are the known figure entries. The additional word-form candidate is from a date. Finite lexical review at two widths. 23,519 records at 64 and 256 tokens. Zero eligible 320 windows and no verified independent 40 × 8 instruction.
 
+- **No reliable support.** [Can a continuous parallel isolate three pieces that read better in their actual order?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) Little separation from reversing the intact pieces. Keep every word at three uniquely bracketed interruptions of a shared passage. Two AI readers judged each distinct string. Descriptive paired comparison across related texts. 259 qualifying starts across three authors. Among the 21 BH readings, 9 originals, 8 reversed groups, 1 individual shuffle, 6 shifted selections and 20 ordinary excerpts passed both readers.
+
+- **No reliable support.** [Does another three-gap reading continue the thought?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) Two lists continued in the Báb. Neither distinguished the right order by grammaticality.. One sequence restates names and the other identifies fathers. Both orders of each following selection read fluently. No fourth interruption in the 25 qualifying BH paths. Two of 39 sampled cases supplied three further gaps. Both continuations and both reversed groups passed twice. No independent continuing statement.
+
+- **No reliable support.** [Can another copy or one different letter supply the next gap?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) No extra BH continuation under either check. Including other records changed which beginnings met the frequency cutoff. Seven of eight BB gains trace to one letter in a prayer. Sensitivity to copy coverage and two separate allowances at the stopping point. All 26 BH paths in the larger scan stopped at three gaps. Neither allowance added a fourth in the 25 original cases. The visual reading of BB00231 is tentative.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -3127,6 +3135,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Is the order of jinn and angels stable across witnesses and works?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/orders-of-being/README.md) Different explicit passages use both orders. Hā and BB00098 give jinn before angels. BB00075 puts angels before believing jinn. First-occurrence matches can recognize earlier incidental words.
 
 - **Observed.** [Do the explicit turn markers occur with both title orders?](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) The markers are found only in the Tablet to Hardegg. The visible turn describes recognition and rank. The letter-number discussion occurs later. The omitted BH05200 case lacks the pair and the opening.
+
+- **Observed.** [Do the selected words reproduce a contiguous quotation?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) No intact example in either order within the checked paragraphs. The full source window in four BH examples also occurred in the Reference Library. The selected words do not form an intact quotation there.
 
 ## Initials and personal identifications
 
