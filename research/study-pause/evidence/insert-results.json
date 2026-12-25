@@ -1,0 +1,393 @@
+{
+  "version": "insert-1",
+  "outcome": "same_text_found_but_no_recovery",
+  "self_check": {
+    "earlier": true,
+    "on_behalf_of": true,
+    "before_and_after": true,
+    "sent": true,
+    "recite": true,
+    "adjective": true,
+    "span": true,
+    "align": true,
+    "item": true,
+    "pages": true,
+    "folios": true,
+    "open": true,
+    "html": true,
+    "nested": true,
+    "month": true,
+    "range": true
+  },
+  "targets": {
+    "D1": {
+      "pin": "BH00085",
+      "paragraphs": "38-38",
+      "kind": "notice",
+      "words": 69,
+      "answer": "no_copy_under_these_rules",
+      "grades": {
+        "inside_the_two_works": 1,
+        "partial": 19
+      },
+      "share_of_formulas": 0.062,
+      "best_shared_words": 11,
+      "announcements_found_nearby": [
+        [
+          "38.3",
+          "sent"
+        ],
+        [
+          "38.42",
+          "sent"
+        ]
+      ],
+      "prayers_found_by_rule": [],
+      "paragraph_profile": [
+        {
+          "paragraph": 38,
+          "words": 69,
+          "calls_to_God": 0,
+          "second_person": 0
+        }
+      ]
+    },
+    "D2": {
+      "pin": "BH00085",
+      "paragraphs": "42-58",
+      "kind": "prayer",
+      "words": 821,
+      "answer": "no_copy_under_these_rules",
+      "grades": {
+        "partial": 20
+      },
+      "share_of_formulas": 0.017,
+      "best_shared_words": 11,
+      "announcements_found_nearby": [
+        [
+          "38.3",
+          "sent"
+        ],
+        [
+          "38.42",
+          "sent"
+        ]
+      ],
+      "prayers_found_by_rule": [
+        "43.1-44.39",
+        "46.18-47.22",
+        "51.1-52.53",
+        "55.43-58.52"
+      ],
+      "paragraph_profile": [
+        {
+          "paragraph": 42,
+          "words": 3,
+          "calls_to_God": 0,
+          "second_person": 0
+        },
+        {
+          "paragraph": 43,
+          "words": 31,
+          "calls_to_God": 5,
+          "second_person": 6
+        },
+        {
+          "paragraph": 44,
+          "words": 54,
+          "calls_to_God": 0,
+          "second_person": 5
+        },
+        {
+          "paragraph": 45,
+          "words": 48,
+          "calls_to_God": 0,
+          "second_person": 3
+        },
+        {
+          "paragraph": 46,
+          "words": 59,
+          "calls_to_God": 2,
+          "second_person": 2
+        },
+        {
+          "paragraph": 47,
+          "words": 55,
+          "calls_to_God": 1,
+          "second_person": 3
+        },
+        {
+          "paragraph": 48,
+          "words": 35,
+          "calls_to_God": 1,
+          "second_person": 3
+        },
+        {
+          "paragraph": 49,
+          "words": 53,
+          "calls_to_God": 0,
+          "second_person": 1
+        },
+        {
+          "paragraph": 50,
+          "words": 39,
+          "calls_to_God": 1,
+          "second_person": 1
+        },
+        {
+          "paragraph": 51,
+          "words": 63,
+          "calls_to_God": 3,
+          "second_person": 10
+        },
+        {
+          "paragraph": 52,
+          "words": 53,
+          "calls_to_God": 4,
+          "second_person": 3
+        },
+        {
+          "paragraph": 53,
+          "words": 58,
+          "calls_to_God": 0,
+          "second_person": 4
+        },
+        {
+          "paragraph": 54,
+          "words": 65,
+          "calls_to_God": 0,
+          "second_person": 2
+        },
+        {
+          "paragraph": 55,
+          "words": 66,
+          "calls_to_God": 1,
+          "second_person": 5
+        },
+        {
+          "paragraph": 56,
+          "words": 45,
+          "calls_to_God": 3,
+          "second_person": 3
+        },
+        {
+          "paragraph": 57,
+          "words": 42,
+          "calls_to_God": 2,
+          "second_person": 4
+        },
+        {
+          "paragraph": 58,
+          "words": 52,
+          "calls_to_God": 1,
+          "second_person": 7
+        }
+      ]
+    },
+    "D3": {
+      "pin": "BH00018",
+      "paragraphs": "73-76",
+      "kind": "instruction",
+      "words": 274,
+      "answer": "same_text_elsewhere_conditions_missing",
+      "grades": {
+        "text_elsewhere": 1,
+        "partial": 20
+      },
+      "share_of_formulas": 0.089,
+      "best_shared_words": 95,
+      "announcements_found_nearby": [
+        [
+          "75.6",
+          "prior"
+        ]
+      ],
+      "prayers_found_by_rule": [
+        "76.1-76.103"
+      ],
+      "paragraph_profile": [
+        {
+          "paragraph": 73,
+          "words": 66,
+          "calls_to_God": 0,
+          "second_person": 1
+        },
+        {
+          "paragraph": 74,
+          "words": 79,
+          "calls_to_God": 0,
+          "second_person": 3
+        },
+        {
+          "paragraph": 75,
+          "words": 26,
+          "calls_to_God": 0,
+          "second_person": 0
+        },
+        {
+          "paragraph": 76,
+          "words": 103,
+          "calls_to_God": 4,
+          "second_person": 17
+        }
+      ]
+    }
+  },
+  "targets_not_found": [],
+  "census": {
+    "announcements": {
+      "recite": 43,
+      "sent": 29,
+      "prior": 6
+    },
+    "announcements_with_a_prayer_after": 18,
+    "prayers_inside_longer_works": 4122,
+    "announced": {
+      "none": 4104,
+      "recite": 14,
+      "prior": 1,
+      "sent": 3
+    },
+    "texts_mostly_prayer": 647,
+    "set_aside": {
+      "whole_text_is_the_prayer": 614
+    },
+    "mostly_formulas": 188,
+    "pairs_by_grade": {
+      "text_elsewhere": 15,
+      "linked_copy": 23,
+      "same_passage": 8,
+      "not_distinct": 1,
+      "partial": 215
+    },
+    "separate_prayers_by_grade": {
+      "recovery": 0,
+      "text_elsewhere": 10,
+      "linked_copy": 3
+    }
+  },
+  "contrasts": {
+    "unrelated_prayers": {
+      "comparisons": 3824,
+      "passing_the_text_rule_on_formulas_alone": 0
+    },
+    "announced_against_unannounced": {
+      "sets": 2,
+      "status": "too_few",
+      "announced_found_elsewhere": 0,
+      "unannounced": 6,
+      "unannounced_found_elsewhere": 0,
+      "difference": 0.0,
+      "p_two_sided": 1.0,
+      "announced_without_a_match": 0
+    },
+    "hidden_known_prayers": {
+      "0.05": {
+        "planted": 100,
+        "found": 100,
+        "found_with_the_right_start": 100
+      },
+      "0.10": {
+        "planted": 100,
+        "found": 99,
+        "found_with_the_right_start": 92
+      },
+      "0.15": {
+        "planted": 100,
+        "found": 79,
+        "found_with_the_right_start": 66
+      }
+    },
+    "sensitivity": "adequate"
+  },
+  "inputs": {
+    "records": {
+      "records": 23211,
+      "tokens": 8260110,
+      "tokens_that_cannot_match": 1277,
+      "word_counts_that_differ": 0,
+      "paragraph_counts_that_differ": 0,
+      "malformed_records": 9
+    },
+    "forms": {
+      "rows": 148554
+    },
+    "inventory": {
+      "expected": {
+        "rows": 11907,
+        "Recipient": 9210,
+        "Manuscripts": 10318,
+        "Date": 8788,
+        "Title": 379
+      },
+      "found": {
+        "rows": 11907,
+        "Recipient": 9210,
+        "Manuscripts": 10318,
+        "Date": 8788,
+        "Title": 379
+      },
+      "agrees": true
+    },
+    "extract_field": {
+      "flagged_rows": 1130,
+      "usable": true
+    },
+    "shelfmarks_not_parsed": 166,
+    "vocabulary_entries_by_cue_class": {
+      "call": 9,
+      "lord": 15,
+      "my_god": 2,
+      "vocative": 5,
+      "say": 5,
+      "second_person": 123,
+      "prayer_noun": 32,
+      "send": 18,
+      "reveal": 34,
+      "recite": 18,
+      "earlier": 6,
+      "before": 3,
+      "from": 11,
+      "after": 2,
+      "opener": 7
+    }
+  },
+  "rules": {
+    "K": 6,
+    "MAX_FAMILIES": 4,
+    "MAX_REPEAT": 3,
+    "MAX_GAP": 60,
+    "MAX_RUNS": 1500,
+    "MIN_SPAN": 40,
+    "MAX_SPAN": 4000,
+    "MARK_GAP": 25,
+    "CALL_GAP": 60,
+    "TAIL": 12,
+    "MIN_RUN": 12,
+    "LONG_RUN": 30,
+    "MIN_RARE": 4,
+    "MIN_DENSITY": 0.6,
+    "MIN_OF_PRAYER": 0.5,
+    "MIN_OF_OTHER": 0.8,
+    "FLANK": 60,
+    "SAME_PASSAGE": 0.5,
+    "RECORD_EDGE": 6,
+    "PARAGRAPH_EDGE": 2,
+    "START_EDGE": 12,
+    "CUE_PARAGRAPHS": 5,
+    "CUE_WORDS": 600,
+    "CONTRASTS": 100,
+    "MIN_CONTRASTS": 20,
+    "CONTROLS": 3,
+    "LENGTH_RATIO": 1.5,
+    "MIN_SETS": 20,
+    "PLANTS": 100,
+    "PLANT_RATES": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "MIN_SENSITIVITY": 0.8,
+    "WIDE_SHARE": 0.4
+  }
+}
