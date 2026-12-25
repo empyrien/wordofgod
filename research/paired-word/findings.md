@@ -1,0 +1,42 @@
+# Can a rare shared word serve as a bridge between the two authors?
+
+**Cannot tell under the fixed reading criterion.** The archived pilot provides no jointly agreed continued assertion. The intact prose control fell far below the required 18 of 24 cards. The reserve remains closed. This is a failure of the reading test's sensitivity, so the linguistic result does not justify retiring the proposed join under its own decision rule.
+
+## Scope and attrition
+
+The frozen [pilot rule](ideas.md) selects an address found in exactly one catalogue family of each author, once in each main record, then reads up to the address from the earlier author and forward from the later one. Reverse direction uses the same locations, ordinary addresses use other words with the same two books, and the intact card uses one author at the actual address. The opening ends at word 16, with the address at 9. All eight further words were shown in the second stage.
+
+The archived [machine result](result.json) records 23,220 records read, with no records or forms reported dropped. Its successive counts were 3,346 one-family addresses, 1,559 usable same-language main-record pairs, 344 single occurrences with room for the required windows, 281 after shared-wording exclusions, 142 mixed-split cases excluded, 84 pilot cases, 55 reserved cases counted, six pilot cases dropped for insufficient same-work places, 78 scored, and 57 with an available ordinary address. It used a distinct-family reading sample of 24, all Arabic. No Persian reading cards were assessed. These counts are carried from the archived machine study. The corpus and its family assignments were not reprocessed for this reading audit.
+
+The reading sample has 96 cards, 24 per arm, with six cards of each arm in every one of four decks. The 24 matched items contain distinct source pins for each author. The key confirms the forward, reverse, ordinary and intact coordinates against the pilot item table. The two manifests each provide 192 reader rows in their correct generated order, and matching hashes for both versions of each card within a stage. The four sorter mappings contain 96 rows each, correctly reproduce the hash-based order and gloss order flag, and have complete corresponding votes. This gives 384 reader and 384 sorter rows with no missing rows. The card texts used for the hash check are not in these manifests, so matching reader hashes cannot certify the underlying text or the opening's exact preservation into stage 2.
+
+## Recorded judgments
+
+| Measure (out of 24 per arm) | Forward | Reverse | Ordinary | Intact |
+|---|---:|---:|---:|---:|
+| Both readers enter C, opening | 5 | 7 | 6 | 14 |
+| Both sorters enter Y, opening | 16 | 17 | 12 | 20 |
+| Agreed opening crossing the address | 1 | 3 | 1 | 1 |
+| Both readers enter C, continuation | 13 | 11 | 12 | 16 |
+| Both sorters enter Y, continuation | 14 | 14 | 17 | 18 |
+| Agreed continuation linked to opening | 0 | 0 | 0 | 0 |
+| Both stages pass | 0 | 0 | 0 | 0 |
+| Any recognition/echo noted by reader | 10 | 7 | 10 | 11 |
+
+Forward opening card 29 (deck 3) is the sole forward strict opening agreement. Its later judgment has a doubt and an object disagreement. The intact opening agreement is card 15 (deck 2), with a later subject disagreement and invalid or different link. Reverse cards 26, 60 and 75 and ordinary card 57 are the other opening passes. No panel produced a card passing both stages. Complete per-deck counts and per-card failures are in [reading-results.json](reading-results.json), with each card traceable to the existing manifests and judgments. This audit does not infer any new statement beyond those archived glosses; none had the required continued agreement. Neither exact wording novelty nor novelty of the asserted idea follows from the opening passes.
+
+The matched placebo comparison uses the same 24 items. Forward vs reverse has zero forward-only, zero reverse-only and 24 joint failures; forward vs ordinary has zero forward-only, zero ordinary-only and 24 joint failures. Both exact two-sided sign tests return p = 1. The 18/24 intact sensitivity gate fails. Even the simpler opening test in which each reader can name a different valid bridge yields forward 1, reverse 6, ordinary 3, intact 4, and still zero two-stage passes. This disclosed ambiguity check is descriptive and does not select a different primary rule. No tuning or reading replacements were made.
+
+## Agreement and quality
+
+The graders used the strict shared-statement standard in [judgment.md](../reading-calibration/judgment.md), amended by the bridge-specific requirements in the pilot. Both readers must code C, agree exactly on all six semantic fields, have at least two distinct numbered words in the predicate/subject/object fields, and have an inclusive span intersection at least 3/4 of its union. Both sorters must return Y. In the opening, both bridges must cross position 9 within their stated spans; the primary scoring conservatively requires identical bridge positions. In the continuation, both codes must specify the identical allowed link type and old/new positions, with the new word from 17–24 in both continuation spans and the old word explicitly named by both opening readers in their roles or bridge. This is how the code implements the protocol's requirement that the new clause ties back to the already named first statement. Ambiguous or invalid codes receive no credit. Five C rows in the opening and 28 C rows in the continuation contain faults under these checks, including out-of-span named roles, noncrossing bridges or links to words outside the new part. The faults are listed by card and reader. They remain in the original denominator. The scorer does not change a reader's code to reflect its gloss.
+
+Sorters' exact label agreement is 82/96 (85.4%) opening and 74/96 (77.1%) later. Both voted Y in 65 and 63 cases, respectively. Exact shared-sense voting on its own cannot establish the same predicate, roles, bridge or continuation. The sorter prompt is therefore consistent with its narrow intended function, and even the high positive voting rate cannot make the strict prose gate work.
+
+The archives use masked card IDs and withheld arm labels, plus sorting based on independently shuffled gloss order without exposing grammar codes. Such masking can be checked from the local preparation programs and manifests. Independent language expertise, independent model families, the qualifications in the general calibration plan, session isolation, exposure to original passages, and actual chronological locking are not independently documented by the archived answer files. A quotation or echo is included if the reader marked one, as the specific paired-word pilot requires. These may include loose recognition rather than exact recollection; the reports are neither a memory test nor a source-overlap audit. There is no demonstrated human panel or independent scholar source-reading check here. These are masked reading judgments, not established independent blinded human evidence.
+
+The separately archived machine screen measured vocabulary associations, and cannot open the reserve. Its near window failed real-prose sensitivity (larger family-group p = .0835) and its 100% plant also failed one comparison (p = .2745). Its next window passed real-prose sensitivity (p = .005) and both 100% plant comparisons (p = .001 and .0175), but the observed next-window comparisons were not jointly supported, with larger p = .0495 and .216, both above the machine script’s fixed one-sided .025 threshold. The next-window result is therefore recorded as not supported. This distinction does not provide evidence of sustained linguistic sense and does not fix the failed reading gate.
+
+## Reproduce
+
+From this folder, run `python3 -B grade.py > /tmp/paired-word-reading-results.json` and compare with [reading-results.json](reading-results.json). Only Python 3.9 standard-library modules and the already archived pilot files are used. Input SHA-256 digests and check totals are reported. No raw corpus, reserve data, network, new readings or translation additions enter the scorer. The implementation scores the locked evidence after collection, rather than being an executable frozen before collection; the linked written criteria controlled the interpretation. The complete source of evidence remains the original manifests, PSV judgments, machine report, and pilot key.
