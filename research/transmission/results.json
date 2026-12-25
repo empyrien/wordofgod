@@ -1,0 +1,407 @@
+{
+  "summary": {
+    "census": "candidates_need_reading",
+    "follow_up": "candidates_need_reading",
+    "note": "Candidates are not findings until read. OUT holds coordinates and metadata only."
+  },
+  "self_check": {
+    "samples": 13,
+    "failed": []
+  },
+  "calibration": {
+    "instruction_found": [
+      {
+        "paragraph": 6,
+        "from": 58,
+        "to": 65,
+        "mood": "direction"
+      }
+    ],
+    "expected_paragraph": 6,
+    "at_expected_paragraph": true
+  },
+  "inputs": {
+    "records": 23220,
+    "forms": {
+      "tokens": 8260110,
+      "paragraphs_AB": 41578,
+      "empty_rows": 154,
+      "paragraphs_BB": 28094,
+      "ordinary_dispatch": 3769,
+      "false_friend": 19,
+      "paragraphs_BH": 78882
+    },
+    "paragraph_lengths_against_records_tsv": {
+      "same": 23211,
+      "absent_from_forms": 9
+    },
+    "catalogue_expected": {
+      "rows": 11907,
+      "Recipient": 9210,
+      "Manuscripts": 10318,
+      "Date": 8788,
+      "Title": 379
+    },
+    "catalogue_found": {
+      "rows": 11907,
+      "Recipient": 9210,
+      "Manuscripts": 10318,
+      "Date": 8788,
+      "Title": 379
+    },
+    "manuscript_entries_unread": 2992,
+    "manuscript_forms_unread": [
+      "OSAI I.MMS",
+      "BYC_hand01",
+      "LEID.Or4971?",
+      "CUL.X893.7.B111",
+      "INBA_4002C",
+      "BLIB_Or15729.150c",
+      "BLIB_Or5112",
+      "BLIB_Or5277",
+      "BLIB_Or6887",
+      "BN_5780",
+      "CMB_?",
+      "CMB_F08",
+      "HBH_dalail=DLLS",
+      "INBA38:058c",
+      "LEID.Or4971-5",
+      "PR03.043r-043rx",
+      "ALIB.folder18p001-018",
+      "ALIB.folder18p018-034",
+      "ALIB.folder18p034-047",
+      "ALIB.folder18p047-057"
+    ]
+  },
+  "census": {
+    "by_panel": {
+      "BB": {
+        "carried_other": {
+          "passages": 2,
+          "contexts": 2,
+          "families": 2
+        },
+        "copied": {
+          "passages": 21,
+          "contexts": 21,
+          "families": 15
+        },
+        "copied_and_moved": {
+          "passages": 3,
+          "contexts": 3,
+          "families": 1
+        }
+      },
+      "BH": {
+        "carried_named": {
+          "passages": 14,
+          "contexts": 14,
+          "families": 14
+        },
+        "carried_other": {
+          "passages": 12,
+          "contexts": 11,
+          "families": 11
+        },
+        "copied": {
+          "passages": 42,
+          "contexts": 42,
+          "families": 35
+        },
+        "copied_and_moved": {
+          "passages": 69,
+          "contexts": 66,
+          "families": 61
+        }
+      }
+    },
+    "packet": {
+      "census": 30,
+      "comparison": 10,
+      "follow_up": 4
+    },
+    "top_by_label": {
+      "copied_and_moved": 30
+    },
+    "top_families": 28,
+    "named_writings": {
+      "aqdas": {
+        "passages": 3,
+        "families": 3,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00001"
+        ]
+      },
+      "iqan": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00002"
+        ]
+      },
+      "badi": {
+        "passages": 3,
+        "families": 1,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00004"
+        ]
+      },
+      "hidden_words": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 0,
+        "first_matches": []
+      },
+      "bayan": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 9,
+        "first_matches": [
+          "BB00001",
+          "BB00020",
+          "BB00214",
+          "BB00219",
+          "BB00244"
+        ]
+      },
+      "names": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 0,
+        "first_matches": []
+      },
+      "qayyum": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BB00002",
+          "BH00135"
+        ]
+      },
+      "seven_proofs": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 3,
+        "first_matches": [
+          "BB00015",
+          "BB00066",
+          "BH00132"
+        ]
+      },
+      "sultan": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BH00038",
+          "BH04073"
+        ]
+      },
+      "rais": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BH00260",
+          "BH00269"
+        ]
+      },
+      "haykal": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 6,
+        "first_matches": [
+          "BB00027",
+          "BB00035",
+          "BB00126",
+          "BB00312",
+          "BH00007"
+        ]
+      },
+      "muluk": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BB00686",
+          "BH00021"
+        ]
+      },
+      "burhan": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BH00336",
+          "BH01057"
+        ]
+      },
+      "hikmat": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00223"
+        ]
+      },
+      "dunya": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00238"
+        ]
+      },
+      "bisharat": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 3,
+        "first_matches": [
+          "BH00568",
+          "BH02000",
+          "BH02686"
+        ]
+      },
+      "ishraqat": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00053"
+        ]
+      },
+      "tajalliyat": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00668"
+        ]
+      },
+      "tarazat": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00308"
+        ]
+      },
+      "firdawsiyyih": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00111"
+        ]
+      },
+      "ahd": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00003"
+        ]
+      },
+      "tibb": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH01313"
+        ]
+      },
+      "nasir": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 3,
+        "first_matches": [
+          "BB00067",
+          "BB00191",
+          "BH00049"
+        ]
+      },
+      "ghusn": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00939"
+        ]
+      },
+      "ashab": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00076"
+        ]
+      },
+      "fuad": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH01494"
+        ]
+      },
+      "naqus": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00759"
+        ]
+      },
+      "valleys": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 1,
+        "first_matches": [
+          "BH00047"
+        ]
+      },
+      "ibn_dhib": {
+        "passages": 0,
+        "families": 0,
+        "catalogue_title_matches": 2,
+        "first_matches": [
+          "BH00005",
+          "BH00434"
+        ]
+      }
+    }
+  },
+  "witness_pairs": {},
+  "follow_up": {
+    "target": {
+      "recipient": "Haydar Qabl-i-Ali et al",
+      "date": "",
+      "period": "G-'Akka",
+      "place": "",
+      "manuscripts_read": 1
+    },
+    "passages": {
+      "AB_one_volume_grade2": 2,
+      "BH_khurasan_grade1": 21,
+      "BH_one_volume_grade2": 2
+    },
+    "possible_reports": 2,
+    "possible_report_contexts": 2,
+    "volumes": {
+      "candidates": {
+        "nabil_only_listed_separately": 130,
+        "B_candidates": 352,
+        "A_candidates": 30
+      },
+      "codices_with_both": 37,
+      "index_neighbours_by_status": {
+        "possible": 1
+      },
+      "index_neighbours_expected_if_order_were_random": 3.68
+    }
+  }
+}

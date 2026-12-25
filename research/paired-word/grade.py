@@ -145,7 +145,25 @@ def sign_test(wins, losses):
     return min(1, 2 * sum(comb(n, i) for i in range(min(wins, losses)+1)) / 2**n)
 
 
+def check_rules():
+    """Artificial numbered cases only, with no corpus content."""
+    a = dict(zip(FIELDS, '1 C 1-16 assert n 0 8 11 x 8>11 text -'.split()))
+    assert grade_stage(a, a, ('Y', 'Y'), 16) == []
+    assert 'sense_unconfirmed' in grade_stage(a, a, ('Y', 'U'), 16)
+    altered = dict(a, tie='7>11')
+    assert 'different_bridge' in grade_stage(a, altered, ('Y', 'Y'), 16)
+    assert grade_stage(a, altered, ('Y', 'Y'), 16, exact_bridge=False) == []
+    later = dict(a, span='1-24', pred='19', tie='add:8>19')
+    assert grade_stage(later, later, ('Y', 'Y'), 24, (a,a)) == []
+    wrong = dict(later, tie='add:6>19')
+    assert 'old_link_not_named_by_both_at_opening' in grade_stage(wrong, wrong, ('Y','Y'), 24, (a,a))
+    wrong = dict(later, tie='add:8>16')
+    assert row_faults(wrong, 24) == ['link']
+    assert sign_test(0,0) == 1 and sign_test(6,0) == 0.03125
+
+
 def main():
+    check_rules()
     key = {r['card']: r for r in csv_rows('key.csv')}
     assert len(key) == 96
     items = defaultdict(dict)
