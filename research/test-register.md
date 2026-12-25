@@ -11665,3 +11665,25 @@ Separate the Cambridge example, where matching initials are reported, from a new
 - **18 matches out of 19.** The longest run had 17 names and the second-best turn had five matches. The accompanying Throne Verse matched four places.
 - **Statistical significance** · Known control. 1/19 orientations as full for names, 13/19 for the verse.
 - **Previously known?** Known before this run. The one exception remains unchanged.. Codex and Claude Code, December 2026. Two implementations share the transcription and grammatical parse.
+
+## Two separated verses appear together on one page
+
+An intact reading control brought the first and second verse problem to attention. The poem was recognized before opening the Princeton codex. The three versions in this codex share a transmission history.
+
+### [Are the two rows of BB00675 separated passages of the same poem?](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md)
+
+- **Both located, in the same order.** Each of three versions in the Princeton codex gives both places. The differences in starting positions are 52, 27 and 68 half-line cells. There is a new basmala between the two rows and BB00674.
+- **Statistical significance** · Source comparison. All six placements passed the distance and separation check among 136, 156 and 205 options. None of six word reversals passed. No independence or probability claim.
+- **Previously known?** Both parallels known in print. The manuscript comparison was fixed before opening the leaves. Priority and attribution unresolved.. Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.
+
+### [Do the disputed spellings follow the printed edition?](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md)
+
+- **The prediction failed.** Only the middle version shows جلال at this place, with a reading close to باذخ. Two show جمال. Some dots in the names remain doubtful.
+- **Statistical significance** · Qualitative check. One apparent match with spelling allowances. Full literal agreement across the three versions fails.
+- **Previously known?** Spelling forecast fixed before the Princeton inspection.. Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.
+
+### [Do other inventory paragraphs preserve long passages of the same poem?](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md)
+
+- **Only the known entry qualified.** 492 successive half-line pairs and 492 displaced alternatives against 148,554 paragraphs. The shorter winning windows for line two omit its last word in two versions.
+- **Statistical significance** · Retrieval diagnostic. Six locations, all in BB00675, none in displaced pairs. 4,320 constructed and 1,968 direct comparisons agree with the optimized search.
+- **Previously known?** Follow-up after the two known lines. The first nine-letter filter missed one of them. Coverage and wording limits apply.. Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.

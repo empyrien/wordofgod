@@ -23473,5 +23473,47 @@
         "assessment": "observed"
       }
     ]
+  },
+  {
+    "title": "Two separated verses appear together on one page",
+    "note": "An intact reading control brought the first and second verse problem to attention. The poem was recognized before opening the Princeton codex. The three versions in this codex share a transmission history.",
+    "rows": [
+      {
+        "test": "Are the two rows of BB00675 separated passages of the same poem?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md",
+        "outcome": "Both located, in the same order",
+        "observation": "Each of three versions in the Princeton codex gives both places. The differences in starting positions are 52, 27 and 68 half-line cells. There is a new basmala between the two rows and BB00674.",
+        "significance": "Source comparison",
+        "statistic": "All six placements passed the distance and separation check among 136, 156 and 205 options. None of six word reversals passed. No independence or probability claim.",
+        "prior": "Both parallels known in print. The manuscript comparison was fixed before opening the leaves. Priority and attribution unresolved.",
+        "attribution": "Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do the disputed spellings follow the printed edition?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md",
+        "outcome": "The prediction failed",
+        "observation": "Only the middle version shows جلال at this place, with a reading close to باذخ. Two show جمال. Some dots in the names remain doubtful.",
+        "significance": "Qualitative check",
+        "statistic": "One apparent match with spelling allowances. Full literal agreement across the three versions fails.",
+        "prior": "Spelling forecast fixed before the Princeton inspection.",
+        "attribution": "Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Do other inventory paragraphs preserve long passages of the same poem?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md",
+        "outcome": "Only the known entry qualified",
+        "observation": "492 successive half-line pairs and 492 displaced alternatives against 148,554 paragraphs. The shorter winning windows for line two omit its last word in two versions.",
+        "significance": "Retrieval diagnostic",
+        "statistic": "Six locations, all in BB00675, none in displaced pairs. 4,320 constructed and 1,968 direct comparisons agree with the optimized search.",
+        "prior": "Follow-up after the two known lines. The first nine-letter filter missed one of them. Coverage and wording limits apply.",
+        "attribution": "Codex and Claude Code, December 2026. Computed from approximate model transcriptions, with separate checks of the manuscript images.",
+        "method": "text-links",
+        "assessment": "no-support"
+      }
+    ]
   }
 ]

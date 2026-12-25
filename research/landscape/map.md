@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**285 series · 1,781 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**286 series · 1,784 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 213 |
-| No reliable support | 553 |
+| No reliable support | 555 |
 | Inconclusive | 252 |
 | Could not test | 95 |
 | Reported only | 5 |
-| Observed | 663 |
+| Observed | 664 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -79,6 +79,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [281](../test-register.md#when-a-whole-list-determines-both-ends) | 6 | One of 344 new readings and two reversals passed the first check. A Persian fragment is grammatical in isolation. All 120 arrangements of its five terms give the same last word. | [281.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/lists.md) |
 | [284](../test-register.md#every-opening-with-room-for-six-more-words) | 4 | Of 9,257 numerical paths, 29 had possible endings and 38 rearrangements did too. No full reading survived. | [284.1](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) |
 | [285](../test-register.md#do-radial-letters-select-the-outer-prayer) | 4 | The known name alignment is recovered. Two other rings cannot give eight consecutive matches even with arbitrary cuts and doubtful letters free. | [285.1](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) |
+| [286](../test-register.md#two-separated-verses-appear-together-on-one-page) | 3 | Both lines of BB00675 have precise locations in three versions of the Jaljalūtiyya. The second line has important variants. Why these two, and whether the instruction below refers to them, remain open. | [286.1](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
