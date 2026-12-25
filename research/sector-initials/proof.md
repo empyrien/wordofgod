@@ -9,7 +9,7 @@ The answer is an exact maximum. For each letter ring, the script finds the longe
 - **Prayer.** BB00381 ¶5, with each detached و joined to the next word. The initials follow the saved parse in [initial.tsv](initial.tsv).
 - **Rings.** The first nineteen letters of ¶8, ¶9 and ¶10, in their written order and with their present start.
 - **Spelling.** أ إ آ ا count as one letter, and ى counts as ي. Marks and tatweel are removed.
-- **Guided division.** The sector ends in [placements.json](placements.json), converted to joined units.
+- **Guided division.** The sector ends in [placements.json](../alignments/results/placements.json), converted to joined units.
 
 The words, letters and guided cuts are evidence, as transcribed. The rule that a ring letter should match a word in its own sector is an analogy from the Cambridge design. The bound tests how much that rule depends on the cuts. It does not support the rule itself.
 

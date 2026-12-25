@@ -12,7 +12,7 @@
 
 ## Already seen
 
-- All three letter rows ([bands.tsv](bands.tsv)).
+- All three letter rows ([bands.tsv](https://portlandiator.github.io/PI_browser/?id=BB00381&paragraph=8&lang=original)).
 - The first two words of the outer prayer, لله ملكوت. Under the rule below they begin with ل and م. If both stand in sector 1, they give no match there for ¶8 (ب), ¶9 (و) or ¶10 (ا).
 - Reported totals for the outer band: 91 space-separated units, or 77 with the detached conjunction joined. Sectors range from 1 to 8 words and 3 to 37 letters (`circles.md:64`).
 
@@ -79,7 +79,7 @@ I have not worked out either check.
 
 Look at the ¶8 output first. Find the longest run of consecutive filled sectors, without wrapping. If two runs are equally long, take the earlier.
 
-**If the run is shorter than eight words, stop.** Report the words and gaps, and state that the rule produced no passage. Eight is the threshold already used in [plan.md](plan.md).
+**If the run is shorter than eight words, stop.** Report the words and gaps, and state that the rule produced no passage. Eight is the threshold already used in [plan.md](../unbroken-steps/plan.md).
 
 If it reaches eight, prepare a shuffled packet containing:
 
