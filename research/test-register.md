@@ -11609,3 +11609,31 @@ This proposal uses two recurring expressions in a single work as the only marker
 - **The last of 361 starts does not open another interval.** The alternating formulas occur throughout BB00016, including both at the last entry.
 - **Statistical significance** · Descriptive recovery of known structure. 361 occurrences of each pair and 360 complete intervals between first markers. BB00016 dropped out on overlap with BB00005.
 - **Previously known?** The 361 entries were known and had already been indexed in the project.. Claude Code proposed this study. Codex ran it and audited all the matches, December 2026.
+
+## Every opening with room for six more words
+
+Read the original order and a matched order at every site, including low-scoring ones. The two selections arrive at the same place and have identical continuations.
+
+### [Do unranked cumulative word values produce readable endings more often than matched alternatives?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md)
+
+- **29 possible originals and 38 alternatives.** A blinded screen examined all 9,257 pairs of twelve words. Only 161 different sequences of steps supplied them.
+- **Statistical significance** · No advantage for the original order. 27 original only, 36 rival only and two both. Two-sided sign flip probabilities .314 by site and .50 by supplying family, conditional on exchangeability.
+- **Previously known?** The addresses and some readings had appeared in earlier searches.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Do readers agree on the same thought in the last eight words?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md)
+
+- **No original received two clear readings.** Two further readings of all 65 flagged pairs and extra checks allowed a fragment and required a shared construction across two gaps.
+- **Statistical significance** · Selected follow-up. Four rearrangements received two clear marks. At most two had matching glosses on review. Ordinary prose got two clear votes in 28 of 32 cases.
+- **Previously known?** Flagged set determined before second reading.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Does the rule carry a fragment across six further steps?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md)
+
+- **Neither order worked on any of 22 pairs.** A permissive threshold kept near misses in the comparison. No original or matched rearrangement convinced either reader.
+- **Statistical significance** · Selected continuation check. Both readers rejected all 44. Both accepted 16 of 22 new ordinary excerpts. Unknown language can be harder to recognize.
+- **Previously known?** First judgments fixed before next six words.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+### [Does 30, 30, 5, 1, 30, 1 begin a coherent reading?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md)
+
+- **All 19 exact starts missed.** BB00381 supplied all 81 occurrences within these openings. The near miss at BH00002 ¶29 starts one letter earlier. Its first substantial break precedes the catalogue expansion.
+- **Statistical significance** · Descriptive overlap with earlier searches. Two AI readers disagreed on the grammatical subject. All 35,753 Íqán token forms agreed between PI and the pinned Reference Library edition.
+- **Previously known?** The six steps were the motivating example. No independent manuscript claim.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.

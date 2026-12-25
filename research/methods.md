@@ -1,10 +1,10 @@
 # Which methods have been tested?
 
-The register covers 1773 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1777 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 5 | 83 | 16 | 10 | 0 | 27 |
+| Numerical word positions and shared openings | 5 | 87 | 16 | 10 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 79 | 24 | 2 | 0 | 44 |
 | Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
@@ -209,6 +209,14 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **No reliable support.** [Does a different source supply the same Persian words and a new continuation?](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/restart.md) The four searches return to one location. The search allows every occurrence of each normalized word in the Íqán. A second program checked the original archives. All matches recover the same preceding start at BH10307 paragraph 2 word 2. Exhaustive lookup of internal distances for four previously observed strings. 12,311 BB and BH records outside the destination family, 6,120,224 words. One whole-word match for each of five, six, seven and nine words. No individual-letter match and no new continuation.
 
 - **No reliable support.** [Can both grammatical joins be defended independently?](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) Two originals and two reversals passed both cuts. The answer could take the verb for rising, but neither fresh reader endorsed the next transition clearly. Follow-up after knowing the first votes. All 21 BH cases assessed in three conditions. Of the two originals with four favorable judgments, the readers attached one adjunct differently. Twenty intact controls passed.
+
+- **No reliable support.** [Do unranked cumulative word values produce readable endings more often than matched alternatives?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) 29 possible originals and 38 alternatives. A blinded screen examined all 9,257 pairs of twelve words. Only 161 different sequences of steps supplied them. No advantage for the original order. 27 original only, 36 rival only and two both. Two-sided sign flip probabilities .314 by site and .50 by supplying family, conditional on exchangeability.
+
+- **No reliable support.** [Do readers agree on the same thought in the last eight words?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) No original received two clear readings. Two further readings of all 65 flagged pairs and extra checks allowed a fragment and required a shared construction across two gaps. Selected follow-up. Four rearrangements received two clear marks. At most two had matching glosses on review. Ordinary prose got two clear votes in 28 of 32 cases.
+
+- **No reliable support.** [Does the rule carry a fragment across six further steps?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) Neither order worked on any of 22 pairs. A permissive threshold kept near misses in the comparison. No original or matched rearrangement convinced either reader. Selected continuation check. Both readers rejected all 44. Both accepted 16 of 22 new ordinary excerpts. Unknown language can be harder to recognize.
+
+- **No reliable support.** [Does 30, 30, 5, 1, 30, 1 begin a coherent reading?](https://github.com/empyrien/wordofgod/blob/f8bb35e8d3d2405565012268337c7d1bb8b79151/research/unbroken-steps/README.md) All 19 exact starts missed. BB00381 supplied all 81 occurrences within these openings. The near miss at BH00002 ¶29 starts one letter earlier. Its first substantial break precedes the catalogue expansion. Descriptive overlap with earlier searches. Two AI readers disagreed on the grammatical subject. All 35,753 Íqán token forms agreed between PI and the pinned Reference Library edition.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
