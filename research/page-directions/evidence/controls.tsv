@@ -1,0 +1,14 @@
+label	polarity	expected_type	observed_types	n_candidates	pass
+pos_color_margin	pos	margin	margin	1	yes
+pos_shape_center	pos	shape_center	shape_center	1	yes
+pos_interlinear	pos	interlinear	interlinear	1	yes
+pos_facing	pos	facing	facing	1	yes
+pos_gold_haykal	pos	shape_center	shape_center	1	yes
+pos_persian	pos	margin	margin	1	yes
+pos_color_only	pos	color	color	1	yes
+neg_red_wine	neg	-	-	0	yes
+neg_red_dawn	neg	-	-	0	yes
+neg_white_face	neg	-	-	0	yes
+neg_write_no_layout	neg	-	-	0	yes
+neg_shape_no_write	neg	-	-	0	yes
+neg_red_pen	neg	-	-	0	yes
