@@ -629,7 +629,7 @@ def main():
     cards, sizes = draw(hits, works)
     deck, key = packets(cards, sizes, works)
 
-    known = json.loads(Path(__file__).with_name("summary.json").read_text(encoding="utf-8"))
+    known = json.loads((Path(__file__).resolve().parent.parent / "spelling-check" / "summary.json").read_text(encoding="utf-8"))
     earlier = known["written-numbers"]["stages"]["letters"]
     as_run = report["first design"]["as run"]
     summary = {
