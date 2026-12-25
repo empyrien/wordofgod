@@ -1,0 +1,3397 @@
+{
+ "note": "Phrase support only. No reading or grammatical judgment. See design.md.",
+ "settings": {
+  "salt": "joincontrol/orders/v1",
+  "reference_splits": [
+   "0",
+   "2",
+   "4"
+  ],
+  "test_splits": [
+   "1",
+   "3"
+  ],
+  "words_per_piece": 4,
+  "opening_pieces": 4,
+  "all_pieces": 6,
+  "max_piece_families": 3,
+  "copy_words_each_side": 3,
+  "min_families": 2,
+  "primary_phrase_words": 3,
+  "min_blocks": 20
+ },
+ "inputs_sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb"
+ },
+ "counts": {
+  "blocks": 627,
+  "dropped_common_piece": 2945,
+  "dropped_copied_join": 290,
+  "dropped_repeated_piece": 6,
+  "dropped_shared_piece": 16,
+  "exchanged_joins_copied": 0,
+  "passages_drawn": 7041,
+  "passages_kept": 3784,
+  "passages_left_over": 22,
+  "phrases_sought": 628865,
+  "records_read": 23220,
+  "reference_families": 13886,
+  "reference_records": 14053,
+  "reference_words": 4808986,
+  "test_works": 7149
+ },
+ "chance_top_share": 0.041667,
+ "primary_written_above_exchanged_in_both_splits": true,
+ "secondary_written_above_best_of_24_in_both_splits": true,
+ "splits": {
+  "1": {
+   "BH+BB": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 92,
+        "mean": 0.358696,
+        "low": 0.314989,
+        "high": 0.402402,
+        "blocks_up": 81,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 92,
+        "mean": 0.179348,
+        "low": 0.131122,
+        "high": 0.227574,
+        "blocks_up": 61,
+        "blocks_down": 12,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 92,
+        "mean": 0.345356,
+        "low": 0.304583,
+        "high": 0.386128,
+        "blocks_up": 84,
+        "blocks_down": 4,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 552,
+       "fixed_order_supported": 210,
+       "some_order_supported": 303,
+       "supported_orders_histogram": {
+        "0": 249,
+        "1": 122,
+        "2": 61,
+        "3": 19,
+        "4": 34,
+        "5": 15,
+        "6": 10,
+        "7": 4,
+        "8": 14,
+        "10": 6,
+        "12": 10,
+        "14": 3,
+        "18": 4,
+        "24": 1
+       },
+       "supported_orders_mean": 1.865942,
+       "mean_if_joins_independent_at_pooled_rate": 1.681959,
+       "mean_if_each_sets_joins_placed_at_random": 2.258103,
+       "some_order_rate_if_joins_independent": 0.635823,
+       "directed_join_rate": 0.412289,
+       "independent_orders_equivalent_to_24": 4.155623,
+       "fixed_join_rates": [
+        0.672101,
+        0.730072,
+        0.71558
+       ],
+       "product_of_fixed_join_rates": 0.351123,
+       "both_later_joins_supported": 282,
+       "fixed_order_and_later_supported": 117
+      },
+      "exchanged": {
+       "sets": 552,
+       "fixed_order_supported": 12,
+       "some_order_supported": 111,
+       "supported_orders_histogram": {
+        "0": 441,
+        "1": 42,
+        "2": 36,
+        "3": 8,
+        "4": 9,
+        "5": 3,
+        "6": 5,
+        "7": 1,
+        "8": 6,
+        "14": 1
+       },
+       "supported_orders_mean": 0.521739,
+       "mean_if_joins_independent_at_pooled_rate": 0.617008,
+       "mean_if_each_sets_joins_placed_at_random": 0.973123,
+       "some_order_rate_if_joins_independent": 0.345181,
+       "directed_join_rate": 0.295139,
+       "independent_orders_equivalent_to_24": 5.953602,
+       "fixed_join_rates": [
+        0.291667,
+        0.304348,
+        0.29529
+       ],
+       "product_of_fixed_join_rates": 0.026212,
+       "both_later_joins_supported": 50,
+       "fixed_order_and_later_supported": 1
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 92,
+        "mean": 0.112319,
+        "low": 0.085078,
+        "high": 0.139559,
+        "blocks_up": 46,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 92,
+        "mean": 0.106884,
+        "low": 0.081347,
+        "high": 0.132421,
+        "blocks_up": 46,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 92,
+        "mean": 0.110837,
+        "low": 0.083694,
+        "high": 0.13798,
+        "blocks_up": 46,
+        "blocks_down": 2,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 552,
+       "fixed_order_supported": 62,
+       "some_order_supported": 78,
+       "supported_orders_histogram": {
+        "0": 474,
+        "1": 57,
+        "2": 10,
+        "4": 6,
+        "5": 4,
+        "6": 1
+       },
+       "supported_orders_mean": 0.230072,
+       "mean_if_joins_independent_at_pooled_rate": 0.123956,
+       "mean_if_each_sets_joins_placed_at_random": 0.194269,
+       "some_order_rate_if_joins_independent": 0.095552,
+       "directed_join_rate": 0.172856,
+       "independent_orders_equivalent_to_24": 10.069961,
+       "fixed_join_rates": [
+        0.403986,
+        0.460145,
+        0.440217
+       ],
+       "product_of_fixed_join_rates": 0.081833,
+       "both_later_joins_supported": 118,
+       "fixed_order_and_later_supported": 24
+      },
+      "exchanged": {
+       "sets": 552,
+       "fixed_order_supported": 0,
+       "some_order_supported": 3,
+       "supported_orders_histogram": {
+        "0": 549,
+        "1": 1,
+        "2": 2
+       },
+       "supported_orders_mean": 0.009058,
+       "mean_if_joins_independent_at_pooled_rate": 0.010762,
+       "mean_if_each_sets_joins_placed_at_random": 0.024704,
+       "some_order_rate_if_joins_independent": 0.009892,
+       "directed_join_rate": 0.07654,
+       "independent_orders_equivalent_to_24": 13.395711,
+       "fixed_join_rates": [
+        0.065217,
+        0.063406,
+        0.086957
+       ],
+       "product_of_fixed_join_rates": 0.00036,
+       "both_later_joins_supported": 5,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 92,
+        "mean": 0.018116,
+        "low": 0.007457,
+        "high": 0.028775,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 92,
+        "mean": 0.018116,
+        "low": 0.007457,
+        "high": 0.028775,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 92,
+        "mean": 0.018116,
+        "low": 0.007457,
+        "high": 0.028775,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       }
+      },
+      "written": {
+       "sets": 552,
+       "fixed_order_supported": 10,
+       "some_order_supported": 11,
+       "supported_orders_histogram": {
+        "0": 541,
+        "1": 10,
+        "2": 1
+       },
+       "supported_orders_mean": 0.021739,
+       "mean_if_joins_independent_at_pooled_rate": 0.005012,
+       "mean_if_each_sets_joins_placed_at_random": 0.012648,
+       "some_order_rate_if_joins_independent": 0.004717,
+       "directed_join_rate": 0.05933,
+       "independent_orders_equivalent_to_24": 20.943038,
+       "fixed_join_rates": [
+        0.177536,
+        0.190217,
+        0.197464
+       ],
+       "product_of_fixed_join_rates": 0.006668,
+       "both_later_joins_supported": 19,
+       "fixed_order_and_later_supported": 1
+      },
+      "exchanged": {
+       "sets": 552,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 552
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 4.1e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.000198,
+       "some_order_rate_if_joins_independent": 4e-05,
+       "directed_join_rate": 0.011926,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.007246,
+        0.009058,
+        0.009058
+       ],
+       "product_of_fixed_join_rates": 1e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 192,
+     "pairs_at_most_with_no_crossing_phrase": 22
+    },
+    "fixed_order_top_share_written": 0.3695,
+    "fixed_order_top_share_exchanged": 0.036828
+   },
+   "BH ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 55,
+        "mean": 0.40303,
+        "low": 0.346998,
+        "high": 0.459062,
+        "blocks_up": 50,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 55,
+        "mean": 0.215152,
+        "low": 0.14858,
+        "high": 0.281723,
+        "blocks_up": 41,
+        "blocks_down": 6,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 55,
+        "mean": 0.387879,
+        "low": 0.333318,
+        "high": 0.44244,
+        "blocks_up": 50,
+        "blocks_down": 3,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 330,
+       "fixed_order_supported": 139,
+       "some_order_supported": 192,
+       "supported_orders_histogram": {
+        "0": 138,
+        "1": 86,
+        "2": 35,
+        "3": 9,
+        "4": 23,
+        "5": 9,
+        "6": 5,
+        "7": 3,
+        "8": 9,
+        "10": 4,
+        "12": 3,
+        "14": 2,
+        "18": 3,
+        "24": 1
+       },
+       "supported_orders_mean": 1.893939,
+       "mean_if_joins_independent_at_pooled_rate": 1.748768,
+       "mean_if_each_sets_joins_placed_at_random": 2.244628,
+       "some_order_rate_if_joins_independent": 0.64819,
+       "directed_join_rate": 0.417677,
+       "independent_orders_equivalent_to_24": 4.074053,
+       "fixed_join_rates": [
+        0.69697,
+        0.775758,
+        0.742424
+       ],
+       "product_of_fixed_join_rates": 0.401414,
+       "both_later_joins_supported": 183,
+       "fixed_order_and_later_supported": 81
+      },
+      "exchanged": {
+       "sets": 330,
+       "fixed_order_supported": 6,
+       "some_order_supported": 68,
+       "supported_orders_histogram": {
+        "0": 262,
+        "1": 26,
+        "2": 21,
+        "3": 7,
+        "4": 5,
+        "5": 2,
+        "6": 2,
+        "7": 1,
+        "8": 4
+       },
+       "supported_orders_mean": 0.515152,
+       "mean_if_joins_independent_at_pooled_rate": 0.664502,
+       "mean_if_each_sets_joins_placed_at_random": 0.985124,
+       "some_order_rate_if_joins_independent": 0.363493,
+       "directed_join_rate": 0.302525,
+       "independent_orders_equivalent_to_24": 6.73913,
+       "fixed_join_rates": [
+        0.293939,
+        0.315152,
+        0.306061
+       ],
+       "product_of_fixed_join_rates": 0.028352,
+       "both_later_joins_supported": 24,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 55,
+        "mean": 0.154545,
+        "low": 0.116773,
+        "high": 0.192318,
+        "blocks_up": 36,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 55,
+        "mean": 0.148485,
+        "low": 0.112848,
+        "high": 0.184121,
+        "blocks_up": 36,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 55,
+        "mean": 0.153168,
+        "low": 0.115402,
+        "high": 0.190934,
+        "blocks_up": 36,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 330,
+       "fixed_order_supported": 51,
+       "some_order_supported": 60,
+       "supported_orders_histogram": {
+        "0": 270,
+        "1": 45,
+        "2": 7,
+        "4": 5,
+        "5": 3
+       },
+       "supported_orders_mean": 0.284848,
+       "mean_if_joins_independent_at_pooled_rate": 0.157246,
+       "mean_if_each_sets_joins_placed_at_random": 0.204628,
+       "some_order_rate_if_joins_independent": 0.117385,
+       "directed_join_rate": 0.187121,
+       "independent_orders_equivalent_to_24": 11.078309,
+       "fixed_join_rates": [
+        0.463636,
+        0.518182,
+        0.506061
+       ],
+       "product_of_fixed_join_rates": 0.12158,
+       "both_later_joins_supported": 87,
+       "fixed_order_and_later_supported": 20
+      },
+      "exchanged": {
+       "sets": 330,
+       "fixed_order_supported": 0,
+       "some_order_supported": 2,
+       "supported_orders_histogram": {
+        "0": 328,
+        "1": 1,
+        "2": 1
+       },
+       "supported_orders_mean": 0.009091,
+       "mean_if_joins_independent_at_pooled_rate": 0.011965,
+       "mean_if_each_sets_joins_placed_at_random": 0.023802,
+       "some_order_rate_if_joins_independent": 0.010954,
+       "directed_join_rate": 0.079293,
+       "independent_orders_equivalent_to_24": 14.473492,
+       "fixed_join_rates": [
+        0.057576,
+        0.066667,
+        0.081818
+       ],
+       "product_of_fixed_join_rates": 0.000314,
+       "both_later_joins_supported": 2,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 55,
+        "mean": 0.027273,
+        "low": 0.010827,
+        "high": 0.043718,
+        "blocks_up": 9,
+        "blocks_down": 0,
+        "sign_p": 0.003906
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 55,
+        "mean": 0.027273,
+        "low": 0.010827,
+        "high": 0.043718,
+        "blocks_up": 9,
+        "blocks_down": 0,
+        "sign_p": 0.003906
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 55,
+        "mean": 0.027273,
+        "low": 0.010827,
+        "high": 0.043718,
+        "blocks_up": 9,
+        "blocks_down": 0,
+        "sign_p": 0.003906
+       }
+      },
+      "written": {
+       "sets": 330,
+       "fixed_order_supported": 9,
+       "some_order_supported": 10,
+       "supported_orders_histogram": {
+        "0": 320,
+        "1": 9,
+        "2": 1
+       },
+       "supported_orders_mean": 0.033333,
+       "mean_if_joins_independent_at_pooled_rate": 0.009329,
+       "mean_if_each_sets_joins_placed_at_random": 0.019504,
+       "some_order_rate_if_joins_independent": 0.008618,
+       "directed_join_rate": 0.07298,
+       "independent_orders_equivalent_to_24": 20.868074,
+       "fixed_join_rates": [
+        0.218182,
+        0.245455,
+        0.233333
+       ],
+       "product_of_fixed_join_rates": 0.012496,
+       "both_later_joins_supported": 18,
+       "fixed_order_and_later_supported": 1
+      },
+      "exchanged": {
+       "sets": 330,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 330
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 6.8e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.000331,
+       "some_order_rate_if_joins_independent": 6.7e-05,
+       "directed_join_rate": 0.014141,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.012121,
+        0.012121,
+        0.012121
+       ],
+       "product_of_fixed_join_rates": 2e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 94,
+     "pairs_at_most_with_no_crossing_phrase": 11
+    },
+    "fixed_order_top_share_written": 0.421928,
+    "fixed_order_top_share_exchanged": 0.037899
+   },
+   "BH fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 26,
+        "mean": 0.339744,
+        "low": 0.261846,
+        "high": 0.417641,
+        "blocks_up": 23,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 26,
+        "mean": 0.153846,
+        "low": 0.079304,
+        "high": 0.228388,
+        "blocks_up": 16,
+        "blocks_down": 3,
+        "sign_p": 0.004425
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 26,
+        "mean": 0.329837,
+        "low": 0.267103,
+        "high": 0.39257,
+        "blocks_up": 25,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 156,
+       "fixed_order_supported": 57,
+       "some_order_supported": 84,
+       "supported_orders_histogram": {
+        "0": 72,
+        "1": 33,
+        "2": 16,
+        "3": 7,
+        "4": 8,
+        "5": 4,
+        "6": 5,
+        "7": 1,
+        "8": 5,
+        "12": 4,
+        "14": 1
+       },
+       "supported_orders_mean": 1.775641,
+       "mean_if_joins_independent_at_pooled_rate": 1.696354,
+       "mean_if_each_sets_joins_placed_at_random": 2.235664,
+       "some_order_rate_if_joins_independent": 0.63853,
+       "directed_join_rate": 0.413462,
+       "independent_orders_equivalent_to_24": 5.057849,
+       "fixed_join_rates": [
+        0.666667,
+        0.685897,
+        0.730769
+       ],
+       "product_of_fixed_join_rates": 0.334155,
+       "both_later_joins_supported": 79,
+       "fixed_order_and_later_supported": 33
+      },
+      "exchanged": {
+       "sets": 156,
+       "fixed_order_supported": 4,
+       "some_order_supported": 33,
+       "supported_orders_histogram": {
+        "0": 123,
+        "1": 12,
+        "2": 11,
+        "3": 1,
+        "4": 3,
+        "5": 1,
+        "6": 3,
+        "8": 1,
+        "14": 1
+       },
+       "supported_orders_mean": 0.602564,
+       "mean_if_joins_independent_at_pooled_rate": 0.585724,
+       "mean_if_each_sets_joins_placed_at_random": 1.039161,
+       "some_order_rate_if_joins_independent": 0.332712,
+       "directed_join_rate": 0.290064,
+       "independent_orders_equivalent_to_24": 4.894437,
+       "fixed_join_rates": [
+        0.307692,
+        0.294872,
+        0.307692
+       ],
+       "product_of_fixed_join_rates": 0.027917,
+       "both_later_joins_supported": 18,
+       "fixed_order_and_later_supported": 1
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 26,
+        "mean": 0.057692,
+        "low": 0.021714,
+        "high": 0.09367,
+        "blocks_up": 8,
+        "blocks_down": 0,
+        "sign_p": 0.007812
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 26,
+        "mean": 0.051282,
+        "low": 0.021128,
+        "high": 0.081436,
+        "blocks_up": 8,
+        "blocks_down": 0,
+        "sign_p": 0.007812
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 26,
+        "mean": 0.055361,
+        "low": 0.020342,
+        "high": 0.090381,
+        "blocks_up": 8,
+        "blocks_down": 1,
+        "sign_p": 0.039062
+       }
+      },
+      "written": {
+       "sets": 156,
+       "fixed_order_supported": 9,
+       "some_order_supported": 16,
+       "supported_orders_histogram": {
+        "0": 140,
+        "1": 11,
+        "2": 3,
+        "5": 1,
+        "6": 1
+       },
+       "supported_orders_mean": 0.179487,
+       "mean_if_joins_independent_at_pooled_rate": 0.110046,
+       "mean_if_each_sets_joins_placed_at_random": 0.233566,
+       "some_order_rate_if_joins_independent": 0.086078,
+       "directed_join_rate": 0.166132,
+       "independent_orders_equivalent_to_24": 8.445455,
+       "fixed_join_rates": [
+        0.352564,
+        0.429487,
+        0.391026
+       ],
+       "product_of_fixed_join_rates": 0.05921,
+       "both_later_joins_supported": 24,
+       "fixed_order_and_later_supported": 4
+      },
+      "exchanged": {
+       "sets": 156,
+       "fixed_order_supported": 0,
+       "some_order_supported": 1,
+       "supported_orders_histogram": {
+        "0": 155,
+        "2": 1
+       },
+       "supported_orders_mean": 0.012821,
+       "mean_if_joins_independent_at_pooled_rate": 0.011386,
+       "mean_if_each_sets_joins_placed_at_random": 0.026573,
+       "some_order_rate_if_joins_independent": 0.010443,
+       "directed_join_rate": 0.077991,
+       "independent_orders_equivalent_to_24": 12.070968,
+       "fixed_join_rates": [
+        0.076923,
+        0.064103,
+        0.115385
+       ],
+       "product_of_fixed_join_rates": 0.000569,
+       "both_later_joins_supported": 2,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 26,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 26,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 26,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": {
+       "sets": 156,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 156
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.002409,
+       "mean_if_each_sets_joins_placed_at_random": 0.002797,
+       "some_order_rate_if_joins_independent": 0.002303,
+       "directed_join_rate": 0.046474,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.141026,
+        0.121795,
+        0.173077
+       ],
+       "product_of_fixed_join_rates": 0.002973,
+       "both_later_joins_supported": 1,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 156,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 156
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 2.1e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 2.1e-05,
+       "directed_join_rate": 0.009615,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.0,
+        0.00641,
+        0.00641
+       ],
+       "product_of_fixed_join_rates": 0.0,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 65,
+     "pairs_at_most_with_no_crossing_phrase": 5
+    },
+    "fixed_order_top_share_written": 0.331232,
+    "fixed_order_top_share_exchanged": 0.033048
+   },
+   "BB ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.181818,
+        "low": 0.088852,
+        "high": 0.274784,
+        "blocks_up": 8,
+        "blocks_down": 0,
+        "sign_p": 0.007812
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.060606,
+        "low": -0.066086,
+        "high": 0.187298,
+        "blocks_up": 4,
+        "blocks_down": 3,
+        "sign_p": 1.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.169421,
+        "low": 0.083929,
+        "high": 0.254914,
+        "blocks_up": 9,
+        "blocks_down": 1,
+        "sign_p": 0.021484
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 14,
+       "some_order_supported": 27,
+       "supported_orders_histogram": {
+        "0": 39,
+        "1": 3,
+        "2": 10,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "10": 2,
+        "12": 3,
+        "18": 1
+       },
+       "supported_orders_mean": 1.939394,
+       "mean_if_joins_independent_at_pooled_rate": 1.34389,
+       "mean_if_each_sets_joins_placed_at_random": 2.378512,
+       "some_order_rate_if_joins_independent": 0.564931,
+       "directed_join_rate": 0.382576,
+       "independent_orders_equivalent_to_24": 3.22436,
+       "fixed_join_rates": [
+        0.560606,
+        0.606061,
+        0.545455
+       ],
+       "product_of_fixed_join_rates": 0.185324,
+       "both_later_joins_supported": 20,
+       "fixed_order_and_later_supported": 3
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 2,
+       "some_order_supported": 10,
+       "supported_orders_histogram": {
+        "0": 56,
+        "1": 4,
+        "2": 4,
+        "4": 1,
+        "8": 1
+       },
+       "supported_orders_mean": 0.363636,
+       "mean_if_joins_independent_at_pooled_rate": 0.473453,
+       "mean_if_each_sets_joins_placed_at_random": 0.757025,
+       "some_order_rate_if_joins_independent": 0.285034,
+       "directed_join_rate": 0.270202,
+       "independent_orders_equivalent_to_24": 6.215139,
+       "fixed_join_rates": [
+        0.242424,
+        0.272727,
+        0.212121
+       ],
+       "product_of_fixed_join_rates": 0.014025,
+       "both_later_joins_supported": 8,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.030303,
+        "low": -0.00954,
+        "high": 0.070146,
+        "blocks_up": 2,
+        "blocks_down": 0,
+        "sign_p": 0.5
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.030303,
+        "low": -0.00954,
+        "high": 0.070146,
+        "blocks_up": 2,
+        "blocks_down": 0,
+        "sign_p": 0.5
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.030303,
+        "low": -0.00954,
+        "high": 0.070146,
+        "blocks_up": 2,
+        "blocks_down": 0,
+        "sign_p": 0.5
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 2,
+       "some_order_supported": 2,
+       "supported_orders_histogram": {
+        "0": 64,
+        "1": 1,
+        "4": 1
+       },
+       "supported_orders_mean": 0.075758,
+       "mean_if_joins_independent_at_pooled_rate": 0.038858,
+       "mean_if_each_sets_joins_placed_at_random": 0.049587,
+       "some_order_rate_if_joins_independent": 0.033445,
+       "directed_join_rate": 0.117424,
+       "independent_orders_equivalent_to_24": 7.196901,
+       "fixed_join_rates": [
+        0.227273,
+        0.242424,
+        0.227273
+       ],
+       "product_of_fixed_join_rates": 0.012522,
+       "both_later_joins_supported": 7,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 66
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.005016,
+       "mean_if_each_sets_joins_placed_at_random": 0.024793,
+       "some_order_rate_if_joins_independent": 0.00472,
+       "directed_join_rate": 0.059343,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.075758,
+        0.045455,
+        0.045455
+       ],
+       "product_of_fixed_join_rates": 0.000157,
+       "both_later_joins_supported": 1,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.015152,
+        "low": -0.014545,
+        "high": 0.044848,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.015152,
+        "low": -0.014545,
+        "high": 0.044848,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.015152,
+        "low": -0.014545,
+        "high": 0.044848,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 1,
+       "some_order_supported": 1,
+       "supported_orders_histogram": {
+        "0": 65,
+        "1": 1
+       },
+       "supported_orders_mean": 0.015152,
+       "mean_if_joins_independent_at_pooled_rate": 0.000237,
+       "mean_if_each_sets_joins_placed_at_random": 0.001653,
+       "some_order_rate_if_joins_independent": 0.000233,
+       "directed_join_rate": 0.021465,
+       "independent_orders_equivalent_to_24": 24.353846,
+       "fixed_join_rates": [
+        0.060606,
+        0.075758,
+        0.075758
+       ],
+       "product_of_fixed_join_rates": 0.000348,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 66
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 6e-06,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 6e-06,
+       "directed_join_rate": 0.006313,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "product_of_fixed_join_rates": 0.0,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 33,
+     "pairs_at_most_with_no_crossing_phrase": 6
+    },
+    "fixed_order_top_share_written": 0.197811,
+    "fixed_order_top_share_exchanged": 0.040404
+   },
+   "BB fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 0,
+     "pairs_at_most_with_no_crossing_phrase": 0
+    },
+    "fixed_order_top_share_written": null,
+    "fixed_order_top_share_exchanged": null
+   },
+   "AB ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 31,
+        "mean": 0.11828,
+        "low": 0.065381,
+        "high": 0.171178,
+        "blocks_up": 20,
+        "blocks_down": 2,
+        "sign_p": 0.000121
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 31,
+        "mean": 0.016129,
+        "low": -0.053876,
+        "high": 0.086134,
+        "blocks_up": 13,
+        "blocks_down": 10,
+        "sign_p": 0.677639
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 31,
+        "mean": 0.132942,
+        "low": 0.08645,
+        "high": 0.179435,
+        "blocks_up": 21,
+        "blocks_down": 5,
+        "sign_p": 0.002494
+       }
+      },
+      "written": {
+       "sets": 186,
+       "fixed_order_supported": 29,
+       "some_order_supported": 59,
+       "supported_orders_histogram": {
+        "0": 127,
+        "1": 23,
+        "2": 16,
+        "3": 2,
+        "4": 5,
+        "5": 2,
+        "6": 4,
+        "8": 2,
+        "12": 4,
+        "18": 1
+       },
+       "supported_orders_mean": 1.05914,
+       "mean_if_joins_independent_at_pooled_rate": 0.885309,
+       "mean_if_each_sets_joins_placed_at_random": 1.487977,
+       "some_order_rate_if_joins_independent": 0.440079,
+       "directed_join_rate": 0.332885,
+       "independent_orders_equivalent_to_24": 3.771312,
+       "fixed_join_rates": [
+        0.516129,
+        0.510753,
+        0.5
+       ],
+       "product_of_fixed_join_rates": 0.131807,
+       "both_later_joins_supported": 57,
+       "fixed_order_and_later_supported": 10
+      },
+      "exchanged": {
+       "sets": 186,
+       "fixed_order_supported": 7,
+       "some_order_supported": 26,
+       "supported_orders_histogram": {
+        "0": 160,
+        "1": 9,
+        "2": 7,
+        "4": 5,
+        "6": 2,
+        "8": 2,
+        "12": 1
+       },
+       "supported_orders_mean": 0.446237,
+       "mean_if_joins_independent_at_pooled_rate": 0.414626,
+       "mean_if_each_sets_joins_placed_at_random": 0.891496,
+       "some_order_rate_if_joins_independent": 0.258005,
+       "directed_join_rate": 0.258513,
+       "independent_orders_equivalent_to_24": 4.61117,
+       "fixed_join_rates": [
+        0.247312,
+        0.268817,
+        0.204301
+       ],
+       "product_of_fixed_join_rates": 0.013582,
+       "both_later_joins_supported": 16,
+       "fixed_order_and_later_supported": 1
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 31,
+        "mean": 0.032258,
+        "low": 0.008695,
+        "high": 0.055821,
+        "blocks_up": 6,
+        "blocks_down": 0,
+        "sign_p": 0.03125
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 31,
+        "mean": 0.026882,
+        "low": 0.000223,
+        "high": 0.05354,
+        "blocks_up": 6,
+        "blocks_down": 1,
+        "sign_p": 0.125
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 31,
+        "mean": 0.031769,
+        "low": 0.008102,
+        "high": 0.055437,
+        "blocks_up": 6,
+        "blocks_down": 1,
+        "sign_p": 0.125
+       }
+      },
+      "written": {
+       "sets": 186,
+       "fixed_order_supported": 6,
+       "some_order_supported": 8,
+       "supported_orders_histogram": {
+        "0": 178,
+        "1": 5,
+        "2": 3
+       },
+       "supported_orders_mean": 0.05914,
+       "mean_if_joins_independent_at_pooled_rate": 0.03537,
+       "mean_if_each_sets_joins_placed_at_random": 0.086217,
+       "some_order_rate_if_joins_independent": 0.030637,
+       "directed_join_rate": 0.113799,
+       "independent_orders_equivalent_to_24": 16.10753,
+       "fixed_join_rates": [
+        0.284946,
+        0.274194,
+        0.241935
+       ],
+       "product_of_fixed_join_rates": 0.018903,
+       "both_later_joins_supported": 18,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 186,
+       "fixed_order_supported": 0,
+       "some_order_supported": 1,
+       "supported_orders_histogram": {
+        "0": 185,
+        "1": 1
+       },
+       "supported_orders_mean": 0.005376,
+       "mean_if_joins_independent_at_pooled_rate": 0.005193,
+       "mean_if_each_sets_joins_placed_at_random": 0.018182,
+       "some_order_rate_if_joins_independent": 0.004883,
+       "directed_join_rate": 0.060036,
+       "independent_orders_equivalent_to_24": 24.124324,
+       "fixed_join_rates": [
+        0.069892,
+        0.069892,
+        0.032258
+       ],
+       "product_of_fixed_join_rates": 0.000158,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 31,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 31,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 31,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": {
+       "sets": 186,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 186
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.000875,
+       "mean_if_each_sets_joins_placed_at_random": 0.012317,
+       "some_order_rate_if_joins_independent": 0.000849,
+       "directed_join_rate": 0.033154,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.107527,
+        0.096774,
+        0.064516
+       ],
+       "product_of_fixed_join_rates": 0.000671,
+       "both_later_joins_supported": 2,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 186,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 186
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 3.4e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.001173,
+       "some_order_rate_if_joins_independent": 3.3e-05,
+       "directed_join_rate": 0.011201,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.005376,
+        0.016129,
+        0.005376
+       ],
+       "product_of_fixed_join_rates": 0.0,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 99,
+     "pairs_at_most_with_no_crossing_phrase": 30
+    },
+    "fixed_order_top_share_written": 0.188501,
+    "fixed_order_top_share_exchanged": 0.039755
+   },
+   "AB fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 190,
+        "mean": 0.238596,
+        "low": 0.215048,
+        "high": 0.262145,
+        "blocks_up": 157,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 190,
+        "mean": 0.035088,
+        "low": 0.006784,
+        "high": 0.063391,
+        "blocks_up": 76,
+        "blocks_down": 50,
+        "sign_p": 0.025543
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 190,
+        "mean": 0.237081,
+        "low": 0.213736,
+        "high": 0.260426,
+        "blocks_up": 163,
+        "blocks_down": 16,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 1140,
+       "fixed_order_supported": 304,
+       "some_order_supported": 561,
+       "supported_orders_histogram": {
+        "0": 579,
+        "1": 214,
+        "2": 126,
+        "3": 39,
+        "4": 69,
+        "5": 19,
+        "6": 30,
+        "7": 5,
+        "8": 30,
+        "10": 10,
+        "11": 1,
+        "12": 11,
+        "14": 1,
+        "18": 5,
+        "24": 1
+       },
+       "supported_orders_mean": 1.561404,
+       "mean_if_joins_independent_at_pooled_rate": 1.562253,
+       "mean_if_each_sets_joins_placed_at_random": 2.052057,
+       "some_order_rate_if_joins_independent": 0.612389,
+       "directed_join_rate": 0.402266,
+       "independent_orders_equivalent_to_24": 4.864469,
+       "fixed_join_rates": [
+        0.631579,
+        0.619298,
+        0.652632
+       ],
+       "product_of_fixed_join_rates": 0.255268,
+       "both_later_joins_supported": 460,
+       "fixed_order_and_later_supported": 137
+      },
+      "exchanged": {
+       "sets": 1140,
+       "fixed_order_supported": 32,
+       "some_order_supported": 264,
+       "supported_orders_histogram": {
+        "0": 876,
+        "1": 101,
+        "2": 75,
+        "3": 16,
+        "4": 33,
+        "5": 6,
+        "6": 10,
+        "7": 2,
+        "8": 11,
+        "10": 1,
+        "12": 4,
+        "14": 1,
+        "18": 4
+       },
+       "supported_orders_mean": 0.672807,
+       "mean_if_joins_independent_at_pooled_rate": 0.71155,
+       "mean_if_each_sets_joins_placed_at_random": 1.171866,
+       "some_order_rate_if_joins_independent": 0.380943,
+       "directed_join_rate": 0.309503,
+       "independent_orders_equivalent_to_24": 4.432041,
+       "fixed_join_rates": [
+        0.329825,
+        0.305263,
+        0.323684
+       ],
+       "product_of_fixed_join_rates": 0.03259,
+       "both_later_joins_supported": 108,
+       "fixed_order_and_later_supported": 1
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 190,
+        "mean": 0.051754,
+        "low": 0.039007,
+        "high": 0.064501,
+        "blocks_up": 52,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 190,
+        "mean": 0.045614,
+        "low": 0.032287,
+        "high": 0.058941,
+        "blocks_up": 49,
+        "blocks_down": 4,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 190,
+        "mean": 0.051196,
+        "low": 0.038499,
+        "high": 0.063894,
+        "blocks_up": 52,
+        "blocks_down": 2,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 1140,
+       "fixed_order_supported": 59,
+       "some_order_supported": 87,
+       "supported_orders_histogram": {
+        "0": 1053,
+        "1": 71,
+        "2": 8,
+        "4": 5,
+        "5": 2,
+        "6": 1
+       },
+       "supported_orders_mean": 0.107895,
+       "mean_if_joins_independent_at_pooled_rate": 0.07211,
+       "mean_if_each_sets_joins_placed_at_random": 0.114067,
+       "some_order_rate_if_joins_independent": 0.059008,
+       "directed_join_rate": 0.144298,
+       "independent_orders_equivalent_to_24": 11.491577,
+       "fixed_join_rates": [
+        0.335088,
+        0.336842,
+        0.333333
+       ],
+       "product_of_fixed_join_rates": 0.037624,
+       "both_later_joins_supported": 132,
+       "fixed_order_and_later_supported": 10
+      },
+      "exchanged": {
+       "sets": 1140,
+       "fixed_order_supported": 0,
+       "some_order_supported": 7,
+       "supported_orders_histogram": {
+        "0": 1133,
+        "1": 4,
+        "2": 3
+       },
+       "supported_orders_mean": 0.008772,
+       "mean_if_joins_independent_at_pooled_rate": 0.008823,
+       "mean_if_each_sets_joins_placed_at_random": 0.023732,
+       "some_order_rate_if_joins_independent": 0.008167,
+       "directed_join_rate": 0.071637,
+       "independent_orders_equivalent_to_24": 15.077178,
+       "fixed_join_rates": [
+        0.07807,
+        0.07193,
+        0.061404
+       ],
+       "product_of_fixed_join_rates": 0.000345,
+       "both_later_joins_supported": 10,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 190,
+        "mean": 0.002632,
+        "low": -0.000331,
+        "high": 0.005594,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 190,
+        "mean": 0.002632,
+        "low": -0.000331,
+        "high": 0.005594,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 190,
+        "mean": 0.002632,
+        "low": -0.000331,
+        "high": 0.005594,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       }
+      },
+      "written": {
+       "sets": 1140,
+       "fixed_order_supported": 3,
+       "some_order_supported": 3,
+       "supported_orders_histogram": {
+        "0": 1137,
+        "1": 3
+       },
+       "supported_orders_mean": 0.002632,
+       "mean_if_joins_independent_at_pooled_rate": 0.001326,
+       "mean_if_each_sets_joins_placed_at_random": 0.002871,
+       "some_order_rate_if_joins_independent": 0.00128,
+       "directed_join_rate": 0.038085,
+       "independent_orders_equivalent_to_24": 24.060686,
+       "fixed_join_rates": [
+        0.125439,
+        0.111404,
+        0.105263
+       ],
+       "product_of_fixed_join_rates": 0.001471,
+       "both_later_joins_supported": 16,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 1140,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 1140
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 2.4e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.000287,
+       "some_order_rate_if_joins_independent": 2.4e-05,
+       "directed_join_rate": 0.010015,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.011404,
+        0.007018,
+        0.007895
+       ],
+       "product_of_fixed_join_rates": 1e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 566,
+     "pairs_at_most_with_no_crossing_phrase": 73
+    },
+    "fixed_order_top_share_written": 0.268114,
+    "fixed_order_top_share_exchanged": 0.043553
+   }
+  },
+  "3": {
+   "BH+BB": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 90,
+        "mean": 0.361111,
+        "low": 0.319736,
+        "high": 0.402486,
+        "blocks_up": 84,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 90,
+        "mean": 0.151852,
+        "low": 0.099811,
+        "high": 0.203893,
+        "blocks_up": 52,
+        "blocks_down": 13,
+        "sign_p": 1e-06
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 90,
+        "mean": 0.334343,
+        "low": 0.291947,
+        "high": 0.37674,
+        "blocks_up": 84,
+        "blocks_down": 4,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 540,
+       "fixed_order_supported": 200,
+       "some_order_supported": 312,
+       "supported_orders_histogram": {
+        "0": 228,
+        "1": 138,
+        "2": 63,
+        "3": 21,
+        "4": 34,
+        "5": 8,
+        "6": 17,
+        "7": 2,
+        "8": 6,
+        "9": 1,
+        "10": 4,
+        "11": 1,
+        "12": 10,
+        "14": 1,
+        "18": 3,
+        "24": 3
+       },
+       "supported_orders_mean": 1.827778,
+       "mean_if_joins_independent_at_pooled_rate": 1.707336,
+       "mean_if_each_sets_joins_placed_at_random": 2.192323,
+       "some_order_rate_if_joins_independent": 0.640579,
+       "directed_join_rate": 0.414352,
+       "independent_orders_equivalent_to_24": 3.942362,
+       "fixed_join_rates": [
+        0.692593,
+        0.737037,
+        0.677778
+       ],
+       "product_of_fixed_join_rates": 0.345983,
+       "both_later_joins_supported": 271,
+       "fixed_order_and_later_supported": 118
+      },
+      "exchanged": {
+       "sets": 540,
+       "fixed_order_supported": 5,
+       "some_order_supported": 118,
+       "supported_orders_histogram": {
+        "0": 422,
+        "1": 50,
+        "2": 31,
+        "3": 10,
+        "4": 11,
+        "5": 2,
+        "6": 5,
+        "7": 1,
+        "8": 7,
+        "12": 1
+       },
+       "supported_orders_mean": 0.557407,
+       "mean_if_joins_independent_at_pooled_rate": 0.650002,
+       "mean_if_each_sets_joins_placed_at_random": 1.022828,
+       "some_order_rate_if_joins_independent": 0.357979,
+       "directed_join_rate": 0.300309,
+       "independent_orders_equivalent_to_24": 6.172231,
+       "fixed_join_rates": [
+        0.275926,
+        0.316667,
+        0.287037
+       ],
+       "product_of_fixed_join_rates": 0.02508,
+       "both_later_joins_supported": 47,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 90,
+        "mean": 0.131481,
+        "low": 0.102977,
+        "high": 0.159986,
+        "blocks_up": 49,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 90,
+        "mean": 0.125926,
+        "low": 0.097042,
+        "high": 0.15481,
+        "blocks_up": 48,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 90,
+        "mean": 0.128114,
+        "low": 0.10017,
+        "high": 0.156059,
+        "blocks_up": 49,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 540,
+       "fixed_order_supported": 71,
+       "some_order_supported": 88,
+       "supported_orders_histogram": {
+        "0": 452,
+        "1": 70,
+        "2": 6,
+        "3": 2,
+        "4": 6,
+        "6": 1,
+        "8": 1,
+        "12": 1,
+        "24": 1
+       },
+       "supported_orders_mean": 0.3,
+       "mean_if_joins_independent_at_pooled_rate": 0.135551,
+       "mean_if_each_sets_joins_placed_at_random": 0.251919,
+       "some_order_rate_if_joins_independent": 0.103286,
+       "directed_join_rate": 0.178086,
+       "independent_orders_equivalent_to_24": 3.920155,
+       "fixed_join_rates": [
+        0.453704,
+        0.457407,
+        0.422222
+       ],
+       "product_of_fixed_join_rates": 0.087623,
+       "both_later_joins_supported": 115,
+       "fixed_order_and_later_supported": 30
+      },
+      "exchanged": {
+       "sets": 540,
+       "fixed_order_supported": 0,
+       "some_order_supported": 3,
+       "supported_orders_histogram": {
+        "0": 537,
+        "1": 2,
+        "3": 1
+       },
+       "supported_orders_mean": 0.009259,
+       "mean_if_joins_independent_at_pooled_rate": 0.009393,
+       "mean_if_each_sets_joins_placed_at_random": 0.020202,
+       "some_order_rate_if_joins_independent": 0.008676,
+       "directed_join_rate": 0.073148,
+       "independent_orders_equivalent_to_24": 10.950972,
+       "fixed_join_rates": [
+        0.057407,
+        0.087037,
+        0.072222
+       ],
+       "product_of_fixed_join_rates": 0.000361,
+       "both_later_joins_supported": 6,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 90,
+        "mean": 0.02037,
+        "low": 0.009029,
+        "high": 0.031712,
+        "blocks_up": 11,
+        "blocks_down": 0,
+        "sign_p": 0.000977
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 90,
+        "mean": 0.02037,
+        "low": 0.009029,
+        "high": 0.031712,
+        "blocks_up": 11,
+        "blocks_down": 0,
+        "sign_p": 0.000977
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 90,
+        "mean": 0.02037,
+        "low": 0.009029,
+        "high": 0.031712,
+        "blocks_up": 11,
+        "blocks_down": 0,
+        "sign_p": 0.000977
+       }
+      },
+      "written": {
+       "sets": 540,
+       "fixed_order_supported": 11,
+       "some_order_supported": 11,
+       "supported_orders_histogram": {
+        "0": 529,
+        "1": 11
+       },
+       "supported_orders_mean": 0.02037,
+       "mean_if_joins_independent_at_pooled_rate": 0.005354,
+       "mean_if_each_sets_joins_placed_at_random": 0.005657,
+       "some_order_rate_if_joins_independent": 0.005029,
+       "directed_join_rate": 0.060648,
+       "independent_orders_equivalent_to_24": 24.478261,
+       "fixed_join_rates": [
+        0.190741,
+        0.205556,
+        0.177778
+       ],
+       "product_of_fixed_join_rates": 0.00697,
+       "both_later_joins_supported": 33,
+       "fixed_order_and_later_supported": 2
+      },
+      "exchanged": {
+       "sets": 540,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 540
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 3.2e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 3.1e-05,
+       "directed_join_rate": 0.010957,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.016667,
+        0.016667,
+        0.007407
+       ],
+       "product_of_fixed_join_rates": 2e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 186,
+     "pairs_at_most_with_no_crossing_phrase": 27
+    },
+    "fixed_order_top_share_written": 0.362001,
+    "fixed_order_top_share_exchanged": 0.034491
+   },
+   "BH ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 51,
+        "mean": 0.405229,
+        "low": 0.354908,
+        "high": 0.45555,
+        "blocks_up": 50,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 51,
+        "mean": 0.215686,
+        "low": 0.152771,
+        "high": 0.278601,
+        "blocks_up": 33,
+        "blocks_down": 3,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 51,
+        "mean": 0.384135,
+        "low": 0.332525,
+        "high": 0.435745,
+        "blocks_up": 50,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 306,
+       "fixed_order_supported": 125,
+       "some_order_supported": 186,
+       "supported_orders_histogram": {
+        "0": 120,
+        "1": 90,
+        "2": 40,
+        "3": 11,
+        "4": 16,
+        "5": 4,
+        "6": 13,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 2,
+        "11": 1,
+        "12": 4,
+        "24": 1
+       },
+       "supported_orders_mean": 1.630719,
+       "mean_if_joins_independent_at_pooled_rate": 1.590595,
+       "mean_if_each_sets_joins_placed_at_random": 1.906952,
+       "some_order_rate_if_joins_independent": 0.618091,
+       "directed_join_rate": 0.404684,
+       "independent_orders_equivalent_to_24": 5.378705,
+       "fixed_join_rates": [
+        0.738562,
+        0.771242,
+        0.696078
+       ],
+       "product_of_fixed_join_rates": 0.396493,
+       "both_later_joins_supported": 162,
+       "fixed_order_and_later_supported": 79
+      },
+      "exchanged": {
+       "sets": 306,
+       "fixed_order_supported": 1,
+       "some_order_supported": 59,
+       "supported_orders_histogram": {
+        "0": 247,
+        "1": 24,
+        "2": 17,
+        "3": 6,
+        "4": 6,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 2
+       },
+       "supported_orders_mean": 0.457516,
+       "mean_if_joins_independent_at_pooled_rate": 0.567577,
+       "mean_if_each_sets_joins_placed_at_random": 0.899109,
+       "some_order_rate_if_joins_independent": 0.325324,
+       "directed_join_rate": 0.287037,
+       "independent_orders_equivalent_to_24": 7.292763,
+       "fixed_join_rates": [
+        0.25817,
+        0.297386,
+        0.313725
+       ],
+       "product_of_fixed_join_rates": 0.024087,
+       "both_later_joins_supported": 21,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 51,
+        "mean": 0.160131,
+        "low": 0.123582,
+        "high": 0.19668,
+        "blocks_up": 34,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 51,
+        "mean": 0.153595,
+        "low": 0.116049,
+        "high": 0.191141,
+        "blocks_up": 34,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 51,
+        "mean": 0.159834,
+        "low": 0.12318,
+        "high": 0.196487,
+        "blocks_up": 34,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 306,
+       "fixed_order_supported": 49,
+       "some_order_supported": 59,
+       "supported_orders_histogram": {
+        "0": 247,
+        "1": 51,
+        "2": 4,
+        "4": 4
+       },
+       "supported_orders_mean": 0.245098,
+       "mean_if_joins_independent_at_pooled_rate": 0.153765,
+       "mean_if_each_sets_joins_placed_at_random": 0.156506,
+       "some_order_rate_if_joins_independent": 0.115154,
+       "directed_join_rate": 0.18573,
+       "independent_orders_equivalent_to_24": 15.820057,
+       "fixed_join_rates": [
+        0.526144,
+        0.503268,
+        0.454248
+       ],
+       "product_of_fixed_join_rates": 0.120281,
+       "both_later_joins_supported": 77,
+       "fixed_order_and_later_supported": 22
+      },
+      "exchanged": {
+       "sets": 306,
+       "fixed_order_supported": 0,
+       "some_order_supported": 2,
+       "supported_orders_histogram": {
+        "0": 304,
+        "1": 2
+       },
+       "supported_orders_mean": 0.006536,
+       "mean_if_joins_independent_at_pooled_rate": 0.008422,
+       "mean_if_each_sets_joins_placed_at_random": 0.010695,
+       "some_order_rate_if_joins_independent": 0.007807,
+       "directed_join_rate": 0.070534,
+       "independent_orders_equivalent_to_24": 24.151316,
+       "fixed_join_rates": [
+        0.055556,
+        0.091503,
+        0.078431
+       ],
+       "product_of_fixed_join_rates": 0.000399,
+       "both_later_joins_supported": 4,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 51,
+        "mean": 0.03268,
+        "low": 0.014338,
+        "high": 0.051022,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 51,
+        "mean": 0.03268,
+        "low": 0.014338,
+        "high": 0.051022,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 51,
+        "mean": 0.03268,
+        "low": 0.014338,
+        "high": 0.051022,
+        "blocks_up": 10,
+        "blocks_down": 0,
+        "sign_p": 0.001953
+       }
+      },
+      "written": {
+       "sets": 306,
+       "fixed_order_supported": 10,
+       "some_order_supported": 10,
+       "supported_orders_histogram": {
+        "0": 296,
+        "1": 10
+       },
+       "supported_orders_mean": 0.03268,
+       "mean_if_joins_independent_at_pooled_rate": 0.008325,
+       "mean_if_each_sets_joins_placed_at_random": 0.007487,
+       "some_order_rate_if_joins_independent": 0.00772,
+       "directed_join_rate": 0.070261,
+       "independent_orders_equivalent_to_24": 24.777027,
+       "fixed_join_rates": [
+        0.235294,
+        0.24183,
+        0.20915
+       ],
+       "product_of_fixed_join_rates": 0.011901,
+       "both_later_joins_supported": 25,
+       "fixed_order_and_later_supported": 2
+      },
+      "exchanged": {
+       "sets": 306,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 306
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 2.9e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 2.9e-05,
+       "directed_join_rate": 0.010621,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.009804,
+        0.022876,
+        0.003268
+       ],
+       "product_of_fixed_join_rates": 1e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 92,
+     "pairs_at_most_with_no_crossing_phrase": 10
+    },
+    "fixed_order_top_share_written": 0.424337,
+    "fixed_order_top_share_exchanged": 0.032407
+   },
+   "BH fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 28,
+        "mean": 0.321429,
+        "low": 0.248328,
+        "high": 0.394529,
+        "blocks_up": 25,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 28,
+        "mean": 0.059524,
+        "low": -0.041587,
+        "high": 0.160635,
+        "blocks_up": 13,
+        "blocks_down": 8,
+        "sign_p": 0.38331
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 28,
+        "mean": 0.279221,
+        "low": 0.202827,
+        "high": 0.355615,
+        "blocks_up": 25,
+        "blocks_down": 2,
+        "sign_p": 6e-06
+       }
+      },
+      "written": {
+       "sets": 168,
+       "fixed_order_supported": 55,
+       "some_order_supported": 96,
+       "supported_orders_histogram": {
+        "0": 72,
+        "1": 41,
+        "2": 16,
+        "3": 5,
+        "4": 15,
+        "5": 3,
+        "6": 3,
+        "8": 3,
+        "10": 1,
+        "12": 5,
+        "14": 1,
+        "18": 3
+       },
+       "supported_orders_mean": 2.041667,
+       "mean_if_joins_independent_at_pooled_rate": 1.982546,
+       "mean_if_each_sets_joins_placed_at_random": 2.503247,
+       "some_order_rate_if_joins_independent": 0.687852,
+       "directed_join_rate": 0.435516,
+       "independent_orders_equivalent_to_24": 3.669157,
+       "fixed_join_rates": [
+        0.666667,
+        0.720238,
+        0.678571
+       ],
+       "product_of_fixed_join_rates": 0.325822,
+       "both_later_joins_supported": 88,
+       "fixed_order_and_later_supported": 31
+      },
+      "exchanged": {
+       "sets": 168,
+       "fixed_order_supported": 1,
+       "some_order_supported": 45,
+       "supported_orders_histogram": {
+        "0": 123,
+        "1": 19,
+        "2": 10,
+        "3": 3,
+        "4": 4,
+        "5": 1,
+        "6": 3,
+        "8": 5
+       },
+       "supported_orders_mean": 0.755952,
+       "mean_if_joins_independent_at_pooled_rate": 0.908878,
+       "mean_if_each_sets_joins_placed_at_random": 1.30974,
+       "some_order_rate_if_joins_independent": 0.447519,
+       "directed_join_rate": 0.335813,
+       "independent_orders_equivalent_to_24": 5.822542,
+       "fixed_join_rates": [
+        0.309524,
+        0.375,
+        0.244048
+       ],
+       "product_of_fixed_join_rates": 0.028327,
+       "both_later_joins_supported": 19,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 28,
+        "mean": 0.095238,
+        "low": 0.049444,
+        "high": 0.141032,
+        "blocks_up": 12,
+        "blocks_down": 0,
+        "sign_p": 0.000488
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 28,
+        "mean": 0.089286,
+        "low": 0.043327,
+        "high": 0.135245,
+        "blocks_up": 11,
+        "blocks_down": 0,
+        "sign_p": 0.000977
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 28,
+        "mean": 0.091991,
+        "low": 0.047044,
+        "high": 0.136939,
+        "blocks_up": 12,
+        "blocks_down": 0,
+        "sign_p": 0.000488
+       }
+      },
+      "written": {
+       "sets": 168,
+       "fixed_order_supported": 16,
+       "some_order_supported": 23,
+       "supported_orders_histogram": {
+        "0": 145,
+        "1": 16,
+        "2": 2,
+        "3": 1,
+        "4": 2,
+        "8": 1,
+        "12": 1
+       },
+       "supported_orders_mean": 0.303571,
+       "mean_if_joins_independent_at_pooled_rate": 0.134397,
+       "mean_if_each_sets_joins_placed_at_random": 0.282468,
+       "some_order_rate_if_joins_independent": 0.102522,
+       "directed_join_rate": 0.177579,
+       "independent_orders_equivalent_to_24": 4.692948,
+       "fixed_join_rates": [
+        0.375,
+        0.434524,
+        0.410714
+       ],
+       "product_of_fixed_join_rates": 0.066924,
+       "both_later_joins_supported": 33,
+       "fixed_order_and_later_supported": 6
+      },
+      "exchanged": {
+       "sets": 168,
+       "fixed_order_supported": 0,
+       "some_order_supported": 1,
+       "supported_orders_histogram": {
+        "0": 167,
+        "3": 1
+       },
+       "supported_orders_mean": 0.017857,
+       "mean_if_joins_independent_at_pooled_rate": 0.015166,
+       "mean_if_each_sets_joins_placed_at_random": 0.042208,
+       "some_order_rate_if_joins_independent": 0.013751,
+       "directed_join_rate": 0.085813,
+       "independent_orders_equivalent_to_24": 8.041916,
+       "fixed_join_rates": [
+        0.071429,
+        0.089286,
+        0.071429
+       ],
+       "product_of_fixed_join_rates": 0.000456,
+       "both_later_joins_supported": 2,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 28,
+        "mean": 0.005952,
+        "low": -0.005714,
+        "high": 0.017619,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 28,
+        "mean": 0.005952,
+        "low": -0.005714,
+        "high": 0.017619,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 28,
+        "mean": 0.005952,
+        "low": -0.005714,
+        "high": 0.017619,
+        "blocks_up": 1,
+        "blocks_down": 0,
+        "sign_p": 1.0
+       }
+      },
+      "written": {
+       "sets": 168,
+       "fixed_order_supported": 1,
+       "some_order_supported": 1,
+       "supported_orders_histogram": {
+        "0": 167,
+        "1": 1
+       },
+       "supported_orders_mean": 0.005952,
+       "mean_if_joins_independent_at_pooled_rate": 0.004455,
+       "mean_if_each_sets_joins_placed_at_random": 0.003247,
+       "some_order_rate_if_joins_independent": 0.004204,
+       "directed_join_rate": 0.057044,
+       "independent_orders_equivalent_to_24": 24.137725,
+       "fixed_join_rates": [
+        0.154762,
+        0.190476,
+        0.172619
+       ],
+       "product_of_fixed_join_rates": 0.005089,
+       "both_later_joins_supported": 8,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 168,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 168
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 7.1e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 7.1e-05,
+       "directed_join_rate": 0.014385,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.035714,
+        0.011905,
+        0.017857
+       ],
+       "product_of_fixed_join_rates": 8e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 66,
+     "pairs_at_most_with_no_crossing_phrase": 7
+    },
+    "fixed_order_top_share_written": 0.301935,
+    "fixed_order_top_share_exchanged": 0.035962
+   },
+   "BB ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.257576,
+        "low": 0.115775,
+        "high": 0.399377,
+        "blocks_up": 9,
+        "blocks_down": 1,
+        "sign_p": 0.021484
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.090909,
+        "low": -0.043877,
+        "high": 0.225695,
+        "blocks_up": 6,
+        "blocks_down": 2,
+        "sign_p": 0.289062
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.243802,
+        "low": 0.107804,
+        "high": 0.379799,
+        "blocks_up": 9,
+        "blocks_down": 1,
+        "sign_p": 0.021484
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 20,
+       "some_order_supported": 30,
+       "supported_orders_histogram": {
+        "0": 36,
+        "1": 7,
+        "2": 7,
+        "3": 5,
+        "4": 3,
+        "5": 1,
+        "6": 1,
+        "8": 2,
+        "10": 1,
+        "12": 1,
+        "24": 2
+       },
+       "supported_orders_mean": 2.19697,
+       "mean_if_joins_independent_at_pooled_rate": 1.597904,
+       "mean_if_each_sets_joins_placed_at_random": 2.723967,
+       "some_order_rate_if_joins_independent": 0.619546,
+       "directed_join_rate": 0.405303,
+       "independent_orders_equivalent_to_24": 2.267176,
+       "fixed_join_rates": [
+        0.545455,
+        0.621212,
+        0.590909
+       ],
+       "product_of_fixed_join_rates": 0.200225,
+       "both_later_joins_supported": 21,
+       "fixed_order_and_later_supported": 8
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 3,
+       "some_order_supported": 14,
+       "supported_orders_histogram": {
+        "0": 52,
+        "1": 7,
+        "2": 4,
+        "3": 1,
+        "4": 1,
+        "12": 1
+       },
+       "supported_orders_mean": 0.515152,
+       "mean_if_joins_independent_at_pooled_rate": 0.480121,
+       "mean_if_each_sets_joins_placed_at_random": 0.866116,
+       "some_order_rate_if_joins_independent": 0.288004,
+       "directed_join_rate": 0.271465,
+       "independent_orders_equivalent_to_24": 4.576242,
+       "fixed_join_rates": [
+        0.272727,
+        0.257576,
+        0.272727
+       ],
+       "product_of_fixed_join_rates": 0.019159,
+       "both_later_joins_supported": 7,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.090909,
+        "low": -0.011103,
+        "high": 0.192922,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.090909,
+        "low": -0.011103,
+        "high": 0.192922,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.073003,
+        "low": -0.014161,
+        "high": 0.160167,
+        "blocks_up": 3,
+        "blocks_down": 0,
+        "sign_p": 0.25
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 6,
+       "some_order_supported": 6,
+       "supported_orders_histogram": {
+        "0": 60,
+        "1": 3,
+        "3": 1,
+        "6": 1,
+        "24": 1
+       },
+       "supported_orders_mean": 0.545455,
+       "mean_if_joins_independent_at_pooled_rate": 0.071573,
+       "mean_if_each_sets_joins_placed_at_random": 0.616529,
+       "some_order_rate_if_joins_independent": 0.05861,
+       "directed_join_rate": 0.143939,
+       "independent_orders_equivalent_to_24": 1.397112,
+       "fixed_join_rates": [
+        0.318182,
+        0.30303,
+        0.30303
+       ],
+       "product_of_fixed_join_rates": 0.029218,
+       "both_later_joins_supported": 5,
+       "fixed_order_and_later_supported": 2
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 66
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.003579,
+       "mean_if_each_sets_joins_placed_at_random": 0.008264,
+       "some_order_rate_if_joins_independent": 0.003395,
+       "directed_join_rate": 0.05303,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.030303,
+        0.060606,
+        0.045455
+       ],
+       "product_of_fixed_join_rates": 8.3e-05,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 11,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": {
+       "sets": 66,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 66
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.000386,
+       "mean_if_each_sets_joins_placed_at_random": 0.003306,
+       "some_order_rate_if_joins_independent": 0.000378,
+       "directed_join_rate": 0.025253,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.075758,
+        0.075758,
+        0.045455
+       ],
+       "product_of_fixed_join_rates": 0.000261,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 66,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 66
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 1e-06,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 1e-06,
+       "directed_join_rate": 0.003788,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "product_of_fixed_join_rates": 0.0,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 28,
+     "pairs_at_most_with_no_crossing_phrase": 10
+    },
+    "fixed_order_top_share_written": 0.225884,
+    "fixed_order_top_share_exchanged": 0.040404
+   },
+   "BB fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 0,
+        "mean": null,
+        "low": null,
+        "high": null,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": null,
+      "exchanged": null
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 0,
+     "pairs_at_most_with_no_crossing_phrase": 0
+    },
+    "fixed_order_top_share_written": null,
+    "fixed_order_top_share_exchanged": null
+   },
+   "AB ar": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 27,
+        "mean": 0.191358,
+        "low": 0.126812,
+        "high": 0.255904,
+        "blocks_up": 20,
+        "blocks_down": 1,
+        "sign_p": 2.1e-05
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 27,
+        "mean": 0.067901,
+        "low": 0.009394,
+        "high": 0.126408,
+        "blocks_up": 12,
+        "blocks_down": 4,
+        "sign_p": 0.076813
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 27,
+        "mean": 0.20202,
+        "low": 0.143909,
+        "high": 0.260131,
+        "blocks_up": 22,
+        "blocks_down": 2,
+        "sign_p": 3.6e-05
+       }
+      },
+      "written": {
+       "sets": 162,
+       "fixed_order_supported": 36,
+       "some_order_supported": 63,
+       "supported_orders_histogram": {
+        "0": 99,
+        "1": 26,
+        "2": 14,
+        "3": 3,
+        "4": 6,
+        "5": 3,
+        "6": 3,
+        "8": 4,
+        "10": 1,
+        "12": 3
+       },
+       "supported_orders_mean": 1.222222,
+       "mean_if_joins_independent_at_pooled_rate": 0.969393,
+       "mean_if_each_sets_joins_placed_at_random": 1.624916,
+       "some_order_rate_if_joins_independent": 0.466046,
+       "directed_join_rate": 0.343107,
+       "independent_orders_equivalent_to_24": 4.828694,
+       "fixed_join_rates": [
+        0.574074,
+        0.561728,
+        0.530864
+       ],
+       "product_of_fixed_join_rates": 0.17119,
+       "both_later_joins_supported": 56,
+       "fixed_order_and_later_supported": 16
+      },
+      "exchanged": {
+       "sets": 162,
+       "fixed_order_supported": 5,
+       "some_order_supported": 25,
+       "supported_orders_histogram": {
+        "0": 137,
+        "1": 13,
+        "2": 8,
+        "4": 2,
+        "12": 1,
+        "24": 1
+       },
+       "supported_orders_mean": 0.450617,
+       "mean_if_joins_independent_at_pooled_rate": 0.486351,
+       "mean_if_each_sets_joins_placed_at_random": 0.909091,
+       "some_order_rate_if_joins_independent": 0.290761,
+       "directed_join_rate": 0.272634,
+       "independent_orders_equivalent_to_24": 2.249828,
+       "fixed_join_rates": [
+        0.209877,
+        0.32716,
+        0.228395
+       ],
+       "product_of_fixed_join_rates": 0.015682,
+       "both_later_joins_supported": 9,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 27,
+        "mean": 0.04321,
+        "low": 0.005844,
+        "high": 0.080576,
+        "blocks_up": 5,
+        "blocks_down": 0,
+        "sign_p": 0.0625
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 27,
+        "mean": 0.030864,
+        "low": -0.011977,
+        "high": 0.073706,
+        "blocks_up": 5,
+        "blocks_down": 2,
+        "sign_p": 0.453125
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 27,
+        "mean": 0.04321,
+        "low": 0.005844,
+        "high": 0.080576,
+        "blocks_up": 5,
+        "blocks_down": 0,
+        "sign_p": 0.0625
+       }
+      },
+      "written": {
+       "sets": 162,
+       "fixed_order_supported": 7,
+       "some_order_supported": 12,
+       "supported_orders_histogram": {
+        "0": 150,
+        "1": 12
+       },
+       "supported_orders_mean": 0.074074,
+       "mean_if_joins_independent_at_pooled_rate": 0.031126,
+       "mean_if_each_sets_joins_placed_at_random": 0.050505,
+       "some_order_rate_if_joins_independent": 0.027184,
+       "directed_join_rate": 0.109053,
+       "independent_orders_equivalent_to_24": 25.84,
+       "fixed_join_rates": [
+        0.271605,
+        0.246914,
+        0.259259
+       ],
+       "product_of_fixed_join_rates": 0.017387,
+       "both_later_joins_supported": 24,
+       "fixed_order_and_later_supported": 2
+      },
+      "exchanged": {
+       "sets": 162,
+       "fixed_order_supported": 0,
+       "some_order_supported": 2,
+       "supported_orders_histogram": {
+        "0": 160,
+        "1": 2
+       },
+       "supported_orders_mean": 0.012346,
+       "mean_if_joins_independent_at_pooled_rate": 0.007013,
+       "mean_if_each_sets_joins_placed_at_random": 0.025589,
+       "some_order_rate_if_joins_independent": 0.006538,
+       "directed_join_rate": 0.066358,
+       "independent_orders_equivalent_to_24": 24.2875,
+       "fixed_join_rates": [
+        0.04321,
+        0.098765,
+        0.061728
+       ],
+       "product_of_fixed_join_rates": 0.000263,
+       "both_later_joins_supported": 1,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 27,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 27,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 27,
+        "mean": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "blocks_up": 0,
+        "blocks_down": 0,
+        "sign_p": null
+       }
+      },
+      "written": {
+       "sets": 162,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 162
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 0.000706,
+       "mean_if_each_sets_joins_placed_at_random": 0.000673,
+       "some_order_rate_if_joins_independent": 0.000686,
+       "directed_join_rate": 0.030864,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.092593,
+        0.092593,
+        0.08642
+       ],
+       "product_of_fixed_join_rates": 0.000741,
+       "both_later_joins_supported": 2,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 162,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 162
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 9.7e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 9.6e-05,
+       "directed_join_rate": 0.015947,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.006173,
+        0.030864,
+        0.012346
+       ],
+       "product_of_fixed_join_rates": 2e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 90,
+     "pairs_at_most_with_no_crossing_phrase": 16
+    },
+    "fixed_order_top_share_written": 0.214249,
+    "fixed_order_top_share_exchanged": 0.045868
+   },
+   "AB fa": {
+    "levels": {
+     "2": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 197,
+        "mean": 0.21912,
+        "low": 0.192809,
+        "high": 0.245431,
+        "blocks_up": 150,
+        "blocks_down": 6,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 197,
+        "mean": 0.033841,
+        "low": 0.00248,
+        "high": 0.065202,
+        "blocks_up": 84,
+        "blocks_down": 61,
+        "sign_p": 0.067329
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 197,
+        "mean": 0.216351,
+        "low": 0.192126,
+        "high": 0.240576,
+        "blocks_up": 162,
+        "blocks_down": 17,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 1182,
+       "fixed_order_supported": 293,
+       "some_order_supported": 557,
+       "supported_orders_histogram": {
+        "0": 625,
+        "1": 237,
+        "2": 124,
+        "3": 18,
+        "4": 62,
+        "5": 12,
+        "6": 39,
+        "7": 5,
+        "8": 20,
+        "9": 1,
+        "10": 8,
+        "12": 18,
+        "14": 2,
+        "18": 11
+       },
+       "supported_orders_mean": 1.528765,
+       "mean_if_joins_independent_at_pooled_rate": 1.485716,
+       "mean_if_each_sets_joins_placed_at_random": 1.990401,
+       "some_order_rate_if_joins_independent": 0.596485,
+       "directed_join_rate": 0.395587,
+       "independent_orders_equivalent_to_24": 4.150823,
+       "fixed_join_rates": [
+        0.629442,
+        0.634518,
+        0.625212
+       ],
+       "product_of_fixed_join_rates": 0.249704,
+       "both_later_joins_supported": 468,
+       "fixed_order_and_later_supported": 122
+      },
+      "exchanged": {
+       "sets": 1182,
+       "fixed_order_supported": 34,
+       "some_order_supported": 253,
+       "supported_orders_histogram": {
+        "0": 929,
+        "1": 111,
+        "2": 57,
+        "3": 12,
+        "4": 24,
+        "6": 15,
+        "8": 12,
+        "9": 1,
+        "10": 2,
+        "12": 12,
+        "18": 5,
+        "24": 2
+       },
+       "supported_orders_mean": 0.722504,
+       "mean_if_joins_independent_at_pooled_rate": 0.684671,
+       "mean_if_each_sets_joins_placed_at_random": 1.209229,
+       "some_order_rate_if_joins_independent": 0.371055,
+       "directed_join_rate": 0.305556,
+       "independent_orders_equivalent_to_24": 3.153901,
+       "fixed_join_rates": [
+        0.311337,
+        0.296954,
+        0.319797
+       ],
+       "product_of_fixed_join_rates": 0.029566,
+       "both_later_joins_supported": 112,
+       "fixed_order_and_later_supported": 3
+      }
+     },
+     "3": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 197,
+        "mean": 0.053299,
+        "low": 0.040987,
+        "high": 0.065612,
+        "blocks_up": 57,
+        "blocks_down": 0,
+        "sign_p": 0.0
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 197,
+        "mean": 0.049915,
+        "low": 0.03711,
+        "high": 0.06272,
+        "blocks_up": 56,
+        "blocks_down": 3,
+        "sign_p": 0.0
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 197,
+        "mean": 0.053761,
+        "low": 0.041492,
+        "high": 0.06603,
+        "blocks_up": 58,
+        "blocks_down": 1,
+        "sign_p": 0.0
+       }
+      },
+      "written": {
+       "sets": 1182,
+       "fixed_order_supported": 64,
+       "some_order_supported": 90,
+       "supported_orders_histogram": {
+        "0": 1092,
+        "1": 77,
+        "2": 6,
+        "4": 4,
+        "5": 2,
+        "6": 1
+       },
+       "supported_orders_mean": 0.102369,
+       "mean_if_joins_independent_at_pooled_rate": 0.074166,
+       "mean_if_each_sets_joins_placed_at_random": 0.115828,
+       "some_order_rate_if_joins_independent": 0.060527,
+       "directed_join_rate": 0.145657,
+       "independent_orders_equivalent_to_24": 12.118405,
+       "fixed_join_rates": [
+        0.354484,
+        0.338409,
+        0.344332
+       ],
+       "product_of_fixed_join_rates": 0.041306,
+       "both_later_joins_supported": 128,
+       "fixed_order_and_later_supported": 5
+      },
+      "exchanged": {
+       "sets": 1182,
+       "fixed_order_supported": 1,
+       "some_order_supported": 5,
+       "supported_orders_histogram": {
+        "0": 1177,
+        "1": 4,
+        "5": 1
+       },
+       "supported_orders_mean": 0.007614,
+       "mean_if_joins_independent_at_pooled_rate": 0.009932,
+       "mean_if_each_sets_joins_placed_at_random": 0.024089,
+       "some_order_rate_if_joins_independent": 0.009156,
+       "directed_join_rate": 0.074521,
+       "independent_orders_equivalent_to_24": 7.463549,
+       "fixed_join_rates": [
+        0.083756,
+        0.069374,
+        0.066836
+       ],
+       "product_of_fixed_join_rates": 0.000388,
+       "both_later_joins_supported": 4,
+       "fixed_order_and_later_supported": 0
+      }
+     },
+     "4": {
+      "paired": {
+       "written_minus_exchanged_fixed_order": {
+        "blocks": 197,
+        "mean": 0.00423,
+        "low": 0.00056,
+        "high": 0.0079,
+        "blocks_up": 5,
+        "blocks_down": 0,
+        "sign_p": 0.0625
+       },
+       "written_minus_exchanged_best_of_24": {
+        "blocks": 197,
+        "mean": 0.00423,
+        "low": 0.00056,
+        "high": 0.0079,
+        "blocks_up": 5,
+        "blocks_down": 0,
+        "sign_p": 0.0625
+       },
+       "written_minus_its_11_disjoint_orders": {
+        "blocks": 197,
+        "mean": 0.004153,
+        "low": 0.000479,
+        "high": 0.007828,
+        "blocks_up": 5,
+        "blocks_down": 1,
+        "sign_p": 0.21875
+       }
+      },
+      "written": {
+       "sets": 1182,
+       "fixed_order_supported": 5,
+       "some_order_supported": 8,
+       "supported_orders_histogram": {
+        "0": 1174,
+        "1": 7,
+        "2": 1
+       },
+       "supported_orders_mean": 0.007614,
+       "mean_if_joins_independent_at_pooled_rate": 0.001509,
+       "mean_if_each_sets_joins_placed_at_random": 0.007107,
+       "some_order_rate_if_joins_independent": 0.001454,
+       "directed_join_rate": 0.039763,
+       "independent_orders_equivalent_to_24": 19.753192,
+       "fixed_join_rates": [
+        0.116751,
+        0.126058,
+        0.115059
+       ],
+       "product_of_fixed_join_rates": 0.001693,
+       "both_later_joins_supported": 20,
+       "fixed_order_and_later_supported": 0
+      },
+      "exchanged": {
+       "sets": 1182,
+       "fixed_order_supported": 0,
+       "some_order_supported": 0,
+       "supported_orders_histogram": {
+        "0": 1182
+       },
+       "supported_orders_mean": 0.0,
+       "mean_if_joins_independent_at_pooled_rate": 5.4e-05,
+       "mean_if_each_sets_joins_placed_at_random": 0.0,
+       "some_order_rate_if_joins_independent": 5.4e-05,
+       "directed_join_rate": 0.013113,
+       "independent_orders_equivalent_to_24": null,
+       "fixed_join_rates": [
+        0.010152,
+        0.01269,
+        0.007614
+       ],
+       "product_of_fixed_join_rates": 1e-06,
+       "both_later_joins_supported": 0,
+       "fixed_order_and_later_supported": 0
+      }
+     }
+    },
+    "same_support": {
+     "pairs_at_most": 569,
+     "pairs_at_most_with_no_crossing_phrase": 58
+    },
+    "fixed_order_top_share_written": 0.270444,
+    "fixed_order_top_share_exchanged": 0.039848
+   }
+  }
+ }
+}
