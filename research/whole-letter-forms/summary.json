@@ -1,0 +1,433 @@
+{
+  "settings": {
+    "seed": "1357556",
+    "words": [
+      8,
+      16
+    ],
+    "quota_per_class": {
+      "BH": 14,
+      "BB": 10,
+      "AB": 6
+    },
+    "interruptions_at_least": 3,
+    "next_words": 6
+  },
+  "letters": {
+    "undotted": "ء آ أ ؤ إ ئ ا ح د ر س ص ط ع ك ل م ه و ٱ ٴ ک گ ھ ۀ ہ ۂ ە",
+    "undotted_only_when_last": "ى ي ی",
+    "dotted": "ب ة ت ث ج خ ذ ز ش ض ظ غ ف ق ن پ چ ژ ۃ"
+  },
+  "design_sha256": {
+    "final-plan.md": "8103686020f6d7799d49445f34fff1320d5e83de6e5147bcb7988389c89ee37c",
+    "final.py": "a4924dd3db880e65f9d5fac64ffebdaeece92a4d51cc8548221455e6336e80b7",
+    "instructions.txt": "738e19ac58324c6e6b5808d1ad8679cbad3ee3025dd3c75f072fefae95180f00"
+  },
+  "raw_sha256": {
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9"
+  },
+  "raw": {
+    "works": 23211,
+    "paragraphs": 148554,
+    "works_without_a_record": 0,
+    "blank_lines_ignored": 154,
+    "blank_lines_expected": 2,
+    "repeated_rows_ignored": 0,
+    "empty_cells": 0
+  },
+  "removed_works": [
+    "BB00432",
+    "BH00002",
+    "BH00012",
+    "BH00031"
+  ],
+  "scan": {
+    "undotted": {
+      "BH": {
+        "scanned": 78882,
+        "removed": 467,
+        "eligible": 21593,
+        "eligible_with_draft_sets": 23648,
+        "paired": {
+          "same_words": 4122,
+          "other_words": 13894,
+          "primary_only": 3577,
+          "draft_only": 5632,
+          "neither": 51190
+        }
+      },
+      "BB": {
+        "scanned": 28094,
+        "removed": 6,
+        "eligible": 7031,
+        "eligible_with_draft_sets": 7144,
+        "paired": {
+          "same_words": 3396,
+          "other_words": 2872,
+          "primary_only": 763,
+          "draft_only": 876,
+          "neither": 20181
+        }
+      },
+      "AB": {
+        "scanned": 41578,
+        "removed": 0,
+        "eligible": 13763,
+        "eligible_with_draft_sets": 14170,
+        "paired": {
+          "same_words": 2304,
+          "other_words": 8859,
+          "primary_only": 2600,
+          "draft_only": 3007,
+          "neither": 24808
+        }
+      },
+      "other": {
+        "scanned": 0,
+        "removed": 0,
+        "eligible": 0,
+        "eligible_with_draft_sets": 0,
+        "paired": {
+          "same_words": 0,
+          "other_words": 0,
+          "primary_only": 0,
+          "draft_only": 0,
+          "neither": 0
+        }
+      },
+      "BH+BB+AB": {
+        "scanned": 148554,
+        "removed": 473,
+        "eligible": 42387,
+        "eligible_with_draft_sets": 44962,
+        "paired": {
+          "same_words": 9822,
+          "other_words": 25625,
+          "primary_only": 6940,
+          "draft_only": 9515,
+          "neither": 96179
+        }
+      }
+    },
+    "dotted": {
+      "BH": {
+        "scanned": 78882,
+        "removed": 467,
+        "eligible": 6,
+        "eligible_with_draft_sets": 717,
+        "paired": {
+          "same_words": 1,
+          "other_words": 5,
+          "primary_only": 0,
+          "draft_only": 711,
+          "neither": 77698
+        }
+      },
+      "BB": {
+        "scanned": 28094,
+        "removed": 6,
+        "eligible": 21,
+        "eligible_with_draft_sets": 609,
+        "paired": {
+          "same_words": 8,
+          "other_words": 10,
+          "primary_only": 3,
+          "draft_only": 591,
+          "neither": 27476
+        }
+      },
+      "AB": {
+        "scanned": 41578,
+        "removed": 0,
+        "eligible": 10,
+        "eligible_with_draft_sets": 242,
+        "paired": {
+          "same_words": 5,
+          "other_words": 4,
+          "primary_only": 1,
+          "draft_only": 233,
+          "neither": 41335
+        }
+      },
+      "other": {
+        "scanned": 0,
+        "removed": 0,
+        "eligible": 0,
+        "eligible_with_draft_sets": 0,
+        "paired": {
+          "same_words": 0,
+          "other_words": 0,
+          "primary_only": 0,
+          "draft_only": 0,
+          "neither": 0
+        }
+      },
+      "BH+BB+AB": {
+        "scanned": 148554,
+        "removed": 473,
+        "eligible": 37,
+        "eligible_with_draft_sets": 1568,
+        "paired": {
+          "same_words": 14,
+          "other_words": 19,
+          "primary_only": 4,
+          "draft_only": 1535,
+          "neither": 146509
+        }
+      }
+    }
+  },
+  "word_labels_primary_then_draft": {
+    "undotted": {
+      "undotted": 2133126,
+      "dotted": 70,
+      "mixed": 294079,
+      "unresolved": 8440
+    },
+    "dotted": {
+      "dotted": 55795
+    },
+    "mixed": {
+      "undotted": 46,
+      "dotted": 130309,
+      "mixed": 5544438,
+      "unresolved": 40195
+    },
+    "unresolved": {
+      "unresolved": 4
+    }
+  },
+  "unresolved_letters": {
+    "U+06D2": 4
+  },
+  "examples": {
+    "undotted": {
+      "eligible_families": {
+        "BH": 7659,
+        "BB": 526,
+        "AB": 7594
+      },
+      "selected": {
+        "BH": 14,
+        "BB": 10,
+        "AB": 6
+      },
+      "short_of_quota": {
+        "BH": 0,
+        "BB": 0,
+        "AB": 0
+      },
+      "languages": {
+        "fa": 5,
+        "ar": 16,
+        "-": 9
+      },
+      "paragraph_has_ellipsis": 0,
+      "with_draft_sets": {
+        "other_words": 17,
+        "same_words": 9,
+        "primary_only": 4
+      }
+    },
+    "dotted": {
+      "eligible_families": {
+        "BH": 6,
+        "BB": 12,
+        "AB": 10
+      },
+      "selected": {
+        "BH": 6,
+        "BB": 10,
+        "AB": 6
+      },
+      "short_of_quota": {
+        "BH": 8,
+        "BB": 0,
+        "AB": 0
+      },
+      "languages": {
+        "ar": 11,
+        "-": 4,
+        "fa": 7
+      },
+      "paragraph_has_ellipsis": 0,
+      "with_draft_sets": {
+        "primary_only": 1,
+        "same_words": 8,
+        "other_words": 13
+      }
+    }
+  },
+  "forms": {
+    "undotted": {
+      "candidate": {
+        "made": 30,
+        "missing": 0
+      },
+      "shuffle": {
+        "made": 30,
+        "missing": 0
+      },
+      "reversal": {
+        "made": 30,
+        "missing": 0
+      },
+      "run_swap": {
+        "made": 29,
+        "missing": 1
+      },
+      "prose": {
+        "made": 30,
+        "missing": 0
+      },
+      "spacing": {
+        "made": 29,
+        "missing": 1
+      },
+      "next": {
+        "made": 24,
+        "missing": 6
+      },
+      "next_shuffled": {
+        "made": 24,
+        "missing": 6
+      },
+      "next_elsewhere": {
+        "made": 24,
+        "missing": 6
+      }
+    },
+    "dotted": {
+      "candidate": {
+        "made": 22,
+        "missing": 0
+      },
+      "shuffle": {
+        "made": 19,
+        "missing": 3
+      },
+      "reversal": {
+        "made": 22,
+        "missing": 0
+      },
+      "run_swap": {
+        "made": 19,
+        "missing": 3
+      },
+      "prose": {
+        "made": 22,
+        "missing": 0
+      },
+      "spacing": {
+        "made": 22,
+        "missing": 0
+      },
+      "next": {
+        "made": 16,
+        "missing": 6
+      },
+      "next_shuffled": {
+        "made": 15,
+        "missing": 7
+      },
+      "next_elsewhere": {
+        "made": 16,
+        "missing": 6
+      }
+    }
+  },
+  "first_round": {
+    "cards": 299,
+    "mappings": 304,
+    "per_deck": {
+      "deck-01": 30,
+      "deck-02": 30,
+      "deck-03": 29,
+      "deck-04": 30,
+      "deck-05": 29,
+      "deck-06": 30,
+      "deck-07": 20,
+      "deck-08": 18,
+      "deck-09": 20,
+      "deck-10": 21,
+      "deck-11": 21,
+      "deck-12": 21
+    },
+    "clashes": 0
+  },
+  "follow_up": {
+    "cards": 119,
+    "mappings": 119,
+    "per_deck": {
+      "next-01": 24,
+      "next-02": 24,
+      "next-03": 24,
+      "next-04": 16,
+      "next-05": 15,
+      "next-06": 16
+    },
+    "clashes": 0
+  },
+  "software_check": {
+    "note": "Artificial text. Not from RAW and on no card.",
+    "woven": "سار ولد زينب هادئ بنت شفيق إلى دار عمه خبزت علي بخفة خبز تين وسأل أهله فنضج ماء وطعاما فذقت",
+    "undotted": {
+      "sentence": "سار ولد هادئ إلى دار عمه علي وسأل أهله ماء وطعاما",
+      "recovered": "سار ولد هادئ إلى دار عمه علي وسأل أهله ماء وطعاما",
+      "places": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        11,
+        15,
+        16,
+        18,
+        19
+      ],
+      "exact": true
+    },
+    "dotted": {
+      "sentence": "زينب بنت شفيق خبزت بخفة خبز تين فنضج فذقت",
+      "recovered": "زينب بنت شفيق خبزت بخفة خبز تين فنضج فذقت",
+      "places": [
+        3,
+        5,
+        6,
+        10,
+        12,
+        13,
+        14,
+        17,
+        20
+      ],
+      "exact": true
+    }
+  },
+  "files_sha256": {
+    "public/coordinates.csv": "4714b9aa71609c04d00c54319e057ea53753ee999b7bcd3df57ab97b7d971e88",
+    "private/key.csv": "4389f41b048b6d79a2d52ed3d23a91622242c775521c9d282eb2eeb19228d818",
+    "private/withheld/next_six.csv": "96b9089306ad5e10c55de4c3fb1a04383c2d8a0d9a5c528ad0853ae965e9a525",
+    "private/cards/deck-01.tsv": "cf942a86acb70c3da749017a80cd707ef4f47c749a709a8441246ba6511363cf",
+    "private/cards/deck-02.tsv": "e4c0252bafb664724107d99c9c95a54b5340655af8234673abbefc851fe49e9c",
+    "private/cards/deck-03.tsv": "7a821583b476405d60f0aa99050551fb7268230317aeb982e7ae333517ab663e",
+    "private/cards/deck-04.tsv": "59744142faed902a058d62027e4e7a74f29a40260cb1c90476fdb48365fa8368",
+    "private/cards/deck-05.tsv": "1b07aab03dbade52e6f37b24241a7927f39d6e4fb402f34f2aa548e2685f0452",
+    "private/cards/deck-06.tsv": "6c3c28f44831fd8f1f634d560be13efc868ce8745b04c44f2d699210cb0ba60a",
+    "private/cards/deck-07.tsv": "4f4e5c07b20905a70b2ece2b1e937a3dc911a9a827a2b907cde37ab22bdcfe04",
+    "private/cards/deck-08.tsv": "419121f8dcf7476df06cee21176d0369acfc27860e9956437113893625ad47e3",
+    "private/cards/deck-09.tsv": "f1434f31cf0aac4ac5367ad237339880ec7ebf6bb95c2a2e43f19090ae963206",
+    "private/cards/deck-10.tsv": "6723bfc01ce1a8f13e8b3f17f8a1af6bafbfffccb9d0039e2719a44424d8fa02",
+    "private/cards/deck-11.tsv": "9d8d8451efadcec3fd5fbe211d62f4988c03220c4235cdc53c741b7c95eaffac",
+    "private/cards/deck-12.tsv": "3d42e08f07a629c15c6b922d14a3df74bd562896479326338285de684b782adb",
+    "private/withheld/next-01.tsv": "a45849b02168860fc5d8157b8ae513e9cba39c3f949bef3fc1fc9567194267c1",
+    "private/withheld/next-02.tsv": "dd287d00f052ae2acf23ee1474ef369a2ca72831df79e2c8fd8faf1de8e151c9",
+    "private/withheld/next-03.tsv": "0802daf8e8e4dd6fc46d80fb7343a55e7bd4c11fb9ae3dcd504f3088335c5a6d",
+    "private/withheld/next-04.tsv": "55fc000651a185b99d6245eefe580dc5bb565c941ec9503cfe85864e721875fd",
+    "private/withheld/next-05.tsv": "642389275c7f8733308a2ebbf72ce540fbc7268994850e40be4e9a6216e855d4",
+    "private/withheld/next-06.tsv": "000f93bcd9c93cf0384d2d6b609b7f4e87181bd5c9676f835ea12a4c3e81c799"
+  }
+}
