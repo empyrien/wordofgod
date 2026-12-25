@@ -97,7 +97,7 @@ class Library:
                 # The left 20 words determine the earliest possible seam.
                 early=ends[bl(ends,a)+20]
                 for c,d,k in spans:
-                    if d<=b or c<a or k<=j or c>b+100:
+                    if d<=b or c<a or k<=j:
                         continue
                     late=ends[br(ends,d)-1-20]
                     if early>late:
