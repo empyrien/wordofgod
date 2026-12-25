@@ -717,7 +717,7 @@ def save_json(folder, name, data):
 
 def save_csv(folder, name, header, lines):
     with open(os.path.join(folder, name), "w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(header)
         writer.writerows(lines)
 
