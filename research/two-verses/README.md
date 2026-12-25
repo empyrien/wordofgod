@@ -2,6 +2,8 @@
 
 The two lines catalogued as [BB00675](https://portlandiator.github.io/PI_browser/?id=BB00675&paragraph=1&lang=original) can be located in the *Jaljalūtiyya*, a devotional poem associated with the divine names and the letters of the basmala. On the surviving page we checked, those lines are together. In **all three versions in one Princeton manuscript**, they are far apart and in the same order. The distance changes considerably. This is a source identification. Who chose the pair and why remain open.
 
+**[Read the follow-up checks](response.md).** The first version's second line fails a separate 25% edit limit when kept whole. No further record matched when the search was expanded across paragraph breaks.
+
 ## How we found the question
 
 One of the **intact controls** in a [blind reading](../phrase-joins/five/s1234/d2a.psv) turned out to be [BB00461 ¶8](https://portlandiator.github.io/PI_browser/?id=BB00461&paragraph=8&lang=original). The puzzle was simple. An instruction mentions writing out the first and second verses, but which verses? The [available page](https://bayanic.com/lib/scan/sacred/Point/Tablets/taba65.jpg) and [its continuation](https://bayanic.com/lib/scan/sacred/Point/Tablets/taba66.jpg) show a close after the preceding paragraph, then a new opening. We cannot use that transcription alone to fix the work boundary.
