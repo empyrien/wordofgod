@@ -44,6 +44,7 @@ vector<Query> queries;
 unordered_map<unsigned,Gram> index3;
 vector<int> active;
 int width=0;
+bool emit_all=false;
 long long windows=0,examined=0;
 
 void adjust(Gram* g,int delta) {
@@ -68,7 +69,8 @@ void adjust(Gram* g,int delta) {
 
 // Myers bit-vector recurrence for the unit-cost edit distance from q to
 // successive prefixes starting at a fixed word boundary. No free leading gap.
-void score(const Query& q,const string& s,const vector<int>& off,int u,Best& best) {
+void score(const Query& q,const string& s,const vector<int>& off,int u,Best& best,
+           const string& label,int id) {
     int i=off[u],d=q.n;
     const int last=i+q.limit;
     const U high=U(1)<<(q.n-1);
@@ -82,7 +84,10 @@ void score(const Query& q,const string& s,const vector<int>& off,int u,Best& bes
             p=(p<<1)|1; m<<=1;
             plus=m|~(v|p); minus=p&v;
         }
-        best.offer(d,max(q.n,i-off[u]),u+1,j);
+        int span=max(q.n,i-off[u]);
+        if(emit_all && 4*d<=span)
+            cout<<label<<" "<<id<<" "<<u+1<<" "<<j<<" "<<d<<" "<<span<<"\n";
+        best.offer(d,span,u+1,j);
     }
 }
 void scan(const string& label,const string& s,const vector<int>& off) {
@@ -100,17 +105,19 @@ void scan(const string& label,const string& s,const vector<int>& off) {
         while(r<stop)adjust(grams[r++],1);
         while(l<min(total,off[u]))adjust(grams[l++],-1);
         ++windows; examined+=active.size();
-        for(int id:active)score(queries[id],s,off,u,best[id]);
+        for(int id:active)score(queries[id],s,off,u,best[id],label,id);
     }
     while(l<r)adjust(grams[l++],-1);
     assert(active.empty());
     for(int i=0;i<int(best.size());++i){
         auto b=best[i];
-        if(b.start)cout<<label<<" "<<i<<" "<<b.start<<" "<<b.stop<<" "<<b.edits<<" "<<b.len<<"\n";
+        if(!emit_all && b.start)cout<<label<<" "<<i<<" "<<b.start<<" "<<b.stop<<" "<<b.edits<<" "<<b.len<<"\n";
     }
 }
 
-int main(){
+int main(int argc,char** argv){
+    assert(argc==1 || (argc==2 && string(argv[1])=="--all"));
+    emit_all=argc==2;
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     string line;

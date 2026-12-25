@@ -17,7 +17,7 @@ import tempfile
 from other import distance, index, letters
 
 
-def scanner(binary,qs,rows):
+def scanner(binary,qs,rows,all_windows=False):
     # Only the letters in the queries need distinct codes. Other letters
     # always cost one when substituted for a query character.
     alphabet=sorted(set(''.join(qs)))
@@ -32,13 +32,14 @@ def scanner(binary,qs,rows):
         for label,words in rows:
             print(label,*(encode(w) for w in words),file=inp)
         inp.seek(0)
-        data=subprocess.run([str(binary.resolve())],stdin=inp,stdout=subprocess.PIPE,
+        data=subprocess.run([str(binary.resolve())]+(["--all"] if all_windows else []),stdin=inp,stdout=subprocess.PIPE,
                             text=True,check=True).stdout
     result={}
     for row in data.splitlines():
         k,i,u,v,e,m=row.split()
-        assert (k,int(i)) not in result
-        result[k,int(i)]=tuple(map(int,[u,v,e,m]))
+        key=(k,int(i),int(u),int(v)) if all_windows else (k,int(i))
+        assert key not in result
+        result[key]=tuple(map(int,[u,v,e,m]))
     return result
 
 
