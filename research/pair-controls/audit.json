@@ -1,0 +1,255 @@
+{
+ "status": "ready to read: 23 passages, exploratory",
+ "sha256": {
+  "test.md": "7f1fc8d5d41144da61d22c12403dd84c9d0c3a38a2c45f6736dd1816481b8f8c",
+  "method.py": "1f87f4db1acb336426963e4cc4f3a52e553121a3bd13474a7968805307840dc0",
+  "amend.md": "94cdb2274caef6db81270546a2d2f468cc57c98e27e9262b673b6f7a8160b187",
+  "unbalanced.py": "69e309daae78404e99491ef556b3741dc91ddc0d115ba57736bbbb61a1eab231"
+ },
+ "locked_trial": {
+  "planned": 24,
+  "found": 23,
+  "complete": false,
+  "report": "locked-24/report.json"
+ },
+ "short_cell": [
+  {
+   "author": "BH",
+   "lang": "ar",
+   "tier": "familiar",
+   "split": 3,
+   "empty_slot": 8,
+   "passages_with_placebo": 1,
+   "families_with_placebo": 1,
+   "of_these_already_used_by_the_rare_cell": 0
+  }
+ ],
+ "card_counts": [
+  {
+   "by": "panel",
+   "value": "panel 1",
+   "written": 12,
+   "placebo": 11
+  },
+  {
+   "by": "panel",
+   "value": "panel 2",
+   "written": 11,
+   "placebo": 12
+  },
+  {
+   "by": "tier",
+   "value": "familiar",
+   "written": 11,
+   "placebo": 11
+  },
+  {
+   "by": "tier",
+   "value": "rare",
+   "written": 12,
+   "placebo": 12
+  },
+  {
+   "by": "author and language",
+   "value": "BB-ar",
+   "written": 8,
+   "placebo": 8
+  },
+  {
+   "by": "author and language",
+   "value": "BH-ar",
+   "written": 7,
+   "placebo": 7
+  },
+  {
+   "by": "author and language",
+   "value": "BH-fa",
+   "written": 8,
+   "placebo": 8
+  },
+  {
+   "by": "split",
+   "value": "split 1",
+   "written": 12,
+   "placebo": 12
+  },
+  {
+   "by": "split",
+   "value": "split 3",
+   "written": 11,
+   "placebo": 11
+  },
+  {
+   "by": "panel and tier",
+   "value": "panel 1 familiar",
+   "written": 6,
+   "placebo": 5
+  },
+  {
+   "by": "panel and tier",
+   "value": "panel 1 rare",
+   "written": 6,
+   "placebo": 6
+  },
+  {
+   "by": "panel and tier",
+   "value": "panel 2 familiar",
+   "written": 5,
+   "placebo": 6
+  },
+  {
+   "by": "panel and tier",
+   "value": "panel 2 rare",
+   "written": 6,
+   "placebo": 6
+  }
+ ],
+ "balance_of_ending_words": [
+  {
+   "tier": "rare",
+   "arm": "written",
+   "cards": 12,
+   "families_per_word_geometric_mean": 339.1,
+   "letters_per_word": 4.29,
+   "marks_per_word": 0.12,
+   "words_with_punctuation_removed": 0
+  },
+  {
+   "tier": "rare",
+   "arm": "placebo",
+   "cards": 12,
+   "families_per_word_geometric_mean": 360.6,
+   "letters_per_word": 4.44,
+   "marks_per_word": 0.1,
+   "words_with_punctuation_removed": 0
+  },
+  {
+   "tier": "familiar",
+   "arm": "written",
+   "cards": 11,
+   "families_per_word_geometric_mean": 1629.5,
+   "letters_per_word": 3.55,
+   "marks_per_word": 0.09,
+   "words_with_punctuation_removed": 0
+  },
+  {
+   "tier": "familiar",
+   "arm": "placebo",
+   "cards": 11,
+   "families_per_word_geometric_mean": 1682.5,
+   "letters_per_word": 3.73,
+   "marks_per_word": 0.09,
+   "words_with_punctuation_removed": 0
+  }
+ ],
+ "lines": [
+  {
+   "passages_that_differ": 6,
+   "must_favor_written": 6,
+   "stands_if_a_24th_went_the_other_way": null,
+   "chance_from_a_lenient_panel_alone": 0.0092
+  },
+  {
+   "passages_that_differ": 7,
+   "must_favor_written": 7,
+   "stands_if_a_24th_went_the_other_way": null,
+   "chance_from_a_lenient_panel_alone": 0.0032
+  },
+  {
+   "passages_that_differ": 8,
+   "must_favor_written": 8,
+   "stands_if_a_24th_went_the_other_way": 8,
+   "chance_from_a_lenient_panel_alone": 0.001
+  },
+  {
+   "passages_that_differ": 9,
+   "must_favor_written": 8,
+   "stands_if_a_24th_went_the_other_way": 9,
+   "chance_from_a_lenient_panel_alone": 0.0069
+  },
+  {
+   "passages_that_differ": 10,
+   "must_favor_written": 9,
+   "stands_if_a_24th_went_the_other_way": 10,
+   "chance_from_a_lenient_panel_alone": 0.0022
+  },
+  {
+   "passages_that_differ": 11,
+   "must_favor_written": 10,
+   "stands_if_a_24th_went_the_other_way": 10,
+   "chance_from_a_lenient_panel_alone": 0.0005
+  },
+  {
+   "passages_that_differ": 12,
+   "must_favor_written": 10,
+   "stands_if_a_24th_went_the_other_way": 11,
+   "chance_from_a_lenient_panel_alone": 0.0028
+  },
+  {
+   "passages_that_differ": 13,
+   "must_favor_written": 11,
+   "stands_if_a_24th_went_the_other_way": 12,
+   "chance_from_a_lenient_panel_alone": 0.0006
+  },
+  {
+   "passages_that_differ": 14,
+   "must_favor_written": 12,
+   "stands_if_a_24th_went_the_other_way": 12,
+   "chance_from_a_lenient_panel_alone": 0.0001
+  },
+  {
+   "passages_that_differ": 15,
+   "must_favor_written": 12,
+   "stands_if_a_24th_went_the_other_way": 13,
+   "chance_from_a_lenient_panel_alone": 0.0003
+  },
+  {
+   "passages_that_differ": 16,
+   "must_favor_written": 13,
+   "stands_if_a_24th_went_the_other_way": 13,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 17,
+   "must_favor_written": 13,
+   "stands_if_a_24th_went_the_other_way": 14,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 18,
+   "must_favor_written": 14,
+   "stands_if_a_24th_went_the_other_way": 15,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 19,
+   "must_favor_written": 15,
+   "stands_if_a_24th_went_the_other_way": 15,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 20,
+   "must_favor_written": 15,
+   "stands_if_a_24th_went_the_other_way": 16,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 21,
+   "must_favor_written": 16,
+   "stands_if_a_24th_went_the_other_way": 17,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 22,
+   "must_favor_written": 17,
+   "stands_if_a_24th_went_the_other_way": 17,
+   "chance_from_a_lenient_panel_alone": 0.0
+  },
+  {
+   "passages_that_differ": 23,
+   "must_favor_written": 17,
+   "stands_if_a_24th_went_the_other_way": 18,
+   "chance_from_a_lenient_panel_alone": 0.0
+  }
+ ]
+}

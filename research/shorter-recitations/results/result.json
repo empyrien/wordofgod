@@ -1,0 +1,117 @@
+{
+  "status": "TOO_FEW_GROUPS",
+  "deciding_test_cross_held": {
+    "groups": 5,
+    "groups_with_checkable_cuts": 5,
+    "additions": 29,
+    "additions_closed": 0,
+    "checkable_cuts": 194,
+    "right_cuts": 0,
+    "mean_recall": 0.0,
+    "mean_precision": 0.0,
+    "mean_recall_of_moved_cuts": 0.0021,
+    "p": 1.0
+  },
+  "for_reading_cross_open": {
+    "groups": 2,
+    "groups_with_checkable_cuts": 2,
+    "additions": 17,
+    "additions_closed": 0,
+    "checkable_cuts": 73,
+    "right_cuts": 0,
+    "mean_recall": 0.0,
+    "mean_precision": 0.0,
+    "mean_recall_of_moved_cuts": 0.0005
+  },
+  "separate_same_family_open": {
+    "groups": 2,
+    "groups_with_checkable_cuts": 2,
+    "additions": 15,
+    "additions_closed": 0,
+    "checkable_cuts": 6,
+    "right_cuts": 0,
+    "mean_recall": 0.0,
+    "mean_precision": 0.0,
+    "mean_recall_of_moved_cuts": 0.0
+  },
+  "separate_same_family_held": {
+    "groups": 4,
+    "groups_with_checkable_cuts": 4,
+    "additions": 19,
+    "additions_closed": 0,
+    "checkable_cuts": 23,
+    "right_cuts": 0,
+    "mean_recall": 0.0,
+    "mean_precision": 0.0,
+    "mean_recall_of_moved_cuts": 0.0003
+  },
+  "artificial_pairs": {
+    "repeated": {
+      "pairs": 40,
+      "recall": 0.7655,
+      "precision": 0.8738
+    },
+    "varied": {
+      "pairs": 40,
+      "recall": 0.0013,
+      "precision": 0.2
+    },
+    "passed": true
+  },
+  "input": {
+    "rows": 23220,
+    "rows_other_panel": 10908,
+    "words": 6155977,
+    "records": 12312,
+    "unknown_words": 0
+  },
+  "search": {
+    "short_texts": 11382,
+    "short_texts_too_formulaic_to_screen": 0,
+    "pairs_screened_in": 129,
+    "pairs_sharing_too_little": 65,
+    "pairs_with_too_few_additions": 46
+  },
+  "eligible_pairs": {
+    "cross": 12,
+    "same_family": 6
+  },
+  "largest_group_in_families": 6,
+  "records_whose_written_words_do_not_fit": 0,
+  "settings": {
+    "RUN": 5,
+    "GRAM": 4,
+    "MIN_SHORT": 60,
+    "MAX_SHORT": 5000,
+    "MIN_RATIO": 1.1,
+    "MAX_RATIO": 3.0,
+    "COVER": 0.6,
+    "MIN_GAP": 3,
+    "MAX_GAP": 100,
+    "MIN_GAPS": 3,
+    "PROBES": 32,
+    "COMMON": 30,
+    "SCREEN": 0.25,
+    "SHIFTS": 199,
+    "HELD": [
+      "2",
+      "3",
+      "4"
+    ],
+    "MIN_GROUPS": 6,
+    "ALPHA": 0.05,
+    "MOST": 0.5,
+    "PLANTS": 40,
+    "EVERY": 20,
+    "REFRAIN": 6,
+    "PLANT_FOUND": 0.7,
+    "PLANT_FALSE": 0.1,
+    "SALT": "deletion-1"
+  },
+  "sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+    "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  }
+}

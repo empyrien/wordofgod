@@ -513,7 +513,7 @@ def write_pairs(path, chosen, records):
     header += [f"{number}_{name}" for number in ("one", "many")
                for name in side.split()]
     with open(path, "w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
+        writer = csv.writer(handle, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_ALL)
         writer.writerow(header)
         for key in sorted(chosen):
             for pin, pair in sorted(chosen[key].items()):

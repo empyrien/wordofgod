@@ -1,0 +1,110 @@
+{
+  "triples": 8,
+  "packet": "not written, fewer than 20 triples",
+  "groups": {
+    "BH-ar": {
+      "families with a long enough paragraph": 1054,
+      "families in pool": 48,
+      "map starts checked": 2741,
+      "map starts passing word rules": 1522,
+      "intact starts checked": 3205,
+      "intact starts passing word rules": 1701,
+      "families tried": 48,
+      "maps tried": 1522,
+      "maps with shared wording": 1417,
+      "maps without a matching scramble": 94,
+      "maps without a matching control": 11
+    },
+    "BB-ar": {
+      "families with a long enough paragraph": 203,
+      "families in pool": 48,
+      "map starts checked": 5947,
+      "map starts passing word rules": 3479,
+      "intact starts checked": 6839,
+      "intact starts passing word rules": 3752,
+      "families tried": 48,
+      "maps tried": 3302,
+      "maps without a matching control": 199,
+      "maps with shared wording": 2322,
+      "maps without a matching scramble": 776,
+      "triples": 5
+    },
+    "BH-fa": {
+      "families with a long enough paragraph": 399,
+      "families in pool": 48,
+      "map starts checked": 2764,
+      "map starts passing word rules": 2410,
+      "intact starts checked": 2812,
+      "intact starts passing word rules": 2430,
+      "families tried": 48,
+      "maps tried": 2252,
+      "maps with shared wording": 1826,
+      "maps without a matching scramble": 353,
+      "maps without a matching control": 71,
+      "triples": 2
+    },
+    "BB-fa": {
+      "families with a long enough paragraph": 3,
+      "families in pool": 3,
+      "map starts checked": 388,
+      "map starts passing word rules": 270,
+      "intact starts checked": 351,
+      "intact starts passing word rules": 270,
+      "families tried": 3,
+      "maps tried": 240,
+      "maps without a matching scramble": 93,
+      "maps with shared wording": 126,
+      "maps without a matching control": 20,
+      "triples": 1
+    }
+  },
+  "familiar_joins_opening_ending": {
+    "1+0": 2,
+    "1+1": 3,
+    "2+1": 1,
+    "0+1": 1,
+    "2+2": 1
+  },
+  "scrambles": {
+    "314265": 5,
+    "241365": 3
+  },
+  "exclusions": {
+    "families": 22942,
+    "families_excluded": 9059,
+    "sets_file": "not present",
+    "records_with_conflicting_entries": 0,
+    "records_dropped_for_paragraph_lengths": []
+  },
+  "settings": {
+    "salt": "local/2026/",
+    "piece": 4,
+    "skip": 8,
+    "scrambles": [
+      "241365",
+      "314265"
+    ],
+    "splits": [
+      "0",
+      "2",
+      "4"
+    ],
+    "named_exclusions": [
+      "BB00029",
+      "BB00675",
+      "BH00603",
+      "BH00843",
+      "BH03676",
+      "BH04088",
+      "BH08342"
+    ],
+    "widespread_words": 150,
+    "content_words": 10,
+    "content_difference": 2,
+    "families": 48,
+    "paragraphs": 4,
+    "starts": 30
+  },
+  "interval_95": {},
+  "sha256": {}
+}
