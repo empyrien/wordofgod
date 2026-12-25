@@ -4,6 +4,8 @@ The [earlier comparison](../one-volume/README.md) proposed **BH00085 and BH00018
 
 The stronger result is something we can verify word by word. [A whole Tablet of 2,782 words inside another letter](../manuscript-units/README.md) survives as a headed work in two related manuscript collections. A separate prayer circulates with two different endings. These findings show how substantial texts can be embedded in correspondence. They recover readable words already preserved in the sources. The [test for an additional sentence connecting the proposed pair](../two-epistles/findings.md) failed.
 
+[Interactive diagrams](map.html) (download and open locally) · [Nineteen additional volumes](../manuscript-extension/README.md) · [The last thousand words](../manuscript-extension/counts.md)
+
 ## Look just before page 59
 
 [The instruction, BH00383 ¶6](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/226976382/1#311481252), addresses Ḥaydar before ‘Alí. If he should visit the land of Khá, he is advised to have with him two epistles, one for Nabíl-i-Akbar and another specifically for Muḥammad before ‘Alí.
