@@ -101,15 +101,22 @@ def scan(binary,raw,out):
     keys=list(strings)
     qs=[''.join(strings[k]) for k in keys]
     stats=Counter()
+    control=[]
     def rows():
         for row in csv.reader((raw/'forms.tsv').open(),delimiter='\t',quoting=csv.QUOTE_NONE):
             if len(row)<3: continue
             pin,n,*w=row
             stats['paragraphs']+=1
             stats['words']+=len(w)
-            yield pin+'.'+n,list(map(letters,w))
+            record=(pin+'.'+n,list(map(letters,w)))
+            if pin=='BB00675':control.append(record)
+            yield record
     data=scanner(binary,qs,rows())
     assert stats['words']==8260110
+    assert len(control)==2
+    found={k:v for k,v in data.items() if k[0].startswith('BB00675.')}
+    assert found==brute(qs,control)
+    stats['direct_control_comparisons']=len(qs)*len(control)
     meta={r['pin']:r for r in csv.DictReader((raw/'records.csv').open())}
     matches=[]
     together=defaultdict(list)
