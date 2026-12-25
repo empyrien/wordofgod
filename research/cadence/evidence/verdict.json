@@ -1,0 +1,77 @@
+{
+  "arms": {
+    "benchmark shuffled": {
+      "both_connected": 1,
+      "either_connected": 2,
+      "final": 0,
+      "n": 12,
+      "recognized": 0,
+      "same_roles": 0
+    },
+    "benchmark straight": {
+      "both_connected": 10,
+      "either_connected": 11,
+      "final": 7,
+      "n": 12,
+      "recognized": 2,
+      "same_roles": 8
+    },
+    "focal shuffled": {
+      "both_connected": 0,
+      "either_connected": 0,
+      "final": 0,
+      "n": 24,
+      "recognized": 0,
+      "same_roles": 0
+    },
+    "focal straight": {
+      "both_connected": 0,
+      "either_connected": 0,
+      "final": 0,
+      "n": 24,
+      "recognized": 0,
+      "same_roles": 0
+    },
+    "others shuffled": {
+      "both_connected": 0,
+      "either_connected": 0,
+      "final": 0,
+      "n": 121,
+      "recognized": 0,
+      "same_roles": 0
+    },
+    "others straight": {
+      "both_connected": 0,
+      "either_connected": 0,
+      "final": 0,
+      "n": 121,
+      "recognized": 0,
+      "same_roles": 0
+    }
+  },
+  "contrasts": {
+    "benchmark": {
+      "neither": 5,
+      "straight": 7
+    },
+    "focal": {
+      "neither": 24
+    },
+    "others": {
+      "neither": 121
+    }
+  },
+  "descriptive_sign_tail": null,
+  "gate": false,
+  "passed": {
+    "benchmark straight": [
+      "C0039",
+      "C0045",
+      "C0073",
+      "C0089",
+      "C0118",
+      "C0240",
+      "C0313"
+    ]
+  }
+}
