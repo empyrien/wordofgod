@@ -37,7 +37,7 @@ PAT={
     'sad':r'ارض *صاد|اصفهان',
     'sahifa':r'صحيف(?:ة|ه|تين|تان)',
     'volume':r'يك *جلد',
-    'dispatch':r'ارسال|ابعث|ابْعث|ارسل|ابعثوا',
+    'dispatch':r'ارسال|ابعث|ارسل',
     'copy':r'صورت|سواد|نسخه|نسخة|استنساخ',
     'kin_address':r'(?<!\S)(?:و|ف)?يا *(?:ابن *اخ|ابن *اخت|ابن *الاخ|ابن *الاخت|ابن *الشيخ|ابن *النبيل)',
     'brother':r'(?<!\S)(?:و|ب|ل)?(?:اخ|اخوي|اخيك|اخوك|اخي|اخاك|اخته|برادر|برادرت|برادرش|اخيه)(?!\S)',
@@ -74,6 +74,8 @@ def main(raw,out):
         if pin not in held and pin not in qa:
             continue
         p,num,*words=line.split()
+        if not words:
+            continue
         present.add(p)
         text=' '.join(x for x in map(eastern, words) if x)
         if not text:
@@ -92,7 +94,7 @@ def main(raw,out):
         return {p for p in held if k in signals.get(p,{})}
     A,B=yes('address'),yes('before')
     pool=(named & held.keys()) | A | yes('nabil_ali')
-    samples=pool|TRACK|qa|set(passages)|yes('named_nephew')|akbar
+    samples=pool|TRACK|qa|set(passages)|yes('named_nephew')|akbar|yes('volume')|yes('kha')
     def idx(p,k):
         return ' '.join(map(str,signals.get(p,{}).get(k,[])))
     out.mkdir()
@@ -128,6 +130,7 @@ def main(raw,out):
         'document_intersections':{},
         'paragraph_hits':dict(submitted),
         'named_nephews':sorted(yes('named_nephew')),
+        'volume':sorted(yes('volume')),
         'volume_and_kha':sorted(yes('volume')&yes('kha')),
         'sahifa_dispatch_kha':sorted(yes('sahifa')&yes('dispatch')&yes('kha')),
         'after_BH01084':dict(neighbors),
