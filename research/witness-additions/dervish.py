@@ -29,7 +29,7 @@ def documents(raw):
     return data
 
 
-def classify(tokens):
+def classify(tokens,ordered=False):
     w = [letters(t) for t in tokens]
     # Literal reading after hu allah, even when an extended title follows.
     if w[0] == OPEN:
@@ -51,7 +51,7 @@ def classify(tokens):
         terms = w[head:k] + w[end:]
     return dict(opening=h, blessing=tail, open_word=skip+1 if skip else '',
                 after_open=tokens[skip] if skip else '', blessing_word=end+1 if end else '',
-                after_blessing=tokens[end] if end else ''), set(terms)
+                after_blessing=tokens[end] if end else ''), (terms if ordered else set(terms))
 
 
 def split(volume, data):

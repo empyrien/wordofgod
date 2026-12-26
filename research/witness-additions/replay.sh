@@ -63,7 +63,9 @@ c++ -O3 -std=c++17 "$D/within.cpp" -o "$O/within"
 python3 -B "$D/refrains.py" "$O" "$O/refrains" "$O/interval-notes.txt" "$O/within"
 python3 -B "$D/copyweights.py" "$O" "$O/refrains" "$O/copyweights"
 python3 -B "$D/variants.py" "$O" "$O/copyweights" "$O/variants"
-for part in number packet endings hidden single counsel poems twins refrains variants; do
+python3 -B "$D/dervish.py" "$RAW" "$O" "$O/daystar"
+python3 -B "$D/daycheck.py" "$RAW" "$O/daystar"
+for part in number packet endings hidden single counsel poems twins refrains variants daystar; do
     diff -rq "$D/$part" "$O/$part"
 done
 for part in audit copyweights; do
