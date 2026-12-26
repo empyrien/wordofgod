@@ -138,7 +138,6 @@ def real(raw,out,arm):
         stats,tests=joins.audit(texts())
     finally:j.load=first
     vid,flat,meta=holders.pop('data')
-    tally={w:(a,b) for a,b,f,g,w,l in meta if w in key}
     counts=np.bincount(flat);counts[0]=0
     closer={i for w,i in vid.items() if w in j.CLOSE or
               w[:1]=='و' and counts[vid.get(w[1:],0)]>counts[i]}
@@ -146,7 +145,9 @@ def real(raw,out,arm):
     known=np.sort(j.h4([flat[i:len(flat)-3+i] for i in range(4)]))
     seen=set()
     results=[]
-    for a,b,f,_,w,lang in sorted(meta,key=lambda m:m[0]-m[1]):
+    keep={}
+    for m in sorted(meta,key=lambda m:m[0]-m[1]):keep.setdefault(m[3],m)
+    for a,b,f,_,w,lang in keep.values():
         T=flat[a:b].tolist()
         if b-a<2*j.MINP:continue
         chosen=j.series(T,closer)
@@ -177,6 +178,9 @@ def real(raw,out,arm):
             assert (1 in decisions)==(len(pp)>=j.MINP)
             n=min(j.CAP,len(pp))
             split=(3*n+4)//5
+            if decisions:
+                assert decisions[1]['pairs']==split
+                if 2 in decisions:assert decisions[2]['pairs']==n-split
             results.append(dict(mode=arm,work=w,origin=h,lang=l,usable=len(chosen),pairs=len(pp),
                 consecutive=sum(pp[:n]),early_consecutive=sum(pp[:split]),late_consecutive=sum(pp[split:n]),
                 eligible=int(1 in decisions),opening=decisions.get(1,{}).get('passed',0),
