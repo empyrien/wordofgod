@@ -1,0 +1,107 @@
+{
+  "works": 23325,
+  "families": 22934,
+  "words": 8337535,
+  "letters": 31561262,
+  "frames": 42012,
+  "hosts": 15197,
+  "slots": 1106900,
+  "all": {
+    "cross_only": false,
+    "links": 7036851,
+    "moved_links": 7694145,
+    "clusters": 10966,
+    "clusters_reversed": 10966,
+    "clusters_displaced": 8863,
+    "reverse_floor": 1.623249290397901,
+    "displaced_max": 7.601155718035018,
+    "forward_max": 8.680336964082642,
+    "stages": {
+      "length": 170,
+      "span": 169,
+      "bound": 11,
+      "margin": 11
+    },
+    "named": {
+      "BB00002": {
+        "source": "Q012",
+        "frames": 10,
+        "hits": 117,
+        "clusters": 2,
+        "largest": 3,
+        "span": 126,
+        "passed": 0
+      },
+      "BB00006": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 16,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      },
+      "BB00008": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 153,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      }
+    },
+    "winners": 2
+  },
+  "cross": {
+    "cross_only": true,
+    "links": 6787302,
+    "moved_links": 7346996,
+    "clusters": 6168,
+    "clusters_reversed": 6168,
+    "clusters_displaced": 3913,
+    "reverse_floor": 1.410174465089049,
+    "displaced_max": 7.601155718035018,
+    "forward_max": 8.680336964082642,
+    "stages": {
+      "length": 110,
+      "span": 109,
+      "bound": 11,
+      "margin": 11
+    },
+    "named": {
+      "BB00002": {
+        "source": "Q012",
+        "frames": 10,
+        "hits": 117,
+        "clusters": 2,
+        "largest": 3,
+        "span": 126,
+        "passed": 0
+      },
+      "BB00006": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 16,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      },
+      "BB00008": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 153,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      }
+    },
+    "winners": 2
+  },
+  "same_path_both": [
+    "BB00207",
+    "BB00201"
+  ]
+}
