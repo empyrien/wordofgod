@@ -59,19 +59,25 @@ python3 -B "$D/retained.py" "$RAW" "$O" "$XHTML" "$O/hidden" "$O/packet" "$O/cou
 
 python3 -B "$D/poems.py" "$RAW" "$O" "$EXTRA" "$O/poems"
 python3 -B "$D/twins.py" "$O" "$BASE" "$NEW" "$O/twins"
-for part in number packet endings hidden single counsel poems twins; do
+c++ -O3 -std=c++17 "$D/within.cpp" -o "$O/within"
+python3 -B "$D/refrains.py" "$O" "$O/refrains" "$O/interval-notes.txt" "$O/within"
+python3 -B "$D/copyweights.py" "$O" "$O/refrains" "$O/copyweights"
+python3 -B "$D/variants.py" "$O" "$O/copyweights" "$O/variants"
+for part in number packet endings hidden single counsel poems twins refrains variants; do
     diff -rq "$D/$part" "$O/$part"
 done
-python3 -B - "$D/audit" "$O/audit" <<'PY'
+for part in audit copyweights; do
+python3 -B - "$D/$part" "$O/$part" <<'PY'
 import gzip, sys
 from pathlib import Path
 expected, actual = map(Path, sys.argv[1:])
 files = lambda root: {p.name for p in root.glob('*') if p.is_file()}
 if files(expected) != files(actual):
-    raise SystemExit(f'Audit file list differs: {files(expected) ^ files(actual)}')
+    raise SystemExit(f'Output file list differs: {files(expected) ^ files(actual)}')
 for name in sorted(files(actual)):
     read = (lambda f: gzip.decompress(f.read_bytes())) if name.endswith('.gz') else Path.read_bytes
     if read(expected/name) != read(actual/name):
-        raise SystemExit(f'Audit file differs: {name}')
-print('Match in audit, number, packet, endings, hidden, single, counsel, poems and twins. Image judgments are inputs.')
+        raise SystemExit(f'Output file differs: {name}')
 PY
+done
+echo 'All generated directories match. Image judgments are inputs.'
