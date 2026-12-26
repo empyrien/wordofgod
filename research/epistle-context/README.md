@@ -44,6 +44,12 @@ BH00383 ¶7 mentions Khaḍrá. [Notes on place names, p. 13](https://oceanoflig
 
 The best next evidence would be a dated dispatch naming both openings, a recipient's acknowledgement, or an early copy with a presentation note. A date for BH00383 earlier than one of the proposed works would exclude the pair. **The copying date alone cannot decide this.**
 
+### A copy without the instruction
+
+The National Archives volume is listed with this letter. The catalogue shortcut leads to PDF page 193. Instead, see [index entry 108](http://bluefin.live/wp-content/uploads/2022/08/NLAI.BH1_.pdf#page=11), [p. 171, PDF page 197](http://bluefin.live/wp-content/uploads/2022/08/NLAI.BH1_.pdf#page=197) and [p. 172, PDF page 198](http://bluefin.live/wp-content/uploads/2022/08/NLAI.BH1_.pdf#page=198). Page 171 enters the letter partway through ¶4. On 172, compare lines seven and eight. After the end of ¶5 the copy resumes at the phrase انصاف و عدل در ایران in ¶12. Two readers working from the image agreed about the transition but differed on the preceding word. A small boundary uncertainty does not affect the absence of ¶6.
+
+The electronic interval from the start of ¶6 to that resumption includes all of ¶¶6–11 and the first thirty prepared words of ¶12, **673 words or 2,458 normalized letters**. [Exact offsets](../return-of-titles/checked/nlai.json) · [File identity](../calendar-turn/images.tsv). [The printed collection, vol. 13, PDF page 35](https://oceanoflights.org/file/Publications-02_13.pdf#page=35) and [the Reference Library](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/226976382/1#311481252) retain the request. The manuscript may be an extract. It supplies no additional evidence for which two epistles were intended.
+
 ## The prayer with two endings
 
 This case grew out of a **failed** search for connected language across the pair. The high score came from ordinary adjacent text, mostly a prayer. That suggested a better question. Where else does the prayer appear and what comes after it?
