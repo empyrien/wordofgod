@@ -42,12 +42,12 @@ def choose(word,same,abj,mode):
     return None
 
 
-def prepare(T):
+def prepare(T,fold=2):
     w=T.work
     edges=np.r_[0,np.flatnonzero(np.diff(w))+1,len(w)]
     longest={}
     for a,b in zip(edges,edges[1:]):
-        if T.fold[a]!=2:continue
+        if T.fold[a]!=fold:continue
         f=T.fam[a]
         if f not in longest or longest[f][1]-longest[f][0]<b-a:longest[f]=(a,b)
     count=Counter()
@@ -66,7 +66,7 @@ def prepare(T):
         assert np.array_equal(a,choose(v,same,T.abj,mode))
         v[a+1]=(v[a+1]+1)%len(T.words)
         assert np.array_equal(a,choose(v,same,T.abj,mode))
-        assert (np.diff(a)>=GAP).all() and same[a].all() and T.fold[a+lo].max()==2
+        assert (np.diff(a)>=GAP).all() and same[a].all() and np.all(T.fold[a+lo]==fold)
         data.update((name+' '+','.join(map(str,a.tolist()))+'\n').encode())
         viable.append((cell,name,a+lo))
     return viable,count,data.hexdigest()
