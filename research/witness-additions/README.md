@@ -21,6 +21,8 @@ Some of the most promising results come from the **same writing in two orders**.
 | [Comparing copies by value](copyweights.md) | Conventional letter values match 69.4% in a new panel. A control that fixes the weights of just six common changing letters averages 67.6%. Weights learned from letter variation reach 79.3%. | These are near copies. The primary result fails the adjusted comparison. |
 | [The Báb on al-Ḥamd](hamd.md) | The longer discussion of the unseen alif occupies 405 tokens in one typed witness. It is visible in two hands. Another 424-token transition survives on pages present in a scan and passed over by its companion. | Neither establishes a universal instruction to omit an alif in calculations. |
 | [The fourth entry](series.md) | The name al-Ḥusayn between al-Ḥasan and the Qāʾim was predicted and located in Princeton. Another list agrees through four positions, then differs. | An explicit correspondence within this discussion has limited reach. |
+| [Which river?](rivers.md) | The Basmala commentary promises four rivers, but one copy and a provisional English version list three. Three copies distinguish water with oneness from milk with recognition of Muḥammad’s prophethood. Two different partial texts together explain the longer sense. | The related reading in the Cow was already discussed by Lawson. Neither four-drink list in Bahá’u’lláh makes this identification. |
+| [Who comes fourth?](lists.md) | One of four copies and a published quotation preserve the jurists in a four-part classification. Two different copies share a separate clause on obedience. | No hand here supplies both. The [prior ordinal rule](ordinals.md) has nine candidates against a minimum of twenty. |
 | [Letters at the four elements](ladder.md) | Three images name only ṣád for fire. Three give qáf, ráʾ, shín and táʾ. The reading *abjad* occurs in one hand. | The unbroken alphabet is a restoration. No image checked here gives the predicted letters at air, water and earth. |
 
 Further tests cover [quotations in other works](quotations.md), [the ending of a Persian saying](boundary.md), [a distinction before the letter table](before-table.md), [repeated grants and digital duplications](short-copies.md), and [a dropped negative already reflected in translation](limits.md). The order study also builds on a [previous test of the published arrangement](../hidden-words-order/README.md). “New” throughout means new to a particular comparison in this project. A manuscript may already be familiar to scholars, and a manuscript title or a later copy is no guarantee of authorship.
@@ -75,3 +77,14 @@ bash "$D/replay.sh" "$PI" "$W/new" "$W/raw" "$W/docs" "$W/more" "$W/extra"
 ```
 
 [Replay script](replay.sh) includes the synthetic fixture, a fresh build of the 53-volume screen, the individual comparisons, the run with the duplicate removed and exact checks against thirteen output directories. It compares compressed results by their contents. It prints the private directory where intermediate files and local texts are kept. It verifies the extra sources with [their manifest](extension.tsv) and checks the four official XHTML texts against their recorded digests. The conversion software, published files and HTML may change. Do not update expected hashes simply to make a run pass. Replaying a table verifies the computation conditional on its recorded readings. Inspect the linked photographs to challenge a reading.
+
+### Recheck the enumerations
+
+Run after the 53-volume replay, setting `SCAN` to the private directory printed at its start. Volume 60 is separate from the original 53, and used for the comparison at one place. [Page references and hashes](list-sources.csv) identify the photographs and printed sources. The [report](rivers.md) links to the provisional English text. Retain temporary reports privately. The [original feasibility study](../stated-lists/plan.md) has a reserved sample and a blinded packet. This replay checks the counts without publishing or examining that packet.
+
+```bash
+curl --fail --location --silent --show-error \
+  'https://www.datocms-assets.com/74307/1662988960-inba_typed-bwc-060.doc' -o "$W/extra/typed60.doc"
+textutil -convert docx -output "$W/extra/typed60.docx" "$W/extra/typed60.doc"
+bash "$D/enumerations.sh" "$W/raw" "$SCAN" "$W/extra"
+```
