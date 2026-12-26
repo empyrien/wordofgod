@@ -195,6 +195,8 @@ def run(books, train_docs, value, seed=1, B=4999, reps=5, strict=False, audit=No
             if V in (90, 0) and lang != "ar": continue
             H = [[hits(t[1], lang, V, lm, val) if t and t[0] == lang else None
                   for t in row] for row in lib]
+            if audit is not None and hasattr(audit, "capture"):
+                audit.capture(lang, V, H, lm, held)
             for k in ORDINALS:
                 parts = thread(H, k, rng, strict)
                 if audit: audit.design(lang, V, k, H, parts, fs, n, feas, real)
