@@ -14,6 +14,7 @@ Some of the most promising results come from the **same writing in two orders**.
 | [Twenty short Tablets](packet.md) | Two runs share all twenty in order. A third groups nineteen very differently. A nearby report explains why the names belong together. | The report does not fix their reading order. One name was missed in a typed run. |
 | [A parallel to the Book of the Covenant](covenant.md) | One address in that group spans two parts of a passage introduced in the Book as a previous utterance. The address ends just where the Book turns to another audience. A difference in wording is visible in Persian. | This gives a concrete candidate for comparison. The direction of transmission, date, exact first recipient and prior scholarship need further work. |
 | [A second order of counsels](counsel.md) | A 233-token apparent addition contains familiar clauses from elsewhere in the same Tablet. There are six preserved joins and dozens of inversions within individual pages. | A printed excerpt supports eight clauses of one order. Neither the verbal nor numerical features reliably reconstruct the alternative. |
+| [Between refrains](poems.md) | Together two shorter texts put three Arabic intervals back in their verified positions. Two Persian manuscript orders of a poem both give 19 couplets. | All three pieces are already published. Neither order supports the tested calendar correspondence. |
 | [The Báb on al-Ḥamd](hamd.md) | The longer discussion of the unseen alif occupies 405 tokens in one typed witness. It is visible in two hands. Another 424-token transition survives on pages present in a scan and passed over by its companion. | Neither establishes a universal instruction to omit an alif in calculations. |
 | [The fourth entry](series.md) | The name al-Ḥusayn between al-Ḥasan and the Qāʾim was predicted and located in Princeton. Another list agrees through four positions, then differs. | An explicit correspondence within this discussion has limited reach. |
 | [Letters at the four elements](ladder.md) | Three images name only ṣád for fire. Three give qáf, ráʾ, shín and táʾ. The reading *abjad* occurs in one hand. | The unbroken alphabet is a restoration. No image checked here gives the predicted letters at air, water and earth. |
@@ -60,7 +61,13 @@ done
 curl --fail --location --silent --show-error \
   'https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml' \
   -o "$W/extra/abjad-hw-ar.xhtml"
+curl --fail --location --silent --show-error \
+  'https://www.bahai.org/fa/library/authoritative-texts/bahaullah/call-divine-beloved/call-divine-beloved.xhtml' \
+  -o "$W/extra/call.xhtml"
+curl --fail --location --silent --show-error \
+  'https://www.bahai.org/fa/library/authoritative-texts/bahaullah/days-remembrance/days-remembrance.xhtml' \
+  -o "$W/extra/days.xhtml"
 bash "$D/replay.sh" "$PI" "$W/new" "$W/raw" "$W/docs" "$W/more" "$W/extra"
 ```
 
-[Replay script](replay.sh) includes the synthetic fixture, a fresh build of the 53-volume screen, the individual comparisons, the run with the duplicate removed and exact checks against seven output directories. It compares compressed results by their contents. It prints the private directory where intermediate files and local texts are kept. It verifies the extra sources with [their manifest](extension.tsv) and checks the official XHTML against its recorded digest. The conversion software, published files and HTML may change. Do not update expected hashes simply to make a run pass. Replaying a table verifies the computation conditional on its recorded readings. Inspect the linked photographs to challenge a reading.
+[Replay script](replay.sh) includes the synthetic fixture, a fresh build of the 53-volume screen, the individual comparisons, the run with the duplicate removed and exact checks against eight output directories. It compares compressed results by their contents. It prints the private directory where intermediate files and local texts are kept. It verifies the extra sources with [their manifest](extension.tsv) and checks the three official XHTML texts against their recorded digests. The conversion software, published files and HTML may change. Do not update expected hashes simply to make a run pass. Replaying a table verifies the computation conditional on its recorded readings. Inspect the linked photographs to challenge a reading.
