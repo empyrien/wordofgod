@@ -2750,7 +2750,7 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Inconclusive.** [Does the next part of a quotation answer a question?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/quotation-stops/findings.md) Calibration failed. The test could not reliably detect cases in which relevant material had been planted.
 
-- **Inconclusive.** [Are the three replies of BH00139 independently preserved as a complete set in the screened texts?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) Still unresolved. No other complete set appeared. A separately printed first reply lies outside the digitized comparison set. A source for the other two would be valuable.
+- **Inconclusive.** [Are the three replies of BH00139 independently preserved as a complete set in the screened texts?](https://github.com/empyrien/wordofgod/blob/e51925a30b1c302cd5ddce660e136636ca842380/research/notice-replies/README.md) All three in print, independence unresolved. Printed pages 45–47 show the list, all three replies and the return to the report. Pages 182–183 repeat the first separately.
 
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
@@ -3268,13 +3268,13 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Observed.** [Can the actual pages distinguish two swapped passages on teaching?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Joins checked. Both readers swapped the same two passages. The physical copies distinguish the openings. Parts of the handwriting remain uncertain.
 
-- **Observed.** [Does a manuscript’s short notice identify the recipients and order of a set of Tablets?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) One new match. The list in volume 44 matches three introductions of BH00139, in the same order. The first address has separate printed support.
+- **Observed.** [Does a manuscript’s short notice identify the recipients and order of a set of Tablets?](https://github.com/empyrien/wordofgod/blob/e51925a30b1c302cd5ddce660e136636ca842380/research/notice-replies/README.md) One new match. The list in volume 44 matches all three introductions of BH00139 in order. The printed letter shows the same sequence.
 
-- **Observed.** [Does the discovery example preserve the order of a man, his mother and his wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md) Confirmed as a comparison. Volume 18 names all three. The Reference Library gives the Tablets in that order. The two female recipients’ texts also appear in print.
+- **Observed.** [Does the discovery example preserve the order of a man, his mother and his wife?](https://github.com/empyrien/wordofgod/blob/e51925a30b1c302cd5ddce660e136636ca842380/research/notice-replies/relatives.md) Confirmed as a comparison. Volume 18 names all three. The Reference Library gives the Tablets in that order. The two female recipients’ texts also appear in print.
 
-- **Observed.** [Why did the 24-word comparison miss the address to the wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md) Heading overlap. The separate record begins with nine tokens of heading. Aligning at the invocation brings the two readings together.
+- **Observed.** [Why did the 24-word comparison miss the address to the wife?](https://github.com/empyrien/wordofgod/blob/e51925a30b1c302cd5ddce660e136636ca842380/research/notice-replies/relatives.md) Heading overlap. The separate record begins with nine tokens of heading. Aligning at the invocation brings the two readings together.
 
-- **Observed.** [Would ordering the two Kháns by page number preserve their sequence in the letter?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) Opposite order. Riḍá precedes Muḥammad ‘Alí in the short list and fuller report. Their addresses occur in reverse order in volume 23.
+- **Observed.** [Would ordering the two Kháns by page number preserve their sequence in the letter?](https://github.com/empyrien/wordofgod/blob/e51925a30b1c302cd5ddce660e136636ca842380/research/notice-replies/README.md) Opposite order. Riḍá precedes Muḥammad ‘Alí in the short list and fuller report. Their addresses occur in reverse order in volume 23.
 
 ## Initials and personal identifications
 
