@@ -1,0 +1,82 @@
+"""Replay the completed comparisons. Never calls AI or retrieves external files.
+python3 -B replay.py BASE LATER RAW DOCS MORE NEW_OUT [PARALLELISM]
+Prepare RAW with catalog.csv and supply the checked DOCS and MORE directories.
+"""
+import csv,sys,subprocess
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = Path(__file__).resolve().parent
+
+
+def compare(name,out):
+    a,b=HERE/name,out/name
+    files=lambda d:sorted(p.relative_to(d) for p in d.rglob('*') if p.is_file())
+    expected=files(a)
+    assert expected and files(b)==expected,name
+    for p in expected:
+        assert (a/p).read_text()==(b/p).read_text(),(name,p)
+    print(name,len(expected),'compared',flush=True)
+    return len(expected)
+
+
+def independent():
+    # Independent count of agreements with the presented options.
+    def table(p):
+        with (HERE/p).open() as f:return list(csv.DictReader(f))
+    offers={(r['judge'],r['option']):r['block'] for r in table('challenge/options.csv')}
+    records=table('challenge/bank.csv')
+    assert len(records)==len(offers)==80
+    for judge in 'EF':
+        got={r['trial']:r for r in table('judgments/'+judge+'.csv')}
+        seen=[r for r in records if r['judge']==judge]
+        pool={v for (j,o),v in offers.items() if j==judge}
+        assert len(seen)==len(pool)==len(got)==40
+        assert sum(r['block'] in pool for r in seen)==30
+        true,false,missing,hits=0,0,0,0
+        for r in seen:
+            prediction=got[r['trial']]
+            selected=offers[judge,prediction['choice']]
+            assert selected==r['picked'] and prediction['accept']==r['accept']
+            hits+=selected==r['block']
+            if prediction['accept']=='1':
+                true+=selected==r['block']
+                false+=selected!=r['block']
+                missing+=r['block'] not in pool
+        assert (true,false,missing,hits)==(4,11 if judge=='E' else 8,3,6)
+    rows=table('ordered/positions.csv')
+    assert {r['host'] for r in rows if int(r['excess'])>=200 and
+            r['agreed']=='1' and not int(r['excluded'])}=={'BH00139'}
+    target=next(r for r in rows if r['host']=='BH00139')
+    assert target['key']=='42536e88bf'
+    sample=[r for r in table('stress/units.csv') if r['host']==target['host']]
+    assert len(sample)==3 and sum(int(r['tokens']) for r in sample)==606
+    print('Reader choices, absent items and new eligible group checked.',flush=True)
+
+
+def main(base,newer,raw,docs,more,out,limit=1):
+    opts={'cases': ('examples',raw),
+          'ranks': ('score',raw,out/'cases'),
+          'reading': ('reading','score',raw,HERE/'judgments'),
+          'challenge': ('challenge','score',raw,HERE/'judgments'),
+          'joins': ('joins',raw,docs,more),
+          'relatives': ('relatives',raw,docs,more),
+          'ordered': ('each','test',docs,more,raw,HERE/'forecasts'),
+          'stress': ('stress',docs,more,raw,base,newer)}
+    def run(name):
+        script,*params=opts[name]
+        call=[sys.executable,'-B',str(HERE/(script+'.py')),*map(str,params),str(out/name)]
+        subprocess.run(call,check=True,stdout=subprocess.DEVNULL)
+        return compare(name,out)
+    out.mkdir()
+    total=run('cases')
+    with ThreadPoolExecutor(max_workers=limit) as workers:
+        total+=sum(workers.map(run,list(opts)[1:]))
+    independent()
+    print(total,'reproduced text files. Recorded reader decisions and scans require separate review.')
+
+
+if __name__=='__main__':
+    if not __debug__:raise ValueError('Use assertions')
+    assert len(sys.argv) in (7,8)
+    main(*(Path(p).resolve() for p in sys.argv[1:7]),int(sys.argv[7]) if len(sys.argv)>7 else 1)
