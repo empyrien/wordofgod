@@ -7,7 +7,6 @@ import sys,re
 import stair
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'nineteen-rivers'))
 from cry import books,write,read,fold,dictionaries,clauses,lexicon
-from positions import raw_text
 
 PAIR={'BH00232':11,'BH00306':93}
 ORDERS=(*stair.ORDERS,stair.AS_WRITTEN)
