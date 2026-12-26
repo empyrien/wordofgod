@@ -147,8 +147,9 @@ def evaluate(parts, lm, real, rng, m, B):
     p = max(tails)
     base = max(A.mean(), Z.mean())
     rho, rev = ((x - base) / (real * E - base) for x in (fwd, back))
-    q, share = min(1., m * p), max(ex) / max(sum(ex), 1e-9)
-    ok = bool(real * E > base and q <= .01 and rho >= .5 and rev <= rho / 2 and share <= .5)
+    q = min(1., m * p)
+    share = max(ex)/sum(ex) if sum(ex) > 0 else None
+    ok = bool(real * E > base and q <= .01 and rho >= .5 and rev <= rho / 2 and share is not None and share <= .5)
     return dict(links=E, q=q, rho=rho, rev=rev, share=share, ok=ok,
                 p_order=tails[0],p_slot=tails[1],fwd=fwd/E,back=back/E,real=real,
                 order=A.mean()/E,slot=Z.mean()/E)
