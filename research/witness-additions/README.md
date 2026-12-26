@@ -25,11 +25,13 @@ Some of the most promising results come from the **same writing in two orders**.
 | [Who comes fourth?](lists.md) | One of four copies and a published quotation preserve the jurists in a four-part classification. Two different copies share a separate clause on obedience. | No hand here supplies both. The [prior ordinal rule](ordinals.md) has nine candidates against a minimum of twenty. |
 | [Letters at the four elements](ladder.md) | Three images name only ṣád for fire. Three give qáf, ráʾ, shín and táʾ. The reading *abjad* occurs in one hand. | The unbroken alphabet is a restoration. No image checked here gives the predicted letters at air, water and earth. |
 
+The [page review](physical.md) also tests [where the light passage belongs in the Commentary on the Disconnected Letters](margin.md) and [which image continues the Tablet of Job](turns.md).
+
 Further tests cover [quotations in other works](quotations.md), [the ending of a Persian saying](boundary.md), [a distinction before the letter table](before-table.md), [repeated grants and digital duplications](short-copies.md), and [a dropped negative already reflected in translation](limits.md). The order study also builds on a [previous test of the published arrangement](../hidden-words-order/README.md). “New” throughout means new to a particular comparison in this project. A manuscript may already be familiar to scholars, and a manuscript title or a later copy is no guarantee of authorship.
 
 ## How the search selected the pages
 
-[Detector and criteria set in advance](plan.md) · [One line for each location](review.csv) · [Image follow-up criteria](review-plan.md)
+[Detector and criteria set in advance](plan.md) · [Initial text review](review.csv) · [Image follow-up criteria](review-plan.md) · [Review of all 104 locations](physical.md) · [Direct image ledger](pages.csv)
 
 * Start from **23,211** nonempty records in the three inventory series and 53 typed manuscript volumes. Normalize Arabic-script letters with the [existing reader](../epistle-context/typed.py). Across 245,617,867 anchor pairs the [detector](bridge.cpp) proposes 92,995 intervals. The [first filters](reject.py) remove 651 by size, 68,934 for rival record families and 22,531 for repetition in the volume. This leaves 879. The [gate counts](audit/counts.json) are sequential.
 * With the [second filter](novelty.py), 148 intervals meet the discovery criteria. Overlaps reduce these to [104 locations](audit/sites.csv) in 27 volumes, 52 BH, 51 BB and one AB. Four overlap an earlier search, so 100 are new **locations for review**. The [first screen](review.csv) describes the local context of each one. Distinguish checks in that very hand from reports of a close parallel or a nearby passage. The screen is a triage list, never a tally of missing works.
