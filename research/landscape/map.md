@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**295 series · 1,831 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**297 series · 1,843 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 217 |
-| No reliable support | 565 |
-| Inconclusive | 258 |
+| No reliable support | 567 |
+| Inconclusive | 259 |
 | Could not test | 100 |
 | Reported only | 5 |
-| Observed | 686 |
+| Observed | 695 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -242,6 +242,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) | 6 | The predicted Sháhrúd passage continues for about a thousand words after a blessing. Thirteen more passages had separate settings. The precise counts depend on the copy. | [289.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md) |
 | [291](../test-register.md#finding-differences-between-copies-without-assuming-an-ending) | 8 | A prayer has an extra petition in one copy, and the Tablet of Yúsuf contains a printed instruction absent from the digital record. Four predicted skips were confined to typed files. | [291.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md) |
 | [293](../test-register.md#a-correspondence-in-two-arrangements) | 6 | Five requests uniquely fit a known separate reply with a chosen vocabulary. The same letter also changes the placement of one address and a reference to two people. A fresh transfer test had no eligible lists. | [293.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md) |
+| [297](../test-register.md#a-tablet-for-each-person-named-in-a-short-report) | 5 | One new notice predicted three headings in order. Another known letter reverses the page order of the separate copies. | [297.1](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -267,6 +268,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [275](../test-register.md#long-selections-and-real-prose-controls) | 10 | Inserting real prose won 391 of 416 searches across long texts. No original 38-word reading showed a reliable advantage over reordered directions. | [275.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md) |
 | [288](../test-register.md#when-an-opening-sounds-right) | 2 | The continuation exposed a convincing artificial opening. A fixed sequence of paragraph endings had no connected readings and the reading procedure also missed some real prose. | [288.1](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/phrase-joins/README.md) |
 | [295](../test-register.md#can-a-language-test-tell-exchanged-endings-apart) | 3 | Immediate Arabic joins beat the fixed accuracy threshold twice. A gap of 24 words removes that advantage. Persian missed replication. These rates cannot certify a single sentence. | [295.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md) |
+| [296](../test-register.md#recognizing-a-real-continuation-among-plausible-alternatives) | 7 | Two-way assignment worked well. With answers withheld the readers accepted more wrong texts than right ones. | [296.1](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) |
 
 ## Which attractive routes weakened or stopped?
 

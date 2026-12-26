@@ -12005,3 +12005,83 @@ Each trial compares two original joins with both exchanges of their endings. Tie
 - **Replication missed.** The second panel declined. Its lower bound was below the required 55%.
 - **Statistical significance** · Held-out calibration. 63.89% of 306 and 59.16% of 322. Second lower bound 53.02%.
 - **Previously known?** Same scoring rule.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## Recognizing a real continuation among plausible alternatives
+
+Forty further locations with known answers. The same examples underlie several panels. Reader sessions were separate and answerable choices were shuffled. The scores measure retrieval of existing text.
+
+### [Can the 21 petition classes find a whole reply across the library?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **No reliable lift.** No answer was uniquely first. The best tied position in a restricted pool still had eleven candidates.
+- **Statistical significance** · Sign test did not pass .025. 16 better, 9 worse and 15 tied among 40. One-sided p = .11476.
+- **Previously known?** Fixed vocabulary from the earlier five requests.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can grammatical agreement improve the rank of an embedded work?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Limited rank advantage.** The mean fraction of rivals beaten rose from 49.57% to 60.62% in the extension. None was uniquely first. The earlier panel missed the thresholds.
+- **Statistical significance** · Two declared checks passed on the new panel. 20 wins, 8 losses and 12 ties, p = .01785. Reassignment p = .00120. Restricted comparison p = .04358.
+- **Previously known?** Claude proposed 27 expressions before ranking, without seeing the examples.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can masked readers assign both openings if given two introductions?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Passed for paired choices.** The first reader missed one. Both were shown the same material in separate shuffles.
+- **Statistical significance** · A fair assignment comparison. 19/20 and 20/20. Predesignated reader p = .0000200. Shared word types alone gave 13/20.
+- **Previously known?** Blinded orientations and redaction coordinates recorded in advance.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does assignment survive removing the nearest 24 words on each side?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Passed on these pairs.** Both fresh sessions missed the same four pairs. Both flagged two possible names or titles.
+- **Statistical significance** · Same material and changed snippets. 16/20 each, nominal p = .00591 per reader. 14/18 each without flags.
+- **Previously known?** Follow-up agreed before unmasking the shorter panels.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do first choices among forty beat unrestricted shuffles?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Weak test passed.** Each reader found six of the thirty available texts. A later comparison restricted to the twelve intact pairs did not show a reliable advantage.
+- **Statistical significance** · Conditional on the alternatives. 99,999 label shuffles. E p = .00011, F p = .00014. Later paired checks .109 and .188.
+- **Previously known?** Predeclared weak comparison. Closer comparisons are exploratory.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do the readers know when a continuation is missing?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Reliability test failed.** Both accepted three of ten absent cases. They endorsed the same wrong answer four times and the same right one twice.
+- **Statistical significance** · Below the 80% precision criterion. 4/15 and 4/12 accepted correctly. Both also missed the minimum of five correct endorsements.
+- **Previously known?** Ten undisclosed omissions, authentic substitutes and unrestricted reuse.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can the actual pages distinguish two swapped passages on teaching?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md)
+
+- **Joins checked.** Both readers swapped the same two passages. The physical copies distinguish the openings. Parts of the handwriting remain uncertain.
+- **Statistical significance** · Documentary comparison. 8 of 40 recorded joins found in 49 typed volumes. 0 of 55 distinct alternatives. Both disputed pages inspected.
+- **Previously known?** Recorded page expectations after the readers chose and before checking those scans.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## A Tablet for each person named in a short report
+
+Lists fixed before hunting for longer texts. One previous example demonstrates a heading problem. One new group can test the order. Previously known contexts stay separate.
+
+### [Does a manuscript’s short notice identify the recipients and order of a set of Tablets?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md)
+
+- **One new match.** The list in volume 44 matches three introductions of BH00139, in the same order. The first address has separate printed support.
+- **Statistical significance** · One eligible new family. 57 windows, 9 agreed lists, 46 located, 2 longer including the control. The new addresses have 240, 174 and 192 prepared words.
+- **Previously known?** Rule and reader lists committed before locating the fuller record. Names were visible.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the discovery example preserve the order of a man, his mother and his wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md)
+
+- **Confirmed as a comparison.** Volume 18 names all three. The Reference Library gives the Tablets in that order. The two female recipients’ texts also appear in print.
+- **Statistical significance** · Discovery case only. 512 prepared words in all. One and four letter changes to the two separately filed bodies.
+- **Previously known?** Detected while reviewing a failed short-window alignment.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Why did the 24-word comparison miss the address to the wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md)
+
+- **Heading overlap.** The separate record begins with nine tokens of heading. Aligning at the invocation brings the two readings together.
+- **Statistical significance** · Post hoc inspection. 22 edits in 176 normalized letters in the original test and 2 in 169 in the diagnostic. The miss stands.
+- **Previously known?** No change to the threshold or original series.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Would ordering the two Kháns by page number preserve their sequence in the letter?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md)
+
+- **Opposite order.** Riḍá precedes Muḥammad ‘Alí in the short list and fuller report. Their addresses occur in reverse order in volume 23.
+- **Statistical significance** · Previously studied example, missed by main search. The first starts on p. 13 and the second on p. 7. The separate inventory bodies each differ by two edits.
+- **Previously known?** Names and wider context linked the short text after unmasking.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Are the three replies of BH00139 independently preserved as a complete set in the screened texts?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md)
+
+- **Still unresolved.** No other complete set appeared. A separately printed first reply lies outside the digitized comparison set. A source for the other two would be valuable.
+- **Statistical significance** · Limited coverage. 49 volumes, 23,211 other records and an official digital collection checked at 12% tolerance.
+- **Previously known?** Search after establishing the three boundaries.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.

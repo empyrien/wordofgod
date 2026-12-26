@@ -24137,5 +24137,161 @@
         "scope": "Immediate Persian swaps in the two reserved panels under the fixed lower-bound rule. This does not exclude other Persian reading tests."
       }
     ]
+  },
+  {
+    "title": "Recognizing a real continuation among plausible alternatives",
+    "note": "Forty further locations with known answers. The same examples underlie several panels. Reader sessions were separate and answerable choices were shuffled. The scores measure retrieval of existing text.",
+    "rows": [
+      {
+        "test": "Can the 21 petition classes find a whole reply across the library?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "No reliable lift",
+        "observation": "No answer was uniquely first. The best tied position in a restricted pool still had eleven candidates.",
+        "significance": "Sign test did not pass .025",
+        "statistic": "16 better, 9 worse and 15 tied among 40. One-sided p = .11476.",
+        "prior": "Fixed vocabulary from the earlier five requests.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can grammatical agreement improve the rank of an embedded work?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Limited rank advantage",
+        "observation": "The mean fraction of rivals beaten rose from 49.57% to 60.62% in the extension. None was uniquely first. The earlier panel missed the thresholds.",
+        "significance": "Two declared checks passed on the new panel",
+        "statistic": "20 wins, 8 losses and 12 ties, p = .01785. Reassignment p = .00120. Restricted comparison p = .04358.",
+        "prior": "Claude proposed 27 expressions before ranking, without seeing the examples.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can masked readers assign both openings if given two introductions?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Passed for paired choices",
+        "observation": "The first reader missed one. Both were shown the same material in separate shuffles.",
+        "significance": "A fair assignment comparison",
+        "statistic": "19/20 and 20/20. Predesignated reader p = .0000200. Shared word types alone gave 13/20.",
+        "prior": "Blinded orientations and redaction coordinates recorded in advance.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does assignment survive removing the nearest 24 words on each side?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Passed on these pairs",
+        "observation": "Both fresh sessions missed the same four pairs. Both flagged two possible names or titles.",
+        "significance": "Same material and changed snippets",
+        "statistic": "16/20 each, nominal p = .00591 per reader. 14/18 each without flags.",
+        "prior": "Follow-up agreed before unmasking the shorter panels.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do first choices among forty beat unrestricted shuffles?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Weak test passed",
+        "observation": "Each reader found six of the thirty available texts. A later comparison restricted to the twelve intact pairs did not show a reliable advantage.",
+        "significance": "Conditional on the alternatives",
+        "statistic": "99,999 label shuffles. E p = .00011, F p = .00014. Later paired checks .109 and .188.",
+        "prior": "Predeclared weak comparison. Closer comparisons are exploratory.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do the readers know when a continuation is missing?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Reliability test failed",
+        "observation": "Both accepted three of ten absent cases. They endorsed the same wrong answer four times and the same right one twice.",
+        "significance": "Below the 80% precision criterion",
+        "statistic": "4/15 and 4/12 accepted correctly. Both also missed the minimum of five correct endorsements.",
+        "prior": "Ten undisclosed omissions, authentic substitutes and unrestricted reuse.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can the actual pages distinguish two swapped passages on teaching?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md",
+        "outcome": "Joins checked",
+        "observation": "Both readers swapped the same two passages. The physical copies distinguish the openings. Parts of the handwriting remain uncertain.",
+        "significance": "Documentary comparison",
+        "statistic": "8 of 40 recorded joins found in 49 typed volumes. 0 of 55 distinct alternatives. Both disputed pages inspected.",
+        "prior": "Recorded page expectations after the readers chose and before checking those scans.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      }
+    ]
+  },
+  {
+    "title": "A Tablet for each person named in a short report",
+    "note": "Lists fixed before hunting for longer texts. One previous example demonstrates a heading problem. One new group can test the order. Previously known contexts stay separate.",
+    "rows": [
+      {
+        "test": "Does a manuscript’s short notice identify the recipients and order of a set of Tablets?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md",
+        "outcome": "One new match",
+        "observation": "The list in volume 44 matches three introductions of BH00139, in the same order. The first address has separate printed support.",
+        "significance": "One eligible new family",
+        "statistic": "57 windows, 9 agreed lists, 46 located, 2 longer including the control. The new addresses have 240, 174 and 192 prepared words.",
+        "prior": "Rule and reader lists committed before locating the fuller record. Names were visible.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the discovery example preserve the order of a man, his mother and his wife?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md",
+        "outcome": "Confirmed as a comparison",
+        "observation": "Volume 18 names all three. The Reference Library gives the Tablets in that order. The two female recipients’ texts also appear in print.",
+        "significance": "Discovery case only",
+        "statistic": "512 prepared words in all. One and four letter changes to the two separately filed bodies.",
+        "prior": "Detected while reviewing a failed short-window alignment.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Why did the 24-word comparison miss the address to the wife?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md",
+        "outcome": "Heading overlap",
+        "observation": "The separate record begins with nine tokens of heading. Aligning at the invocation brings the two readings together.",
+        "significance": "Post hoc inspection",
+        "statistic": "22 edits in 176 normalized letters in the original test and 2 in 169 in the diagnostic. The miss stands.",
+        "prior": "No change to the threshold or original series.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Would ordering the two Kháns by page number preserve their sequence in the letter?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md",
+        "outcome": "Opposite order",
+        "observation": "Riḍá precedes Muḥammad ‘Alí in the short list and fuller report. Their addresses occur in reverse order in volume 23.",
+        "significance": "Previously studied example, missed by main search",
+        "statistic": "The first starts on p. 13 and the second on p. 7. The separate inventory bodies each differ by two edits.",
+        "prior": "Names and wider context linked the short text after unmasking.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Are the three replies of BH00139 independently preserved as a complete set in the screened texts?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md",
+        "outcome": "Still unresolved",
+        "observation": "No other complete set appeared. A separately printed first reply lies outside the digitized comparison set. A source for the other two would be valuable.",
+        "significance": "Limited coverage",
+        "statistic": "49 volumes, 23,211 other records and an official digital collection checked at 12% tolerance.",
+        "prior": "Search after establishing the three boundaries.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "inconclusive"
+      }
+    ]
   }
 ]

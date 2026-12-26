@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1831 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1843 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ The register covers 1831 distinct questions or screening decisions in 14 method 
 | Abjad totals, divisibility and periodicity | 19 | 53 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 66 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 75 | 160 | 58 | 28 | 0 | 225 |
+| Quotation, vocabulary and passage retrieval | 75 | 162 | 59 | 28 | 0 | 234 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 19 |
 | Author-stated numbers, names and units | 22 | 25 | 36 | 15 | 0 | 79 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -2630,6 +2630,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Does the Arabic advantage persist across a gap?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md) No comparable advantage. The matched exchanges with 24 words missing are much closer to chance. Different trial panels. 52.22% of 608 and 50.41% of 604.
 
+- **No reliable support.** [Can the 21 petition classes find a whole reply across the library?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) No reliable lift. No answer was uniquely first. The best tied position in a restricted pool still had eleven candidates. Sign test did not pass .025. 16 better, 9 worse and 15 tied among 40. One-sided p = .11476.
+
+- **No reliable support.** [Do the readers know when a continuation is missing?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Reliability test failed. Both accepted three of ten absent cases. They endorsed the same wrong answer four times and the same right one twice. Below the 80% precision criterion. 4/15 and 4/12 accepted correctly. Both also missed the minimum of five correct endorsements.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2745,6 +2749,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Inconclusive.** [Does another independent report determine which wording came first?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/study-pause/findings.md) Open. The specified search found no earlier independent prayer witness or adequate paired comparison for the Tablet of Wisdom.
 
 - **Inconclusive.** [Does the next part of a quotation answer a question?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/quotation-stops/findings.md) Calibration failed. The test could not reliably detect cases in which relevant material had been planted.
+
+- **Inconclusive.** [Are the three replies of BH00139 independently preserved as a complete set in the screened texts?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) Still unresolved. No other complete set appeared. A separately printed first reply lies outside the digitized comparison set. A source for the other two would be valuable.
 
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
@@ -3251,6 +3257,24 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Can five petition terms identify a separately filed response without its name?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md) Yes with adjusted forms. BH03388 alone covers all five. Its order differs. The fixed vocabulary works in two of three typed copies.
 
 - **Observed.** [Can a model distinguish the original Arabic pair of joins?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md) Replicated. Both reserved panels exceeded the predeclared lower-bound requirement.
+
+- **Observed.** [Can grammatical agreement improve the rank of an embedded work?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Limited rank advantage. The mean fraction of rivals beaten rose from 49.57% to 60.62% in the extension. None was uniquely first. The earlier panel missed the thresholds.
+
+- **Observed.** [Can masked readers assign both openings if given two introductions?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Passed for paired choices. The first reader missed one. Both were shown the same material in separate shuffles.
+
+- **Observed.** [Does assignment survive removing the nearest 24 words on each side?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Passed on these pairs. Both fresh sessions missed the same four pairs. Both flagged two possible names or titles.
+
+- **Observed.** [Do first choices among forty beat unrestricted shuffles?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Weak test passed. Each reader found six of the thirty available texts. A later comparison restricted to the twelve intact pairs did not show a reliable advantage.
+
+- **Observed.** [Can the actual pages distinguish two swapped passages on teaching?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/readings.md) Joins checked. Both readers swapped the same two passages. The physical copies distinguish the openings. Parts of the handwriting remain uncertain.
+
+- **Observed.** [Does a manuscript’s short notice identify the recipients and order of a set of Tablets?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) One new match. The list in volume 44 matches three introductions of BH00139, in the same order. The first address has separate printed support.
+
+- **Observed.** [Does the discovery example preserve the order of a man, his mother and his wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md) Confirmed as a comparison. Volume 18 names all three. The Reference Library gives the Tablets in that order. The two female recipients’ texts also appear in print.
+
+- **Observed.** [Why did the 24-word comparison miss the address to the wife?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/relatives.md) Heading overlap. The separate record begins with nine tokens of heading. Aligning at the invocation brings the two readings together.
+
+- **Observed.** [Would ordering the two Kháns by page number preserve their sequence in the letter?](https://github.com/empyrien/wordofgod/blob/d863d66bbab8993398f334e9615af81239031423/research/notice-replies/README.md) Opposite order. Riḍá precedes Muḥammad ‘Alí in the short list and fuller report. Their addresses occur in reverse order in volume 23.
 
 ## Initials and personal identifications
 
