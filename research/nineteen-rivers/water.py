@@ -2,7 +2,7 @@
 Usage: python3 -B water.py RAW PREP OLDER_TSV OUT [QURAN_JSON]
 """
 from six_prophets import PRE,EXT,Path,sys,write,Counter,defaultdict,all_books,bisect_right,bisect_left
-from itertools import product
+
 
 DAYS=['الاحد','الاثنين','الثلاثاء الثلثاء الثلاثا الثلثا','الاربعاء الاربعا','الخميس','الجمعه','السبت']
 DAY={p+d+v:i for i,s in enumerate(DAYS,1) for v in s.split()for p in ('','و','ف','ب','ل','ك')
@@ -31,7 +31,7 @@ def at(w,i,seq):
     return i+len(seq)<=len(w)and all(w[i+j] in PART[k]for j,k in enumerate(seq))
 
 
-def run(values,keys,span,ext=0):
+def run(values,keys,span,ext=0,control=False):
     dat=defaultdict(list)
     for i,x in values:dat[x].append(i)
     for start in dat[keys[0]]:
@@ -41,12 +41,23 @@ def run(values,keys,span,ext=0):
             u=bisect_right(ls,rr[-1])
             if u>=len(ls):break
             rr.append(ls[u])
-        if len(rr)==len(keys) and rr[-1]-rr[-2]<=ext and rr[-2]-start<=span if ext else (
-                len(rr)==len(keys) and rr[-1]-start<=span):
-            yield rr
+        if len(rr)!=len(keys):continue
+        if not ext:
+            if rr[-1]-start<=span:yield rr
+        elif rr[-2]-start<=span:
+            if rr[-1]-rr[-2]<=ext:
+                yield rr
+            elif control:
+                for x in dat[keys[-2]]:
+                    if x<=rr[-2] or x-start>span:continue
+                    ends=dat[keys[-1]]
+                    j=bisect_right(ends,x)
+                    if j<len(ends) and ends[j]-x<=ext:
+                        yield rr[:-2]+[x,ends[j]]
+                        break
 
 
-def inspect(w,ref,base,rows):
+def inspect(w,ref,base,rows,control=False):
     items=[]
     loose=[]
     nun=[]
@@ -61,11 +72,13 @@ def inspect(w,ref,base,rows):
         elif x in CLUE and at(w,i,['نون','وقايه']):nun.append(i)
     days=[(i,DAY[t]) for i,t in enumerate(w) if t in DAY]
     rnd=[(start,r)for start in range(1,8) for r in run(days,
-               [(start-1+j)%7+1 for j in range(7)],250,100)] if len(days)>=7 else []
+               [(start-1+j)%7+1 for j in range(7)],250,100,control)] if len(days)>=7 else []
     if not (items or loose or nun or rnd):return
     where=lambda ix:' '.join(str(ref(i))for i in ix)
     pos=lambda ix:' '.join(str(i+1)for i in ix)
     ns=sorted(nun)
+    done=FULL if not control else FULL|{p+t+a+k for p in ('','و','ف')for t in ('ب','ل','ك')
+                                 for a in ('','ال')for k in ('كمال','اكمال','تمام','اتمام')}
     near=lambda j,xs,gap:[i for i in xs if abs(j-i)<=gap]
     if items:
         for i,k in items:
@@ -90,7 +103,7 @@ def inspect(w,ref,base,rows):
     human.sort()
     for k,x in rnd:
         a=x[0];b=x[-1]
-        end=[i for i in range(max(0,b-12),min(len(w),b+13)) if w[i] in FULL]
+        end=[i for i in range(max(0,b-12),min(len(w),b+13)) if w[i] in done]
         d=dict(**base,day=k,first=ref(a),last=ref(b),positions=pos(x),duration=b-a,
                completion=where(end),nun=where(near(a,ns,500)))
         for tag,zs in [('water',items),('names',props),('body',human)]:
@@ -118,19 +131,24 @@ def test():
     words='الماء الرقيق ذو الوجهين والماء الابيض الغليظ والماء الابيض الرقيق والماء الاصفر والماء الاحمر والانفحه'.split()
     inspect(words+['الاحد','الاثنين','الثلثا','الاربعاء','الخميس','الجمعه','السبت','الكمال'],str,{},z)
     assert z['labels'][0]['order']=='123456' and z['days'][0]['completion']=='22'
+    tricky=[(0,1),(20,2),(30,3),(40,4),(68,5),(90,6),(241,6),(322,7)]
+    assert not list(run(tricky,range(1,8),250,100))
+    assert list(run(tricky,range(1,8),250,100,True))==[[0,20,30,40,68,241,322]]
     assert len(z['adjectives'])==3 and z['days'][0]['water']=='0 4 7 10 12 14'
     for u,v,n in [(250,100,1),(251,100,0),(250,101,0)]:
         s=[(i,j)for j,i in enumerate([0,4,20,99,200,u,u+v],1)]
         assert len(list(run(s,range(1,8),250,100)))==n
 
 
-def study(raw,prep,old,out,q=Path('.work/quran.json')):
-    forecast(old,out);rows=defaultdict(list)
+def study(raw,prep,old,out,q=Path('.work/quran.json'),mode=None):
+    if not mode:forecast(old,out)
+    rows=defaultdict(list)
     for base,w,ref in all_books(raw,prep,old,q):
         inspect([x.replace('ة','ه')for x in w],ref,
-                {k:base[k] for k in ('author','work','family')},rows)
+                {k:base[k] for k in ('author','work','family')},rows,bool(mode))
     for k,entries in rows.items():
-        write(out/('water-'+k+'.csv'),' '.join(entries[0]),entries)
+        if mode and k!='days':continue
+        write(out/(('again-' if mode else 'water-')+k+'.csv'),' '.join(entries[0]),entries)
         print(k,len(entries),Counter(d['author'] for d in entries))
 
 
