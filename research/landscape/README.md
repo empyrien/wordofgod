@@ -53,6 +53,15 @@
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.
 * **A source for changing direction.** [The Báb specifies when the first becomes last](../reading-checks/README.md). The four devotions retain their order, while the faculties reverse. The nearest apparent parallel in Bahá’u’lláh crosses a change of subject. The [larger comparison](../reading-checks/parallel.md) did not support a general rule.
 
+## Manuscript evidence, by what it can establish
+
+1. **[A full Tablet inside a report](../manuscript-units/README.md)**. Both predicted ends survive in two related collections. Ending at a blessing would discard about a thousand words.
+2. **[Five requests identify a known answer](../letter-packet/README.md)**. One separate record matches under a vocabulary chosen with the answer in view. Its ordering differs. Another comparison turns on the grammatical dual.
+3. **[A passage in the Báb’s numbered commentary](../return-of-titles/asr.md)**. The references to realms and explicit headings locate the later occurrence in two further scans. The first placement prediction failed, and the exact spacing varies.
+4. **[A printed instruction absent in a file](../return-of-titles/yusuf.md)**. The 66-letter difference is easy to verify in print. The [other prayer ending](../long-additions/README.md) needs an independent manuscript check.
+
+These are source and language findings. They do not establish an additional message. [All checks and exclusions](../reading-followup/README.md)
+
 ## Strongest findings, in order
 
 | Rank | What survives checking | How much it tells us |

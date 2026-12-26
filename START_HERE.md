@@ -6,6 +6,8 @@ We study how letters, numbers and visual arrangements work in the Arabic and Per
 
 Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
+**Latest manuscript results, 26 December 2026.** [What we could recover](research/reading-followup/README.md) includes a letter and a separate reply, differences between the handwriting and typed files, the Báb’s numbered commentary, failed tests and an offline replay. [Open the diagrams locally](research/epistle-context/map.html). Review the [two-person reference](research/letter-packet/README.md#two-people-in-a-passage-with-three-addresses) before testing recipient order.
+
 ## Start in the working branch
 
 Use `research/order-clues` for research and as your pull request base. The default branch `main` publishes a curated archive. The website download contains only part of the work. No chat history, private workspace or account is needed to read or run the examples.

@@ -1,6 +1,6 @@
-# Paused after the one-volume comparison
+# Earlier checkpoint after the one-volume comparison
 
-No agents are assigned. Read [the manuscript study](../one-volume/README.md) first. It gives the proposed identities, another explanation, image links and reproducible checks. The strongest established result here is the way a scribe actually placed two writings together. The instruction itself does not name their openings. **No additional sustained text has been recovered.**
+Work resumed. The [next comparison and handoff](../reading-followup/README.md) supersede this historical checkpoint. The following notes describe what was known at the pause. Read [the manuscript study](../one-volume/README.md) first. It gives the proposed identities, another explanation, image links and reproducible checks. The strongest established result here is the way a scribe actually placed two writings together. The instruction itself does not name their openings. **No additional sustained text has been recovered.**
 
 ## Evidence ready for review
 
