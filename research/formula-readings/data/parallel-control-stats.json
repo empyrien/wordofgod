@@ -1,0 +1,144 @@
+{
+  "works": 23405,
+  "families": 23014,
+  "words": 8386815,
+  "letters": 31748536,
+  "frames": 42778,
+  "hosts": 15253,
+  "slots": 1118063,
+  "all": {
+    "cross_only": false,
+    "links": 7106713,
+    "moved_links": 7758384,
+    "clusters": 11091,
+    "clusters_reversed": 11091,
+    "clusters_displaced": 8972,
+    "reverse_floor": 2.0537305573351974,
+    "displaced_max": 7.601155718035018,
+    "forward_max": 18.36592123078943,
+    "stages": {
+      "length": 211,
+      "span": 210,
+      "bound": 48,
+      "margin": 48
+    },
+    "named": {
+      "BB00002": {
+        "source": "Q012",
+        "frames": 10,
+        "hits": 117,
+        "clusters": 2,
+        "largest": 3,
+        "span": 126,
+        "passed": 0
+      },
+      "BB00006": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 16,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      },
+      "BB00008": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 153,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      }
+    },
+    "winners": 39
+  },
+  "cross": {
+    "cross_only": true,
+    "links": 6854647,
+    "moved_links": 7409000,
+    "clusters": 6284,
+    "clusters_reversed": 6284,
+    "clusters_displaced": 4015,
+    "reverse_floor": 2.0537305573351974,
+    "displaced_max": 7.601155718035018,
+    "forward_max": 18.36592123078943,
+    "stages": {
+      "length": 151,
+      "span": 150,
+      "bound": 48,
+      "margin": 48
+    },
+    "named": {
+      "BB00002": {
+        "source": "Q012",
+        "frames": 10,
+        "hits": 117,
+        "clusters": 2,
+        "largest": 3,
+        "span": 126,
+        "passed": 0
+      },
+      "BB00006": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 16,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      },
+      "BB00008": {
+        "source": "Q002",
+        "frames": 10,
+        "hits": 153,
+        "clusters": 0,
+        "largest": 0,
+        "span": 0,
+        "passed": 0
+      }
+    },
+    "winners": 39
+  },
+  "same_path_both": [
+    "MO00008",
+    "MO00036",
+    "MO00034",
+    "MO00026",
+    "MO00030",
+    "MO00028",
+    "MO00024",
+    "MO00023",
+    "MO00018",
+    "MO00012",
+    "MO00020",
+    "MO00038",
+    "MO00033",
+    "MO00017",
+    "MO00011",
+    "MO00007",
+    "MO00000",
+    "MO00039",
+    "MO00031",
+    "MO00022",
+    "MO00015",
+    "MO00003",
+    "MO00037",
+    "MO00019",
+    "MO00006",
+    "MO00035",
+    "MO00032",
+    "MO00029",
+    "MO00014",
+    "MO00009",
+    "MO00002",
+    "MO00021",
+    "MO00016",
+    "BB00207",
+    "MO00005",
+    "MO00025",
+    "BB00201",
+    "MO00010",
+    "MO00004"
+  ]
+}
