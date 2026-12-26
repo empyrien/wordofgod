@@ -24,12 +24,12 @@ SEED = 261208
 WIDTH = 8
 
 
-def marker(text):
+def marker(text, minimum=9, maximum=None):
     # Counts of overlapping windows. Reject any marker that overlaps itself here.
-    if len(text) < 9*WIDTH:
+    if len(text) < minimum*WIDTH:
         return
     counts = Counter(text[i:i+WIDTH] for i in range(len(text)-WIDTH+1))
-    targets = {k:v for k,v in counts.items() if v>=9}
+    targets = {k:v for k,v in counts.items() if v>=minimum and (maximum is None or v<=maximum)}
     if not targets:
         return
     starts = defaultdict(list)
@@ -71,7 +71,7 @@ def list_markers(prep):
     return q, by_mark
 
 
-def all_volumes(prep, by_mark):
+def all_volumes(prep, by_mark, minimum=7):
     for line in (prep/'witnesses.tsv').open():
         v,fam,words = line.rstrip('\n').split('\t')
         words = words.split()
@@ -85,7 +85,7 @@ def all_volumes(prep, by_mark):
                 if not m or i >= m[-1] + WIDTH:
                     m.append(i)
         for k,p in locations.items():
-            if len(p)>=7:
+            if len(p)>=minimum:
                 yield v,starts,text,k,p
 
 
