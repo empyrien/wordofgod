@@ -110,14 +110,16 @@ def hits(ps, lang, V, lm, val):
     return out
 
 
-def thread(H, k, rng):
+def thread(H, k, rng, strict=False):
     """Per book: candidate words per slot (chosen one first), left ends of links."""
     parts = []
     for row in H:
         C, L, prev = [], [], None
         for h in row:
             if h is None: prev = None; continue
-            if len(h) < k: continue
+            if len(h) < k:
+                if strict: prev = None
+                continue
             if prev and prev[2] + h[k - 1][1] >= GAP: L.append(len(C) - 1)
             prev, rest = h[k - 1], h[:k - 1] + h[k:]
             C.append([prev[0]] + [rest[i][0] for i in rng.permutation(len(rest))[:M - 1]])
@@ -141,12 +143,15 @@ def evaluate(parts, lm, real, rng, m, B):
         Z += T[np.arange(len(L)), J[:, L], J[:, R]].sum(1)      # null 2
         obs = S[L, R].sum()
         A += shuf; fwd += obs; back += S[R, L].sum(); ex.append(obs - shuf.mean())
-    p = max((1 + (N >= fwd - 1e-9).sum()) / (B + 1) for N in (A, Z))
+    tails = [(1 + (N >= fwd - 1e-9).sum()) / (B + 1) for N in (A, Z)]
+    p = max(tails)
     base = max(A.mean(), Z.mean())
     rho, rev = ((x - base) / (real * E - base) for x in (fwd, back))
     q, share = min(1., m * p), max(ex) / max(sum(ex), 1e-9)
-    ok = bool(q <= .01 and rho >= .5 and rev <= rho / 2 and share <= .5)
-    return dict(links=E, q=q, rho=rho, rev=rev, share=share, ok=ok)
+    ok = bool(real * E > base and q <= .01 and rho >= .5 and rev <= rho / 2 and share <= .5)
+    return dict(links=E, q=q, rho=rho, rev=rev, share=share, ok=ok,
+                p_order=tails[0],p_slot=tails[1],fwd=fwd/E,back=back/E,real=real,
+                order=A.mean()/E,slot=Z.mean()/E)
 
 
 def plant(parts, flat, rate, rng):
@@ -159,7 +164,7 @@ def plant(parts, flat, rate, rng):
     return out
 
 
-def run(books, train_docs, value, seed=1, B=4999, reps=5):
+def run(books, train_docs, value, seed=1, B=4999, reps=5, strict=False, audit=None):
     rng, val = np.random.default_rng(seed), cache(value)
     assert val("من") == val("في") == 90, "value() and folding disagree"
     seen, fams, lib, data, jobs = set(), set(), [], {}, []
@@ -190,7 +195,8 @@ def run(books, train_docs, value, seed=1, B=4999, reps=5):
             H = [[hits(t[1], lang, V, lm, val) if t and t[0] == lang else None
                   for t in row] for row in lib]
             for k in ORDINALS:
-                parts = thread(H, k, rng)
+                parts = thread(H, k, rng, strict)
+                if audit: audit.design(lang, V, k, H, parts, fs, n, feas, real)
                 if sum(len(L) for _, L in parts) >= MIN_LINKS:
                     jobs.append((dict(lang=lang, V=V, k=k, feasible=feas), parts, lm, real, flat))
     if not any(j[0]["V"] == 90 for j in jobs):
@@ -202,6 +208,7 @@ def run(books, train_docs, value, seed=1, B=4999, reps=5):
         r |= ev(parts)
         r["pass80"] = np.mean([s["ok"] for s in sim(.8)])
         r["see50"] = np.mean([s["q"] <= .01 for s in sim(.5)])
+    if audit: audit.inspect(jobs, m, B)
     ctrl = [j[0]["ok"] for j in jobs if j[0]["V"] == 0]
     for r, parts, *_ in jobs:
         good = r["ok"] and ctrl and not any(ctrl)
