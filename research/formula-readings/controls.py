@@ -17,7 +17,7 @@ MARK=['ذكر','الكاتب','هنا']
 SEED=2149
 
 
-def select(raw,long):
+def select(raw,long,skip=()):
     pool={'ar':[],'fa':[]}
     for h,f,l,ps in primary(raw):
         if l not in pool:continue
@@ -29,7 +29,7 @@ def select(raw,long):
                     offset=sum(len(x) for _,x in ps[:i])
                     pool[l].append((h,f,(p,offset,w)))
                     break
-    seen=set()
+    seen=set(skip)
     g=random.Random(SEED)
     for lang,group in pool.items():
         g.shuffle(group)
