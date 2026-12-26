@@ -1,6 +1,6 @@
 """Train abstaining word/cue labels on UD, then evaluate fixed rules on UD test.
 
-Usage: python3 classify.py ../sources/ud > results.json
+Usage: python3 labels.py ../sources/ud > results.json
 The model remains in memory; output contains counts and rates only.
 """
 from collections import Counter, defaultdict
