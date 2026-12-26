@@ -2,6 +2,8 @@
 
 Some of the most promising results come from the **same writing in two orders**. This gives a way to test a proposed rule while holding its vocabulary nearly constant. Other apparent gaps come from a skipped phrase, an excerpt, a duplicate or a different voice on the page. Each deserves a different test.
 
+[Interactive reading guide](pages.html) · Download the HTML file and open it locally. It works offline. The links to manuscripts and research notes need a connection. [Check its data](illustrate.py) with `python3 -B research/witness-additions/illustrate.py`. No website is changed by the guide.
+
 ## The strongest observations in this study
 
 | Observation | What can be checked | What remains open |
