@@ -1,4 +1,4 @@
-"""Verify coverage and, if requested, all 27 page sets and secondary image sources.
+"""Verify coverage and, if requested, the 27 initial page sets and further image sources.
 
 This checks identifiers, files and addressability. It can't authenticate a visual reading.
 """
@@ -38,6 +38,18 @@ def check(volumes=None, extra=None):
     assert all(len(v)==1 for v in sources.values()) and len(sources)==27
     print(len(ledger),'sites in',len(sources),'volumes')
     print(Counter(r['category'] for r in ledger))
+    shorter=data('short-pages.csv')
+    calls=data('shorter/calls.csv')
+    primary=[r for r in shorter if r['verdict'] not in ('parallel','context')]
+    assert len(calls)==len(primary)==6
+    for a,b in zip(calls,primary,strict=True):
+        assert all(a[k]==b[k] for k in ['call','pin','volume'])
+        assert b['verdict'] in ('typed loss','marker')
+    for b in shorter:
+        assert b['pin']==calls[int(b['call'])-1]['pin']
+        assert b['url'].endswith('#page='+b['frame'])
+        assert re.fullmatch(r'[a-f0-9]{64}',b['sha256'])
+    print(len(calls),'shorter sequence checks on',len(shorter),'pages')
     if volumes is None:
         return
     from pypdf import PdfReader
@@ -55,7 +67,7 @@ def check(volumes=None, extra=None):
         assert (u,s)==(url,h)
         if n:
             assert all(1<=int(i)<=n for i in re.findall(r'\d+',frame)),(name,n,frame)
-    for r in ledger:
+    for r in ledger+shorter:
         verify(f"inba{r['volume']}.pdf",r['url'].split('#')[0],r['sha256'],r['frame'])
     if extra:
         for file in ['list-sources.csv','margin-sources.csv']:

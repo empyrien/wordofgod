@@ -61,12 +61,13 @@ python3 -B "$D/poems.py" "$RAW" "$O" "$EXTRA" "$O/poems"
 python3 -B "$D/twins.py" "$O" "$BASE" "$NEW" "$O/twins"
 c++ -O3 -std=c++17 "$D/within.cpp" -o "$O/within"
 python3 -B "$D/refrains.py" "$O" "$O/refrains" "$O/interval-notes.txt" "$O/within"
+python3 -B "$D/short_refrains.py" "$O/prep" "$O/shorter" "$O/shorter.txt" "$O/within"
 python3 -B "$D/gapcheck.py" "$O/interval-notes.txt" "$DOCS" "$EXTRA" "$O/refrains"
 python3 -B "$D/copyweights.py" "$O" "$O/refrains" "$O/copyweights"
 python3 -B "$D/variants.py" "$O" "$O/copyweights" "$O/variants"
 python3 -B "$D/dervish.py" "$RAW" "$O" "$O/daystar"
 python3 -B "$D/daycheck.py" "$RAW" "$O/daystar"
-for part in number packet endings hidden single counsel poems twins refrains variants daystar; do
+for part in number packet endings hidden single counsel poems twins refrains shorter variants daystar; do
     diff -rq "$D/$part" "$O/$part"
 done
 for part in audit copyweights; do
