@@ -22,7 +22,7 @@ def scripture(q):
     queries=defaultdict(list)
     for m,key in enumerate(keys,1):
         for which in ('last_subject','first_subject'):
-            s=key[which].removeprefix('ال')
+            s=fold(key[which]).removeprefix('ال')
             if not s:continue
             for a in ('','ال'):
                 for f in ('','و','ف'):
