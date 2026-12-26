@@ -1,0 +1,269 @@
+{
+  "calibrated": true,
+  "counts": {
+    "arranged_actual_BB": {
+      "A": 1,
+      "B": 0,
+      "both": 1,
+      "continuous": 0,
+      "left": 4,
+      "n": 32,
+      "recognized": 1,
+      "right": 3,
+      "single": 1
+    },
+    "arranged_actual_BH": {
+      "A": 0,
+      "B": 0,
+      "both": 1,
+      "continuous": 0,
+      "left": 1,
+      "n": 19,
+      "recognized": 1,
+      "right": 2,
+      "single": 0
+    },
+    "arranged_actual_all": {
+      "A": 1,
+      "B": 0,
+      "both": 2,
+      "continuous": 0,
+      "left": 5,
+      "n": 51,
+      "recognized": 2,
+      "right": 5,
+      "single": 1
+    },
+    "arranged_alternative_BB": {
+      "A": 1,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 1,
+      "n": 32,
+      "recognized": 4,
+      "right": 2,
+      "single": 1
+    },
+    "arranged_alternative_BH": {
+      "A": 0,
+      "B": 0,
+      "both": 1,
+      "continuous": 0,
+      "left": 1,
+      "n": 19,
+      "recognized": 0,
+      "right": 1,
+      "single": 0
+    },
+    "arranged_alternative_all": {
+      "A": 1,
+      "B": 0,
+      "both": 1,
+      "continuous": 0,
+      "left": 2,
+      "n": 51,
+      "recognized": 4,
+      "right": 3,
+      "single": 1
+    },
+    "calibration_continuous_BB": {
+      "A": 4,
+      "B": 4,
+      "both": 4,
+      "continuous": 4,
+      "left": 4,
+      "n": 4,
+      "recognized": 3,
+      "right": 4,
+      "single": 0
+    },
+    "calibration_continuous_BH": {
+      "A": 4,
+      "B": 4,
+      "both": 4,
+      "continuous": 4,
+      "left": 4,
+      "n": 4,
+      "recognized": 2,
+      "right": 4,
+      "single": 0
+    },
+    "calibration_continuous_all": {
+      "A": 8,
+      "B": 8,
+      "both": 8,
+      "continuous": 8,
+      "left": 8,
+      "n": 8,
+      "recognized": 5,
+      "right": 8,
+      "single": 0
+    },
+    "calibration_shuffled_BB": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 4,
+      "recognized": 1,
+      "right": 0,
+      "single": 0
+    },
+    "calibration_shuffled_BH": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 4,
+      "recognized": 0,
+      "right": 0,
+      "single": 0
+    },
+    "calibration_shuffled_all": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 1,
+      "right": 0,
+      "single": 0
+    },
+    "ranked_actual_BB": {
+      "A": 1,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 2,
+      "n": 8,
+      "recognized": 0,
+      "right": 0,
+      "single": 1
+    },
+    "ranked_actual_BH": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 1,
+      "right": 0,
+      "single": 0
+    },
+    "ranked_actual_all": {
+      "A": 1,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 2,
+      "n": 16,
+      "recognized": 1,
+      "right": 0,
+      "single": 1
+    },
+    "ranked_alternative_BB": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 0,
+      "right": 0,
+      "single": 0
+    },
+    "ranked_alternative_BH": {
+      "A": 1,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 0,
+      "right": 0,
+      "single": 1
+    },
+    "ranked_alternative_all": {
+      "A": 1,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 16,
+      "recognized": 0,
+      "right": 0,
+      "single": 1
+    },
+    "ranked_ordinary_BB": {
+      "A": 5,
+      "B": 6,
+      "both": 8,
+      "continuous": 5,
+      "left": 8,
+      "n": 8,
+      "recognized": 7,
+      "right": 8,
+      "single": 1
+    },
+    "ranked_ordinary_BH": {
+      "A": 7,
+      "B": 7,
+      "both": 8,
+      "continuous": 7,
+      "left": 8,
+      "n": 8,
+      "recognized": 5,
+      "right": 8,
+      "single": 0
+    },
+    "ranked_ordinary_all": {
+      "A": 12,
+      "B": 13,
+      "both": 16,
+      "continuous": 12,
+      "left": 16,
+      "n": 16,
+      "recognized": 12,
+      "right": 16,
+      "single": 1
+    },
+    "ranked_shuffle_BB": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 0,
+      "right": 0,
+      "single": 0
+    },
+    "ranked_shuffle_BH": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 8,
+      "recognized": 0,
+      "right": 0,
+      "single": 0
+    },
+    "ranked_shuffle_all": {
+      "A": 0,
+      "B": 0,
+      "both": 0,
+      "continuous": 0,
+      "left": 0,
+      "n": 16,
+      "recognized": 0,
+      "right": 0,
+      "single": 0
+    }
+  }
+}

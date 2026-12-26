@@ -1,0 +1,9 @@
+# A possible index correction, before consulting the other cited witnesses
+
+One volume 15 control-set hit warrants a targeted check. BH00040 ¶90 names ‘Alí, the son of the aunt. The next two paragraphs excluding the final marker have **486 normalized letters**. These agree without an edit with the transcription under the heading for ‘Alí son of the aunt on INBA 15 pp. 318–319. This run found no other numbered work with half-length coverage by exact runs. PI 6.01 lists **BH00042**, not BH00040, at INBA15:318bx and INBA26:322ax. The catalogue numbers are close. The end of INBA 15 p. 318 and top of 319 have been seen. Some nearby pages of INBA 26 have been inspected for the Sháhrúd inquiry. No claim yet of a catalogue error.
+
+Check three explanations in this order.
+
+1. BH00042 also contains this passage, possibly in a different textual state. Align both entire records and their addresses against the span, including a search by any key words or name. Check for a second piece on the same page and inspect both headings, page numbers and endings on the images. Do not conflate a recipient match with a text match.
+2. The two manuscript collections are related. Predict the independently delimited block on INBA 26 p. 322 at the listed position, allowing for spelling changes and scribal notes. Check the other *x* locations for BH00042, including INBA 31 p. 49 and INBA 51 p. 150, where retrievable. They may support BH00042, BH00040, both, or neither. This is not a bet on the catalogue being wrong everywhere.
+3. Check the published online inventory, other catalogues and any fuller editions for a correction or a different basis for the references. Do not automatically change identifiers. If there is solid evidence, provide a minimal reproducible note and the exact page links so a cataloguer can check. This is bibliographic work, not additional writings.

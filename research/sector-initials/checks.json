@@ -1,0 +1,132 @@
+{
+  "cambridge": {
+    "names": {
+      "as_good": 1,
+      "counts": [
+        18,
+        1,
+        0,
+        2,
+        2,
+        1,
+        4,
+        1,
+        0,
+        5,
+        4,
+        0,
+        1,
+        4,
+        0,
+        3,
+        2,
+        0,
+        1
+      ],
+      "longest_run": 17,
+      "at_drawing": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        null,
+        19
+      ]
+    },
+    "verse": {
+      "as_good": 13,
+      "counts": [
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        7,
+        6,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        2,
+        6,
+        1,
+        5
+      ],
+      "longest_run": 1,
+      "at_drawing": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        11,
+        null,
+        22,
+        null,
+        null,
+        null,
+        null,
+        null,
+        38,
+        null,
+        null,
+        null,
+        46,
+        null
+      ]
+    }
+  },
+  "movement": {
+    "literal": {
+      "first_limit": 31,
+      "missing_by_start": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "optimistic": {
+      "first_limit": 17,
+      "missing_by_start": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

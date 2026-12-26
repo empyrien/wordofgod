@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "confirm_items": 12,
+    "dropped": 0,
+    "far_available_primary": 24,
+    "forms_index_entries": 171620,
+    "long_works": 1029,
+    "primary_items": 24
+  },
+  "corpus": {
+    "available_starting_windows_18": 5947039,
+    "content_fraction_in_long_works": 0.6767,
+    "max_paragraph_observed": 1858,
+    "tokens_in_long_works": 3619022
+  },
+  "parameters": {
+    "aqdas_family": "BH00001",
+    "arms": [
+      "O",
+      "R",
+      "P"
+    ],
+    "far": 24,
+    "mid": 18,
+    "min_primary": 8,
+    "min_words": 1000,
+    "panels": [
+      "BH",
+      "BB"
+    ],
+    "primary_n": 24,
+    "reserve_n": 12,
+    "unit": 12
+  },
+  "power": {
+    "confirm_items": 12,
+    "discordant_ceiling_note": "McNemar power is bounded by opening-connected pairs, which the reading determines; see design.md",
+    "power_warning": false,
+    "primary_items": 24
+  },
+  "reference_pilot": {
+    "reach18_pairs": 156517
+  },
+  "supply": {
+    "distinct_dest_families": 992,
+    "distinct_instruction_sequences": 1006,
+    "distinct_source_families": 975,
+    "eligible_sources": 1012,
+    "independent_pairs_selected": 36,
+    "lexical_openings": 1012,
+    "long_works": 1029,
+    "long_works_by_panel": {
+      "BB": 205,
+      "BH": 824
+    },
+    "max_families_sharing_one_sequence": 3,
+    "openings_reach18": 1029
+  }
+}

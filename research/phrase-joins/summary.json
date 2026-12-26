@@ -1,0 +1,62 @@
+{
+ "built": {
+  "arm_counts": {
+   "cento": 32,
+   "graft": 16,
+   "prose": 16,
+   "reorder": 32,
+   "scramble": 32
+  },
+  "candidates_by_lang": {
+   "ar": 16,
+   "fa": 16
+  },
+  "candidates_chosen": 32,
+  "candidates_possible": 80,
+  "continuations_available": 32,
+  "underpowered": false,
+  "unique_cards": 128
+ },
+ "corpus": {
+  "attested_2gram_fingerprints": {
+   "ar": 413480,
+   "fa": 368164
+  },
+  "draw_pool": {
+   "ar": 1579,
+   "fa": 1995
+  },
+  "draw_pool_forms_mismatch": 0,
+  "draw_pool_forms_ok": 3574,
+  "file_meta_mismatch_dropped": 0,
+  "known_types": 171620,
+  "main_other_lang": 4959,
+  "main_records_seen": 22942,
+  "malformed_dropped": 0
+ },
+ "inputs_sha256": {
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0"
+ },
+ "note": "Generated packet only; no linguistic judgement is made here. See protocol.md.",
+ "settings": {
+  "ATTEST_ALL_SPLITS": false,
+  "CONT": 2,
+  "DECK_SIZE": 8,
+  "K": 4,
+  "LANGS": [
+   "ar",
+   "fa"
+  ],
+  "M": 4,
+  "N_CAND": 32,
+  "N_PROSE": 16,
+  "N_TAIL": 16,
+  "SALT": "seam-test/v1",
+  "SPLIT": "2",
+  "T_RARE": 3
+ },
+ "settings_fingerprint": "9b85a504c392b674b6d3a4c9cf6ab88e444aad078ac02f3848cd300bb57d3a88"
+}

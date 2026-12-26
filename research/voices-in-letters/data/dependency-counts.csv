@@ -1,0 +1,9 @@
+reader,group,n,correct,ONE,ONE_right,ONE_wrong,known,single_join,first_before_last,reverse_tendency,inv0,inv1,inv2,inv3,probability,adjusted
+Claude,control,24,23,22,22,0,1,0,24,0,24,0,0,0,,
+Claude,main,70,11,0,0,0,6,26,33,37,12,21,26,11,0.633945811,1
+Claude,extra,5,2,0,0,0,0,1,3,2,2,1,1,1,,
+Claude,follow,7,3,0,0,0,1,1,5,2,3,2,1,1,,
+Codex,control,24,24,24,24,0,0,0,24,0,24,0,0,0,,
+Codex,main,70,12,0,0,0,0,23,34,36,12,22,23,13,0.506926882,1
+Codex,extra,5,2,0,0,0,0,1,4,1,2,2,1,0,,
+Codex,follow,7,2,0,0,0,0,2,5,2,2,3,2,0,,

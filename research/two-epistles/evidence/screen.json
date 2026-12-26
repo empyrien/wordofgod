@@ -1,0 +1,66 @@
+{
+  "answer": "UNDERPOWERED",
+  "census": {
+    "analogous_non_exposed": 34,
+    "analogous_with_imperative": 4,
+    "distinct_analogous_families": 29,
+    "in_exposed_families": 2,
+    "total_instruction_paragraphs": 36
+  },
+  "counts": {
+    "distinct_normalized_forms": 171620,
+    "record_parse_errors": 0,
+    "records": 23220,
+    "records_where_written_forms_do_not_line_up": 8
+  },
+  "decision": {
+    "explanation": "planted continuations did not separate from controls; the metric cannot test the rule on this corpus.",
+    "exposed_pair_exceeds_p99_null": true,
+    "positives_informative": false,
+    "premise_met_analogous_instructions": true
+  },
+  "exposed_pair": {
+    "best_seam": 4419.933042124896,
+    "note": "HELD OUT. A lead for human reading only; never counted as confirmation of the rule.",
+    "order": [
+      "BH00085",
+      "BH00018"
+    ],
+    "percentile_vs_holdout_null": 0.9966666666666667
+  },
+  "frozen": {
+    "CO_WINDOW": 15,
+    "C_MAX": 16,
+    "LEN_MAX": 6000,
+    "LEN_MIN": 150,
+    "LEN_RATIO": 2.0,
+    "MIN_ANALOG": 5,
+    "N_DONORS": 80,
+    "N_PAIRS": 300,
+    "SEED": 20261225,
+    "U_MAX": 1500,
+    "exposed_pins": [
+      "BH00018",
+      "BH00085",
+      "BH00383"
+    ]
+  },
+  "null": {
+    "dev_n": 300,
+    "holdout_max": 4897.347813429759,
+    "holdout_n": 300,
+    "holdout_p95": 2570.7661098589174,
+    "holdout_p99": 3103.4232793073184
+  },
+  "positive_sensitivity": {
+    "budget_capped_dev": 0,
+    "budget_capped_holdout": 0,
+    "decoy_median": 1088.884095400558,
+    "donors_used": 80,
+    "null_p95_dev": 2310.0413402081995,
+    "positives_informative": false,
+    "recovered_fraction": 0.0375,
+    "true_median": 279.93516695148014
+  },
+  "self_check": true
+}

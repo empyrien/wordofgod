@@ -1,0 +1,39 @@
+{
+  "cluster": {
+    "BB": {
+      "cluster": 253,
+      "windows": 1818
+    },
+    "BH": {
+      "cluster": 23,
+      "windows": 393
+    }
+  },
+  "lines": 48,
+  "space": {
+    "free": {
+      "bag_sizes": [
+        7,
+        20,
+        20,
+        9
+      ],
+      "choices": 23940,
+      "definite": 720,
+      "distinct": 5565,
+      "distinct_definite": 182
+    },
+    "ordered": {
+      "bag_sizes": [
+        7,
+        20,
+        20,
+        9
+      ],
+      "choices": 36,
+      "definite": 18,
+      "distinct": 21,
+      "distinct_definite": 7
+    }
+  }
+}

@@ -4,13 +4,28 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## The strongest recent comparisons
+
+1. **Which words belong together?** A shorter version of the Báb’s [four rivers](../witness-additions/rivers.md) gives recognition of Muḥammad’s prophethood to water. Three copies distinguish water with oneness from milk with prophethood. A repeated phrase explains how an entire association can disappear leaving a grammatical sentence. A related passage in the *Commentary on the Cow* was already known.
+2. **Which order travels?** In the Arabic *Hidden Words*, [one copy beginning with justice](../witness-additions/hidden-words.md) put 55 of 59 unviewed starts in their places in a second copy. Both lack the three plural addresses. Across a different pair of volumes the [Persian sections preserve 63 of 66 joins, the Arabic five](../witness-additions/persian.md). The [current Arabic arrangement links shared words](../witness-additions/words-in-order.md) unusually closely. Distinct words with equal numerical values showed no such clear effect.
+3. **How far does an earlier utterance extend?** [One short address](../witness-additions/covenant.md) closely follows two paragraphs in the *Book of the Covenant*. It ends where a new audience is addressed. It is one of [twenty](../witness-additions/packet.md) whose membership travels better than their order.
+
+[Compare the pages](../witness-additions/README.md) · [Page references for all 104 checks](../witness-additions/physical.md) · [Which gaps are recoverable?](../witness-additions/refrains.md)
+
 ## Where does a repeated pattern tell us something specific?
+
+* **[One Tablet for each person named](../notice-replies/README.md).** A notice in volume 44 led to three corresponding addresses in BH00139, in the order recorded before locating the longer version. One new case qualified. [Agreement between readers](../notice-replies/readings.md) often failed when the answer could be missing.
 
 * **Two words in a gap.** In the Báb’s *Kitáb al-Ḥujja II*, two parallel lists led to a [forecast of يظهر من](../the-third-clause/README.md) in paragraph 12. Browne printed those words in 1892. We still need to see the leaf he cited. A second forecast in paragraph 9 missed.
 * **One number in a table.** [Four runs of three equal totals](../seven-meets-eight/README.md) in the printed table start at figures 1, 2, 4 and 8. In the fourth run, both outside rows give **320**. The middle entry also reads 320 where the usual multiplication gives 324. The [40 × 8 explanation](../forty-and-eight/README.md) came after inspection. The [manuscript readings](../seven-meets-eight/witnesses.md) limit how far we can generalize the pattern.
 * **A safeguard for the next search.** Keeping one text per family [lost 3.48% of distinct seven-word sequences](../all-records/README.md), including an explicit numerical reading by Bahá’u’lláh. Search every available record. Keep related texts together when setting aside material for a test.
 
+* **When only the introductions survive.** [Grammar and shared words](../notice-order/README.md) put two supplied replies in order 77 times, reversed them 27 times and tied six times. The gain over shared words missed the planned threshold. No reply was a unique first choice in 68 searches across 10,861 texts. [Seven further reports](../complete-quotations/README.md) were too few to settle it.
+
 ## Can a numerical match supply a word?
+
+* **Read after nineteen.** [An eight-word sequence](../after-nineteen/README.md) permits an Arabic reading. It borrows a clause and breaks immediately. In the wider comparison, two masked readers agreed on a six-word stretch in 3 of 187 original blocks, 3 for another number and 5 with the same words scrambled. No original block sustained twelve.
+* **Supply the needed part of speech.** [245 for nouns and 306 for verbs](../roles-and-values/README.md) led by 14.82 percentage points when chosen. On new words and Tablets the lead fell to 0.56 points. The verbs went the other way.
 
 * **The Persian fragment.** Consecutive word values in a Tablet select a [phrase about truth and knowledge](../number-readings/orders.md). Two other passages attest the last two words together. A [search of 12,311 other records](../number-readings/restart.md) for the same words at any positions recovered just the known source. The fragment did not continue. Across [344 new list comparisons](../number-readings/lists.md), one original reading and two reversals passed the first check.
 * **Words chosen before lookup.** In [72 editorial selections](../number-readings/first.md), 26 had exact sources among consecutive letters. An [Arabic example with letter positions](../number-readings/land-reading.md) returned to the opening word before the count stopped. The [other nine qualifying passages](../number-readings/return.md) produced no confirmed reading at that boundary.
@@ -52,6 +67,15 @@
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.
 * **A source for changing direction.** [The Báb specifies when the first becomes last](../reading-checks/README.md). The four devotions retain their order, while the faculties reverse. The nearest apparent parallel in Bahá’u’lláh crosses a change of subject. The [larger comparison](../reading-checks/parallel.md) did not support a general rule.
+
+## Manuscript evidence, by what it can establish
+
+1. **[A full Tablet inside a report](../manuscript-units/README.md)**. Both predicted ends survive in two related collections. Ending at a blessing would discard about a thousand words.
+2. **[Five requests identify a known answer](../letter-packet/README.md)**. One separate record matches under a vocabulary chosen with the answer in view. Its ordering differs. Another comparison turns on the grammatical dual.
+3. **[A passage in the Báb’s numbered commentary](../return-of-titles/asr.md)**. The references to realms and explicit headings locate the later occurrence in two further scans. The first placement prediction failed, and the exact spacing varies.
+4. **[A printed instruction absent in a file](../return-of-titles/yusuf.md)**. The 66-letter difference is easy to verify in print. The [other prayer ending](../long-additions/README.md) needs an independent manuscript check.
+
+These are source and language findings. They do not establish an additional message. [All checks and exclusions](../reading-followup/README.md)
 
 ## Strongest findings, in order
 

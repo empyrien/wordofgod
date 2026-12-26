@@ -1,0 +1,91 @@
+Twelve test words for the letter classifier
+
+Run these before extracting any stream. All 12 must match "Proposed".
+
+  undotted = no letter has dots
+  dotted   = every letter has dots
+  mixed    = some of each, so the word enters neither stream
+
+"Plan" is what the lists in plan.md section 2 give. It differs on 9 of the 12.
+The words were picked to be hard, so that is not an error rate.
+I worked out the classes by hand from the letters; no code was run.
+The meanings are my own glosses.
+
+
+1. Word: اگر   (U+0627 U+06AF U+0631)
+   Persian, "if"
+   Proposed: undotted     Plan: mixed
+   Why: Gaf is kaf with an extra stroke. It has no dots.
+
+2. Word: گفت   (U+06AF U+0641 U+062A)
+   Persian, "said"
+   Proposed: mixed        Plan: dotted
+   Why: Gaf has no dots, but fa and ta do. The plan puts this common verb in
+   the all-dotted stream.
+
+3. Word: علی   (U+0639 U+0644 U+06CC)
+   Arabic "upon", or the name Ali, typed with the Persian ya
+   Proposed: undotted     Plan: mixed
+   Why: Final ya has no dots in Persian spelling. The spellings على (U+0649)
+   and علي (U+064A) must give the same answer. Otherwise the typist's keyboard
+   decides which words are read.
+
+4. Word: ای   (U+0627 U+06CC)
+   Persian, "O" (calling someone)
+   Proposed: undotted     Plan: mixed
+   Why: Alef never joins to the next letter, so this ya stands alone and has no
+   dots. The word matters: the 36-letter BH runs in verse.md are all
+   repetitions of ای ربّ.
+
+5. Word: ماحي   (U+0645 U+0627 U+062D U+064A)
+   Arabic, "one who effaces"
+   Proposed: undotted     Plan: mixed
+   Why: dotless.md counts this word inside the prayer's 320-word dotless run.
+   A classifier that rejects it contradicts that study.
+
+6. Word: في   (U+0641 U+064A)
+   Arabic, "in"
+   Proposed: mixed        Plan: dotted
+   Why: The final ya has no dots, but fa has one. The rule that admits word 3
+   also takes this very common word out of the dotted stream. Modern Arabic
+   print often dots this ya; I follow the Persian convention in dotless.md.
+
+7. Word: عليه   (U+0639 U+0644 U+064A U+0647)
+   Arabic, "upon him"
+   Proposed: mixed        Plan: mixed
+   Why: This ya is in the middle of the word, where it has two dots. The
+   final-ya rule must not reach it.
+
+8. Word: می‌رود   (U+0645 U+06CC U+200C U+0631 U+0648 U+062F)
+   Persian, "goes"
+   Proposed: undotted     Plan: mixed
+   Why: The ZWNJ (U+200C) keeps ya in its final shape, without dots. Check the
+   shape before deleting the ZWNJ. Written in one piece, as میرود, the ya is
+   medial and the word is mixed.
+
+9. Word: أولئك   (U+0623 U+0648 U+0644 U+0626 U+0643)
+   Arabic, "those"
+   Proposed: undotted     Plan: mixed
+   Why: The seat of a hamza has no dots. The plan accepts this for the first
+   letter of the word but not for ئ, which dotless.md permits. If the text has
+   ya plus a separate hamza mark (U+0654), treat it as ئ.
+
+10. Word: رحمة   (U+0631 U+062D U+0645 U+0629)
+    Arabic, "mercy"
+    Proposed: mixed       Plan: mixed
+    Why: Ta marbuta has two dots. The plan's normalized replay changes it to ه,
+    which would make this word undotted.
+
+11. Word: همۀ   (U+0647 U+0645 U+06C0)
+    Persian, "all of"
+    Proposed: undotted    Plan: ambiguous
+    Why: The sign above the last letter is a small hamza shape, not dots. The
+    letter is on neither of the plan's lists. The same word is also typed with
+    plain ه plus U+0654, which the plan calls undotted. Both must agree.
+
+12. Word: يقين   (U+064A U+0642 U+064A U+0646)
+    Arabic, "certainty"
+    Proposed: dotted      Plan: dotted
+    Why: The first ya is initial and the second is medial, so both have dots,
+    as do qaf and nun. This checks that the final-ya rule has not emptied the
+    dotted class.

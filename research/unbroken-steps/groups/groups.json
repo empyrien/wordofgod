@@ -1,0 +1,94 @@
+{
+  "destination": {
+    "groups": 965,
+    "largest": 663,
+    "leave_one_out": [
+      -11,
+      -7
+    ],
+    "non_tied_groups": 51,
+    "order_minus_rival": -9,
+    "p_two_sided_if_exchangeable": 0.3145254020851098
+  },
+  "first_twelve": {
+    "groups": 161,
+    "largest": 4237,
+    "leave_one_out": [
+      -13,
+      1
+    ],
+    "non_tied_groups": 10,
+    "order_minus_rival": -9,
+    "p_two_sided_if_exchangeable": 0.623046875
+  },
+  "paragraph": {
+    "groups": 4237,
+    "largest": 180,
+    "leave_one_out": [
+      -10,
+      -8
+    ],
+    "non_tied_groups": 63,
+    "order_minus_rival": -9,
+    "p_two_sided_if_exchangeable": 0.31350305329645284
+  },
+  "same_card": {
+    "code": "First digit Claude, second Sol. 1 for Y or U through word twelve.",
+    "counts": {
+      "distinct": {
+        "00": 440,
+        "10": 18,
+        "11": 22
+      },
+      "mixed": {
+        "00": 11,
+        "10": 2
+      },
+      "order": {
+        "00": 215,
+        "10": 5
+      },
+      "prose": {
+        "10": 1,
+        "11": 11
+      },
+      "rival": {
+        "00": 213,
+        "10": 9,
+        "11": 1
+      },
+      "tail": {
+        "00": 1,
+        "10": 1,
+        "11": 10
+      }
+    },
+    "packets": [
+      "p001",
+      "p002",
+      "p003"
+    ]
+  },
+  "site": {
+    "groups": 9257,
+    "largest": 1,
+    "leave_one_out": [
+      -10,
+      -8
+    ],
+    "non_tied_groups": 63,
+    "order_minus_rival": -9,
+    "p_two_sided_if_exchangeable": 0.31350305329645284
+  },
+  "supply": {
+    "groups": 47,
+    "largest": 5794,
+    "leave_one_out": [
+      -11,
+      -1
+    ],
+    "non_tied_groups": 6,
+    "order_minus_rival": -9,
+    "p_two_sided_if_exchangeable": 0.5
+  }
+}

@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the manuscripts · Empyrien</title>
+<style>
+:root{--paper:#f6f2e9;--ink:#202e2b;--jade:#0d574f;--muted:#565c52;--gold:#a85c21;--warm:#e5c190;--line:#c9c2af;--white:#fffdf8;--body:system-ui,-apple-system,sans-serif;--book:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+main{max-width:1156px;margin:auto;padding:0 4vw 2em}
+a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #bb6324;outline-offset:3px}
+header,footer,.spread,.chooser,.line,.evidence,nav,.sum{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header,footer{font-size:.77rem;letter-spacing:.04em}
+header{padding:23px 0 15px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:13px;align-items:center;text-transform:uppercase;letter-spacing:.2em;font-weight:650;font-size:.72rem}
+.brand svg{color:var(--gold)}
+header span:last-child,footer{color:var(--muted)}
+h1,h2,h3,.big,.phrase{font-family:var(--book);font-weight:400;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,4.7vw,4rem);margin:.54em 0 .55em}
+h2{font-size:clamp(1.95rem,3.55vw,3.25rem);margin-bottom:14px}h3{font-size:1.42rem;margin-bottom:.65em}
+p{margin:.65em 0 1.1em}strong{font-weight:650}small,.small{font: .82rem/1.55 var(--body);color:var(--muted)}
+nav{border-bottom:1px solid var(--line);justify-content:flex-start;gap:clamp(.3rem,2.6vw,2rem);flex-wrap:wrap}
+nav button{background:transparent;border:0;border-bottom:3px solid transparent;font-size:.91rem;padding:0 0 .79em;color:var(--muted)}
+nav b{font:italic .97rem var(--book);font-variant-numeric:lining-nums;color:var(--gold);margin-right:.45rem}
+nav button[aria-selected=true]{color:var(--jade);border-color:var(--jade);font-weight:650}
+nav button:hover{color:#863810}
+article{padding-top:clamp(1.4em,3.8vw,3.5em)}
+.spread{align-items:start;gap:5%}
+.copy{flex:0 0 35.5%}.copy p{max-width:43ch;font-size:.98rem}.copy .small{font-size:.84rem}
+.eyebrow,.cap{font:650 .67rem/1.5 var(--body);letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.92em}
+figure{margin:0;flex:1;min-width:0;background:var(--white);border:1px solid #d4cbb8;box-shadow:0 9px 25px #44380b08;padding:clamp(1.2em,2.6vw,2em)}
+figure .cap{color:var(--muted);font-size:.64rem}
+.chooser{justify-content:flex-start;gap:4px;margin:1em 0 0;flex-wrap:wrap}.chooser button{font:600 .81rem/1.35 var(--body);padding:.73em .95em;border:1px solid #b1b1a2;background:transparent;border-radius:3px}
+.chooser button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}.chooser button:hover{box-shadow:inset 0 0 0 2px var(--warm)}
+.evidence{margin-top:2.1em;border-block:1px solid var(--line);padding:1.3em 0;align-items:start;flex-wrap:wrap}
+.evidence>div{flex:1;min-width:10em} .evidence p{font-size:.87rem;margin:0}
+.evidence a{display:inline-block;margin-right:.56em;line-height:1.8}.evidence .cap{margin-bottom:.52em}
+footer{padding-top:1.4em}.small:last-child,figure p:last-child{margin-bottom:0}
+.big{font-size:clamp(2.8em,5vw,4.5em);color:var(--jade);font-variant-numeric:lining-nums}
+.sum{align-items:flex-end;margin-bottom:.8em}.sum small{padding-bottom:.5em;max-width:15ch;text-align:right}
+.track{display:flex;gap:3px;margin:.65em 0 .8em}.track>div{padding:1.2em .6em;background:var(--jade);color:white;text-align:center;font:1.3em var(--book);min-width:0;transition:background .25s,color .25s}
+.track>div:nth-child(2){background:#9b521b}.track>div:nth-child(3){background:#773425}
+.track small{display:block;font-size:.73rem;letter-spacing:.045em;color:inherit;margin:.34em 0 0}
+.track .off,.muted{background:repeating-linear-gradient(-45deg,#f0ece3,#f0ece3 5px,#e9e4d8 5px,#e9e4d8 6px)!important;color:#5f5d52!important}
+.note{border-left:2px solid var(--gold);padding-left:.94em;margin-top:1.3em;font-size:.94rem}.ink{color:var(--jade)}
+[lang=fa],[lang=ar]{font-family:'Geeza Pro','Noto Naskh Arabic',serif;letter-spacing:normal}
+.phrase{font-size:1.6rem;color:var(--jade);margin:.55em auto .24em;line-height:1.45}
+.step{height:72px;display:flex;align-items:flex-end;gap:2px;margin:8px 0;position:relative}
+.step span{flex:1;min-width:1px;background:var(--jade)}
+.step span:nth-child(n+23){background:#ac6228}.step span:nth-child(23){margin-left:5px}
+.step.dim span:nth-child(n+23){background:#d6d3c9}
+.scale{display:flex;justify-content:space-between;font-size:.71em;color:var(--muted)}.mid{text-align:center}
+.legend{border-top:1px solid var(--line);margin-top:1.15rem;padding-top:1.04rem}
+.view{font:1.19em/1.38 var(--book);letter-spacing:-.015em;min-height:2.8em}
+.row{display:grid;align-items:center;grid-template-columns:1fr 1.1fr 1fr;font-size:.86rem;line-height:1.35;gap:.35em}
+.row>div{display:grid;grid-template-rows:repeat(2,1fr);gap:18px}
+.folio{color:var(--jade);padding:.9em .3em;border-block:1px solid currentColor;font:1.18em/1.24 var(--book);text-align:center}
+.folio.b{color:#893d1d}.folio small{display:block;font:600 .7rem/1.4 var(--body);color:inherit;margin-top:.4em}
+.row svg{width:100%;height:100%}
+.item{border-top:1px solid var(--line);padding:.75em .2em .94em;display:flex;gap:1.05em;align-items:center}
+.item strong{font-size:.78em;min-width:4.9rem;display:block}.item small{display:block}.item em{font:1.17rem var(--book)}
+.item:last-of-type{border-bottom:1px solid var(--line)}.item.change{background:#f6ebd9;padding-inline:.5em}
+.line{margin-top:.98em;font-size:.88rem}.bar{background:#e8e2d6;min-height:1.1em;position:relative;margin-top:.44em}
+.bar:after{position:absolute;content:'';width:1px;height:calc(100% + 12px);background:#1e3029;left:50%;top:-6px}.bar i{display:block;height:1.12em;background:var(--jade);transition:width .25s}.bar.gap i{background:#b66424}
+[hidden]{display:none!important}
+@media(max-width:800px){main{padding-inline:5vw}.spread{display:block}.copy p{max-width:unset}.chooser{margin-bottom:1.35em}.copy .small{margin-bottom:1.35em}.evidence{margin-top:1.35em;gap:1.3em}.evidence>div{min-width:13em}.brand{font-size:.63rem;letter-spacing:.14em}figcaption.small{font-size:.78rem}h1{margin:.66em 0 .57em}nav{gap:.5em 1.15em}nav button{font-size:.85em;padding-bottom:.42em}article{padding-top:1.5em}.note{margin-bottom:1.5em}}
+@media(max-width:500px){header span:last-child{display:none}.track>div{padding:1em .25em;font-size:1.09rem}.track small{font-size:.64rem}.row{font-size:.75rem;grid-template-columns:1.45fr .83fr 1.45fr}.folio{font-size:1.08em;overflow-wrap:anywhere}.evidence>div{flex-basis:100%}footer{flex-wrap:wrap}nav b{font-size:.86rem;margin-right:.28em}.item{gap:.5em}.item em{font-size:1.04rem}figure{padding:1.03em}.phrase{font-size:1.38rem}}
+.reading{padding-block:.22em}
+.clause{display:flex;align-items:center;justify-content:space-between;gap:.45em;padding:.4em 0;color:var(--jade)}
+.clause span{font:.82rem/1.4 var(--body);color:var(--muted)}.clause bdi{font-size:1.48rem;line-height:1.42}
+.inset{border-left:3px solid var(--gold);padding:.35em 1.15em;background:#fcf1df;margin:.3em 0}
+.inset .view{margin:.3em 0;min-height:0}.inset .clause,.inset .clause span{color:#884717}
+.shortcut{border-block:1px dashed var(--line);padding:1em 0;font-size:.88em;color:var(--gold)}
+#letters>div{padding:.56em .3em}
+#letters .off{flex:0 0 0!important;overflow:hidden;padding:0}
+#letters #extra-letters{transition: flex .28s ease-out, padding .28s ease-out}
+#letters>div:last-child{background:var(--jade)}
+#petition .copy .small{margin-top:1.45em}
+@media(max-width:1000px){nav{gap:.55em 1.1em}nav button{font-size:.84rem}}
+@media(max-width:500px){.clause{flex-wrap:wrap}.clause bdi{font-size:1.25rem;margin-left:auto}.inset{padding-inline:.7em}.inset .view{font-size:1.07rem}nav{gap:.15em .68em}nav button{font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.realm{height:2.15em;position:relative;background:#e8e2d6;margin:.55em 0 1em}
+.realm span{display:grid;place-items:center;position:absolute;top:0;height:100%;background:var(--jade);color:white;font-weight:600;font-size:.86rem}
+.realm b{position:absolute;top:100%;transform:translate(-50%,-50%);height:.52em;width:.52em;background:var(--gold);border-radius:50%}
+#asr .clause{margin-top:1.4em}#asr .sum{margin-bottom:1.2em}
+@media(min-width:801px){nav{gap:clamp(.8rem,1.62vw,1.5rem)}}
+.weave{display:grid;grid-template-columns:minmax(0,1fr) 25% minmax(0,1fr);margin:.8em 0 1.1em;align-items:stretch}
+.weave svg{width:100%;height:20.25em;min-height:0;align-self:center}
+.wlist{display:grid;grid-template-rows:repeat(5,4.05em)}
+.wlist>div{background:#eef1eb;margin:3px 0;display:flex;flex-direction:column;justify-content:center;padding:0 .6em;line-height:1.22;color:var(--jade)}
+.wlist small{font-size:clamp(.71em,1.2vw,.8em);font-weight:500}.wlist bdi{align-self:flex-end;font:1.2em/1.25 Georgia,serif}
+.wlist .unusual{background:#f8e7d4;color:#8d430c}.wlist .unusual small{color:#8d430c}
+.arr>div{display:flex;align-items:center;justify-content:space-between;gap:.7em;padding:.75em .92em;margin:.42em 0;background:#f0eae0;font-size:.95em}.arr .step1{background:var(--jade);color:white}.step1 small{color:white}.arr .step2{color:#813e0c;background:#f8e7d4}
+@media(min-width:801px){nav{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem 1.5em}nav button{text-align:left;padding-bottom:.55em}}
+@media(max-width:530px){.weave{grid-template-columns:minmax(0,1fr) 16% minmax(0,1fr)}.wlist>div{padding:0 .3em}.wlist small{font-size:clamp(.615em,2.9vw,.75em)}.arr>div{font-size:.82em}.arr small{font-size:.72rem;flex:none}}
+@media(min-width:1060px){nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:.6rem 1.2rem}}
+@media(min-width:801px) and (max-width:1059px){nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:.48rem 1rem}}
+#each .heading{display:flex;align-items:baseline;justify-content:space-between;gap:.6em;flex-wrap:wrap;padding:.1em 0 .65em}
+#each .heading bdi{color:var(--jade);font-size:1.52rem}
+.names{list-style:none;margin:0;padding:0}
+.names li{display:grid;grid-template-columns:1.45rem 1fr auto;align-items:center;gap:.8em;margin-bottom:.42em;background:#f2f0e9;border-left:4px solid #cc9962;padding:.74em .8em}
+.names em{font:italic 1.35rem var(--book);color:#966329}.names small{display:block;margin-top:.19em;line-height:1.35}
+.names strong{font:1.18rem/1.3 var(--book);color:var(--ink)}.names bdi{color:var(--jade);font-size:1.18rem}
+.names.revealed li{background:#eaf0eb;border-color:var(--jade)}
+#each .amount{font-size:.83rem;font-variant-numeric:tabular-nums;text-align:right;color:var(--jade)}
+#each-note,#judge-note{margin-top:1.06rem}
+.tally{display:flex;justify-content:space-between;font-size:.9em;align-items:center;margin-top:.8em}
+.tally strong{font:1.4rem var(--book);color:var(--jade);font-variant-numeric:tabular-nums}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:.39em 0 1.05em}
+.dots i{display:block;height:1.2em;background:#deddd6;border:1px solid #c6c3ba;border-radius:2px}
+.dots .ok{background:var(--jade);border-color:var(--jade)}.dots .bad{background:repeating-linear-gradient(45deg,#a85124,#a85124 4px,#bd6c37 4px,#bd6c37 7px);border-color:#9d481a}
+#judge-chart .row{margin:1.35em 0 1em}
+#judge-chart .folio{padding:.8em .21em}
+#judge-chart .row svg{height:100%;align-self:stretch}
+#judge-key{font-size:.77rem;padding-top:.68rem;border-top:1px solid var(--line);line-height:1.45;color:var(--muted)}
+@media(max-width:570px){.names li{gap:.36em;grid-template-columns:1em 1fr auto;padding:.7em .5em}.names strong{font-size:1rem}.names small{font-size:.72rem}.names bdi{font-size:1.04rem}#each .amount{font-size:.75rem}.names em{font-size:1rem}#each .heading bdi{font-size:1.35rem}.dots{gap:2px}.tally{font-size:.8rem}.tally strong{font-size:1.15rem}}
+@media(max-width:365px){.names li{grid-template-columns:1em auto}.names li>:last-child{grid-column:2;text-align:left!important}.names li bdi{justify-self:start}}
+@media print{article[hidden]{display:block!important}article{page-break-before:always}article:first-of-type{page-break-before:auto}nav,.chooser{display:none}*{print-color-adjust:exact}body{font-size:13px}}
+</style></head>
+<body><main>
+<header><div class="brand"><svg aria-hidden="true" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" width="36" height="36"><g id="petal"><path d="M0 0Q-7-9 0-19Q7-9 0 0"/></g><use href="#petal" transform="rotate(40)"/><use href="#petal" transform="rotate(80)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(160)"/><use href="#petal" transform="rotate(200)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(280)"/><use href="#petal" transform="rotate(320)"/><circle r="3.4" fill="currentColor"/></svg>Empyrien &nbsp; / &nbsp; Word of God</div><span>Research notebook &nbsp; · &nbsp; 26 December 2026</span></header>
+<h1>Reading the manuscripts</h1>
+<nav aria-label="Twelve manuscript questions" role="tablist"></nav>
+<article id="petition" data-title="42 words">
+<div class="spread"><div class="copy"><div class="eyebrow">01 &nbsp; · &nbsp; A repeated ending</div>
+<h2>Where did the prayer end?</h2>
+<p>In the electronic text, an Arabic prayer ends with “the All-Knowing, the All-Wise.” A Persian letter resumes.</p>
+<p>In the handwritten copy, the same two titles appear <em>twice</em>. Between them is a further petition. Switch readings to see how easily one could pass from the first ending to the second.</p>
+<div class="chooser" role="group" aria-label="Compare two readings of the prayer"><button data-choice="0">Electronic text</button><button data-choice="1">Volume 42</button></div>
+<p class="small note">We can reproduce the shorter reading exactly. An omission, an intentional extract and a later addition remain possible.</p>
+</div>
+<figure><div class="cap">BH00027 &nbsp; · &nbsp; ¶4 to ¶5 &nbsp; / &nbsp; normalized letters</div>
+<div aria-live="polite">
+<div class="track" id="letters"><div style="flex:194">194<small>Shared</small></div><div id="extra-letters" style="flex:150">150<small>Petition</small></div><div style="flex:149">149<small>Shared</small></div></div>
+<div class="reading">
+<div class="clause"><span>Arabic closing</span><bdi dir="rtl" lang="ar">العليم الحكيم</bdi></div>
+<div id="extra" class="inset"><div class="clause"><span>42 further words</span><bdi dir="rtl" lang="ar">صلّ اللهمّ يا إلهي …</bdi></div>
+<p class="view">The prayer asks God to accept their service and grant them the good of every world.</p>
+<div class="clause"><span>Closing again</span><bdi dir="rtl" lang="ar">العليم الحكيم</bdi></div></div>
+<div id="no-extra" class="shortcut" hidden>↳ &nbsp; The letter continues immediately.</div>
+<div class="clause"><span>Persian address</span><bdi dir="rtl" lang="fa">یا محبوب فؤادی</bdi></div>
+</div><p class="small" id="petition-note"></p>
+</div></figure></div>
+<div class="evidence"><div><div class="cap">See the two endings</div><p><a href="https://afnanlibrary.org/d/inba_v042/?page=166">p. 164 · last lines ↗</a><a href="https://afnanlibrary.org/d/inba_v042/?page=167">p. 165 · top ↗</a></p></div>
+<div><div class="cap">Compare the short reading</div><a href="https://portlandiator.github.io/PI_browser/?id=BH00027&amp;paragraph=4&amp;lang=original">Partial Inventory · ¶4 ↗</a></div>
+<div><div class="cap">What we checked</div><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/long-additions">The collation and its limits ↗</a></div></div>
+</article>
+<article hidden id="letters-amin" data-title="Two dates">
+<div class="spread"><div class="copy"><div class="eyebrow">02 &nbsp; · &nbsp; Letters to Amín</div>
+<h2>One record, two dates.</h2>
+<p>After a quoted passage ends, the electronic file goes straight into a new invocation. Two related collections preserve what stood between them.</p>
+<p>A servant sends greetings, signs the letter and dates it. A new letter begins on the same page. Its final date falls in the next month.</p>
+<div class="chooser" role="group" aria-label="Compare the filing of two letters"><button data-choice="0">Electronic text</button><button data-choice="1">Handwritten copies</button></div>
+</div>
+<figure><div class="cap">BH00109 &nbsp; · &nbsp; The sequence of the correspondence</div>
+<div aria-live="polite">
+<div class="item"><strong>¶1–24</strong><div><em>A quotation concludes</em><small>End marker &nbsp; · &nbsp; <bdi lang="ar">انتهى</bdi></small></div></div>
+<div class="item change" id="amin-date"><strong>pp. 42–43</strong><div><em>Greetings and signature</em><small>6 Rabí‘ I 1303 AH &nbsp; · &nbsp; first letter closes</small></div></div>
+<div class="item"><strong>¶25–38</strong><div><em>A fresh invocation</em><small>New correspondence about Qum</small></div></div>
+<div class="item"><strong>¶39–43</strong><div><em>Two more letters arrive</em><small>1 Rabí‘ II 1303 AH &nbsp; · &nbsp; final date</small></div></div>
+<p id="amin-note" class="small legend"></p>
+</div></figure></div>
+<div class="evidence"><div><div class="cap">Volume 15</div><p><a href="https://afnanlibrary.org/d/inba_v015/?page=23">First date ↗</a><a href="https://afnanlibrary.org/d/inba_v015/?page=27">Final date ↗</a></p></div>
+<div><div class="cap">Volume 26</div><p><a href="https://afnanlibrary.org/d/inba_v026/?page=21">First date ↗</a><a href="https://afnanlibrary.org/d/inba_v026/?page=24">Final date ↗</a></p></div>
+<div><div class="cap">Check the break</div><p><a href="https://portlandiator.github.io/PI_browser/?id=BH00109&amp;paragraph=24&amp;lang=original">¶24 ↗</a><a href="https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/long-additions/amin.md">Evidence for each date ↗</a></p></div></div></article>
+<article hidden id="tablet" data-title="Sháhrúd">
+<div class="spread"><div class="copy"><div class="eyebrow">03 &nbsp; · &nbsp; Sháhrúd</div>
+<h2>Where does the Tablet end?</h2>
+<p>A long letter introduces a Tablet for the friends of Sháhrúd. A blessing at paragraph 58 sounds like a farewell. Then the voice calls out again.</p>
+<div class="phrase" dir="rtl" lang="ar">یا قلم اذکر</div><div class="small">“O Pen, make mention…” &nbsp;·&nbsp; ¶59</div>
+<p>Before opening the separate copies, we predicted they would carry on to ¶77. Try both stopping points.</p>
+<div class="chooser" aria-label="Stopping point" role="group"><button data-choice="0">Blessing · ¶58</button><button data-choice="1">Final praise · ¶77</button></div>
+</div><figure>
+<div class="cap">The quoted Tablet inside letter BH00043</div>
+<div aria-live="polite"><div class="sum"><span class="big" id="n"></span><small id="nlabel"></small></div>
+<div class="track"><div style="flex:1782">1,782<small>¶37–58</small></div><div id="tail" style="flex:1000">1,000<small>¶59–77</small></div></div>
+<div class="small">One bar per paragraph</div><div class="step" aria-hidden="true" id="strip"></div><div class="scale"><span>¶37 • Invocation</span><span>¶77 • Praise</span></div>
+<p class="view" id="tablet-msg"></p></div>
+<figcaption class="small legend">Height shows word count in the electronic letter. Both related collections keep the final 19 paragraphs. Their transcriptions give 989 and 997 words there after excluding annotations. The exact thousand depends on the edition.</figcaption>
+</figure></div>
+<div class="evidence">
+<div><div class="cap">Collection 15</div><p><a href="https://afnanlibrary.org/d/inba_v015/?page=164">Opening</a><a href="https://afnanlibrary.org/d/inba_v015/?page=167">Blessing</a><a href="https://afnanlibrary.org/d/inba_v015/?page=169">Close</a></p></div>
+<div><div class="cap">Collection 26</div><p><a href="https://afnanlibrary.org/d/inba_v026/?page=165">Opening</a><a href="https://afnanlibrary.org/d/inba_v026/?page=168">Blessing</a><a href="https://afnanlibrary.org/d/inba_v026/?page=170">Close</a></p></div>
+<div><div class="cap">In print</div><p><a href="https://bahai-library.com/bahailib/567.pdf#page=854">Last line of p. 815</a><a href="https://bahai-library.com/bahailib/567.pdf#page=855">Turn the page</a></p></div>
+</div></article>
+<article hidden id="prayer" data-title="Two endings">
+<div class="spread"><div class="copy"><div class="eyebrow">04 &nbsp; · &nbsp; Two endings</div><h2>A prayer can end twice.</h2>
+<p>Two published texts agree for 444 letters after spelling is normalized. Both reach the same titles.</p>
+<div class="phrase" dir="rtl" lang="ar">المهيمن القيوم</div>
+<p>One stops. The other goes on to ask for strength and justice. The letter to Na‘ím explicitly says the prayer had already been revealed for someone else.</p>
+<div class="chooser" role="group" aria-label="Choose a version"><button data-choice="0">Brief ending</button><button data-choice="1">Long ending</button></div>
+</div><figure><div class="cap">Corresponding passages · BH04461 reference count</div>
+<div aria-live="polite"><div class="sum"><span class="big" id="prayer-value"></span><small>words in the reference text</small></div>
+<div class="track"><div style="flex:120">120<small>Opening</small></div><div id="pr4" style="flex:48">48<small>Strength</small></div><div id="pr5" style="flex:36">36<small>Justice</small></div></div>
+<p id="prayer-msg" class="view"></p></div>
+<p class="small legend">The counts use a single reference for comparison. Individual copies differ slightly. We do not know which form came first. The 444-letter comparison is between Prayer XCII and BH02524.</p></figure></div>
+<div class="evidence"><div><div class="cap">Short form</div><p><a href="https://www.bahai.org/r/733557870">Prayer XCII</a> <a href="https://afnanlibrary.org/d/inba_v092-dark/?page=175">Volume 92</a></p></div>
+<div><div class="cap">Recipient</div><p><a href="https://afnanlibrary.org/d/inba_v018/?page=112">Letter to Na‘ím · p. 222</a></p></div>
+<div><div class="cap">Long form</div><p><a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668311/1#556760767">BH02524</a><a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668664/1#752310948">BH00018</a></p></div></div>
+</article>
+<article hidden id="order" data-title="The order">
+<div class="spread"><div class="copy"><div class="eyebrow">05 &nbsp; · &nbsp; Reversed pairs</div><h2>Which comes first?</h2>
+<p>A letter can quote several Tablets. Copied separately into another book, the same texts may appear in reverse order.</p>
+<p>Trace the two lines. Each begins with a passage in the letter and ends at a page in the collection. Switch examples to see it happen again.</p>
+<div role="group" class="chooser" aria-label="Compare the order in a collection"><button data-choice="0">Vol. 28</button><button data-choice="1">Vol. 41</button><button data-choice="2">Vol. 19</button></div></div>
+<figure><div class="line" style="margin:0"><span class="cap" id="report"></span><span class="cap" id="collection"></span></div>
+<div id="pair" class="row" aria-live="polite"><div id="left"></div>
+<svg viewBox="0 0 150 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36C72 36 78 114 150 114" stroke="#0d574f" stroke-width="2.7" fill="none"/><path d="M0 114C72 114 78 36 150 36" stroke="#fffdf8" stroke-width="10" fill="none"/><path d="M0 114C72 114 78 36 150 36" stroke="#893d1d" stroke-width="2.7" stroke-dasharray="6 3" fill="none"/></svg>
+<div id="right"></div></div>
+<div class="legend"><p id="pair-desc" class="view"></p><p class="small">We found these reversals by inspection. On a separate test the three items occurred on <a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/order-recovery">pages 6, 13 and 7</a>. Both attempts to predict the middle item missed it.</p></div>
+</figure></div>
+<div class="evidence"><div><div class="cap">First in the letter</div><a id="ora"></a></div><div><div class="cap">Second in the letter</div><a id="orb"></a></div>
+<div><div class="cap">All three comparisons</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/manuscript-extension">Locations and exclusions</a></p></div></div>
+</article>
+<article hidden id="volume" data-title="Two epistles">
+<div class="spread"><div class="copy"><div class="eyebrow">06 &nbsp; · &nbsp; An open question</div>
+<h2>Which two belong in one volume?</h2>
+<p>Bahá’u’lláh asks for two epistles to be brought together. He names their recipients, but gives neither opening.</p>
+<p lang="fa" class="phrase" dir="rtl">این دو صحیفه یکی است</p><p class="small">“These two epistles are one.”<br>Working translation · BH00383 ¶6</p>
+<div class="chooser" role="group" aria-label="Choose a manuscript"><button data-choice="0">INBA 39</button><button data-choice="1">Or 7852</button></div></div>
+<figure><div class="cap" id="book"></div>
+<div id="books" aria-live="polite"></div>
+<p class="view legend" id="books-note"></p>
+<p class="small">The first letter mentions the region of Khá, a volume and a nephew named Muḥammad-‘Alí. It does not identify that volume by giving both openings. The second sequence is from catalogue records.</p>
+</figure></div>
+<div class="evidence"><div><div class="cap">What the letter requests</div><p><a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/226976382/1#311481252">Read the Persian</a></p></div><div><div class="cap">Look at volume 39</div><p><a href="https://afnanlibrary.org/d/inba-volume-039b/?page=63">Region</a><a href="https://afnanlibrary.org/d/inba-volume-039b/?page=64">Nephew</a><a href="https://afnanlibrary.org/d/inba-volume-039b/?page=96">Join</a></p></div><div><div class="cap">Second shelf</div><p><a href="https://searcharchives.bl.uk/catalog/032-004342835">British Library record</a></p></div></div></article>
+<article hidden id="language" data-title="Language test">
+<div class="spread"><div class="copy"><div class="eyebrow">07 &nbsp; · &nbsp; A language test</div>
+<h2>Can we tell which ending belongs?</h2>
+<p>Take two passages by the same author. Keep both beginnings and both endings. Compare the original pairings with the swapped ones.</p>
+<p>The test uses common words and the shapes of word beginnings and endings. It had never seen these exact joins in training.</p>
+<div role="group" aria-label="Choose a language" class="chooser"><button data-choice="0">Arabic</button><button data-choice="1">Persian</button></div>
+</div><figure>
+<div class="cap">Reserved texts · original pairings preferred</div>
+<div aria-live="polite">
+<div class="line"><span>Immediate endings</span><strong id="nl"></strong></div><div class="bar"><i id="nb"></i></div>
+<div class="line"><span>Endings 24 words later</span><strong id="gl"></strong></div><div class="bar gap"><i id="gb"></i></div>
+<div class="scale" style="margin-top:10px"><span>0%</span><span>50% · chance</span><span>100%</span></div>
+<p class="view" id="lang-msg"></p><p class="small" id="lang-count"></p>
+</div>
+<p class="small legend">Each trial compares two possible arrangements. A tie gets half credit. These percentages measure performance across many cases. They cannot authenticate a single sentence.</p></figure>
+</div>
+<div class="evidence"><div><div class="cap">Before the test</div><a href="https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/swapped-endings/contrast.md">Original protocol</a></div><div><div class="cap">Independent check</div><a href="https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/swapped-endings/audit.md">Methods and results</a></div><div><div class="cap">Applying it to the pair</div><a href="https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/two-epistles/findings.md">No clear new sentence</a></div></div></article>
+<article hidden id="asr" data-title="The Báb">
+<div class="spread"><div class="copy"><div class="eyebrow">08 &nbsp; · &nbsp; The Báb on the Súrih of Time</div>
+<h2>One passage in two places</h2>
+<p>The Báb comments on a chapter of the Qur’án letter by letter. In the section on letter 67, a servant turns to God and passes through veils to the light. The same sequence appears again under letter 68.</p>
+<p>Where do the copies differ? Follow the green bands. Each row shows a whole section, scaled to its own length. The five dots mark a series of references to realms.</p>
+<div class="chooser" role="group" aria-label="Choose a source"><button data-choice="0">Inventory</button><button data-choice="1">Vol. 14</button><button data-choice="2">Vol. 40</button><button data-choice="3">Vol. 69</button></div>
+<p class="small note">The distance in the inventory is 18 × 19 words. Neither of the two transcriptions with both passages reproduces that exact count.</p>
+</div>
+<figure><div class="cap" id="asr-caption">BB00010 &nbsp; · &nbsp; Commentary</div>
+<div aria-live="polite"><div class="sum"><div class="big" id="asr-n"></div><small id="asr-units"></small></div>
+<div class="line"><strong>67 &nbsp; Alif &nbsp; <bdi lang="ar">ا</bdi></strong><small id="len67"></small></div>
+<div class="realm"><span id="rep67"></span></div>
+<div class="line"><strong>68 &nbsp; Bá’ &nbsp; <bdi lang="ar">ب</bdi></strong><small id="len68"></small></div>
+<div class="realm"><span id="rep68"></span><b></b><b></b><b></b><b></b><b></b></div>
+<div class="clause"><span>Opening words</span><bdi lang="ar" dir="rtl">في عين الكثرة</bdi></div>
+<p id="asr-note" class="small"></p></div>
+</figure></div>
+<div class="evidence"><div><div class="cap">Check this reading</div><p><a id="asr-a" href="#">Letter 67 ↗</a><a id="asr-b" href="#">Letter 68 ↗</a></p></div>
+<div><div class="cap">Look in another copy</div><p><a href="https://bayanic.com/lib/scan/sacred/Point/Asr/asr058.jpg">First location ↗</a><a href="https://bayanic.com/lib/scan/sacred/Point/Asr/asr060.jpg">Second location ↗</a></p></div>
+<div><div class="cap">What we got wrong</div><a href="https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/return-of-titles/asr.md">The test and five scans ↗</a></div></div>
+</article>
+<article hidden id="requests" data-title="Five requests">
+<div class="spread"><div class="copy"><div class="eyebrow">09 &nbsp; · &nbsp; A letter and a prayer</div>
+<h2>What was he asking for?</h2>
+<p>One handwritten letter says a man asked for five things. A longer version includes the answer. The same answer also survives on its own, with a Persian opening and a prayer in Arabic.</p>
+<p>Follow the five ideas in order of <em>first appearance</em>. Assistance comes last. Several ideas recur.</p>
+<div class="chooser" role="group" aria-label="Choose how to compare the answer"><button data-choice="0">Trace the words</button><button data-choice="1">Test the match</button></div>
+<p class="small note">We knew this answer before setting the vocabulary. The catalogue already links the two records. A second test found no other qualifying list.</p>
+</div><figure aria-live="polite">
+<div id="five-words">
+<div class="cap">BH00027 &nbsp; · &nbsp; ¶55 → ¶¶57–59</div>
+<div class="line"><strong>The request</strong><strong>The response</strong></div>
+<div class="weave">
+<div class="wlist">
+<div><small>1 · Pardon</small><bdi dir="rtl" lang="fa">عفو</bdi></div>
+<div><small>2 · Forgiveness</small><bdi dir="rtl" lang="fa">غفران</bdi></div>
+<div class="unusual"><small>3 · Assistance</small><bdi dir="rtl" lang="fa">تأیید</bdi></div>
+<div><small>4 · Blessing</small><bdi dir="rtl" lang="fa">برکت</bdi></div>
+<div><small>5 · Steadfastness</small><bdi dir="rtl" lang="fa">استقامت</bdi></div>
+</div>
+<svg viewBox="0 0 120 300" aria-hidden="true" fill="none" preserveAspectRatio="none" stroke-width="2"><path d="M0 30H120M0 90H120M0 210 C58 210 60 150 120 150M0 270 C58 270 60 210 120 210" stroke="#0d574f"/><path d="M0 150 C55 150 65 270 120 270" stroke="#fffdf8" stroke-width="8"/><path d="M0 150 C55 150 65 270 120 270" stroke="#a85c21" stroke-width="3"/></svg>
+<div class="wlist">
+<div><small>1 · Pardon</small><bdi dir="rtl" lang="fa">عفو</bdi></div>
+<div><small>2 · Forgiveness</small><bdi dir="rtl" lang="fa">غفران</bdi></div>
+<div><small>4 · Blessing</small><bdi dir="rtl" lang="ar">البركة</bdi></div>
+<div><small>5 · Steadfastness</small><bdi dir="rtl" lang="ar">الاستقامة</bdi></div>
+<div class="unusual"><small>3 · Assistance</small><bdi dir="rtl" lang="ar">تؤيّدني</bdi></div></div></div>
+<p class="small">The prayer ends by asking God to help the speaker do what He loves and approves.</p>
+</div>
+<div id="five-test" hidden>
+<div class="cap">Find the answer without using his name</div>
+<div class="sum"><div class="big">1</div><small>matching record in 11,658 others</small></div>
+<p>Look within any 256 words, the length of the known reply. Allow a fixed list of Arabic and Persian forms.</p>
+<div class="clause"><span>Persian forms alone</span><strong>0</strong></div>
+<div class="clause"><span>All five ideas</span><strong>BH03388</strong></div>
+<div class="clause"><span>Without forgiveness</span><strong>2 records</strong></div>
+<div class="clause"><span>Without blessing</span><strong>4 records</strong></div>
+<p class="small">Two of three manuscript transcriptions also pass. One spells “steadfastness” with a different final letter.</p>
+</div></figure></div>
+<div class="evidence"><div><div class="cap">The short notice</div><a href="https://afnanlibrary.org/d/inba_v042/?page=181">Vol. 42 · p. 179 ↗</a></div>
+<div><div class="cap">The answer on its own</div><p><a href="https://afnanlibrary.org/d/inba_v084/?page=169">Opening ↗</a><a href="https://afnanlibrary.org/d/inba_v084/?page=170">Closing ↗</a><a href="https://portlandiator.github.io/PI_browser/?id=BH03388&amp;paragraph=1&amp;lang=original">Text ↗</a></p></div>
+<div><div class="cap">The longer letter</div><a href="https://portlandiator.github.io/PI_browser/?id=BH00027&amp;paragraph=55&amp;lang=original">Notice and answer together ↗</a></div></div>
+</article>
+<article hidden id="arrangement" data-title="Two people">
+<div class="spread"><div class="copy"><div class="eyebrow">10 &nbsp; · &nbsp; A small grammatical clue</div>
+<h2>Where does Ḥusayn belong?</h2>
+<p>In the manuscript, the writer reports two recipients, refers to “two people” and then mentions Ḥusayn. Look at what changes when the replies appear in full.</p>
+<div class="chooser" role="group" aria-label="Compare the order of the recipients"><button data-choice="0">Manuscript</button><button data-choice="1">Electronic text</button></div>
+<p class="small note">Simply inserting each reply at the notice for its recipient cannot reproduce both versions. Which arrangement came first is still open.</p>
+</div><figure aria-live="polite">
+<div class="cap" id="seq-title"></div>
+<div class="arr" id="sequence"></div>
+<p class="small" id="seq-note"></p></figure></div>
+<div class="evidence"><div><div class="cap">Read across a page turn</div><p><a href="https://afnanlibrary.org/d/inba_v042/?page=195">p. 193 · foot ↗</a><a href="https://afnanlibrary.org/d/inba_v042/?page=196">p. 194 ↗</a></p></div>
+<div><div class="cap">Read the collected replies</div><a href="https://portlandiator.github.io/PI_browser/?id=BH00027&amp;paragraph=95&amp;lang=original">¶¶95–108 ↗</a></div>
+<div><div class="cap">All eight addresses</div><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/letter-packet">Evidence and limits ↗</a></div></div>
+</article>
+<article hidden id="each" data-title="Three names">
+<div class="spread"><div class="copy"><div class="eyebrow">11 &nbsp; · &nbsp; A test of order</div>
+<h2>For each of them, a Tablet</h2>
+<p>A handwritten letter lists three people. It says that a Tablet was revealed for each. The letter then moves on.</p>
+<p>Two AI readers identified the same three recipients in the short notice. We predicted that their replies would follow the order of the names.</p>
+<div class="chooser" role="group" aria-label="Compare the notice and the longer report"><button data-choice="0">The notice</button><button data-choice="1">Open the replies</button><button data-choice="2">Test limits</button></div>
+<p class="small note">We could test the order in just one new family of texts. The names were visible in the notice. The readers had no access to the replies during this test.</p>
+</div>
+<figure aria-live="polite">
+<div class="cap" id="each-cap"></div>
+<div class="heading"><bdi dir="rtl" lang="fa">مخصوص هر یک لوح</bdi><small>“A Tablet for each” · working gloss</small></div>
+<ol class="names" id="each-names"></ol>
+<p class="small" id="each-note"></p>
+</figure></div>
+<div class="evidence"><div><div class="cap">INBA 44 · Handwriting</div><p><a href="https://afnanlibrary.org/d/inba_v044/?page=72">p. 70 · foot ↗</a><a href="https://afnanlibrary.org/d/inba_v044/?page=73">p. 71 · top ↗</a></p></div>
+<div><div class="cap">The fuller text · BH00139</div><p><a href="https://portlandiator.github.io/PI_browser/?id=BH00139&amp;paragraph=31&amp;lang=original">¶¶31–47 ↗</a><a href="https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=43">All three in print ↗</a></p></div>
+<div><div class="cap">Predictions and results</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/notice-replies">All 57 notices ↗</a></p></div></div>
+</article>
+<article hidden id="judges" data-title="Blind readings">
+<div class="spread"><div class="copy"><div class="eyebrow">12 &nbsp; · &nbsp; A test of language</div>
+<h2>When a reply feels right</h2>
+<p>We hid 40 passages that survive inside longer works. We removed identifying names as far as possible. Could two readers match the surrounding words to the correct beginnings?</p>
+<p>First they saw a choice of two. Fresh readers then faced 40 choices, with ten correct answers secretly removed. Two plausible replies about teaching fooled both of them.</p>
+<div class="chooser" role="group" aria-label="Change the blind task or inspect the swapped replies"><button data-choice="0">Two choices</button><button data-choice="1">Forty choices</button><button data-choice="2">Their guesses</button><button data-choice="3">The pages</button></div>
+<p class="small note">Each comparison used AI readers. Manuscripts can settle a question that an appealing theme leaves open.</p>
+</div><figure aria-live="polite">
+<div class="cap" id="judge-title"></div><div id="judge-chart"></div>
+<div id="judge-key"></div><p id="judge-note" class="small"></p>
+</figure></div>
+<div class="evidence"><div><div class="cap">Service &amp; consultation</div><p><a href="https://afnanlibrary.org/d/inba_v042/?page=64">INBA 42 · p. 62 ↗</a><a href="https://portlandiator.github.io/PI_browser/?id=BH00310&amp;paragraph=20&amp;lang=original">BH00310 ¶20 ↗</a></p></div>
+<div><div class="cap">Conduct &amp; example</div><p><a href="https://bahai-library.com/bahailib/834.pdf#page=14">KB 834 · scan 14 ↗</a><a href="https://portlandiator.github.io/PI_browser/?id=BH00374&amp;paragraph=8&amp;lang=original">BH00374 ¶8 ↗</a></p></div>
+<div><div class="cap">The blinded test</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/notice-replies/readings.md">Results and errors ↗</a></p></div></div>
+</article>
+<footer><span>We found different readings in surviving copies. No new guidance has been established.</span><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/reading-followup">Research notes ↗</a></footer>
+<noscript>This notebook needs JavaScript for its diagrams. All results are also available through the research notes.</noscript>
+</main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), put=(id,v)=>$(id).textContent=v;
+const lengths=[3,149,76,92,37,94,117,13,100,152,31,25,111,74,101,157,74,101,87,37,118,33,59,36,55,61,50,37,40,35,52,64,56,38,41,70,62,93,63,44,44];
+for(const [j,v] of lengths.entries()){
+ const s=document.createElement('span');s.title='¶'+(j+37)+' · '+v+' words';s.style.height=(100*v/Math.max(...lengths))+'%';s.style.minHeight="2px";$('strip').append(s);
+}
+const orders=[
+ ['BH00013',28,'28','inba_v028',['¶30–35','319 words','p. 364','Muḥammad-Hádí',193],['¶46–50','471 words','p. 251','Ghulám-‘Alí',137],'The letter addresses Muḥammad-Hádí first. In this volume Ghulám-‘Alí comes 113 pages earlier.'],
+ ['BH00013',41,'41','inba_v041',['¶84–86','305 words','p. 289','305 words',291],['¶123–125','245 words','p. 132','245 words',134],'Farther on in the same letter we find another pair. The later passage comes first in this volume too.'],
+ ['BH00022',19,'19','inba_v019',['¶15–16','138 words','p. 114','BH07145',60],['¶105–108','285 words','p. 102','BH03140',54],'A different letter shows the same reversal. A related copy in volume 32 repeats it.']
+];
+const tag=(a,b,br)=>'<div class="folio '+(br?'b':'')+'">'+a+'<small>'+b+'</small></div>';
+const update={
+ each(i){
+  put('each-cap',['INBA 44    ·    The list at the foot of p. 70','BH00139    ·    The three introductions','From 49 transcriptions    ·    eligibility'][i]);
+  const names=[['Sháh Khalílulláh','شاه خلیل‌اللّه','¶32 · Addressed as Khalíl','240'],['Muḥammad Háshim','محمّد هاشم','¶40 · Named in the heading','174'],['Ustád ‘Alí Akbar','استاد علی اکبر','¶44 · Named again in ¶46','192']];
+  const limits=[['57','Notices screened','35 with this wording, 22 with variants'],['9','Lists agreed on','Includes the first example and related copies'],['1','New group we could check','The fuller text supplied all three headings']];
+  $('each-names').classList.toggle('revealed',i===1);
+  $('each-names').innerHTML=i===2?limits.map(([n,t,s])=>'<li><em>'+n+'</em><div><strong>'+t+'</strong><small>'+s+'</small></div></li>').join(''):names.map(([name,script,what,n],k)=>'<li><em>'+(k+1)+'</em><div><strong>'+name+'</strong>'+(i?'<small>'+what+'</small>':'')+'</div>'+(i?'<span class="amount">'+n+' words</span>':'<bdi dir="rtl" lang="fa">'+script+'</bdi>')+'</li>').join('');
+  put('each-note',['The short copy gives no words of these Tablets here. At the top of the next page, the letter continues with the people just mentioned.','Printed pages 45–47 show all three in the predicted order. The inventory counts 606 words, including invocations. The letter then resumes.','One result justifies looking for another comparable group. It does not establish a rule for unseen wording.'][i]);
+ },
+ judges(i){
+  const strip=(label,series)=>'<div class="tally"><span>'+label+'</span><strong>'+[...series].filter(v=>v==='y').length+' / '+[...series].filter(v=>v!=='-').length+'</strong></div><div class="dots" aria-hidden="true">'+[...series].map(v=>'<i class="'+(v==='y'?'ok':v==='n'?'bad':'')+'"></i>').join('')+'</div>';
+  put('judge-title',['Two-way matching   ·   correct pairs','Which accepted matches were right?','Two plausible answers    ·    both swapped','Manuscript sequence    ·    restored'][i]);
+  let html;
+  if(i===0){
+   html=strip('Reader A','yyyyyyyyyyyyyyynyyyy')+strip('Reader B','yyyyyyyyyyyyyyyyyyyy')+strip('Reader C  ·  gap','yyyynyyyyyynyyynynyy')+strip('Reader D  ·  gap','yyyynyyyyyynyyynynyy');
+  }else if(i===1){
+   html=strip('Reader E','nnn-y----yn--n-n--n--n-ny-----y----nn---')+strip('Reader F','n-n-------------------yny----nyy--nnnn--');
+  }else{
+   const right=i===3;
+   const one=right?25:75,two=100-one;
+   html='<div class="row"><div>'+tag('BH00310','Companions',false)+tag('BH00374','Teachers',true)+'</div><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 C45 25 55 '+one+' 100 '+one+'" fill="none" stroke="#0d574f" stroke-width="2"/><path d="M0 75 C45 75 55 '+two+' 100 '+two+'" fill="none" stroke="#994610" stroke-width="2"/></svg><div>'+tag('Consultation','BH09314',!right)+tag('Conduct','BH01405',right)+'</div></div>';
+  }
+  $('judge-chart').innerHTML=html;
+  put('judge-key',[
+   'Each square represents a pair. Green is right. Stripes are wrong. For C and D, we omitted the nearest 24 words on each side.',
+   'One square per introduction. Green is a correct endorsement. Stripes are false endorsements. Grey means the reader declined to endorse a match.',
+   'Both paired the discussion of travelling teachers with arrangements for appointing and supporting them.',
+   'The earlier reference to companions leads to consultation. The teaching passage continues with the conduct of the friends.'
+  ][i]);
+  put('judge-note',[
+   'One clear match can settle both halves of a pair. The four readers saw different arrangements of the same material.',
+   'Each reader picked the right text 6 times in 30 available cases and correctly endorsed 4. Each also accepted 3 answers when the right one was absent.',
+   'They chose the same two connections independently. They differed on how much to trust one of them.',
+   'Open the two scans below. Read lines 4–6 in volume 42, and lines 1–3 in the second manuscript.'
+  ][i]);
+ },
+ petition(i){
+  $('extra').hidden=!i;$('no-extra').hidden=!!i;
+  $('extra-letters').classList.toggle('off',!i);$('extra-letters').setAttribute('aria-hidden',String(!i));
+  put('petition-note',i?'493 letters in this comparison. The English gives the sense of the petition. One manuscript attests this reading.':'343 letters. Skipping 42 words after the first pair of titles leaves all 343 in the same order.');
+ },
+ 'letters-amin'(i){
+  $('amin-date').hidden=!i;
+  put('amin-note',i?'Volume 26 has 161 extra tokens, including the signature and scribal marks. The last section could be a postscript.':'Only the final date appears here. A file can contain several letters and quotations by different speakers.');
+ },
+ tablet(i){
+  put('n',i?'2,782':'1,782');put('nlabel',i?'words across 41 paragraphs':'words across 22 paragraphs');
+  $('tail').classList.toggle('off',!i);$('strip').classList.toggle('dim',!i);
+  put('tablet-msg',i?'Both copies reach the final praise. The next words from the enclosing letter are absent.':'Stopping at the blessing leaves out 1,000 words in this edition. Both copies continue.');
+ },
+ prayer(i){
+  put('prayer-value',i?'204':'120');['pr4','pr5'].forEach(id=>$(id).classList.toggle('off',!i));
+  put('prayer-msg',i?'Two more petitions follow. Together they add 84 words to the reference prayer.':'After the titles, one book begins a new prayer. In the letter to Na‘ím, the writer addresses him again.');
+ },
+ order(i){
+  const [p,v,vol,path,A,B,d]=orders[i];put('report','Letter · '+p);put('collection','Volume '+vol);
+  $('left').innerHTML=tag(A[0],A[1],false)+tag(B[0],B[1],true);
+  $('right').innerHTML=tag(B[2],B[3],true)+tag(A[2],A[3],false);put('pair-desc',d);
+  for(const [id,r] of [['ora',A],['orb',B]]){
+    $(id).href='https://afnanlibrary.org/d/'+path+'/?page='+r[4];put(id,'Volume '+v+' · '+r[2]+' ↗');
+  }
+ },
+ volume(i){
+  put('book',i?'Or 7852 · Inventory order':'Volume 39 · Handwritten pages');
+  $('books').innerHTML=['BH01084','BH00085',i?'BH00457':'BH00018'].map((id,k)=>'<div class="item '+(k===2?'change':'')+'"><div><strong>'+id+'</strong><small>'+(i?['.076','.078','.089'][k]:['pp. 54–59','pp. 59–90','pp. 90–147'][k])+'</small></div><em>'+['Dispatch to Nabíl','Epistle to Nabíl',i?'A different work':'Muḥammad before ‘Alí'][k]+'</em></div>').join('');
+  put('books-note',i?'The same two letters come first. The third changes. The proposed pair therefore needs stronger evidence.':'The last two entries meet on page 90. Their addresses make them candidates for the requested pair.');
+ },
+ requests(i){
+  $('five-words').hidden=!!i;$('five-test').hidden=!i;
+ },
+ arrangement(i){
+  put('seq-title',i?'BH00027   ·   The longer reading':'Volume 42   ·   The handwritten copy');
+  const seq=i?[['Hádí Khán','¶¶95–98'],['Ḥusayn’s reply','¶¶99–102',1],['Mírzá Aḥmad','¶¶103–106'],['The letter resumes','¶107'],['Ḥusayn’s notice','¶108',1]]:[['First name abbreviated','p. 193'],['Mírzá Aḥmad','p. 193'],['“Two people”  ·  نفسین','p. 193',2],['The letter continues','p. 194'],['Ḥusayn’s notice','p. 194',1]];
+  $('sequence').innerHTML=seq.map(([t,p,mark])=>'<div class="step'+(mark||0)+'"><span>'+t+'</span><small>'+p+'</small></div>').join('');
+  put('seq-note',i?'Ḥusayn’s reply comes before Aḥmad’s. The phrase for two has gone, yet the notice that Ḥusayn was sent a Tablet remains in the same later place.':'A word for two people and a pronoun for two appear together. Both are visible on the last line of page 193.');
+ },
+ asr(i){
+  const [v,len,a,total,start,z,edits,marks,p,q]=[
+   [0,244,76,530,266,76,5,[8,30,53,106,343],136,137],
+   [14,243,76,531,267,77,4,[8,31,54,106,345],72,73],
+   [40,164,0,524,266,75,0,[8,31,54,108,342],42,43],
+   [69,241,75,523,265,76,6,[8,30,52,105,342],68,70]
+  ][i];
+  put('asr-caption','BB00010   ·   '+(v?'INBA '+v+' transcription':'Partial Inventory'));
+  put('asr-n',a?String(a+start):'Once');put('asr-units',a?'words between the two starts':'under 68 alone');
+  for(const [n,size,off,units] of [[67,len,len-a,a],[68,total,start,z]]){
+   put('len'+n,size+' words');const band=$('rep'+n);band.hidden=!units;
+   band.style.left=off*100/size+'%';band.style.width=units*100/size+'%';put('rep'+n,units||'');
+  }
+  document.querySelectorAll('.realm b').forEach((m,k)=>m.style.left=100*marks[k]/total+'%');
+  put('asr-note',a?'The two green passages differ by '+edits+' normalized letter edits. The second comes between the fourth and fifth references, before Násút.':'Here the passage is missing at the end of 67. It still appears between the fourth and fifth references in 68, before Násút.');
+  for(const [id,page] of [['asr-a',p],['asr-b',q]])$(id).href=v?'https://afnanlibrary.org/d/inba_v0'+v+'/?page='+page:'https://portlandiator.github.io/PI_browser/?id=BB00010&lang=original&paragraph='+page;
+ },
+ language(i){
+  const [n,g,wn,ln,t,ng]=i?[59.16,47.01,190,131,1,318]:[72.33,50.41,381,143,9,604];
+  put('nl',n+'%'); put('gl',g+'%');$('nb').style.width=n+'%';$('gb').style.width=g+'%';
+  put('lang-count',wn+' wins · '+ln+' losses · '+t+' '+(t===1?'tie':'ties')+' on '+(wn+ln+t)+' immediate trials. The comparison used '+ng+' different trials.');
+  put('lang-msg',i?'The advantage was smaller and fell short of the reliability threshold set before the test.':'The advantage returned in fresh Arabic examples. With 24 words removed from each join, it fell to chance level.');
+ }};
+const articles=[...document.querySelectorAll('article')],tabs=[],nav=document.querySelector('nav');
+function show(index,focus){
+ articles.forEach((a,i)=>{a.hidden=i!==index;tabs[i].setAttribute('aria-selected',i===index);tabs[i].tabIndex=i===index?0:-1});
+ if(focus)tabs[index].focus();
+}
+articles.forEach((a,i)=>{
+ const b=document.createElement('button');b.id='show-'+a.id;b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+a.dataset.title;b.setAttribute('role','tab');b.setAttribute('aria-controls',a.id);a.setAttribute('aria-labelledby',b.id);a.setAttribute('role','tabpanel');a.tabIndex=0;nav.append(b);tabs.push(b);
+ b.onclick=()=>show(i,false);
+ b.onkeydown=e=>{let idx=({ArrowRight:(i+1)%tabs.length,ArrowLeft:(i+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1})[e.key];if(idx!==undefined){e.preventDefault();show(idx,true)}};
+ const choices=[...a.querySelectorAll('[data-choice]')];
+ const select=n=>{choices.forEach((el,j)=>el.setAttribute('aria-pressed',j===n));update[a.id](n)};
+ choices.forEach((el,j)=>el.onclick=()=>select(j));select(['tablet','petition','letters-amin'].includes(a.id)?1:0);
+});
+show(Math.max(0,articles.findIndex(a=>'#'+a.id===(location.hash||'#each'))),false);
+</script>
+</body></html>

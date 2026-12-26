@@ -1,0 +1,183 @@
+{
+ "finding": "too few independent pairs to test",
+ "new_text_woven": false,
+ "gates": {
+  "search_works": true,
+  "enough_independent_pairs": false,
+  "resumes": false,
+  "pauses_before_joining_words": false,
+  "does_not_stop_on_words_that_need_more": false
+ },
+ "planted_cases": {
+  "made": 60,
+  "opening_found": 60,
+  "next_step_found": 60,
+  "reversed_opening_found": 0
+ },
+ "tables": {
+  "own": {
+   "openings": 3,
+   "states": {
+    "formula_or_unknown_word": 1,
+    "tested": 2
+   },
+   "tested": 2,
+   "next_phrase_found": 0,
+   "resumed_at_the_very_next_word": 0,
+   "independent_groups": 2,
+   "against_later_phrases_of_A": {
+    "for": 0,
+    "against": 1,
+    "tied": 1,
+    "p": 1.0
+   },
+   "against_phrases_of_other_sources": {
+    "for": 0,
+    "against": 0,
+    "tied": 2,
+    "p": null
+   }
+  },
+  "third_source": {
+   "openings": 37,
+   "states": {
+    "tested": 16,
+    "formula_or_unknown_word": 21
+   },
+   "tested": 16,
+   "next_phrase_found": 2,
+   "resumed_at_the_very_next_word": 2,
+   "independent_groups": 8,
+   "against_later_phrases_of_A": {
+    "for": 1,
+    "against": 2,
+    "tied": 5,
+    "p": 1.0
+   },
+   "against_phrases_of_other_sources": {
+    "for": 1,
+    "against": 1,
+    "tied": 6,
+    "p": 1.0
+   }
+  },
+  "version": {
+   "openings": 6,
+   "states": {
+    "formula_or_unknown_word": 2,
+    "tested": 4
+   },
+   "tested": 4,
+   "next_phrase_found": 1,
+   "resumed_at_the_very_next_word": 1,
+   "independent_groups": 3,
+   "against_later_phrases_of_A": {
+    "for": 1,
+    "against": 0,
+    "tied": 2,
+    "p": 1.0
+   },
+   "against_phrases_of_other_sources": {
+    "for": 1,
+    "against": 0,
+    "tied": 2,
+    "p": 1.0
+   }
+  }
+ },
+ "pauses_in_own_class": {
+  "independent_groups": 0,
+  "next_phrase_begins_with_a_joining_word": {
+   "for": 0,
+   "against": 0,
+   "tied": 0,
+   "p": null
+  },
+  "phrase_stops_on_a_word_that_needs_more": {
+   "for": 0,
+   "against": 0,
+   "tied": 0,
+   "p": null
+  }
+ },
+ "own_class_by_author_and_language": {
+  "A BB ar, H BB ar": {
+   "openings": 3,
+   "states": {
+    "formula_or_unknown_word": 1,
+    "tested": 2
+   },
+   "tested": 2,
+   "next_phrase_found": 0,
+   "resumed_at_the_very_next_word": 0,
+   "independent_groups": 2,
+   "against_later_phrases_of_A": {
+    "for": 0,
+    "against": 1,
+    "tied": 1,
+    "p": 1.0
+   },
+   "against_phrases_of_other_sources": {
+    "for": 0,
+    "against": 0,
+    "tied": 2,
+    "p": null
+   }
+  }
+ },
+ "H_made_from_two_extant_records": [],
+ "reserved_openings_not_examined": 11,
+ "passages_written_out": 13,
+ "passages_skipped_for_paragraph_mismatch": 0,
+ "records": 23211,
+ "words": 8260110,
+ "notes": {
+  "malformed_dropped": 9,
+  "unknown_words": 0,
+  "record_pairs_sharing_a_run": 1361167,
+  "record_pairs_searched": 73771
+ },
+ "settings": {
+  "ALPHA": 0.05,
+  "BITS": 26,
+  "CONTROLS": 9,
+  "COPY_SHARE": 0.7,
+  "FORMULA": 20,
+  "FULL": 200,
+  "JOINING": "و ف ثم پس بل بلکه اما که",
+  "LATER_FROM": 20,
+  "LATER_SPAN": 1000,
+  "MAX_NOTE": 300,
+  "MAX_PHRASE": 120,
+  "MIN_CONTROLS": 3,
+  "MIN_NOTE": 3,
+  "MIN_PLANTS": 30,
+  "MIN_UNITS": 6,
+  "NEEDS_MORE": {
+   "ar": "من في على إلى عن لم لن قد أن لو بين عند يا أيها كل غير مع حتى الذي التي قال قل يقول قالت قالوا تقول",
+   "fa": "از در به بر با هر که اگر چون"
+  },
+  "OPEN": 4,
+  "OTHER_SPAN": 400,
+  "PLANTS": 60,
+  "PLANT_FALSE": 0.05,
+  "PLANT_PASS": 0.8,
+  "POS": 26,
+  "RESERVED": "4",
+  "SALT": "weave/1",
+  "SEED": 4,
+  "SEED_MAX": 12,
+  "SEED_MIN": 4,
+  "SHARED": 0.5,
+  "SHIFT": 38,
+  "SHOW": 40,
+  "SHOW_MORE": 4,
+  "UNK": -1
+ },
+ "input_sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+ }
+}

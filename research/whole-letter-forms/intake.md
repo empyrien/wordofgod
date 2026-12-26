@@ -1,0 +1,7 @@
+# First run and decks
+
+The runner used [the pinned word files](../number-readings/prepared.json). Both input hashes agree. The preliminary description of two blank lines was wrong. The written file has eight blank lines for works with zero paragraphs, plus 146 numbered paragraphs with no words. All 154 count in the program's warning. This accounts for the difference between 148,700 listed paragraphs and 148,554 with words. Nine catalogue entries have zero words. None of these entries could meet the eight-word minimum. No eligibility rule or input was changed.
+
+The operative version of [the plan](final-plan.md) is the one fixed before the run. The program resolves a card-number collision by an additional digest with an increasing counter. It uses the wording and the set of already allocated numbers, never a source label. Of 304 available first-round placements, 299 have distinct word strings. No pair of different strings from the same example shares a deck.
+
+Each deck has one Claude Code and one GPT-6.2 Sol assignment in isolated sessions. Readers see the instructions and cards only. The [summary](summary.json) includes the digests of the private decks, key and continuation along with the [first positions](coordinates.csv). A response that supplies no judgments stays missing. The study plan rules out a replacement. This makes missing comparisons important even where one reader returned complete judgments.

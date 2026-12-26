@@ -1,0 +1,6 @@
+query	kind	outcome	best_ids	score	edits	next_ids	next_score	margin	nearest_other_to_best	edits_best_to_other	reason
+BB00675.1	query	PLACED	v077	0.9778	1	v111	0.6739	0.3039	v111	15	2 x 1 edits = 2, less than 15 edits from v077 to its nearest other verse
+BB00675.2	query	PLACED	v155	0.7805	9	v147	0.3958	0.3847	v072,v148	28	2 x 9 edits = 18, less than 28 edits from v155 to its nearest other verse
+BB00675.1.reversed	control_word_order	TIED	v028,v126,v135	0.2889	32,32,32	v029	0.2885	0.0000	-	-	3 verses share the top score; their letters are not all identical
+BB00675.2.reversed	control_word_order	NEAREST_ONLY	v155	0.2683	30	v016,v040,v100	0.2500	0.0183	v072,v148	28	2 x 30 edits = 60, not less than 28 edits from v155 to its nearest other verse
+BB00675	fragment	PLACED	v077;v155	-	-	-	-	-	-	-	both lines are PLACED, on different verses

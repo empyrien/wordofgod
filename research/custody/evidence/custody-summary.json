@@ -1,0 +1,119 @@
+{
+  "outcome": "undated_candidates_to_read",
+  "self_check_failures": [],
+  "inputs": {
+    "rows": {
+      "expected": 11907,
+      "found": 11907
+    },
+    "Recipient": {
+      "expected": 9210,
+      "found": 9210
+    },
+    "Manuscripts": {
+      "expected": 10318,
+      "found": 10318
+    },
+    "Date": {
+      "expected": 8788,
+      "found": 8788
+    },
+    "Title": {
+      "expected": 379,
+      "found": 379
+    }
+  },
+  "target": {
+    "recipient": "Haydar Qabl-i-Ali et al",
+    "recipient_keys": [
+      "haydar qabl i ali et al"
+    ],
+    "dates": null,
+    "date_source": "",
+    "codices": [
+      "NLAI_BH1"
+    ],
+    "names_haydar_ali": true,
+    "servant_in_text": false
+  },
+  "sentence": {
+    "pin": "BH00383",
+    "paragraph": 6,
+    "first_word": 91,
+    "last_word": 98,
+    "ending_found": true,
+    "gather_words": [
+      62,
+      66
+    ],
+    "words_between": 24
+  },
+  "sentence_reading": {
+    "word": 94,
+    "code": "noun",
+    "sense": "open",
+    "mood": "mention",
+    "scope": "plural",
+    "correspondence": "earlier_from_here",
+    "handling": ""
+  },
+  "elsewhere_in_target": [],
+  "records_to_same_recipient": {
+    "BH_undated": 8
+  },
+  "levels": {
+    "A": {
+      "places": 0,
+      "wordings": 0
+    },
+    "B": {
+      "places": 2,
+      "wordings": 2
+    },
+    "C": {
+      "places": 0,
+      "wordings": 0
+    },
+    "D": {
+      "places": 11,
+      "wordings": 11
+    },
+    "X": {
+      "places": 0,
+      "wordings": 0
+    }
+  },
+  "similar_recipients": {
+    "words_to_this_recipient": 21961,
+    "similar_recipients": 41,
+    "of_these_with_an_instruction": 9,
+    "enough": true
+  },
+  "other_back_references": {
+    "tablets": 4,
+    "with_earlier_instruction": 0,
+    "with_later_instruction": 2,
+    "places_without_recipient_or_date": 1,
+    "enough": false
+  },
+  "instructions_by_panel": {
+    "AB": {
+      "instructions": 16,
+      "families": 14,
+      "wordings": 16,
+      "per_100000_words": 0.76
+    },
+    "BB": {
+      "instructions": 11,
+      "families": 9,
+      "wordings": 11,
+      "per_100000_words": 0.67
+    },
+    "BH": {
+      "instructions": 88,
+      "families": 79,
+      "wordings": 85,
+      "per_100000_words": 1.95
+    }
+  }
+}

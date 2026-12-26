@@ -1,0 +1,416 @@
+{
+ "summary": {
+  "outcome": "candidates_need_reading",
+  "meaning": "Labels select passages for reading. No label is a finding.",
+  "ordered_or_joined": {
+   "hits": 26,
+   "passages": 24,
+   "passages_bab_only": 15,
+   "passages_bahaullah_only": 9,
+   "passages_in_both": 0,
+   "families": 19,
+   "hits_by_language": {
+    "-": 14,
+    "ar": 10,
+    "fa": 2
+   }
+  },
+  "ordered_or_joined_by_different_selectors": {
+   "hits": 12,
+   "passages": 12,
+   "passages_bab_only": 7,
+   "passages_bahaullah_only": 5,
+   "passages_in_both": 0,
+   "families": 12,
+   "hits_by_language": {
+    "-": 6,
+    "ar": 5,
+    "fa": 1
+   }
+  },
+  "ordered_or_joined_with_two_named_texts": {
+   "hits": 4,
+   "passages": 4,
+   "passages_bab_only": 4,
+   "passages_bahaullah_only": 0,
+   "passages_in_both": 0,
+   "families": 3,
+   "hits_by_language": {
+    "ar": 4
+   }
+  }
+ },
+ "input": {
+  "records_with_text": {
+   "BB": 650,
+   "BH": 11658
+  },
+  "words": {
+   "BB": 1639238,
+   "BH": 4516307
+  },
+  "records_matching_stated_word_count": 12308,
+  "records_withheld_unread": 1,
+  "malformed_rows": 0
+ },
+ "self_check": {
+  "passed": true,
+  "expected_and_found": [
+   [
+    "ordered_pair",
+    "ordered_pair"
+   ],
+   [
+    "ordered_pair",
+    "ordered_pair"
+   ],
+   [
+    "ordered_pair",
+    "ordered_pair"
+   ],
+   [
+    "joined_pair",
+    "joined_pair"
+   ],
+   [
+    "ordered_pair",
+    "ordered_pair"
+   ],
+   [
+    "listed_pair",
+    "listed_pair"
+   ],
+   [
+    "range_direction",
+    "range_direction"
+   ],
+   [
+    "range_citation",
+    "range_citation"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "range_direction",
+    "range_direction"
+   ],
+   [
+    "negated",
+    "negated"
+   ],
+   [
+    "negated",
+    "negated"
+   ],
+   [
+    "petition",
+    "petition"
+   ],
+   [
+    "first_person",
+    "first_person"
+   ],
+   [
+    "statement",
+    "statement"
+   ],
+   [
+    "range_citation",
+    "range_citation"
+   ],
+   [
+    "letters",
+    "letters"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "none",
+    "none"
+   ],
+   [
+    "none",
+    "none"
+   ]
+  ]
+ },
+ "calibration": {
+  "BB00461 8": {
+   "present": true,
+   "labels": [
+    "joined_pair"
+   ]
+  },
+  "BB00674 1": {
+   "present": true,
+   "labels": [
+    "joined_pair"
+   ]
+  }
+ },
+ "hits_grouped_with_the_known_notice": 2,
+ "survey": {
+  "ordered_pair": {
+   "hits": 12,
+   "passages": 11,
+   "passages_bab_only": 6,
+   "passages_bahaullah_only": 5,
+   "passages_in_both": 0,
+   "families": 11,
+   "hits_by_language": {
+    "-": 7,
+    "ar": 4,
+    "fa": 1
+   }
+  },
+  "joined_pair": {
+   "hits": 14,
+   "passages": 13,
+   "passages_bab_only": 9,
+   "passages_bahaullah_only": 4,
+   "passages_in_both": 0,
+   "families": 9,
+   "hits_by_language": {
+    "-": 7,
+    "ar": 6,
+    "fa": 1
+   }
+  },
+  "listed_pair": {
+   "hits": 91,
+   "passages": 78,
+   "passages_bab_only": 29,
+   "passages_bahaullah_only": 49,
+   "passages_in_both": 0,
+   "families": 66,
+   "hits_by_language": {
+    "-": 49,
+    "ar": 33,
+    "fa": 9
+   }
+  },
+  "range_direction": {
+   "hits": 7,
+   "passages": 7,
+   "passages_bab_only": 4,
+   "passages_bahaullah_only": 3,
+   "passages_in_both": 0,
+   "families": 6,
+   "hits_by_language": {
+    "-": 1,
+    "ar": 5,
+    "fa": 1
+   }
+  },
+  "single_join": {
+   "hits": 32,
+   "passages": 32,
+   "passages_bab_only": 11,
+   "passages_bahaullah_only": 21,
+   "passages_in_both": 0,
+   "families": 32,
+   "hits_by_language": {
+    "-": 15,
+    "ar": 14,
+    "fa": 3
+   }
+  },
+  "negated": {
+   "hits": 2,
+   "passages": 2,
+   "passages_bab_only": 1,
+   "passages_bahaullah_only": 1,
+   "passages_in_both": 0,
+   "families": 2,
+   "hits_by_language": {
+    "-": 1,
+    "ar": 1
+   }
+  },
+  "petition": {
+   "hits": 0,
+   "passages": 0,
+   "passages_bab_only": 0,
+   "passages_bahaullah_only": 0,
+   "passages_in_both": 0,
+   "families": 0,
+   "hits_by_language": {}
+  },
+  "first_person": {
+   "hits": 0,
+   "passages": 0,
+   "passages_bab_only": 0,
+   "passages_bahaullah_only": 0,
+   "passages_in_both": 0,
+   "families": 0,
+   "hits_by_language": {}
+  },
+  "statement": {
+   "hits": 58,
+   "passages": 56,
+   "passages_bab_only": 27,
+   "passages_bahaullah_only": 29,
+   "passages_in_both": 0,
+   "families": 45,
+   "hits_by_language": {
+    "-": 26,
+    "ar": 23,
+    "fa": 9
+   }
+  },
+  "range_citation": {
+   "hits": 33,
+   "passages": 28,
+   "passages_bab_only": 20,
+   "passages_bahaullah_only": 7,
+   "passages_in_both": 1,
+   "families": 20,
+   "hits_by_language": {
+    "-": 15,
+    "ar": 16,
+    "fa": 2
+   }
+  },
+  "letters": {
+   "hits": 24,
+   "passages": 22,
+   "passages_bab_only": 13,
+   "passages_bahaullah_only": 9,
+   "passages_in_both": 0,
+   "families": 19,
+   "hits_by_language": {
+    "-": 5,
+    "ar": 15,
+    "fa": 4
+   }
+  }
+ },
+ "selectors_used": {
+  "ordered_pair": {
+   "ordinal": 4,
+   "deictic+dual": 2,
+   "deictic+quoted": 2,
+   "deictic+ordinal": 1,
+   "ordinal+quoted": 1,
+   "named+other": 1,
+   "named+quoted": 1
+  },
+  "joined_pair": {
+   "dual": 3,
+   "named": 2,
+   "quoted": 2,
+   "deictic": 2,
+   "deictic+ordinal": 1,
+   "deictic+quoted": 1,
+   "ordinal": 1,
+   "deictic+dual+named": 1,
+   "dual+named+other": 1
+  },
+  "listed_pair": {
+   "deictic+quoted": 26,
+   "dual": 25,
+   "deictic+named": 7,
+   "deictic": 5,
+   "quoted": 4,
+   "deictic+dual": 4,
+   "deictic+ordinal": 3,
+   "named": 3,
+   "named+quoted": 2,
+   "deictic+other": 2,
+   "edge+other": 2,
+   "edge": 1,
+   "ordinal": 1,
+   "deictic+range": 1,
+   "named+ordinal": 1,
+   "other+quoted": 1,
+   "named+other": 1,
+   "dual+named": 1,
+   "deictic+edge": 1
+  }
+ },
+ "order_shown_by": {
+  "begin_or_end": 1,
+  "nothing": 12,
+  "ordinals+then": 5,
+  "then": 8
+ },
+ "false_friends_and_side_counts": {
+  "affirm_not_read": 151,
+  "first_beside_last_or_hereafter": 2,
+  "house_not_couplet": 2435,
+  "man_written_as_who": 186,
+  "one_place_inside_another": 13,
+  "pairs_without_a_verb": 1044,
+  "possessors_not_first": 1006,
+  "range_between_bare_nouns": 6,
+  "range_of_time": 60,
+  "range_without_a_text": 366,
+  "this_refers_back": 438,
+  "to_me_not_to": 12,
+  "to_the_end_without_a_direction": 25,
+  "to_the_end_without_a_text": 91,
+  "which_not_verse": 10
+ },
+ "contexts_listed": {
+  "ordered_pair": {
+   "passages": 11,
+   "listed": 11
+  },
+  "joined_pair": {
+   "passages": 13,
+   "listed": 13
+  },
+  "listed_pair": {
+   "passages": 78,
+   "listed": 30
+  },
+  "range_direction": {
+   "passages": 7,
+   "listed": 7
+  },
+  "single_join": {
+   "passages": 32,
+   "listed": 20
+  },
+  "negated": {
+   "passages": 2,
+   "listed": 2
+  },
+  "petition": {
+   "passages": 0,
+   "listed": 0
+  },
+  "first_person": {
+   "passages": 0,
+   "listed": 0
+  },
+  "statement": {
+   "passages": 56,
+   "listed": 12
+  },
+  "range_citation": {
+   "passages": 28,
+   "listed": 12
+  },
+  "letters": {
+   "passages": 22,
+   "listed": 8
+  }
+ }
+}

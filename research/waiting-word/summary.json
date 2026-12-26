@@ -1,0 +1,588 @@
+{
+  "verdict": "inconclusive: too few works",
+  "settings": {
+    "salt": "crossed-readings-1",
+    "lead": 4,
+    "span": 12,
+    "after": 16,
+    "lookback": 64,
+    "pair_letters": 6,
+    "calibration_splits": [
+      0,
+      1
+    ],
+    "test_splits": [
+      2,
+      3
+    ],
+    "gate": {
+      "works": 15,
+      "original": 0.3,
+      "elsewhere": 0.15,
+      "ratio": 3.0,
+      "ratio_each_split": 2.0
+    },
+    "main": {
+      "works": 40,
+      "difference": 0.1,
+      "p": 0.01
+    },
+    "positive_control": {
+      "works": 20,
+      "difference": 0.3,
+      "p": 0.001
+    }
+  },
+  "input": {
+    "records": 23220,
+    "main_record_languages": {
+      "fa": 10033,
+      "-": 4959,
+      "ar": 7950
+    },
+    "left_out": {
+      "split not used": 7503,
+      "language not ar or fa": 4950,
+      "named in the design notes": 26,
+      "not a main record": 278
+    },
+    "roles": {
+      "ab": 3784,
+      "calibration": 3307,
+      "test": 3372
+    },
+    "wanted_works_missing_from_forms": 0,
+    "written_tokens_read": 3510072,
+    "tokens_without_letters": 200,
+    "comparison_with_records_tsv": {
+      "same total as forms.tsv": 10463
+    }
+  },
+  "funnel": {
+    "ab | although | closed before a usable phrase": 272,
+    "ab | although | cut found": 4,
+    "ab | although | no phrase with two usable returns": 145,
+    "ab | although | paragraph ends too soon": 102,
+    "ab | as_for | closed before a usable phrase": 24,
+    "ab | as_for | cut found": 6,
+    "ab | as_for | no phrase with two usable returns": 85,
+    "ab | as_for | paragraph ends too soon": 39,
+    "ab | ask | closed before a usable phrase": 12,
+    "ab | ask | no phrase with two usable returns": 7,
+    "ab | ask | paragraph ends too soon": 5,
+    "ab | must | closed before a usable phrase": 841,
+    "ab | must | cut found": 13,
+    "ab | must | no phrase with two usable returns": 250,
+    "ab | must | paragraph ends too soon": 500,
+    "ab | not_but | closed before a usable phrase": 377,
+    "ab | not_but | cut found": 8,
+    "ab | not_but | no phrase with two usable returns": 427,
+    "ab | not_but | paragraph ends too soon": 586,
+    "ab | relative | closed before a usable phrase": 171,
+    "ab | relative | cut found": 10,
+    "ab | relative | no phrase with two usable returns": 250,
+    "ab | relative | paragraph ends too soon": 289,
+    "calibration | although | closed before a usable phrase": 35,
+    "calibration | although | cut found": 3,
+    "calibration | although | no phrase with two usable returns": 46,
+    "calibration | although | paragraph ends too soon": 30,
+    "calibration | as_for | closed before a usable phrase": 60,
+    "calibration | as_for | cut found": 50,
+    "calibration | as_for | no phrase with two usable returns": 182,
+    "calibration | as_for | paragraph ends too soon": 76,
+    "calibration | ask | closed before a usable phrase": 677,
+    "calibration | ask | cut found": 45,
+    "calibration | ask | no phrase with two usable returns": 411,
+    "calibration | ask | paragraph ends too soon": 335,
+    "calibration | must | closed before a usable phrase": 241,
+    "calibration | must | cut found": 9,
+    "calibration | must | no phrase with two usable returns": 70,
+    "calibration | must | paragraph ends too soon": 110,
+    "calibration | not_but | closed before a usable phrase": 28,
+    "calibration | not_but | cut found": 11,
+    "calibration | not_but | no phrase with two usable returns": 141,
+    "calibration | not_but | paragraph ends too soon": 164,
+    "calibration | relative | closed before a usable phrase": 2957,
+    "calibration | relative | cut found": 671,
+    "calibration | relative | no phrase with two usable returns": 2815,
+    "calibration | relative | paragraph ends too soon": 3521,
+    "test | although | closed before a usable phrase": 50,
+    "test | although | cut found": 12,
+    "test | although | no phrase with two usable returns": 53,
+    "test | although | paragraph ends too soon": 25,
+    "test | as_for | closed before a usable phrase": 46,
+    "test | as_for | cut found": 19,
+    "test | as_for | no phrase with two usable returns": 134,
+    "test | as_for | paragraph ends too soon": 45,
+    "test | ask | closed before a usable phrase": 718,
+    "test | ask | cut found": 28,
+    "test | ask | no phrase with two usable returns": 424,
+    "test | ask | paragraph ends too soon": 229,
+    "test | must | closed before a usable phrase": 264,
+    "test | must | cut found": 15,
+    "test | must | no phrase with two usable returns": 85,
+    "test | must | paragraph ends too soon": 124,
+    "test | not_but | closed before a usable phrase": 58,
+    "test | not_but | cut found": 24,
+    "test | not_but | no phrase with two usable returns": 167,
+    "test | not_but | paragraph ends too soon": 147,
+    "test | relative | closed before a usable phrase": 3560,
+    "test | relative | cut found": 1144,
+    "test | relative | no phrase with two usable returns": 3051,
+    "test | relative | paragraph ends too soon": 3687
+  },
+  "cuts_found": 2072,
+  "cuts_after_removing_shared_runs": 2072,
+  "joins_on_calibration_works": {
+    "ask": {
+      "works": 23,
+      "cuts": 45,
+      "original": 0.779,
+      "elsewhere": 0.0543,
+      "ratio": 14.3333,
+      "passed": true,
+      "by_split": {
+        "0": {
+          "works": 11,
+          "cuts": 20,
+          "original": 0.8258,
+          "elsewhere": 0.0455,
+          "ratio": 18.1667
+        },
+        "1": {
+          "works": 12,
+          "cuts": 25,
+          "original": 0.7361,
+          "elsewhere": 0.0625,
+          "ratio": 11.7778
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 19,
+          "cuts": 31,
+          "original": 0.7657,
+          "elsewhere": 0.0658,
+          "ratio": 11.6381
+        },
+        "cut 7-12 words on": {
+          "works": 9,
+          "cuts": 14,
+          "original": 0.7778,
+          "elsewhere": 0.0139,
+          "ratio": 56.0
+        }
+      }
+    },
+    "as_for": {
+      "works": 14,
+      "cuts": 50,
+      "original": 0.3069,
+      "elsewhere": 0.0544,
+      "ratio": 5.6462,
+      "passed": false,
+      "by_split": {
+        "0": {
+          "works": 7,
+          "cuts": 15,
+          "original": 0.4286,
+          "elsewhere": 0.0714,
+          "ratio": 6.0
+        },
+        "1": {
+          "works": 7,
+          "cuts": 35,
+          "original": 0.1852,
+          "elsewhere": 0.0373,
+          "ratio": 4.9684
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 11,
+          "cuts": 31,
+          "original": 0.2924,
+          "elsewhere": 0.0806,
+          "ratio": 3.6282
+        },
+        "cut 7-12 words on": {
+          "works": 12,
+          "cuts": 19,
+          "original": 0.2944,
+          "elsewhere": 0.0,
+          "ratio": null
+        }
+      }
+    },
+    "relative": {
+      "works": 86,
+      "cuts": 671,
+      "original": 0.1654,
+      "elsewhere": 0.117,
+      "ratio": 1.4137,
+      "passed": false,
+      "by_split": {
+        "0": {
+          "works": 46,
+          "cuts": 128,
+          "original": 0.1519,
+          "elsewhere": 0.0979,
+          "ratio": 1.5521
+        },
+        "1": {
+          "works": 40,
+          "cuts": 543,
+          "original": 0.1809,
+          "elsewhere": 0.139,
+          "ratio": 1.3015
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 58,
+          "cuts": 445,
+          "original": 0.1851,
+          "elsewhere": 0.138,
+          "ratio": 1.3412
+        },
+        "cut 7-12 words on": {
+          "works": 57,
+          "cuts": 226,
+          "original": 0.1788,
+          "elsewhere": 0.079,
+          "ratio": 2.2621
+        }
+      }
+    },
+    "although": {
+      "works": 2,
+      "cuts": 3,
+      "original": 0.0,
+      "elsewhere": 0.125,
+      "ratio": 0.0,
+      "passed": false,
+      "by_split": {
+        "0": {
+          "works": 2,
+          "cuts": 3,
+          "original": 0.0,
+          "elsewhere": 0.125,
+          "ratio": 0.0
+        },
+        "1": {
+          "works": 0,
+          "cuts": 0,
+          "original": null,
+          "elsewhere": null,
+          "ratio": null
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 2,
+          "cuts": 3,
+          "original": 0.0,
+          "elsewhere": 0.125,
+          "ratio": 0.0
+        },
+        "cut 7-12 words on": {
+          "works": 0,
+          "cuts": 0,
+          "original": null,
+          "elsewhere": null,
+          "ratio": null
+        }
+      }
+    },
+    "not_but": {
+      "works": 7,
+      "cuts": 11,
+      "original": 0.0571,
+      "elsewhere": 0.0143,
+      "ratio": 4.0,
+      "passed": false,
+      "by_split": {
+        "0": {
+          "works": 4,
+          "cuts": 8,
+          "original": 0.1,
+          "elsewhere": 0.025,
+          "ratio": 4.0
+        },
+        "1": {
+          "works": 3,
+          "cuts": 3,
+          "original": 0.0,
+          "elsewhere": 0.0,
+          "ratio": null
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 4,
+          "cuts": 6,
+          "original": 0.0833,
+          "elsewhere": 0.0,
+          "ratio": null
+        },
+        "cut 7-12 words on": {
+          "works": 4,
+          "cuts": 5,
+          "original": 0.125,
+          "elsewhere": 0.0625,
+          "ratio": 2.0
+        }
+      }
+    },
+    "must": {
+      "works": 8,
+      "cuts": 9,
+      "original": 0.9375,
+      "elsewhere": 0.3438,
+      "ratio": 2.7273,
+      "passed": false,
+      "by_split": {
+        "0": {
+          "works": 4,
+          "cuts": 4,
+          "original": 1.0,
+          "elsewhere": 0.375,
+          "ratio": 2.6667
+        },
+        "1": {
+          "works": 4,
+          "cuts": 5,
+          "original": 0.875,
+          "elsewhere": 0.3125,
+          "ratio": 2.8
+        }
+      },
+      "by_distance": {
+        "cut 2-6 words on": {
+          "works": 5,
+          "cuts": 5,
+          "original": 1.0,
+          "elsewhere": 0.4,
+          "ratio": 2.5
+        },
+        "cut 7-12 words on": {
+          "works": 4,
+          "cuts": 4,
+          "original": 0.75,
+          "elsewhere": 0.25,
+          "ratio": 3.0
+        }
+      }
+    }
+  },
+  "joins_passed": [
+    "ask"
+  ],
+  "unrelated_positive_controls": {
+    "persian_future": {
+      "works": 175,
+      "difference": 0.7489,
+      "p": 0.0001,
+      "interval": [
+        0.6791,
+        0.8128
+      ],
+      "detectable": 0.2087,
+      "adjacent_rate": 0.9512,
+      "later_rate": 0.2023,
+      "passed": true
+    },
+    "arabic_lam": {
+      "works": 430,
+      "difference": 0.7597,
+      "p": 0.0001,
+      "interval": [
+        0.7254,
+        0.7913
+      ],
+      "detectable": 0.1286,
+      "adjacent_rate": 0.9619,
+      "later_rate": 0.2022,
+      "passed": true
+    }
+  },
+  "reserved_works": {
+    "rates_of_passed_joins": {
+      "works": 21,
+      "cuts": 28,
+      "original": 0.6571,
+      "elsewhere": 0.0357,
+      "ratio": 18.4
+    },
+    "rates_by_join": {
+      "ask": {
+        "works": 21,
+        "cuts": 28,
+        "original": 0.6571,
+        "elsewhere": 0.0357,
+        "ratio": 18.4
+      },
+      "as_for": {
+        "works": 10,
+        "cuts": 19,
+        "original": 0.0833,
+        "elsewhere": 0.125,
+        "ratio": 0.6667
+      },
+      "relative": {
+        "works": 96,
+        "cuts": 1144,
+        "original": 0.2153,
+        "elsewhere": 0.118,
+        "ratio": 1.8237
+      },
+      "although": {
+        "works": 4,
+        "cuts": 12,
+        "original": 0.3571,
+        "elsewhere": 0.0417,
+        "ratio": 8.5714
+      },
+      "not_but": {
+        "works": 6,
+        "cuts": 24,
+        "original": 0.0,
+        "elsewhere": 0.0,
+        "ratio": null
+      },
+      "must": {
+        "works": 8,
+        "cuts": 15,
+        "original": 0.4688,
+        "elsewhere": 0.2734,
+        "ratio": 1.7143
+      }
+    },
+    "rates_by_distance": {
+      "cut 2-6 words on": {
+        "works": 20,
+        "cuts": 27,
+        "original": 0.69,
+        "elsewhere": 0.0375,
+        "ratio": 18.4
+      },
+      "cut 7-12 words on": {
+        "works": 1,
+        "cuts": 1,
+        "original": 0.0,
+        "elsewhere": 0.0,
+        "ratio": null
+      }
+    },
+    "main_next_minus_after_next": {
+      "works": 15,
+      "difference": 0.0667,
+      "p": 0.4964,
+      "interval": [
+        0.0,
+        0.2
+      ],
+      "detectable": 0.2113,
+      "cuts": 18,
+      "first_rate": 0.0667,
+      "second_rate": 0.0
+    },
+    "distance_check_after_next_minus_third": {
+      "works": 8,
+      "difference": -0.125,
+      "p": 1.0,
+      "interval": [
+        -0.375,
+        0.0
+      ],
+      "detectable": 0.3962,
+      "cuts": 9,
+      "first_rate": 0.0,
+      "second_rate": 0.125
+    },
+    "including_originals_without_an_answer": {
+      "works": 21,
+      "difference": 0.0238,
+      "p": 0.503,
+      "interval": [
+        0.0,
+        0.0714
+      ],
+      "detectable": 0.0755,
+      "cuts": 28,
+      "first_rate": 0.0476,
+      "second_rate": 0.0238
+    },
+    "by_panel": {
+      "BH": {
+        "works": 10,
+        "difference": 0.0,
+        "p": 1.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "detectable": 0.0,
+        "cuts": 13,
+        "first_rate": 0.0,
+        "second_rate": 0.0
+      },
+      "BB": {
+        "works": 5,
+        "difference": 0.2,
+        "p": 0.5016,
+        "interval": [
+          0.0,
+          0.6
+        ],
+        "detectable": 0.634,
+        "cuts": 5,
+        "first_rate": 0.2,
+        "second_rate": 0.0
+      }
+    },
+    "by_join": {
+      "ask": {
+        "works": 15,
+        "difference": 0.0667,
+        "p": 0.4925,
+        "interval": [
+          0.0,
+          0.2
+        ],
+        "detectable": 0.2113,
+        "cuts": 18,
+        "first_rate": 0.0667,
+        "second_rate": 0.0
+      }
+    }
+  },
+  "abdul_baha_separately": {
+    "works": 0,
+    "difference": null,
+    "p": null,
+    "interval": null,
+    "detectable": null,
+    "cuts": 0,
+    "first_rate": null,
+    "second_rate": null
+  },
+  "packet": {
+    "status": "descriptive",
+    "sets": 15,
+    "sets_with_a_formal_answer_in_either_return": 1,
+    "joins": {
+      "ask": 15
+    },
+    "panels": {
+      "BB": 5,
+      "BH": 10
+    },
+    "cards": 45,
+    "cards_with_a_continuation": {
+      "original": 3,
+      "next": 2,
+      "after_next": 3
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Read only the displayed letters
+
+This follows the [9,257 openings](../unbroken-steps/plan.md), including the disputed Íqán reading at route 88. It overlaps [the Library work](../number-readings/library.md). We know 19 inventory openings began with 30 30 5 1 30 1. None passed the first screen. A tentative reading starting one place earlier broke down. Steps 17 and 18 there came from the expansion of letters already read. See [the source comparison](../alignments/circles.md). We know the inventory, plate and formula. The corrected continuations and new comparisons have not been generated for this plan.
+
+## Two questions before generating the words
+
+1. **Does removing the duplicate help?** In [BB00381 ¶¶8–10](https://portlandiator.github.io/PI_browser/?id=BB00381&paragraph=8&lang=original), retain precisely the first nineteen individually displayed letters in each. Check the joined expansions separately. Read across the first band, then the next, then the last, in transcribed order with no doubling or restart. Try all 19 starting places in the first band. Report the beginning and the first lām at position 5 separately. Keep every previously eligible ¶8 case on record, including failures to fit. Test route 88 unchanged apart from this correction.
+2. **Does the common radial layout matter?** Take one letter at the same position from each of the three bands in their recorded order, then advance one position and repeat. Begin only on the first band of a column. No return. This is an additional conjecture about the diagram. Neither the starting rule nor the use of these numbers to select words elsewhere is attested. No reversal, turned rows, alternate spellings or attaching conjunctions.
+
+Use every editorial paragraph beginning of every main BH record other than the Aqdas, full values as before. Require 12 steps inside one paragraph and six more in the same work. Save up to 24 positions. Show old vs new paths and any overlap, including paths with room for just 12–17. Make the [same matched rival](../unbroken-steps/screen.py) for each opening. Keep the first step, every step of one, both endpoints and all the continuation. Deduplicate identical cards while preserving positions. Keep the two questions separate.
+
+## Assessment
+
+Read 18 words together, even for previously rejected beginnings. Allow fragments as in the [continuation instructions](../unbroken-steps/extend.txt). Require at least the last fourteen consecutive selections with two jumps in the common opening and two in the continuation. Mix in a digest sample of up to 48 same-paragraph continuous stretches and their word shuffles. Randomize by digest and keep versions from a site in separate packets. Use two separate AI readings each, preserving all judgments and missing responses. Reserve 19–24 against a plausible continuation. For a lead require both clear, agreement on who does what across the boundary, a check for ordinary borrowing, context and edition checks and the next six with the same rule wherever available. Show even one doubtful judgment for review.
+
+This exploratory sensitivity test cannot establish intent, novelty or an independent replication. Compare with matched rivals, present labelled counts and include negatives. A poor showing on ordinary prose weakens a negative. An order without enough room is untested for language.

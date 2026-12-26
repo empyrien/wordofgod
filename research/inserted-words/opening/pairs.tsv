@@ -1,0 +1,17 @@
+target	kind	neither	control	inserts	both
+AB	mixed	1	0	1	0
+AB	prose	0	1	0	1
+AB	reverse	1	0	1	0
+AB	shift	0	1	1	0
+BB	mixed	6	0	10	0
+BB	prose	2	4	0	10
+BB	reverse	5	1	1	9
+BB	shift	5	1	7	3
+BH	mixed	12	0	8	1
+BH	prose	1	11	0	9
+BH	reverse	8	4	5	4
+BH	shift	10	2	5	4
+all	mixed	19	0	19	1
+all	prose	3	16	0	20
+all	reverse	14	5	7	13
+all	shift	15	4	13	7

@@ -1,0 +1,226 @@
+{
+ "written-numbers": {
+  "works read": 17983,
+  "words read": 5299875,
+  "stages": {
+   "frozen": {
+    "numbers found": 24081,
+    "by language": {
+     "fa": 11682,
+     "ar": 12399
+    },
+    "works with a number": 6197,
+    "candidates": {
+     "8+6": 165,
+     "6+3": 323
+    },
+    "enough": true,
+    "numbers per work": 14,
+    "works": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00002"
+    ]
+   },
+   "letters": {
+    "numbers found": 33393,
+    "by language": {
+     "fa": 15883,
+     "ar": 17510
+    },
+    "works with a number": 8309,
+    "candidates": {
+     "8+6": 257,
+     "6+3": 512
+    },
+    "enough": true,
+    "numbers per work": 14,
+    "works": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "BB00002",
+     "BB00011"
+    ],
+    "frozen works still chosen": 6,
+    "frozen works with the same path": 2
+   },
+   "letters and ta": {
+    "numbers found": 33996,
+    "by language": {
+     "fa": 16122,
+     "ar": 17874
+    },
+    "works with a number": 8338,
+    "candidates": {
+     "8+6": 265,
+     "6+3": 519
+    },
+    "enough": true,
+    "numbers per work": 14,
+    "works": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00002"
+    ],
+    "frozen works still chosen": 7,
+    "frozen works with the same path": 2
+   },
+   "without ambiguous": {
+    "numbers found": 33381,
+    "by language": {
+     "fa": 15778,
+     "ar": 17603
+    },
+    "works with a number": 8247,
+    "candidates": {
+     "8+6": 259,
+     "6+3": 506
+    },
+    "enough": true,
+    "numbers per work": 14,
+    "works": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00002"
+    ],
+    "frozen works still chosen": 7,
+    "frozen works with the same path": 3
+   }
+  },
+  "selection or path changes": true,
+  "list": {
+   "spellings": 91,
+   "with yeh": 34,
+   "with ta marbuta": 19,
+   "with either": 43
+  },
+  "index words given another value once joined": 0,
+  "written text against index": {
+   "works that line up": 17983,
+   "words compared": 5299875,
+   "words with the same letters": 5299874,
+   "number in both": 33996
+  }
+ },
+ "open-petition, splits 0-2": {
+  "BB": {
+   "asking: 'ala with Arabic yeh": 6,
+   "asking: 'ala with Persian yeh": 50,
+   "asking: 'ala with alif maqsura": 258,
+   "asking: paragraphs": 449,
+   "asking: requests by form": 420,
+   "asking: verbs": 472,
+   "asking: verbs with one very near": 0,
+   "asking: verbs within reach": 0,
+   "call only: 'ala with Arabic yeh": 66,
+   "call only: 'ala with Persian yeh": 316,
+   "call only: 'ala with alif maqsura": 1103,
+   "call only: paragraphs": 1361,
+   "call only: requests by form": 288
+  },
+  "BH": {
+   "asking: 'ala with Arabic yeh": 3,
+   "asking: 'ala with Persian yeh": 3960,
+   "asking: 'ala with alif maqsura": 118,
+   "asking: after 'ala, let through": 1,
+   "asking: paragraphs": 2588,
+   "asking: requests by form": 3177,
+   "asking: verbs": 3153,
+   "asking: verbs with one very near": 0,
+   "asking: verbs within reach": 1,
+   "call only: 'ala with Persian yeh": 1272,
+   "call only: 'ala with alif maqsura": 48,
+   "call only: paragraphs": 1402,
+   "call only: requests by form": 127
+  },
+  "AB": {
+   "asking: 'ala with Persian yeh": 96,
+   "asking: 'ala with alif maqsura": 5,
+   "asking: paragraphs": 71,
+   "asking: requests by form": 69,
+   "asking: verbs": 73,
+   "asking: verbs with one very near": 0,
+   "asking: verbs within reach": 0,
+   "call only: 'ala with Arabic yeh": 4,
+   "call only: 'ala with Persian yeh": 775,
+   "call only: 'ala with alif maqsura": 9,
+   "call only: paragraphs": 832,
+   "call only: requests by form": 94
+  }
+ },
+ "alternating-voices, splits 0-3": {
+  "works searched": 18217,
+  "particle spellings missing from the list": 1,
+  "their uses": 28433,
+  "works using them": 7222,
+  "index words that differ only in kaf or yeh": 2,
+  "works with one word under two such spellings": 0,
+  "replay": {
+   "frozen, compare with families_with_a_stretch": {
+    "BB": 23,
+    "BH": 1
+   },
+   "reconciled": {
+    "BB": 23,
+    "BH": 1
+   },
+   "works gained": [],
+   "works lost": [],
+   "works whose stretch moves": []
+  }
+ },
+ "letters some tables leave unfolded, splits 0-3": {
+  "U+06AA": {
+   "studies": [
+    "shared-speech",
+    "paired-leaves"
+   ],
+   "in the text": 0
+  },
+  "U+06D0": {
+   "studies": [
+    "shared-speech",
+    "paired-leaves",
+    "open-petition"
+   ],
+   "in the text": 0
+  },
+  "U+06D2": {
+   "studies": [
+    "shared-speech",
+    "doublet-gaps",
+    "open-petition"
+   ],
+   "in the text": 4
+  },
+  "U+06C3": {
+   "studies": [
+    "doublet-gaps",
+    "open-petition"
+   ],
+   "in the text": 3
+  }
+ },
+ "sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+  "probe.py": "1808bf464cdd46877f4b97b0f1629a631338b102ebb06fa5cad2897509647428"
+ }
+}

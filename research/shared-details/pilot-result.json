@@ -1,0 +1,106 @@
+{
+  "usable": true,
+  "answer": "TOO_LITTLE_SHARED",
+  "problem_count": 0,
+  "problems": [],
+  "notes": [
+    "Represent BB00060 by BH00018 for the named comparison."
+  ],
+  "known_quotation_run": 20,
+  "tablets": {
+    "BH00085": {
+      "pin": "BH00085",
+      "words": 4738,
+      "paragraphs": 58,
+      "hidden_paragraphs": [
+        1,
+        2,
+        24,
+        25,
+        26,
+        27,
+        54,
+        57,
+        58
+      ],
+      "words_left": 4112
+    },
+    "BH00018": {
+      "pin": "BH00018",
+      "words": 8320,
+      "paragraphs": 91,
+      "hidden_paragraphs": [
+        1,
+        2,
+        7,
+        8,
+        16,
+        64,
+        65,
+        66,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "words_left": 6935
+    }
+  },
+  "pair": {
+    "places": 0,
+    "places_that_fit": 0
+  },
+  "comparison": {
+    "pairs_that_meet": 14783,
+    "pairs_used": 1020,
+    "with_as_many_fits": 1020,
+    "rate": 1.0
+  },
+  "calibration": {
+    "works_cut": 326,
+    "same_work": {
+      "pairs_meeting": 12,
+      "pairs_with_a_fit": 0,
+      "average_share_of_places_that_fit": 0.0
+    },
+    "different_works": {
+      "pairs_meeting": 535,
+      "pairs_with_a_fit": 0,
+      "average_share_of_places_that_fit": 0.0
+    },
+    "weight_of_a_fit": null,
+    "weight_of_a_miss": 1.0,
+    "ready": false
+  },
+  "size": {
+    "BH_families": 11416,
+    "BB_records": 651,
+    "BB_words": 1639670,
+    "quotations_found": 30920
+  },
+  "settings": {
+    "K": 5,
+    "MOST_TABLETS": 10,
+    "MOST_SOURCES": 20,
+    "NEARBY": 8,
+    "ALIKE": 3,
+    "PLACES_NEEDED": 2,
+    "PAIRS_NEEDED": 50,
+    "RATE": 0.02,
+    "HALVES_FROM": 2000,
+    "HALVES_NEEDED": 30,
+    "HALF_FITS_NEEDED": 5,
+    "HALF_RATIO": 3,
+    "QUOTE_CHECK": 4
+  },
+  "sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+    "control.py": "7c46304a6ce964172157b196403df6c1bc2e3294515d80e8e253e04fed16fefd"
+  }
+}

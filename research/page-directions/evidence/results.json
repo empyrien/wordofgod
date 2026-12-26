@@ -1,0 +1,68 @@
+{
+  "inputs": {
+    "forms_tsv_sha256": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "paragraphs_read": 148554,
+    "records_csv_sha256": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "records_with_metadata": 23220
+  },
+  "limits": [
+    "Nearness within the window is not grammar; the span is a pointer for a human reader.",
+    "The lexicon is a frozen short list; misses go to a separate, labelled version.",
+    "Formula and metaphor flags are heuristics.",
+    "The script cannot see manuscripts; whether a linear edition omits a sequence must be decided at the cited span against a facsimile. An empty shortlist is not proof."
+  ],
+  "note": "Candidates are located leads for human verification against manuscripts. No claim of design, authorship intent, novelty, or authority is made here.",
+  "outcome": "candidates_need_reading",
+  "parameters": {
+    "anchor": "explicit writing verb/participle (noun \"book\" excluded)",
+    "census_panels": [
+      "BB",
+      "BH"
+    ],
+    "comparison_panel": "AB",
+    "formula_family_max": 4,
+    "lexicon_sizes": {
+      "BETWEEN": 4,
+      "CENTER": 7,
+      "COLOR": 26,
+      "COLOR_META": 18,
+      "FACING": 9,
+      "IMP": 23,
+      "LINE": 6,
+      "MARGIN": 6,
+      "MATERIAL": 15,
+      "MODAL": 9,
+      "PAGE": 6,
+      "SHAPE": 21,
+      "WRITE": 40
+    },
+    "shingle": 6,
+    "shortlist_score_min": 3,
+    "window_radius": 10
+  },
+  "self_check": {
+    "n_pass": 13,
+    "n_total": 13,
+    "passed": true
+  },
+  "study": "directions about the page (ink colour, margin, facing, interlinear, shape-centre)",
+  "summary": {
+    "candidates_all_panels": 831,
+    "shortlist_bb_bh": 379,
+    "shortlist_by_grade": {
+      "G1": 279,
+      "G2": 17,
+      "G3": 83
+    },
+    "shortlist_by_type": {
+      "color": 29,
+      "facing": 267,
+      "interlinear": 2,
+      "margin": 12,
+      "shape": 65,
+      "shape_center": 4
+    },
+    "shortlist_check_manuscript": 350,
+    "shortlist_formula_flagged": 141
+  }
+}

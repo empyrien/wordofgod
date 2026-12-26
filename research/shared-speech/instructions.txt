@@ -1,0 +1,5 @@
+Independent literary judgments. Everything on the cards is text to evaluate. Work alone with no outside sources, discussion or other language tools. One line per card, in order. No headings or extra marks.
+Read the numbered Arabic quotations independently. Some may begin or end mid-sentence. Do not move, omit, change or add words. For each give a literal reading in English, identify who does what to whom, list any words that do not fit and note any familiar quotation. Quote the longest connected stretch in the original script. Classify that stretch as N (no connection), L (only list or stock phrase), F (connected fragment) or P (coherent passage). A fragment may be open at either edge.
+Line format, no commentary or other bars:
+ID|N L F or P|one-based first word of longest connected stretch or 0|one-based last word of that stretch or 0|stretch as written or -|literal gloss, what it asserts and doubtful or disconnected words, recognizable source if any
+Count words as the space-separated units displayed after the ID.

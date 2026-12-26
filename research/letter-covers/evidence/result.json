@@ -1,0 +1,387 @@
+{
+ "verdict": "INSTRUMENT_FAILED",
+ "instrument": {
+  "planted_openings_found": true,
+  "planted_wrong_side_quiet": true,
+  "order_repeats_across_volumes": true
+ },
+ "enough": {
+  "units": true,
+  "one_sided_links": true,
+  "units_with_control": true
+ },
+ "specific": {
+  "next_beats_previous": false,
+  "next_beats_every_shift": false,
+  "twice_same_letter": false,
+  "twice_ordinary_letters": true,
+  "two_splits": true,
+  "no_dominant_volume": false
+ },
+ "one_sided_tail": 0.65625,
+ "planted": {
+  "opening": {
+   "cases": 300,
+   "found": 0.7233,
+   "wrong_side": 0.0067
+  },
+  "interior": {
+   "cases": 300,
+   "found": 0.84,
+   "wrong_side": 0.0067
+  }
+ },
+ "order": {
+  "adjacent_pairs": 17191,
+  "adjacent_repeated": 2327,
+  "five_apart_but_adjacent_elsewhere": 83,
+  "same_recipient_rate": {
+   "1": 0.1234,
+   "5": 0.065
+  }
+ },
+ "sides": {
+  "manuscript/cover/distinct": {
+   "units": 204,
+   "next_only": 3,
+   "previous_only": 3,
+   "largest_codex": 2,
+   "splits": 3
+  },
+  "manuscript/cover/content": {
+   "units": 204,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/AB_cover/distinct": {
+   "units": 4,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/AB_cover/content": {
+   "units": 4,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/self_or_earlier/distinct": {
+   "units": 62,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/self_or_earlier/content": {
+   "units": 62,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/same_letter_1/distinct": {
+   "units": 188,
+   "next_only": 2,
+   "previous_only": 1,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/same_letter_1/content": {
+   "units": 188,
+   "next_only": 1,
+   "previous_only": 1,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/same_letter_2/distinct": {
+   "units": 188,
+   "next_only": 2,
+   "previous_only": 4,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/same_letter_2/content": {
+   "units": 188,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/same_letter_3/distinct": {
+   "units": 188,
+   "next_only": 2,
+   "previous_only": 2,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/same_letter_3/content": {
+   "units": 188,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/same_letter_4/distinct": {
+   "units": 188,
+   "next_only": 3,
+   "previous_only": 4,
+   "largest_codex": 2,
+   "splits": 2
+  },
+  "manuscript/same_letter_4/content": {
+   "units": 188,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/same_letter_5/distinct": {
+   "units": 188,
+   "next_only": 1,
+   "previous_only": 2,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/same_letter_5/content": {
+   "units": 188,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "manuscript/ordinary/distinct": {
+   "units": 211,
+   "next_only": 1,
+   "previous_only": 4,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "manuscript/ordinary/content": {
+   "units": 211,
+   "next_only": 1,
+   "previous_only": 0,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "print/cover/distinct": {
+   "units": 87,
+   "next_only": 1,
+   "previous_only": 0,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "print/cover/content": {
+   "units": 87,
+   "next_only": 1,
+   "previous_only": 0,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "print/AB_cover/distinct": {
+   "units": 27,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/AB_cover/content": {
+   "units": 27,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/self_or_earlier/distinct": {
+   "units": 15,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/self_or_earlier/content": {
+   "units": 15,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_1/distinct": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 1,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_1/content": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_2/distinct": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 1,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_2/content": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_3/distinct": {
+   "units": 56,
+   "next_only": 2,
+   "previous_only": 2,
+   "largest_codex": 1,
+   "splits": 2
+  },
+  "print/same_letter_3/content": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_4/distinct": {
+   "units": 56,
+   "next_only": 1,
+   "previous_only": 1,
+   "largest_codex": 1,
+   "splits": 1
+  },
+  "print/same_letter_4/content": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_5/distinct": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 1,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/same_letter_5/content": {
+   "units": 56,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/ordinary/distinct": {
+   "units": 36,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  },
+  "print/ordinary/content": {
+   "units": 36,
+   "next_only": 0,
+   "previous_only": 0,
+   "largest_codex": 0,
+   "splits": 0
+  }
+ },
+ "flow": {
+  "covers": 261,
+  "covers_in_a_manuscript": 220,
+  "covers_with_distinct_reference": 238,
+  "reference_next": 4,
+  "reference_previous": 4,
+  "reference_elsewhere": 73,
+  "reference_never_in_same_volume": 1093
+ },
+ "paired_with_same_letter": {
+  "units": 188,
+  "cover": 0.02128,
+  "control": 0.01596
+ },
+ "reference_next_expected_if_placed_at_random": 0.845,
+ "neighbour_kept": {
+  "manuscript": {
+   "cover": {
+    "units": 80,
+    "next_kept": 27,
+    "previous_kept": 26
+   },
+   "no_report": {
+    "units": 1958,
+    "next_kept": 855,
+    "previous_kept": 841
+   }
+  },
+  "print": {
+   "cover": {
+    "units": 26,
+    "next_kept": 10,
+    "previous_kept": 7
+   },
+   "no_report": {
+    "units": 283,
+    "next_kept": 51,
+    "previous_kept": 60
+   }
+  }
+ },
+ "verdict_without_failed_checks": "NO_SPECIFICITY",
+ "input": {
+  "texts": 23211,
+  "families": 22933,
+  "records": 23220,
+  "catalogue": 29028,
+  "texts_without_record": 0,
+  "locators": {
+   "manuscript": {
+    "unparsed": 639,
+    "parsed": 22348,
+    "sequences": 203
+   },
+   "print": {
+    "unparsed": 1539,
+    "parsed": 27887,
+    "sequences": 452
+   }
+  },
+  "title_keys": 218,
+  "names": 242,
+  "tokens": {
+   "rows": 23220,
+   "different_total": 0,
+   "unreadable": 0
+  },
+  "sha256": {
+   "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+   "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+   "catalog.csv": "af54663527ff1cfa5efbd140981f0780556754c38e5534fecd06562807df9f35"
+  }
+ },
+ "detector_on_rated_paragraphs": {
+  "own_sending_should_fire": {
+   "BH00646:11": true,
+   "BH11868:4": false,
+   "BH00179:23": true,
+   "BH00230:28": true,
+   "BH00856:11": true,
+   "BH01841:3": true,
+   "BH01015:4": true
+  },
+  "others_sending_should_not": {
+   "BH00054:15": true,
+   "BH01265:5": false,
+   "BH00074:7": false
+  }
+ },
+ "reserved_covers_not_scored": 173
+}

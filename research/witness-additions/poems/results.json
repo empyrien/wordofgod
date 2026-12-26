@@ -1,0 +1,473 @@
+{
+  "letters_between_refrains": {
+    "two_sources_only": {
+      "inventory": {
+        "strict": 32,
+        "raw": 32,
+        "consecutive_duplicates": [],
+        "retained": 32
+      },
+      "typed36": {
+        "strict": 32,
+        "raw": 34,
+        "consecutive_duplicates": [
+          6
+        ],
+        "retained": 33
+      },
+      "by_threshold": {
+        "0.2": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        },
+        "0.25": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        },
+        "0.3": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        },
+        "0.3333333333333333": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        },
+        "0.4": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        },
+        "0.5": {
+          "matches": 32,
+          "union": 35,
+          "inventory_only": [
+            13
+          ],
+          "typed36_only": [
+            8,
+            31
+          ]
+        }
+      }
+    },
+    "inventory": {
+      "omitted_indices": [
+        8,
+        32
+      ],
+      "letter_edits": 13,
+      "mappings": 528,
+      "next_best_edits": 42,
+      "ties": 1,
+      "unfixed": {
+        "omitted_indices": [
+          8,
+          32
+        ],
+        "letter_edits": 13,
+        "mappings": 595,
+        "next_best_edits": 42,
+        "ties": 1
+      },
+      "confirmed_coordinates": 33
+    },
+    "typed36": {
+      "omitted_indices": [
+        14
+      ],
+      "letter_edits": 141,
+      "mappings": 33,
+      "next_best_edits": 171,
+      "ties": 1,
+      "unfixed": {
+        "omitted_indices": [
+          14
+        ],
+        "letter_edits": 141,
+        "mappings": 35,
+        "next_best_edits": 171,
+        "ties": 1
+      },
+      "confirmed_coordinates": 34
+    },
+    "official_intervals_including_ends": 35
+  },
+  "calendar": {
+    "30_typed": {
+      "names": [
+        "بهاء",
+        "جلال",
+        "جمال",
+        "عظمة",
+        "نور",
+        "رحمة",
+        "كلمات",
+        "كمال",
+        "أسماء",
+        "عزة",
+        "مشية",
+        "علم",
+        "قدرة",
+        "قول",
+        "مسائل",
+        "شرف",
+        "سلطان",
+        "ملك",
+        "علاء"
+      ],
+      "hits": 0,
+      "exceeding_permutations": 99999,
+      "p_name": 1.0,
+      "matching_names_by_couplet": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        []
+      ],
+      "neighbor_distances": [
+        "16/19",
+        "7/8",
+        "19/23",
+        "11/12",
+        "19/22",
+        "10/11",
+        "23/24",
+        "11/12",
+        "7/8",
+        "21/23",
+        "16/19",
+        "16/19",
+        "16/19",
+        "16/19",
+        "16/19",
+        "16/19",
+        "16/19",
+        "19/21"
+      ],
+      "predicted_cuts": [
+        3,
+        7,
+        13
+      ],
+      "cut_distance_sum": "27547/10488",
+      "triplets_equal_or_greater": 329,
+      "boundary_triplets": 816,
+      "p_boundary": 0.40318627450980393,
+      "holm_p": [
+        1.0,
+        0.8063725490196079
+      ]
+    },
+    "30_constant_text": {
+      "names": [
+        "بهاء",
+        "جلال",
+        "جمال",
+        "عظمة",
+        "نور",
+        "رحمة",
+        "كلمات",
+        "كمال",
+        "أسماء",
+        "عزة",
+        "مشية",
+        "علم",
+        "قدرة",
+        "قول",
+        "مسائل",
+        "شرف",
+        "سلطان",
+        "ملك",
+        "علاء"
+      ],
+      "hits": 0,
+      "exceeding_permutations": 99999,
+      "p_name": 1.0,
+      "matching_names_by_couplet": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        [],
+        [],
+        [
+          "علا"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        []
+      ],
+      "neighbor_distances": [
+        "16/19",
+        "23/25",
+        "7/8",
+        "11/12",
+        "20/23",
+        "10/11",
+        "10/11",
+        "20/23",
+        "7/8",
+        "21/23",
+        "16/19",
+        "16/19",
+        "7/9",
+        "16/19",
+        "16/19",
+        "16/19",
+        "5/6",
+        "9/10"
+      ],
+      "predicted_cuts": [
+        3,
+        7,
+        13
+      ],
+      "cut_distance_sum": "2029/792",
+      "triplets_equal_or_greater": 590,
+      "boundary_triplets": 816,
+      "p_boundary": 0.7230392156862745,
+      "holm_p": [
+        1.0,
+        1.0
+      ]
+    },
+    "36_typed": {
+      "names": [
+        "بهاء",
+        "جلال",
+        "جمال",
+        "عظمة",
+        "نور",
+        "رحمة",
+        "كلمات",
+        "كمال",
+        "أسماء",
+        "عزة",
+        "مشية",
+        "علم",
+        "قدرة",
+        "قول",
+        "مسائل",
+        "شرف",
+        "سلطان",
+        "ملك",
+        "علاء"
+      ],
+      "hits": 0,
+      "exceeding_permutations": 99999,
+      "p_name": 1.0,
+      "matching_names_by_couplet": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "علا"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        [],
+        [
+          "بها"
+        ]
+      ],
+      "neighbor_distances": [
+        "9/10",
+        "7/8",
+        "19/23",
+        "6/7",
+        "6/7",
+        "11/12",
+        "11/12",
+        "7/8",
+        "21/23",
+        "17/20",
+        "17/20",
+        "16/19",
+        "17/20",
+        "17/20",
+        "16/19",
+        "17/20",
+        "10/11",
+        "23/24"
+      ],
+      "predicted_cuts": [
+        3,
+        7,
+        13
+      ],
+      "cut_distance_sum": "1789/690",
+      "triplets_equal_or_greater": 563,
+      "boundary_triplets": 816,
+      "p_boundary": 0.6899509803921569,
+      "holm_p": [
+        1.0,
+        1.0
+      ]
+    },
+    "36_constant_text": {
+      "names": [
+        "بهاء",
+        "جلال",
+        "جمال",
+        "عظمة",
+        "نور",
+        "رحمة",
+        "كلمات",
+        "كمال",
+        "أسماء",
+        "عزة",
+        "مشية",
+        "علم",
+        "قدرة",
+        "قول",
+        "مسائل",
+        "شرف",
+        "سلطان",
+        "ملك",
+        "علاء"
+      ],
+      "hits": 0,
+      "exceeding_permutations": 99999,
+      "p_name": 1.0,
+      "matching_names_by_couplet": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "علا"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "بها"
+        ],
+        [],
+        [
+          "بها"
+        ]
+      ],
+      "neighbor_distances": [
+        "16/19",
+        "23/25",
+        "7/8",
+        "11/12",
+        "20/23",
+        "10/11",
+        "10/11",
+        "7/8",
+        "21/23",
+        "16/19",
+        "16/19",
+        "7/9",
+        "16/19",
+        "16/19",
+        "16/19",
+        "5/6",
+        "9/10",
+        "21/23"
+      ],
+      "predicted_cuts": [
+        3,
+        7,
+        13
+      ],
+      "cut_distance_sum": "4391/1672",
+      "triplets_equal_or_greater": 352,
+      "boundary_triplets": 816,
+      "p_boundary": 0.43137254901960786,
+      "holm_p": [
+        1.0,
+        0.8627450980392157
+      ]
+    }
+  }
+}

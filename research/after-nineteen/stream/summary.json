@@ -1,0 +1,150 @@
+{
+  "counts": {
+    "BB_all": {
+      "adjacent": 16,
+      "at_least12": 34,
+      "at_least6": 60,
+      "cross": 24,
+      "end": 0,
+      "matched12": 34,
+      "matched6": 60,
+      "nonempty": 337,
+      "records": 651,
+      "repeated": 1166,
+      "selected": 2788,
+      "tokens": 1639670
+    },
+    "BB_primary": {
+      "adjacent": 16,
+      "at_least12": 32,
+      "at_least6": 57,
+      "cross": 23,
+      "end": 0,
+      "matched12": 32,
+      "matched6": 57,
+      "nonempty": 321,
+      "records": 617,
+      "repeated": 1155,
+      "selected": 2726,
+      "tokens": 1610670
+    },
+    "BH_all": {
+      "adjacent": 1,
+      "at_least12": 21,
+      "at_least6": 86,
+      "cross": 28,
+      "end": 1,
+      "matched12": 21,
+      "matched6": 86,
+      "nonempty": 2417,
+      "records": 11661,
+      "repeated": 312,
+      "selected": 4514,
+      "tokens": 4516307
+    },
+    "BH_primary": {
+      "adjacent": 1,
+      "at_least12": 19,
+      "at_least6": 83,
+      "cross": 28,
+      "end": 1,
+      "matched12": 19,
+      "matched6": 83,
+      "nonempty": 2368,
+      "records": 11419,
+      "repeated": 286,
+      "selected": 4356,
+      "tokens": 4355995
+    }
+  },
+  "signs": {
+    "BB": {
+      "best_alternative": {
+        "losses": 28,
+        "p": 0.5,
+        "ties": 0,
+        "wins": 29
+      },
+      "intact_shuffle": {
+        "losses": 5,
+        "p": 3.200932574554116e-11,
+        "ties": 0,
+        "wins": 52
+      },
+      "next_best_alternative": {
+        "losses": 15,
+        "p": 0.4300250329542905,
+        "ties": 0,
+        "wins": 17
+      },
+      "not_adjacent": {
+        "losses": 33,
+        "p": 0.9075747587917907,
+        "ties": 0,
+        "wins": 24
+      },
+      "ordered_alternative": {
+        "losses": 31,
+        "p": 0.7864785717483724,
+        "ties": 0,
+        "wins": 26
+      },
+      "ordered_shuffle": {
+        "losses": 33,
+        "p": 0.9075747587917907,
+        "ties": 0,
+        "wins": 24
+      },
+      "same_paragraph": {
+        "losses": 23,
+        "p": 0.5,
+        "ties": 0,
+        "wins": 24
+      }
+    },
+    "BH": {
+      "best_alternative": {
+        "losses": 35,
+        "p": 0.0937299339830964,
+        "ties": 0,
+        "wins": 48
+      },
+      "intact_shuffle": {
+        "losses": 4,
+        "p": 1.9986627473720648e-19,
+        "ties": 0,
+        "wins": 79
+      },
+      "next_best_alternative": {
+        "losses": 4,
+        "p": 0.00960540771484375,
+        "ties": 0,
+        "wins": 15
+      },
+      "not_adjacent": {
+        "losses": 50,
+        "p": 0.9762375553717341,
+        "ties": 0,
+        "wins": 33
+      },
+      "ordered_alternative": {
+        "losses": 46,
+        "p": 0.863865527013976,
+        "ties": 0,
+        "wins": 37
+      },
+      "ordered_shuffle": {
+        "losses": 50,
+        "p": 0.9762375553717341,
+        "ties": 0,
+        "wins": 33
+      },
+      "same_paragraph": {
+        "losses": 30,
+        "p": 0.7906229058654922,
+        "ties": 0,
+        "wins": 25
+      }
+    }
+  }
+}

@@ -1,0 +1,1052 @@
+{
+ "version": "longcounts-v1",
+ "note": "Cues are rules of thumb. Only the readers' answers can say how many are numbers.",
+ "inputs": {
+  "same files as probe.py read": {
+   "records.csv": true,
+   "records.tsv": true,
+   "forms-index.tsv": true,
+   "forms.tsv": true
+  },
+  "works": 17983,
+  "words": 5299875,
+  "malformed records passed over": 0,
+  "rows whose end is not in records.tsv": 0
+ },
+ "compare with probe.py, stage 'letters'": {
+  "numbers": [
+   33381,
+   33393
+  ],
+  "works with a number": [
+   8309,
+   8309
+  ],
+  "candidates": [
+   {
+    "8+6": 257,
+    "6+3": 512
+   },
+   {
+    "8+6": 257,
+    "6+3": 512
+   }
+  ],
+  "works chosen": [
+   [
+    "BB00003",
+    "BB00016",
+    "BB00007",
+    "BB00020",
+    "BB00008",
+    "BB00011",
+    "AB00002"
+   ],
+   [
+    "BB00003",
+    "BB00016",
+    "BB00007",
+    "BB00020",
+    "BB00008",
+    "BB00002",
+    "BB00011"
+   ]
+  ]
+ },
+ "groups": {
+  "A": {
+   "meaning": "'to Thee', read as the article plus Persian one",
+   "occurrences": 4007,
+   "in the reserved split": 913,
+   "open to sampling": 3094,
+   "cards": 2,
+   "cards short": 0,
+   "note": "settled by spelling; its cards are a check, not an estimate"
+  },
+  "B": {
+   "meaning": "value one, with a negative among the three words before it",
+   "occurrences": 2520,
+   "in the reserved split": 494,
+   "open to sampling": 2026,
+   "cards": 4,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     1412
+    ],
+    "1": [
+     506,
+     5,
+     1757
+    ],
+    "2": [
+     1013,
+     78,
+     1948
+    ],
+    "3": [
+     1520,
+     269,
+     2021
+    ],
+    "4": [
+     2026,
+     614,
+     2026
+    ]
+   }
+  },
+  "C": {
+   "meaning": "value one, all others",
+   "occurrences": 10073,
+   "in the reserved split": 1635,
+   "open to sampling": 8438,
+   "cards": 9,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     3479
+    ],
+    "1": [
+     938,
+     8,
+     4683
+    ],
+    "2": [
+     1875,
+     134,
+     5620
+    ],
+    "3": [
+     2813,
+     423,
+     6399
+    ],
+    "4": [
+     3750,
+     845,
+     7053
+    ],
+    "5": [
+     4688,
+     1385,
+     7593
+    ],
+    "6": [
+     5625,
+     2039,
+     8015
+    ],
+    "7": [
+     6563,
+     2818,
+     8304
+    ],
+    "8": [
+     7500,
+     3755,
+     8430
+    ],
+    "9": [
+     8438,
+     4959,
+     8438
+    ]
+   }
+  },
+  "D": {
+   "meaning": "Persian nine, spelled like 'no' or 'nor'",
+   "occurrences": 4584,
+   "in the reserved split": 961,
+   "open to sampling": 3623,
+   "cards": 5,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     2231
+    ],
+    "1": [
+     725,
+     7,
+     2855
+    ],
+    "2": [
+     1449,
+     109,
+     3263
+    ],
+    "3": [
+     2174,
+     360,
+     3514
+    ],
+    "4": [
+     2898,
+     768,
+     3616
+    ],
+    "5": [
+     3623,
+     1392,
+     3623
+    ]
+   }
+  },
+  "E": {
+   "meaning": "the other ten forms on the second design's exclusion list",
+   "occurrences": 5115,
+   "in the reserved split": 1006,
+   "open to sampling": 4109,
+   "cards": 10,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     1561
+    ],
+    "1": [
+     411,
+     4,
+     2115
+    ],
+    "2": [
+     822,
+     59,
+     2553
+    ],
+    "3": [
+     1233,
+     184,
+     2923
+    ],
+    "4": [
+     1644,
+     365,
+     3241
+    ],
+    "5": [
+     2054,
+     594,
+     3515
+    ],
+    "6": [
+     2465,
+     868,
+     3744
+    ],
+    "7": [
+     2876,
+     1186,
+     3925
+    ],
+    "8": [
+     3287,
+     1556,
+     4050
+    ],
+    "9": [
+     3698,
+     1994,
+     4105
+    ],
+    "10": [
+     4109,
+     2548,
+     4109
+    ]
+   }
+  },
+  "F": {
+   "meaning": "kept by the second design, with a rival sense",
+   "occurrences": 1055,
+   "in the reserved split": 152,
+   "open to sampling": 903,
+   "cards": 4,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     629
+    ],
+    "1": [
+     226,
+     2,
+     782
+    ],
+    "2": [
+     452,
+     35,
+     868
+    ],
+    "3": [
+     677,
+     121,
+     901
+    ],
+    "4": [
+     903,
+     274,
+     903
+    ]
+   }
+  },
+  "G": {
+   "meaning": "kept by the second design, no common rival known",
+   "occurrences": 6027,
+   "in the reserved split": 1260,
+   "open to sampling": 4767,
+   "cards": 6,
+   "cards short": 0,
+   "yes cards: [estimate, fewest, most]": {
+    "0": [
+     0,
+     0,
+     2619
+    ],
+    "1": [
+     794,
+     7,
+     3416
+    ],
+    "2": [
+     1589,
+     117,
+     3980
+    ],
+    "3": [
+     2384,
+     380,
+     4387
+    ],
+    "4": [
+     3178,
+     787,
+     4650
+    ],
+    "5": [
+     3972,
+     1351,
+     4760
+    ],
+    "6": [
+     4767,
+     2148,
+     4767
+    ]
+   }
+  }
+ },
+ "flags": {
+  "to-thee": {
+   "kind": "other",
+   "rule": "group A",
+   "tokens": 4007,
+   "with a number cue": 0,
+   "works": 2170,
+   "first steps in chosen works": 10
+  },
+  "was-not": {
+   "kind": "other",
+   "rule": "one after lam: 'was not'",
+   "tokens": 169,
+   "with a number cue": 0,
+   "works": 52,
+   "first steps in chosen works": 0
+  },
+  "am-i-not": {
+   "kind": "other",
+   "rule": "six with the article: written hamza, or 'your Lord' next",
+   "tokens": 30,
+   "with a number cue": 0,
+   "works": 24,
+   "first steps in chosen works": 0
+  },
+  "no": {
+   "kind": "other",
+   "rule": "nine: a second one within ten words, or a listed follower",
+   "tokens": 2107,
+   "with a number cue": 11,
+   "works": 678,
+   "first steps in chosen works": 4
+  },
+  "alif": {
+   "kind": "other",
+   "rule": "thousand: beside a letter name, or doubled lam",
+   "tokens": 115,
+   "with a number cue": 3,
+   "works": 61,
+   "first steps in chosen works": 1
+  },
+  "turned-away": {
+   "kind": "other",
+   "rule": "hundred with a doubled letter",
+   "tokens": 13,
+   "with a number cue": 0,
+   "works": 11,
+   "first steps in chosen works": 0
+  },
+  "his-love": {
+   "kind": "other",
+   "rule": "waw plus Persian ten in an Arabic work",
+   "tokens": 14,
+   "with a number cue": 0,
+   "works": 9,
+   "first steps in chosen works": 0
+  },
+  "the-dead": {
+   "kind": "other",
+   "rule": "two hundred written without hamza",
+   "tokens": 83,
+   "with a number cue": 0,
+   "works": 80,
+   "first steps in chosen works": 0
+  },
+  "we-wish": {
+   "kind": "other",
+   "rule": "Persian ninety in an Arabic work",
+   "tokens": 1,
+   "with a number cue": 0,
+   "works": 1,
+   "first steps in chosen works": 0
+  },
+  "has-room": {
+   "kind": "other",
+   "rule": "nine (feminine) straight after a negative",
+   "tokens": 3,
+   "with a number cue": 1,
+   "works": 3,
+   "first steps in chosen works": 0
+  },
+  "detached-is": {
+   "kind": "other",
+   "rule": "Arabic six in a Persian work, no number cue",
+   "tokens": 5,
+   "with a number cue": 0,
+   "works": 5,
+   "first steps in chosen works": 0
+  },
+  "pillar": {
+   "kind": "other",
+   "rule": "Arabic sixty in a Persian work, no number cue",
+   "tokens": 3,
+   "with a number cue": 0,
+   "works": 3,
+   "first steps in chosen works": 0
+  },
+  "day-name": {
+   "kind": "one",
+   "rule": "one or two with the article after 'day'",
+   "tokens": 5,
+   "with a number cue": 0,
+   "works": 3,
+   "first steps in chosen works": 0
+  },
+  "anyone": {
+   "kind": "one",
+   "rule": "group B: 'anyone', 'no one'",
+   "tokens": 2226,
+   "with a number cue": 3,
+   "works": 849,
+   "first steps in chosen works": 7
+  }
+ },
+ "number spellings neither design lists": {
+  "AHdA": 1131,
+  "Avny": 155,
+  "dwyst": 116,
+  "vlvp": 107,
+  "ArbEh": 79,
+  "xmsh": 54,
+  "vlAvh": 52,
+  "mAyh": 52,
+  "vlvyn": 51,
+  "sbEh": 50,
+  "tsEh": 45,
+  "PAnSd": 38,
+  "vlvh": 37,
+  "Ecrh": 31,
+  "AvnA": 29,
+  "AlfA": 27,
+  "Alfyn": 27,
+  "vmAnyh": 26,
+  "mAp": 20,
+  "ccSd": 15,
+  "sth": 15,
+  "hyjdh": 15,
+  "hctSd": 12,
+  "nhSd": 11,
+  "hftSd": 11,
+  "ChArSd": 9,
+  "vlvwn": 6,
+  "xmsA": 5,
+  "AvntA": 3,
+  "AlfAn": 3,
+  "Avnty": 1
+ },
+ "leaving forms out": {
+  "first design": {
+   "as run": {
+    "numbers": 33381,
+    "works with a number": 8309,
+    "candidates": {
+     "8+6": 257,
+     "6+3": 512
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "BB00011",
+     "AB00002"
+    ],
+    "as-run works still chosen": 7,
+    "as-run works with the same first steps": 7
+   },
+   "without A": {
+    "numbers": 29374,
+    "works with a number": 6966,
+    "candidates": {
+     "8+6": 224,
+     "6+3": 446
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00010"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 5
+   },
+   "without B": {
+    "numbers": 30861,
+    "works with a number": 8032,
+    "candidates": {
+     "8+6": 225,
+     "6+3": 458
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "AB00002",
+     "BB00008",
+     "BB00002"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 3
+   },
+   "without C": {
+    "numbers": 23308,
+    "works with a number": 6968,
+    "candidates": {
+     "8+6": 160,
+     "6+3": 313
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "BB00020",
+     "BB00011",
+     "BB00016",
+     "AB00002",
+     "BB00008"
+    ],
+    "as-run works still chosen": 7,
+    "as-run works with the same first steps": 1
+   },
+   "without D": {
+    "numbers": 28797,
+    "works with a number": 7472,
+    "candidates": {
+     "8+6": 215,
+     "6+3": 385
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "BB00011",
+     "BB00002"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 6
+   },
+   "without E": {
+    "numbers": 28266,
+    "works with a number": 7563,
+    "candidates": {
+     "8+6": 215,
+     "6+3": 432
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00008",
+     "BB00020",
+     "AB00002",
+     "BB00011"
+    ],
+    "as-run works still chosen": 7,
+    "as-run works with the same first steps": 2
+   },
+   "without F": {
+    "numbers": 32326,
+    "works with a number": 8234,
+    "candidates": {
+     "8+6": 247,
+     "6+3": 493
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00011"
+    ],
+    "as-run works still chosen": 7,
+    "as-run works with the same first steps": 6
+   },
+   "without G": {
+    "numbers": 27354,
+    "works with a number": 7547,
+    "candidates": {
+     "8+6": 197,
+     "6+3": 411
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00011",
+     "BB00002",
+     "BB00008"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 0
+   },
+   "without flagged other words": {
+    "numbers": 26846,
+    "works with a number": 6706,
+    "candidates": {
+     "8+6": 194,
+     "6+3": 367
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00007",
+     "BB00020",
+     "BB00008",
+     "AB00002",
+     "BB00002"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 3
+   },
+   "without anything flagged": {
+    "numbers": 24618,
+    "works with a number": 6321,
+    "candidates": {
+     "8+6": 176,
+     "6+3": 325
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00016",
+     "BB00020",
+     "BB00007",
+     "BB00008",
+     "AB00002",
+     "BB00035"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 1
+   },
+   "F and G only": {
+    "numbers": 7082,
+    "works with a number": 2390,
+    "candidates": {
+     "8+6": 56,
+     "6+3": 86
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "BB00020",
+     "AB00002",
+     "BB00008",
+     "BB00014",
+     "BB00039"
+    ],
+    "as-run works still chosen": 5,
+    "as-run works with the same first steps": 0
+   },
+   "G only": {
+    "numbers": 6027,
+    "works with a number": 2193,
+    "candidates": {
+     "8+6": 49,
+     "6+3": 74
+    },
+    "numbers needed": 14,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "AB00002",
+     "BB00014",
+     "BB00020",
+     "BB00008",
+     "BB00023"
+    ],
+    "as-run works still chosen": 5,
+    "as-run works with the same first steps": 0
+   }
+  },
+  "second design": {
+   "as run": {
+    "numbers": 7082,
+    "works with a number": 2390,
+    "candidates": {
+     "BB": 44,
+     "BH": 16,
+     "AB": 26
+    },
+    "numbers needed": 9,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "BH00069",
+     "BH00002",
+     "AB00002",
+     "AB00019"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 6
+   },
+   "without F": {
+    "numbers": 6027,
+    "works with a number": 2193,
+    "candidates": {
+     "BB": 37,
+     "BH": 16,
+     "AB": 21
+    },
+    "numbers needed": 9,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "BH00002",
+     "BH00069",
+     "AB00002",
+     "AB00003"
+    ],
+    "as-run works still chosen": 5,
+    "as-run works with the same first steps": 3
+   },
+   "without flagged other words": {
+    "numbers": 6996,
+    "works with a number": 2312,
+    "candidates": {
+     "BB": 44,
+     "BH": 16,
+     "AB": 26
+    },
+    "numbers needed": 9,
+    "works chosen": [
+     "BB00003",
+     "BB00007",
+     "BH00069",
+     "BH00002",
+     "AB00002",
+     "AB00019"
+    ],
+    "as-run works still chosen": 6,
+    "as-run works with the same first steps": 6
+   }
+  }
+ },
+ "most affected works": {
+  "works chosen as run": [
+   {
+    "work": "BB00003",
+    "author": "BB",
+    "rank as run": 1,
+    "numbers": 2649,
+    "by group": {
+     "A": 178,
+     "B": 209,
+     "C": 1666,
+     "D": 3,
+     "E": 148,
+     "F": 186,
+     "G": 259
+    },
+    "first steps by group": {
+     "B": 2,
+     "C": 8,
+     "E": 2,
+     "G": 2
+    },
+    "first steps of one": 10,
+    "first steps flagged as other words": 0,
+    "rank without flagged other words": 1,
+    "rank with G only": 1
+   },
+   {
+    "work": "BB00016",
+    "author": "BB",
+    "rank as run": 2,
+    "numbers": 613,
+    "by group": {
+     "B": 3,
+     "C": 403,
+     "E": 195,
+     "F": 4,
+     "G": 8
+    },
+    "first steps by group": {
+     "C": 5,
+     "E": 3,
+     "G": 6
+    },
+    "first steps of one": 5,
+    "first steps flagged as other words": 1,
+    "rank without flagged other words": 2,
+    "rank with G only": null
+   },
+   {
+    "work": "BB00007",
+    "author": "BB",
+    "rank as run": 3,
+    "numbers": 443,
+    "by group": {
+     "A": 14,
+     "B": 62,
+     "C": 103,
+     "E": 116,
+     "F": 9,
+     "G": 139
+    },
+    "first steps by group": {
+     "B": 3,
+     "C": 9,
+     "E": 1,
+     "G": 1
+    },
+    "first steps of one": 12,
+    "first steps flagged as other words": 0,
+    "rank without flagged other words": 3,
+    "rank with G only": 2
+   },
+   {
+    "work": "BB00020",
+    "author": "BB",
+    "rank as run": 4,
+    "numbers": 382,
+    "by group": {
+     "A": 1,
+     "B": 12,
+     "C": 103,
+     "E": 150,
+     "F": 29,
+     "G": 87
+    },
+    "first steps by group": {
+     "B": 1,
+     "C": 11,
+     "F": 1,
+     "G": 1
+    },
+    "first steps of one": 12,
+    "first steps flagged as other words": 0,
+    "rank without flagged other words": 4,
+    "rank with G only": 5
+   },
+   {
+    "work": "BB00008",
+    "author": "BB",
+    "rank as run": 5,
+    "numbers": 284,
+    "by group": {
+     "A": 15,
+     "B": 36,
+     "C": 79,
+     "E": 50,
+     "F": 20,
+     "G": 84
+    },
+    "first steps by group": {
+     "A": 2,
+     "C": 3,
+     "E": 3,
+     "G": 6
+    },
+    "first steps of one": 5,
+    "first steps flagged as other words": 2,
+    "rank without flagged other words": 5,
+    "rank with G only": 6
+   },
+   {
+    "work": "BB00011",
+    "author": "BB",
+    "rank as run": 6,
+    "numbers": 265,
+    "by group": {
+     "A": 109,
+     "B": 59,
+     "C": 17,
+     "E": 42,
+     "F": 12,
+     "G": 26
+    },
+    "first steps by group": {
+     "A": 8,
+     "B": 2,
+     "G": 4
+    },
+    "first steps of one": 10,
+    "first steps flagged as other words": 8,
+    "rank without flagged other words": 15,
+    "rank with G only": 27
+   },
+   {
+    "work": "AB00002",
+    "author": "AB",
+    "rank as run": 7,
+    "numbers": 264,
+    "by group": {
+     "A": 3,
+     "B": 1,
+     "C": 56,
+     "D": 55,
+     "E": 39,
+     "F": 1,
+     "G": 109
+    },
+    "first steps by group": {
+     "C": 5,
+     "D": 7,
+     "E": 1,
+     "G": 1
+    },
+    "first steps of one": 5,
+    "first steps flagged as other words": 4,
+    "rank without flagged other words": 6,
+    "rank with G only": 3
+   }
+  ],
+  "candidates that stop qualifying without flagged other words": {
+   "count": 63,
+   "largest": [
+    {
+     "work": "BB00069",
+     "numbers": 31,
+     "flagged as other words": 21
+    },
+    {
+     "work": "BH00039",
+     "numbers": 30,
+     "flagged as other words": 23
+    },
+    {
+     "work": "BB00051",
+     "numbers": 27,
+     "flagged as other words": 14
+    },
+    {
+     "work": "AB00068",
+     "numbers": 25,
+     "flagged as other words": 14
+    },
+    {
+     "work": "AB00228",
+     "numbers": 24,
+     "flagged as other words": 15
+    },
+    {
+     "work": "BB00062",
+     "numbers": 22,
+     "flagged as other words": 9
+    },
+    {
+     "work": "BB00050",
+     "numbers": 21,
+     "flagged as other words": 8
+    },
+    {
+     "work": "BB00076",
+     "numbers": 20,
+     "flagged as other words": 11
+    },
+    {
+     "work": "BB00058",
+     "numbers": 19,
+     "flagged as other words": 6
+    },
+    {
+     "work": "BB00165",
+     "numbers": 19,
+     "flagged as other words": 9
+    },
+    {
+     "work": "BB00659",
+     "numbers": 19,
+     "flagged as other words": 15
+    },
+    {
+     "work": "BH00026",
+     "numbers": 19,
+     "flagged as other words": 7
+    },
+    {
+     "work": "BB00086",
+     "numbers": 18,
+     "flagged as other words": 11
+    },
+    {
+     "work": "AB00389",
+     "numbers": 17,
+     "flagged as other words": 17
+    },
+    {
+     "work": "BB00100",
+     "numbers": 17,
+     "flagged as other words": 7
+    }
+   ]
+  }
+ },
+ "cards": 40
+}

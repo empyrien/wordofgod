@@ -1,0 +1,119 @@
+{
+ "usable": true,
+ "selfcheck_failures": [],
+ "input_problems": 0,
+ "first_problems": [],
+ "records": 23220,
+ "tokens": 8260110,
+ "tokens_without_letters_or_id": 1281,
+ "records_where_written_forms_do_not_line_up": 0,
+ "written_rows_with_unknown_pin": 0,
+ "commands_found": {
+  "again": 5,
+  "loose": 10,
+  "often": 27,
+  "plain": 668
+ },
+ "reading_verbs_checked_for_hamza": {
+  "acknowledge": 76,
+  "read": 169
+ },
+ "commands_traced": {
+  "again": 5,
+  "loose": 10,
+  "often": 22,
+  "plain": 300
+ },
+ "near_limit_from_dev_controls": null,
+ "dev_controls_behind_limit": 8,
+ "invented_cases": {
+  "exact": {
+   "cases": 40,
+   "called_literal": 40,
+   "literal_at_right_place": 40,
+   "called_near": 0,
+   "place_named_beforehand": 0
+  },
+  "edit15": {
+   "cases": 40,
+   "called_literal": 40,
+   "literal_at_right_place": 27,
+   "called_near": 0,
+   "place_named_beforehand": 0
+  },
+  "edit35": {
+   "cases": 40,
+   "called_literal": 26,
+   "literal_at_right_place": 13,
+   "called_near": 0,
+   "place_named_beforehand": 0
+  },
+  "shuffled": {
+   "cases": 40,
+   "called_literal": 0,
+   "literal_at_right_place": 0,
+   "called_near": 0,
+   "place_named_beforehand": 0
+  },
+  "requote": {
+   "cases": 40,
+   "called_literal": 40,
+   "literal_at_right_place": 40,
+   "called_near": 0,
+   "place_named_beforehand": 40
+  },
+  "topic": {
+   "cases": 40,
+   "called_literal": 40,
+   "literal_at_right_place": 40,
+   "called_near": 0,
+   "place_named_beforehand": 20
+  }
+ },
+ "known_example": {
+  "command_found": true,
+  "reuse_found": true,
+  "command_led_to_expected_work": true
+ },
+ "predictions_sha256": "05fa0685611067f1821766b29f2c85cbc952ecb8752491a555e0baf8cbd2abcb",
+ "settings": {
+  "SEED": 5,
+  "MAX_FAMILIES": 12,
+  "MAX_PLACES": 60,
+  "LITERAL": 12,
+  "LEAD": 40,
+  "BEFORE": 120,
+  "AFTER": 200,
+  "MIN_AFTER": 12,
+  "PRECISE": 40,
+  "REFRAIN": 3,
+  "PARALLEL_GAP": 60,
+  "BLOCK": 30,
+  "RARE": 200,
+  "COMMON": 5000,
+  "CONTROLS": 8,
+  "MIN_CONTROLS": 4,
+  "CAP": 300,
+  "PLANTS": 40,
+  "MIN_UNITS": 8,
+  "ALPHA": 0.016666666666666666,
+  "DEV": [
+   0,
+   1,
+   2
+  ],
+  "BACK": 12,
+  "AHEAD": 15,
+  "BACK_MARK": 8,
+  "KNOWN_HOST": "BH00653",
+  "KNOWN_HOST_PAR": 11,
+  "KNOWN_SOURCE": "BH00223",
+  "KNOWN_SOURCE_PAR": 16
+ },
+ "inputs_sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+ }
+}

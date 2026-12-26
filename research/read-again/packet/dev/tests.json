@@ -1,0 +1,123 @@
+{
+ "answer": "NO_DATA",
+ "units": {
+  "again": 1,
+  "loose": 2,
+  "often": 17,
+  "plain": 184
+ },
+ "again_units_without_following_text": 0,
+ "again_units_with_too_few_controls": 0,
+ "labels": {
+  "again": {
+   "NOT_FOUND": 1
+  },
+  "loose": {
+   "NOT_FOUND": 2
+  },
+  "often": {
+   "LITERAL_ELSEWHERE": 1,
+   "NOT_FOUND": 14,
+   "NO_TEXT": 2
+  },
+  "plain": {
+   "GENERIC": 8,
+   "LITERAL_ELSEWHERE": 17,
+   "NOT_FOUND": 144,
+   "NO_TEXT": 15
+  }
+ },
+ "labels_controls": {
+  "NOT_FOUND": 8
+ },
+ "T1_known_text_follows": {
+  "units": 1,
+  "command_hits": 0,
+  "expected_from_sets": null,
+  "control_rate": 0.0,
+  "p": null,
+  "verdict": "NO_DATA"
+ },
+ "T2_more_than_after_ordinary_reading_commands": {
+  "again_units": 1,
+  "again_literal": 0,
+  "plain_units": 109,
+  "plain_literal": 10,
+  "p": null,
+  "verdict": "NO_DATA"
+ },
+ "T3_place_named_before_looking": {
+  "units": 1,
+  "command_hits": 0,
+  "expected_from_sets": null,
+  "control_rate": 0.0,
+  "p": null,
+  "verdict": "NO_DATA"
+ },
+ "named_by_route": {},
+ "described_only": {
+  "T3_right_record_any_place": {
+   "units": 1,
+   "command_hits": 0,
+   "expected_from_sets": null,
+   "control_rate": 0.0,
+   "p": null,
+   "verdict": "NO_DATA"
+  },
+  "T3_counting_parallels": {
+   "units": 1,
+   "command_hits": 0,
+   "expected_from_sets": null,
+   "control_rate": 0.0,
+   "p": null,
+   "verdict": "NO_DATA"
+  },
+  "T1_controls_in_same_record": {
+   "units": 1,
+   "command_hits": 0,
+   "expected_from_sets": null,
+   "control_rate": 0.0,
+   "p": null,
+   "verdict": "NO_DATA"
+  },
+  "T3_controls_in_same_record": {
+   "units": 1,
+   "command_hits": 0,
+   "expected_from_sets": null,
+   "control_rate": 0.0,
+   "p": null,
+   "verdict": "NO_DATA"
+  },
+  "T3_command_ends_within_6_words": {
+   "units": 0,
+   "command_hits": 0,
+   "expected_from_sets": null,
+   "control_rate": null,
+   "p": null,
+   "verdict": "NO_DATA"
+  },
+  "shortlist_length": {
+   "commands": 12.0,
+   "controls": 9.125
+  },
+  "shortlists_of_other_commands": {
+   "pairs": 0,
+   "right": 0
+  },
+  "second_search_agrees": 0,
+  "next_unit_commands": {
+   "literal": 0,
+   "cross_a_break_in_host": 0,
+   "cross_a_break_in_source": 0,
+   "words_beyond_first_unit_host": 0,
+   "words_beyond_first_unit_source": 0
+  },
+  "next_unit_controls": {
+   "literal": 0,
+   "cross_a_break_in_host": 0,
+   "cross_a_break_in_source": 0,
+   "words_beyond_first_unit_host": 0,
+   "words_beyond_first_unit_source": 0
+  }
+ }
+}

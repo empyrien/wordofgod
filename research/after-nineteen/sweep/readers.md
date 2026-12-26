@@ -1,0 +1,5 @@
+# Who read the 601 lines
+
+Two assignments were generated using the [same instructions](../sweep-rubric.txt), hiding the source and method. A1–8 were eight isolated Sol sessions. B3, B4, B7 and B8 and 73 lines of B5 were read through Claude Code, requested model claude-opus-5-6 with tools disabled. The CLI returned that model in the successful sessions' usage records. It also warned about recognizing the model name, so these are interface labels only.
+
+Three B sessions returned a service refusal and no readings. Before joining keys to identities, B1 and B2 were assigned to two fresh Sol readers, and B6 to a separate Codex reader previously used for a print transcription. A different former handwriting reader graded the missing B5 line, key cfcb1c2a. Neither had read packet A. The latter line was presented by itself. There were no substitutions for completed grades. Readers do not constitute independent human experts. Comparisons include a separate count for the paired subset with a Claude grade.

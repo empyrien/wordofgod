@@ -1,0 +1,81 @@
+{
+  "usable": true,
+  "problems": [],
+  "question_then_answer": "TOO_FEW",
+  "answers_own_question_elsewhere_later": "TOO_FEW",
+  "test": {
+    "sets": 0,
+    "titles": 0,
+    "controls": 0,
+    "copies_set_aside": 0
+  },
+  "questions_not_tested": {},
+  "own_questions": {
+    "works": 0,
+    "later_elsewhere": 0,
+    "interval_95": null,
+    "places": {}
+  },
+  "passages": {
+    "explains": 10,
+    "loose": 16,
+    "plain": 545,
+    "reported": 21
+  },
+  "passages_with_time_span": {
+    "plain": 5
+  },
+  "set_aside": {
+    "near_temple_set_aside": 10,
+    "inside_the_work_itself": 15
+  },
+  "example_BH00018_relative_to_BH00085": "undated",
+  "inventory": {
+    "found": {
+      "bh_date": 5288,
+      "bh_manuscripts": 10318,
+      "bh_recipient": 9210,
+      "bh_rows": 11907,
+      "bh_title": 379,
+      "date_empty": 7001,
+      "date_open": 975,
+      "date_read": 4465,
+      "date_unread": 152
+    },
+    "stated": {
+      "bh_rows": 11907,
+      "bh_recipient": 9210,
+      "bh_manuscripts": 10318,
+      "bh_date": 8788,
+      "bh_title": 379
+    },
+    "records_without_text": 3
+  },
+  "unread_date_share": 0.027181688125894134,
+  "unread_date_shapes": [
+    [
+      "aaaaaaaa",
+      152
+    ]
+  ],
+  "rules": {
+    "near": 10,
+    "window": 25,
+    "answer_reach": 60,
+    "copy_run": 8,
+    "common_share": 0.05,
+    "date_gap_years": 2,
+    "max_controls": 5,
+    "min_sets": 10,
+    "min_titles": 4,
+    "alpha_each_side": 0.025,
+    "max_unread_dates": 0.2,
+    "draws": 20000,
+    "seed": 20261224
+  },
+  "inputs": {
+    "catalog.csv": "55d006c5d7adcb7df851810bed8d064b934be5116444574984b1a5c6035b2b28",
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  }
+}

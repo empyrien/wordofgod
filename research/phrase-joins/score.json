@@ -1,0 +1,924 @@
+{
+  "extension": {
+    "candidate_NN": 1,
+    "crossed_NN": 6,
+    "crossed_UN": 2,
+    "intact_YY": 8
+  },
+  "openings": {
+    "ar": {
+      "cento": {
+        "NN": 15,
+        "YY": 1
+      },
+      "graft": {
+        "NU": 1,
+        "UU": 3,
+        "UY": 1,
+        "YY": 3
+      },
+      "prose": {
+        "YY": 8
+      },
+      "reorder": {
+        "NN": 10,
+        "NU": 3,
+        "UN": 2,
+        "UU": 1
+      },
+      "scramble": {
+        "NN": 16
+      }
+    },
+    "both": {
+      "cento": {
+        "NN": 29,
+        "UU": 2,
+        "YY": 1
+      },
+      "graft": {
+        "NN": 3,
+        "NU": 1,
+        "UN": 2,
+        "UU": 6,
+        "UY": 1,
+        "YY": 3
+      },
+      "prose": {
+        "YU": 1,
+        "YY": 15
+      },
+      "reorder": {
+        "NN": 25,
+        "NU": 3,
+        "UN": 2,
+        "UU": 2
+      },
+      "scramble": {
+        "NN": 32
+      }
+    },
+    "fa": {
+      "cento": {
+        "NN": 14,
+        "UU": 2
+      },
+      "graft": {
+        "NN": 3,
+        "UN": 2,
+        "UU": 3
+      },
+      "prose": {
+        "YU": 1,
+        "YY": 7
+      },
+      "reorder": {
+        "NN": 15,
+        "UU": 1
+      },
+      "scramble": {
+        "NN": 16
+      }
+    }
+  },
+  "order_comparison": {
+    "1": {
+      "any": {
+        "losses": 0,
+        "sign_p": 2.842170943040401e-14,
+        "ties": 46,
+        "wins": 46
+      },
+      "exchanged": {
+        "any_order": 3,
+        "fixed": 0,
+        "fixed_and_later": 0,
+        "sets": 552
+      },
+      "fixed": {
+        "losses": 0,
+        "sign_p": 2.842170943040401e-14,
+        "ties": 46,
+        "wins": 46
+      },
+      "written": {
+        "any_order": 78,
+        "fixed": 62,
+        "fixed_and_later": 24,
+        "sets": 552
+      }
+    },
+    "3": {
+      "any": {
+        "losses": 1,
+        "sign_p": 1.7763568394002505e-13,
+        "ties": 41,
+        "wins": 48
+      },
+      "exchanged": {
+        "any_order": 3,
+        "fixed": 0,
+        "fixed_and_later": 0,
+        "sets": 540
+      },
+      "fixed": {
+        "losses": 0,
+        "sign_p": 3.552713678800501e-15,
+        "ties": 41,
+        "wins": 49
+      },
+      "written": {
+        "any_order": 88,
+        "fixed": 71,
+        "fixed_and_later": 30,
+        "sets": 540
+      }
+    }
+  },
+  "paired": {
+    "reorder": {
+      "both": 0,
+      "left": 1,
+      "neither": 31,
+      "right": 0,
+      "win_with_half_ties": 0.515625
+    },
+    "scramble": {
+      "both": 0,
+      "left": 1,
+      "neither": 31,
+      "right": 0,
+      "win_with_half_ties": 0.515625
+    }
+  },
+  "votes": {
+    "C0001": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0100"
+    ],
+    "C0002": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0001"
+    ],
+    "C0003": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0101"
+    ],
+    "C0004": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0067"
+    ],
+    "C0005": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0022"
+    ],
+    "C0006": [
+      "fa",
+      "graft",
+      "NN",
+      "IT0126"
+    ],
+    "C0007": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0010"
+    ],
+    "C0008": [
+      "ar",
+      "reorder",
+      "NU",
+      "IT0013"
+    ],
+    "C0009": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0088"
+    ],
+    "C0010": [
+      "ar",
+      "graft",
+      "YY",
+      "IT0119"
+    ],
+    "C0011": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0022"
+    ],
+    "C0012": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0070"
+    ],
+    "C0013": [
+      "ar",
+      "graft",
+      "UY",
+      "IT0113"
+    ],
+    "C0014": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0094"
+    ],
+    "C0015": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0106"
+    ],
+    "C0016": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0022"
+    ],
+    "C0017": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0102"
+    ],
+    "C0018": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0085"
+    ],
+    "C0019": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0040"
+    ],
+    "C0020": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0079"
+    ],
+    "C0021": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0046"
+    ],
+    "C0022": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0013"
+    ],
+    "C0023": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0052"
+    ],
+    "C0024": [
+      "ar",
+      "reorder",
+      "NU",
+      "IT0025"
+    ],
+    "C0025": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0082"
+    ],
+    "C0026": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0088"
+    ],
+    "C0027": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0061"
+    ],
+    "C0028": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0061"
+    ],
+    "C0029": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0004"
+    ],
+    "C0030": [
+      "ar",
+      "reorder",
+      "UN",
+      "IT0007"
+    ],
+    "C0031": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0094"
+    ],
+    "C0032": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0037"
+    ],
+    "C0033": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0085"
+    ],
+    "C0034": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0028"
+    ],
+    "C0035": [
+      "ar",
+      "graft",
+      "UU",
+      "IT0115"
+    ],
+    "C0036": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0064"
+    ],
+    "C0037": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0034"
+    ],
+    "C0038": [
+      "fa",
+      "graft",
+      "UN",
+      "IT0121"
+    ],
+    "C0039": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0007"
+    ],
+    "C0040": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0019"
+    ],
+    "C0041": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0109"
+    ],
+    "C0042": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0067"
+    ],
+    "C0043": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0016"
+    ],
+    "C0044": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0052"
+    ],
+    "C0045": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0064"
+    ],
+    "C0046": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0034"
+    ],
+    "C0047": [
+      "fa",
+      "cento",
+      "UU",
+      "IT0052"
+    ],
+    "C0048": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0037"
+    ],
+    "C0049": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0082"
+    ],
+    "C0050": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0049"
+    ],
+    "C0051": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0031"
+    ],
+    "C0052": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0031"
+    ],
+    "C0053": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0034"
+    ],
+    "C0054": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0099"
+    ],
+    "C0055": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0088"
+    ],
+    "C0056": [
+      "fa",
+      "graft",
+      "NN",
+      "IT0124"
+    ],
+    "C0057": [
+      "ar",
+      "graft",
+      "YY",
+      "IT0118"
+    ],
+    "C0058": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0073"
+    ],
+    "C0059": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0073"
+    ],
+    "C0060": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0028"
+    ],
+    "C0061": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0001"
+    ],
+    "C0062": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0079"
+    ],
+    "C0063": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0049"
+    ],
+    "C0064": [
+      "fa",
+      "prose",
+      "YU",
+      "IT0111"
+    ],
+    "C0065": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0055"
+    ],
+    "C0066": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0076"
+    ],
+    "C0067": [
+      "ar",
+      "reorder",
+      "UN",
+      "IT0061"
+    ],
+    "C0068": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0058"
+    ],
+    "C0069": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0025"
+    ],
+    "C0070": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0055"
+    ],
+    "C0071": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0013"
+    ],
+    "C0072": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0108"
+    ],
+    "C0073": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0016"
+    ],
+    "C0074": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0076"
+    ],
+    "C0075": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0091"
+    ],
+    "C0076": [
+      "fa",
+      "reorder",
+      "UU",
+      "IT0040"
+    ],
+    "C0077": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0110"
+    ],
+    "C0078": [
+      "fa",
+      "graft",
+      "UU",
+      "IT0123"
+    ],
+    "C0079": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0058"
+    ],
+    "C0080": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0082"
+    ],
+    "C0081": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0105"
+    ],
+    "C0082": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0031"
+    ],
+    "C0083": [
+      "ar",
+      "reorder",
+      "UU",
+      "IT0019"
+    ],
+    "C0084": [
+      "ar",
+      "cento",
+      "YY",
+      "IT0073"
+    ],
+    "C0085": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0091"
+    ],
+    "C0086": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0079"
+    ],
+    "C0087": [
+      "fa",
+      "cento",
+      "UU",
+      "IT0010"
+    ],
+    "C0088": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0085"
+    ],
+    "C0089": [
+      "fa",
+      "graft",
+      "UN",
+      "IT0122"
+    ],
+    "C0090": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0055"
+    ],
+    "C0091": [
+      "ar",
+      "graft",
+      "UU",
+      "IT0120"
+    ],
+    "C0092": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0001"
+    ],
+    "C0093": [
+      "ar",
+      "reorder",
+      "NU",
+      "IT0037"
+    ],
+    "C0094": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0104"
+    ],
+    "C0095": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0070"
+    ],
+    "C0096": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0010"
+    ],
+    "C0097": [
+      "ar",
+      "graft",
+      "YY",
+      "IT0117"
+    ],
+    "C0098": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0094"
+    ],
+    "C0099": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0046"
+    ],
+    "C0100": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0043"
+    ],
+    "C0101": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0091"
+    ],
+    "C0102": [
+      "fa",
+      "graft",
+      "NN",
+      "IT0125"
+    ],
+    "C0103": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0040"
+    ],
+    "C0104": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0070"
+    ],
+    "C0105": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0043"
+    ],
+    "C0106": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0067"
+    ],
+    "C0107": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0058"
+    ],
+    "C0108": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0107"
+    ],
+    "C0109": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0004"
+    ],
+    "C0110": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0025"
+    ],
+    "C0111": [
+      "fa",
+      "graft",
+      "UU",
+      "IT0128"
+    ],
+    "C0112": [
+      "ar",
+      "reorder",
+      "NN",
+      "IT0043"
+    ],
+    "C0113": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0028"
+    ],
+    "C0114": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0016"
+    ],
+    "C0115": [
+      "ar",
+      "scramble",
+      "NN",
+      "IT0049"
+    ],
+    "C0116": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0076"
+    ],
+    "C0117": [
+      "fa",
+      "graft",
+      "UU",
+      "IT0127"
+    ],
+    "C0118": [
+      "fa",
+      "reorder",
+      "NN",
+      "IT0046"
+    ],
+    "C0119": [
+      "ar",
+      "graft",
+      "NU",
+      "IT0116"
+    ],
+    "C0120": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0007"
+    ],
+    "C0121": [
+      "fa",
+      "scramble",
+      "NN",
+      "IT0064"
+    ],
+    "C0122": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0097"
+    ],
+    "C0123": [
+      "fa",
+      "prose",
+      "YY",
+      "IT0112"
+    ],
+    "C0124": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0098"
+    ],
+    "C0125": [
+      "ar",
+      "graft",
+      "UU",
+      "IT0114"
+    ],
+    "C0126": [
+      "ar",
+      "cento",
+      "NN",
+      "IT0019"
+    ],
+    "C0127": [
+      "ar",
+      "prose",
+      "YY",
+      "IT0103"
+    ],
+    "C0128": [
+      "fa",
+      "cento",
+      "NN",
+      "IT0004"
+    ]
+  }
+}

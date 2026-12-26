@@ -1,0 +1,127 @@
+{
+ "verdict": "TOO FEW",
+ "stage": "first pass",
+ "script": "e5392ad4c40c6a80aba511972c15e163cae2b434219540f723a93f464397e76d",
+ "input": {
+  "withheld": 4754,
+  "empty": 9,
+  "works": 18457,
+  "words": 6548741,
+  "unindexed_words": 0,
+  "unknown_in_records_csv": 173,
+  "coordinates_unconfirmed": 0,
+  "largest_family": 27,
+  "in_exposed_families": 30,
+  "marked_extract": 1130
+ },
+ "extract_column": {
+  "used": true,
+  "values": [
+   [
+    "",
+    27898
+   ],
+   [
+    "x",
+    785
+   ],
+   [
+    "ext",
+    345
+   ]
+  ]
+ },
+ "control": {
+  "right_continuation": {
+   "planted": 52,
+   "embedding_found": 52,
+   "joined": 51,
+   "announcement_by_chance": 5
+  },
+  "wrong_continuation": {
+   "planted": 52,
+   "embedding_found": 52,
+   "joined": 0,
+   "announcement_by_chance": 5
+  }
+ },
+ "embeddings": {
+  "AB eligible none": 1,
+  "BH announced none": 43,
+  "BH closing none": 8,
+  "BH editorial none": 5,
+  "BH eligible dependent": 1,
+  "BH eligible none": 15,
+  "BH exposed dependent": 1,
+  "BH exposed none": 4,
+  "BH opening none": 1
+ },
+ "test_by_work": {
+  "by_author": {
+   "BB": {
+    "embed_joined": 0,
+    "embeds": 0,
+    "stop_joined": 2,
+    "stops": 29
+   },
+   "BH": {
+    "embed_joined": 0,
+    "embeds": 16,
+    "stop_joined": 1,
+    "stops": 27
+   },
+   "AB": {
+    "embed_joined": 0,
+    "embeds": 1,
+    "stop_joined": 0,
+    "stops": 4
+   }
+  },
+  "hits": 0,
+  "embeds": 17,
+  "stops": 31,
+  "expected": 0.593,
+  "ratio": 0.0,
+  "p": 1.0,
+  "enough": false,
+  "passes": false
+ },
+ "test_by_family": {
+  "by_author": {
+   "BB": {
+    "embed_joined": 0,
+    "embeds": 0,
+    "stop_joined": 2,
+    "stops": 28
+   },
+   "BH": {
+    "embed_joined": 0,
+    "embeds": 12,
+    "stop_joined": 1,
+    "stops": 25
+   },
+   "AB": {
+    "embed_joined": 0,
+    "embeds": 1,
+    "stop_joined": 0,
+    "stops": 4
+   }
+  },
+  "hits": 0,
+  "embeds": 13,
+  "stops": 29,
+  "expected": 0.48,
+  "ratio": 0.0,
+  "p": 1.0,
+  "enough": false,
+  "passes": false
+ },
+ "joined_cases": 0,
+ "joined_third_in_other_family": 0,
+ "eligible_cases_followed_by_another_short_work": 1,
+ "eligible_cases_with_cue_after": 0,
+ "exposed_sources_refound": [
+  "BH04461",
+  "BH08825"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+  "eligibility": {
+    "4": {
+      "A": {
+        "chain_len": 58,
+        "opening_windows": 14,
+        "windows_with_continuation": 13
+      },
+      "B": {
+        "chain_len": 91,
+        "opening_windows": 22,
+        "windows_with_continuation": 21
+      },
+      "focal_opening_windows_total": 36
+    },
+    "6": {
+      "A": {
+        "chain_len": 58,
+        "opening_windows": 9,
+        "windows_with_continuation": 8
+      },
+      "B": {
+        "chain_len": 91,
+        "opening_windows": 15,
+        "windows_with_continuation": 14
+      },
+      "focal_opening_windows_total": 24
+    },
+    "8": {
+      "A": {
+        "chain_len": 58,
+        "opening_windows": 7,
+        "windows_with_continuation": 6
+      },
+      "B": {
+        "chain_len": 91,
+        "opening_windows": 11,
+        "windows_with_continuation": 10
+      },
+      "focal_opening_windows_total": 18
+    }
+  },
+  "inputs": {
+    "forms_tsv_present": true,
+    "forms_tsv_sha256": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records_csv_present": true,
+    "records_csv_sha256": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9"
+  },
+  "located": {
+    "A": {
+      "best_prefix_len": 6,
+      "candidates": [
+        {
+          "opening_raw": "هو الظّاهر الباهر المبیّن العلیم الخبیر",
+          "pin": "BH00085",
+          "prefix_len": 6
+        },
+        {
+          "opening_raw": "هو الظّاهر الباهر العلیم الخبیر",
+          "pin": "BH00613",
+          "prefix_len": 3
+        },
+        {
+          "opening_raw": "هو الظّاهر الباهر العلیم الحکیم",
+          "pin": "BH01561",
+          "prefix_len": 3
+        }
+      ],
+      "incipit_query_tokens": [
+        "هو",
+        "الظاهر",
+        "الباهر",
+        "المبین",
+        "العلیم",
+        "الخبیر",
+        "یک",
+        "تجلی",
+        "از",
+        "تجلیات",
+        "اسم",
+        "کریم"
+      ],
+      "meta": {
+        "family": "BH00085",
+        "lang": "-",
+        "panel": "BH",
+        "paragraphs": 58,
+        "split": "1",
+        "unknown": "0",
+        "words": 4738
+      },
+      "pin": "BH00085",
+      "unique": true
+    },
+    "B": {
+      "best_prefix_len": 6,
+      "candidates": [
+        {
+          "opening_raw": "هو الظّاهر النّاطق المقتدر العلیم الحکیم",
+          "pin": "BH00018",
+          "prefix_len": 6
+        },
+        {
+          "opening_raw": "هو الظّاهر النّاطق العلیم الحکیم",
+          "pin": "BH00162",
+          "prefix_len": 3
+        },
+        {
+          "opening_raw": "هو الظّاهر النّاطق العلیم الحکیم",
+          "pin": "BH00365",
+          "prefix_len": 3
+        }
+      ],
+      "incipit_query_tokens": [
+        "هو",
+        "الظاهر",
+        "الناطق",
+        "المقتدر",
+        "العلیم",
+        "الحکیم",
+        "الحمد",
+        "لله",
+        "الذی",
+        "اظهر",
+        "بسلطانه",
+        "ما",
+        "اراد"
+      ],
+      "meta": {
+        "family": "BB00060",
+        "lang": "-",
+        "panel": "BH",
+        "paragraphs": 91,
+        "split": "0",
+        "unknown": "0",
+        "words": 8320
+      },
+      "pin": "BH00018",
+      "unique": true
+    }
+  },
+  "n_records_meta": 23220,
+  "packet": {
+    "arm_counts": {
+      "CAND": 145,
+      "INTACT": 12,
+      "INTACT-PERM": 12,
+      "PERM": 145
+    },
+    "matched_pool_size": 60,
+    "mean_char_len": {
+      "CAND": 32.39,
+      "INTACT": 22.5,
+      "INTACT-PERM": 22.5,
+      "PERM": 32.39
+    },
+    "n_cand_pairs_opening": 145,
+    "n_cards": 314,
+    "n_intact_pairs_opening": 12,
+    "window_length_w": 6
+  },
+  "settings": {
+    "alpha": 0.05,
+    "cand_corpus_cap": 40,
+    "intact_target": 12,
+    "pool_cap": 60,
+    "seed": 20261224,
+    "w_default": 6,
+    "w_variants": [
+      4,
+      6,
+      8
+    ]
+  },
+  "status": [
+    "power tables written",
+    "pass 1 complete: 23199 openings read",
+    "pass 2 complete: 62 records loaded in full",
+    "packet written: 314 cards"
+  ],
+  "verdict": {
+    "corpus_opening_cand_pairs": 145,
+    "corpus_power_moderate_effect(capped_n=50)": 0.921,
+    "focal_opening_windows": 24,
+    "focal_pilot_adequate": false,
+    "focal_power_moderate_effect": 0.574,
+    "min_n_for_80pct_moderate": 36,
+    "reading": "A pilot confined to the two Tablets is adequately powered only if focal_power_moderate_effect >= 0.80. Otherwise register the two Tablets as focal cases and draw the power-bearing sample from the matched pool under the same frozen rule, or report the two-Tablet result descriptively with this power limit stated. See method.md."
+  }
+}

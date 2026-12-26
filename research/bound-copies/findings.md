@@ -1,0 +1,40 @@
+# Several writings in one physical object
+
+**No additional directive met the frozen level-3 criterion.** Both readers found zero examples of two individually identified writings directed to go together in one physical object outside the calibration passage. They did find a reported packet of identified letters and other evidence about binding unidentified or broadly defined writings. Those kinds of material evidence help interpret BH00383 but do not establish how its two epistles should be read.
+
+## Screen and ratings
+
+Claude Code designed the frozen [protocol](book.md) and screen. All 27 invented checks passed; the anchor BH00383 ¶6 received both expected labels. Its family and BB00373 were excluded from the main screen. The input had 23,220 records, 148,545 paragraphs and 8,259,678 words after the rules' exclusions. No main-panel passage met the automatic joint_specified label after excluding the anchor, so no further main candidates required unblinded reading under the protocol. The screen located four joint_unlisted, ten object_only, and thirteen one_texts passages in the main panels; all were on cards. The actual 50 cards included those 27, 21 comparison items and two no-action cases. Other groups were sampled.
+
+Two fresh low-effort AI sessions (gpt-6.2-sol and gpt-6.1-sol) received the same 50 shuffled original-language cards with IDs and coding labels hidden. Both subsequently read the transmission cards. The custodian had seen item 1 in setup. These are separate AI readings with no independent human judgment or manuscript attestation.
+
+| Level | First | Second |
+|---|---:|---:|
+| 0 | 33 | 28 |
+| 1 | 12 | 16 |
+| 2 | 2 | 3 |
+| 3 | 0 | 0 |
+| R (reported) | 2 | 2 |
+| N (forbidden) | 1 | 1 |
+
+Exact level agreement was 44/50. The disagreements were L14, L16, L21, L34 and L42 (0/1 each), and L26 (1/2). Both chose level 2 on L39 and L45, R on L10 and L17, N on L24. Only level 3 answers the main question under the frozen rule. No level 3 was given by either reader. Thus in particular there were no level-3 paragraphs triggering the protocol's mandatory second-witness check. The following paragraphs were opened in full for substantive review. Secondary editions and independent correspondence were not verified.
+
+## The actual material practice
+
+- [BH00197 ¶33](https://portlandiator.github.io/PI_browser/?id=BH00197&paragraph=33&lang=original) (L17, R). The servant-narrator reports that a packet containing the most holy Tablet, a hidden circle, handwritten letters from the two Branches, two petitions of the servant for named recipients, and further letters were all sent in one envelope to the addressee. This is a particularly informative transmission record with identified contents. The shared object is an envelope; the constituents need not have formed one bound volume. PI lists BLIB Or15736.076 as the manuscript. No other witness to the dispatch was established. Read this alongside [BH00096 ¶63](https://portlandiator.github.io/PI_browser/?id=BH00096&paragraph=63&lang=original) (L24, N), where the servant says the reply to Áqá Mírzá Asadu'lláh and certain others would be sent the following week, because it was inadvisable to send all in one envelope. That is a contingent decision about postal grouping; it is not a general prohibition on binding.
+- [BB00268 ¶23](https://portlandiator.github.io/PI_browser/?id=BB00268&paragraph=23&lang=original) (L45, 2). A directional statement that what was revealed in the third year, associated with Fáṭimih and Ádhirbáyján, must be registered in that land in one book containing the four degrees. The body of writings is delimited by year, with no titles. PI attributes this to the Báb and lists Quddús and Mullá Ḥusayn as recipients, with MBA pp. 294–296 as the only publication and no manuscript recorded. The report warrants checking the surrounding programme, attribution and edition.
+- [BB00001 ¶546](https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=546&lang=original) (L26, 1/2). The Persian Bayán says the hidden Tablets are not permitted except to be bound and preserved in the most esteemed manner, contrasting the state of scattered Qur'ánic Tablets in mosque corners. The generic imperative is explicit; a single binding for individually identified writings is absent. The inventory lists many manuscripts, including INBA62, INBA24 and BN suppl. 1070, but their actual readings remain unverified.
+- [BH01307 ¶8](https://portlandiator.github.io/PI_browser/?id=BH01307&paragraph=8&lang=original) (L39, 2). A servant acknowledges the correspondent's report that certain Tablets for Indians were bound and sent with a mighty Tablet through Áqá ‘Abdu'l-Karím, and reports the Throne's approval. This is overtly retrospective, with no titles. The mighty accompanying Tablet's inclusion in the physical binding is unstated. The [transmission study](../transmission/findings.md) examines the source and the potential witnesses.
+- [BH00107 ¶35](https://portlandiator.github.io/PI_browser/?id=BH00107&paragraph=35&lang=original) (L10, R). The servant-narrator describes how sayings of prophets (Isaiah, Ezekiel, Solomon, David, Jeremiah, Zechariah and others) were assembled in one volume, much of it historical matter. Its Biblical context makes it evidence of how a collected book is described, with no instruction to bind newly revealed Tablets.
+
+The single AB joint_specified hit, outside the blind sample and primary authors, is [AB03091 ¶3](https://portlandiator.github.io/PI_browser/?id=AB03091&paragraph=3&lang=original). The direction is to calligraph, illuminate and bind one treatise every three months for Dreyfus to deliver to the public library, with specified important titles named as the expected series. The grammar does not require that the listed works all go in the same binding. This was checked unblinded.
+
+## What does “one” mean?
+
+Of thirteen one_texts cards, eleven had exact agreement in the respect field. Both described three as unity of subject (L08, L22, L28) and none as physical object. In particular, [BH00002 ¶20](https://portlandiator.github.io/PI_browser/?id=BH00002&paragraph=20&lang=original) (L22) calls Christ's two different statements one, in the context of manifestations of unity. [BH00005 ¶143](https://portlandiator.github.io/PI_browser/?id=BH00005&paragraph=143&lang=original) (L08) calls the saying about Caesar and the saying about God one to the discerning, with the explanation that if Caesar's due were not from God, Christ would have forbidden it. These are explicit analogies of conceptual or spiritual unity. The others are weaker examples (shared origin, standing, collective designation) and some simply have an incidental number. The disagreements on respect for L37 (subject/unstated) and L44 (other/subject) are preserved in the readings.
+
+The anchor itself [BH00383 ¶6](https://portlandiator.github.io/PI_browser/?id=BH00383&paragraph=6&lang=original) was reopened together with ¶¶5–7. It first advises Ḥaydar to travel toward Khá with wisdom, next says the two recipient-named epistles would be good to have with him, then says they are one and should be assembled in one volume, mentions other attractive and uplifting Tablets, and returns to the matter of wisdom and preservation. This explicitly establishes the physical direction and supports the proposed journey context. It does not state the exact respect in which they are one, name their titles or specify a joint reading operation. No additional original paragraph in this study establishes that sense. The screen misses unknown titles, cross-paragraph references and other unsearched formulae.
+
+Read BB00268 ¶23, BB00001 ¶546, BH01307 ¶8 and BH00197 ¶33 first, and BH00096 ¶63 for the negative dispatch decision. None verifies the actual completion of BH00383.
+
+Reproduce the ratings and counts offline with `python3 -B research/bound-copies/score.py`. Reproduce the screen on the pinned input with `python3 -B research/bound-copies/leaf.py .work/raw NEW_OUT` using a fresh output path. See [summary](summary.json), [labels](labels.csv), [reader one](first.psv), and [reader two](second.psv).

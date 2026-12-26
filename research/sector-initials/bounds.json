@@ -1,0 +1,501 @@
+{
+  "synthetic_checks": 5184,
+  "unrestricted_partitions": 125288932441604200,
+  "unit_boundaries": [
+    1,
+    5,
+    8,
+    10,
+    13,
+    16,
+    19,
+    22,
+    26,
+    30,
+    38,
+    41,
+    45,
+    48,
+    53,
+    56,
+    63,
+    69,
+    77
+  ],
+  "rings": {
+    "8": {
+      "written": {
+        "guided": {
+          "partitions": 1,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 9,
+          "missing": 0,
+          "missing_per_start": [
+            1,
+            0,
+            0,
+            1,
+            2,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            1
+          ]
+        }
+      },
+      "optimistic": {
+        "guided": {
+          "partitions": 1,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            5,
+            4,
+            5,
+            4,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            5,
+            4,
+            5,
+            4,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            5,
+            4,
+            5,
+            4,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 11,
+          "missing": 0,
+          "missing_per_start": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "9": {
+      "written": {
+        "guided": {
+          "partitions": 1,
+          "longest": 1,
+          "missing": 5,
+          "missing_per_start": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            6,
+            6,
+            5,
+            6,
+            6
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 1,
+          "missing": 5,
+          "missing_per_start": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            6,
+            6,
+            5,
+            6,
+            6
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 1,
+          "missing": 5,
+          "missing_per_start": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            6,
+            6,
+            5,
+            6,
+            6
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 5,
+          "missing": 3,
+          "missing_per_start": [
+            4,
+            4,
+            5,
+            5,
+            4,
+            5,
+            5,
+            5,
+            5,
+            4,
+            4,
+            3
+          ]
+        }
+      },
+      "optimistic": {
+        "guided": {
+          "partitions": 1,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            4,
+            4,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            4,
+            4,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 3,
+          "missing": 2,
+          "missing_per_start": [
+            4,
+            4,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3,
+            4
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 7,
+          "missing": 1,
+          "missing_per_start": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "10": {
+      "written": {
+        "guided": {
+          "partitions": 1,
+          "longest": 2,
+          "missing": 5,
+          "missing_per_start": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            7,
+            7,
+            6,
+            5
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            8,
+            8,
+            8,
+            8,
+            7,
+            6,
+            6,
+            6,
+            6,
+            6,
+            5,
+            4
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            8,
+            8,
+            8,
+            8,
+            7,
+            6,
+            6,
+            6,
+            6,
+            6,
+            5,
+            4
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 4,
+          "missing": 1,
+          "missing_per_start": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            1
+          ]
+        }
+      },
+      "optimistic": {
+        "guided": {
+          "partitions": 1,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            7,
+            6,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            4
+          ]
+        },
+        "one": {
+          "partitions": 229582512,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            7,
+            6,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            4
+          ]
+        },
+        "two": {
+          "partitions": 420897514950,
+          "longest": 2,
+          "missing": 4,
+          "missing_per_start": [
+            6,
+            5,
+            6,
+            7,
+            6,
+            5,
+            5,
+            5,
+            5,
+            6,
+            5,
+            4
+          ]
+        },
+        "all": {
+          "partitions": 125288932441604200,
+          "longest": 4,
+          "missing": 1,
+          "missing_per_start": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

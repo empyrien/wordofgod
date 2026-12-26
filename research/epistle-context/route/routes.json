@@ -1,0 +1,559 @@
+{
+  "numbered_nonempty": 11658,
+  "counts": {
+    "shahrud": {
+      "documents": 8,
+      "pins": [
+        "BH00014",
+        "BH00043",
+        "BH00065",
+        "BH00110",
+        "BH00253",
+        "BH00383",
+        "BH00393",
+        "BH01084"
+      ]
+    },
+    "sabzivar": {
+      "documents": 10,
+      "pins": [
+        "BH00056",
+        "BH00111",
+        "BH00219",
+        "BH00279",
+        "BH00340",
+        "BH00409",
+        "BH00534",
+        "BH01128",
+        "BH01340",
+        "BH01648"
+      ]
+    },
+    "khadra": {
+      "documents": 69,
+      "pins": null
+    },
+    "khurasan": {
+      "documents": 6,
+      "pins": [
+        "BH00005",
+        "BH00015",
+        "BH00100",
+        "BH00164",
+        "BH00956",
+        "BH01200"
+      ]
+    },
+    "mashhad": {
+      "documents": 126,
+      "pins": null
+    },
+    "kha": {
+      "documents": 76,
+      "pins": null
+    },
+    "volume": {
+      "documents": 6,
+      "pins": [
+        "BH00045",
+        "BH00107",
+        "BH00129",
+        "BH00202",
+        "BH00383",
+        "BH01084"
+      ]
+    },
+    "ashgabat": {
+      "documents": 32,
+      "pins": null
+    },
+    "shahrud+sabzivar": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra": {
+      "documents": 4,
+      "pins": [
+        "BH00043",
+        "BH00065",
+        "BH00110",
+        "BH00383"
+      ]
+    },
+    "shahrud+khurasan": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+mashhad": {
+      "documents": 2,
+      "pins": [
+        "BH00253",
+        "BH01084"
+      ]
+    },
+    "shahrud+kha": {
+      "documents": 3,
+      "pins": [
+        "BH00065",
+        "BH00383",
+        "BH01084"
+      ]
+    },
+    "shahrud+volume": {
+      "documents": 2,
+      "pins": [
+        "BH00383",
+        "BH01084"
+      ]
+    },
+    "shahrud+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+kha": {
+      "documents": 11,
+      "pins": [
+        "BH00008",
+        "BH00019",
+        "BH00065",
+        "BH00077",
+        "BH00102",
+        "BH00116",
+        "BH00124",
+        "BH00165",
+        "BH00191",
+        "BH00383",
+        "BH00462"
+      ]
+    },
+    "khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "mashhad+kha": {
+      "documents": 10,
+      "pins": [
+        "BH00008",
+        "BH00009",
+        "BH00048",
+        "BH00054",
+        "BH00063",
+        "BH00077",
+        "BH00117",
+        "BH00159",
+        "BH00319",
+        "BH01084"
+      ]
+    },
+    "kha+volume": {
+      "documents": 2,
+      "pins": [
+        "BH00383",
+        "BH01084"
+      ]
+    },
+    "kha+ashgabat": {
+      "documents": 3,
+      "pins": [
+        "BH00159",
+        "BH00165",
+        "BH04625"
+      ]
+    },
+    "shahrud+sabzivar+khadra": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khurasan": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+khurasan": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+kha": {
+      "documents": 2,
+      "pins": [
+        "BH00065",
+        "BH00383"
+      ]
+    },
+    "shahrud+khadra+volume": {
+      "documents": 1,
+      "pins": [
+        "BH00383"
+      ]
+    },
+    "shahrud+khadra+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+mashhad+kha": {
+      "documents": 1,
+      "pins": [
+        "BH01084"
+      ]
+    },
+    "shahrud+mashhad+volume": {
+      "documents": 1,
+      "pins": [
+        "BH01084"
+      ]
+    },
+    "shahrud+mashhad+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+kha+volume": {
+      "documents": 2,
+      "pins": [
+        "BH00383",
+        "BH01084"
+      ]
+    },
+    "shahrud+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khadra+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+mashhad+kha": {
+      "documents": 2,
+      "pins": [
+        "BH00008",
+        "BH00077"
+      ]
+    },
+    "khadra+kha+volume": {
+      "documents": 1,
+      "pins": [
+        "BH00383"
+      ]
+    },
+    "khadra+kha+ashgabat": {
+      "documents": 1,
+      "pins": [
+        "BH00165"
+      ]
+    },
+    "khurasan+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "khurasan+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "khurasan+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "mashhad+kha+volume": {
+      "documents": 1,
+      "pins": [
+        "BH01084"
+      ]
+    },
+    "mashhad+kha+ashgabat": {
+      "documents": 1,
+      "pins": [
+        "BH00159"
+      ]
+    },
+    "kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khadra+khurasan": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khadra+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khadra+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khadra+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khadra+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khurasan+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khurasan+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+khurasan+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+mashhad+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+mashhad+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+sabzivar+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+khurasan+mashhad": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+khurasan+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+khurasan+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+mashhad+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+mashhad+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+kha+volume": {
+      "documents": 1,
+      "pins": [
+        "BH00383"
+      ]
+    },
+    "shahrud+khadra+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khadra+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+mashhad+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+mashhad+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+khurasan+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+mashhad+kha+volume": {
+      "documents": 1,
+      "pins": [
+        "BH01084"
+      ]
+    },
+    "shahrud+mashhad+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+mashhad+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "shahrud+kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khadra+khurasan+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khadra+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khadra+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khadra+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khurasan+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khurasan+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+khurasan+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+mashhad+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+mashhad+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "sabzivar+kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+khurasan+mashhad+kha": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+khurasan+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+khurasan+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+mashhad+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+mashhad+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khadra+kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khurasan+mashhad+kha+volume": {
+      "documents": 0,
+      "pins": []
+    },
+    "khurasan+mashhad+kha+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "khurasan+kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    },
+    "mashhad+kha+volume+ashgabat": {
+      "documents": 0,
+      "pins": []
+    }
+  }
+}

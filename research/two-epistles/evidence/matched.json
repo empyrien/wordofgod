@@ -1,0 +1,121 @@
+{
+  "observed": {
+    "left": "BH00085",
+    "right": "BH00018",
+    "score": 4419.933042124896,
+    "positions": 17435,
+    "a": 2018,
+    "b": 1569,
+    "left_at": "19:110",
+    "right_at": "17:25",
+    "left_from": "19:24",
+    "right_to": "18:119",
+    "left_weight": 1410.6503850371887,
+    "across_weight": 22.951547255426668,
+    "right_weight": 2986.33110983228,
+    "seen_elsewhere": 1,
+    "left_words": 87,
+    "right_words": 180
+  },
+  "other_direction": {
+    "left": "BH00018",
+    "right": "BH00085",
+    "score": 3705.636493514524,
+    "positions": 18523,
+    "a": 1706,
+    "b": 3853,
+    "left_at": "18:77",
+    "right_at": "41:22",
+    "left_from": "17:23",
+    "right_to": "43:15",
+    "left_weight": 2347.257012531725,
+    "across_weight": 22.951547255426668,
+    "right_weight": 1335.427933727372,
+    "seen_elsewhere": 1,
+    "left_words": 140,
+    "right_words": 83
+  },
+  "evidence": {
+    "side_matches_length_pin_from_to_offset": {
+      "left": [
+        13,
+        "BH00111",
+        "47:30",
+        "47:42",
+        63
+      ],
+      "right": [
+        79,
+        "BH04461",
+        "3:5",
+        "4:48",
+        66
+      ]
+    },
+    "bridge_locations": [
+      [
+        "BH00270",
+        "6:33",
+        "6:34"
+      ]
+    ],
+    "twelve_word_shared_spans": []
+  },
+  "pools": {
+    "BH00085": [
+      "BH00064",
+      "BH00065",
+      "BH00068",
+      "BH00070",
+      "BH00074",
+      "BH00075",
+      "BH00077",
+      "BH00078",
+      "BH00079",
+      "BH00080",
+      "BH00082",
+      "BH00083",
+      "BH00086",
+      "BH00087",
+      "BH00088",
+      "BH00091",
+      "BH00092",
+      "BH00093",
+      "BH00094",
+      "BH00095",
+      "BH00096",
+      "BH00863",
+      "BH11870"
+    ],
+    "BH00018": [
+      "BH00016",
+      "BH00019",
+      "BH00024",
+      "BH00025",
+      "BH00027",
+      "BH01751",
+      "BH02753"
+    ]
+  },
+  "both": {
+    "total": 161,
+    "at_least": 57,
+    "tied": 0,
+    "same_position": 0,
+    "same_position_at_least": 0
+  },
+  "fixed_first": {
+    "total": 7,
+    "at_least": 2,
+    "tied": 0,
+    "same_position": 4,
+    "same_position_at_least": 0
+  },
+  "fixed_second": {
+    "total": 23,
+    "at_least": 12,
+    "tied": 0,
+    "same_position": 5,
+    "same_position_at_least": 4
+  }
+}

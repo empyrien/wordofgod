@@ -1,0 +1,188 @@
+{
+  "inputs_sha256": {
+    "catalog.csv": "af54663527ff1cfa5efbd140981f0780556754c38e5534fecd06562807df9f35",
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9"
+  },
+  "settings": {
+    "seed": 601,
+    "shuffles": 499,
+    "block": 8,
+    "max_gap": 3,
+    "late_line": 5,
+    "same_spots": 2,
+    "alpha": 0.01,
+    "min_openings": 20
+  },
+  "bh_catalogue": {
+    "found": {
+      "rows": 11907,
+      "Recipient": 9210,
+      "Manuscripts": 10318,
+      "Date": 8788,
+      "Title": 379
+    },
+    "expected_v6.01": {
+      "rows": 11907,
+      "Recipient": 9210,
+      "Manuscripts": 10318,
+      "Date": 8788,
+      "Title": 379
+    },
+    "agrees": true
+  },
+  "rows_by_prefix": {
+    "AB": 16435,
+    "BB": 686,
+    "BH": 11907
+  },
+  "repeated_pins": 0,
+  "pins_without_family_record": 5808,
+  "references": {
+    "address_without_shelf": 1,
+    "mixed_address": 1,
+    "no_address": 944,
+    "numbered": 797,
+    "page_range": 1318,
+    "page_start_only": 19927
+  },
+  "unread_shapes": {
+    "a.a9a9": 172,
+    "a9.9a9-9a9": 156,
+    "a_a9.9a9-9a9": 90,
+    "a.a.a.9 a9a": 67,
+    "a.a9a9a": 59,
+    "a_a9": 53,
+    "a_a9.9a9-9a9 (9)": 42,
+    "a.9a9a": 36,
+    "a_a": 34,
+    "a_a-a.9a9-9a9": 28,
+    "a.a9a9-9": 20,
+    "a9.9a9-9a9a": 19,
+    "a_9": 16,
+    "a a.a": 16,
+    "a_9a": 15,
+    "a9": 11,
+    "a_a 9a-9a": 9,
+    "a.a9-9": 8,
+    "a_a-a": 6,
+    "a_a9.9a9-9a9 (9)a": 5,
+    "a.9 a a a 9 a9": 5,
+    "a_a.9": 5,
+    "a_a9.9??": 5,
+    "a_a9.9?": 5,
+    "a_a9a": 4,
+    "a_a (?a9)": 4,
+    "a.a9.9.a9": 4,
+    "a.a9 a 9": 4,
+    "a.a9?": 4,
+    "a_a?a": 3,
+    "a a.9": 2,
+    "a9a": 2,
+    "a_a9.9a9-9a9a": 2,
+    "a_a9.9?9a": 2,
+    "a.a9": 2,
+    "a_a9.9?a": 2,
+    "a.9 a a a 9 a9a": 2,
+    "a_?": 2,
+    "a_a-a9": 1,
+    "a_a9-9": 1
+  },
+  "shelves": 407,
+  "census_totals": {
+    "slots": 21721,
+    "single_works": 20591,
+    "unordered_slots": 285,
+    "repeated_works": 305,
+    "true": 1379,
+    "index_only": 17467,
+    "warned": 729,
+    "not_scored_far": 39,
+    "not_scored_overlap": 13,
+    "not_scored_blocked": 1687,
+    "reason_gap": 38,
+    "reason_no_end": 17946,
+    "reason_letter": 38,
+    "reason_dotted": 602,
+    "reason_series": 97,
+    "reason_backward": 5,
+    "reason_fragment": 697,
+    "reason_note": 32
+  },
+  "names_with_variants": [],
+  "groups": {
+    "names": 399,
+    "copy4": 350,
+    "copy2": 312,
+    "largest_copy4": 12
+  },
+  "works_with_identity_warning": 2728,
+  "opportunities": 29435,
+  "openings_for_primary": 75,
+  "primary": {
+    "grouping": "copy4_context",
+    "neighbours": "true",
+    "comparison": "local",
+    "observed": 21,
+    "shuffled_mean": 7.8758,
+    "shuffled_max": 16,
+    "uniform_ceiling": "",
+    "p_one_sided": 0.002,
+    "primary": "yes"
+  },
+  "weakest_after_removing_one_group": {
+    "group": "INBA14",
+    "excess_without_it": 8.30060120240481
+  },
+  "verdict": "more repeated neighbours than the local shuffle",
+  "pair_tiers": {
+    "A": 14,
+    "B": 125,
+    "C": 64,
+    "D": 1080
+  },
+  "baseline_tiers": {
+    "-": 194,
+    "A": 1,
+    "B": 2,
+    "C": 1,
+    "D": 2
+  },
+  "distance_profile": [
+    {
+      "places_apart": 1,
+      "comparisons": 2358,
+      "adjoin_elsewhere": 642,
+      "share": 0.27226
+    },
+    {
+      "places_apart": 2,
+      "comparisons": 1943,
+      "adjoin_elsewhere": 210,
+      "share": 0.10808
+    },
+    {
+      "places_apart": 3,
+      "comparisons": 1627,
+      "adjoin_elsewhere": 103,
+      "share": 0.06331
+    },
+    {
+      "places_apart": 4,
+      "comparisons": 1404,
+      "adjoin_elsewhere": 100,
+      "share": 0.07123
+    },
+    {
+      "places_apart": 5,
+      "comparisons": 1320,
+      "adjoin_elsewhere": 100,
+      "share": 0.07576
+    },
+    {
+      "places_apart": 6,
+      "comparisons": 1215,
+      "adjoin_elsewhere": 72,
+      "share": 0.05926
+    }
+  ]
+}

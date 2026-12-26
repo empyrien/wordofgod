@@ -1,0 +1,99 @@
+{
+  "blocks": {
+    "actual": {
+      "A": 13,
+      "B": 7,
+      "eight": 1,
+      "inside": 0,
+      "n": 187,
+      "read": 3,
+      "six": 3,
+      "twelve": 0
+    },
+    "alternative": {
+      "A": 13,
+      "B": 5,
+      "eight": 0,
+      "inside": 0,
+      "n": 187,
+      "read": 4,
+      "six": 3,
+      "twelve": 0
+    },
+    "intact": {
+      "A": 16,
+      "B": 16,
+      "eight": 15,
+      "inside": 0,
+      "n": 16,
+      "read": 16,
+      "six": 15,
+      "twelve": 11
+    },
+    "planted": {
+      "A": 8,
+      "B": 7,
+      "eight": 6,
+      "inside": 7,
+      "n": 8,
+      "read": 8,
+      "six": 7,
+      "twelve": 1
+    },
+    "scrambled": {
+      "A": 3,
+      "B": 2,
+      "eight": 0,
+      "inside": 0,
+      "n": 16,
+      "read": 2,
+      "six": 2,
+      "twelve": 0
+    },
+    "shuffle": {
+      "A": 17,
+      "B": 9,
+      "eight": 0,
+      "inside": 0,
+      "n": 187,
+      "read": 5,
+      "six": 5,
+      "twelve": 0
+    }
+  },
+  "calibrated": true,
+  "family_sign_test": {
+    "BB_alternative": {
+      "losses": 3,
+      "meets_gate": false,
+      "n": 57,
+      "p": null,
+      "ties": 52,
+      "wins": 2
+    },
+    "BB_shuffle": {
+      "losses": 2,
+      "meets_gate": false,
+      "n": 57,
+      "p": null,
+      "ties": 53,
+      "wins": 2
+    },
+    "BH_alternative": {
+      "losses": 0,
+      "meets_gate": false,
+      "n": 83,
+      "p": null,
+      "ties": 82,
+      "wins": 1
+    },
+    "BH_shuffle": {
+      "losses": 3,
+      "meets_gate": false,
+      "n": 83,
+      "p": null,
+      "ties": 79,
+      "wins": 1
+    }
+  }
+}

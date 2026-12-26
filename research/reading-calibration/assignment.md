@@ -1,0 +1,3 @@
+# Reader assignment before generating cards
+
+Use the supplied seed `calibrate-pilot-1`. Request two separate Claude Code sessions for each K, M, R, T, V and W. Each receives just one deck. Keep unanswered items missing. If one or both sessions supply no marks, invite a fresh separate Sol reader per missing deck and report it. No substitutions for unfavourable votes. These are readings by AI models and similar answers from the same model are correlated. Use the frozen classification first. Report the concerns in [Arabic](ar.md) and [Persian](fa.md) alongside it. No claims about nineteenth-century vernacular or scriptural intent follow from the exercise.

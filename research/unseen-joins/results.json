@@ -1,0 +1,294 @@
+{
+ "version": "unseen-joins-v1",
+ "settings": {
+  "reference_splits": [
+   0,
+   2,
+   4
+  ],
+  "test_splits": [
+   1,
+   3
+  ],
+  "lengths": [
+   12,
+   10,
+   8
+  ],
+  "reference_works_per_word": 3,
+  "works_examined": 300,
+  "works_scored_at_most": 200,
+  "works_needed_for_scoring": 20,
+  "works_needed_for_sheets": 6,
+  "orders_drawn": 5000,
+  "orders_kept": 100,
+  "orders_needed": 20
+ },
+ "corpus": {
+  "families": 22942,
+  "records": 23220,
+  "records_with_mismatched_written_rows": 0,
+  "tokens": 8260110,
+  "tokens_outside_index": 0
+ },
+ "neighboring_pairs_under_test": [
+  {
+   "split": 1,
+   "author": "BB",
+   "language": "ar",
+   "pairs": 298891,
+   "not_in_any_other_work": 83696
+  },
+  {
+   "split": 1,
+   "author": "BB",
+   "language": "fa",
+   "pairs": 902,
+   "not_in_any_other_work": 370
+  },
+  {
+   "split": 1,
+   "author": "BH",
+   "language": "ar",
+   "pairs": 296804,
+   "not_in_any_other_work": 33339
+  },
+  {
+   "split": 1,
+   "author": "BH",
+   "language": "fa",
+   "pairs": 91012,
+   "not_in_any_other_work": 14595
+  },
+  {
+   "split": 3,
+   "author": "BB",
+   "language": "ar",
+   "pairs": 570261,
+   "not_in_any_other_work": 121665
+  },
+  {
+   "split": 3,
+   "author": "BB",
+   "language": "fa",
+   "pairs": 1855,
+   "not_in_any_other_work": 658
+  },
+  {
+   "split": 3,
+   "author": "BH",
+   "language": "ar",
+   "pairs": 310924,
+   "not_in_any_other_work": 32995
+  },
+  {
+   "split": 3,
+   "author": "BH",
+   "language": "fa",
+   "pairs": 131586,
+   "not_in_any_other_work": 23226
+  }
+ ],
+ "feasibility": {
+  "12": {
+   "works_examined": [
+    1,
+    1
+   ],
+   "usable_works": [
+    0,
+    0
+   ],
+   "passages_set_aside": {
+    "no separate donor work for every word": 2
+   },
+   "scoring": false,
+   "enough_for_sheets": false
+  },
+  "10": {
+   "works_examined": [
+    3,
+    3
+   ],
+   "usable_works": [
+    2,
+    0
+   ],
+   "passages_set_aside": {
+    "no separate donor work for every word": 6,
+    "too few comparable orders": 1
+   },
+   "scoring": false,
+   "enough_for_sheets": false
+  },
+  "8": {
+   "works_examined": [
+    27,
+    29
+   ],
+   "usable_works": [
+    8,
+    11
+   ],
+   "passages_set_aside": {
+    "no separate donor work for every word": 24,
+    "too few comparable orders": 44
+   },
+   "scoring": false,
+   "enough_for_sheets": true
+  }
+ },
+ "primary_length": null,
+ "scoring": null,
+ "sheets": {
+  "length": 8,
+  "sets": 16,
+  "cards": 32,
+  "authors_and_languages": {
+   "BB ar": 4,
+   "BH ar": 2,
+   "BH fa": 10
+  },
+  "median_adjacent_gap": 1.5,
+  "largest_adjacent_gap": 555,
+  "passes_and_95_percent_interval": [
+   [
+    0,
+    0.0,
+    0.206
+   ],
+   [
+    1,
+    0.002,
+    0.302
+   ],
+   [
+    2,
+    0.016,
+    0.383
+   ],
+   [
+    3,
+    0.04,
+    0.456
+   ],
+   [
+    4,
+    0.073,
+    0.524
+   ],
+   [
+    5,
+    0.11,
+    0.587
+   ],
+   [
+    6,
+    0.152,
+    0.646
+   ],
+   [
+    7,
+    0.198,
+    0.701
+   ],
+   [
+    8,
+    0.247,
+    0.753
+   ],
+   [
+    9,
+    0.299,
+    0.802
+   ],
+   [
+    10,
+    0.354,
+    0.848
+   ],
+   [
+    11,
+    0.413,
+    0.89
+   ],
+   [
+    12,
+    0.476,
+    0.927
+   ],
+   [
+    13,
+    0.544,
+    0.96
+   ],
+   [
+    14,
+    0.617,
+    0.984
+   ],
+   [
+    15,
+    0.698,
+    0.998
+   ],
+   [
+    16,
+    0.794,
+    1.0
+   ]
+  ],
+  "differing_pairs_and_wins_needed": [
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    10,
+    9
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    14,
+    12
+   ],
+   [
+    15,
+    12
+   ],
+   [
+    16,
+    13
+   ]
+  ]
+ },
+ "joins_rechecked": 763,
+ "measure": {
+  "blocks": 394339,
+  "entries_counted": 2882
+ },
+ "scoring_note": "Too few usable works. No score is reported."
+}
