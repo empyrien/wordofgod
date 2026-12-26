@@ -23587,5 +23587,555 @@
         "assessment": "inconclusive"
       }
     ]
+  },
+  {
+    "title": "How much of the Tablet belongs with the letter?",
+    "note": "The ends of a quotation were set from the report, then compared with separate headings and endings in handwritten collections.",
+    "rows": [
+      {
+        "test": "Where does the Tablet for the friends of Sháhrúd end?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md",
+        "outcome": "Both ends found",
+        "observation": "Both collections preserve the continuation after the blessing and stop at the predicted praise.",
+        "significance": "Source comparison",
+        "statistic": "41 paragraphs, 2,782 prepared words in the inventory.",
+        "prior": "Separate copies were known. Positions fixed before comparison.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Is the continuation exactly 1,000 words across copies?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-extension/counts.md",
+        "outcome": "Count varies",
+        "observation": "The same endpoints give different totals under explicit tokenization and collation rules.",
+        "significance": "Descriptive",
+        "statistic": "1,000 in the inventory, 989 and 997 runs in the transcriptions after allowing for the note.",
+        "prior": "Count fixed from the first transcription before comparison.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "scope": "BH00043 after the blessing at paragraph 58 through the close at 77, counted in the inventory and INBA 15 and 26 without the collation note."
+      },
+      {
+        "test": "Do report markers locate other separately headed passages?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md",
+        "outcome": "Nine more",
+        "observation": "Nine distinct passages in six reports survived inspection. An invocation also exposed an incorrect endpoint.",
+        "significance": "Small dependent series",
+        "statistic": "Six source volumes in the first general screen.",
+        "prior": "Discovery screen separate from the first example.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the same test transfer to nineteen more volumes?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-extension/README.md",
+        "outcome": "Four more",
+        "observation": "Four additional texts already had catalogue entries. No shifted placement passed the screen.",
+        "significance": "Too few discordant families for the planned test",
+        "statistic": "Four separate settings across 19 further files.",
+        "prior": "Frozen predictions for 780 passages.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do the references under BH00042 point to its own ‘Alí address?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/catalogue-note.md",
+        "outcome": "Different address",
+        "observation": "Two locators fit the address at BH00040 paragraphs 91–92 better.",
+        "significance": "Catalogue check",
+        "statistic": "Two related copies. A correction is for the catalogue editor to review.",
+        "prior": "Follow-up on the separately headed works.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "identity",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can a missing item be supplied by manuscript proximity?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/order-recovery/README.md",
+        "outcome": "Both rules missed",
+        "observation": "The middle item in the report follows both of its neighbours in the manuscript.",
+        "significance": "One eligible triple",
+        "statistic": "Pages 6, 13 and 7 in reporting order.",
+        "prior": "Item selected before the ranker saw its location.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "scope": "Only the single INBA 23 triple with BH04450 and BH04091 visible. Nearest three and strictly intervening page rules."
+      }
+    ]
+  },
+  {
+    "title": "What can two epistles in one volume tell us?",
+    "note": "An instruction about two named recipients prompted a check of the preceding letter, a further manuscript and an actual reading across the proposed pair.",
+    "rows": [
+      {
+        "test": "Does the preceding letter connect the same region and a volume?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md",
+        "outcome": "Yes, identity open",
+        "observation": "BH01084 and BH00383 each mention the land of Khá and one volume in a single paragraph.",
+        "significance": "Exploratory lookup",
+        "statistic": "Two of 11,658 nonempty numbered BH records have both expressions.",
+        "prior": "A clue noticed in the context before counting.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the National Archives copy corroborate the instruction?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md",
+        "outcome": "Section absent",
+        "observation": "The continuation on page 172 resumes in paragraph 12. The page omits the instruction.",
+        "significance": "Possible extract",
+        "statistic": "673 prepared words across the gap, 2,458 normalized letters.",
+        "prior": "Additional source check.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "inconclusive"
+      },
+      {
+        "test": "Can the proposed two works yield an additional sentence?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/two-epistles/findings.md",
+        "outcome": "Rejected",
+        "observation": "Two masked readers both rejected the focus passage. The primary sensitivity test also failed.",
+        "significance": "Exploratory audit",
+        "statistic": "57 of 161 matched pairs ranked at least as high.",
+        "prior": "Follow-up after revising a failed calibration.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "word-pointers",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can another letter date the earlier custody instruction?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/custody/findings.md",
+        "outcome": "Order unknown",
+        "observation": "Eight letters for the same recipient remain unordered relative to the target.",
+        "significance": "Missing chronological information",
+        "statistic": "No dated identification.",
+        "prior": "Candidate screen with catalogue checks.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Does the short prayer always end at the titles?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md",
+        "outcome": "Two endings",
+        "observation": "An identical opening through the titles is followed by two additional petitions in another setting.",
+        "significance": "Direct textual comparison",
+        "statistic": "444 normalized letters shared, 84 additional words.",
+        "prior": "The inventory already identifies an extract.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does another independent report determine which wording came first?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/study-pause/findings.md",
+        "outcome": "Open",
+        "observation": "The specified search found no earlier independent prayer witness or adequate paired comparison for the Tablet of Wisdom.",
+        "significance": "Limited coverage",
+        "statistic": "Independent word and letter screens gave no qualifying first prayer window.",
+        "prior": "Reassessment of earlier proposals.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "inconclusive"
+      }
+    ]
+  },
+  {
+    "title": "Finding differences between copies without assuming an ending",
+    "note": "Two directions were checked. Search for words present only in the companion file, then predict exact short readings before comparing with those files.",
+    "rows": [
+      {
+        "test": "Does a whole-document similarity cutoff hide genuine additions?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md",
+        "outcome": "Yes on controlled insertions",
+        "observation": "The local search also detects notes, movement and repetitions. Reading the pages is essential.",
+        "significance": "Artificial controls",
+        "statistic": "Eight of eight inserted spans found, two survived the earlier whole-item requirement.",
+        "prior": "Designed after a critique of the earlier screen.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "How often does a copy have an extra stretch between matching sides?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md",
+        "outcome": "Several candidates",
+        "observation": "In 33 typed documents, 17 locations survived the rarity and coverage checks.",
+        "significance": "Source discovery",
+        "statistic": "44 rows at 41 places, 31 exact rows and 13 allowing a small substitution.",
+        "prior": "Local method set before searching. Ranking fixed after seeing locations.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can a repeated prayer ending reproduce a shorter version exactly?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md",
+        "outcome": "Yes",
+        "observation": "The same two titles occur twice in INBA 42. The additional petition asks for the good of every world.",
+        "significance": "One manuscript with its transcription",
+        "statistic": "Removing 150 of 493 local letters leaves the 343-letter reading exactly.",
+        "prior": "Found in the open comparison. Direction of change unknown.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the letter to Amín have a second dated closing?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/amin.md",
+        "outcome": "Located",
+        "observation": "The later date was where predicted. Distinct index entries received only partial support.",
+        "significance": "Related collections",
+        "statistic": "An earlier closing between paragraphs 24 and 25, with a possible postscript later.",
+        "prior": "First date seen. Later manuscript location and index check specified next.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Is the second Tablet to Yúsuf longer in the authoritative electronic edition?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md",
+        "outcome": "Shorter there",
+        "observation": "Paragraph 18 agrees with the short inventory reading. INBA 38 has a different description of resurrection.",
+        "significance": "Source variant",
+        "statistic": "Diagnostic match with 20 more complete words and a boundary difference.",
+        "prior": "Exploratory comparison.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can repeated final words predict an exact short reading?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md",
+        "outcome": "Four typed locations",
+        "observation": "Handwriting retains the substance at every one. Three locations are outside the earlier hosts.",
+        "significance": "Dependent comparisons",
+        "statistic": "Six hits among 9,800 opportunities with both sides present, zero among 9,515 shifted opportunities.",
+        "prior": "Ordered prediction digest frozen before searching in reverse.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do the same predictions work in sixteen more volumes?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md",
+        "outcome": "Apparent hits confounded",
+        "observation": "One work accounts for all Bahá’u’lláh hits. The Báb has 33 successful predictions in each arm.",
+        "significance": "Concentrated repeats",
+        "statistic": "64 vs 29 sites in one prayer, 14 vs 13 sites across five families for the Báb.",
+        "prior": "Additional files selected by catalogue coverage.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Is the extra counsel to Yúsuf in a printed edition?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/yusuf.md",
+        "outcome": "Yes",
+        "observation": "The word sequence is missing from both inventory snapshots. Print and two equivalent online texts have it.",
+        "significance": "Direct comparison",
+        "statistic": "The largest consecutive difference spans 66 letters. The next largest spans three.",
+        "prior": "The sentence was already published.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      }
+    ]
+  },
+  {
+    "title": "A recurring passage in the Báb’s commentary on ‘Aṣr",
+    "note": "Numbered headings distinguish two occurrences. Word distances are measured separately from the positions of the references to realms.",
+    "rows": [
+      {
+        "test": "Is the shared passage sometimes present only at letter 67?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md",
+        "outcome": "Reverse of prediction",
+        "observation": "The single-occurrence copy, INBA 40, retains it under 68 only.",
+        "significance": "Specified first comparison",
+        "statistic": "Two copies have both and one has the later occurrence only.",
+        "prior": "Prediction after the computational match and before the full collation.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "scope": "BB00010, labelled sections 67 and 68 only, compared in INBA 14, 40 and 69. The forecast required one copy retaining only the occurrence in 67."
+      },
+      {
+        "test": "Do the starts remain 342 words apart?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md",
+        "outcome": "No",
+        "observation": "The electronic counts agree at 76 words per passage. The two portions differ by five normalized letter edits.",
+        "significance": "Observed spacing varies",
+        "statistic": "342, 343 and 340 between starts.",
+        "prior": "Exploratory numerical observation.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "stated-numbers",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can the realms and headings locate the later passage in two further images?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md",
+        "outcome": "Position supported",
+        "observation": "The later passage precedes Násút after the fourth reference, followed later by heading 69.",
+        "significance": "Image checks, ancestry unknown",
+        "statistic": "Two further reproductions.",
+        "prior": "Second prediction committed before opening them.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the form before the word for land predict the presence of both closings?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md",
+        "outcome": "Not established",
+        "observation": "The Michigan reading is compatible. The second reproduction is unclear.",
+        "significance": "Image ambiguity",
+        "statistic": "One provisional reading, one unclassified.",
+        "prior": "Conditional prediction before the extra images.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "letter-paths",
+        "assessment": "inconclusive"
+      },
+      {
+        "test": "Is there a 450-word omission in the Book of Names?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md",
+        "outcome": "No evidence",
+        "observation": "Parallel prayer language permits the same join across different invocations.",
+        "significance": "Image and text check",
+        "statistic": "Two end hits and one displaced hit in INBA 58.",
+        "prior": "Follow-up from the second search.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      }
+    ]
+  },
+  {
+    "title": "A correspondence in two arrangements",
+    "note": "The short letter gives notices of Tablets. The long record often gives the words of the addresses. Ordered comparisons retain both and avoid assigning priority.",
+    "rows": [
+      {
+        "test": "Does the shorter handwriting give notices without the full addresses?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "Yes",
+        "observation": "Eight addressed units in the longer presentation account for 2,213 tokens. Shorter pages contain notices instead.",
+        "significance": "Direct page check",
+        "statistic": "20,512 letters between endpoints in the transcription, 28,331 in the inventory.",
+        "prior": "Notices seen in the short typed file before checking images.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does any additional address appear on its own?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "One known item recovered",
+        "observation": "One further address turned up three times in volume 84. The relationships are already represented in the catalogue.",
+        "significance": "Full passage search",
+        "statistic": "One of seven after excluding the known INBA 51 case, across 48 additional typed volumes.",
+        "prior": "Units and threshold set before looking for separate copies.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can a collection preserve the order of two distinct additional addresses?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "Too few",
+        "observation": "No further volume yielded two different qualifying units.",
+        "significance": "No eligible pair",
+        "statistic": "0 paired outcomes.",
+        "prior": "Order test fixed in advance.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Does a reply inserted at each notice explain the longer arrangement?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "Insufficient",
+        "observation": "The Ḥusayn address precedes Aḥmad, while the notice follows him. The short source also has an explicit dual outside the addresses.",
+        "significance": "Grammar and manuscript comparison",
+        "statistic": "Two forms of the correspondence. Priority unknown.",
+        "prior": "Explanatory comparison after inspecting the locations.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can five petition terms identify a separately filed response without its name?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "Yes with adjusted forms",
+        "observation": "BH03388 alone covers all five. Its order differs. The fixed vocabulary works in two of three typed copies.",
+        "significance": "Known-answer diagnostic",
+        "statistic": "One match among 11,658 other BH records. No hits with only the Persian forms.",
+        "prior": "Terms and span chosen with the reply in view. Already grouped by the inventory.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do other petition lists supply a fresh trial?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md",
+        "outcome": "No qualifying list",
+        "observation": "After removing the known family, no paragraph met the fixed request syntax and vocabulary.",
+        "significance": "Not testable",
+        "statistic": "Zero tests. No probability calculated.",
+        "prior": "Transfer rules committed before the scan.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "not-testable"
+      }
+    ]
+  },
+  {
+    "title": "Where continuation rules broke down",
+    "note": "Independent proposals received separate checks. Readers and controls were tested before claiming intelligible continuations.",
+    "rows": [
+      {
+        "test": "Can instructions about the page establish a reading order?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/page-directions/literal.md",
+        "outcome": "Only locally",
+        "observation": "Readers agreed on five sequences involving specific activities or objects.",
+        "significance": "Masked AI review",
+        "statistic": "15 agreed literal readings among 112 selected windows.",
+        "prior": "Follow-up to the earlier material screen.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Do distinctive phrases mark a dependable return to a prior thought?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-seams/findings.md",
+        "outcome": "No support",
+        "observation": "The main comparison ran in the opposite direction and the stricter check found no reliable practice.",
+        "significance": "Separate development and reserved panels",
+        "statistic": "581 and 421 families in the first comparison.",
+        "prior": "Preplanned test and a more demanding follow-up.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can a third record independently continue an unmarked passage?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/unmarked-copies/findings.md",
+        "outcome": "No full example",
+        "observation": "No eligible family had the proposed third copy under the fixed conditions.",
+        "significance": "Small sample",
+        "statistic": "0 of 13. Planted checks recovered 51 of 52 genuine joins and zero wrong joins.",
+        "prior": "Known examples held apart.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does a dispatch identify the next item in a manuscript?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-covers/findings.md",
+        "outcome": "No direction",
+        "observation": "Equal numbers of forward-only and backward-only families. One synthetic control also failed.",
+        "significance": "Development stop",
+        "statistic": "Three versus three among 204 families.",
+        "prior": "No holdout claim.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "manuscript-layout",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does the next part of a quotation answer a question?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/quotation-stops/findings.md",
+        "outcome": "Calibration failed",
+        "observation": "The test could not reliably detect cases in which relevant material had been planted.",
+        "significance": "Sensitivity failure",
+        "statistic": "Mean relative rank 0.556 on 875 planted examples. Required 0.65.",
+        "prior": "Development only.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "inconclusive"
+      },
+      {
+        "test": "Do answers to questions about named works appear later?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/questions-by-date/findings.md",
+        "outcome": "Indeterminate",
+        "observation": "Repairing date parsing did not produce matched comparisons.",
+        "significance": "No eligible sets",
+        "statistic": "0 dated matched sets, including firm-date sensitivity check.",
+        "prior": "Independent rerun after date repair.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Are there enough repeat-recitation commands for the proposed comparison?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/recitation-review/findings.md",
+        "outcome": "No",
+        "observation": "No clear instances qualified in the development material.",
+        "significance": "Insufficient examples",
+        "statistic": "0 eligible repeat commands. The known example was kept separate.",
+        "prior": "Development test only.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "word-pointers",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Do litany columns generate a connected sequence?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/litany-columns/findings.md",
+        "outcome": "Reader control failed",
+        "observation": "Too many foreign continuations passed. The column results were left ungraded.",
+        "significance": "Sensitivity failure",
+        "statistic": "24 columns among 96 cards, including 48 controls.",
+        "prior": "Masked target outcomes left closed.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "word-pointers",
+        "assessment": "inconclusive"
+      }
+    ]
+  },
+  {
+    "title": "Can a language test tell exchanged endings apart?",
+    "note": "Each trial compares two original joins with both exchanges of their endings. Ties count half. Gap and immediate panels have different matched examples.",
+    "rows": [
+      {
+        "test": "Can a model distinguish the original Arabic pair of joins?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md",
+        "outcome": "Replicated",
+        "observation": "Both reserved panels exceeded the predeclared lower-bound requirement.",
+        "significance": "Calibration for paired choices",
+        "statistic": "71.32% of 523 trials and 72.33% of 533. Lower bounds 66.90% and 68.02%.",
+        "prior": "Held comparisons with a separate audit.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "observed"
+      },
+      {
+        "test": "Does the Arabic advantage persist across a gap?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md",
+        "outcome": "No comparable advantage",
+        "observation": "The matched exchanges with 24 words missing are much closer to chance.",
+        "significance": "Different trial panels",
+        "statistic": "52.22% of 608 and 50.41% of 604.",
+        "prior": "Specified gap comparison.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does Persian pass the same immediate-join check twice?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md",
+        "outcome": "Replication missed",
+        "observation": "The second panel declined. Its lower bound was below the required 55%.",
+        "significance": "Held-out calibration",
+        "statistic": "63.89% of 306 and 59.16% of 322. Second lower bound 53.02%.",
+        "prior": "Same scoring rule.",
+        "attribution": "Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.",
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "scope": "Immediate Persian swaps in the two reserved panels under the fixed lower-bound rule. This does not exclude other Persian reading tests."
+      }
+    ]
   }
 ]

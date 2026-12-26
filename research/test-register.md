@@ -11725,3 +11725,283 @@ Two language checks from the parallel studies. The source dependence in the firs
 - **No accepted candidate and weak sensitivity.** No reader marked any of 24 focal or 121 other groups connected. None of the same-word permutations passed either.
 - **Statistical significance** · Sensitivity gate failed. 7 of 12 intact positives against 9 required. No significance test.
 - **Previously known?** An exploratory test of the inventory divisions of two selected writings and 40 others.. Codex and Claude Code, December 2026. Reader judgments are from AI sessions. See the linked report for coverage and independence limits.
+
+## How much of the Tablet belongs with the letter?
+
+The ends of a quotation were set from the report, then compared with separate headings and endings in handwritten collections.
+
+### [Where does the Tablet for the friends of Sháhrúd end?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md)
+
+- **Both ends found.** Both collections preserve the continuation after the blessing and stop at the predicted praise.
+- **Statistical significance** · Source comparison. 41 paragraphs, 2,782 prepared words in the inventory.
+- **Previously known?** Separate copies were known. Positions fixed before comparison.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Is the continuation exactly 1,000 words across copies?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-extension/counts.md)
+
+- **Count varies.** The same endpoints give different totals under explicit tokenization and collation rules.
+- **Statistical significance** · Descriptive. 1,000 in the inventory, 989 and 997 runs in the transcriptions after allowing for the note.
+- **Previously known?** Count fixed from the first transcription before comparison.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do report markers locate other separately headed passages?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md)
+
+- **Nine more.** Nine distinct passages in six reports survived inspection. An invocation also exposed an incorrect endpoint.
+- **Statistical significance** · Small dependent series. Six source volumes in the first general screen.
+- **Previously known?** Discovery screen separate from the first example.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the same test transfer to nineteen more volumes?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-extension/README.md)
+
+- **Four more.** Four additional texts already had catalogue entries. No shifted placement passed the screen.
+- **Statistical significance** · Too few discordant families for the planned test. Four separate settings across 19 further files.
+- **Previously known?** Frozen predictions for 780 passages.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do the references under BH00042 point to its own ‘Alí address?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/catalogue-note.md)
+
+- **Different address.** Two locators fit the address at BH00040 paragraphs 91–92 better.
+- **Statistical significance** · Catalogue check. Two related copies. A correction is for the catalogue editor to review.
+- **Previously known?** Follow-up on the separately headed works.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can a missing item be supplied by manuscript proximity?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/order-recovery/README.md)
+
+- **Both rules missed.** The middle item in the report follows both of its neighbours in the manuscript.
+- **Statistical significance** · One eligible triple. Pages 6, 13 and 7 in reporting order.
+- **Previously known?** Item selected before the ranker saw its location.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## What can two epistles in one volume tell us?
+
+An instruction about two named recipients prompted a check of the preceding letter, a further manuscript and an actual reading across the proposed pair.
+
+### [Does the preceding letter connect the same region and a volume?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md)
+
+- **Yes, identity open.** BH01084 and BH00383 each mention the land of Khá and one volume in a single paragraph.
+- **Statistical significance** · Exploratory lookup. Two of 11,658 nonempty numbered BH records have both expressions.
+- **Previously known?** A clue noticed in the context before counting.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the National Archives copy corroborate the instruction?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md)
+
+- **Section absent.** The continuation on page 172 resumes in paragraph 12. The page omits the instruction.
+- **Statistical significance** · Possible extract. 673 prepared words across the gap, 2,458 normalized letters.
+- **Previously known?** Additional source check.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can the proposed two works yield an additional sentence?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/two-epistles/findings.md)
+
+- **Rejected.** Two masked readers both rejected the focus passage. The primary sensitivity test also failed.
+- **Statistical significance** · Exploratory audit. 57 of 161 matched pairs ranked at least as high.
+- **Previously known?** Follow-up after revising a failed calibration.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can another letter date the earlier custody instruction?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/custody/findings.md)
+
+- **Order unknown.** Eight letters for the same recipient remain unordered relative to the target.
+- **Statistical significance** · Missing chronological information. No dated identification.
+- **Previously known?** Candidate screen with catalogue checks.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the short prayer always end at the titles?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md)
+
+- **Two endings.** An identical opening through the titles is followed by two additional petitions in another setting.
+- **Statistical significance** · Direct textual comparison. 444 normalized letters shared, 84 additional words.
+- **Previously known?** The inventory already identifies an extract.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does another independent report determine which wording came first?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/study-pause/findings.md)
+
+- **Open.** The specified search found no earlier independent prayer witness or adequate paired comparison for the Tablet of Wisdom.
+- **Statistical significance** · Limited coverage. Independent word and letter screens gave no qualifying first prayer window.
+- **Previously known?** Reassessment of earlier proposals.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## Finding differences between copies without assuming an ending
+
+Two directions were checked. Search for words present only in the companion file, then predict exact short readings before comparing with those files.
+
+### [Does a whole-document similarity cutoff hide genuine additions?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md)
+
+- **Yes on controlled insertions.** The local search also detects notes, movement and repetitions. Reading the pages is essential.
+- **Statistical significance** · Artificial controls. Eight of eight inserted spans found, two survived the earlier whole-item requirement.
+- **Previously known?** Designed after a critique of the earlier screen.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [How often does a copy have an extra stretch between matching sides?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md)
+
+- **Several candidates.** In 33 typed documents, 17 locations survived the rarity and coverage checks.
+- **Statistical significance** · Source discovery. 44 rows at 41 places, 31 exact rows and 13 allowing a small substitution.
+- **Previously known?** Local method set before searching. Ranking fixed after seeing locations.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can a repeated prayer ending reproduce a shorter version exactly?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md)
+
+- **Yes.** The same two titles occur twice in INBA 42. The additional petition asks for the good of every world.
+- **Statistical significance** · One manuscript with its transcription. Removing 150 of 493 local letters leaves the 343-letter reading exactly.
+- **Previously known?** Found in the open comparison. Direction of change unknown.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the letter to Amín have a second dated closing?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/amin.md)
+
+- **Located.** The later date was where predicted. Distinct index entries received only partial support.
+- **Statistical significance** · Related collections. An earlier closing between paragraphs 24 and 25, with a possible postscript later.
+- **Previously known?** First date seen. Later manuscript location and index check specified next.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Is the second Tablet to Yúsuf longer in the authoritative electronic edition?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md)
+
+- **Shorter there.** Paragraph 18 agrees with the short inventory reading. INBA 38 has a different description of resurrection.
+- **Statistical significance** · Source variant. Diagnostic match with 20 more complete words and a boundary difference.
+- **Previously known?** Exploratory comparison.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can repeated final words predict an exact short reading?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md)
+
+- **Four typed locations.** Handwriting retains the substance at every one. Three locations are outside the earlier hosts.
+- **Statistical significance** · Dependent comparisons. Six hits among 9,800 opportunities with both sides present, zero among 9,515 shifted opportunities.
+- **Previously known?** Ordered prediction digest frozen before searching in reverse.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do the same predictions work in sixteen more volumes?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md)
+
+- **Apparent hits confounded.** One work accounts for all Bahá’u’lláh hits. The Báb has 33 successful predictions in each arm.
+- **Statistical significance** · Concentrated repeats. 64 vs 29 sites in one prayer, 14 vs 13 sites across five families for the Báb.
+- **Previously known?** Additional files selected by catalogue coverage.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Is the extra counsel to Yúsuf in a printed edition?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/yusuf.md)
+
+- **Yes.** The word sequence is missing from both inventory snapshots. Print and two equivalent online texts have it.
+- **Statistical significance** · Direct comparison. The largest consecutive difference spans 66 letters. The next largest spans three.
+- **Previously known?** The sentence was already published.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## A recurring passage in the Báb’s commentary on ‘Aṣr
+
+Numbered headings distinguish two occurrences. Word distances are measured separately from the positions of the references to realms.
+
+### [Is the shared passage sometimes present only at letter 67?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md)
+
+- **Reverse of prediction.** The single-occurrence copy, INBA 40, retains it under 68 only.
+- **Statistical significance** · Specified first comparison. Two copies have both and one has the later occurrence only.
+- **Previously known?** Prediction after the computational match and before the full collation.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do the starts remain 342 words apart?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md)
+
+- **No.** The electronic counts agree at 76 words per passage. The two portions differ by five normalized letter edits.
+- **Statistical significance** · Observed spacing varies. 342, 343 and 340 between starts.
+- **Previously known?** Exploratory numerical observation.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can the realms and headings locate the later passage in two further images?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md)
+
+- **Position supported.** The later passage precedes Násút after the fourth reference, followed later by heading 69.
+- **Statistical significance** · Image checks, ancestry unknown. Two further reproductions.
+- **Previously known?** Second prediction committed before opening them.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the form before the word for land predict the presence of both closings?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md)
+
+- **Not established.** The Michigan reading is compatible. The second reproduction is unclear.
+- **Statistical significance** · Image ambiguity. One provisional reading, one unclassified.
+- **Previously known?** Conditional prediction before the extra images.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Is there a 450-word omission in the Book of Names?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/README.md)
+
+- **No evidence.** Parallel prayer language permits the same join across different invocations.
+- **Statistical significance** · Image and text check. Two end hits and one displaced hit in INBA 58.
+- **Previously known?** Follow-up from the second search.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## A correspondence in two arrangements
+
+The short letter gives notices of Tablets. The long record often gives the words of the addresses. Ordered comparisons retain both and avoid assigning priority.
+
+### [Does the shorter handwriting give notices without the full addresses?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **Yes.** Eight addressed units in the longer presentation account for 2,213 tokens. Shorter pages contain notices instead.
+- **Statistical significance** · Direct page check. 20,512 letters between endpoints in the transcription, 28,331 in the inventory.
+- **Previously known?** Notices seen in the short typed file before checking images.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does any additional address appear on its own?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **One known item recovered.** One further address turned up three times in volume 84. The relationships are already represented in the catalogue.
+- **Statistical significance** · Full passage search. One of seven after excluding the known INBA 51 case, across 48 additional typed volumes.
+- **Previously known?** Units and threshold set before looking for separate copies.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can a collection preserve the order of two distinct additional addresses?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **Too few.** No further volume yielded two different qualifying units.
+- **Statistical significance** · No eligible pair. 0 paired outcomes.
+- **Previously known?** Order test fixed in advance.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does a reply inserted at each notice explain the longer arrangement?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **Insufficient.** The Ḥusayn address precedes Aḥmad, while the notice follows him. The short source also has an explicit dual outside the addresses.
+- **Statistical significance** · Grammar and manuscript comparison. Two forms of the correspondence. Priority unknown.
+- **Previously known?** Explanatory comparison after inspecting the locations.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can five petition terms identify a separately filed response without its name?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **Yes with adjusted forms.** BH03388 alone covers all five. Its order differs. The fixed vocabulary works in two of three typed copies.
+- **Statistical significance** · Known-answer diagnostic. One match among 11,658 other BH records. No hits with only the Persian forms.
+- **Previously known?** Terms and span chosen with the reply in view. Already grouped by the inventory.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do other petition lists supply a fresh trial?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md)
+
+- **No qualifying list.** After removing the known family, no paragraph met the fixed request syntax and vocabulary.
+- **Statistical significance** · Not testable. Zero tests. No probability calculated.
+- **Previously known?** Transfer rules committed before the scan.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## Where continuation rules broke down
+
+Independent proposals received separate checks. Readers and controls were tested before claiming intelligible continuations.
+
+### [Can instructions about the page establish a reading order?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/page-directions/literal.md)
+
+- **Only locally.** Readers agreed on five sequences involving specific activities or objects.
+- **Statistical significance** · Masked AI review. 15 agreed literal readings among 112 selected windows.
+- **Previously known?** Follow-up to the earlier material screen.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do distinctive phrases mark a dependable return to a prior thought?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-seams/findings.md)
+
+- **No support.** The main comparison ran in the opposite direction and the stricter check found no reliable practice.
+- **Statistical significance** · Separate development and reserved panels. 581 and 421 families in the first comparison.
+- **Previously known?** Preplanned test and a more demanding follow-up.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Can a third record independently continue an unmarked passage?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/unmarked-copies/findings.md)
+
+- **No full example.** No eligible family had the proposed third copy under the fixed conditions.
+- **Statistical significance** · Small sample. 0 of 13. Planted checks recovered 51 of 52 genuine joins and zero wrong joins.
+- **Previously known?** Known examples held apart.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does a dispatch identify the next item in a manuscript?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-covers/findings.md)
+
+- **No direction.** Equal numbers of forward-only and backward-only families. One synthetic control also failed.
+- **Statistical significance** · Development stop. Three versus three among 204 families.
+- **Previously known?** No holdout claim.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the next part of a quotation answer a question?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/quotation-stops/findings.md)
+
+- **Calibration failed.** The test could not reliably detect cases in which relevant material had been planted.
+- **Statistical significance** · Sensitivity failure. Mean relative rank 0.556 on 875 planted examples. Required 0.65.
+- **Previously known?** Development only.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do answers to questions about named works appear later?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/questions-by-date/findings.md)
+
+- **Indeterminate.** Repairing date parsing did not produce matched comparisons.
+- **Statistical significance** · No eligible sets. 0 dated matched sets, including firm-date sensitivity check.
+- **Previously known?** Independent rerun after date repair.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Are there enough repeat-recitation commands for the proposed comparison?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/recitation-review/findings.md)
+
+- **No.** No clear instances qualified in the development material.
+- **Statistical significance** · Insufficient examples. 0 eligible repeat commands. The known example was kept separate.
+- **Previously known?** Development test only.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Do litany columns generate a connected sequence?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/litany-columns/findings.md)
+
+- **Reader control failed.** Too many foreign continuations passed. The column results were left ungraded.
+- **Statistical significance** · Sensitivity failure. 24 columns among 96 cards, including 48 controls.
+- **Previously known?** Masked target outcomes left closed.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+## Can a language test tell exchanged endings apart?
+
+Each trial compares two original joins with both exchanges of their endings. Ties count half. Gap and immediate panels have different matched examples.
+
+### [Can a model distinguish the original Arabic pair of joins?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md)
+
+- **Replicated.** Both reserved panels exceeded the predeclared lower-bound requirement.
+- **Statistical significance** · Calibration for paired choices. 71.32% of 523 trials and 72.33% of 533. Lower bounds 66.90% and 68.02%.
+- **Previously known?** Held comparisons with a separate audit.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does the Arabic advantage persist across a gap?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md)
+
+- **No comparable advantage.** The matched exchanges with 24 words missing are much closer to chance.
+- **Statistical significance** · Different trial panels. 52.22% of 608 and 50.41% of 604.
+- **Previously known?** Specified gap comparison.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.
+
+### [Does Persian pass the same immediate-join check twice?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md)
+
+- **Replication missed.** The second panel declined. Its lower bound was below the required 55%.
+- **Statistical significance** · Held-out calibration. 63.89% of 306 and 59.16% of 322. Second lower bound 53.02%.
+- **Previously known?** Same scoring rule.. Codex with Claude Code, December 2026. Readers were AI sessions. See the report for source and independence limits.

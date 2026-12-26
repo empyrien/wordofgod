@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**288 series · 1,789 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**295 series · 1,831 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 213 |
-| No reliable support | 556 |
-| Inconclusive | 253 |
-| Could not test | 95 |
+| Exact prediction missed | 217 |
+| No reliable support | 565 |
+| Inconclusive | 258 |
+| Could not test | 100 |
 | Reported only | 5 |
-| Observed | 667 |
+| Observed | 686 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -81,6 +81,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [285](../test-register.md#do-radial-letters-select-the-outer-prayer) | 4 | The known name alignment is recovered. Two other rings cannot give eight consecutive matches even with arbitrary cuts and doubtful letters free. | [285.1](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) |
 | [286](../test-register.md#two-separated-verses-appear-together-on-one-page) | 3 | Both lines of BB00675 have precise locations in three versions of the Jaljalūtiyya. The second line has important variants. Why these two, and whether the instruction below refers to them, remain open. | [286.1](https://github.com/empyrien/wordofgod/blob/9cca28072f43804c7ad2560dd5071fac57a36d5e/research/two-verses/README.md) |
 | [287](../test-register.md#which-two-epistles-should-be-gathered-together) | 3 | One 1892 copy gives the two candidates matching headings on pp. 59 and 90. Another work also answers the question. Paragraph breaks vary dramatically across two editions with the same normalized wording. | [287.1](https://github.com/empyrien/wordofgod/blob/86866951b4d0e553849d2c17650afd00855bec38/research/one-volume/README.md) |
+| [292](../test-register.md#a-recurring-passage-in-the-bábs-commentary-on-aṣr) | 5 | The later occurrence lies between the fourth and fifth references in two further scans. The initial prediction about the earlier occurrence and an exact spacing of 342 failed. | [292.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/return-of-titles/asr.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -123,6 +124,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [266](../test-register.md#the-seven-signs-and-earlier-readings-of-divine-unity) | 3 | A Tayyibi treatise reads the signs as five words and explicitly compares them with the four-word testimony divided into seven written pieces. | [266.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/reading-the-signs/README.md) |
 | [268](../test-register.md#eight-bearers-and-the-number-of-bahá) | 4 | In the Kitáb-i-Badí‘, Bahá’u’lláh equates eight with the value of Bahá without hamza. | [268.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/eight-bearers/README.md) |
 | [270](../test-register.md#the-seven-stages-of-action-recognition-and-existence) | 3 | The only complete action order in the Bahá’u’lláh panel occurs in Khádim’s letter and in a tradition it quotes. | [270.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/orders-of-being/README.md) |
+| [290](../test-register.md#what-can-two-epistles-in-one-volume-tell-us) | 6 | A plausible group of letters survives. The wording does not uniquely identify the two and both readers rejected a proposed join. | [290.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/epistle-context/README.md) |
 
 ## Which arithmetic and tables can we reconstruct?
 
@@ -237,6 +239,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [265](../test-register.md#when-parallel-wording-predicts-a-missing-phrase) | 3 | Browne’s 1892 transcription matches the predicted two words in paragraph 12. In paragraph 9 a different witness expands the short clause with a different repeated expression. | [265.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/the-third-clause/README.md) |
 | [271](../test-register.md#two-dialogues-and-two-titles) | 3 | Only the two known place dialogues pass the complete question-and-reply and sensory continuation checks. Only the known reversed title pair survives the title search. | [271.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) |
 | [272](../test-register.md#the-missing-nineteenth-name) | 2 | Princeton includes the predicted nineteenth name. Berlin lacks it and has a different, possibly canceled entry. | [272.2](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) |
+| [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) | 6 | The predicted Sháhrúd passage continues for about a thousand words after a blessing. Thirteen more passages had separate settings. The precise counts depend on the copy. | [289.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/manuscript-units/README.md) |
+| [291](../test-register.md#finding-differences-between-copies-without-assuming-an-ending) | 8 | A prayer has an extra petition in one copy, and the Tablet of Yúsuf contains a printed instruction absent from the digital record. Four predicted skips were confined to typed files. | [291.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/long-additions/README.md) |
+| [293](../test-register.md#a-correspondence-in-two-arrangements) | 6 | Five requests uniquely fit a known separate reply with a chosen vocabulary. The same letter also changes the placement of one address and a reference to two people. A fresh transfer test had no eligible lists. | [293.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -261,6 +266,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [267](../test-register.md#what-one-record-per-family-leaves-out) | 6 | A representative per family removes 196,350 distinct seven-word strings and had omitted the known Kitáb-i-Badí‘ explanation of eight. | [267.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/all-records/README.md) |
 | [275](../test-register.md#long-selections-and-real-prose-controls) | 10 | Inserting real prose won 391 of 416 searches across long texts. No original 38-word reading showed a reliable advantage over reordered directions. | [275.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/wide.md) |
 | [288](../test-register.md#when-an-opening-sounds-right) | 2 | The continuation exposed a convincing artificial opening. A fixed sequence of paragraph endings had no connected readings and the reading procedure also missed some real prose. | [288.1](https://github.com/empyrien/wordofgod/blob/2bb30936eb1948ca8a4efc39b0551d5157a56be1/research/phrase-joins/README.md) |
+| [295](../test-register.md#can-a-language-test-tell-exchanged-endings-apart) | 3 | Immediate Arabic joins beat the fixed accuracy threshold twice. A gap of 24 words removes that advantage. Persian missed replication. These rates cannot certify a single sentence. | [295.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/swapped-endings/audit.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -332,6 +338,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [280](../test-register.md#addressing-letters-and-reading-the-enclosing-word) | 6 | Two of 158 letter-addressed continuations and one reordered comparison passed initially. None sustained six additional words. Other occurrences of the opening word supplied no confirmed stopping rule. | [280.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/land.md) |
 | [282](../test-register.md#do-separated-additions-make-a-second-reading) | 5 | The selection makes an answer appear to rise. Two of 21 originals and two reversals passed both marked joins. No receiving passage of Bahá’u’lláh gave a fourth gap. | [282.1](https://github.com/empyrien/wordofgod/blob/4269dd396c6d2b21d7da101ed401fffd10ad520c/research/inserted-words/README.md) |
 | [283](../test-register.md#can-alternate-clauses-be-read-on-their-own) | 2 | Nine works qualified before checking shared words. Four remained. The 360 intervals in the longest match separate the 361 already catalogued entries in the Summary. | [283.1](https://github.com/empyrien/wordofgod/blob/59f5568dada26056127880baca867a5f02e9ee8a/research/paired-leaves/README.md) |
+| [294](../test-register.md#where-continuation-rules-broke-down) | 8 | Literal instructions were confined to specified acts or objects. None of the wider rules passed the necessary continuation, comparison and sensitivity checks. | [294.1](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/page-directions/literal.md) |
 
 ## Scope and updates
 
