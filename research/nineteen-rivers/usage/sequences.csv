@@ -1,0 +1,1185 @@
+n,source,id,table,form,kind,direction,first,last,size,distinct,certain,p,i,q,j,positions
+1,inventory,BB00004,Paris,plain,nearest,1,3,5,3,3,1,128,21,128,27,7928 7931 7934
+2,inventory,BB00004,Paris,plain,nearest,1,4,6,3,3,1,314,17,314,29,19541 19545 19553
+3,inventory,BB00004,Paris,trim,nearest,-1,11,9,3,3,1,37,33,37,75,1343 1384 1385
+4,inventory,BB00004,Paris,trim,nearest,1,3,5,3,3,1,128,21,128,27,7928 7931 7934
+5,inventory,BB00004,Paris,trim,nearest,1,4,6,3,3,1,314,17,314,29,19541 19545 19553
+6,inventory,BB00005,Paris,plain,nearest,1,5,7,3,3,1,15,86,16,55,610 639 665
+7,inventory,BB00005,Paris,plain,nearest,1,3,7,5,5,1,285,36,285,48,17628 17631 17634 17637 17640
+8,inventory,BB00005,Paris,plain,nearest,1,3,5,3,3,1,493,88,493,100,31512 31518 31524
+9,inventory,BB00005,Paris,plain,nearest,-1,3,1,3,3,1,582,26,583,14,37232 37255 37256
+10,inventory,BB00005,Paris,plain,nearest,1,3,8,6,6,1,603,40,603,71,38534 38541 38547 38553 38559 38565
+11,inventory,BB00005,Paris,plain,nearest,1,3,8,6,6,1,752,19,752,79,47928 47940 47952 47964 47976 47988
+12,inventory,BB00005,Paris,trim,nearest,1,5,7,3,3,1,15,86,16,55,610 639 665
+13,inventory,BB00005,Paris,trim,nearest,1,3,7,5,5,1,285,36,285,48,17628 17631 17634 17637 17640
+14,inventory,BB00005,Paris,trim,nearest,1,3,5,3,3,1,493,88,493,100,31512 31518 31524
+15,inventory,BB00005,Paris,trim,nearest,-1,3,1,3,3,1,582,26,583,14,37232 37255 37256
+16,inventory,BB00005,Paris,trim,nearest,1,3,8,6,6,1,603,40,603,71,38534 38541 38547 38553 38559 38565
+17,inventory,BB00005,Paris,trim,nearest,1,3,8,6,6,1,752,19,752,79,47928 47940 47952 47964 47976 47988
+18,inventory,BB00005,summary,plain,nearest,1,9,11,3,3,1,15,86,16,55,610 639 665
+19,inventory,BB00005,summary,plain,nearest,1,9,11,3,3,1,285,42,285,48,17634 17637 17640
+20,inventory,BB00005,summary,plain,nearest,1,9,11,3,3,1,603,53,603,65,38547 38553 38559
+21,inventory,BB00005,summary,plain,nearest,1,9,11,3,3,1,752,43,752,67,47952 47964 47976
+22,inventory,BB00005,summary,trim,nearest,1,9,11,3,3,1,15,86,16,55,610 639 665
+23,inventory,BB00005,summary,trim,nearest,1,9,11,3,3,1,285,42,285,48,17634 17637 17640
+24,inventory,BB00005,summary,trim,nearest,1,9,11,3,3,1,603,53,603,65,38547 38553 38559
+25,inventory,BB00005,summary,trim,nearest,1,9,11,3,3,1,752,43,752,67,47952 47964 47976
+26,inventory,BB00019,Paris,trim,nearest,-1,11,9,3,3,1,176,24,177,21,10922 10937 10944
+27,inventory,BB00152,Paris,trim,nearest,1,8,10,3,3,1,1,4,2,32,4 19 36
+28,inventory,BH00071,Paris,trim,nearest,1,11,13,3,3,1,56,73,56,76,4877 4879 4880
+29,inventory,BH00166,Paris,trim,nearest,1,10,12,3,3,1,14,3,15,39,1102 1141 1142
+30,inventory,BH00772,Paris,trim,nearest,1,10,12,3,3,1,8,66,8,95,612 640 641
+31,inventory,BH01458,Paris,trim,nearest,1,10,13,4,4,1,3,47,4,21,147 200 221 222
+32,inventory,BH02347,Paris,trim,nearest,1,10,12,3,3,1,2,6,2,36,12 41 42
+33,inventory,BH03109,Paris,trim,nearest,1,10,12,3,3,1,9,32,11,8,209 221 280
+34,inventory,BH03413,Paris,trim,nearest,-1,12,10,3,3,1,3,103,4,41,205 234 246
+35,inventory,BH03636,Paris,plain,nearest,1,12,14,3,3,1,98,77,98,132,6828 6829 6883
+36,inventory,BH03636,summary,trim,nearest,1,8,10,3,3,1,98,102,98,112,6853 6854 6863
+37,inventory,BH03673,Paris,trim,nearest,1,11,13,3,3,1,3,20,3,96,67 142 143
+38,inventory,BH03953,Paris,trim,nearest,1,11,13,3,3,1,4,51,5,42,195 237 238
+39,inventory,BH04237,Paris,trim,nearest,1,10,12,3,3,1,2,16,2,31,21 35 36
+40,inventory,BH04847,Paris,plain,nearest,1,10,12,3,3,1,4,38,4,53,154 168 169
+41,inventory,BH04847,Paris,trim,nearest,1,10,12,3,3,1,4,38,4,53,154 168 169
+42,inventory,BH04850,Paris,trim,nearest,1,10,12,3,3,1,3,32,4,54,66 123 124
+43,inventory,BH05375,Paris,plain,nearest,1,9,11,3,3,1,3,32,4,9,138 156 160
+44,inventory,BH05375,Paris,trim,nearest,1,9,11,3,3,1,3,32,4,9,138 156 160
+45,inventory,BH05654,Paris,trim,nearest,1,10,13,4,4,1,3,44,3,81,124 139 160 161
+46,inventory,BH06948,Paris,trim,nearest,-1,12,10,3,3,1,1,42,4,18,42 122 128
+47,inventory,BH08369,Paris,trim,nearest,1,10,12,3,3,1,1,87,1,97,87 96 97
+48,inventory,BH11130,Paris,trim,nearest,1,10,13,4,4,1,23,39,26,35,2140 2236 2274 2275
+49,inventory,BH11130,Paris,trim,nearest,1,11,13,3,3,1,40,17,42,16,3317 3474 3475
+50,inventory,BB00166,Paris,trim,nearest,1,9,11,3,3,1,29,48,30,32,1039 1050 1072
+51,inventory,BH00004,Paris,trim,nearest,1,10,12,3,3,1,682,4,683,12,70907 70919 70920
+52,inventory,BH00004,Paris,trim,nearest,1,10,13,4,4,1,729,50,729,65,76418 76430 76432 76433
+53,inventory,BH00004,Paris,trim,nearest,1,11,13,3,3,1,757,90,757,95,79492 79496 79497
+54,inventory,BH00004,Paris,trim,nearest,1,10,12,3,3,1,788,6,788,42,82467 82502 82503
+55,inventory,BH00159,Paris,trim,nearest,1,10,12,3,3,1,30,8,31,3,2198 2202 2212
+56,inventory,BH00289,Paris,trim,nearest,-1,11,9,3,3,1,22,124,23,23,1553 1562 1577
+57,inventory,BH00428,Paris,trim,nearest,1,10,12,3,3,1,1,4,2,9,4 13 14
+58,inventory,BH00452,summary,trim,nearest,1,8,10,3,3,1,25,28,26,22,1534 1535 1557
+59,inventory,BH00828,Paris,trim,nearest,1,12,14,3,3,1,2,36,3,9,43 44 53
+60,inventory,BH00833,Paris,trim,nearest,1,10,12,3,3,1,17,16,17,123,606 712 713
+61,inventory,BH01052,Paris,plain,nearest,1,10,12,3,3,1,9,22,9,39,543 559 560
+62,inventory,BH01052,Paris,trim,nearest,1,10,12,3,3,1,9,22,9,39,543 559 560
+63,inventory,BH01107,Paris,trim,nearest,1,10,12,3,3,1,14,31,14,54,640 662 663
+64,inventory,BH01192,Paris,trim,nearest,-1,12,10,3,3,1,2,112,4,31,114 131 163
+65,inventory,BH01600,Paris,trim,nearest,-1,6,4,3,3,1,8,27,9,6,401 434 435
+66,inventory,BH01790,Paris,trim,nearest,1,10,12,3,3,1,2,46,2,75,49 57 78
+67,inventory,BH02512,Paris,trim,nearest,1,10,12,3,3,1,3,29,3,39,135 144 145
+68,inventory,BH02817,Paris,plain,nearest,1,9,11,3,3,1,3,73,4,22,146 158 174
+69,inventory,BH03189,Paris,plain,nearest,1,10,12,3,3,1,2,49,3,43,54 100 101
+70,inventory,BH04042,Paris,trim,nearest,1,10,13,4,4,1,5,69,6,31,193 214 225 226
+71,inventory,BH04465,Paris,trim,nearest,1,10,12,3,3,1,4,46,4,54,192 199 200
+72,inventory,BH06124,Paris,trim,nearest,1,11,13,3,3,1,5,22,5,26,142 145 146
+73,inventory,BH06749,Paris,plain,nearest,1,12,14,3,3,1,2,30,2,34,33 34 37
+74,inventory,BH06749,Paris,trim,nearest,1,12,14,3,3,1,2,30,2,34,33 34 37
+75,inventory,BH07150,Paris,trim,nearest,1,12,14,3,3,1,1,3,2,10,3 4 14
+76,inventory,BH08797,Paris,trim,nearest,-1,13,11,3,3,1,2,26,3,56,31 51 107
+77,inventory,BH08900,Paris,trim,nearest,1,10,12,3,3,1,2,8,2,22,10 23 24
+78,inventory,BH08977,Paris,trim,nearest,-1,13,11,3,3,1,2,39,3,29,42 57 71
+79,inventory,BH10406,Paris,trim,nearest,1,10,12,3,3,1,2,9,2,28,13 31 32
+80,inventory,BH11705,Paris,trim,nearest,1,10,12,3,3,1,5,30,5,43,246 258 259
+81,inventory,BB00009,Paris,plain,nearest,1,11,13,3,3,1,30,55,30,90,1420 1454 1455
+82,inventory,BB00009,Paris,plain,nearest,-1,12,10,3,3,1,151,96,155,27,7669 7725 7846
+83,inventory,BB00009,Paris,plain,nearest,1,10,12,3,3,1,206,12,206,34,10342 10344 10364
+84,inventory,BB00009,Paris,trim,nearest,1,11,13,3,3,1,30,55,30,90,1420 1454 1455
+85,inventory,BB00009,Paris,trim,nearest,-1,10,8,3,3,1,94,114,95,4,4299 4300 4304
+86,inventory,BB00009,Paris,trim,nearest,1,10,12,3,3,1,206,12,206,34,10342 10344 10364
+87,inventory,BB00009,Paris,trim,nearest,-1,10,8,3,3,1,568,24,569,4,32322 32333 32399
+88,inventory,BB00029,Paris,trim,nearest,1,8,10,3,3,1,1,4,8,32,4 373 406
+89,inventory,BB00104,Paris,trim,nearest,-1,12,10,3,3,1,3,46,6,6,127 230 237
+90,inventory,BB00335,summary,plain,nearest,1,5,10,6,6,1,8,39,8,59,386 390 394 398 402 406
+91,inventory,BB00335,summary,trim,nearest,1,5,10,6,6,1,8,39,8,59,386 390 394 398 402 406
+92,inventory,BH00063,Paris,trim,nearest,1,11,13,3,3,1,18,39,19,15,1273 1288 1289
+93,inventory,BH00063,summary,trim,nearest,1,7,9,3,3,1,62,6,62,11,4382 4386 4387
+94,inventory,BH00101,Paris,trim,nearest,1,10,12,3,3,1,23,5,25,3,2063 2181 2189
+95,inventory,BH00101,summary,trim,nearest,-1,30,28,3,3,1,42,78,42,90,3424 3431 3436
+96,inventory,BH00417,Paris,trim,nearest,1,10,12,3,3,1,26,57,26,64,1434 1440 1441
+97,inventory,BH00468,Paris,plain,nearest,1,10,12,3,3,1,4,43,6,27,200 245 273
+98,inventory,BH00702,Paris,trim,nearest,1,10,12,3,3,1,8,46,8,57,317 327 328
+99,inventory,BH01002,Paris,trim,nearest,1,10,12,3,3,1,4,18,4,26,162 169 170
+100,inventory,BH01015,Paris,trim,nearest,1,10,12,3,3,1,9,127,9,138,772 782 783
+101,inventory,BH01352,Paris,trim,nearest,1,10,13,4,4,1,10,97,10,146,565 608 613 614
+102,inventory,BH01516,summary,trim,nearest,-1,30,28,3,3,1,4,83,5,44,260 288 304
+103,inventory,BH01666,Paris,trim,nearest,1,10,13,4,4,1,5,38,6,20,268 292 312 313
+104,inventory,BH02522,Paris,trim,nearest,1,10,12,3,3,1,1,4,3,44,4 8 53
+105,inventory,BH02919,Paris,trim,nearest,1,10,12,3,3,1,3,43,3,57,86 99 100
+106,inventory,BH03487,Paris,trim,nearest,1,10,12,3,3,1,3,18,3,28,42 51 52
+107,inventory,BH03487,Paris,trim,nearest,1,10,12,3,3,1,3,52,4,43,76 147 149
+108,inventory,BH03659,summary,trim,nearest,1,28,30,3,3,1,2,25,3,17,30 42 66
+109,inventory,BH04330,Paris,trim,nearest,1,10,12,3,3,1,2,57,3,24,65 83 108
+110,inventory,BH04743,Paris,trim,nearest,-1,13,11,3,3,1,5,12,6,4,179 183 195
+111,inventory,BH05194,summary,trim,nearest,-1,30,28,3,3,1,4,2,5,16,67 104 120
+112,inventory,BH05545,Paris,trim,nearest,1,10,12,3,3,1,2,51,2,63,69 80 81
+113,inventory,BH06127,Paris,trim,nearest,1,11,13,3,3,1,1,79,1,102,79 101 102
+114,inventory,BH10341,Paris,trim,nearest,1,10,12,3,3,1,2,65,2,72,69 75 76
+115,inventory,AB00259,Paris,plain,nearest,1,10,12,3,3,1,8,20,8,36,580 595 596
+116,inventory,AB00259,Paris,trim,nearest,1,10,12,3,3,1,8,20,8,36,580 595 596
+117,inventory,AB00518,Paris,plain,nearest,1,90,92,3,3,1,1,18,2,76,18 96 180
+118,inventory,AB00518,Paris,trim,nearest,1,90,92,3,3,1,1,18,2,76,18 96 180
+119,inventory,AB07694,Paris,plain,nearest,-1,11,9,3,3,1,1,3,4,9,3 216 226
+120,inventory,AB07694,Paris,trim,nearest,-1,11,9,3,3,1,1,3,4,9,3 216 226
+121,inventory,BB00128,Paris,plain,nearest,-1,12,10,3,3,1,2,90,3,27,94 127 171
+122,inventory,BB00128,summary,trim,nearest,-1,30,28,3,3,1,72,3,81,2,1465 1480 1484
+123,inventory,BH00018,Paris,trim,nearest,1,12,14,3,3,1,1,5,2,12,5 6 18
+124,inventory,BH00055,Paris,trim,nearest,-1,11,9,3,3,1,30,77,33,39,2927 2939 3144
+125,inventory,BH00058,Paris,trim,nearest,1,10,12,3,3,1,71,29,72,21,4615 4647 4649
+126,inventory,BH00061,Paris,plain,nearest,1,10,12,3,3,1,20,39,21,33,1767 1806 1807
+127,inventory,BH00061,Paris,trim,nearest,1,10,12,3,3,1,20,39,21,33,1767 1806 1807
+128,inventory,BH00061,Paris,trim,nearest,1,10,12,3,3,1,31,5,31,27,2998 3019 3020
+129,inventory,BH00061,Paris,trim,nearest,1,10,12,3,3,1,40,76,40,86,4075 4083 4085
+130,inventory,BH00074,Paris,trim,nearest,-1,12,10,3,3,1,53,41,54,57,4844 4866 4909
+131,inventory,BH00087,summary,trim,nearest,-1,30,28,3,3,1,15,130,20,58,1115 1250 1330
+132,inventory,BH00127,summary,trim,nearest,1,8,10,3,3,1,27,19,27,38,2048 2049 2067
+133,inventory,BH00183,Paris,trim,nearest,1,10,12,3,3,1,3,58,4,3,121 124 125
+134,inventory,BH00208,Paris,trim,nearest,1,10,12,3,3,1,3,71,6,23,189 281 291
+135,inventory,BH00259,Paris,trim,nearest,1,10,12,3,3,1,17,24,17,27,1597 1599 1600
+136,inventory,BH00310,Paris,trim,nearest,1,10,13,4,4,1,18,4,20,96,1325 1489 1585 1586
+137,inventory,BH00351,Paris,trim,nearest,1,12,14,3,3,1,21,48,23,24,1056 1057 1088
+138,inventory,BH00360,Paris,trim,nearest,1,10,12,3,3,1,26,71,26,79,1370 1377 1378
+139,inventory,BH00598,Paris,trim,same,1,11,13,3,3,1,16,111,16,113,1272 1273 1274
+140,inventory,BH00598,Paris,trim,nearest,1,11,13,3,3,1,16,111,16,113,1272 1273 1274
+141,inventory,BH00657,Paris,trim,nearest,1,10,12,3,3,1,14,29,15,23,478 512 513
+142,inventory,BH00971,Paris,trim,nearest,1,12,14,3,3,1,2,20,2,31,25 26 36
+143,inventory,BH01391,Paris,trim,nearest,1,10,12,3,3,1,4,38,5,55,172 234 235
+144,inventory,BH01574,Paris,trim,nearest,1,10,12,3,3,1,4,22,4,47,316 338 341
+145,inventory,BH01671,Paris,trim,nearest,-1,12,10,3,3,1,5,51,6,33,342 367 375
+146,inventory,BH02050,Paris,trim,nearest,1,10,12,3,3,1,5,34,5,43,348 356 357
+147,inventory,BH02050,Paris,trim,nearest,-1,12,10,3,3,1,5,43,6,51,357 373 408
+148,inventory,BH02155,Paris,trim,nearest,1,10,12,3,3,1,5,43,6,20,161 168 189
+149,inventory,BH02740,Paris,plain,nearest,1,12,14,3,3,1,4,59,5,28,221 222 250
+150,inventory,BH02740,Paris,trim,nearest,1,12,14,3,3,1,4,59,5,28,221 222 250
+151,inventory,BH02935,Paris,trim,nearest,1,10,12,3,3,1,2,28,2,46,35 52 53
+152,inventory,BH03077,Paris,plain,nearest,1,10,12,3,3,1,8,24,8,33,275 283 284
+153,inventory,BH03077,Paris,trim,nearest,1,10,12,3,3,1,8,24,8,33,275 283 284
+154,inventory,BH03190,Paris,trim,nearest,1,10,12,3,3,1,6,51,7,43,186 230 231
+155,inventory,BH03260,Paris,trim,nearest,1,11,13,3,3,1,9,54,10,30,222 252 253
+156,inventory,BH03671,Paris,trim,nearest,1,12,14,3,3,1,1,3,2,28,3 4 32
+157,inventory,BH04065,Paris,trim,nearest,1,10,12,3,3,1,7,4,7,26,204 225 226
+158,inventory,BH05728,Paris,trim,nearest,1,10,12,3,3,1,3,24,3,38,66 79 80
+159,inventory,BH08346,Paris,trim,nearest,1,12,14,3,3,1,1,17,3,25,17 18 66
+160,inventory,AB02616,Paris,plain,nearest,1,10,12,3,3,1,3,3,3,57,175 228 229
+161,inventory,AB02616,Paris,trim,nearest,1,10,12,3,3,1,3,3,3,57,175 228 229
+162,inventory,BB00284,Paris,plain,nearest,-1,12,10,3,3,1,4,52,8,21,169 309 330
+163,inventory,BB00284,Paris,trim,nearest,-1,12,10,3,3,1,4,52,8,21,169 309 330
+164,inventory,BH00038,Paris,plain,nearest,1,10,12,3,3,1,7,13,7,29,362 377 378
+165,inventory,BH00038,Paris,trim,nearest,1,10,12,3,3,1,7,13,7,29,362 377 378
+166,inventory,BH00099,Paris,trim,nearest,1,11,13,3,3,1,36,202,39,20,2855 2939 2940
+167,inventory,BH00099,summary,trim,nearest,1,28,30,3,3,1,13,9,14,53,629 646 700
+168,inventory,BH00110,Paris,trim,nearest,1,10,12,3,3,1,31,111,32,26,2650 2654 2681
+169,inventory,BH00116,Paris,trim,nearest,1,11,13,3,3,1,21,66,22,94,1980 1981 2110
+170,inventory,BH00145,Paris,trim,nearest,1,12,14,3,3,1,3,66,5,24,150 151 271
+171,inventory,BH00158,Paris,trim,nearest,1,10,13,4,4,1,33,11,37,70,2277 2402 2403 2473
+172,inventory,BH00175,Paris,trim,nearest,1,10,12,3,3,1,40,19,40,30,3076 3086 3087
+173,inventory,BH00186,Paris,trim,nearest,1,10,12,3,3,1,19,41,22,22,1436 1455 1514
+174,inventory,BH00234,Paris,trim,nearest,1,11,13,3,3,1,95,149,96,3,7856 7899 7912
+175,inventory,BH00257,Paris,trim,nearest,1,10,12,3,3,1,3,12,3,35,86 108 109
+176,inventory,BH00257,Paris,trim,nearest,1,10,12,3,3,1,9,60,9,103,756 766 799
+177,inventory,BH00257,Paris,trim,nearest,1,10,12,3,3,1,15,72,15,86,1444 1457 1458
+178,inventory,BH00362,Paris,trim,nearest,1,12,14,3,3,1,15,5,16,26,1169 1170 1196
+179,inventory,BH00499,Paris,trim,nearest,1,11,13,3,3,1,12,21,13,34,682 760 761
+180,inventory,BH00526,Paris,trim,nearest,-1,12,10,3,3,1,5,72,5,112,457 460 497
+181,inventory,BH00596,Paris,trim,nearest,1,10,12,3,3,1,8,38,10,32,330 408 410
+182,inventory,BH00596,Paris,trim,nearest,-1,12,10,3,3,1,18,39,19,14,923 965 969
+183,inventory,BH00883,Paris,trim,nearest,1,10,12,3,3,1,13,38,13,50,870 881 882
+184,inventory,BH01027,Paris,trim,nearest,1,10,12,3,3,1,6,51,7,24,531 576 577
+185,inventory,BH01116,Paris,trim,nearest,1,10,12,3,3,1,9,100,9,107,680 686 687
+186,inventory,BH01177,Paris,trim,nearest,1,11,13,3,3,1,2,37,2,40,39 41 42
+187,inventory,BH01223,Paris,trim,nearest,1,10,12,3,3,1,9,37,10,27,570 605 606
+188,inventory,BH01269,Paris,trim,nearest,1,10,13,4,4,1,4,55,5,22,181 194 216 217
+189,inventory,BH01830,Paris,trim,nearest,-1,13,11,3,3,1,6,27,6,43,352 365 368
+190,inventory,BH02598,Paris,trim,nearest,1,12,14,3,3,1,3,59,4,9,108 109 118
+191,inventory,BH02824,Paris,plain,nearest,1,10,12,3,3,1,3,4,3,31,85 111 112
+192,inventory,BH02904,Paris,trim,nearest,1,12,14,3,3,1,4,79,5,11,138 139 150
+193,inventory,BH03143,Paris,trim,nearest,1,10,12,3,3,1,4,30,6,12,160 229 230
+194,inventory,BH03379,summary,plain,nearest,1,7,9,3,3,1,5,55,6,24,210 233 234
+195,inventory,BH03899,Paris,trim,nearest,1,10,12,3,3,1,2,25,2,50,29 53 54
+196,inventory,BH03936,Paris,trim,nearest,1,9,11,3,3,1,3,29,5,12,78 88 121
+197,inventory,BH03981,Paris,trim,nearest,1,10,12,3,3,1,3,19,4,20,133 202 203
+198,inventory,BH04488,Paris,trim,nearest,1,10,12,3,3,1,1,4,2,24,4 28 29
+199,inventory,BH05175,Paris,trim,nearest,-1,12,10,3,3,1,1,3,5,8,3 103 112
+200,inventory,BH05268,Paris,trim,nearest,1,10,13,4,4,1,2,6,2,78,12 51 83 84
+201,inventory,BH05534,Paris,trim,nearest,1,10,12,3,3,1,1,4,2,32,4 36 37
+202,inventory,BH05844,Paris,trim,nearest,1,10,13,4,4,1,2,58,3,15,61 70 84 85
+203,inventory,BH07882,Paris,trim,nearest,1,11,13,3,3,1,2,32,2,49,34 50 51
+204,inventory,BH09856,Paris,trim,nearest,1,10,12,3,3,1,4,36,5,7,67 81 82
+205,inventory,AB00244,summary,trim,nearest,1,28,30,3,3,1,7,46,7,67,455 467 476
+206,inventory,BH00014,Paris,trim,nearest,1,12,14,3,3,1,16,3,17,13,1076 1077 1090
+207,inventory,BH00014,summary,trim,nearest,1,28,30,3,3,1,33,132,35,3,2214 2220 2243
+208,inventory,BH00042,summary,trim,nearest,-1,30,28,3,3,1,60,27,60,119,5559 5569 5651
+209,inventory,BH00059,Paris,trim,nearest,1,10,12,3,3,1,66,103,66,125,4540 4561 4562
+210,inventory,BH00059,summary,trim,nearest,1,28,30,3,3,1,9,69,9,101,795 811 827
+211,inventory,BH00106,summary,trim,nearest,1,15,17,3,3,1,20,19,20,44,1386 1400 1411
+212,inventory,BH00149,Paris,trim,nearest,1,10,12,3,3,1,19,91,20,161,1774 1805 1967
+213,inventory,BH00305,Paris,trim,nearest,1,10,12,3,3,1,4,24,4,28,307 310 311
+214,inventory,BH00424,Paris,plain,nearest,1,10,12,3,3,1,9,33,9,41,440 447 448
+215,inventory,BH00424,Paris,trim,nearest,1,10,12,3,3,1,9,33,9,41,440 447 448
+216,inventory,BH00529,summary,trim,nearest,1,8,10,3,3,1,9,90,10,29,592 593 623
+217,inventory,BH00597,Paris,trim,nearest,1,10,12,3,3,1,12,136,12,144,979 986 987
+218,inventory,BH00631,Paris,trim,nearest,1,10,12,3,3,1,2,26,2,38,31 42 43
+219,inventory,BH00682,Paris,trim,nearest,1,11,13,3,3,1,18,17,18,20,953 955 956
+220,inventory,BH00771,summary,trim,nearest,1,7,9,3,3,1,6,3,8,123,371 602 603
+221,inventory,BH00863,Paris,trim,nearest,1,12,14,3,3,1,10,31,11,26,352 353 379
+222,inventory,BH01040,Paris,trim,nearest,1,10,13,4,4,1,5,103,5,195,428 466 519 520
+223,inventory,BH01051,Paris,trim,nearest,1,11,13,3,3,1,4,33,5,45,171 216 217
+224,inventory,BH01207,summary,plain,nearest,1,8,10,3,3,1,9,53,10,12,556 557 569
+225,inventory,BH01207,summary,trim,nearest,1,8,10,3,3,1,9,53,10,12,556 557 569
+226,inventory,BH01402,summary,trim,nearest,1,15,17,3,3,1,2,16,2,85,21 50 90
+227,inventory,BH01839,Paris,trim,nearest,1,11,13,3,3,1,3,34,4,14,96 110 111
+228,inventory,BH01839,summary,trim,nearest,1,8,10,3,3,1,5,53,6,19,187 188 215
+229,inventory,BH01851,Paris,trim,nearest,1,12,14,3,3,1,3,14,3,33,105 106 124
+230,inventory,BH02292,Paris,trim,nearest,1,10,12,3,3,1,7,59,7,67,357 364 365
+231,inventory,BH02693,Paris,trim,nearest,1,10,12,3,3,1,1,4,2,46,4 181 182
+232,inventory,BH03589,Paris,trim,nearest,1,11,13,3,3,1,6,63,6,72,235 243 244
+233,inventory,BH04801,Paris,trim,nearest,1,10,12,3,3,1,2,18,2,84,26 48 92
+234,inventory,BH05768,Paris,trim,nearest,1,10,12,3,3,1,3,31,4,24,128 163 164
+235,inventory,BH06871,Paris,trim,nearest,-1,12,10,3,3,1,2,50,3,35,53 65 88
+236,inventory,BH06955,Paris,trim,nearest,1,10,12,3,3,1,4,7,4,13,102 107 108
+237,inventory,BH07252,Paris,trim,nearest,-1,12,10,3,3,1,1,3,4,26,3 24 111
+238,inventory,BH11317,Paris,trim,nearest,1,12,14,3,3,1,1,3,2,28,3 4 32
+239,inventory,BH11753,Paris,trim,nearest,-1,13,10,4,4,1,5,14,7,4,152 210 242 247
+240,inventory,AB12881,summary,trim,nearest,-1,30,28,3,3,1,1,13,1,25,13 19 25
+241,inventory,BH00090,Paris,trim,nearest,1,10,12,3,3,1,84,10,84,29,6199 6217 6218
+242,inventory,BH00096,Paris,trim,nearest,1,10,12,3,3,1,51,28,51,47,3342 3360 3361
+243,inventory,BH00136,Paris,trim,nearest,1,10,12,3,3,1,23,25,23,55,1340 1369 1370
+244,inventory,BH00207,Paris,trim,nearest,1,12,14,3,3,1,12,191,13,27,1313 1314 1341
+245,inventory,BH00207,summary,trim,nearest,-1,17,15,3,3,1,27,25,29,52,2491 2539 2710
+246,inventory,BH00260,Paris,trim,nearest,1,10,12,3,3,1,14,102,14,121,831 849 850
+247,inventory,BH00372,Paris,trim,nearest,1,10,12,3,3,1,7,98,8,106,541 569 677
+248,inventory,BH00402,Paris,trim,nearest,1,10,12,3,3,1,7,14,7,24,330 339 340
+249,inventory,BH00433,Paris,trim,nearest,1,11,13,3,3,1,7,15,8,22,333 376 377
+250,inventory,BH00445,summary,trim,nearest,1,7,9,3,3,1,20,21,20,26,1441 1445 1446
+251,inventory,BH00711,Paris,trim,nearest,1,10,12,3,3,1,12,48,12,92,918 961 962
+252,inventory,BH00831,Paris,trim,nearest,-1,12,10,3,3,1,2,27,2,75,34 67 82
+253,inventory,BH01079,Paris,trim,nearest,1,10,12,3,3,1,3,71,3,79,175 182 183
+254,inventory,BH01324,Paris,trim,nearest,1,10,12,3,3,1,2,102,4,3,109 114 151
+255,inventory,BH01751,Paris,trim,nearest,1,12,14,3,3,1,8,109,8,123,472 473 486
+256,inventory,BH01814,Paris,trim,nearest,1,10,12,3,3,1,1,5,2,23,5 39 63
+257,inventory,BH01970,Paris,trim,nearest,1,11,13,3,3,1,6,31,6,61,203 232 233
+258,inventory,BH02343,Paris,trim,nearest,1,10,12,3,3,1,9,19,9,41,339 360 361
+259,inventory,BH03142,Paris,trim,nearest,1,11,13,3,3,1,2,61,4,73,66 197 198
+260,inventory,BH04455,Paris,trim,nearest,1,10,12,3,3,1,2,19,2,28,24 32 33
+261,inventory,BH05798,Paris,trim,nearest,-1,13,11,3,3,1,2,83,2,97,84 87 98
+262,inventory,BH05896,Paris,trim,nearest,1,10,12,3,3,1,3,40,3,103,105 167 168
+263,inventory,BH06624,summary,trim,nearest,-1,17,15,3,3,1,2,100,2,138,101 123 139
+264,inventory,BH06684,Paris,trim,nearest,1,10,12,3,3,1,2,138,2,143,140 144 145
+265,inventory,BH06889,summary,trim,nearest,1,15,17,3,3,1,2,38,2,78,41 65 81
+266,inventory,BH07095,Paris,trim,nearest,1,12,14,3,3,1,1,17,1,39,17 18 39
+267,inventory,BH09895,Paris,trim,nearest,1,10,12,3,3,1,2,71,2,79,77 84 85
+268,inventory,BH11743,Paris,trim,same,1,10,12,3,3,1,2,77,2,79,82 83 84
+269,inventory,BH11743,Paris,trim,nearest,1,10,12,3,3,1,2,77,2,79,82 83 84
+270,inventory,AB02157,Paris,trim,nearest,1,90,92,3,3,1,4,6,4,11,105 107 110
+271,inventory,BB00010,Paris,trim,nearest,-1,12,10,3,3,1,98,66,103,67,7468 7696 7764
+272,inventory,BB00010,Paris,trim,nearest,1,10,12,3,3,1,137,90,137,105,10027 10041 10042
+273,inventory,BB00050,Paris,trim,nearest,1,9,11,3,3,1,10,132,10,163,730 756 761
+274,inventory,BB00187,Paris,trim,nearest,1,9,11,3,3,1,3,30,4,20,53 61 73
+275,inventory,BH00039,summary,trim,nearest,-1,30,28,3,3,1,83,7,83,27,5996 6008 6016
+276,inventory,BH00076,Paris,trim,nearest,1,10,12,3,3,1,6,86,6,90,381 384 385
+277,inventory,BH00163,Paris,trim,nearest,1,12,14,3,3,1,17,190,18,71,1799 1800 1871
+278,inventory,BH00184,Paris,trim,nearest,-1,13,11,3,3,1,7,24,7,40,476 477 492
+279,inventory,BH00210,Paris,plain,nearest,1,10,12,3,3,1,13,87,14,66,1462 1560 1561
+280,inventory,BH00223,Paris,trim,nearest,1,11,13,3,3,1,21,18,24,28,1159 1322 1323
+281,inventory,BH00223,summary,trim,nearest,1,15,17,3,3,1,37,17,39,18,2204 2255 2273
+282,inventory,BH00255,Paris,trim,nearest,1,11,13,3,3,1,4,11,5,13,353 407 408
+283,inventory,BH00506,Paris,trim,nearest,-1,11,9,3,3,1,7,18,8,27,321 366 370
+284,inventory,BH00556,Paris,trim,nearest,1,11,13,3,3,1,11,42,11,64,1018 1039 1040
+285,inventory,BH00585,Paris,trim,nearest,1,10,12,3,3,1,18,59,19,16,1163 1191 1208
+286,inventory,BH00629,Paris,trim,nearest,1,11,13,3,3,1,2,20,2,23,24 26 27
+287,inventory,BH00730,Paris,trim,nearest,1,10,13,4,4,1,5,93,5,145,701 749 752 753
+288,inventory,BH00807,Paris,trim,nearest,1,10,13,4,4,1,3,51,3,120,147 159 215 216
+289,inventory,BH00849,Paris,trim,nearest,1,10,12,3,3,1,6,14,7,25,202 242 268
+290,inventory,BH01004,Paris,trim,nearest,1,11,13,3,3,1,5,24,5,38,168 169 182
+291,inventory,BH01039,Paris,trim,nearest,1,12,14,3,3,1,8,36,8,56,625 626 645
+292,inventory,BH01474,Paris,trim,nearest,1,11,13,3,3,1,1,119,2,28,119 147 148
+293,inventory,BH01702,Paris,trim,nearest,1,10,12,3,3,1,6,65,6,77,346 357 358
+294,inventory,BH01741,Paris,trim,nearest,1,10,12,3,3,1,5,22,6,29,199 208 238
+295,inventory,BH02576,Paris,trim,nearest,1,10,12,3,3,1,2,61,3,84,64 77 162
+296,inventory,BH03490,Paris,trim,nearest,1,10,12,3,3,1,4,32,4,59,117 129 144
+297,inventory,BH04259,Paris,trim,nearest,-1,11,9,3,3,1,5,13,5,40,148 158 175
+298,inventory,BH06195,Paris,trim,nearest,1,10,12,3,3,1,2,81,2,147,85 150 151
+299,inventory,BH06472,Paris,plain,nearest,1,12,14,3,3,1,2,16,3,40,20 21 82
+300,inventory,BH06472,Paris,trim,nearest,1,12,14,3,3,1,2,16,3,40,20 21 82
+301,inventory,BH07501,Paris,trim,nearest,1,10,12,3,3,1,2,17,2,20,20 22 23
+302,inventory,BH07582,Paris,trim,nearest,1,10,12,3,3,1,2,42,2,48,45 50 51
+303,inventory,BH07721,Paris,trim,nearest,1,10,12,3,3,1,2,71,3,11,75 123 124
+304,inventory,BH07929,Paris,plain,nearest,-1,6,4,3,3,1,2,7,3,56,12 73 76
+305,inventory,BH07929,Paris,trim,nearest,-1,6,4,3,3,1,2,7,3,56,12 73 76
+306,inventory,BH08197,Paris,trim,nearest,-1,12,10,3,3,1,1,3,3,5,3 62 68
+307,inventory,BH09826,summary,trim,nearest,1,8,10,3,3,1,1,4,2,20,4 5 25
+308,inventory,BH10007,Paris,plain,nearest,1,10,12,3,3,1,5,5,5,12,81 87 88
+309,inventory,BH10007,Paris,trim,nearest,1,10,12,3,3,1,5,5,5,12,81 87 88
+310,inventory,AB02739,Paris,trim,nearest,1,10,12,3,3,1,1,136,2,13,136 152 153
+311,inventory,BB00008,Paris,trim,nearest,-1,12,10,3,3,1,729,22,730,67,40946 40995 41013
+312,inventory,BH00068,Paris,plain,nearest,1,10,12,3,3,1,62,6,63,13,4454 4520 4521
+313,inventory,BH00093,Paris,trim,nearest,1,10,12,3,3,1,11,90,12,150,1139 1159 1311
+314,inventory,BH00150,Paris,trim,nearest,1,10,12,3,3,1,29,35,29,55,2268 2287 2288
+315,inventory,BH00192,Paris,trim,nearest,1,9,11,3,3,1,8,74,8,103,623 633 652
+316,inventory,BH00297,Paris,trim,nearest,1,10,12,3,3,1,2,4,3,12,35 47 48
+317,inventory,BH00366,Paris,trim,nearest,1,12,14,3,3,1,4,26,5,60,163 164 224
+318,inventory,BH00366,summary,plain,nearest,1,8,10,3,3,1,19,73,20,21,1473 1474 1495
+319,inventory,BH00366,summary,trim,nearest,1,8,10,3,3,1,19,73,20,21,1473 1474 1495
+320,inventory,BH00482,Paris,trim,nearest,1,11,13,3,3,1,15,49,16,28,592 620 621
+321,inventory,BH00607,Paris,trim,nearest,1,10,12,3,3,1,7,16,8,20,401 409 430
+322,inventory,BH00725,summary,trim,nearest,1,8,10,3,3,1,4,52,4,67,261 262 276
+323,inventory,BH00877,Paris,trim,nearest,1,10,13,4,4,1,1,5,4,3,5 61 113 114
+324,inventory,BH00949,Paris,trim,nearest,1,10,12,3,3,1,8,50,8,60,701 710 711
+325,inventory,BH01389,Paris,trim,nearest,1,10,12,3,3,1,6,83,6,94,304 314 315
+326,inventory,BH01744,Paris,trim,nearest,1,10,12,3,3,1,5,50,5,86,258 293 294
+327,inventory,BH01883,Paris,trim,nearest,1,10,12,3,3,1,4,107,4,111,261 264 265
+328,inventory,BH01947,summary,trim,nearest,-1,30,28,3,3,1,4,16,4,40,201 217 225
+329,inventory,BH02018,Paris,trim,nearest,1,10,12,3,3,1,5,15,5,74,225 245 284
+330,inventory,BH02225,Paris,trim,nearest,1,10,12,3,3,1,4,65,4,87,195 216 217
+331,inventory,BH02862,Paris,trim,nearest,1,10,12,3,3,1,4,56,4,69,268 280 281
+332,inventory,BH03012,Paris,trim,nearest,1,12,14,3,3,1,6,74,7,18,275 276 294
+333,inventory,BH03431,Paris,trim,nearest,1,10,12,3,3,1,2,38,2,48,39 48 49
+334,inventory,BH04597,Paris,trim,nearest,-1,12,10,3,3,1,1,4,3,72,4 66 169
+335,inventory,BH05828,Paris,trim,nearest,1,10,12,3,3,1,2,50,2,57,89 95 96
+336,inventory,BH07067,summary,trim,nearest,1,8,10,3,3,1,3,61,3,83,102 103 124
+337,inventory,BH07315,Paris,trim,nearest,-1,12,10,3,3,1,1,3,2,115,3 21 118
+338,inventory,BB00025,Paris,plain,nearest,1,10,13,4,4,1,18,59,21,35,781 844 879 880
+339,inventory,BB00025,Paris,trim,nearest,1,11,13,3,3,1,20,21,21,35,844 879 880
+340,inventory,BB00025,Paris,trim,nearest,1,9,11,3,3,1,91,29,92,12,4647 4665 4695
+341,inventory,BB00367,Paris,plain,nearest,-1,12,10,3,3,1,3,71,4,31,144 169 175
+342,inventory,BB00367,Paris,trim,nearest,-1,12,10,3,3,1,3,71,4,31,144 169 175
+343,inventory,BH00171,Paris,trim,nearest,1,10,12,3,3,1,30,67,31,67,2629 2714 2715
+344,inventory,BH00182,Paris,trim,nearest,1,10,12,3,3,1,20,49,22,31,1567 1593 1732
+345,inventory,BH00209,Paris,trim,nearest,1,10,12,3,3,1,20,34,20,54,1471 1490 1491
+346,inventory,BH00744,Paris,trim,nearest,1,12,14,3,3,1,9,220,9,246,1008 1009 1034
+347,inventory,BH00854,Paris,trim,nearest,-1,12,10,3,3,1,6,35,7,39,298 326 337
+348,inventory,BH01238,Paris,plain,nearest,1,10,12,3,3,1,6,15,6,31,348 363 364
+349,inventory,BH01238,Paris,trim,nearest,1,10,12,3,3,1,6,15,6,31,348 363 364
+350,inventory,BH01426,Paris,plain,nearest,1,10,12,3,3,1,5,46,5,84,208 245 246
+351,inventory,BH01937,Paris,trim,nearest,1,10,12,3,3,1,3,10,3,30,64 83 84
+352,inventory,BH02172,Paris,trim,nearest,1,12,14,3,3,1,1,30,2,8,30 31 39
+353,inventory,BH02295,Paris,trim,nearest,1,12,14,3,3,1,2,97,3,14,101 102 116
+354,inventory,BH02742,Paris,trim,nearest,1,10,12,3,3,1,1,4,2,32,4 36 37
+355,inventory,BH03547,Paris,trim,nearest,-1,12,10,3,3,1,4,12,5,27,128 174 178
+356,inventory,BH04445,Paris,plain,nearest,1,10,12,3,3,1,5,9,6,9,170 206 207
+357,inventory,BH04644,Paris,trim,nearest,1,12,14,3,3,1,3,23,3,55,124 125 156
+358,inventory,BH05299,summary,trim,nearest,1,8,10,3,3,1,1,21,1,40,21 22 40
+359,inventory,BH05347,Paris,trim,nearest,1,11,13,3,3,1,3,33,3,62,61 89 90
+360,inventory,BH06876,summary,trim,nearest,1,8,10,3,3,1,3,26,4,8,91 92 120
+361,inventory,BH07827,Paris,trim,nearest,1,10,13,4,4,1,2,61,2,126,64 66 128 129
+362,inventory,BH10319,Paris,trim,nearest,1,11,13,3,3,1,1,2,1,5,2 4 5
+363,inventory,AB02859,summary,trim,nearest,-1,30,28,3,3,1,1,27,2,35,27 30 69
+364,inventory,BB00018,Paris,trim,nearest,1,8,10,3,3,1,140,4,141,16,9530 9542 9546
+365,inventory,BB00269,Paris,trim,nearest,-1,12,10,3,3,1,9,80,10,73,473 500 546
+366,inventory,BH00043,Paris,trim,nearest,1,12,14,3,3,1,29,156,33,16,2164 2165 2381
+367,inventory,BH00052,Paris,plain,nearest,1,10,12,3,3,1,41,46,42,11,3895 3921 3922
+368,inventory,BH00052,Paris,trim,nearest,1,10,12,3,3,1,41,46,42,11,3895 3921 3922
+369,inventory,BH00052,Paris,trim,nearest,1,10,12,3,3,1,45,17,45,23,4297 4301 4303
+370,inventory,BH00052,summary,trim,nearest,1,8,10,3,3,1,58,51,59,30,5297 5298 5328
+371,inventory,BH00168,Paris,trim,nearest,1,10,13,4,4,1,7,62,7,71,375 380 381 384
+372,inventory,BH00352,Paris,trim,nearest,1,10,13,4,4,1,15,41,16,47,1191 1251 1298 1299
+373,inventory,BH00538,Paris,trim,nearest,1,12,14,3,3,1,4,14,5,46,187 188 279
+374,inventory,BH00565,Paris,trim,nearest,1,10,12,3,3,1,6,23,6,55,492 523 524
+375,inventory,BH01031,Paris,trim,nearest,1,10,12,3,3,1,13,28,13,40,762 773 774
+376,inventory,BH01740,Paris,trim,nearest,-1,13,11,3,3,1,7,27,7,66,440 464 479
+377,inventory,BH01811,Paris,trim,nearest,1,10,12,3,3,1,4,86,4,111,190 214 215
+378,inventory,BH01962,Paris,trim,nearest,1,10,12,3,3,1,3,5,3,18,80 92 93
+379,inventory,BH03354,Paris,trim,nearest,1,10,12,3,3,1,6,19,8,18,204 221 256
+380,inventory,BH03455,Paris,trim,same,1,11,13,3,3,1,7,40,7,42,239 240 241
+381,inventory,BH03455,Paris,trim,nearest,1,10,13,4,4,1,7,11,7,42,210 239 240 241
+382,inventory,BH03831,Paris,trim,nearest,1,10,12,3,3,1,2,132,3,65,140 147 213
+383,inventory,BH04599,Paris,trim,nearest,-1,13,11,3,3,1,3,33,4,20,107 110 130
+384,inventory,BH05922,summary,trim,nearest,-1,17,15,3,3,1,1,28,2,26,28 42 54
+385,inventory,BH08876,Paris,trim,nearest,-1,12,10,3,3,1,1,3,2,73,3 31 76
+386,inventory,BH11690,Paris,trim,nearest,1,10,12,3,3,1,10,71,10,82,894 904 905
+387,inventory,AB07271,Paris,plain,nearest,-1,6,4,3,3,1,1,33,1,39,33 37 39
+388,inventory,AB07271,Paris,trim,nearest,-1,6,4,3,3,1,1,33,1,39,33 37 39
+389,inventory,BB00319,Paris,plain,nearest,-1,12,10,3,3,1,5,58,6,8,246 268 277
+390,inventory,BB00319,Paris,trim,nearest,-1,12,10,3,3,1,5,58,6,8,246 268 277
+391,inventory,BH00024,Paris,trim,nearest,1,10,12,3,3,1,13,32,13,48,1012 1027 1028
+392,inventory,BH00033,Paris,plain,nearest,1,10,12,3,3,1,81,90,81,95,6495 6499 6500
+393,inventory,BH00033,Paris,trim,nearest,1,10,12,3,3,1,81,90,81,95,6495 6499 6500
+394,inventory,BH00098,Paris,trim,nearest,1,10,12,3,3,1,21,131,22,48,1304 1327 1356
+395,inventory,BH00098,Paris,trim,nearest,1,10,12,3,3,1,42,2,42,53,2759 2782 2810
+396,inventory,BH00098,Paris,trim,nearest,1,10,12,3,3,1,54,10,54,15,3835 3839 3840
+397,inventory,BH00273,Paris,trim,nearest,1,12,14,3,3,1,3,177,4,8,354 355 363
+398,inventory,BH01171,Paris,plain,nearest,1,10,12,3,3,1,10,20,10,35,514 528 529
+399,inventory,BH01171,Paris,trim,nearest,1,10,12,3,3,1,10,20,10,35,514 528 529
+400,inventory,BH01171,Paris,trim,nearest,1,11,13,3,3,1,11,12,11,22,541 550 551
+401,inventory,BH01263,Paris,trim,nearest,1,11,13,3,3,1,2,55,4,31,61 195 196
+402,inventory,BH01591,Paris,trim,nearest,1,10,12,3,3,1,2,26,2,88,29 88 91
+403,inventory,BH01907,Paris,trim,nearest,-1,13,11,3,3,1,4,77,5,85,240 353 356
+404,inventory,BH01922,Paris,trim,nearest,1,10,12,3,3,1,8,8,8,29,403 412 424
+405,inventory,BH01960,Paris,trim,nearest,1,10,13,4,4,1,8,68,9,20,394 401 421 422
+406,inventory,BH02288,Paris,trim,nearest,1,10,12,3,3,1,5,101,6,49,293 327 368
+407,inventory,BH02369,Paris,trim,nearest,-1,13,10,4,4,1,2,17,3,21,20 61 80 82
+408,inventory,BH02391,Paris,trim,nearest,1,10,13,4,4,1,6,24,6,43,335 344 345 354
+409,inventory,BH02513,Paris,plain,nearest,1,12,14,3,3,1,4,60,4,70,185 186 195
+410,inventory,BH02513,Paris,trim,nearest,1,12,14,3,3,1,4,60,4,70,185 186 195
+411,inventory,BH02656,Paris,trim,nearest,1,8,10,3,3,1,4,13,5,50,134 149 209
+412,inventory,BH02863,summary,trim,nearest,1,8,10,3,3,1,3,31,4,12,131 132 164
+413,inventory,BH02906,Paris,trim,nearest,-1,12,10,3,3,1,3,33,5,31,92 123 170
+414,inventory,BH03102,Paris,trim,nearest,1,10,12,3,3,1,3,50,3,83,192 224 225
+415,inventory,BH03152,Paris,trim,nearest,1,12,14,3,3,1,5,58,6,9,243 244 253
+416,inventory,BH03369,Paris,trim,nearest,-1,12,10,3,3,1,1,3,6,25,3 64 107
+417,inventory,BH04595,Paris,trim,nearest,-1,12,10,3,3,1,1,4,3,30,4 23 71
+418,inventory,BH05162,Paris,trim,nearest,1,10,12,3,3,1,5,35,6,15,140 150 166
+419,inventory,BH05424,summary,trim,nearest,1,7,9,3,3,1,3,6,3,10,55 58 59
+420,inventory,BH05504,Paris,plain,nearest,1,12,14,3,3,1,2,41,3,8,50 51 59
+421,inventory,BH05504,Paris,trim,nearest,1,12,14,3,3,1,2,41,3,8,50 51 59
+422,inventory,BH06314,Paris,plain,nearest,1,10,12,3,3,1,5,23,5,38,116 130 131
+423,inventory,BH06314,Paris,trim,nearest,1,10,12,3,3,1,5,23,5,38,116 130 131
+424,inventory,BH06637,Paris,trim,nearest,1,12,14,3,3,1,5,30,6,18,104 105 123
+425,inventory,BH07378,Paris,trim,nearest,-1,10,8,3,3,1,2,54,2,69,102 105 117
+426,inventory,BH08981,Paris,trim,nearest,1,12,14,3,3,1,1,3,2,6,3 4 10
+427,inventory,BH09543,Paris,trim,nearest,1,11,13,3,3,1,2,14,2,32,17 34 35
+428,inventory,BH09829,Paris,trim,nearest,-1,12,10,3,3,1,1,3,4,25,3 16 77
+429,inventory,BH10832,Paris,trim,nearest,1,10,13,4,4,1,2,7,3,21,9 36 57 58
+430,inventory,BH11605,summary,trim,nearest,1,8,10,3,3,1,9,44,9,56,438 439 450
+431,inventory,BH11729,Paris,trim,nearest,1,12,14,3,3,1,2,62,3,44,67 68 112
+432,inventory,AB00015,Paris,trim,nearest,1,10,12,3,3,1,50,9,54,4,2125 2174 2259
+433,inventory,AB00015,Paris,trim,nearest,-1,12,10,3,3,1,54,4,55,13,2259 2279 2288
+434,inventory,BH00291,Paris,trim,nearest,1,12,14,3,3,1,2,146,3,39,152 153 192
+435,inventory,BH00425,Paris,trim,nearest,1,10,12,3,3,1,13,51,14,29,984 1039 1040
+436,inventory,BH00575,Paris,trim,nearest,1,11,13,3,3,1,9,53,10,109,648 757 758
+437,inventory,BH00759,summary,plain,nearest,-1,30,28,3,3,1,9,16,11,6,277 312 331
+438,inventory,BH00759,summary,trim,nearest,-1,30,28,3,3,1,9,16,11,6,277 312 331
+439,inventory,BH00921,Paris,trim,nearest,-1,12,10,3,3,1,1,4,2,87,4 60 91
+440,inventory,BH00980,Paris,trim,nearest,-1,12,10,3,3,1,5,59,6,3,206 223 227
+441,inventory,BH01140,Paris,trim,nearest,1,12,14,3,3,1,2,17,2,50,22 23 55
+442,inventory,BH01159,Paris,trim,nearest,1,10,12,3,3,1,4,17,5,20,166 198 199
+443,inventory,BH01823,Paris,trim,nearest,1,10,12,3,3,1,2,39,2,59,43 62 63
+444,inventory,BH01894,Paris,trim,nearest,1,11,13,3,3,1,4,59,5,45,259 317 318
+445,inventory,BH02044,Paris,trim,nearest,1,12,14,3,3,1,4,116,5,15,269 270 285
+446,inventory,BH02061,Paris,trim,nearest,-1,12,10,3,3,1,1,3,2,51,3 14 82
+447,inventory,BH02243,Paris,trim,nearest,1,11,13,3,3,1,4,40,5,10,204 250 251
+448,inventory,BH02250,Paris,trim,nearest,-1,12,10,3,3,1,5,39,5,82,325 334 368
+449,inventory,BH02317,Paris,trim,nearest,1,10,12,3,3,1,1,45,1,54,45 53 54
+450,inventory,BH03706,Paris,trim,nearest,1,10,12,3,3,1,6,24,7,38,184 195 234
+451,inventory,BH03864,summary,trim,nearest,1,28,30,3,3,1,2,66,3,26,71 74 100
+452,inventory,BH03928,Paris,trim,nearest,1,11,13,3,3,1,3,70,4,70,168 238 239
+453,inventory,BH07301,summary,trim,nearest,1,8,10,3,3,1,2,15,3,22,19 21 59
+454,inventory,BH08975,Paris,plain,nearest,1,12,14,3,3,1,2,32,2,64,35 36 67
+455,inventory,BH08975,Paris,trim,nearest,1,12,14,3,3,1,2,32,2,64,35 36 67
+456,inventory,BH09321,summary,trim,nearest,1,8,10,3,3,1,2,35,2,47,39 40 51
+457,inventory,BH09375,Paris,trim,nearest,1,10,12,3,3,1,2,81,2,97,82 97 98
+458,inventory,BH10709,Paris,trim,nearest,1,10,12,3,3,1,1,53,1,60,53 59 60
+459,inventory,BH11424,summary,trim,nearest,1,8,10,3,3,1,2,90,2,110,93 94 113
+460,inventory,BH11733,summary,trim,nearest,1,8,10,3,3,1,1,22,1,75,22 23 75
+461,inventory,BB00003,Paris,plain,nearest,1,1,15,15,15,1,1576,7,1578,8,104994 104997 105000 105003 105006 105009 105012 105015 105018 105021 105024 105027 105030 105033 105036
+462,inventory,BB00003,Paris,plain,nearest,1,21,23,3,3,1,1580,2,1580,8,105052 105055 105058
+463,inventory,BB00003,Paris,plain,nearest,1,25,33,9,9,1,1581,2,1583,2,105064 105067 105070 105073 105076 105079 105082 105085 105088
+464,inventory,BB00003,Paris,plain,nearest,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+465,inventory,BB00003,Paris,plain,nearest,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+466,inventory,BB00003,Paris,plain,nearest,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+467,inventory,BB00003,Paris,plain,nearest,1,75,83,9,9,0,1593,8,1594,20,105213 105216 105219 105222 105225 105228 105231 105234 105237
+468,inventory,BB00003,Paris,plain,nearest,1,85,97,13,13,1,1595,2,1598,2,105243 105246 105249 105252 105255 105258 105261 105264 105267 105270 105273 105276 105279
+469,inventory,BB00003,Paris,plain,nearest,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+470,inventory,BB00003,Paris,plain,nearest,1,120,124,5,5,1,1602,2,1603,2,105326 105329 105332 105335 105338
+471,inventory,BB00003,Paris,plain,nearest,1,126,128,3,3,0,1603,8,1604,2,105344 105347 105350
+472,inventory,BB00003,Paris,plain,nearest,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+473,inventory,BB00003,Paris,plain,nearest,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+474,inventory,BB00003,Paris,plain,nearest,1,146,150,5,5,1,1608,8,1609,8,105404 105407 105410 105413 105416
+475,inventory,BB00003,Paris,plain,nearest,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+476,inventory,BB00003,Paris,plain,nearest,1,162,165,4,4,1,1611,4,1612,2,105451 105454 105457 105460
+477,inventory,BB00003,Paris,plain,nearest,1,167,169,3,3,1,1612,8,1613,2,105466 105469 105472
+478,inventory,BB00003,Paris,plain,nearest,1,174,176,3,3,1,1614,2,1614,8,105484 105487 105490
+479,inventory,BB00003,Paris,plain,nearest,1,180,182,3,3,1,1615,8,1616,2,105502 105505 105508
+480,inventory,BB00003,Paris,plain,nearest,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+481,inventory,BB00003,Paris,plain,nearest,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+482,inventory,BB00003,Paris,plain,nearest,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+483,inventory,BB00003,Paris,plain,nearest,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+484,inventory,BB00003,Paris,plain,nearest,1,220,222,3,3,1,1625,8,1626,2,105621 105624 105627
+485,inventory,BB00003,Paris,plain,nearest,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+486,inventory,BB00003,Paris,plain,nearest,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+487,inventory,BB00003,Paris,plain,nearest,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+488,inventory,BB00003,Paris,plain,nearest,1,249,252,4,4,1,1631,11,1632,8,105708 105711 105714 105717
+489,inventory,BB00003,Paris,plain,nearest,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+490,inventory,BB00003,Paris,plain,nearest,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+491,inventory,BB00003,Paris,plain,nearest,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+492,inventory,BB00003,Paris,plain,nearest,1,280,286,7,7,1,1639,11,1641,5,105801 105804 105807 105810 105813 105816 105819
+493,inventory,BB00003,Paris,plain,nearest,1,307,323,17,17,1,1646,8,1649,11,105883 105886 105889 105892 105895 105898 105901 105904 105907 105910 105913 105916 105919 105922 105925 105928 105931
+494,inventory,BB00003,Paris,plain,nearest,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+495,inventory,BB00003,Paris,plain,nearest,1,5,9,5,5,1,2894,45,2895,54,182771 182783 182797 182811 182825
+496,inventory,BB00003,Paris,plain,nearest,1,3,9,7,7,1,2919,14,2919,98,184699 184713 184727 184741 184755 184769 184783
+497,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,3689,14,3689,84,230472 230486 230500 230514 230528 230542
+498,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,3834,31,3835,14,239506 239520 239534 239548 239561 239575
+499,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,3919,14,3919,84,245797 245811 245825 245839 245853 245867
+500,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,3952,25,3953,14,248081 248095 248109 248123 248137 248151
+501,inventory,BB00003,Paris,plain,nearest,1,3,7,5,5,1,4025,14,4025,69,252970 252984 252998 253012 253025
+502,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,4386,14,4386,84,275225 275239 275253 275267 275281 275295
+503,inventory,BB00003,Paris,plain,nearest,1,3,8,6,6,1,4802,14,4802,82,302016 302030 302044 302058 302072 302084
+504,inventory,BB00003,Paris,plain,nearest,-1,3,1,3,3,1,5023,44,5023,48,315349 315352 315353
+505,inventory,BB00003,Paris,plain,nearest,-1,3,1,3,3,1,5024,15,5024,19,315465 315468 315469
+506,inventory,BB00003,Paris,trim,alternate,1,1,15,15,15,1,1576,7,1578,8,104994 104997 105000 105003 105006 105009 105012 105015 105018 105021 105024 105027 105030 105033 105036
+507,inventory,BB00003,Paris,trim,alternate,1,21,23,3,3,1,1580,2,1580,8,105052 105055 105058
+508,inventory,BB00003,Paris,trim,alternate,1,25,33,9,9,1,1581,2,1583,2,105064 105067 105070 105073 105076 105079 105082 105085 105088
+509,inventory,BB00003,Paris,trim,alternate,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+510,inventory,BB00003,Paris,trim,alternate,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+511,inventory,BB00003,Paris,trim,alternate,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+512,inventory,BB00003,Paris,trim,alternate,1,75,83,9,9,0,1593,8,1594,20,105213 105216 105219 105222 105225 105228 105231 105234 105237
+513,inventory,BB00003,Paris,trim,alternate,1,85,97,13,13,1,1595,2,1598,2,105243 105246 105249 105252 105255 105258 105261 105264 105267 105270 105273 105276 105279
+514,inventory,BB00003,Paris,trim,alternate,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+515,inventory,BB00003,Paris,trim,alternate,1,120,124,5,5,1,1602,2,1603,2,105326 105329 105332 105335 105338
+516,inventory,BB00003,Paris,trim,alternate,1,126,128,3,3,0,1603,8,1604,2,105344 105347 105350
+517,inventory,BB00003,Paris,trim,alternate,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+518,inventory,BB00003,Paris,trim,alternate,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+519,inventory,BB00003,Paris,trim,alternate,1,146,150,5,5,1,1608,8,1609,8,105404 105407 105410 105413 105416
+520,inventory,BB00003,Paris,trim,alternate,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+521,inventory,BB00003,Paris,trim,alternate,1,162,165,4,4,1,1611,4,1612,2,105451 105454 105457 105460
+522,inventory,BB00003,Paris,trim,alternate,1,167,169,3,3,1,1612,8,1613,2,105466 105469 105472
+523,inventory,BB00003,Paris,trim,alternate,1,174,176,3,3,1,1614,2,1614,8,105484 105487 105490
+524,inventory,BB00003,Paris,trim,alternate,1,180,182,3,3,1,1615,8,1616,2,105502 105505 105508
+525,inventory,BB00003,Paris,trim,alternate,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+526,inventory,BB00003,Paris,trim,alternate,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+527,inventory,BB00003,Paris,trim,alternate,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+528,inventory,BB00003,Paris,trim,alternate,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+529,inventory,BB00003,Paris,trim,alternate,1,220,222,3,3,1,1625,8,1626,2,105621 105624 105627
+530,inventory,BB00003,Paris,trim,alternate,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+531,inventory,BB00003,Paris,trim,alternate,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+532,inventory,BB00003,Paris,trim,alternate,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+533,inventory,BB00003,Paris,trim,alternate,1,249,252,4,4,1,1631,11,1632,8,105708 105711 105714 105717
+534,inventory,BB00003,Paris,trim,alternate,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+535,inventory,BB00003,Paris,trim,alternate,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+536,inventory,BB00003,Paris,trim,alternate,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+537,inventory,BB00003,Paris,trim,alternate,1,280,286,7,7,1,1639,11,1641,5,105801 105804 105807 105810 105813 105816 105819
+538,inventory,BB00003,Paris,trim,alternate,1,307,323,17,17,1,1646,8,1649,11,105883 105886 105889 105892 105895 105898 105901 105904 105907 105910 105913 105916 105919 105922 105925 105928 105931
+539,inventory,BB00003,Paris,trim,alternate,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+540,inventory,BB00003,Paris,trim,nearest,-1,14,12,3,3,1,691,54,692,10,45697 45728 45738
+541,inventory,BB00003,Paris,trim,nearest,1,1,15,15,15,1,1576,7,1578,8,104994 104997 105000 105003 105006 105009 105012 105015 105018 105021 105024 105027 105030 105033 105036
+542,inventory,BB00003,Paris,trim,nearest,1,21,23,3,3,1,1580,2,1580,8,105052 105055 105058
+543,inventory,BB00003,Paris,trim,nearest,1,25,33,9,9,1,1581,2,1583,2,105064 105067 105070 105073 105076 105079 105082 105085 105088
+544,inventory,BB00003,Paris,trim,nearest,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+545,inventory,BB00003,Paris,trim,nearest,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+546,inventory,BB00003,Paris,trim,nearest,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+547,inventory,BB00003,Paris,trim,nearest,1,75,83,9,9,0,1593,8,1594,20,105213 105216 105219 105222 105225 105228 105231 105234 105237
+548,inventory,BB00003,Paris,trim,nearest,1,85,97,13,13,1,1595,2,1598,2,105243 105246 105249 105252 105255 105258 105261 105264 105267 105270 105273 105276 105279
+549,inventory,BB00003,Paris,trim,nearest,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+550,inventory,BB00003,Paris,trim,nearest,1,120,124,5,5,1,1602,2,1603,2,105326 105329 105332 105335 105338
+551,inventory,BB00003,Paris,trim,nearest,1,126,128,3,3,0,1603,8,1604,2,105344 105347 105350
+552,inventory,BB00003,Paris,trim,nearest,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+553,inventory,BB00003,Paris,trim,nearest,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+554,inventory,BB00003,Paris,trim,nearest,1,146,150,5,5,1,1608,8,1609,8,105404 105407 105410 105413 105416
+555,inventory,BB00003,Paris,trim,nearest,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+556,inventory,BB00003,Paris,trim,nearest,1,162,165,4,4,1,1611,4,1612,2,105451 105454 105457 105460
+557,inventory,BB00003,Paris,trim,nearest,1,167,169,3,3,1,1612,8,1613,2,105466 105469 105472
+558,inventory,BB00003,Paris,trim,nearest,1,174,176,3,3,1,1614,2,1614,8,105484 105487 105490
+559,inventory,BB00003,Paris,trim,nearest,1,180,182,3,3,1,1615,8,1616,2,105502 105505 105508
+560,inventory,BB00003,Paris,trim,nearest,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+561,inventory,BB00003,Paris,trim,nearest,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+562,inventory,BB00003,Paris,trim,nearest,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+563,inventory,BB00003,Paris,trim,nearest,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+564,inventory,BB00003,Paris,trim,nearest,1,220,222,3,3,1,1625,8,1626,2,105621 105624 105627
+565,inventory,BB00003,Paris,trim,nearest,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+566,inventory,BB00003,Paris,trim,nearest,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+567,inventory,BB00003,Paris,trim,nearest,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+568,inventory,BB00003,Paris,trim,nearest,1,249,252,4,4,1,1631,11,1632,8,105708 105711 105714 105717
+569,inventory,BB00003,Paris,trim,nearest,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+570,inventory,BB00003,Paris,trim,nearest,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+571,inventory,BB00003,Paris,trim,nearest,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+572,inventory,BB00003,Paris,trim,nearest,1,280,286,7,7,1,1639,11,1641,5,105801 105804 105807 105810 105813 105816 105819
+573,inventory,BB00003,Paris,trim,nearest,1,307,323,17,17,1,1646,8,1649,11,105883 105886 105889 105892 105895 105898 105901 105904 105907 105910 105913 105916 105919 105922 105925 105928 105931
+574,inventory,BB00003,Paris,trim,nearest,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+575,inventory,BB00003,Paris,trim,nearest,1,5,9,5,5,1,2894,45,2895,54,182771 182783 182797 182811 182825
+576,inventory,BB00003,Paris,trim,nearest,1,3,9,7,7,1,2919,14,2919,98,184699 184713 184727 184741 184755 184769 184783
+577,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,3689,14,3689,84,230472 230486 230500 230514 230528 230542
+578,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,3834,31,3835,14,239506 239520 239534 239548 239561 239575
+579,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,3919,14,3919,84,245797 245811 245825 245839 245853 245867
+580,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,3952,25,3953,14,248081 248095 248109 248123 248137 248151
+581,inventory,BB00003,Paris,trim,nearest,1,3,7,5,5,1,4025,14,4025,69,252970 252984 252998 253012 253025
+582,inventory,BB00003,Paris,trim,nearest,-1,11,9,3,3,1,4196,15,4200,92,264080 264454 264502
+583,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,4386,14,4386,84,275225 275239 275253 275267 275281 275295
+584,inventory,BB00003,Paris,trim,nearest,1,3,8,6,6,1,4802,14,4802,82,302016 302030 302044 302058 302072 302084
+585,inventory,BB00003,Paris,trim,nearest,-1,3,1,3,3,1,5023,44,5023,48,315349 315352 315353
+586,inventory,BB00003,Paris,trim,nearest,-1,3,1,3,3,1,5024,15,5024,19,315465 315468 315469
+587,inventory,BB00003,summary,plain,nearest,-1,30,28,3,3,1,1132,85,1136,33,76104 76301 76404
+588,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,1576,19,1576,25,105006 105009 105012
+589,inventory,BB00003,summary,plain,nearest,1,22,26,5,5,1,1581,2,1582,2,105064 105067 105070 105073 105076
+590,inventory,BB00003,summary,plain,nearest,1,29,32,4,4,1,1582,5,1583,2,105079 105082 105085 105088
+591,inventory,BB00003,summary,plain,nearest,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+592,inventory,BB00003,summary,plain,nearest,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+593,inventory,BB00003,summary,plain,nearest,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+594,inventory,BB00003,summary,plain,nearest,1,76,79,4,4,1,1593,8,1594,8,105213 105219 105222 105225
+595,inventory,BB00003,summary,plain,nearest,1,81,83,3,3,1,1594,14,1594,20,105231 105234 105237
+596,inventory,BB00003,summary,plain,nearest,1,87,91,5,5,1,1595,8,1596,8,105249 105252 105255 105258 105261
+597,inventory,BB00003,summary,plain,nearest,1,93,97,5,5,1,1597,2,1598,2,105267 105270 105273 105276 105279
+598,inventory,BB00003,summary,plain,nearest,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+599,inventory,BB00003,summary,plain,nearest,1,120,128,9,9,1,1602,2,1604,2,105326 105329 105332 105335 105338 105341 105344 105347 105350
+600,inventory,BB00003,summary,plain,nearest,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+601,inventory,BB00003,summary,plain,nearest,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+602,inventory,BB00003,summary,plain,nearest,1,147,150,4,4,1,1608,11,1609,8,105407 105410 105413 105416
+603,inventory,BB00003,summary,plain,nearest,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+604,inventory,BB00003,summary,plain,nearest,1,163,165,3,3,1,1611,7,1612,2,105454 105457 105460
+605,inventory,BB00003,summary,plain,nearest,1,173,175,3,3,1,1614,2,1614,8,105484 105487 105490
+606,inventory,BB00003,summary,plain,nearest,1,179,181,3,3,1,1615,8,1616,2,105502 105505 105508
+607,inventory,BB00003,summary,plain,nearest,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+608,inventory,BB00003,summary,plain,nearest,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+609,inventory,BB00003,summary,plain,nearest,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+610,inventory,BB00003,summary,plain,nearest,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+611,inventory,BB00003,summary,plain,nearest,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+612,inventory,BB00003,summary,plain,nearest,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+613,inventory,BB00003,summary,plain,nearest,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+614,inventory,BB00003,summary,plain,nearest,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+615,inventory,BB00003,summary,plain,nearest,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+616,inventory,BB00003,summary,plain,nearest,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+617,inventory,BB00003,summary,plain,nearest,1,281,286,6,6,1,1640,2,1641,5,105804 105807 105810 105813 105816 105819
+618,inventory,BB00003,summary,plain,nearest,1,310,314,5,5,1,1646,17,1647,8,105892 105895 105898 105901 105904
+619,inventory,BB00003,summary,plain,nearest,1,317,323,7,7,1,1648,5,1649,11,105913 105916 105919 105922 105925 105928 105931
+620,inventory,BB00003,summary,plain,nearest,1,339,341,3,3,1,1653,5,1653,11,105967 105970 105973
+621,inventory,BB00003,summary,plain,nearest,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+622,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,2894,45,2895,26,182771 182783 182797
+623,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,2919,42,2919,70,184727 184741 184755
+624,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,3689,42,3689,70,230500 230514 230528
+625,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,3834,59,3834,86,239534 239548 239561
+626,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,3919,42,3919,70,245825 245839 245853
+627,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,3952,53,3952,81,248109 248123 248137
+628,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,4025,42,4025,69,252998 253012 253025
+629,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,4386,42,4386,70,275253 275267 275281
+630,inventory,BB00003,summary,plain,nearest,1,9,11,3,3,1,4802,42,4802,70,302044 302058 302072
+631,inventory,BB00003,summary,trim,alternate,1,9,11,3,3,1,1576,19,1576,25,105006 105009 105012
+632,inventory,BB00003,summary,trim,alternate,1,22,26,5,5,1,1581,2,1582,2,105064 105067 105070 105073 105076
+633,inventory,BB00003,summary,trim,alternate,1,29,32,4,4,1,1582,5,1583,2,105079 105082 105085 105088
+634,inventory,BB00003,summary,trim,alternate,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+635,inventory,BB00003,summary,trim,alternate,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+636,inventory,BB00003,summary,trim,alternate,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+637,inventory,BB00003,summary,trim,alternate,1,77,79,3,3,1,1594,2,1594,8,105219 105222 105225
+638,inventory,BB00003,summary,trim,alternate,1,81,83,3,3,1,1594,14,1594,20,105231 105234 105237
+639,inventory,BB00003,summary,trim,alternate,1,87,91,5,5,1,1595,8,1596,8,105249 105252 105255 105258 105261
+640,inventory,BB00003,summary,trim,alternate,1,93,97,5,5,1,1597,2,1598,2,105267 105270 105273 105276 105279
+641,inventory,BB00003,summary,trim,alternate,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+642,inventory,BB00003,summary,trim,alternate,1,120,128,9,9,1,1602,2,1604,2,105326 105329 105332 105335 105338 105341 105344 105347 105350
+643,inventory,BB00003,summary,trim,alternate,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+644,inventory,BB00003,summary,trim,alternate,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+645,inventory,BB00003,summary,trim,alternate,1,147,150,4,4,1,1608,11,1609,8,105407 105410 105413 105416
+646,inventory,BB00003,summary,trim,alternate,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+647,inventory,BB00003,summary,trim,alternate,1,163,165,3,3,1,1611,7,1612,2,105454 105457 105460
+648,inventory,BB00003,summary,trim,alternate,1,173,175,3,3,1,1614,2,1614,8,105484 105487 105490
+649,inventory,BB00003,summary,trim,alternate,1,179,181,3,3,1,1615,8,1616,2,105502 105505 105508
+650,inventory,BB00003,summary,trim,alternate,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+651,inventory,BB00003,summary,trim,alternate,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+652,inventory,BB00003,summary,trim,alternate,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+653,inventory,BB00003,summary,trim,alternate,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+654,inventory,BB00003,summary,trim,alternate,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+655,inventory,BB00003,summary,trim,alternate,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+656,inventory,BB00003,summary,trim,alternate,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+657,inventory,BB00003,summary,trim,alternate,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+658,inventory,BB00003,summary,trim,alternate,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+659,inventory,BB00003,summary,trim,alternate,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+660,inventory,BB00003,summary,trim,alternate,1,281,286,6,6,1,1640,2,1641,5,105804 105807 105810 105813 105816 105819
+661,inventory,BB00003,summary,trim,alternate,1,310,314,5,5,1,1646,17,1647,8,105892 105895 105898 105901 105904
+662,inventory,BB00003,summary,trim,alternate,1,317,323,7,7,1,1648,5,1649,11,105913 105916 105919 105922 105925 105928 105931
+663,inventory,BB00003,summary,trim,alternate,1,339,341,3,3,1,1653,5,1653,11,105967 105970 105973
+664,inventory,BB00003,summary,trim,alternate,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+665,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,1576,19,1576,25,105006 105009 105012
+666,inventory,BB00003,summary,trim,nearest,1,22,26,5,5,1,1581,2,1582,2,105064 105067 105070 105073 105076
+667,inventory,BB00003,summary,trim,nearest,1,29,32,4,4,1,1582,5,1583,2,105079 105082 105085 105088
+668,inventory,BB00003,summary,trim,nearest,1,41,47,7,7,1,1585,2,1586,8,105112 105115 105118 105121 105124 105127 105130
+669,inventory,BB00003,summary,trim,nearest,1,49,56,8,8,1,1587,2,1588,11,105135 105138 105141 105144 105147 105150 105153 105156
+670,inventory,BB00003,summary,trim,nearest,1,58,70,13,13,1,1589,5,1592,5,105162 105165 105168 105171 105174 105177 105180 105183 105186 105189 105192 105195 105198
+671,inventory,BB00003,summary,trim,nearest,1,76,79,4,4,1,1593,8,1594,8,105213 105219 105222 105225
+672,inventory,BB00003,summary,trim,nearest,1,81,83,3,3,1,1594,14,1594,20,105231 105234 105237
+673,inventory,BB00003,summary,trim,nearest,1,87,91,5,5,1,1595,8,1596,8,105249 105252 105255 105258 105261
+674,inventory,BB00003,summary,trim,nearest,1,93,97,5,5,1,1597,2,1598,2,105267 105270 105273 105276 105279
+675,inventory,BB00003,summary,trim,nearest,1,111,115,5,5,1,1599,11,1600,10,105300 105303 105306 105308 105311
+676,inventory,BB00003,summary,trim,nearest,1,120,128,9,9,1,1602,2,1604,2,105326 105329 105332 105335 105338 105341 105344 105347 105350
+677,inventory,BB00003,summary,trim,nearest,1,130,140,11,11,1,1604,8,1607,2,105356 105359 105362 105365 105368 105371 105374 105377 105380 105383 105386
+678,inventory,BB00003,summary,trim,nearest,1,142,144,3,3,1,1607,8,1608,2,105392 105395 105398
+679,inventory,BB00003,summary,trim,nearest,1,147,150,4,4,1,1608,11,1609,8,105407 105410 105413 105416
+680,inventory,BB00003,summary,trim,nearest,1,152,157,6,6,1,1610,2,1610,17,105422 105425 105428 105431 105434 105437
+681,inventory,BB00003,summary,trim,nearest,1,163,165,3,3,1,1611,7,1612,2,105454 105457 105460
+682,inventory,BB00003,summary,trim,nearest,1,173,175,3,3,1,1614,2,1614,8,105484 105487 105490
+683,inventory,BB00003,summary,trim,nearest,1,179,181,3,3,1,1615,8,1616,2,105502 105505 105508
+684,inventory,BB00003,summary,trim,nearest,1,188,195,8,8,1,1617,8,1619,5,105525 105528 105531 105534 105537 105540 105543 105546
+685,inventory,BB00003,summary,trim,nearest,1,197,204,8,8,1,1619,11,1621,8,105552 105555 105558 105561 105564 105567 105570 105573
+686,inventory,BB00003,summary,trim,nearest,1,207,210,4,4,1,1622,5,1623,2,105582 105585 105588 105591
+687,inventory,BB00003,summary,trim,nearest,1,212,215,4,4,1,1623,8,1624,5,105597 105600 105603 105606
+688,inventory,BB00003,summary,trim,nearest,1,230,236,7,7,1,1628,2,1628,20,105651 105654 105657 105660 105663 105666 105669
+689,inventory,BB00003,summary,trim,nearest,1,238,241,4,4,1,1629,2,1629,11,105675 105678 105681 105684
+690,inventory,BB00003,summary,trim,nearest,1,243,247,5,5,1,1630,5,1631,5,105690 105693 105696 105699 105702
+691,inventory,BB00003,summary,trim,nearest,1,254,266,13,13,1,1633,2,1636,2,105723 105726 105729 105732 105735 105738 105741 105744 105747 105750 105753 105756 105759
+692,inventory,BB00003,summary,trim,nearest,1,268,272,5,5,1,1636,8,1637,11,105765 105768 105771 105774 105777
+693,inventory,BB00003,summary,trim,nearest,1,274,278,5,5,1,1638,5,1639,5,105783 105786 105789 105792 105795
+694,inventory,BB00003,summary,trim,nearest,1,281,286,6,6,1,1640,2,1641,5,105804 105807 105810 105813 105816 105819
+695,inventory,BB00003,summary,trim,nearest,1,310,314,5,5,1,1646,17,1647,8,105892 105895 105898 105901 105904
+696,inventory,BB00003,summary,trim,nearest,1,317,323,7,7,1,1648,5,1649,11,105913 105916 105919 105922 105925 105928 105931
+697,inventory,BB00003,summary,trim,nearest,1,339,341,3,3,1,1653,5,1653,11,105967 105970 105973
+698,inventory,BB00003,summary,trim,nearest,1,352,354,3,3,1,1655,8,1656,2,105994 105997 106000
+699,inventory,BB00003,summary,trim,nearest,1,8,11,4,4,1,2893,33,2895,26,182708 182771 182783 182797
+700,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,2919,42,2919,70,184727 184741 184755
+701,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,3689,42,3689,70,230500 230514 230528
+702,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,3834,59,3834,86,239534 239548 239561
+703,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,3919,42,3919,70,245825 245839 245853
+704,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,3952,53,3952,81,248109 248123 248137
+705,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,4025,42,4025,69,252998 253012 253025
+706,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,4386,42,4386,70,275253 275267 275281
+707,inventory,BB00003,summary,trim,nearest,1,9,11,3,3,1,4802,42,4802,70,302044 302058 302072
+708,inventory,BB00220,Paris,trim,nearest,1,9,11,3,3,1,4,60,5,40,169 173 210
+709,inventory,BB00300,Paris,trim,nearest,1,9,11,3,3,1,1,27,1,75,27 40 75
+710,inventory,BH00005,Paris,plain,nearest,1,10,12,3,3,1,13,13,13,29,1465 1480 1481
+711,inventory,BH00005,Paris,plain,nearest,1,10,12,3,3,1,66,43,66,59,5940 5955 5956
+712,inventory,BH00005,Paris,trim,nearest,1,10,12,3,3,1,13,13,13,29,1465 1480 1481
+713,inventory,BH00005,Paris,trim,nearest,1,10,12,3,3,1,66,43,66,59,5940 5955 5956
+714,inventory,BH00005,Paris,trim,nearest,1,12,14,3,3,1,224,46,225,29,23456 23457 23486
+715,inventory,BH00019,Paris,trim,nearest,-1,12,10,3,3,1,10,3,11,79,977 986 1056
+716,inventory,BH00019,Paris,trim,nearest,-1,12,10,3,3,1,31,42,31,61,2093 2107 2112
+717,inventory,BH00107,Paris,trim,nearest,1,10,13,4,4,1,40,63,40,101,2685 2690 2722 2723
+718,inventory,BH00144,Paris,trim,nearest,-1,13,11,3,3,1,6,18,6,37,237 238 256
+719,inventory,BH00144,Paris,trim,nearest,1,10,12,3,3,1,29,85,29,95,2192 2200 2202
+720,inventory,BH00144,Paris,trim,nearest,1,11,13,3,3,1,32,129,32,147,2630 2631 2648
+721,inventory,BH00148,Paris,trim,nearest,1,10,12,3,3,1,47,110,49,3,2543 2567 2568
+722,inventory,BH00148,Paris,trim,nearest,1,12,14,3,3,1,51,145,53,14,2837 2838 2867
+723,inventory,BH00195,Paris,trim,nearest,1,10,12,3,3,1,21,58,21,63,1722 1726 1727
+724,inventory,BH00203,Paris,trim,nearest,1,10,12,3,3,1,8,19,8,70,480 530 531
+725,inventory,BH00218,Paris,plain,nearest,1,10,12,3,3,1,32,30,33,76,2211 2366 2367
+726,inventory,BH00227,Paris,trim,nearest,1,10,12,3,3,1,10,158,10,175,686 700 703
+727,inventory,BH00227,Paris,trim,nearest,1,10,12,3,3,1,24,47,24,55,2404 2410 2412
+728,inventory,BH00227,Paris,trim,nearest,1,10,12,3,3,1,24,90,24,123,2447 2479 2480
+729,inventory,BH00416,Paris,trim,nearest,1,10,13,4,4,1,16,60,17,111,1080 1089 1226 1227
+730,inventory,BH00448,summary,trim,nearest,1,28,30,3,3,1,7,46,9,2,602 620 720
+731,inventory,BH00500,Paris,trim,nearest,1,10,12,3,3,1,11,49,11,59,563 572 573
+732,inventory,BH00627,Paris,trim,nearest,1,10,12,3,3,1,22,51,22,56,1194 1198 1199
+733,inventory,BH00747,summary,trim,nearest,1,8,10,3,3,1,3,31,3,42,255 256 266
+734,inventory,BH00753,Paris,plain,nearest,1,12,14,3,3,1,5,155,6,23,454 455 478
+735,inventory,BH00753,Paris,trim,nearest,1,12,14,3,3,1,5,155,6,23,454 455 478
+736,inventory,BH00753,Paris,trim,nearest,1,12,14,3,3,1,11,54,13,30,912 913 1044
+737,inventory,BH00770,Paris,trim,nearest,1,10,12,3,3,1,10,34,11,39,457 508 509
+738,inventory,BH00950,Paris,trim,nearest,1,9,11,3,3,1,11,61,13,13,534 575 601
+739,inventory,BH01706,Paris,trim,nearest,-1,11,9,3,3,1,10,22,10,38,494 501 510
+740,inventory,BH02158,summary,trim,nearest,1,28,30,3,3,1,4,2,4,107,114 136 219
+741,inventory,BH02389,Paris,plain,nearest,1,10,12,3,3,1,3,37,4,45,89 155 156
+742,inventory,BH02389,Paris,trim,nearest,1,10,12,3,3,1,3,37,4,45,89 155 156
+743,inventory,BH02583,Paris,trim,nearest,1,10,12,3,3,1,5,39,5,45,312 317 318
+744,inventory,BH02929,Paris,trim,nearest,1,9,11,3,3,1,4,11,4,58,236 271 283
+745,inventory,BH03175,summary,trim,nearest,-1,30,28,3,3,1,6,28,6,45,163 174 180
+746,inventory,BH03511,Paris,trim,nearest,-1,12,10,3,3,1,2,98,4,4,103 194 199
+747,inventory,BH04017,Paris,plain,nearest,1,12,14,3,3,1,4,24,4,87,134 135 197
+748,inventory,BH04017,Paris,trim,nearest,1,12,14,3,3,1,4,24,4,87,134 135 197
+749,inventory,BH04123,Paris,trim,nearest,1,10,12,3,3,1,2,157,2,188,161 170 192
+750,inventory,BH04514,Paris,trim,nearest,1,11,13,3,3,1,2,26,2,197,31 201 202
+751,inventory,BH05311,Paris,trim,nearest,1,10,12,3,3,1,3,35,3,43,115 122 123
+752,inventory,BH05671,Paris,trim,nearest,1,10,12,3,3,1,4,26,4,31,85 89 90
+753,inventory,BH05740,summary,trim,nearest,1,15,17,3,3,1,2,12,3,56,15 32 71
+754,inventory,BH06303,Paris,trim,nearest,1,10,12,3,3,1,2,18,2,23,20 24 25
+755,inventory,BH07140,Paris,trim,nearest,1,12,14,3,3,1,1,3,2,20,3 4 24
+756,inventory,BH09698,Paris,trim,nearest,1,11,13,3,3,1,4,134,5,84,268 352 353
+757,inventory,BH09698,Paris,trim,nearest,1,10,12,3,3,1,86,34,86,83,4105 4153 4154
+758,inventory,BH11788,Paris,trim,nearest,-1,11,9,3,3,1,4,12,4,24,120 130 132
+759,inventory,BB00023,Paris,trim,nearest,1,8,10,3,3,1,13,68,17,49,690 738 899
+760,inventory,BH00011,Paris,trim,nearest,1,10,13,4,4,1,87,70,87,179,8554 8660 8662 8663
+761,inventory,BH00013,summary,trim,nearest,1,7,9,3,3,1,97,8,97,14,6544 6549 6550
+762,inventory,BH00032,Paris,trim,nearest,1,10,12,3,3,1,20,3,20,32,2322 2350 2351
+763,inventory,BH00077,Paris,trim,nearest,1,10,12,3,3,1,17,67,17,75,1349 1356 1357
+764,inventory,BH00077,Paris,trim,nearest,1,10,12,3,3,1,69,67,69,75,4448 4455 4456
+765,inventory,BH00130,Paris,plain,nearest,1,10,12,3,3,1,8,114,9,56,562 654 655
+766,inventory,BH00130,Paris,trim,nearest,1,10,12,3,3,1,8,114,9,56,562 654 655
+767,inventory,BH00130,summary,trim,nearest,1,8,10,3,3,1,24,53,24,71,2039 2040 2057
+768,inventory,BH00162,Paris,trim,nearest,-1,12,10,3,3,1,12,39,13,30,940 953 999
+769,inventory,BH00162,Paris,trim,nearest,1,10,12,3,3,1,26,53,28,5,1799 1890 1921
+770,inventory,BH00268,Paris,trim,nearest,-1,12,10,3,3,1,2,16,2,45,22 36 51
+771,inventory,BH00270,Paris,trim,nearest,1,10,12,3,3,1,20,113,21,30,1485 1490 1522
+772,inventory,BH00276,summary,trim,nearest,-1,30,28,3,3,1,12,97,12,129,917 941 949
+773,inventory,BH00288,Paris,trim,nearest,1,10,13,4,4,1,7,106,8,16,565 574 590 591
+774,inventory,BH00342,Paris,trim,nearest,1,10,12,3,3,1,27,4,27,15,1737 1747 1748
+775,inventory,BH00365,summary,trim,nearest,1,8,10,3,3,1,15,56,15,76,1244 1245 1264
+776,inventory,BH00551,Paris,trim,nearest,1,10,12,3,3,1,11,107,11,111,864 867 868
+777,inventory,BH00839,summary,trim,nearest,1,8,10,3,3,1,24,30,24,41,862 863 873
+778,inventory,BH00936,Paris,trim,nearest,1,10,12,3,3,1,12,23,13,13,666 718 719
+779,inventory,BH01575,Paris,trim,nearest,1,10,12,3,3,1,4,77,4,91,312 325 326
+780,inventory,BH01589,Paris,trim,nearest,1,10,12,3,3,1,3,41,5,109,125 217 327
+781,inventory,BH02264,Paris,trim,nearest,1,10,12,3,3,1,2,134,2,138,138 141 142
+782,inventory,BH03027,Paris,trim,nearest,1,10,12,3,3,1,3,45,4,16,65 101 102
+783,inventory,BH03075,Paris,trim,nearest,1,11,13,3,3,1,2,19,3,25,24 71 72
+784,inventory,BH03340,Paris,trim,nearest,1,10,12,3,3,1,3,43,4,19,71 91 92
+785,inventory,BH04150,Paris,trim,nearest,1,11,13,3,3,1,3,41,4,17,65 82 83
+786,inventory,BH04191,Paris,trim,nearest,1,10,12,3,3,1,2,5,2,28,7 29 30
+787,inventory,BH06552,Paris,trim,nearest,1,11,13,3,3,1,1,2,2,33,2 35 36
+788,inventory,BH06947,Paris,trim,nearest,1,10,12,3,3,1,1,66,1,97,66 96 97
+789,inventory,BH07322,Paris,trim,nearest,1,12,14,3,3,1,1,4,2,12,4 5 17
+790,inventory,BH07873,Paris,trim,nearest,1,10,12,3,3,1,1,3,1,20,3 19 20
+791,inventory,BH08015,Paris,trim,nearest,1,10,12,3,3,1,2,46,2,77,52 82 83
+792,inventory,BH09465,Paris,trim,nearest,-1,12,10,3,3,1,1,3,2,69,3 38 72
+793,inventory,BH09484,Paris,plain,nearest,1,12,14,3,3,1,2,18,5,5,22 23 70
+794,inventory,BH11826,Paris,trim,nearest,1,10,12,3,3,1,2,20,2,39,22 40 41
+795,inventory,BH11870,Paris,trim,nearest,1,10,12,3,3,1,23,15,24,24,2114 2151 2176
+796,inventory,BB00108,summary,plain,nearest,1,27,29,3,3,1,28,76,36,16,525 801 960
+797,inventory,BB00122,Paris,trim,nearest,-1,11,9,3,3,1,7,54,8,5,455 466 482
+798,inventory,BH00048,Paris,trim,nearest,1,10,12,3,3,1,139,120,139,126,12138 12143 12144
+799,inventory,BH00049,Paris,trim,nearest,1,10,12,3,3,1,56,31,56,39,5538 5545 5546
+800,inventory,BH00051,Paris,trim,nearest,1,10,12,3,3,1,18,85,19,33,1398 1436 1469
+801,inventory,BH00091,Paris,trim,nearest,1,11,13,3,3,1,32,25,33,28,3059 3087 3088
+802,inventory,BH00132,Paris,plain,nearest,1,12,14,3,3,1,11,62,11,72,1017 1018 1027
+803,inventory,BH00132,Paris,trim,nearest,1,12,14,3,3,1,11,62,11,72,1017 1018 1027
+804,inventory,BH00134,Paris,trim,nearest,1,11,13,3,3,1,33,56,33,67,2817 2819 2828
+805,inventory,BH00236,Paris,trim,nearest,-1,12,10,3,3,1,9,4,10,88,539 576 627
+806,inventory,BH00346,Paris,trim,nearest,1,10,12,3,3,1,18,43,18,68,1663 1687 1688
+807,inventory,BH00447,Paris,trim,nearest,1,10,12,3,3,1,10,81,10,96,1001 1015 1016
+808,inventory,BH00622,Paris,trim,nearest,1,10,12,3,3,1,2,11,2,40,104 132 133
+809,inventory,BH00622,Paris,trim,nearest,1,9,12,4,4,1,15,45,15,88,1174 1190 1216 1217
+810,inventory,BH00853,Paris,trim,nearest,1,10,13,4,4,1,4,43,5,71,96 146 179 180
+811,inventory,BH00940,Paris,trim,nearest,1,10,12,3,3,1,9,61,10,69,709 792 793
+812,inventory,BH01030,Paris,trim,nearest,1,10,12,3,3,1,2,40,2,63,45 54 68
+813,inventory,BH01243,Paris,trim,nearest,1,10,12,3,3,1,5,61,6,22,322 329 380
+814,inventory,BH01244,Paris,trim,nearest,-1,12,10,3,3,1,4,60,6,5,176 280 286
+815,inventory,BH01275,Paris,trim,nearest,1,11,13,3,3,1,3,48,4,49,108 157 158
+816,inventory,BH01341,Paris,trim,nearest,1,11,13,3,3,1,6,95,7,45,401 454 455
+817,inventory,BH01387,Paris,trim,nearest,1,10,12,3,3,1,8,159,8,179,567 586 587
+818,inventory,BH01518,Paris,trim,nearest,1,11,13,3,3,1,7,106,8,35,425 460 461
+819,inventory,BH02055,Paris,plain,nearest,1,10,12,3,3,1,5,60,5,78,166 183 184
+820,inventory,BH02055,Paris,trim,nearest,1,10,12,3,3,1,5,60,5,78,166 183 184
+821,inventory,BH02271,Paris,trim,nearest,1,10,12,3,3,1,2,113,3,42,115 134 161
+822,inventory,BH02271,Paris,trim,nearest,1,11,13,3,3,1,5,36,5,48,287 298 299
+823,inventory,BH02610,Paris,plain,nearest,1,10,12,3,3,1,4,13,5,40,163 220 221
+824,inventory,BH03471,summary,trim,nearest,1,8,10,3,3,1,3,63,4,15,146 147 162
+825,inventory,BH03516,Paris,trim,nearest,1,10,12,3,3,1,6,11,6,22,211 212 222
+826,inventory,BH03872,Paris,trim,nearest,1,11,13,3,3,1,4,35,5,21,195 216 217
+827,inventory,BH04159,Paris,trim,nearest,1,10,12,3,3,1,2,24,3,15,29 73 74
+828,inventory,BH04270,Paris,trim,nearest,-1,12,10,3,3,1,1,3,3,7,3 62 70
+829,inventory,BH05567,summary,trim,nearest,1,7,9,3,3,1,2,4,2,13,8 16 17
+830,inventory,BH07357,Paris,trim,nearest,1,12,14,3,3,1,2,20,2,54,25 26 59
+831,inventory,BH08095,Paris,trim,nearest,1,10,12,3,3,1,5,4,5,12,101 108 109
+832,inventory,BH09310,summary,trim,nearest,-1,30,28,3,3,1,9,22,10,44,315 352 359
+833,inventory,BH09516,Paris,trim,nearest,-1,12,10,3,3,1,1,3,2,67,3 24 70
+834,inventory,BH09621,Paris,trim,nearest,1,11,13,3,3,1,1,2,5,7,2 93 94
+835,companion,7,Paris,trim,nearest,1,10,12,3,3,1,,,,,5443 5481 5482
+836,companion,7,Paris,trim,nearest,-1,12,10,3,3,1,,,,,18595 18622 18670
+837,companion,7,Paris,trim,nearest,-1,12,10,3,3,1,,,,,39719 39741 39785
+838,companion,8,Paris,trim,nearest,1,11,13,3,3,1,,,,,308 336 337
+839,companion,8,Paris,trim,nearest,1,10,12,3,3,1,,,,,25001 25020 25175
+840,companion,14,Paris,trim,nearest,-1,12,10,3,3,1,,,,,25072 25293 25363
+841,companion,14,Paris,trim,nearest,1,10,12,3,3,1,,,,,27607 27621 27622
+842,companion,14,Paris,trim,nearest,1,8,10,3,3,1,,,,,54452 54821 54854
+843,companion,15,Paris,plain,nearest,1,10,12,3,3,1,,,,,59972 59986 59987
+844,companion,15,Paris,plain,nearest,1,10,12,3,3,1,,,,,85843 85871 85872
+845,companion,15,Paris,trim,nearest,1,12,14,3,3,1,,,,,17105 17106 17119
+846,companion,15,Paris,trim,nearest,1,10,12,3,3,1,,,,,50964 50974 51002
+847,companion,15,Paris,trim,nearest,1,11,13,3,3,1,,,,,55290 55304 55305
+848,companion,15,Paris,trim,nearest,1,10,12,3,3,1,,,,,59972 59986 59987
+849,companion,15,Paris,trim,nearest,1,10,13,4,4,1,,,,,77024 77026 77154 77155
+850,companion,15,summary,trim,nearest,1,28,30,3,3,1,,,,,18274 18280 18290
+851,companion,15,summary,trim,nearest,1,28,30,3,3,1,,,,,91058 91074 91128
+852,companion,18,Paris,plain,nearest,1,9,11,3,3,1,,,,,3791 3890 3924
+853,companion,18,Paris,trim,nearest,1,10,13,4,4,1,,,,,2013 2052 2157 2158
+854,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,5840 5967 5977
+855,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,7297 7319 7343
+856,companion,18,Paris,trim,nearest,-1,12,10,3,3,1,,,,,20152 20166 20180
+857,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,24566 24688 24695
+858,companion,18,Paris,trim,nearest,1,10,13,4,4,1,,,,,38621 38626 38658 38659
+859,companion,18,Paris,trim,nearest,-1,13,11,3,3,1,,,,,40100 40103 40113
+860,companion,18,Paris,trim,nearest,-1,12,10,3,3,1,,,,,44641 44653 44699
+861,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,45516 45608 45638
+862,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,55679 55747 55748
+863,companion,18,Paris,trim,nearest,-1,13,11,3,3,1,,,,,70404 70412 70466
+864,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,84286 84289 84290
+865,companion,18,Paris,trim,nearest,1,10,12,3,3,1,,,,,91664 91676 91690
+866,companion,18,summary,trim,nearest,-1,30,28,3,3,1,,,,,25932 25939 25944
+867,companion,18,summary,trim,nearest,1,8,10,3,3,1,,,,,42433 42434 42476
+868,companion,18,summary,trim,nearest,1,15,17,3,3,1,,,,,61247 61276 61315
+869,companion,19,Paris,plain,nearest,1,12,14,3,3,1,,,,,11528 11529 11590
+870,companion,19,Paris,trim,nearest,1,11,13,3,3,1,,,,,2925 2971 2972
+871,companion,19,Paris,trim,nearest,-1,12,10,3,3,1,,,,,4454 4466 4526
+872,companion,19,Paris,trim,nearest,1,12,14,3,3,1,,,,,11528 11529 11590
+873,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,11828 11829 11840
+874,companion,19,Paris,trim,nearest,-1,12,10,3,3,1,,,,,16310 16336 16343
+875,companion,19,Paris,trim,nearest,1,11,13,3,3,1,,,,,23547 23720 23721
+876,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,30586 30630 30631
+877,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,33522 33551 33552
+878,companion,19,Paris,trim,nearest,1,10,13,4,4,1,,,,,41964 42007 42021 42022
+879,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,55228 55251 55279
+880,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,56276 56279 56280
+881,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,74192 74230 74261
+882,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,92339 92340 92349
+883,companion,19,Paris,trim,nearest,1,10,12,3,3,1,,,,,93464 93467 93468
+884,companion,19,Paris,trim,nearest,1,11,13,3,3,1,,,,,98171 98197 98198
+885,companion,19,Paris,trim,nearest,1,11,13,3,3,1,,,,,99149 99165 99166
+886,companion,19,Paris,trim,nearest,-1,13,11,3,3,1,,,,,99166 99210 99236
+887,companion,19,Paris,trim,nearest,1,12,14,3,3,1,,,,,103341 103342 103390
+888,companion,22,Paris,trim,nearest,1,10,12,3,3,1,,,,,9086 9101 9102
+889,companion,22,Paris,trim,nearest,-1,12,10,3,3,1,,,,,20977 20999 21048
+890,companion,22,Paris,trim,nearest,-1,12,10,3,3,1,,,,,51135 51426 51442
+891,companion,23,Paris,plain,nearest,1,10,12,3,3,1,,,,,23620 23775 23776
+892,companion,23,Paris,plain,nearest,1,12,14,3,3,1,,,,,24139 24140 24184
+893,companion,23,Paris,trim,nearest,1,10,12,3,3,1,,,,,11220 11254 11278
+894,companion,23,Paris,trim,nearest,1,11,13,3,3,1,,,,,16002 16037 16038
+895,companion,23,Paris,trim,nearest,-1,10,8,3,3,1,,,,,38008 38011 38021
+896,companion,23,Paris,trim,nearest,1,10,12,3,3,1,,,,,38136 38160 38161
+897,companion,23,Paris,trim,nearest,1,10,12,3,3,1,,,,,44364 44373 44383
+898,companion,23,summary,trim,nearest,-1,17,15,3,3,1,,,,,26645 26667 26683
+899,companion,26,Paris,plain,nearest,1,10,12,3,3,1,,,,,58560 58574 58575
+900,companion,26,Paris,plain,nearest,1,10,12,3,3,1,,,,,84120 84147 84148
+901,companion,26,Paris,trim,nearest,1,12,14,3,3,1,,,,,16717 16718 16731
+902,companion,26,Paris,trim,nearest,1,10,12,3,3,1,,,,,49754 49764 49792
+903,companion,26,Paris,trim,nearest,1,11,13,3,3,1,,,,,53954 53967 53968
+904,companion,26,Paris,trim,nearest,1,10,12,3,3,1,,,,,58560 58574 58575
+905,companion,26,Paris,trim,nearest,1,10,13,4,4,1,,,,,75397 75399 75527 75528
+906,companion,26,Paris,trim,nearest,1,11,13,3,3,1,,,,,91508 91593 91594
+907,companion,26,Paris,trim,nearest,1,10,12,3,3,1,,,,,98394 98425 98588
+908,companion,26,summary,trim,nearest,1,28,30,3,3,1,,,,,17848 17854 17876
+909,companion,26,summary,trim,nearest,1,28,30,3,3,1,,,,,89296 89314 89366
+910,companion,27,Paris,trim,nearest,1,10,13,4,4,1,,,,,11409 11449 11476 11477
+911,companion,27,Paris,trim,nearest,-1,12,10,3,3,1,,,,,20712 20720 20789
+912,companion,27,Paris,trim,nearest,-1,12,10,3,3,1,,,,,21793 21806 21811
+913,companion,27,Paris,trim,nearest,1,11,13,3,3,1,,,,,61350 61351 61477
+914,companion,27,Paris,trim,nearest,-1,12,10,3,3,1,,,,,67981 68002 68044
+915,companion,27,Paris,trim,nearest,1,10,12,3,3,1,,,,,69178 69196 69349
+916,companion,27,Paris,trim,nearest,1,10,12,3,3,1,,,,,75884 75939 75940
+917,companion,27,Paris,trim,nearest,1,10,12,3,3,1,,,,,91484 91493 91494
+918,companion,28,Paris,trim,nearest,1,10,12,3,3,1,,,,,5854 5869 5870
+919,companion,28,Paris,trim,nearest,1,10,12,3,3,1,,,,,34118 34155 34156
+920,companion,28,Paris,trim,nearest,1,9,11,3,3,1,,,,,50080 50088 50107
+921,companion,28,Paris,trim,nearest,-1,12,10,3,3,1,,,,,57214 57237 57280
+922,companion,28,Paris,trim,nearest,1,11,13,3,3,1,,,,,57777 57780 57781
+923,companion,28,Paris,trim,nearest,1,10,12,3,3,1,,,,,87613 87626 87627
+924,companion,28,summary,trim,nearest,1,8,10,3,3,1,,,,,48910 48911 48939
+925,companion,28,summary,trim,nearest,-1,30,28,3,3,1,,,,,59819 59843 59851
+926,companion,30,Paris,trim,nearest,1,11,13,3,3,1,,,,,8816 8976 8977
+927,companion,30,Paris,trim,nearest,1,10,12,3,3,1,,,,,18446 18493 18494
+928,companion,30,summary,trim,nearest,1,15,17,3,3,1,,,,,9860 9911 9929
+929,companion,31,Paris,plain,nearest,1,10,12,3,3,1,,,,,12345 12349 12350
+930,companion,31,Paris,trim,nearest,1,12,14,3,3,1,,,,,2436 2437 2526
+931,companion,31,Paris,trim,nearest,1,10,12,3,3,1,,,,,12345 12349 12350
+932,companion,31,Paris,trim,nearest,1,10,12,3,3,1,,,,,47386 47395 47396
+933,companion,31,Paris,trim,nearest,-1,12,10,3,3,1,,,,,53846 53883 53931
+934,companion,31,summary,trim,nearest,-1,30,28,3,3,1,,,,,18666 18676 18758
+935,companion,32,Paris,plain,nearest,1,12,14,3,3,1,,,,,17594 17595 17649
+936,companion,32,Paris,trim,nearest,1,12,14,3,3,1,,,,,5094 5095 5159
+937,companion,32,Paris,trim,nearest,1,11,13,3,3,1,,,,,9302 9350 9351
+938,companion,32,Paris,trim,nearest,1,11,13,3,3,1,,,,,10394 10483 10484
+939,companion,32,Paris,trim,nearest,-1,12,10,3,3,1,,,,,10891 10904 10965
+940,companion,32,Paris,trim,nearest,1,12,14,3,3,1,,,,,17594 17595 17649
+941,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,17874 17875 17885
+942,companion,32,Paris,trim,nearest,-1,12,10,3,3,1,,,,,22332 22358 22365
+943,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,36424 36468 36469
+944,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,39359 39385 39386
+945,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,59641 59662 59688
+946,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,60944 60967 60992
+947,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,61969 61972 61973
+948,companion,32,Paris,trim,nearest,1,10,12,3,3,1,,,,,96800 96801 96811
+949,companion,33,Paris,plain,nearest,1,12,14,3,3,1,,,,,418 419 427
+950,companion,33,Paris,plain,nearest,1,10,12,3,3,1,,,,,5821 5828 5829
+951,companion,33,Paris,trim,nearest,1,12,14,3,3,1,,,,,418 419 427
+952,companion,33,Paris,trim,nearest,1,10,12,3,3,1,,,,,5821 5828 5829
+953,companion,33,Paris,trim,nearest,1,11,13,3,3,1,,,,,27434 27442 27443
+954,companion,33,summary,trim,nearest,-1,30,28,3,3,1,,,,,1328 1339 1344
+955,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,14300 14315 14316
+956,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,21488 21580 21581
+957,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,27342 27387 27415
+958,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,63616 63662 63663
+959,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,64595 64688 64689
+960,companion,34,Paris,plain,nearest,1,12,14,3,3,1,,,,,69969 69970 70032
+961,companion,34,Paris,plain,nearest,1,12,14,3,3,1,,,,,75782 75783 75792
+962,companion,34,Paris,plain,nearest,1,10,12,3,3,1,,,,,82513 82527 82528
+963,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,11154 11156 11157
+964,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,14300 14315 14316
+965,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,21488 21580 21581
+966,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,25530 25548 25549
+967,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,45977 45987 45988
+968,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,47641 47653 47654
+969,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,50411 50419 50420
+970,companion,34,Paris,trim,nearest,1,10,13,4,4,1,,,,,53008 53017 53018 53027
+971,companion,34,Paris,trim,nearest,1,12,14,3,3,1,,,,,59312 59313 59324
+972,companion,34,Paris,trim,nearest,1,9,11,3,3,1,,,,,60042 60051 60062
+973,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,60510 60526 60559
+974,companion,34,Paris,trim,nearest,1,10,13,4,4,1,,,,,64595 64604 64622 64623
+975,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,65655 65660 65668
+976,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,66381 66425 66426
+977,companion,34,Paris,trim,nearest,1,12,14,3,3,1,,,,,69969 69970 70032
+978,companion,34,Paris,trim,nearest,1,9,11,3,3,1,,,,,70053 70093 70106
+979,companion,34,Paris,trim,nearest,1,10,13,4,4,1,,,,,71865 71885 71896 71897
+980,companion,34,Paris,trim,nearest,1,11,13,3,3,1,,,,,72182 72198 72199
+981,companion,34,Paris,trim,nearest,1,10,13,4,4,1,,,,,72543 72552 72554 72555
+982,companion,34,Paris,trim,nearest,1,12,14,3,3,1,,,,,75782 75783 75792
+983,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,78348 78359 78360
+984,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,82513 82527 82528
+985,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,83247 83257 83273
+986,companion,34,Paris,trim,nearest,1,10,12,3,3,1,,,,,86829 86840 86841
+987,companion,34,summary,trim,nearest,1,8,10,3,3,1,,,,,22973 22974 22991
+988,companion,35,Paris,plain,nearest,1,10,12,3,3,1,,,,,41224 41232 41233
+989,companion,35,Paris,trim,nearest,1,10,13,4,4,1,,,,,1430 1458 1468 1469
+990,companion,35,Paris,trim,nearest,1,12,14,3,3,1,,,,,4687 4688 4740
+991,companion,35,Paris,trim,nearest,1,10,12,3,3,1,,,,,15262 15293 15294
+992,companion,35,Paris,trim,nearest,1,10,12,3,3,1,,,,,41224 41232 41233
+993,companion,35,Paris,trim,nearest,1,12,14,3,3,1,,,,,49731 49732 49740
+994,companion,36,Paris,plain,nearest,1,10,12,3,3,1,,,,,11192 11257 11258
+995,companion,36,Paris,trim,nearest,1,10,12,3,3,1,,,,,2877 2933 2934
+996,companion,36,Paris,trim,nearest,1,10,12,3,3,1,,,,,11192 11257 11258
+997,companion,36,Paris,trim,nearest,1,10,12,3,3,1,,,,,23390 23413 23414
+998,companion,36,Paris,trim,nearest,1,10,12,3,3,1,,,,,24250 24254 24255
+999,companion,36,Paris,trim,nearest,1,10,12,3,3,1,,,,,26597 26610 26667
+1000,companion,36,Paris,trim,nearest,-1,12,10,3,3,1,,,,,26667 26672 26732
+1001,companion,36,Paris,trim,nearest,1,11,13,3,3,1,,,,,27733 27760 27761
+1002,companion,36,Paris,trim,nearest,1,11,13,3,3,1,,,,,32399 32401 32402
+1003,companion,36,Paris,trim,nearest,1,11,13,3,3,1,,,,,34317 34319 34320
+1004,companion,36,Paris,trim,nearest,-1,12,10,3,3,1,,,,,38353 38437 38443
+1005,companion,36,Paris,trim,nearest,-1,12,10,3,3,1,,,,,40419 40423 40426
+1006,companion,36,Paris,trim,nearest,1,9,12,4,4,1,,,,,41436 41441 41449 41450
+1007,companion,36,Paris,trim,nearest,1,9,11,3,3,1,,,,,43348 43353 43370
+1008,companion,36,Paris,trim,nearest,1,11,13,3,3,1,,,,,59104 59106 59115
+1009,companion,36,summary,plain,nearest,-1,30,28,3,3,1,,,,,129372 129406 129425
+1010,companion,36,summary,trim,nearest,-1,30,28,3,3,1,,,,,129372 129406 129425
+1011,companion,37,Paris,plain,nearest,1,10,12,3,3,1,,,,,14767 14806 14807
+1012,companion,37,Paris,trim,nearest,-1,13,11,3,3,1,,,,,2565 2566 2584
+1013,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,4505 4513 4515
+1014,companion,37,Paris,trim,nearest,1,11,13,3,3,1,,,,,4945 4946 4963
+1015,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,8165 8193 8194
+1016,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,14767 14806 14807
+1017,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,16005 16026 16027
+1018,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,17048 17056 17058
+1019,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,20731 20737 20739
+1020,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,20773 20804 20805
+1021,companion,37,Paris,trim,nearest,1,11,13,3,3,1,,,,,25714 25716 25717
+1022,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,30568 30579 30580
+1023,companion,37,Paris,trim,nearest,1,10,12,3,3,1,,,,,34404 34408 34409
+1024,companion,38,Paris,plain,nearest,1,10,12,3,3,1,,,,,59490 59585 59586
+1025,companion,38,Paris,trim,nearest,1,10,12,3,3,1,,,,,22824 22833 22834
+1026,companion,38,Paris,trim,nearest,1,10,12,3,3,1,,,,,26058 26137 26138
+1027,companion,38,Paris,trim,nearest,1,10,13,4,4,1,,,,,55026 55167 55169 55170
+1028,companion,39,Paris,trim,nearest,1,12,14,3,3,1,,,,,13499 13500 13512
+1029,companion,40,Paris,trim,nearest,-1,11,9,3,3,1,,,,,1076 1166 1171
+1030,companion,40,Paris,trim,nearest,-1,12,10,3,3,1,,,,,8787 9028 9093
+1031,companion,40,Paris,trim,nearest,1,10,12,3,3,1,,,,,11291 11305 11306
+1032,companion,41,Paris,trim,nearest,1,10,12,3,3,1,,,,,1564 1608 1609
+1033,companion,41,Paris,trim,nearest,1,10,12,3,3,1,,,,,6380 6398 6399
+1034,companion,41,Paris,trim,nearest,1,10,12,3,3,1,,,,,17158 17192 17195
+1035,companion,41,Paris,trim,nearest,1,12,14,3,3,1,,,,,30790 30791 30863
+1036,companion,41,Paris,trim,nearest,1,10,12,3,3,1,,,,,42325 42328 42329
+1037,companion,41,Paris,trim,nearest,1,11,13,3,3,1,,,,,45953 46084 46085
+1038,companion,41,Paris,trim,nearest,1,10,12,3,3,1,,,,,49920 49949 49950
+1039,companion,41,summary,plain,nearest,1,7,9,3,3,1,,,,,40716 40739 40740
+1040,companion,41,summary,trim,nearest,1,7,9,3,3,1,,,,,37359 37367 37368
+1041,companion,42,Paris,trim,nearest,1,12,14,3,3,1,,,,,1458 1459 1492
+1042,companion,42,Paris,trim,nearest,1,11,13,3,3,1,,,,,9119 9216 9217
+1043,companion,42,Paris,trim,nearest,1,12,14,3,3,1,,,,,18116 18117 18125
+1044,companion,42,Paris,trim,nearest,1,10,12,3,3,1,,,,,20422 20432 20433
+1045,companion,44,Paris,trim,nearest,1,10,12,3,3,1,,,,,22473 22478 22489
+1046,companion,44,Paris,trim,nearest,1,10,12,3,3,1,,,,,31995 32064 32065
+1047,companion,44,Paris,trim,nearest,-1,12,10,3,3,1,,,,,40861 40873 40896
+1048,companion,44,summary,trim,nearest,-1,30,28,3,3,1,,,,,18089 18224 18304
+1049,companion,45,Paris,trim,nearest,1,10,12,3,3,1,,,,,12543 12605 12746
+1050,companion,47,Paris,trim,nearest,1,10,12,3,3,1,,,,,43 55 56
+1051,companion,47,Paris,trim,nearest,1,10,12,3,3,1,,,,,5581 5595 5598
+1052,companion,47,Paris,trim,nearest,1,10,12,3,3,1,,,,,7277 7283 7285
+1053,companion,47,Paris,trim,nearest,1,10,12,3,3,1,,,,,7320 7351 7352
+1054,companion,47,Paris,trim,nearest,1,11,13,3,3,1,,,,,10712 10875 10876
+1055,companion,47,Paris,trim,nearest,1,11,13,3,3,1,,,,,12232 12244 12245
+1056,companion,47,Paris,trim,nearest,1,10,12,3,3,1,,,,,15011 15029 15030
+1057,companion,47,summary,trim,nearest,1,15,17,3,3,1,,,,,11763 11814 11832
+1058,companion,49,Paris,plain,nearest,1,10,12,3,3,1,,,,,45487 45503 45504
+1059,companion,49,Paris,trim,nearest,1,10,13,4,4,1,,,,,1049 1056 1061 1062
+1060,companion,49,Paris,trim,nearest,-1,13,11,3,3,1,,,,,7809 7813 7825
+1061,companion,49,Paris,trim,nearest,1,11,13,3,3,1,,,,,8047 8051 8052
+1062,companion,49,Paris,trim,nearest,1,10,12,3,3,1,,,,,9260 9308 9309
+1063,companion,49,Paris,trim,nearest,1,10,13,4,4,1,,,,,14915 14939 14942 14994
+1064,companion,49,Paris,trim,nearest,1,10,12,3,3,1,,,,,31746 31761 31762
+1065,companion,49,Paris,trim,nearest,1,10,12,3,3,1,,,,,45487 45503 45504
+1066,companion,49,summary,trim,nearest,1,15,17,3,3,1,,,,,47094 47115 47118
+1067,companion,51,Paris,plain,nearest,1,12,14,3,3,1,,,,,23940 23941 24041
+1068,companion,51,Paris,plain,nearest,-1,6,4,3,3,1,,,,,86604 86667 86670
+1069,companion,51,Paris,trim,nearest,1,11,13,3,3,1,,,,,5947 6024 6025
+1070,companion,51,Paris,trim,nearest,1,10,13,4,4,1,,,,,10058 10084 10093 10094
+1071,companion,51,Paris,trim,nearest,1,10,14,5,5,1,,,,,23906 23936 23940 23941 24041
+1072,companion,51,Paris,trim,nearest,1,10,12,3,3,1,,,,,42252 42258 42284
+1073,companion,51,Paris,trim,nearest,1,10,12,3,3,1,,,,,45011 45061 45062
+1074,companion,51,Paris,trim,nearest,1,12,14,3,3,1,,,,,47826 47827 47833
+1075,companion,51,Paris,trim,nearest,1,10,13,4,4,1,,,,,49646 49660 49680 49681
+1076,companion,51,Paris,trim,nearest,1,12,14,3,3,1,,,,,50179 50180 50209
+1077,companion,51,Paris,trim,nearest,-1,12,10,3,3,1,,,,,52216 52306 52311
+1078,companion,51,Paris,trim,nearest,1,10,13,4,4,1,,,,,55843 55849 55909 55910
+1079,companion,51,Paris,trim,nearest,1,11,13,3,3,1,,,,,63976 63993 63994
+1080,companion,51,Paris,trim,nearest,1,10,13,4,4,1,,,,,68191 68199 68210 68211
+1081,companion,51,Paris,trim,nearest,-1,12,10,3,3,1,,,,,79544 79603 79611
+1082,companion,51,Paris,trim,nearest,-1,6,4,3,3,1,,,,,86604 86667 86670
+1083,companion,51,Paris,trim,nearest,1,12,14,3,3,1,,,,,97719 97720 97738
+1084,companion,51,Paris,trim,nearest,1,10,12,3,3,1,,,,,104224 104243 104244
+1085,companion,51,Paris,trim,nearest,1,11,13,3,3,1,,,,,113125 113140 113141
+1086,companion,51,Paris,trim,nearest,-1,11,9,3,3,1,,,,,123507 123517 123533
+1087,companion,51,summary,trim,nearest,1,28,30,3,3,1,,,,,22571 22583 22607
+1088,companion,51,summary,trim,nearest,1,28,30,3,3,1,,,,,121192 121195 121220
+1089,companion,53,Paris,trim,nearest,1,8,10,3,3,1,,,,,31166 31543 31577
+1090,companion,53,Paris,trim,nearest,1,8,10,3,3,1,,,,,43823 44100 44127
+1091,companion,56,Paris,trim,nearest,1,10,12,3,3,1,,,,,4949 5000 5067
+1092,companion,56,Paris,trim,nearest,-1,12,10,3,3,1,,,,,5067 5087 5097
+1093,companion,57,Paris,plain,nearest,1,10,12,3,3,1,,,,,5414 5510 5511
+1094,companion,61,Paris,trim,nearest,1,10,12,3,3,1,,,,,5137 5149 5209
+1095,companion,66,Paris,trim,nearest,1,11,13,3,3,1,,,,,7024 7026 7027
+1096,companion,66,Paris,trim,nearest,1,10,12,3,3,1,,,,,20740 20747 20750
+1097,companion,66,Paris,trim,nearest,1,10,12,3,3,1,,,,,21696 21727 21728
+1098,companion,66,Paris,trim,nearest,1,10,12,3,3,1,,,,,24283 24286 24287
+1099,companion,66,Paris,trim,nearest,1,10,13,4,4,1,,,,,34344 34451 34453 34454
+1100,companion,67,summary,trim,nearest,1,15,17,3,3,1,,,,,35619 35633 35634
+1101,companion,69,Paris,trim,nearest,-1,12,10,3,3,1,,,,,11777 11996 12063
+1102,companion,69,Paris,trim,nearest,1,10,12,3,3,1,,,,,14306 14320 14321
+1103,companion,69,Paris,trim,nearest,-1,12,10,3,3,1,,,,,78804 78856 78877
+1104,companion,71,Paris,plain,nearest,1,10,12,3,3,1,,,,,48448 48509 48510
+1105,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,1187 1198 1199
+1106,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,2536 2545 2546
+1107,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,2570 2641 2643
+1108,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,15393 15395 15396
+1109,companion,71,Paris,trim,nearest,-1,13,11,3,3,1,,,,,15929 15930 15967
+1110,companion,71,Paris,trim,nearest,-1,12,10,3,3,1,,,,,18263 18275 18345
+1111,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,21278 21334 21335
+1112,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,48448 48509 48510
+1113,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,53358 53373 53387
+1114,companion,71,Paris,trim,nearest,-1,12,10,3,3,1,,,,,56523 56622 56642
+1115,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,60089 60112 60113
+1116,companion,71,Paris,trim,nearest,1,10,12,3,3,1,,,,,60909 60913 60914
+1117,companion,71,Paris,trim,nearest,1,10,13,4,4,1,,,,,68922 68935 68956 68957
+1118,companion,71,Paris,trim,nearest,1,11,13,3,3,1,,,,,70699 70701 70702
+1119,companion,71,Paris,trim,nearest,-1,12,10,3,3,1,,,,,74472 74554 74561
+1120,companion,71,Paris,trim,nearest,-1,12,10,3,3,1,,,,,76498 76502 76505
+1121,companion,71,summary,trim,nearest,1,8,10,3,3,1,,,,,1419 1420 1438
+1122,companion,73,Paris,trim,nearest,1,10,12,3,3,1,,,,,5543 5578 5580
+1123,companion,73,Paris,trim,nearest,1,10,12,3,3,1,,,,,30310 30317 30318
+1124,companion,73,Paris,trim,nearest,1,11,13,3,3,1,,,,,30579 30580 30627
+1125,companion,73,Paris,trim,nearest,1,10,12,3,3,1,,,,,30768 30775 30776
+1126,companion,73,Paris,trim,nearest,1,10,12,3,3,1,,,,,31346 31367 31391
+1127,companion,73,Paris,trim,nearest,1,12,14,3,3,1,,,,,62071 62072 62083
+1128,companion,73,Paris,trim,nearest,1,10,12,3,3,1,,,,,65532 65539 65540
+1129,companion,73,Paris,trim,nearest,1,12,14,3,3,1,,,,,66208 66209 66238
+1130,companion,74,Paris,trim,same,1,11,13,3,3,1,,,,,7768 7769 7770
+1131,companion,74,Paris,trim,nearest,1,10,12,3,3,1,,,,,1931 1935 1936
+1132,companion,74,Paris,trim,nearest,1,11,13,3,3,1,,,,,7768 7769 7770
+1133,companion,76,Paris,trim,nearest,1,10,12,3,3,1,,,,,18758 18781 18829
+1134,companion,77,Paris,trim,nearest,1,10,12,3,3,1,,,,,1110 1148 1149
+1135,companion,77,Paris,trim,nearest,1,10,13,4,4,1,,,,,11596 11695 11697 11698
+1136,companion,77,summary,trim,nearest,-1,16,14,3,3,1,,,,,1355 1383 1385
+1137,companion,81,Paris,trim,same,1,11,13,3,3,1,,,,,10142 10143 10144
+1138,companion,81,Paris,trim,nearest,1,11,13,3,3,1,,,,,3698 3860 3861
+1139,companion,81,Paris,trim,nearest,1,11,13,3,3,1,,,,,10142 10143 10144
+1140,companion,81,Paris,trim,nearest,1,11,13,3,3,1,,,,,11548 11550 11551
+1141,companion,81,summary,trim,nearest,1,15,17,3,3,1,,,,,4737 4788 4806
+1142,companion,83,Paris,plain,nearest,1,12,14,3,3,1,,,,,50712 50713 50764
+1143,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,5670 5673 5674
+1144,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,16504 16538 16540
+1145,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,20025 20033 20034
+1146,companion,83,Paris,trim,nearest,1,10,13,4,4,1,,,,,35710 35759 35792 35793
+1147,companion,83,Paris,trim,nearest,-1,12,10,3,3,1,,,,,37361 37378 37382
+1148,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,40975 40991 40992
+1149,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,41745 41751 41752
+1150,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,44013 44020 44021
+1151,companion,83,Paris,trim,nearest,-1,13,11,3,3,1,,,,,47623 47624 47642
+1152,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,49488 49496 49498
+1153,companion,83,Paris,trim,nearest,1,11,13,3,3,1,,,,,49903 49904 49921
+1154,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,51709 51716 51717
+1155,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,54048 54056 54057
+1156,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,57099 57133 57134
+1157,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,65635 65692 65695
+1158,companion,83,Paris,trim,nearest,1,10,12,3,3,1,,,,,69100 69104 69105
+1159,companion,83,Paris,trim,nearest,1,12,14,3,3,1,,,,,71587 71588 71644
+1160,companion,83,summary,plain,nearest,1,8,10,3,3,1,,,,,72809 72810 72828
+1161,companion,83,summary,trim,nearest,1,8,10,3,3,1,,,,,72809 72810 72828
+1162,companion,84,Paris,plain,nearest,-1,6,4,3,3,1,,,,,68438 68441 68443
+1163,companion,84,Paris,trim,nearest,1,10,12,3,3,1,,,,,22570 22669 22680
+1164,companion,84,Paris,trim,nearest,1,90,92,3,3,1,,,,,52724 52726 52729
+1165,companion,84,Paris,trim,nearest,-1,6,4,3,3,1,,,,,68438 68441 68443
+1166,companion,90,Paris,trim,nearest,-1,13,11,3,3,1,,,,,1567 1568 1582
+1167,companion,91,Paris,plain,nearest,1,10,12,3,3,1,,,,,2279 2325 2443
+1168,companion,91,Paris,plain,nearest,-1,12,10,3,3,1,,,,,2456 2596 2617
+1169,companion,91,Paris,plain,nearest,1,12,14,3,3,1,,,,,13663 13664 13746
+1170,companion,91,Paris,trim,nearest,-1,12,10,3,3,1,,,,,1423 1450 1496
+1171,companion,91,Paris,trim,nearest,-1,12,10,3,3,1,,,,,2456 2596 2617
+1172,companion,91,Paris,trim,nearest,-1,11,9,3,3,1,,,,,12653 12664 12680
+1173,companion,91,Paris,trim,nearest,1,8,10,3,3,1,,,,,24546 24561 24578
+1174,companion,92,Paris,trim,nearest,-1,12,10,3,3,1,,,,,22081 22083 22121
+1175,companion,92,Paris,trim,nearest,1,11,13,3,3,1,,,,,22574 22576 22577
+1176,companion,92,Paris,trim,nearest,1,10,13,4,4,1,,,,,23891 23896 23899 23900
+1177,companion,92,Paris,trim,nearest,1,10,12,3,3,1,,,,,26518 26533 26534
+1178,companion,92,Paris,trim,nearest,-1,12,10,3,3,1,,,,,28078 28090 28095
+1179,companion,92,Paris,trim,nearest,1,10,12,3,3,1,,,,,29908 29943 29944
+1180,companion,92,Paris,trim,nearest,1,10,12,3,3,1,,,,,67480 67514 67588
+1181,companion,97,Paris,trim,nearest,1,10,12,3,3,1,,,,,10276 10288 10310
+1182,companion,97,Paris,trim,nearest,1,10,12,3,3,1,,,,,12540 12566 12630
+1183,companion,97,Paris,trim,nearest,-1,12,10,3,3,1,,,,,13477 13489 13497
+1184,companion,97,Paris,trim,nearest,1,10,12,3,3,1,,,,,14819 14858 14859
