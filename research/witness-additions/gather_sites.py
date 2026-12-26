@@ -1,5 +1,5 @@
 """Collapse review locations. Produce optional local transcriptions for visual comparison.
-python3 -B collect.py PRIVATE AUDIT [PRIVATE_NOTES]
+python3 -B gather_sites.py PRIVATE AUDIT [PRIVATE_NOTES]
 """
 from pathlib import Path
 from bisect import bisect_right
