@@ -1,0 +1,14 @@
+# A separate short list and five concrete disagreements
+
+A catalogue search for a photograph of BB00016 led to [a distinct printed list](https://www.h-net.org/~bahai/areprint/bab/M-R/majmuih1/athar.htm), pp. 45–47, indexed as **BB00352**. I have seen the first line of the inventory record, through جامل. A researcher has opened the images to check the identification and flagged the fifth word as قادم. The project [has seen this material](../alignments/gate-month-plan.md) and used this collection for concordances. I have not read the body of that short list here. The list is a comparative witness to the choice and order of names. It may be extracted from another known witness. The compilation includes more than one author.
+
+## Record before checking the rest
+
+1. The spelling of the first nine entries suggests that this is the **middle** word in the three-word formula of each gate of the Summary. Compare it with *all three* columns, the opening, and Paris. Count raw slots in each month and keep all differences from nineteen. Match at the *printed position*, no moving entries to improve agreement. Keep separate what the PI transcription says and what the printed image actually says. Count disagreements spanning the last place in one month to the first place in the next. Test order in the printed short list with each of the comparisons across the first break, ±1, and backwards. Score only unambiguous slots in each month for the literal score. The main comparison starts after the first month.
+2. For a sharper check, compare these **five sets of readings** before making any corrections. Count a group as exact only if all its members are present and in position, using the same folds as before. Give the raw count, no significance claim.
+   * IV.18–19, 75–76. From the prayer and actual opening words predict **عاون جازل**, against **سالط عاون** in BB00016. These can be two forms of a single known disagreement.
+   * IX.16–19, X.1. Expect **فالق راتق فاتق سابق سامق** at 168–172 on the strength of the longer work and Summary. The prayer introduces **هويل** before the first, and the raw inventory order of the last two is reversed. Look at both the position and the second pair.
+   * X.15–16. Expect **كابر باذخ** at 186–187 (Summary, opening), against an unrepaired **ازل باذخ** or **آزل باذخ** (the latter based on the names in Paris).
+   * XIV.3, 250. Expect **صالب** on the evidence of the Paris prayer, against **سابب**, which repeats the Summary triple in 196.
+   * XVI.4, 289. Expect **زادد** (Paris, Summary opening) against **مانع**, which repeats the Summary triple in 23.
+3. At the sixteen additions, compare the middle words of the Summary in place, even where there is doubt about the corrections. Re-examine any other disagreement based on the morphology of the names as exploration only. Use this test to locate evidence bearing on the incomplete openings, never to supply unauthenticated prose.
