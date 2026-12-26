@@ -6,6 +6,10 @@ We study how letters, numbers and visual arrangements work in the Arabic and Per
 
 Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
+**To check the latest work**, begin with [the two Arabic orders and the missing river](research/witness-additions/README.md). [Download the six comparisons](research/witness-additions/pages.html) and open them locally. Each includes its own sources. The [page ledger](research/witness-additions/physical.md) separates a reading in the body from a margin note or a digital interruption.
+
+For the language tests, compare [reading after 19](research/after-nineteen/README.md) and [predicting a grammatical role](research/roles-and-values/README.md). For Tablet order, see [reassigning whole replies](research/notice-order/README.md) and [quotations within paragraphs](research/complete-quotations/README.md). Each study includes the controls, failures and replay instructions.
+
 **Start with [a Tablet for each](research/notice-replies/README.md).** A short list predicted the three headings in a longer record. One new group could be checked. [Why the blinded readers were often wrong](research/notice-replies/readings.md) explains the test with missing answers. Use the [offline diagrams](research/epistle-context/map.html#each) to compare the actual order with the predictions.
 
 **Latest manuscript results, 26 December 2026.** [What we could recover](research/reading-followup/README.md) includes a letter and a separate reply, differences between the handwriting and typed files, the Báb’s numbered commentary, failed tests and an offline replay. [Open the diagrams locally](research/epistle-context/map.html). Review the [two-person reference](research/letter-packet/README.md#two-people-in-a-passage-with-three-addresses) before testing recipient order.

@@ -4,6 +4,14 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## The strongest recent comparisons
+
+1. **Which words belong together?** A shorter version of the Báb’s [four rivers](../witness-additions/rivers.md) gives recognition of Muḥammad’s prophethood to water. Three copies distinguish water with oneness from milk with prophethood. A repeated phrase explains how an entire association can disappear leaving a grammatical sentence. A related passage in the *Commentary on the Cow* was already known.
+2. **Which order travels?** In the Arabic *Hidden Words*, [one copy beginning with justice](../witness-additions/hidden-words.md) put 55 of 59 unviewed starts in their places in a second copy. Both lack the three plural addresses. Across a different pair of volumes the [Persian sections preserve 63 of 66 joins, the Arabic five](../witness-additions/persian.md). The [current Arabic arrangement links shared words](../witness-additions/words-in-order.md) unusually closely. Distinct words with equal numerical values showed no such clear effect.
+3. **How far does an earlier utterance extend?** [One short address](../witness-additions/covenant.md) closely follows two paragraphs in the *Book of the Covenant*. It ends where a new audience is addressed. It is one of [twenty](../witness-additions/packet.md) whose membership travels better than their order.
+
+[Compare the pages](../witness-additions/README.md) · [Page references for all 104 checks](../witness-additions/physical.md) · [Which gaps are recoverable?](../witness-additions/refrains.md)
+
 ## Where does a repeated pattern tell us something specific?
 
 * **[One Tablet for each person named](../notice-replies/README.md).** A notice in volume 44 led to three corresponding addresses in BH00139, in the order recorded before locating the longer version. One new case qualified. [Agreement between readers](../notice-replies/readings.md) often failed when the answer could be missing.
@@ -12,7 +20,12 @@
 * **One number in a table.** [Four runs of three equal totals](../seven-meets-eight/README.md) in the printed table start at figures 1, 2, 4 and 8. In the fourth run, both outside rows give **320**. The middle entry also reads 320 where the usual multiplication gives 324. The [40 × 8 explanation](../forty-and-eight/README.md) came after inspection. The [manuscript readings](../seven-meets-eight/witnesses.md) limit how far we can generalize the pattern.
 * **A safeguard for the next search.** Keeping one text per family [lost 3.48% of distinct seven-word sequences](../all-records/README.md), including an explicit numerical reading by Bahá’u’lláh. Search every available record. Keep related texts together when setting aside material for a test.
 
+* **When only the introductions survive.** [Grammar and shared words](../notice-order/README.md) put two supplied replies in order 77 times, reversed them 27 times and tied six times. The gain over shared words missed the planned threshold. No reply was a unique first choice in 68 searches across 10,861 texts. [Seven further reports](../complete-quotations/README.md) were too few to settle it.
+
 ## Can a numerical match supply a word?
+
+* **Read after nineteen.** [An eight-word sequence](../after-nineteen/README.md) permits an Arabic reading. It borrows a clause and breaks immediately. In the wider comparison, two masked readers agreed on a six-word stretch in 3 of 187 original blocks, 3 for another number and 5 with the same words scrambled. No original block sustained twelve.
+* **Supply the needed part of speech.** [245 for nouns and 306 for verbs](../roles-and-values/README.md) led by 14.82 percentage points when chosen. On new words and Tablets the lead fell to 0.56 points. The verbs went the other way.
 
 * **The Persian fragment.** Consecutive word values in a Tablet select a [phrase about truth and knowledge](../number-readings/orders.md). Two other passages attest the last two words together. A [search of 12,311 other records](../number-readings/restart.md) for the same words at any positions recovered just the known source. The fragment did not continue. Across [344 new list comparisons](../number-readings/lists.md), one original reading and two reversals passed the first check.
 * **Words chosen before lookup.** In [72 editorial selections](../number-readings/first.md), 26 had exact sources among consecutive letters. An [Arabic example with letter positions](../number-readings/land-reading.md) returned to the opening word before the count stopped. The [other nine qualifying passages](../number-readings/return.md) produced no confirmed reading at that boundary.
