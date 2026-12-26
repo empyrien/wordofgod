@@ -1,0 +1,12 @@
+# The same expression in the Book of Names
+
+[Concordance row 112](usage/springs.csv) is the other surviving *nineteen rivers* hit from the first search. The spreadsheet work, the point and name studies and the earlier Friday prayers already made “All Things”, 19, 361, and the Báb's *Kitáb-i-Asmá’* central to this project. We have read [BB00003 §1658 in the inventory](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=1658&lang=original) and seen the list of sources. The 53 typed volumes did not give a second copy of this phrase in the Báb. No manuscript of this passage has been identified or opened in this experiment.
+
+## What could break the comparison
+
+1. Check that the scribe actually wrote **تسعة عشر نهراً**, especially the initial nūn. Nineteen *months*, **شهراً**, is a plausible and completely different reading. Check a possible extra letter in the verb. Read across page boundaries and marginal amendments. Seek two independent copies. Do not count a second scan or type reset of the same thing as independent.
+2. Specifically expect a conjunction of **عدد كل شيء**, **في أسمائك** and **في تسعة عشر نهراً**, in that order, in a prayer that also mentions the One God will make manifest. Do not restore any term from this forecast if the page is illegible. If a reading differs, ask if the expression and the meaning survive. Establish the actual heading, name under discussion, and any directions, illustration, ratios or numbers in the surrounding section.
+3. Use the other records and manuscript transcriptions to count uninterrupted occurrences of that numeral and noun in either order. Include orthographic variants and **months as a control**, and check parallel wording with other numerals. Search for *kull shay’* within 12 words, the term for names and any alternative guidance given by the texts. Note lost or partial works and duplicated families. The phrase was selected after following several leads. No chance probability based on the rarity of the best image.
+4. An explicit mathematical bridge would require **more than** all things being 361 and 19 × 19 being 361. Ask whether the section itself specifies a division, nineteen ordered names or a method for materializing words from each letter. Check contemporary scholarship and distinguish known phenomena, textual observation, reconstruction and conjecture.
+
+The result cannot be used to tune the already specified channels in [the Tablet](plan.md). It could motivate a different experiment afterwards.
