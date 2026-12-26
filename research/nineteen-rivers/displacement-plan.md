@@ -1,0 +1,15 @@
+# What travels with a missing name?
+
+A change is visible on [day 27](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj458.jpg) when the Summary of the Book of Names is put beside a daily register. [Earlier plans](daily-cross-plan.md) · [all three alignments](list/daily-best.csv). A prior test of the personal addresses is also in progress. The first two predicted names did not match. No new test statistic will be described as blind to these facts.
+
+## Sensitivity to how the pages were read
+
+* Permit forward and backward one-place changes, at any boundary through day 85. Also compare two changes in any directions, ties allowed, constant displacements from −3 to +3 and a wholly unrestricted daily choice within that range. The last is an overfitted ceiling. Compare fixed windows of 19 days, unanimous readings and each single deletion. Do this for each reader and for both the Summary and the Ocean of Lights table. Retain the last ten repeated names as a separate check.
+* Predict each omitted day from the two-forward-step model fit on the rest. For an ambiguous position require that **all** best placements get the omitted name right. Also give the looser bound for any placement. Repeat leaving out a page at a time. The result measures the extent to which the undisturbed rows can fill in a gap. None of these measurements gives an independent p-value.
+
+## Is the discrepancy visible outside these two lists?
+
+Look for another appearance of a distinctive group of **four** successive names in the originals of the Báb or Bahá’u’lláh. Require one of the two inner positions to lie on a displacement, or at least one position to differ between the aligned lists. Compare the Summary, the Book headings and the log on the **same** criterion. Count groups unchanged in all three separately. Derive a separate reading with the additional uncertain orthographic forms in the two other diary transcriptions. No stemming beyond initial simple attachment, no roots and no rearranging names.
+
+* Start with contiguous words, with or without separate الله between them. Second, permit up to 40 intervening words per link, including prose using the names at regular intervals, taking the earliest match and never leaving one work. Deduplicate identical occurrences by text family. Record all matches and all competing names that occur in between. The famous sequence in the first month, the Book of Names, its Summary, the diary and works explicitly identified as variant copies are positive or related cases. To support a reading of the disputed position require the passage not to include the proposed omitted name in the gap.
+* A separate **dated** passage or a complete litany independently preserving the jump from أفضل to أعلى and the nearby names in order would be informative. The general presence of divine names is insufficient. We know there are some other ordered lists from earlier project experiments. This comparison is descriptive. No claim of a previously unseen corpus, authorship, hidden text or intention.
