@@ -1,5 +1,5 @@
 """Original word positions. No coincident matches across two works.
-python3 -B stages.py RAW PREP OLDER_TSV OUT [QURAN_JSON]
+python3 -B stages.py RAW PREP OLDER_TSV OUT [QURAN_JSON] [control]
 """
 from short_promise import all_books,write,Path,sys,Counter,defaultdict,re
 from itertools import product
@@ -35,7 +35,9 @@ def classify(w):
     return d
 
 
-def run(raw,prep,old,out,q=Path('.work/quran.json')):
+def run(raw,prep,old,out,q=Path('.work/quran.json'),mode=None):
+    assert mode is None or str(mode)=='control'
+    stem='retest' if mode else 'stages'
     rows=defaultdict(list)
     totals=defaultdict(Counter)
     for meta,w,ref in all_books(raw,prep,old,q):
@@ -45,6 +47,7 @@ def run(raw,prep,old,out,q=Path('.work/quran.json')):
         totals[code]['tokens']+=len(w)
         if not any('نطف' in t or 'مضغ' in t for t in w):continue
         w=[s.replace('ة','ه') for s in w]
+        if mode and code=='QU':w=[x.replace('ءاخر','اخر') for x in w]
         d=classify(w)
         counts=totals[code]
         tags=['drop','clot','morsel','bones','flesh','new','sun','time','power','degree']
@@ -61,6 +64,9 @@ def run(raw,prep,old,out,q=Path('.work/quran.json')):
                 for z in product(*(parts(k) for k in keys)):
                     u=(j,)+z
                     if max(u)-min(u)>100 or len(set(u))<4:continue
+                    if mode and kind=='stages':
+                        other=next(a for a in d['another'] if 0<a-u[3]<=3)
+                        if max(max(u),other)-min(u)>100:continue
                     direction=1 if tuple(sorted(u))==u else -1 if tuple(sorted(u,reverse=True))==u else 0
                     strict=kind=='stages' or (w[u[-1]] in STRICT and
                          w[u[1]].lstrip('وفب') in LITTIME)
@@ -88,7 +94,7 @@ def run(raw,prep,old,out,q=Path('.work/quran.json')):
                          for k in ['drop','bones','flesh','new','sun']}))
     rows['totals']=[dict(author=k,**c)for k,c in sorted(totals.items())]
     for k,v in rows.items():
-        print(k,len(v));write(out/('stages-'+k+'.csv'),' '.join(v[0]),v)
+        print(k,len(v));write(out/(stem+'-'+k+'.csv'),' '.join(v[0]),v)
     print(Counter((r['kind'],r['direction'],r['author'])for r in rows['hits']))
 
 
