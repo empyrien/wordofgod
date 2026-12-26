@@ -1,0 +1,3906 @@
+{
+  "controls": [
+    {
+      "host": 1,
+      "i": 1,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.004166666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 2,
+        "check": {
+          "orders": 720,
+          "p": 0.9819444444444444
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.7778,
+        "passed": false,
+        "reverse_p": 0.74078,
+        "terminal_p": 0.92426
+      }
+    },
+    {
+      "host": 2,
+      "i": 2,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          14
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5173611111111112
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.2243,
+        "passed": false,
+        "reverse_p": 0.44888,
+        "terminal_p": 0.2243
+      }
+    },
+    {
+      "host": 1,
+      "i": 3,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.043055555555555555
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00076,
+        "passed": true,
+        "reverse_p": 0.82142,
+        "terminal_p": 0.00076
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5583333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.12712,
+        "passed": false,
+        "reverse_p": 0.62442,
+        "terminal_p": 0.12712
+      }
+    },
+    {
+      "host": 2,
+      "i": 4,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5069444444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.04984,
+        "passed": false,
+        "reverse_p": 0.92542,
+        "terminal_p": 0.04984
+      }
+    },
+    {
+      "host": 1,
+      "i": 5,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.7555555555555555
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.22292,
+        "passed": false,
+        "reverse_p": 0.2689,
+        "terminal_p": 0.22292
+      }
+    },
+    {
+      "host": 2,
+      "i": 6,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.006944444444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8125
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.43138,
+        "passed": false,
+        "reverse_p": 0.68734,
+        "terminal_p": 0.43138
+      }
+    },
+    {
+      "host": 1,
+      "i": 7,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.0002,
+        "passed": true,
+        "reverse_p": 0.9996,
+        "terminal_p": 0.0002
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.2388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.69122,
+        "passed": false,
+        "reverse_p": 0.1525,
+        "terminal_p": 0.78692
+      }
+    },
+    {
+      "host": 2,
+      "i": 8,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.4565972222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.97032,
+        "passed": false,
+        "reverse_p": 0.9083,
+        "terminal_p": 0.97032
+      }
+    },
+    {
+      "host": 1,
+      "i": 9,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.008333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00058,
+        "passed": true,
+        "reverse_p": 0.42884,
+        "terminal_p": 0.00058
+      },
+      "scrambled": {
+        "best_start": 4,
+        "check": {
+          "orders": 720,
+          "p": 0.5291666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.69042,
+        "passed": false,
+        "reverse_p": 0.57754,
+        "terminal_p": 0.80512
+      }
+    },
+    {
+      "host": 2,
+      "i": 10,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9982638888888888
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.09402,
+        "passed": false,
+        "reverse_p": 0.95648,
+        "terminal_p": 0.09402
+      }
+    },
+    {
+      "host": 1,
+      "i": 11,
+      "intact": {
+        "best_start": 3,
+        "check": {
+          "orders": 720,
+          "p": 0.002777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.0001,
+        "passed": true,
+        "reverse_p": 0.99996,
+        "terminal_p": 0.0001
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5583333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.93872,
+        "passed": false,
+        "reverse_p": 0.45846,
+        "terminal_p": 0.93872
+      }
+    },
+    {
+      "host": 2,
+      "i": 12,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6336805555555556
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.7699,
+        "passed": false,
+        "reverse_p": 0.44604,
+        "terminal_p": 0.7699
+      }
+    },
+    {
+      "host": 1,
+      "i": 13,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.14444444444444443
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00592,
+        "passed": false,
+        "reverse_p": 0.9379,
+        "terminal_p": 0.00592
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.95
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.5556,
+        "passed": false,
+        "reverse_p": 0.20592,
+        "terminal_p": 0.82638
+      }
+    },
+    {
+      "host": 2,
+      "i": 14,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.005208333333333333
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.984375
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.6325,
+        "passed": false,
+        "reverse_p": 0.54576,
+        "terminal_p": 0.6325
+      }
+    },
+    {
+      "host": 1,
+      "i": 15,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00134,
+        "passed": true,
+        "reverse_p": 0.76514,
+        "terminal_p": 0.00134
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.6805555555555556
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.56796,
+        "passed": false,
+        "reverse_p": 0.9432,
+        "terminal_p": 0.56796
+      }
+    },
+    {
+      "host": 2,
+      "i": 16,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5104166666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.28308,
+        "passed": false,
+        "reverse_p": 0.49004,
+        "terminal_p": 0.28308
+      }
+    },
+    {
+      "host": 1,
+      "i": 17,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.027777777777777776
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 4e-05,
+        "passed": true,
+        "reverse_p": 0.65442,
+        "terminal_p": 4e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.5388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.3098,
+        "passed": false,
+        "reverse_p": 0.34646,
+        "terminal_p": 0.42824
+      }
+    },
+    {
+      "host": 2,
+      "i": 18,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.4270833333333333
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.01582,
+        "passed": false,
+        "reverse_p": 0.81348,
+        "terminal_p": 0.01582
+      }
+    },
+    {
+      "host": 1,
+      "i": 19,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.005555555555555556
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 2,
+        "check": {
+          "orders": 720,
+          "p": 0.9263888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.09358,
+        "passed": false,
+        "reverse_p": 0.1138,
+        "terminal_p": 0.19178
+      }
+    },
+    {
+      "host": 2,
+      "i": 20,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.022569444444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99988,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.4236111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.71864,
+        "passed": false,
+        "reverse_p": 0.174,
+        "terminal_p": 0.71864
+      }
+    },
+    {
+      "host": 1,
+      "i": 21,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.74422,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 1.0
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.70458,
+        "passed": false,
+        "reverse_p": 0.09514,
+        "terminal_p": 0.70458
+      }
+    },
+    {
+      "host": 2,
+      "i": 22,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2986111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.77448,
+        "passed": false,
+        "reverse_p": 0.70674,
+        "terminal_p": 0.77448
+      }
+    },
+    {
+      "host": 1,
+      "i": 23,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.7611111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.88826,
+        "passed": false,
+        "reverse_p": 0.88872,
+        "terminal_p": 0.88826
+      }
+    },
+    {
+      "host": 2,
+      "i": 24,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.3246527777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.58982,
+        "passed": false,
+        "reverse_p": 0.70002,
+        "terminal_p": 0.58982
+      }
+    },
+    {
+      "host": 1,
+      "i": 25,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.002777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.42777777777777776
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.06396,
+        "passed": false,
+        "reverse_p": 0.63804,
+        "terminal_p": 0.07922
+      }
+    },
+    {
+      "host": 2,
+      "i": 26,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.7777777777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.5717,
+        "passed": false,
+        "reverse_p": 0.81218,
+        "terminal_p": 0.5717
+      }
+    },
+    {
+      "host": 1,
+      "i": 27,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.2111111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.5597222222222222
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.19244,
+        "passed": false,
+        "reverse_p": 0.71572,
+        "terminal_p": 0.20328
+      }
+    },
+    {
+      "host": 2,
+      "i": 28,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.08680555555555555
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.0039,
+        "passed": false,
+        "reverse_p": 0.62092,
+        "terminal_p": 0.0039
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2222222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.5894,
+        "passed": false,
+        "reverse_p": 0.62524,
+        "terminal_p": 0.5894
+      }
+    },
+    {
+      "host": 1,
+      "i": 29,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5611111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.46522,
+        "passed": false,
+        "reverse_p": 0.02986,
+        "terminal_p": 0.46522
+      }
+    },
+    {
+      "host": 2,
+      "i": 30,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.1076388888888889
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.43996,
+        "passed": false,
+        "reverse_p": 0.38112,
+        "terminal_p": 0.43996
+      }
+    },
+    {
+      "host": 1,
+      "i": 31,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.5013888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.88246,
+        "passed": false,
+        "reverse_p": 0.15408,
+        "terminal_p": 0.9476
+      }
+    },
+    {
+      "host": 2,
+      "i": 32,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 8e-05,
+        "passed": true,
+        "reverse_p": 0.99996,
+        "terminal_p": 8e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.7916666666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.17336,
+        "passed": false,
+        "reverse_p": 0.21108,
+        "terminal_p": 0.17336
+      }
+    },
+    {
+      "host": 1,
+      "i": 33,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5541666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.01736,
+        "passed": false,
+        "reverse_p": 0.60834,
+        "terminal_p": 0.01736
+      }
+    },
+    {
+      "host": 2,
+      "i": 34,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9791666666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.75954,
+        "passed": false,
+        "reverse_p": 0.15262,
+        "terminal_p": 0.75954
+      }
+    },
+    {
+      "host": 1,
+      "i": 35,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.029166666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          15
+        ],
+        "go": true,
+        "maximum_p": 0.00236,
+        "passed": true,
+        "reverse_p": 0.99636,
+        "terminal_p": 0.00236
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.975
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.14142,
+        "passed": false,
+        "reverse_p": 0.365,
+        "terminal_p": 0.14142
+      }
+    },
+    {
+      "host": 2,
+      "i": 36,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.7083333333333334
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.06786,
+        "passed": false,
+        "reverse_p": 0.05018,
+        "terminal_p": 0.06786
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.10416666666666667
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.07002,
+        "passed": false,
+        "reverse_p": 0.17698,
+        "terminal_p": 0.07002
+      }
+    },
+    {
+      "host": 1,
+      "i": 37,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.07361111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 0.96398,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.32222222222222224
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.33306,
+        "passed": false,
+        "reverse_p": 0.4992,
+        "terminal_p": 0.33306
+      }
+    },
+    {
+      "host": 2,
+      "i": 38,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2152777777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2951388888888889
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.33208,
+        "passed": false,
+        "reverse_p": 0.28624,
+        "terminal_p": 0.33208
+      }
+    },
+    {
+      "host": 1,
+      "i": 39,
+      "intact": {
+        "best_start": 4,
+        "check": {
+          "orders": 720,
+          "p": 0.03333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.67838,
+        "passed": false,
+        "reverse_p": 0.13748,
+        "terminal_p": 0.78936
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.3194444444444444
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.71986,
+        "passed": false,
+        "reverse_p": 0.5409,
+        "terminal_p": 0.71986
+      }
+    },
+    {
+      "host": 2,
+      "i": 40,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9479166666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.83474,
+        "passed": false,
+        "reverse_p": 0.55828,
+        "terminal_p": 0.83474
+      }
+    },
+    {
+      "host": 1,
+      "i": 41,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5166666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.49882,
+        "passed": false,
+        "reverse_p": 0.03966,
+        "terminal_p": 0.49882
+      }
+    },
+    {
+      "host": 2,
+      "i": 42,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9583333333333334
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.10204,
+        "passed": false,
+        "reverse_p": 0.74516,
+        "terminal_p": 0.10204
+      }
+    },
+    {
+      "host": 1,
+      "i": 43,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          15,
+          15,
+          15,
+          14
+        ],
+        "go": true,
+        "maximum_p": 0.00192,
+        "passed": true,
+        "reverse_p": 0.399,
+        "terminal_p": 0.00192
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.26666666666666666
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.14646,
+        "passed": false,
+        "reverse_p": 0.00732,
+        "terminal_p": 0.14998
+      }
+    },
+    {
+      "host": 2,
+      "i": 44,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.3194444444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.28962,
+        "passed": false,
+        "reverse_p": 0.97328,
+        "terminal_p": 0.28962
+      }
+    },
+    {
+      "host": 1,
+      "i": 45,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.03611111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00024,
+        "passed": true,
+        "reverse_p": 0.3496,
+        "terminal_p": 0.00024
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.8694444444444445
+        },
+        "distinct": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.3637,
+        "passed": false,
+        "reverse_p": 0.70066,
+        "terminal_p": 0.3637
+      }
+    },
+    {
+      "host": 2,
+      "i": 46,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2465277777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8958333333333334
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.03576,
+        "passed": false,
+        "reverse_p": 0.10328,
+        "terminal_p": 0.03576
+      }
+    },
+    {
+      "host": 1,
+      "i": 47,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 4,
+        "check": {
+          "orders": 720,
+          "p": 0.3277777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.82508,
+        "passed": false,
+        "reverse_p": 0.86406,
+        "terminal_p": 0.87982
+      }
+    },
+    {
+      "host": 2,
+      "i": 48,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.013888888888888888
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2829861111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.13668,
+        "passed": false,
+        "reverse_p": 0.53736,
+        "terminal_p": 0.13668
+      }
+    },
+    {
+      "host": 1,
+      "i": 49,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.4027777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.03874,
+        "passed": false,
+        "reverse_p": 0.35384,
+        "terminal_p": 0.05002
+      }
+    },
+    {
+      "host": 2,
+      "i": 50,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.08333333333333333
+        },
+        "distinct": [
+          14
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 0.99986,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 1.0
+        },
+        "distinct": [
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.50532,
+        "passed": false,
+        "reverse_p": 0.76072,
+        "terminal_p": 0.50532
+      }
+    },
+    {
+      "host": 1,
+      "i": 51,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99996,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.29444444444444445
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.33986,
+        "passed": false,
+        "reverse_p": 0.63384,
+        "terminal_p": 0.38048
+      }
+    },
+    {
+      "host": 2,
+      "i": 52,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8506944444444444
+        },
+        "distinct": [
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.38758,
+        "passed": false,
+        "reverse_p": 0.42784,
+        "terminal_p": 0.38758
+      }
+    },
+    {
+      "host": 1,
+      "i": 53,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.11388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00368,
+        "passed": false,
+        "reverse_p": 0.78872,
+        "terminal_p": 0.00556
+      }
+    },
+    {
+      "host": 2,
+      "i": 54,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.005208333333333333
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.828125
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.79096,
+        "passed": false,
+        "reverse_p": 0.87738,
+        "terminal_p": 0.79096
+      }
+    },
+    {
+      "host": 1,
+      "i": 55,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.06388888888888888
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.23762,
+        "passed": false,
+        "reverse_p": 0.4542,
+        "terminal_p": 0.23762
+      }
+    },
+    {
+      "host": 2,
+      "i": 56,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.029513888888888888
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.81608,
+        "passed": false,
+        "reverse_p": 0.12244,
+        "terminal_p": 0.81608
+      }
+    },
+    {
+      "host": 1,
+      "i": 57,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.725
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.17254,
+        "passed": false,
+        "reverse_p": 0.49342,
+        "terminal_p": 0.175
+      }
+    },
+    {
+      "host": 2,
+      "i": 58,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00158,
+        "passed": true,
+        "reverse_p": 0.98934,
+        "terminal_p": 0.00158
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.005208333333333333
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.2161,
+        "passed": false,
+        "reverse_p": 0.54194,
+        "terminal_p": 0.2161
+      }
+    },
+    {
+      "host": 1,
+      "i": 59,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.006944444444444444
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00022,
+        "passed": true,
+        "reverse_p": 0.76582,
+        "terminal_p": 0.00022
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.2777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.3367,
+        "passed": false,
+        "reverse_p": 0.1795,
+        "terminal_p": 0.3367
+      }
+    },
+    {
+      "host": 2,
+      "i": 60,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00014,
+        "passed": true,
+        "reverse_p": 0.9768,
+        "terminal_p": 0.00014
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.734375
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.79958,
+        "passed": false,
+        "reverse_p": 0.1184,
+        "terminal_p": 0.79958
+      }
+    },
+    {
+      "host": 1,
+      "i": 61,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.09583333333333334
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 4,
+        "check": {
+          "orders": 720,
+          "p": 0.7694444444444445
+        },
+        "distinct": [
+          16,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.44858,
+        "passed": false,
+        "reverse_p": 0.88388,
+        "terminal_p": 0.45792
+      }
+    },
+    {
+      "host": 2,
+      "i": 62,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.012152777777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99988,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6354166666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.73434,
+        "passed": false,
+        "reverse_p": 0.24806,
+        "terminal_p": 0.73434
+      }
+    },
+    {
+      "host": 1,
+      "i": 63,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.06388888888888888
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 0.58286,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.7583333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.70062,
+        "passed": false,
+        "reverse_p": 0.4377,
+        "terminal_p": 0.76608
+      }
+    },
+    {
+      "host": 2,
+      "i": 64,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8246527777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.40388,
+        "passed": false,
+        "reverse_p": 0.11722,
+        "terminal_p": 0.40388
+      }
+    },
+    {
+      "host": 1,
+      "i": 65,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.002777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          15,
+          14,
+          13,
+          13
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.87434,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.3486111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.61738,
+        "passed": false,
+        "reverse_p": 0.71626,
+        "terminal_p": 0.69412
+      }
+    },
+    {
+      "host": 2,
+      "i": 66,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9895833333333334
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.72536,
+        "passed": false,
+        "reverse_p": 0.19506,
+        "terminal_p": 0.72536
+      }
+    },
+    {
+      "host": 1,
+      "i": 67,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.6333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.72772,
+        "passed": false,
+        "reverse_p": 0.92228,
+        "terminal_p": 0.7796
+      }
+    },
+    {
+      "host": 2,
+      "i": 68,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 6e-05,
+        "passed": true,
+        "reverse_p": 0.55238,
+        "terminal_p": 6e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.7222222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.09536,
+        "passed": false,
+        "reverse_p": 0.35816,
+        "terminal_p": 0.09536
+      }
+    },
+    {
+      "host": 1,
+      "i": 69,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.2388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00058,
+        "passed": false,
+        "reverse_p": 0.8795,
+        "terminal_p": 0.0015
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.2111111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.15878,
+        "passed": false,
+        "reverse_p": 0.2847,
+        "terminal_p": 0.15882
+      }
+    },
+    {
+      "host": 2,
+      "i": 70,
+      "intact": {
+        "best_start": null,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          9
+        ],
+        "go": false,
+        "maximum_p": 1.0,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 1.0
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8333333333333334
+        },
+        "distinct": [
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.26666,
+        "passed": false,
+        "reverse_p": 0.85884,
+        "terminal_p": 0.26666
+      }
+    },
+    {
+      "host": 1,
+      "i": 71,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.002777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 8e-05,
+        "passed": true,
+        "reverse_p": 0.94644,
+        "terminal_p": 8e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5402777777777777
+        },
+        "distinct": [
+          16,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "go": false,
+        "maximum_p": 0.02982,
+        "passed": false,
+        "reverse_p": 0.6159,
+        "terminal_p": 0.02982
+      }
+    },
+    {
+      "host": 2,
+      "i": 72,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.8229166666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.97814,
+        "passed": false,
+        "reverse_p": 0.08436,
+        "terminal_p": 0.97814
+      }
+    },
+    {
+      "host": 1,
+      "i": 73,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 720,
+          "p": 0.8416666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.95538,
+        "passed": false,
+        "reverse_p": 0.24316,
+        "terminal_p": 0.99846
+      }
+    },
+    {
+      "host": 2,
+      "i": 74,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5590277777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.71086,
+        "passed": false,
+        "reverse_p": 0.00266,
+        "terminal_p": 0.71086
+      }
+    },
+    {
+      "host": 1,
+      "i": 75,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99008,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.48333333333333334
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.75656,
+        "passed": false,
+        "reverse_p": 0.22786,
+        "terminal_p": 0.7795
+      }
+    },
+    {
+      "host": 2,
+      "i": 76,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.7222222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.41084,
+        "passed": false,
+        "reverse_p": 0.44032,
+        "terminal_p": 0.41084
+      }
+    },
+    {
+      "host": 1,
+      "i": 77,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 720,
+          "p": 0.13333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.9782,
+        "passed": false,
+        "reverse_p": 0.89604,
+        "terminal_p": 0.98546
+      }
+    },
+    {
+      "host": 2,
+      "i": 78,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00012,
+        "passed": true,
+        "reverse_p": 0.99986,
+        "terminal_p": 0.00012
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5416666666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.54334,
+        "passed": false,
+        "reverse_p": 0.16042,
+        "terminal_p": 0.54334
+      }
+    },
+    {
+      "host": 1,
+      "i": 79,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.006944444444444444
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5791666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.0339,
+        "passed": false,
+        "reverse_p": 0.68792,
+        "terminal_p": 0.0339
+      }
+    },
+    {
+      "host": 2,
+      "i": 80,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.1701388888888889
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.02182,
+        "passed": false,
+        "reverse_p": 0.81644,
+        "terminal_p": 0.02182
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.78125
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.42052,
+        "passed": false,
+        "reverse_p": 0.59932,
+        "terminal_p": 0.42052
+      }
+    },
+    {
+      "host": 1,
+      "i": 81,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.008333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.5986111111111111
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.78164,
+        "passed": false,
+        "reverse_p": 0.00994,
+        "terminal_p": 0.78164
+      }
+    },
+    {
+      "host": 2,
+      "i": 82,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.16319444444444445
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.4548611111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.95514,
+        "passed": false,
+        "reverse_p": 0.52186,
+        "terminal_p": 0.95514
+      }
+    },
+    {
+      "host": 1,
+      "i": 83,
+      "intact": {
+        "best_start": 3,
+        "check": {
+          "orders": 720,
+          "p": 0.002777777777777778
+        },
+        "distinct": [
+          12,
+          12,
+          12,
+          11,
+          10,
+          9
+        ],
+        "go": false,
+        "maximum_p": 8e-05,
+        "passed": false,
+        "reverse_p": 1.0,
+        "terminal_p": 1.0
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.08888888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.19204,
+        "passed": false,
+        "reverse_p": 0.4653,
+        "terminal_p": 0.19204
+      }
+    },
+    {
+      "host": 2,
+      "i": 84,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.5190972222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.1582,
+        "passed": false,
+        "reverse_p": 0.7548,
+        "terminal_p": 0.1582
+      }
+    },
+    {
+      "host": 1,
+      "i": 85,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.025
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.3055555555555556
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.08918,
+        "passed": false,
+        "reverse_p": 0.25242,
+        "terminal_p": 0.1536
+      }
+    },
+    {
+      "host": 2,
+      "i": 86,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.027777777777777776
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.2673611111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00344,
+        "passed": false,
+        "reverse_p": 0.92318,
+        "terminal_p": 0.00344
+      }
+    },
+    {
+      "host": 1,
+      "i": 87,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.004166666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.84162,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.8666666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.79662,
+        "passed": false,
+        "reverse_p": 0.24396,
+        "terminal_p": 0.8987
+      }
+    },
+    {
+      "host": 2,
+      "i": 88,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6163194444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.25894,
+        "passed": false,
+        "reverse_p": 0.32442,
+        "terminal_p": 0.25894
+      }
+    },
+    {
+      "host": 1,
+      "i": 89,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.004166666666666667
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00416,
+        "passed": true,
+        "reverse_p": 0.6215,
+        "terminal_p": 0.00436
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.9472222222222222
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.63572,
+        "passed": false,
+        "reverse_p": 0.5284,
+        "terminal_p": 0.63572
+      }
+    },
+    {
+      "host": 2,
+      "i": 90,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          15
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6197916666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.96878,
+        "passed": false,
+        "reverse_p": 0.93198,
+        "terminal_p": 0.96878
+      }
+    },
+    {
+      "host": 1,
+      "i": 91,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.6125
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.74784,
+        "passed": false,
+        "reverse_p": 0.25414,
+        "terminal_p": 0.85142
+      }
+    },
+    {
+      "host": 2,
+      "i": 92,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.017361111111111112
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6666666666666666
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.95714,
+        "passed": false,
+        "reverse_p": 0.53854,
+        "terminal_p": 0.95714
+      }
+    },
+    {
+      "host": 1,
+      "i": 93,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.008333333333333333
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.4777777777777778
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.03422,
+        "passed": false,
+        "reverse_p": 0.66624,
+        "terminal_p": 0.03422
+      }
+    },
+    {
+      "host": 2,
+      "i": 94,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.006944444444444444
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 0.00136,
+        "passed": true,
+        "reverse_p": 0.82512,
+        "terminal_p": 0.00136
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.4184027777777778
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.5941,
+        "passed": false,
+        "reverse_p": 0.26476,
+        "terminal_p": 0.5941
+      }
+    },
+    {
+      "host": 1,
+      "i": 95,
+      "intact": {
+        "best_start": 5,
+        "check": {
+          "orders": 720,
+          "p": 0.001388888888888889
+        },
+        "distinct": [
+          14,
+          14,
+          14,
+          13,
+          12,
+          11
+        ],
+        "go": false,
+        "maximum_p": 4e-05,
+        "passed": false,
+        "reverse_p": 0.99848,
+        "terminal_p": 1.0
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.04722222222222222
+        },
+        "distinct": [
+          15,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "go": false,
+        "maximum_p": 0.21458,
+        "passed": false,
+        "reverse_p": 0.28534,
+        "terminal_p": 0.21458
+      }
+    },
+    {
+      "host": 2,
+      "i": 96,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          15
+        ],
+        "go": true,
+        "maximum_p": 0.00014,
+        "passed": true,
+        "reverse_p": 0.99894,
+        "terminal_p": 0.00014
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.6284722222222222
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.72394,
+        "passed": false,
+        "reverse_p": 0.22534,
+        "terminal_p": 0.72394
+      }
+    },
+    {
+      "host": 1,
+      "i": 97,
+      "intact": {
+        "best_start": 2,
+        "check": {
+          "orders": 720,
+          "p": 0.06666666666666667
+        },
+        "distinct": [
+          12,
+          12,
+          11,
+          10,
+          10,
+          10
+        ],
+        "go": false,
+        "maximum_p": 0.01904,
+        "passed": false,
+        "reverse_p": 0.99276,
+        "terminal_p": 1.0
+      },
+      "scrambled": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.16111111111111112
+        },
+        "distinct": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "go": false,
+        "maximum_p": 0.07164,
+        "passed": false,
+        "reverse_p": 0.2056,
+        "terminal_p": 0.07164
+      }
+    },
+    {
+      "host": 2,
+      "i": 98,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.003472222222222222
+        },
+        "distinct": [
+          15
+        ],
+        "go": true,
+        "maximum_p": 0.00012,
+        "passed": true,
+        "reverse_p": 0.99998,
+        "terminal_p": 0.00012
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.16319444444444445
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.94154,
+        "passed": false,
+        "reverse_p": 0.57314,
+        "terminal_p": 0.94154
+      }
+    },
+    {
+      "host": 1,
+      "i": 99,
+      "intact": {
+        "best_start": 6,
+        "check": {
+          "orders": 720,
+          "p": 0.015277777777777777
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 4,
+        "check": {
+          "orders": 720,
+          "p": 0.13055555555555556
+        },
+        "distinct": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.53482,
+        "passed": false,
+        "reverse_p": 0.31098,
+        "terminal_p": 0.62406
+      }
+    },
+    {
+      "host": 2,
+      "i": 100,
+      "intact": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.001736111111111111
+        },
+        "distinct": [
+          16
+        ],
+        "go": true,
+        "maximum_p": 2e-05,
+        "passed": true,
+        "reverse_p": 1.0,
+        "terminal_p": 2e-05
+      },
+      "scrambled": {
+        "best_start": 1,
+        "check": {
+          "orders": 576,
+          "p": 0.9513888888888888
+        },
+        "distinct": [
+          16
+        ],
+        "go": false,
+        "maximum_p": 0.92414,
+        "passed": false,
+        "reverse_p": 0.79296,
+        "terminal_p": 0.92414
+      }
+    }
+  ],
+  "donors": 3771,
+  "extensions": []
+}
