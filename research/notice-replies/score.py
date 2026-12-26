@@ -21,7 +21,7 @@ def window_masks(words):
         last[VOCAB[w]]=i
         masks.add(sum(1<<(q-1) for q,j in last.items() if j>i-256))
     keep=[]
-    for m in sorted(masks,key=lambda m:(-m.bit_count(),m)):
+    for m in sorted(masks,key=lambda m:(-bin(m).count('1'),m)):
         if not any((z&m)==m for z in keep):keep.append(m)
     return tuple(keep)
 
@@ -31,7 +31,7 @@ def request(query):
 
 
 def overlap(q,v):
-    return max((q&m).bit_count() for m in v)
+    return max(bin(q&m).count('1') for m in v)
 
 
 def check():
@@ -75,6 +75,43 @@ def paired(rows):
         p=sum(comb(n,i) for i in range(plus,n+1))/2**n if n>=10 else None)
 
 
+def shuffle_test(panel,queries,totals,vectors):
+    from random import Random
+    rng=Random('agreement26'+panel)
+    ranks={}
+    for query in set(queries):
+        scores=[agreement.score(query,v) for v in vectors]
+        dist=Counter(scores)
+        top={}
+        seen=0
+        for score in sorted(dist,reverse=True):
+            top[score]=seen
+            seen+=dist[score]
+        values=[]
+        for target,excluded in totals:
+            s=scores[target]
+            b,t,k=top[s],dist[s],len(scores)
+            if excluded is not None:
+                b-=scores[excluded]>s
+                t-=scores[excluded]==s
+                k-=1
+            values.append((k-b-(t+1)/2)/(k-1))
+        ranks[query]=values
+    def stat(qs):
+        return sum(ranks[q][i] for i,q in enumerate(qs))/len(qs)
+    actual=stat(queries)
+    order=list(queries)
+    matches=0
+    mean=0
+    for _ in range(10000):
+        rng.shuffle(order)
+        val=stat(order)
+        matches+=val>=actual-1e-12
+        mean+=val
+    return dict(n=len(queries),mean=round(actual,7),null_mean=round(mean/10000,7),
+                at_least_as_high=matches,p=(matches+1)/10001)
+
+
 def main(raw,src,out):
     check()
     rec,_,words=read(raw)
@@ -93,6 +130,7 @@ def main(raw,src,out):
     details=defaultdict(list)
     features=[]
     seen=set()
+    shuffles=defaultdict(list)
     for example in items:
         host,hidden=example['report'],example['block']
         assert example['family'] not in seen
@@ -111,6 +149,9 @@ def main(raw,src,out):
             # No expected item, extra catalogue fields, names or coordinates passed to score().
             actual=group[hidden]
             pos=universe.index(actual)
+            if model=='grammar':
+                excluded=group[host] if groups[group[host]]==[host] else None
+                shuffles[example['panel']].append((queries[0],(actual,excluded)))
             n,r=counts[actual]
             near=[i for i,k in enumerate(universe)
                   for m,t in [counts[k]] if 80*n<=100*m<=120*n and 10*abs(r*m-t*n)<=m*n]
@@ -133,7 +174,9 @@ def main(raw,src,out):
     out.mkdir()
     U.write(out,'ranks.csv','model panel pool report answer side score better tied rank size fraction_beaten top_tie',rows)
     U.write(out,'features.csv','report answer model before after',features)
-    data=dict(all_candidates=len(groups),controls='passed',trial_summary=summary)
+    diag={p:shuffle_test(p,*zip(*r),secondary) for p,r in shuffles.items()}
+    for p,vals in diag.items():assert vals['mean']==summary[p+':grammar:all']['before']
+    data=dict(permutations=diag,all_candidates=len(groups),controls='passed',trial_summary=summary)
     (out/'summary.json').write_text(json.dumps(data,indent=2)+'\n')
     print({k:v for k,v in summary.items() if k.endswith('all')})
 
