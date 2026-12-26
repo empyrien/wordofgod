@@ -28,7 +28,7 @@ def lists(mode):
     return [tuple(fold(r[k]) for k in COLS) for r in data]
 
 
-def run(raw,out,mode):
+def source(raw,mode):
     author='AB' if mode=='AB' else 'BH'
     forms=lists(mode)
     catalog={r['PIN']:r['Language'] for r in read(raw/'catalog.csv')}
@@ -49,6 +49,11 @@ def run(raw,out,mode):
             lookup[h]=places
             yield h,f,l,w
 
+    return author,forms,lookup,langs,tags,items
+
+
+def run(raw,out,mode):
+    author,forms,lookup,langs,tags,items=source(raw,mode)
     route.TRADITION=ORIGINAL
     lex=route.lexicon(forms)
     try:
