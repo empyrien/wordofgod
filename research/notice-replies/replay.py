@@ -20,6 +20,32 @@ def compare(name,out):
     return len(expected)
 
 
+def confirm_order(raw,docs):
+    # Documentary verification after the blind reading. No permissive name search.
+    import re
+    from each import scan,U
+    source=scan.typed_words(docs/'typed44.docx')
+    i=16412
+    assert source[i][1:]==(70,1208)
+    short=''.join(t for t,n,k in source[i-42:i+44])
+    names=['شاهخليلالله','محمدهاشم','استادعلياكبر']
+    p={int(n):[U.letters(w) for w in words] for l in (raw/'forms.tsv').open()
+       if l.startswith('BH00139\t') for h,n,*words in [l.split()]}
+    body={k:''.join(w) for k,w in p.items()}
+    for t in [short,body[31]]:
+        positions=[t.index(k) for k in names]+[t.index('مخصوصهريكلوح')]
+        assert positions==sorted(positions)
+    headings=[(j,m[1]) for j in range(32,47)
+              if (m:=re.fullmatch('و?هذامانزللجناب(.+)عليهبهاءالله',body[j]))]
+    assert headings==list(zip([32,40,44],names))
+    assert 'ياخليل' in body[34] and 'ياخليل' in body[38]
+    assert 'محمدهاشم' not in body[42]+body[43]
+    assert 'ياعليقبلاكبر' in body[46]
+    assert body[46].endswith('انتهيللهالحمد') and body[47].startswith('اساميمذكوره')
+    assert 'وجوداستللهالحمداساميمذكوره' in short
+    print('The short list matches all three headings in order. Both returns to the letter checked.')
+
+
 def independent():
     # Independent count of agreements with the presented options.
     def table(p):
@@ -73,6 +99,7 @@ def main(base,newer,raw,docs,more,out,limit=1):
     with ThreadPoolExecutor(max_workers=limit) as workers:
         total+=sum(workers.map(run,list(opts)[1:]))
     independent()
+    confirm_order(raw,docs)
     print(total,'reproduced text files. Recorded reader decisions and scans require separate review.')
 
 

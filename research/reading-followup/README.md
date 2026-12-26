@@ -2,9 +2,13 @@
 
 **25–26 December 2026.** We can locate a reply by what a letter asks for, identify words missing from particular digital files and sometimes predict where a substantial passage occurs in another copy. We still have no reproducible method for recovering previously unknown guidance. There are striking differences even between surviving presentations of a single work.
 
-[Download the interactive manuscript map](../epistle-context/map.html) and open it locally. The ten comparisons work offline. Links to the original pages need internet access. [All series](../landscape/map.md) · [Reading protocol](../../READING.md)
+[Download the interactive manuscript map](../epistle-context/map.html) and open it locally. The twelve comparisons work offline. Links to the original pages need internet access. [All series](../landscape/map.md) · [Reading protocol](../../READING.md)
 
-## Start with three results
+## The new order test
+
+[A Tablet for each](../notice-replies/README.md) joins a short handwritten report to the longer text with three replies, 606 words in all. The two models had the names but no replies. Their list matched the three headings in order in the only new group we could score. The [much harder task of supplying language](../notice-replies/readings.md) still fails when a convincing candidate is available but the correct text is missing. These further studies have a [separate 33-file replay](../notice-replies/README.md#reproduce).
+
+## Three earlier results
 
 1. **[A request for five things and a reply filed separately](../letter-packet/README.md)**. A man asks for pardon, forgiveness, assistance, blessing and steadfastness. The reply ends with assistance. With a fixed list of Arabic and Persian forms, the only other BH record containing all five within the chosen span is the right one. This describes a known answer. We saw it before fixing the vocabulary and could not find another qualifying list to test. In a different part of the same correspondence the position of one reply changes along with the grammar of a reference to two people. A simple rule of inserting replies in the order of the notices fails.
 2. **[An instruction to speak with wisdom](../return-of-titles/yusuf.md)**. Between two parts of the Tablet to Yúsuf the manuscript transcription and printed page contain a sentence absent in both checked inventory releases. Of all the differences in that comparison, this one spans 66 letters. The next largest spans three. The sentence is already published. [A second prayer ending](../long-additions/README.md) has a different evidentiary status. Its 42 additional words occur in a manuscript and its transcription. The independent parallel citations examined cover other parts of the letter.
@@ -21,7 +25,7 @@ These results have different evidentiary force. A specific word sequence in a pu
 
 ## What the parallel work ruled out or left open
 
-Claude Code worked on independent designs, implementations and critiques while Codex traced the sources, ran comparisons and reviewed outcomes. Nineteen Claude Code sessions returned results, including critiques of the historical explanations. Each study is credited through its own materials. All image and language readers in this round were AI sessions. Replays compare files, without endorsing the readings or certifying source independence.
+Claude Code worked on independent designs, implementations and critiques while Codex traced the sources, ran comparisons and reviewed outcomes. Twenty-three Claude Code sessions returned results, including critiques of the historical explanations, a grammatical ranker and three batches of blinded manuscript readings. Each study is credited through its own materials. All image and language readers in this round were AI sessions. Replays compare files, without endorsing the readings or certifying source independence.
 
 | Question | Result under the tested conditions |
 |---|---|

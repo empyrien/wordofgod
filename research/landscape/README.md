@@ -6,6 +6,8 @@
 
 ## Where does a repeated pattern tell us something specific?
 
+* **[One Tablet for each person named](../notice-replies/README.md).** A notice in volume 44 led to three corresponding addresses in BH00139, in the order recorded before locating the longer version. One new case qualified. [Agreement between readers](../notice-replies/readings.md) often failed when the answer could be missing.
+
 * **Two words in a gap.** In the Báb’s *Kitáb al-Ḥujja II*, two parallel lists led to a [forecast of يظهر من](../the-third-clause/README.md) in paragraph 12. Browne printed those words in 1892. We still need to see the leaf he cited. A second forecast in paragraph 9 missed.
 * **One number in a table.** [Four runs of three equal totals](../seven-meets-eight/README.md) in the printed table start at figures 1, 2, 4 and 8. In the fourth run, both outside rows give **320**. The middle entry also reads 320 where the usual multiplication gives 324. The [40 × 8 explanation](../forty-and-eight/README.md) came after inspection. The [manuscript readings](../seven-meets-eight/witnesses.md) limit how far we can generalize the pattern.
 * **A safeguard for the next search.** Keeping one text per family [lost 3.48% of distinct seven-word sequences](../all-records/README.md), including an explicit numerical reading by Bahá’u’lláh. Search every available record. Keep related texts together when setting aside material for a test.

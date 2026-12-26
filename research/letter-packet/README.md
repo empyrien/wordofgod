@@ -6,6 +6,8 @@ The difference makes two tests possible. Can a request in the short version iden
 
 [Plan before examining the later leaves](plan.md) · [Five-request test](request-plan.md) · [Interactive comparison](../epistle-context/map.html#requests)
 
+**Follow-up.** A different [test of grouped recipients](../notice-replies/README.md) found a short notice corresponding to an ordered set of three addresses. It uses a list of people. The search for another five-petition example remains unresolved. The [vocabulary test on forty other cases](../notice-replies/readings.md) did not uniquely identify any reply.
+
 ## Five requests, one identifiable answer
 
 [Volume 42, p. 179](https://afnanlibrary.org/d/inba_v042/?page=181) records a request on behalf of a Ḥájí called the namesake of the Beloved. There are five things sought. After a notice of a Tablet, the correspondence continues. In [BH00027 ¶55](https://portlandiator.github.io/PI_browser/?id=BH00027&paragraph=55&lang=original) the request introduces a Persian reply and an Arabic prayer. **The same reply is independently filed as [BH03388](https://portlandiator.github.io/PI_browser/?id=BH03388&paragraph=1&lang=original).** Its catalogue family already identifies this relationship. Separate filing need not mean independent transmission.

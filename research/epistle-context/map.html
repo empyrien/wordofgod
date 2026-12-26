@@ -93,12 +93,34 @@ footer{padding-top:1.4em}.small:last-child,figure p:last-child{margin-bottom:0}
 .arr>div{display:flex;align-items:center;justify-content:space-between;gap:.7em;padding:.75em .92em;margin:.42em 0;background:#f0eae0;font-size:.95em}.arr .step1{background:var(--jade);color:white}.step1 small{color:white}.arr .step2{color:#813e0c;background:#f8e7d4}
 @media(min-width:801px){nav{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem 1.5em}nav button{text-align:left;padding-bottom:.55em}}
 @media(max-width:530px){.weave{grid-template-columns:minmax(0,1fr) 16% minmax(0,1fr)}.wlist>div{padding:0 .3em}.wlist small{font-size:clamp(.615em,2.9vw,.75em)}.arr>div{font-size:.82em}.arr small{font-size:.72rem;flex:none}}
+@media(min-width:1060px){nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:.6rem 1.2rem}}
+@media(min-width:801px) and (max-width:1059px){nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:.48rem 1rem}}
+#each .heading{display:flex;align-items:baseline;justify-content:space-between;gap:.6em;flex-wrap:wrap;padding:.1em 0 .65em}
+#each .heading bdi{color:var(--jade);font-size:1.52rem}
+.names{list-style:none;margin:0;padding:0}
+.names li{display:grid;grid-template-columns:1.45rem 1fr auto;align-items:center;gap:.8em;margin-bottom:.42em;background:#f2f0e9;border-left:4px solid #cc9962;padding:.74em .8em}
+.names em{font:italic 1.35rem var(--book);color:#966329}.names small{display:block;margin-top:.19em;line-height:1.35}
+.names strong{font:1.18rem/1.3 var(--book);color:var(--ink)}.names bdi{color:var(--jade);font-size:1.18rem}
+.names.revealed li{background:#eaf0eb;border-color:var(--jade)}
+#each .amount{font-size:.83rem;font-variant-numeric:tabular-nums;text-align:right;color:var(--jade)}
+#each-note,#judge-note{margin-top:1.06rem}
+.tally{display:flex;justify-content:space-between;font-size:.9em;align-items:center;margin-top:.8em}
+.tally strong{font:1.4rem var(--book);color:var(--jade);font-variant-numeric:tabular-nums}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:.39em 0 1.05em}
+.dots i{display:block;height:1.2em;background:#deddd6;border:1px solid #c6c3ba;border-radius:2px}
+.dots .ok{background:var(--jade);border-color:var(--jade)}.dots .bad{background:repeating-linear-gradient(45deg,#a85124,#a85124 4px,#bd6c37 4px,#bd6c37 7px);border-color:#9d481a}
+#judge-chart .row{margin:1.35em 0 1em}
+#judge-chart .folio{padding:.8em .21em}
+#judge-chart .row svg{height:100%;align-self:stretch}
+#judge-key{font-size:.77rem;padding-top:.68rem;border-top:1px solid var(--line);line-height:1.45;color:var(--muted)}
+@media(max-width:570px){.names li{gap:.36em;grid-template-columns:1em 1fr auto;padding:.7em .5em}.names strong{font-size:1rem}.names small{font-size:.72rem}.names bdi{font-size:1.04rem}#each .amount{font-size:.75rem}.names em{font-size:1rem}#each .heading bdi{font-size:1.35rem}.dots{gap:2px}.tally{font-size:.8rem}.tally strong{font-size:1.15rem}}
+@media(max-width:365px){.names li{grid-template-columns:1em auto}.names li>:last-child{grid-column:2;text-align:left!important}.names li bdi{justify-self:start}}
 @media print{article[hidden]{display:block!important}article{page-break-before:always}article:first-of-type{page-break-before:auto}nav,.chooser{display:none}*{print-color-adjust:exact}body{font-size:13px}}
 </style></head>
 <body><main>
 <header><div class="brand"><svg aria-hidden="true" viewBox="-21 -21 42 42" fill="none" stroke="currentColor" width="36" height="36"><g id="petal"><path d="M0 0Q-7-9 0-19Q7-9 0 0"/></g><use href="#petal" transform="rotate(40)"/><use href="#petal" transform="rotate(80)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(160)"/><use href="#petal" transform="rotate(200)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(280)"/><use href="#petal" transform="rotate(320)"/><circle r="3.4" fill="currentColor"/></svg>Empyrien &nbsp; / &nbsp; Word of God</div><span>Research notebook &nbsp; · &nbsp; 26 December 2026</span></header>
 <h1>Reading the manuscripts</h1>
-<nav aria-label="Ten manuscript questions" role="tablist"></nav>
+<nav aria-label="Twelve manuscript questions" role="tablist"></nav>
 <article id="petition" data-title="42 words">
 <div class="spread"><div class="copy"><div class="eyebrow">01 &nbsp; · &nbsp; A repeated ending</div>
 <h2>Where did the prayer end?</h2>
@@ -296,6 +318,39 @@ footer{padding-top:1.4em}.small:last-child,figure p:last-child{margin-bottom:0}
 <div><div class="cap">Read the collected replies</div><a href="https://portlandiator.github.io/PI_browser/?id=BH00027&amp;paragraph=95&amp;lang=original">¶¶95–108 ↗</a></div>
 <div><div class="cap">All eight addresses</div><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/letter-packet">Evidence and limits ↗</a></div></div>
 </article>
+<article hidden id="each" data-title="Three names">
+<div class="spread"><div class="copy"><div class="eyebrow">11 &nbsp; · &nbsp; A test of order</div>
+<h2>For each of them, a Tablet</h2>
+<p>A handwritten letter lists three people. It says that a Tablet was revealed for each. The letter then moves on.</p>
+<p>Two AI readers identified the same three recipients in the short notice. We predicted that their replies would follow the order of the names.</p>
+<div class="chooser" role="group" aria-label="Compare the notice and the longer report"><button data-choice="0">The notice</button><button data-choice="1">Open the replies</button><button data-choice="2">Test limits</button></div>
+<p class="small note">We could test the order in just one new family of texts. The names were visible in the notice. The readers had no access to the replies during this test.</p>
+</div>
+<figure aria-live="polite">
+<div class="cap" id="each-cap"></div>
+<div class="heading"><bdi dir="rtl" lang="fa">مخصوص هر یک لوح</bdi><small>“A Tablet for each” · working gloss</small></div>
+<ol class="names" id="each-names"></ol>
+<p class="small" id="each-note"></p>
+</figure></div>
+<div class="evidence"><div><div class="cap">INBA 44 · Handwriting</div><p><a href="https://afnanlibrary.org/d/inba_v044/?page=72">p. 70 · foot ↗</a><a href="https://afnanlibrary.org/d/inba_v044/?page=73">p. 71 · top ↗</a></p></div>
+<div><div class="cap">The fuller text · BH00139</div><p><a href="https://portlandiator.github.io/PI_browser/?id=BH00139&amp;paragraph=31&amp;lang=original">¶¶31–47 ↗</a><a href="https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=180">First reply in print ↗</a></p></div>
+<div><div class="cap">Predictions and results</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/notice-replies">All 57 notices ↗</a></p></div></div>
+</article>
+<article hidden id="judges" data-title="Blind readings">
+<div class="spread"><div class="copy"><div class="eyebrow">12 &nbsp; · &nbsp; A test of language</div>
+<h2>When a reply feels right</h2>
+<p>We hid 40 passages that survive inside longer works. We removed identifying names as far as possible. Could two readers match the surrounding words to the correct beginnings?</p>
+<p>First they saw a choice of two. Fresh readers then faced 40 choices, with ten correct answers secretly removed. Two plausible replies about teaching fooled both of them.</p>
+<div class="chooser" role="group" aria-label="Change the blind task or inspect the swapped replies"><button data-choice="0">Two choices</button><button data-choice="1">Forty choices</button><button data-choice="2">Their guesses</button><button data-choice="3">The pages</button></div>
+<p class="small note">Each comparison used AI readers. Manuscripts can settle a question that an appealing theme leaves open.</p>
+</div><figure aria-live="polite">
+<div class="cap" id="judge-title"></div><div id="judge-chart"></div>
+<div id="judge-key"></div><p id="judge-note" class="small"></p>
+</figure></div>
+<div class="evidence"><div><div class="cap">Service &amp; consultation</div><p><a href="https://afnanlibrary.org/d/inba_v042/?page=64">INBA 42 · p. 62 ↗</a><a href="https://portlandiator.github.io/PI_browser/?id=BH00310&amp;paragraph=20&amp;lang=original">BH00310 ¶20 ↗</a></p></div>
+<div><div class="cap">Conduct &amp; example</div><p><a href="https://bahai-library.com/bahailib/834.pdf#page=14">KB 834 · scan 14 ↗</a><a href="https://portlandiator.github.io/PI_browser/?id=BH00374&amp;paragraph=8&amp;lang=original">BH00374 ¶8 ↗</a></p></div>
+<div><div class="cap">The blinded test</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/notice-replies/readings.md">Results and errors ↗</a></p></div></div>
+</article>
 <footer><span>We found different readings in surviving copies. No new guidance has been established.</span><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/reading-followup">Research notes ↗</a></footer>
 <noscript>This notebook needs JavaScript for its diagrams. All results are also available through the research notes.</noscript>
 </main>
@@ -313,6 +368,41 @@ const orders=[
 ];
 const tag=(a,b,br)=>'<div class="folio '+(br?'b':'')+'">'+a+'<small>'+b+'</small></div>';
 const update={
+ each(i){
+  put('each-cap',['INBA 44    ·    The list at the foot of p. 70','BH00139    ·    The three introductions','From 49 transcriptions    ·    eligibility'][i]);
+  const names=[['Sháh Khalílulláh','شاه خلیل‌اللّه','¶32 · Addressed as Khalíl','240'],['Muḥammad Háshim','محمّد هاشم','¶40 · Named in the heading','174'],['Ustád ‘Alí Akbar','استاد علی اکبر','¶44 · Named again in ¶46','192']];
+  const limits=[['57','Notices screened','35 with this wording, 22 with variants'],['9','Lists agreed on','Includes the first example and related copies'],['1','New group we could check','The fuller text supplied all three headings']];
+  $('each-names').classList.toggle('revealed',i===1);
+  $('each-names').innerHTML=i===2?limits.map(([n,t,s])=>'<li><em>'+n+'</em><div><strong>'+t+'</strong><small>'+s+'</small></div></li>').join(''):names.map(([name,script,what,n],k)=>'<li><em>'+(k+1)+'</em><div><strong>'+name+'</strong>'+(i?'<small>'+what+'</small>':'')+'</div>'+(i?'<span class="amount">'+n+' words</span>':'<bdi dir="rtl" lang="fa">'+script+'</bdi>')+'</li>').join('');
+  put('each-note',['The short copy gives no words of these Tablets here. At the top of the next page, the letter continues with the people just mentioned.','All three recipients appear in the predicted order. The bodies total 606 words under the study’s counting rule. The letter then resumes.','One result justifies looking for another comparable group. It does not establish a rule for unseen wording.'][i]);
+ },
+ judges(i){
+  const strip=(label,series)=>'<div class="tally"><span>'+label+'</span><strong>'+[...series].filter(v=>v==='y').length+' / '+[...series].filter(v=>v!=='-').length+'</strong></div><div class="dots" aria-hidden="true">'+[...series].map(v=>'<i class="'+(v==='y'?'ok':v==='n'?'bad':'')+'"></i>').join('')+'</div>';
+  put('judge-title',['Two-way matching   ·   correct pairs','Which accepted matches were right?','Two plausible answers    ·    both swapped','Manuscript sequence    ·    restored'][i]);
+  let html;
+  if(i===0){
+   html=strip('Reader A','yyyyyyyyyyyyyyynyyyy')+strip('Reader B','yyyyyyyyyyyyyyyyyyyy')+strip('Reader C  ·  gap','yyyynyyyyyynyyynynyy')+strip('Reader D  ·  gap','yyyynyyyyyynyyynynyy');
+  }else if(i===1){
+   html=strip('Reader E','nnn-y----yn--n-n--n--n-ny-----y----nn---')+strip('Reader F','n-n-------------------yny----nyy--nnnn--');
+  }else{
+   const right=i===3;
+   const one=right?25:75,two=100-one;
+   html='<div class="row"><div>'+tag('BH00310','Companions',false)+tag('BH00374','Teachers',true)+'</div><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 C45 25 55 '+one+' 100 '+one+'" fill="none" stroke="#0d574f" stroke-width="2"/><path d="M0 75 C45 75 55 '+two+' 100 '+two+'" fill="none" stroke="#994610" stroke-width="2"/></svg><div>'+tag('Consultation','BH09314',!right)+tag('Conduct','BH01405',right)+'</div></div>';
+  }
+  $('judge-chart').innerHTML=html;
+  put('judge-key',[
+   'Each square represents a pair. Green is right. Stripes are wrong. For C and D, we omitted the nearest 24 words on each side.',
+   'One square per introduction. Green is a correct endorsement. Stripes are false endorsements. Grey means the reader declined to endorse a match.',
+   'Both paired the discussion of travelling teachers with arrangements for appointing and supporting them.',
+   'The earlier reference to companions leads to consultation. The teaching passage continues with the conduct of the friends.'
+  ][i]);
+  put('judge-note',[
+   'One clear match can settle both halves of a pair. The four readers saw different arrangements of the same material.',
+   'Each reader picked the right text 6 times in 30 available cases and correctly endorsed 4. Each also accepted 3 answers when the right one was absent.',
+   'They chose the same two connections independently. They differed on how much to trust one of them.',
+   'Open the two scans below. Read lines 4–6 in volume 42, and lines 1–3 in the second manuscript.'
+  ][i]);
+ },
  petition(i){
   $('extra').hidden=!i;$('no-extra').hidden=!!i;
   $('extra-letters').classList.toggle('off',!i);$('extra-letters').setAttribute('aria-hidden',String(!i));
@@ -389,6 +479,6 @@ articles.forEach((a,i)=>{
  const select=n=>{choices.forEach((el,j)=>el.setAttribute('aria-pressed',j===n));update[a.id](n)};
  choices.forEach((el,j)=>el.onclick=()=>select(j));select(['tablet','petition','letters-amin'].includes(a.id)?1:0);
 });
-show(Math.max(0,articles.findIndex(a=>'#'+a.id===(location.hash||'#requests'))),false);
+show(Math.max(0,articles.findIndex(a=>'#'+a.id===(location.hash||'#each'))),false);
 </script>
 </body></html>
