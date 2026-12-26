@@ -19,7 +19,9 @@ using namespace std;
 constexpr int N=361,G=19,M=24;
 constexpr double NEG=-1e60;
 int V,F;
-bool edges=false;
+bool edges=false,closing=false;
+array<int,N> ending_rank;
+vector<int> inspect;
 using Names=array<int,M>;
 using Pos=array<int,N>;
 struct Context {
@@ -88,7 +90,7 @@ array<double,M> predicted(const Passage& p,const Names& a){
     return d;
 }
 
-Names redeal(const Passage& p,Names a){
+Names redeal(const Passage& p,Names a,int hold=0){
     const auto& pair=model[p.half].pair;
     auto fit=[&](){
         int prev=V-1;
@@ -101,7 +103,7 @@ Names redeal(const Passage& p,Names a){
     };
     double now=fit();
     for(int i=0;i<p.n*3;++i){
-        int j=pick(p.n),k=pick(p.n);
+        int j=pick(p.n-hold),k=pick(p.n-hold);
         if(a[j]==a[k])continue;
         swap(a[j],a[k]);
         double next=fit();
@@ -240,7 +242,7 @@ Summary summarize(Scores& s,int group,int half){
 // until it is used. Every directed edge, boundary and gap class survives.
 using Slot=pair<int,int>; // passage index, position after pivot
 using Buckets=vector<vector<Slot>>;
-Buckets buckets(bool phrase){
+Buckets buckets(bool phrase,bool fixed_edge=false){
     map<tuple<int,int,int,int,int,unsigned>,vector<Slot>> d;
     for(int i=0;i<int(passages.size());++i){
         const auto& p=passages[i];
@@ -248,7 +250,7 @@ Buckets buckets(bool phrase){
         for(int k=p.n-1;k>=2;--k){
             suffix=2*suffix+p.gap[k];
             if(phrase && !p.gap[k])continue;
-            d[{p.n-k,p.group,p.half,p.lang,p.names[k-1],2*suffix+p.gap[k-1]}].emplace_back(i,k);
+            d[{p.n-k,p.group,p.half,p.lang*2+(fixed_edge?p.edge:0),p.names[k-1],2*suffix+p.gap[k-1]}].emplace_back(i,k);
         }
     }
     Buckets z;
@@ -270,6 +272,14 @@ Pos arrangement(int style){
     Pos pos;
     iota(pos.begin(),pos.end(),0);
     if(style==-1)reverse(pos.begin(),pos.end());
+    if(style==12){
+        for(int g=0;g<N;g+=G)for(int k=g;k<g+G;k+=5){
+            vector<int> a(ending_rank.begin()+k,ending_rank.begin()+min(k+5,g+G));
+            mix(a);
+            for(int j=0;j<int(a.size());++j)pos[ending_rank[k+j]]=a[j];
+        }
+        return pos;
+    }
     if(style<1||style>4)return pos;
     for(int g=0;g<N;g+=G){
         if(style==4){
@@ -288,25 +298,47 @@ Pos arrangement(int style){
 }
 
 void run(int style,int draws){
-    auto bins=style>=6 ? buckets(style==7) : Buckets();
+    bool pivot=style>=6 && style<=9;
+    bool modelled=style==5||style==10||style==11;
+    auto bins=pivot ? buckets(style==7||style==9,style>=8) : Buckets();
     vector<Names> alt(passages.size());
+    int hold=max(0,style-9);
+    if(modelled && hold)for(auto& p:passages)p.hub=redeal(p,p.names,hold);
     for(int draw=0;draw<draws;++draw){
         Scores scores;
         Pos pos=arrangement(style);
         int moved[2][2]{};
-        if(style>=6)exchange_suffix(alt,bins);
+        if(pivot)exchange_suffix(alt,bins);
+        int moved_rows=0;
+        vector<int> changes;
+        int z=0;
+        if(closing)for(int r=0;r<N;++r)if(pos[r]!=r)++moved_rows;
         for(int i=0;i<int(passages.size());++i){
             const auto& p=passages[i];
-            const Names& ids=style>=6 ? alt[i] : style==5 ? redeal(p,p.hub) : p.names;
-            auto disc=style>=5 ? predicted(p,ids) : p.disc;
+            const Names& ids=pivot ? alt[i] : modelled ? redeal(p,p.hub,hold) : p.names;
+            if(modelled && hold)assert(equal(ids.begin()+p.n-hold,ids.begin()+p.n,p.names.begin()+p.n-hold));
+            auto disc=(modelled||pivot) ? predicted(p,ids) : p.disc;
+            auto& rec=scores.part[p.group][p.half];
+            int before=rec.winning,was=rec.final_word;
             if(ids!=p.names)++moved[p.group][p.half];
-            add(p,ids,disc,pos,scores.part[p.group][p.half],style==0 && !edges);
+            add(p,ids,disc,pos,rec,style==0 && !edges);
+            if(z<int(inspect.size()) && i==inspect[z]){
+                bool changed=ids!=p.names;
+                for(int k=0;k<p.n;++k)for(int r:rows[p.names[k]])if(pos[r]!=r)changed=true;
+                changes.push_back(int(changed)+2*(rec.winning-before)+4*(rec.final_word-was));
+                ++z;
+            }
         }
         if(edges){
             cout<<style<<','<<draw;
             for(int g:{0,1})for(int h:{0,1}){
                 const auto& r=scores.part[g][h];
                 cout<<','<<r.winning<<','<<r.final_word<<','<<r.count<<','<<r.available;
+            }
+            if(closing){
+                assert(z==int(inspect.size()));
+                cout<<','<<moved_rows<<','<<moved[0][0]+moved[0][1]+moved[1][0]+moved[1][1];
+                for(int x:changes)cout<<','<<x;
             }
             cout<<'\n';
             continue;
@@ -325,8 +357,22 @@ int main(int argc,char** argv){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     cout<<setprecision(14);
-    edges=argc>3 && string(argv[3])=="ends";
+    closing=argc>3 && string(argv[3])=="closing";
+    edges=closing || (argc>3 && string(argv[3])=="ends");
     read_data();
+    if(closing){
+        int n;
+        cin>>n;
+        inspect.resize(n);
+        for(int& i:inspect)cin>>i;
+        for(int& i:ending_rank)cin>>i;
+        assert(cin && is_sorted(inspect.begin(),inspect.end()));
+        for(int k=0;k<N;k+=G){
+            Pos c=ending_rank;
+            sort(c.begin()+k,c.begin()+k+G);
+            for(int j=k;j<k+G;++j)assert(c[j]==j);
+        }
+    }
     for(auto& p:passages){
         auto disc=predicted(p,p.names);
         for(int k=0;k<p.n;++k)assert(abs(disc[k]-p.disc[k])<1e-9);
@@ -334,7 +380,8 @@ int main(int argc,char** argv){
     }
     int n=argc>1 ? stoi(argv[1]) : 9999, k=argc>2 ? stoi(argv[2]) : 1999;
     assert(n>0 && k>0);
-    for(int style:{0,-1,1,2,3,4,5,6,7}){
+    for(int style:{0,-1,1,2,3,4,5,6,7,8,9,10,11,12}){
+        if(!closing && style>7)break;
         gen.seed(42929891+style);
         run(style,style<=0?1:style<=(edges?1:4)?n:k);
     }
