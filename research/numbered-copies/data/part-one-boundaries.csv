@@ -1,0 +1,178 @@
+witness,volume_part,copy_group,unit,unit_order,unit_kind,manuscript_index,marginal_number,header_number,page,body_page,coordinate_page,coordinate_body_page,end_page,heading_start,heading_end,start,end,unit_end,heading_paragraph,heading_word_in_paragraph,body_paragraph,body_word_in_paragraph,boundary_confidence,end_boundary_confidence,uncertain,embedded_ancillary_range,basis,note
+84,1,1,I1-001,1,tablet_candidate,,,,1,1,1,1,1,60,69,69,137,137,86,0,86,9,A,A,0,,photo+typed,Address and invocation on first line
+84,1,1,I1-002,2,tablet_candidate,,,,1,1,1,1,2,137,145,145,239,239,93,0,93,8,A,A,0,,photo+typed,Address and invocation on one line
+84,1,1,I1-003,3,tablet_candidate,,,,2,2,2,2,2,239,245,245,319,319,105,3,106,0,A,A,0,,photo+typed,Address follows punctuation at end of previous body
+84,1,1,I1-004,4,tablet_candidate,,,,2,2,2,2,3,319,319,319,386,386,113,3,113,3,A,A,0,,photo+typed,Invocation after wide blank within line
+84,1,1,I1-005,5,tablet_candidate,,,669,3,3,3,3,3,386,391,391,526,526,123,0,123,5,A,A,0,,photo+typed,Embedded header numeral
+84,1,1,I1-006,6,tablet_candidate,,,,3,3,3,3,4,526,530,530,607,607,134,9,135,0,A,A,0,,photo+typed,Address at end of line
+84,1,1,I1-007,7,tablet_candidate,,,,4,4,4,4,5,607,610,610,725,725,144,6,144,9,A,A,0,,photo+typed,Address and invocation mid-line
+84,1,1,I1-008,8,tablet_candidate,,,,5,5,5,5,5,725,728,728,798,798,158,0,158,3,A,A,0,,photo+typed,Address and invocation on one line
+84,1,1,I1-009,9,tablet_candidate,,,,5,5,5,5,6,798,803,803,875,875,164,8,165,0,A,A,0,,photo+typed,Address follows closure within line
+84,1,1,I1-010,10,tablet_candidate,,,,6,6,6,6,6,875,875,875,927,927,174,2,174,2,A,A,0,,photo+typed,Invocation after wide gap
+84,1,1,I1-011,11,tablet_candidate,,,,6,6,6,6,6,927,927,927,963,963,178,1,178,1,A,B,1,,photo+typed,Invocation after punctuation
+84,1,1,I1-012,12,tablet_candidate,,,,6,6,6,6,6,963,972,972,1022,1022,181,0,182,0,B,A,1,,photo+typed,Invocation visible in scan but absent from transcript
+84,1,1,I1-013,13,tablet_candidate,,,,6,6,6,6,7,1022,1030,1030,1138,1138,185,9,186,7,A,B,1,,photo+typed,Address bridges lines
+84,1,1,I1-014,14,tablet_candidate,,628?,,7,7,7,7,7,1138,1151,1151,1222,1224,198,1,200,0,B,A,1,"[1161,1163)",photo+typed,Closing seal excluded from prose. Margin phrase interleaved with prose in transcription. Initial seal date appears 1292 but DOCX has 1296
+84,1,1,I1-015,15,tablet_candidate,,,,7,7,7,7,8,1224,1233,1233,1279,1279,206,5,209,0,A,A,0,,photo+typed,Separate seal before address. Date 1292 and isolated seal text precede invocation
+84,1,1,I1-016,16,tablet_candidate,,,,8,8,8,8,8,1279,1283,1283,1360,1360,216,2,216,6,A,A,0,,photo+typed,Address and invocation after closure
+84,1,1,I1-017,17,tablet_candidate,,,,8,8,8,8,9,1360,1364,1364,1496,1496,224,1,224,5,A,A,0,,photo+typed,Address and invocation after closure
+84,1,1,I1-018,18,tablet_candidate,,,,9,9,9,9,9,1496,1500,1500,1580,1580,239,9,240,0,A,A,0,,photo+typed,Address after previous closure
+84,1,1,I1-019,19,tablet_candidate,,,,9,9,9,9,10,1580,1588,1588,1672,1672,247,2,248,0,A,A,0,,photo+typed,Address after previous closure
+84,1,1,I1-020,20,tablet_candidate,,,,10,10,10,10,11,1672,1674,1674,1855,1855,258,0,258,2,A,A,0,,photo+typed,Address and invocation mid-line
+84,1,1,I1-021,21,tablet_candidate,,,,11,11,11,11,11,1855,1857,1857,1937,1937,278,0,278,2,A,A,0,,photo+typed,Address and invocation within line
+84,1,1,I1-022,22,tablet_candidate,,,,11,11,11,11,12,1937,1938,1938,2140,2140,285,0,285,1,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-023,23,tablet_candidate,,,,12,12,12,12,13,2140,2140,2140,2239,2239,304,7,304,7,A,A,0,,photo+typed,Invocation after previous closing
+84,1,1,I1-024,24,tablet_candidate,,,,13,13,13,13,14,2239,2241,2241,2409,2409,316,0,316,2,A,A,0,,photo+typed,Address and wide gap. No invocation apparent
+84,1,1,I1-025,25,tablet_candidate,,,9,14,14,14,14,14,2409,2413,2413,2574,2574,332,6,333,0,A,A,0,,photo+typed,Embedded header numeral
+84,1,1,I1-026,26,tablet_candidate,,,,14,15,14,15,15,2574,2580,2580,2688,2688,347,4,351,0,A,A,0,,photo+typed,Address on preceding page
+84,1,1,I1-027,27,tablet_candidate,,,,15,15,15,15,16,2688,2692,2692,2803,2803,361,0,361,4,A,A,0,,photo+typed,Letter sigla precede invocation
+84,1,1,I1-028,28,tablet_candidate,,,,16,16,16,16,16,2803,2808,2808,2887,2887,373,6,374,0,A,A,0,,photo+typed,Address after closing words
+84,1,1,I1-029,29,tablet_candidate,,,,16,16,16,16,17,2887,2890,2890,2963,2963,381,0,381,3,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-030,30,tablet_candidate,,,,17,17,17,17,17,2963,2964,2964,3065,3065,391,4,392,0,A,A,0,,photo+typed,Isolated sh marker after previous closure
+84,1,1,I1-031,31,tablet_candidate,,,,17,17,17,17,18,3065,3075,3075,3183,3183,401,0,401,10,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-032,32,tablet_candidate,,,,18,18,18,18,19,3183,3185,3185,3356,3356,414,7,415,0,A,A,0,,photo+typed,Page 19 has vertical marginal note beginning 2 at preceding body. Numeral typed inline
+84,1,1,I1-033,33,tablet_candidate,,647,,19,19,19,19,19,3356,3361,3361,3438,3438,434,0,435,0,A,A,0,,photo+typed,Marginal scribe label number 647. Recipient qualifier not legibly represented in typing
+84,1,1,I1-034,34,tablet_candidate,,,,19,19,19,19,21,3438,3442,3442,3760,3760,443,4,444,0,A,A,0,,photo+typed,Address after closing words
+84,1,1,I1-035,35,tablet_candidate,,,,21,21,21,21,22,3760,3767,3767,3899,3899,480,0,480,7,A,A,0,,photo+typed,Address and invocation on separate physical portions of line
+84,1,1,I1-036,36,tablet_candidate,,,,22,22,22,22,22,3899,3902,3902,4009,4009,495,0,495,3,A,C,1,,photo+typed,Address and invocation on line
+84,1,1,I1-037,37,tablet_candidate,,,,22,22,22,22,23,4009,4009,4009,4070,4070,507,0,507,0,C,A,1,,photo+typed,Possible new unit opening salutation after closure. No distinctive gap or heading apparent
+84,1,1,I1-038,38,tablet_candidate,,,152,23,23,23,23,23,4070,4070,4070,4179,4179,515,1,515,1,A,A,0,,photo+typed,Numeric siglum separates closing word and opening salutation
+84,1,1,I1-039,39,tablet_candidate,,,,23,23,23,23,24,4179,4185,4185,4385,4385,526,0,526,6,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-040,40,tablet_candidate,,,,24,24,24,24,25,4385,4391,4391,4514,4514,547,8,549,0,A,A,0,,photo+typed,Address after closure straddles typed paragraphs
+84,1,1,I1-041,41,tablet_candidate,,,,25,25,25,25,26,4514,4521,4521,4630,4630,564,0,564,7,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-042,42,tablet_candidate,,,,26,26,26,26,26,4630,4635,4635,4785,4785,579,1,579,6,A,A,0,,photo+typed,Address and invocation after closing word
+84,1,1,I1-043,43,tablet_candidate,,,,27,27,27,27,27,4785,4785,4785,4838,4838,596,0,596,0,A,A,0,,photo+typed,Invocation at top of next page after explicit closure
+84,1,1,I1-044,44,tablet_candidate,,,,27,27,27,27,28,4838,4843,4843,4993,4993,600,6,601,0,A,A,0,,photo+typed,Address after previous closure
+84,1,1,I1-045,45,tablet_candidate,,,,28,28,28,28,28,4993,4993,4993,5078,5078,615,7,615,7,A,B,1,,photo+typed,Invocation after closing phrase
+84,1,1,I1-046,46,tablet_candidate,,,,28,28,28,28,28,5078,5078,5078,5160,5160,624,0,624,0,B,A,1,,photo+typed,Standalone opening after shorter closing line. No address or invocation
+84,1,1,I1-047,47,tablet_candidate,,,,29,29,29,29,30,5160,5164,5164,5453,5453,634,0,634,4,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-048,48,tablet_candidate,,,,30,30,30,30,30,5453,5453,5453,5548,5548,665,3,665,3,A,A,0,,photo+typed,Invocation after previous closure
+84,1,1,I1-049,49,tablet_candidate,,,,31,31,31,31,31,5548,5548,5548,5644,5644,677,0,677,0,A,A,0,,photo+typed,Centered standalone invocation
+84,1,1,I1-050,50,tablet_candidate,,,,31,31,31,31,32,5644,5648,5648,5751,5751,686,0,686,4,A,A,0,,photo+typed,Recipient designation and invocation separated by dash
+84,1,1,I1-051,51,tablet_candidate,,,,32,32,32,32,32,5751,5757,5757,5839,5839,699,2,699,8,A,A,0,,photo+typed,Address and invocation after closure
+84,1,1,I1-052,52,tablet_candidate,,,,32,32,32,32,33,5839,5845,5845,5962,5962,707,0,707,6,A,A,0,,photo+typed,Address and invocation on line
+84,1,1,I1-053,53,tablet_candidate,,,,33,33,33,33,33,5962,5967,5967,6034,6034,720,5,721,0,A,A,0,,photo+typed,Address after closure
+84,1,1,I1-054,54,tablet_candidate,,,,33,33,33,33,34,6034,6039,6039,6124,6124,727,1,727,6,A,A,0,,photo+typed,Address and invocation mid-line
+84,1,1,I1-055,55,tablet_candidate,,,,34,34,34,34,34,6124,6127,6127,6226,6226,737,4,737,7,A,A,0,,photo+typed,Address and invocation mid-line
+84,1,1,I1-056,56,tablet_candidate,,,,34,34,34,34,35,6226,6231,6231,6314,6314,744,10,746,0,A,A,0,,photo+typed,Address straddles typed lines
+84,1,1,I1-057,57,tablet_candidate,,,,35,35,35,35,35,6314,6321,6321,6441,6441,756,6,757,0,A,A,0,,photo+typed,Address after closing words
+84,1,1,I1-058,58,tablet_candidate,,,,35,36,35,36,37,6441,6448,6448,6653,6653,769,0,773,0,A,A,0,,photo+typed,Address alone at foot of page
+84,1,1,I1-059,59,tablet_candidate,,,,37,37,37,37,38,6653,6659,6659,6847,6847,792,6,793,0,A,A,0,,photo+typed,Address follows previous closure
+84,1,1,I1-060,60,tablet_candidate,,,,38,38,38,38,38,6847,6850,6850,6958,6958,814,1,814,4,A,A,0,,photo+typed,Recipient sigla and invocation
+84,1,1,I1-061,61,tablet_candidate,,,,38,39,38,39,40,6958,6962,6962,7257,7257,824,9,828,0,A,A,0,,photo+typed,Address on preceding page
+84,1,1,I1-062,62,tablet_candidate,,,,40,40,40,40,42,7257,7264,7264,7585,7585,863,7,864,0,A,A,0,,photo+typed,Address after closing words. p41 includes faint vertical marginal annotation with no secure numeral
+84,1,1,I1-063,63,tablet_candidate,,,,42,42,42,42,43,7585,7590,7590,7779,7779,905,0,905,5,A,A,0,,photo+typed,Address and invocation on same line
+84,1,1,I1-064,64,tablet_candidate,,,,43,43,43,43,44,7779,7785,7785,8022,8022,925,11,927,2,A,B,1,,photo+typed,Address straddles lines. Faint marginal mark on p43
+84,1,1,I1-065,65,associated_passage,,,,44,44,44,44,44,8022,8036,8036,8089,8089,951,1,952,2,B,B,1,,photo+typed,Editorial note about three passages written on one yellow sheet precedes invocation. Note excluded from body
+84,1,1,I1-066,66,associated_passage,,,,44,44,44,44,45,8089,8089,8089,8133,8133,956,10,956,10,B,B,1,,photo+typed,Short fresh invocation after closing phrase on same line. Three passages explicitly described in preceding editorial note
+84,1,1,I1-067,67,associated_passage,,,,45,45,45,45,45,8133,8133,8133,8155,8155,964,0,964,0,B,A,1,,photo+typed,New statement after closing line within series of three passages. No separate heading or invocation
+84,1,1,I1-068,68,tablet_candidate,,,,45,45,45,45,46,8155,8165,8165,8302,8302,966,2,967,0,A,A,0,,photo+typed,Recipient title with seal descriptor
+84,1,1,I1-069,69,tablet_candidate,,,,46,46,46,46,47,8302,8307,8307,8495,8495,982,0,982,5,A,B,1,,photo+typed,Address and invocation
+84,1,1,I1-070,70,seal_cluster,,,,47,47,47,47,47,8495,8498,8498,8532,8532,1005,12,1007,0,B,B,1,,photo+typed,Seal heading at closure. Stray preceding typed word attached to metadata. Short seal inscription
+84,1,1,I1-071,71,seal_cluster,,,,47,47,47,47,47,8532,8532,8532,8555,8555,1009,9,1009,9,B,B,1,,photo+typed,Isolated invocation starts short inscription within seal cluster
+84,1,1,I1-072,72,seal_cluster,,,,47,47,47,47,47,8555,8558,8558,8574,8574,1011,10,1011,13,B,B,1,,photo+typed,Invocation and seal heading interleaved. Body starts first prose word
+84,1,1,I1-073,73,seal_cluster,,,,47,47,47,47,47,8574,8576,8576,8600,8600,1013,1,1013,3,B,B,1,,photo+typed,Seal heading and inscription. Following invocation is physically separate but related
+84,1,1,I1-074,74,seal_cluster,,,,47,47,47,47,47,8600,8600,8600,8614,8614,1015,3,1015,3,B,B,1,,photo+typed,Isolated invocation after closing phrase inside seal cluster. May belong with previous block
+84,1,1,I1-075,75,seal_cluster,,,,47,47,47,47,47,8614,8616,8616,8636,8636,1016,5,1016,7,B,A,1,,photo+typed,Seal title and text. Marginal seal inscription also visible but lacks secure coordinates in DOCX
+84,1,1,I1-076,76,tablet_candidate,,,,47,47,47,47,48,8636,8636,8636,8705,8705,1018,6,1018,6,A,A,0,,photo+typed,New extended invocation after seal cluster
+84,1,1,I1-077,77,tablet_candidate,,,,48,48,48,48,48,8705,8705,8705,8779,8779,1027,3,1027,3,A,A,0,,photo+typed,Invocation follows prior closure
+84,1,1,I1-078,78,tablet_candidate,,,,48,48,48,48,49,8779,8784,8784,8950,8950,1033,5,1033,10,A,A,0,,photo+typed,Address follows previous closure. p49 line1 has internal punctuation before vocative without separate invocation
+84,1,1,I1-079,79,tablet_candidate,,,,49,49,49,49,50,8950,8956,8956,9106,9106,1053,4,1054,0,A,A,0,,photo+typed,Address follows previous closure
+84,1,1,I1-080,80,tablet_candidate,,,,50,50,50,50,50,9106,9111,9111,9228,9228,1070,4,1070,9,A,C,1,,photo+typed,Address and invocation after prior closing
+84,1,1,I1-081,81,tablet_candidate,,,,51,51,51,51,53,9228,9228,9228,9793,9793,1085,0,1085,0,C,A,1,,photo+typed,Page-start vocative and greeting after preceding closing words. Could be next address within one tablet
+84,1,1,I1-082,82,tablet_candidate,,,,53,53,53,53,54,9793,9793,9793,9879,9879,1138,5,1138,5,A,A,0,,photo+typed,Invocation after closing words
+84,1,1,I1-083,83,tablet_candidate,,,,54,54,54,54,54,9879,9879,9879,10030,10030,1150,3,1150,3,A,A,0,,photo+typed,Invocation after dotted separator. Small nonnumeric or illegible marginal annotation on p54
+84,1,1,I1-084,84,tablet_candidate,,,,54,54,54,54,55,10030,10035,10035,10090,10090,1165,2,1165,7,A,A,0,,photo+typed,Address following closing words. No separate invocation visible
+84,1,1,I1-085,85,tablet_candidate,,,,55,55,55,55,56,10090,10096,10096,10297,10297,1173,0,1173,6,A,A,0,,photo+typed,Address and invocation on a new line after separated close
+84,1,1,I1-086,86,tablet_candidate,,,,56,56,56,56,56,10297,10297,10297,10379,10379,1193,5,1193,5,A,B,1,,photo+typed,Invocation following dotted separator
+84,1,1,I1-087,87,tablet_candidate,,,,56,56,56,56,57,10379,10386,10386,10519,10519,1201,6,1202,0,B,A,1,,photo+typed,Invocation interleaved with recipient header in transcript. Start at first prose line
+84,1,2,I2-001,1,tablet_candidate,,,,58,58,58,58,58,10519,10528,10528,10597,10597,1226,0,1227,0,A,A,0,,photo+typed,Address and standalone invocation at start of second physical group
+84,1,2,I2-002,2,tablet_candidate,,,,58,58,58,58,59,10597,10606,10606,10703,10703,1234,0,1235,0,A,A,0,,photo+typed,Address and invocation on separate lines
+84,1,2,I2-003,3,tablet_candidate,,,,59,59,59,59,59,10703,10708,10708,10783,10783,1247,5,1248,0,A,A,0,,photo+typed,Address follows previous close
+84,1,2,I2-004,4,tablet_candidate,,618,,59,59,59,59,60,10783,10783,10783,10850,10850,1255,5,1255,5,A,A,0,,photo+typed,Margin reads khatt-i katib with number 618 omitted in DOCX
+84,1,2,I2-005,5,tablet_candidate,,,669,60,60,60,60,61,10850,10855,10855,10986,10986,1265,5,1266,0,A,A,0,,photo+typed,Embedded address numeral
+84,1,2,I2-006,6,tablet_candidate,,,,61,61,60,60,61,10986,10990,10990,11077,11077,1280,6,1281,0,A,A,0,,photo+typed,Physical p61 page marker is numeric-only in DOCX and coordinate parser retains p60
+84,1,2,I2-007,7,tablet_candidate,,,,61,61,60,60,62,11077,11080,11080,11186,11186,1289,2,1289,5,A,A,0,,photo+typed,Address and invocation on one line. Physical p61
+84,1,2,I2-008,8,tablet_candidate,,622,,62,62,62,62,62,11186,11189,11189,11259,11259,1301,7,1302,0,A,A,0,,photo+typed,Margin reads khatt-i katib with number 622 omitted in transcription
+84,1,2,I2-009,9,tablet_candidate,,623,,62,62,62,62,63,11259,11265,11265,11343,11343,1309,0,1309,6,A,A,0,,photo+typed,Margin reads khatt-i katib with number 623 omitted in transcription
+84,1,2,I2-010,10,tablet_candidate,,,,63,63,63,63,63,11343,11343,11343,11395,11395,1320,0,1320,0,A,A,0,,photo+typed,Invocation after separately centered close
+84,1,2,I2-011,11,tablet_candidate,,,,63,63,63,63,63,11395,11395,11395,11432,11432,1324,3,1324,3,A,A,0,,photo+typed,Invocation after dotted divider
+84,1,2,I2-012,12,tablet_candidate,,,,63,63,63,63,64,11432,11445,11445,11495,11495,1327,5,1329,0,A,A,0,,photo+typed,Brief heading repeated in fuller form on next line. No invocation visible in transcript
+84,1,2,I2-013,13,tablet_candidate,,,,64,64,64,64,64,11495,11503,11503,11609,11609,1335,9,1336,7,A,A,0,,photo+typed,Address follows dash and continues next line
+84,1,2,I2-014,14,tablet_candidate,,628,,64,64,64,64,65,11609,11625,11625,11694,11698,1345,8,1349,2,A,A,0,,photo+typed,Address first abbreviated then written in full. Preceding seal and marginal scribe label excluded from body. Closing seal excluded
+84,1,2,I2-015,15,tablet_candidate,,,,65,65,65,65,65,11698,11707,11707,11747,11747,1361,0,1361,9,A,A,0,,photo+typed,Address and invocation after preceding seal. Visible seal date appears 1292 while DOCX has 1362
+84,1,2,I2-016,16,tablet_candidate,,,,65,65,65,65,66,11747,11751,11751,11819,11819,1366,0,1366,4,A,A,0,,photo+typed,Address and invocation on same line
+84,1,2,I2-017,17,tablet_candidate,,,,66,66,66,66,66,11819,11823,11823,11948,11948,1375,0,1375,4,A,A,0,,photo+typed,Address and invocation on same line
+84,1,2,I2-018,18,tablet_candidate,,,,66,66,66,66,67,11948,11952,11952,12028,12028,1385,6,1386,0,A,A,0,,photo+typed,Address after closing phrase
+84,1,2,I2-019,19,tablet_candidate,,,,67,67,66,66,67,12028,12036,12036,12093,12093,1397,0,1397,8,A,A,0,,photo+typed,Address and invocation on physical p67. DOCX marker numeric-only
+84,1,2,I2-020,20,tablet_candidate,,,,67,67,66,66,68,12093,12095,12095,12264,12264,1404,2,1404,4,A,A,0,,photo+typed,Address after closure on physical p67. DOCX marker numeric-only
+84,1,2,I2-021,21,tablet_candidate,,635,,68,68,68,68,69,12264,12267,12267,12346,12346,1424,0,1424,3,A,A,0,,photo+typed,Margin reads khatt-i katib with number 635. Separate vertical note on preceding body p68
+84,1,2,I2-022,22,tablet_candidate,,636,,69,69,69,69,70,12346,12347,12347,12549,12549,1433,10,1434,0,A,A,0,,photo+typed,Address after closure. Margin number 636 above scribe label
+84,1,2,I2-023,23,tablet_candidate,,,,70,70,70,70,70,12549,12549,12549,12648,12648,1453,5,1453,5,A,B,1,,photo+typed,Invocation after dotted break
+84,1,2,I2-024,24,tablet_candidate,,,,70,71,70,71,72,12648,12648,12648,12804,12804,1463,0,1466,0,B,A,1,,photo+typed,Physical p70 bottom contains recipient heading and invocation omitted completely from DOCX. Body starts on p71
+84,1,2,I2-025,25,tablet_candidate,,,,72,72,72,72,73,12804,12809,12809,12980,12980,1483,0,1483,5,A,A,0,,photo+typed,Faded address and invocation on same line
+84,1,2,I2-026,26,tablet_candidate,,,,73,73,73,73,73,12980,12986,12986,13079,13079,1501,3,1502,0,A,A,0,,photo+typed,Address follows dotted divider
+84,1,2,I2-027,27,tablet_candidate,,,,73,73,73,73,74,13079,13083,13083,13195,13195,1511,2,1511,6,A,A,0,,photo+typed,Recipient sigla and invocation. Marginal scribe label without visible number
+84,1,2,I2-028,28,tablet_candidate,,,,74,74,74,74,74,13195,13200,13200,13278,13278,1523,6,1524,0,A,A,0,,photo+typed,Address follows closure
+84,1,2,I2-029,29,tablet_candidate,,,,74,74,74,74,75,13278,13281,13281,13353,13353,1531,0,1531,3,A,B,1,,photo+typed,Address and invocation on same line
+84,1,2,I2-030,30,tablet_candidate,,,152,75,75,75,75,75,13353,13365,13365,13469,13469,1541,0,1542,0,B,B,1,,photo+typed,Two sh markers and embedded numeral in one heading span. Possible misplaced heading for adjoining physical unit
+84,1,2,I2-031,31,tablet_candidate,,,,75,76,75,76,76,13469,13469,13469,13581,13581,1551,0,1554,0,B,A,1,,photo+typed,Isolated sh at p75 foot omitted in DOCX. Body on following page without invocation
+84,1,2,I2-032,32,tablet_candidate,,,,76,76,76,76,77,13581,13581,13581,13758,13758,1565,0,1565,0,A,A,0,,photo+typed,Invocation at start of line following centered short closure
+84,1,2,I2-033,33,tablet_candidate,,647,,78,78,78,78,78,13758,13758,13758,13843,13843,1589,0,1589,0,A,A,0,,photo+typed,New page invocation. Marginal scribe label number 647 near fold
+84,1,2,I2-034,34,tablet_candidate,,,,78,78,78,78,80,13843,13843,13843,14186,14186,1597,0,1597,0,A,A,0,,photo+typed,Large blank space after closing line and new opening without invocation
+84,1,2,I2-035,35,tablet_candidate,,641?,,80,80,80,80,81,14186,14186,14186,14317,14317,1632,0,1632,0,A,A,1,,photo+typed,Standalone invocation. Cropped margin has scribe label. Visible number resembles 641 with upright final stroke
+84,1,2,I2-036,36,tablet_candidate,,,,81,81,81,81,81,14317,14317,14317,14434,14434,1647,0,1647,0,A,A,0,,photo+typed,Standalone invocation after closing paragraph
+84,1,2,I2-037,37,tablet_candidate,,651,152,82,82,82,82,82,14434,14434,14434,14487,14487,1661,0,1661,0,A,A,0,,photo+typed,Numeric siglum 152 at foot of p81 omitted in DOCX. Marginal scribe label and number 651 on p82
+84,1,2,I2-038,38,tablet_candidate,,65?,152,82,82,82,82,82,14487,14487,14487,14601,14601,1666,6,1666,6,A,A,1,,photo+typed,Separate numeric siglum within line. Corresponding marginal number cropped at fold
+84,1,2,I2-039,39,tablet_candidate,,65?,,82,82,82,82,83,14601,14602,14602,14811,14811,1677,7,1678,0,A,A,1,,photo+typed,Isolated sh after closing words. Partial numeral in lower right margin
+84,1,2,I2-040,40,tablet_candidate,,654,,83,84,83,84,84,14811,14816,14816,14952,14952,1698,6,1702,0,A,A,0,,photo+typed,Address on p83 then invocation on p84. Marginal scribe label 654
+84,1,2,I2-041,41,tablet_candidate,,,,84,84,84,84,85,14952,14959,14959,15068,15068,1714,0,1714,7,A,A,0,,photo+typed,Address and invocation on same line
+84,1,2,I2-042,42,tablet_candidate,,,,85,85,85,85,86,15068,15073,15073,15228,15228,1727,5,1728,0,A,A,0,,photo+typed,Address follows previous closure
+84,1,2,I2-043,43,tablet_candidate,,,,86,86,86,86,86,15228,15235,15235,15291,15291,1745,0,1745,7,A,A,0,,photo+typed,Address and invocation after dotted closure
+84,1,2,I2-044,44,tablet_candidate,,,,86,86,86,86,87,15291,15296,15296,15449,15449,1751,0,1751,5,A,A,0,,photo+typed,Address and invocation on same line
+84,1,2,I2-045,45,tablet_candidate,,659,,87,87,87,87,88,15449,15449,15449,15547,15547,1768,0,1768,0,A,B,1,,photo+typed,Marginal 659 beside closing prior line and next invocation
+84,1,2,I2-046,46,tablet_candidate,,,,88,88,88,88,88,15547,15550,15550,15633,15633,1779,6,1780,0,B,A,1,,photo+typed,Recipient and short invocation fused in DOCX. First independent prose line used. Nonnumeric marginal note on p88
+84,1,2,I2-047,47,tablet_candidate,,661,,88,88,88,88,90,15633,15636,15636,15934,15934,1787,6,1788,0,A,A,0,,photo+typed,Address follows dotted close. Margin numeral 661
+84,1,2,I2-048,48,tablet_candidate,,,,90,90,90,90,90,15934,15934,15934,16033,16033,1819,5,1819,5,A,A,0,,photo+typed,Invocation follows previous closure and precedes dash
+84,1,2,I2-049,49,tablet_candidate,,663,,91,91,91,91,91,16033,16033,16033,16137,16137,1832,0,1832,0,A,A,0,,photo+typed,Centered standalone invocation with marginal scribe label 663
+84,1,2,I2-050,50,tablet_candidate,,665,,91,91,91,91,92,16137,16141,16141,16246,16246,1841,2,1841,6,A,A,0,,photo+typed,Recipient designation and invocation mid-line with marginal scribe label 665 (last digit verified in enlarged scan)
+84,1,2,I2-051,51,tablet_candidate,,,,92,92,92,92,92,16246,16251,16251,16335,16335,1853,2,1853,7,A,A,0,,photo+typed,Address and invocation after closure
+84,1,2,I2-052,52,tablet_candidate,,,,92,92,92,92,93,16335,16342,16342,16458,16458,1860,11,1861,6,A,A,0,,photo+typed,Sh marker at close then complete address and invocation next line
+84,1,2,I2-053,53,tablet_candidate,,,,93,93,93,93,93,16458,16464,16464,16534,16534,1876,5,1877,0,A,A,0,,photo+typed,Visible recipient header before new invocation
+84,1,2,I2-054,54,tablet_candidate,,,,93,93,93,93,94,16534,16534,16534,16617,16617,1883,0,1883,0,A,A,0,,photo+typed,New invocation after shorter closing line with no recipient heading
+84,1,2,I2-055,55,tablet_candidate,,669,,94,94,94,94,94,16617,16620,16620,16730,16730,1892,4,1892,7,A,A,0,,photo+typed,Address and invocation after closure with marginal scribe label 669
+84,1,2,I2-056,56,tablet_candidate,,,,94,94,94,94,95,16730,16735,16735,16813,16813,1901,0,1901,5,A,A,0,,photo+typed,Address followed by invocation and opening prose on one line. Faint signs near p95 page number
+84,1,2,I2-057,57,tablet_candidate,,,,95,95,95,95,95,16813,16820,16820,16936,16936,1911,0,1911,7,A,A,0,,photo+typed,Address and invocation on one line
+84,1,2,I2-058,58,tablet_candidate,,,,95,96,95,96,97,16936,16942,16942,17144,17144,1921,6,1924,0,A,A,0,,photo+typed,Recipient header at foot of page
+84,1,2,I2-059,59,tablet_candidate,,,,97,97,97,97,98,17144,17151,17151,17332,17332,1944,4,1945,0,A,A,0,,photo+typed,Address follows prior closure
+84,1,2,I2-060,60,tablet_candidate,,,,98,98,98,98,98,17332,17336,17336,17441,17441,1966,0,1966,4,A,A,0,,photo+typed,Recipient sigla and invocation. Cropped scribe label at outer margin with no secure number
+84,1,2,I2-061,61,tablet_candidate,,,,98,98,98,98,100,17441,17444,17444,17749,17749,1976,2,1976,5,A,A,0,,photo+typed,Address and invocation after dotted divider
+84,1,2,I2-062,62,tablet_candidate,,,,100,100,100,100,102,17749,17757,17757,18089,18089,2008,12,2009,7,A,A,0,,photo+typed,Address begins at end of previous line and invocation spans following lines
+84,1,2,I2-063,63,tablet_candidate,,677,,102,102,102,102,102,18089,18095,18095,18278,18278,2048,0,2048,6,A,A,0,,photo+typed,Address and invocation with marginal numeral 677
+84,1,2,I2-064,64,tablet_candidate,,678,,102,103,102,103,104,18278,18283,18283,18511,18511,2065,6,2069,3,A,B,1,,photo+typed,Address spans page boundary. Numeral 678 appears at bottom of p102 and again beside opening on p103
+84,1,2,I2-065,65,associated_passage,,,,104,104,104,104,104,18511,18526,18526,18573,18573,2094,6,2096,2,B,B,1,,photo+typed,Editorial note about three passages on one yellow sheet excluded from first body
+84,1,2,I2-066,66,associated_passage,,,,104,104,104,104,104,18573,18573,18573,18617,18617,2101,0,2101,0,B,B,1,,photo+typed,Fresh invocation at head of line after closure. One of physically described three passages
+84,1,2,I2-067,67,associated_passage,,,,104,104,104,104,104,18617,18617,18617,18637,18637,2105,0,2105,0,B,A,1,,photo+typed,Standalone opening after shortened preceding closing line with no invocation. Likely third noted passage
+84,1,2,I2-068,68,tablet_candidate,,,,104,105,104,105,105,18637,18646,18646,18777,18777,2106,9,2111,0,A,A,0,,photo+typed,Recipient header with seal description at foot of previous page
+84,1,2,I2-069,69,tablet_candidate,,681,,105,105,105,105,106,18777,18784,18784,18968,18968,2123,0,2123,7,A,B,1,,photo+typed,Address and invocation with marginal numeral 681
+84,1,2,I2-070,70,seal_cluster,,,,106,106,106,106,106,18968,18970,18970,19008,19008,2146,10,2147,0,B,B,1,,photo+typed,Seal heading after previous closing. Short inscription
+84,1,2,I2-071,71,seal_cluster,,,,106,106,106,106,107,19008,19008,19008,19033,19033,2149,12,2149,12,B,B,1,,photo+typed,Isolated invocation after closure introducing short inscription
+84,1,2,I2-072,72,seal_cluster,,683,,107,107,107,107,107,19033,19036,19036,19053,19053,2154,11,2155,2,B,B,1,,photo+typed,Invocation and following seal heading. Body begins after title. Margin 683
+84,1,2,I2-073,73,seal_cluster,,684,,107,107,107,107,107,19053,19055,19055,19080,19080,2156,6,2156,8,B,B,1,,photo+typed,Seal heading plus inscription with numeral 684
+84,1,2,I2-074,74,seal_cluster,,685,,107,107,107,107,107,19080,19082,19082,19107,19107,2159,7,2159,9,B,B,1,,photo+typed,Seal heading plus inscription with numeral 685
+84,1,2,I2-075,75,seal_cluster,,,,107,107,107,107,107,19107,19107,19107,19121,19121,2161,8,2161,8,B,B,1,,photo+typed,Separate short invocation in seal cluster. May belong with preceding inscription
+84,1,2,I2-076,76,seal_cluster,,686,,107,107,107,107,107,19121,19123,19123,19145,19145,2162,10,2164,0,B,A,1,,photo+typed,Seal heading split by typed line. Margin 686
+84,1,2,I2-077,77,tablet_candidate,,,,107,107,107,107,107,19145,19145,19145,19214,19214,2165,10,2165,10,A,A,0,,photo+typed,Extended invocation follows closing of seal cluster
+84,1,2,I2-078,78,tablet_candidate,,,,107,107,107,107,108,19214,19214,19214,19283,19283,2171,5,2171,5,A,A,0,,photo+typed,Invocation follows closing phrase
+84,1,2,I2-079,79,tablet_candidate,,,,108,108,108,108,109,19283,19288,19288,19442,19442,2180,6,2181,2,A,A,0,,photo+typed,Address follows prior closure and spans two lines
+84,1,2,I2-080,80,tablet_candidate,,,,109,109,109,109,110,19442,19447,19447,19604,19604,2198,0,2198,5,A,A,0,,photo+typed,Address and invocation separated by wide gap
+84,1,2,I2-081,81,tablet_candidate,,,,110,110,110,110,110,19604,19608,19608,19732,19732,2216,0,2216,4,A,A,0,,photo+typed,Address and invocation on one line
+84,1,2,I2-082,82,tablet_candidate,,,,110,110,110,110,113,19732,19738,19738,20293,20293,2227,3,2227,9,A,A,0,,photo+typed,Address and invocation follow closing. Vertical marginal annotation lacks secure numeral
+84,1,2,I2-083,83,tablet_candidate,,,,113,113,113,113,113,20293,20293,20293,20373,20373,2291,7,2291,7,A,A,0,,photo+typed,Invocation after closing words
+84,1,2,I2-084,84,tablet_candidate,,,,113,113,113,113,114,20373,20373,20373,20530,20530,2300,11,2300,11,A,A,0,,photo+typed,Invocation after closing words and continues next line
+84,1,2,I2-085,85,tablet_candidate,,,,114,114,114,114,114,20530,20535,20535,20586,20586,2320,2,2320,7,A,A,0,,photo+typed,Address after previous closure. Dotted break before prose
+84,1,2,I2-086,86,tablet_candidate,,696,,114,114,114,114,115,20586,20590,20590,20764,20764,2326,0,2326,4,A,A,0,,photo+typed,"Address and invocation with marginal numeral 696. p115 footnote 1 is an insertion into this body and is typed later at [20833,20854)"
+84,1,2,I2-087,87,tablet_candidate,,,,115,115,115,115,116,20764,20764,20764,20880,20880,2346,8,2346,8,A,B,1,"[20833,20854)",photo+typed,"Invocation after dotted closing. DOCX appends footnote 1 of preceding unit at [20833,20854)"
+84,1,2,I2-088,88,tablet_candidate,,,,116,116,116,116,116,20880,20887,20887,21016,21016,2362,0,2362,7,B,A,1,,photo+typed,Invocation interleaved with recipient heading. Body begins later on same line. Inline digit 1 typed in following line
+84,1,2,I2-089,89,tablet_candidate,,,,117,117,117,117,117,21016,21016,21016,21160,21160,2377,0,2377,0,A,B,1,,photo+typed,Standalone invocation at next page after centered closure
+84,1,2,I2-090,90,terminal_fragment,,,,117,117,117,117,117,21160,21160,21160,21199,21199,2392,0,2392,0,B,A,1,,photo+typed,Large vertical break and standalone prose fragment at physical end of Part I
