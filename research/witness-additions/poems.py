@@ -15,9 +15,6 @@ import xml.etree.ElementTree as ET
 from gather_sites import letters, paras, read, write
 
 HERE = Path(__file__).resolve().parent
-spec = importlib.util.spec_from_file_location("poem_calendar", HERE.parent / "calendar-poem/check.py")
-calendar = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(calendar)
 CHECK = {
     'call': '0564e8c62eb59ad3424ff176f66f96df230188ba97264d8f639dc3e3ea2b7432',
     'days': 'c2dcec44182009585ca4a2bb029ee811be874cf6284d36353330e7d0cf0501dd'
@@ -136,6 +133,9 @@ def fit(days, inventory, hand, out):
 
 
 def calendar_test(couplets, a, b, out):
+    spec = importlib.util.spec_from_file_location("poem_calendar", HERE.parent / "calendar-poem/check.py")
+    calendar = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(calendar)
     # Readings keyed to the photographed pages, with the second half of
     # no. 9 in 36 joined to its own first half. The damaged spot is left as typed.
     std30 = [i for i in range(1,21) if i != 5]

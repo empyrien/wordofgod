@@ -58,7 +58,8 @@ python3 -B "$D/counsel.py" "$RAW" "$O" "$O/counsel"
 python3 -B "$D/retained.py" "$RAW" "$O" "$XHTML" "$O/hidden" "$O/packet" "$O/counsel"
 
 python3 -B "$D/poems.py" "$RAW" "$O" "$EXTRA" "$O/poems"
-for part in number packet endings hidden single counsel poems; do
+python3 -B "$D/twins.py" "$O" "$BASE" "$NEW" "$O/twins"
+for part in number packet endings hidden single counsel poems twins; do
     diff -rq "$D/$part" "$O/$part"
 done
 python3 -B - "$D/audit" "$O/audit" <<'PY'
@@ -72,5 +73,5 @@ for name in sorted(files(actual)):
     read = (lambda f: gzip.decompress(f.read_bytes())) if name.endswith('.gz') else Path.read_bytes
     if read(expected/name) != read(actual/name):
         raise SystemExit(f'Audit file differs: {name}')
-print('Match in audit, number, packet, endings, hidden, single, counsel and poems. Image judgments are inputs.')
+print('Match in audit, number, packet, endings, hidden, single, counsel, poems and twins. Image judgments are inputs.')
 PY
