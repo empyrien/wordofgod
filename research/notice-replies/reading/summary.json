@@ -1,0 +1,31 @@
+{
+  "A": {
+    "all": {
+      "correct": 19,
+      "total": 20,
+      "p": 2.002716064453125e-05
+    },
+    "without_flags": {
+      "correct": 19,
+      "total": 20,
+      "p": 2.002716064453125e-05
+    },
+    "packet_sha256": "9b0a8b761546070ae323e2cb988b999ce5b1df06095ee833d87d1b2d7aecff6e"
+  },
+  "B": {
+    "all": {
+      "correct": 20,
+      "total": 20,
+      "p": 9.5367431640625e-07
+    },
+    "without_flags": {
+      "correct": 20,
+      "total": 20,
+      "p": 9.5367431640625e-07
+    },
+    "packet_sha256": "5ea4bdc89f232f110dc8d744f264ab399199afa77d7b53d33e851b79162f078b"
+  },
+  "excluded_pairs": [],
+  "both_correct": 19,
+  "both_wrong": 0
+}

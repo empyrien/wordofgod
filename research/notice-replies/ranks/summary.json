@@ -1,0 +1,102 @@
+{
+  "permutations": {
+    "benchmark": {
+      "n": 29,
+      "mean": 0.5744274,
+      "null_mean": 0.5081951,
+      "at_least_as_high": 336,
+      "p": 0.0336966303369663
+    },
+    "extension": {
+      "n": 40,
+      "mean": 0.6062299,
+      "null_mean": 0.5055256,
+      "at_least_as_high": 11,
+      "p": 0.0011998800119988001
+    }
+  },
+  "all_candidates": 10861,
+  "controls": "passed",
+  "trial_summary": {
+    "benchmark:grammar:all": {
+      "before": 0.5744274,
+      "after": 0.5513097,
+      "wins": 11,
+      "losses": 9,
+      "ties": 9,
+      "unique_top": 0,
+      "top_percent": 0,
+      "p": 0.41190147399902344
+    },
+    "benchmark:grammar:matched": {
+      "before": 0.5679034,
+      "after": 0.5528893,
+      "wins": 11,
+      "losses": 9,
+      "ties": 9,
+      "unique_top": 0,
+      "top_percent": 0,
+      "p": 0.41190147399902344
+    },
+    "benchmark:petitions:all": {
+      "before": 0.501945,
+      "after": 0.4820394,
+      "wins": 10,
+      "losses": 6,
+      "ties": 13,
+      "unique_top": 0,
+      "top_percent": 0,
+      "p": 0.2272491455078125
+    },
+    "benchmark:petitions:matched": {
+      "before": 0.5112519,
+      "after": 0.4853743,
+      "wins": 10,
+      "losses": 6,
+      "ties": 13,
+      "unique_top": 0,
+      "top_percent": 0,
+      "p": 0.2272491455078125
+    },
+    "extension:grammar:all": {
+      "before": 0.6062299,
+      "after": 0.4957397,
+      "wins": 20,
+      "losses": 8,
+      "ties": 12,
+      "unique_top": 0,
+      "top_percent": 2,
+      "p": 0.017849069088697433
+    },
+    "extension:grammar:matched": {
+      "before": 0.5970603,
+      "after": 0.4956839,
+      "wins": 19,
+      "losses": 9,
+      "ties": 12,
+      "unique_top": 0,
+      "top_percent": 2,
+      "p": 0.04357927665114403
+    },
+    "extension:petitions:all": {
+      "before": 0.5472085,
+      "after": 0.5212128,
+      "wins": 16,
+      "losses": 9,
+      "ties": 15,
+      "unique_top": 0,
+      "top_percent": 0,
+      "p": 0.11476147174835205
+    },
+    "extension:petitions:matched": {
+      "before": 0.559169,
+      "after": 0.5216517,
+      "wins": 16,
+      "losses": 9,
+      "ties": 15,
+      "unique_top": 0,
+      "top_percent": 1,
+      "p": 0.11476147174835205
+    }
+  }
+}
