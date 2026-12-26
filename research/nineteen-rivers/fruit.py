@@ -1,5 +1,5 @@
 """Both directions around every form containing the letters n-t-f.
-python3 -B fruit.py RAW COLLECTION OUT
+python3 -B fruit.py RAW COLLECTION OUT [plural]
 """
 import sys,re
 from pathlib import Path
@@ -39,7 +39,12 @@ def digits(collection,found):
             r['digit']=' '.join(str(i-at) for i in dig if abs(i-at)<=100)
 
 
-def main(raw,collection,out):
+def main(raw,collection,out,version=None):
+    group='fruit'
+    if version:
+        assert str(version)=='plural'
+        P.update(tree='شجا?ر',fruit='ثما?ر',seed='نطا?ف')
+        group='plural'
     found={}
     rows=[]
     counts=defaultdict(Counter)
@@ -84,7 +89,7 @@ def main(raw,collection,out):
     tab=[dict(author=g,**z)for g,z in counts.items()]
     print(tab)
     for name,t in [('rates',tab),('words',rows)]:
-        write(out/('fruit-'+name+'.csv'),' '.join(t[0]),t)
+        write(out/(group+'-'+name+'.csv'),' '.join(t[0]),t)
 
 
 if __name__=='__main__':main(*map(Path,sys.argv[1:]))
