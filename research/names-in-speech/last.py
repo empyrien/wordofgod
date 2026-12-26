@@ -14,7 +14,7 @@ RUNS=99999
 
 def profile(raw,parts,lex,m):
     wanted={p.ref['work'] for p in parts}
-    lengths={(h,k):len(w) for h,_,_,a,p in corpus(raw) if h in wanted for k,w in zip(a,p)}
+    lengths={(h,k):len(w) for h,_,_,a,p in corpus(raw,('BH','BB','AB')) if h in wanted for k,w in zip(a,p)}
     pos=list(range(route.ROWS))
     for q in parts:
         u=q.ref

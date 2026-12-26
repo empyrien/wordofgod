@@ -19,6 +19,7 @@ using namespace std;
 constexpr int N=361,G=19,M=24;
 constexpr double NEG=-1e60;
 int V,F;
+bool edges=false;
 using Names=array<int,M>;
 using Pos=array<int,N>;
 struct Context {
@@ -27,7 +28,7 @@ struct Context {
 };
 Context model[2];
 struct Passage {
-    int no,half,family,group,n,lang;
+    int no,half,family,group,n,lang,edge=0;
     Names names{},gap{},hub{};
     array<double,M> disc{};
 };
@@ -72,6 +73,7 @@ void read_data(){
         for(int i=0;i<p.n;++i){cin>>p.gap[i];assert(p.gap[i]==0||p.gap[i]==1);}
         for(int i=0;i<p.n;++i)cin>>p.disc[i];
     }
+    if(edges)for(auto& p:passages){cin>>p.edge;assert(p.edge==0||p.edge==1);}
     assert(cin);
 }
 
@@ -117,14 +119,15 @@ struct Record{
     vector<array<double,3>> sums;
     unordered_set<uint64_t> fours;
     map<int,double> credit;
-    int count=0;
-    Record():sums(F){}
+    int count=0, winning=0, final_word=0, available=0;
+    Record():sums(edges?0:F){}
 };
 struct Scores{Record part[2][2];};
 
 void add(const Passage& p,const Names& ids,const array<double,M>& disc,
          const Pos& pos,Record& record,bool audit){
     const auto& worth=model[p.half].worth;
+    bool available=false;
     static vector<Node> table;
     table.clear();
     array<int,M+1> at{};
@@ -148,7 +151,7 @@ void add(const Passage& p,const Names& ids,const array<double,M>& disc,
                 u.b2=max(u.b2,y);
                 u.b3=max(u.b3,l.b2+gain-cost);
                 u.b4=max(u.b4,l.b3+gain-cost);
-                if(l.b3 < -1e40)continue;
+                if(edges || l.b3 < -1e40)continue;
                 // Enumerate every admissible path of four regardless of penalty.
                 for(int i=at[max(0,l.slot-4)];i<at[l.slot];++i){
                     const auto& a=table[i];
@@ -167,11 +170,23 @@ void add(const Passage& p,const Names& ids,const array<double,M>& disc,
             if(u.best-rest>top){top=u.best-rest;end=int(table.size());}
             t3=max(t3,u.b3-rest);
             t4=max(t4,u.b4-rest);
+            if(edges && p.edge && k==p.n-1 && u.b4>0)available=true;
             table.push_back(u);
         }
         at[k+1]=int(table.size());
     }
     assert(t4<=t3+1e-9 && t3<=top+1e-9);
+    if(edges){
+        int len=0;
+        for(int j=end;j!=-1;j=table[j].parent)++len;
+        if(len>=4){
+            record.winning++;
+            if(p.edge && table[end].slot==p.n-1)++record.final_word;
+        }
+        if(t4>0)++record.count;
+        if(available)++record.available;
+        return;
+    }
     for(int j=end;j!=-1;j=table[j].parent){
         const auto& a=table[j];
         if(a.parent==-1)break;
@@ -285,7 +300,16 @@ void run(int style,int draws){
             const Names& ids=style>=6 ? alt[i] : style==5 ? redeal(p,p.hub) : p.names;
             auto disc=style>=5 ? predicted(p,ids) : p.disc;
             if(ids!=p.names)++moved[p.group][p.half];
-            add(p,ids,disc,pos,scores.part[p.group][p.half],style==0);
+            add(p,ids,disc,pos,scores.part[p.group][p.half],style==0 && !edges);
+        }
+        if(edges){
+            cout<<style<<','<<draw;
+            for(int g:{0,1})for(int h:{0,1}){
+                const auto& r=scores.part[g][h];
+                cout<<','<<r.winning<<','<<r.final_word<<','<<r.count<<','<<r.available;
+            }
+            cout<<'\n';
+            continue;
         }
         for(int g:{0,1})for(int h:{0,1,2}){
             auto s=summarize(scores,g,h);
@@ -301,6 +325,7 @@ int main(int argc,char** argv){
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     cout<<setprecision(14);
+    edges=argc>3 && string(argv[3])=="ends";
     read_data();
     for(auto& p:passages){
         auto disc=predicted(p,p.names);
@@ -311,6 +336,6 @@ int main(int argc,char** argv){
     assert(n>0 && k>0);
     for(int style:{0,-1,1,2,3,4,5,6,7}){
         gen.seed(42929891+style);
-        run(style,style<=0?1:style<=4?n:k);
+        run(style,style<=0?1:style<=(edges?1:4)?n:k);
     }
 }
