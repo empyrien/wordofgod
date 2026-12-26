@@ -16,9 +16,23 @@ Now read [BH00139 from ¶31](https://portlandiator.github.io/PI_browser/?id=BH00
 | 2 · Muḥammad Háshim | [¶40](https://portlandiator.github.io/PI_browser/?id=BH00139&paragraph=40&lang=original) | ¶¶41–43 | 174 | The explicit introduction supplies his name. The body does not identify him by that name. |
 | 3 · Ustád ‘Alí Akbar | [¶44](https://portlandiator.github.io/PI_browser/?id=BH00139&paragraph=44&lang=original) | ¶¶45–46 | 192 | In ¶46 the address uses “O ‘Alí before Akbar”. The return to the report begins at the end of this paragraph. |
 
-These are **606 prepared words**. [¶47](https://portlandiator.github.io/PI_browser/?id=BH00139&paragraph=47&lang=original) returns to the names mentioned. The first Tablet is also printed under Khalíl’s name, spanning [pp. 182–183 of *Fárán-i-Ḥubb*](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=180). Follow the first few lines on the next page. Another Tablet addressed to Khalíl follows immediately. A name alone would leave a choice even on this spread.
+These are **606 words in the prepared inventory text**. The last two words of ¶46 and the start of [¶47](https://portlandiator.github.io/PI_browser/?id=BH00139&paragraph=47&lang=original) take us back to the people just named. The manuscript has the same transition immediately after the wish on p. 71.
 
-The [full-text check](stress/parallels.csv) found none of the three addresses elsewhere in 49 prepared companion volumes or the other inventory records at the 12% edit threshold. The cited printed anthology is outside that text set. The [Additional Tablets file](stress/official.csv) gave no full match either. The attribution of the second and third here rests on the fuller inventory record. We have not established its source for those insertions. The inventory’s two releases have [identical bytes](stress/digital.csv) here. Two releases do not give two independent witnesses.
+## Where to see all three in print
+
+**Correction to [the first account](https://github.com/empyrien/wordofgod/blob/b0f4002d29fc2d1037f591b545fd5b9baaa96375/research/notice-replies/README.md).** We had described the separate printing of the first address and left the other two unverified. The inventory already cites **both** printed ranges. The first range in *Fárán-i-Ḥubb* contains the whole sequence, including both sides of the join. Read the following three pages continuously.
+
+| Printed page | What to look for |
+|---|---|
+| [45](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=43) | After an earlier collective address closes, the Persian report lists the three people. Below it are the heading for Sháh Khalílulláh, an invocation and the first lines of the reply. |
+| [46](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=44) | The first reply ends above the heading for Muḥammad Háshim. His reply includes a prayer. |
+| [47](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=45) | The prayer ends in the first two lines. The third heading names Ustád ‘Alí Akbar. After his reply the closing marker **انتهی** is followed by the report about the three recipients and the people of Fárán. |
+
+[Pages 182–183](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=180) print the first reply separately. Another address to Khalíl follows on p. 183. His name alone would leave a choice even on this spread. We checked the headings, openings, endings and narrative context. The word counts above come from the digital record. We have not established letter-for-letter identity or an independent line of transmission for the printed version.
+
+**Two dates help locate the right letter.** The episode is dated 26 Rajab, four hours into the day. The [printed heading on p. 44](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=42) and [the close of the short letter on manuscript p. 72](https://afnanlibrary.org/d/inba_v044/?page=74) give 28 Rajab 1305 for the covering letter. A new letter with the same recipient title begins just below that date. [Note 9 on printed p. 78](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=76) identifies the recipient as Muḥammad Ḥusayn, son of Pír-i-Rúḥání. It does not specify a manuscript for the three addresses.
+
+The [full-text search](stress/parallels.csv) found no further match to any of the three complete addresses within the 12% edit allowance in 49 transcriptions and 23,211 other inventory records. The [Additional Tablets file](stress/official.csv) gave none either. The printed pages are outside those machine searches. The inventory’s two releases have [identical bytes](stress/digital.csv) for this record. The print may itself be a source for the electronic text. Count this as one family.
 
 ## What was predicted?
 
@@ -51,7 +65,7 @@ This example stays outside the primary count. In a [follow-up on all 11 misses](
 
 ## How to check the remaining question
 
-The most useful additional witness would be a full copy of the correspondence to the son of Pír-i-Rúḥání with the introductions for Muḥammad Háshim and Ustád ‘Alí Akbar. Check both sides of the transition and the words resuming the letter. A variant with a joint response, a different order, or only a notice should be preserved. The present evidence leaves the route by which these addresses entered the longer text open.
+The most useful next witness would be an independently dated copy with a traceable source. Start with the 26 Rajab episode, check where the report resumes, then follow the letter to the closing date. A joint response, different order or bare notice would all be informative. We still do not know which form came first or how the different versions were assembled.
 
 ## Reproduce
 
@@ -67,4 +81,4 @@ python3 -B research/notice-replies/replay.py "$PI" "$W/new" "$R" "$W/docs" "$W/m
 python3 -B research/notice-replies/diagnostics.py
 ```
 
-The [replay](replay.py) rebuilds 33 files across eight comparisons, checks the bank decisions independently against the option lists, and verifies all three names, their order and the two returns to the letter in the normalized sources. The final 3 selects parallel processes. Omit it for a serial run. The [reader judgments](judgments) and [recipient lists](forecasts) are fixed inputs. Replaying the scores cannot certify what a new reader would say. Check [the facsimile references and hashes](sources.md) separately. Spacing, spelling, diacritics and punctuation in the scans can differ from the normalized transcriptions.
+The [replay](replay.py) rebuilds 33 files across eight comparisons, checks the bank decisions independently against the option lists, and verifies all three names, their order and the two returns to the letter in the normalized sources. The final 3 selects parallel processes. Omit it for a serial run. The [reader judgments](judgments) and [recipient lists](forecasts) are fixed inputs. Replaying the scores cannot certify what a new reader would say. It also checks the two catalogue links, invocations, closing phrases and dates in the digital inputs. Check [the facsimile references and hashes](sources.md) separately. Spacing, spelling, diacritics and punctuation in the scans can differ from the normalized transcriptions.

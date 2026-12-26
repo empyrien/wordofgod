@@ -46,6 +46,42 @@ def confirm_order(raw,docs):
     print('The short list matches all three headings in order. Both returns to the letter checked.')
 
 
+def check_references(base,raw,docs):
+    """Check the catalogue pointers and digital anchors, independently of the page readings."""
+    import re
+    import zipfile
+    from xml.etree import ElementTree
+    from each import U
+    from stress import files,inv
+
+    with (raw/'catalog.csv').open(encoding='utf-8-sig',newline='') as src:
+        row,=[r for r in csv.DictReader(src) if r['PIN']=='BH00139']
+    refs=re.findall(r'frh\.pdf#page=(\d+)">FRH\.([0-9-]+)x',row['Publications'])
+    assert refs==[('42','044-047'),('180','182-183')],refs
+
+    raw_text=next(b for f,b in files(base,'original-2.tar',False) if f=='BH00139.txt')
+    ps=inv.paragraphs(raw_text)
+    assert [int(n) for n in re.findall(r'\d+',ps[30])]==[26]
+    assert len(ps)==54
+    q={k:U.letters(t) for k,t in enumerate(ps,1)}
+    assert [q[k] for k in (33,41,45)]==['هوالناطقبالحق','هوالسامعالمجيب','هوالناطقفيملكوتالبيان']
+    assert q[39].endswith('كتابهالمبين') and q[43].endswith('الغفورالكريم')
+    assert q[46].endswith('ربالعالمينانتهيللهالحمد') and q[47].startswith('اساميمذكورهمعاهلفاران')
+    assert q[54].endswith('وربالكرسيالرفيع')
+
+    # Word preparation omits numerals. Read the two dates before that step.
+    with zipfile.ZipFile(docs/'typed44.docx') as doc:
+        root=ElementTree.fromstring(doc.read('word/document.xml'))
+    t=''.join(n.text or '' for n in root.iter() if n.tag.endswith('}t'))
+    s=''.join(str(int(c)) if c.isdecimal() else U.letters(c) for c in t)
+    episode='يوماربعا26رجبچهارساعت'
+    closing=q[54][-16:]+'خادمفي28شهررجب1305'
+    assert s.count(episode)==s.count(closing)==1
+    assert s.index(episode)<s.index('مخصوصهريكلوح',s.index(episode))<s.index(closing)
+    assert 'جوانروحاني' in s.split(closing)[1][:40]
+    print('Both FRH catalogue ranges, invocations, endings and two typed dates checked.')
+
+
 def independent():
     # Independent count of agreements with the presented options.
     def table(p):
@@ -100,6 +136,7 @@ def main(base,newer,raw,docs,more,out,limit=1):
         total+=sum(workers.map(run,list(opts)[1:]))
     independent()
     confirm_order(raw,docs)
+    check_references(base,raw,docs)
     print(total,'reproduced text files. Recorded reader decisions and scans require separate review.')
 
 

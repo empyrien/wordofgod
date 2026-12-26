@@ -333,7 +333,7 @@ footer{padding-top:1.4em}.small:last-child,figure p:last-child{margin-bottom:0}
 <p class="small" id="each-note"></p>
 </figure></div>
 <div class="evidence"><div><div class="cap">INBA 44 · Handwriting</div><p><a href="https://afnanlibrary.org/d/inba_v044/?page=72">p. 70 · foot ↗</a><a href="https://afnanlibrary.org/d/inba_v044/?page=73">p. 71 · top ↗</a></p></div>
-<div><div class="cap">The fuller text · BH00139</div><p><a href="https://portlandiator.github.io/PI_browser/?id=BH00139&amp;paragraph=31&amp;lang=original">¶¶31–47 ↗</a><a href="https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=180">First reply in print ↗</a></p></div>
+<div><div class="cap">The fuller text · BH00139</div><p><a href="https://portlandiator.github.io/PI_browser/?id=BH00139&amp;paragraph=31&amp;lang=original">¶¶31–47 ↗</a><a href="https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=43">All three in print ↗</a></p></div>
 <div><div class="cap">Predictions and results</div><p><a href="https://github.com/empyrien/wordofgod/tree/codex/reading-transitions/research/notice-replies">All 57 notices ↗</a></p></div></div>
 </article>
 <article hidden id="judges" data-title="Blind readings">
@@ -374,7 +374,7 @@ const update={
   const limits=[['57','Notices screened','35 with this wording, 22 with variants'],['9','Lists agreed on','Includes the first example and related copies'],['1','New group we could check','The fuller text supplied all three headings']];
   $('each-names').classList.toggle('revealed',i===1);
   $('each-names').innerHTML=i===2?limits.map(([n,t,s])=>'<li><em>'+n+'</em><div><strong>'+t+'</strong><small>'+s+'</small></div></li>').join(''):names.map(([name,script,what,n],k)=>'<li><em>'+(k+1)+'</em><div><strong>'+name+'</strong>'+(i?'<small>'+what+'</small>':'')+'</div>'+(i?'<span class="amount">'+n+' words</span>':'<bdi dir="rtl" lang="fa">'+script+'</bdi>')+'</li>').join('');
-  put('each-note',['The short copy gives no words of these Tablets here. At the top of the next page, the letter continues with the people just mentioned.','All three recipients appear in the predicted order. The bodies total 606 words under the study’s counting rule. The letter then resumes.','One result justifies looking for another comparable group. It does not establish a rule for unseen wording.'][i]);
+  put('each-note',['The short copy gives no words of these Tablets here. At the top of the next page, the letter continues with the people just mentioned.','Printed pages 45–47 show all three in the predicted order. The inventory counts 606 words, including invocations. The letter then resumes.','One result justifies looking for another comparable group. It does not establish a rule for unseen wording.'][i]);
  },
  judges(i){
   const strip=(label,series)=>'<div class="tally"><span>'+label+'</span><strong>'+[...series].filter(v=>v==='y').length+' / '+[...series].filter(v=>v!=='-').length+'</strong></div><div class="dots" aria-hidden="true">'+[...series].map(v=>'<i class="'+(v==='y'?'ok':v==='n'?'bad':'')+'"></i>').join('')+'</div>';

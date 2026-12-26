@@ -6,7 +6,7 @@
 
 ## The new order test
 
-[A Tablet for each](../notice-replies/README.md) joins a short handwritten report to the longer text with three replies, 606 words in all. The two models had the names but no replies. Their list matched the three headings in order in the only new group we could score. The [much harder task of supplying language](../notice-replies/readings.md) still fails when a convincing candidate is available but the correct text is missing. These further studies have a [separate 33-file replay](../notice-replies/README.md#reproduce).
+[A Tablet for each](../notice-replies/README.md) joins a short handwritten report to the longer text with three replies, 606 words in all. The two models had the names but no replies. Their list matched the three headings in order in the only new group we could score. The [cited print, pp. 45–47](https://adibmasumian.files.wordpress.com/2021/02/frh.pdf#page=43) already includes all three and the return to the report. The first draft missed this fuller printed passage. The [much harder task of supplying language](../notice-replies/readings.md) still fails when a convincing candidate is available but the correct text is missing. These further studies have a [separate 33-file replay](../notice-replies/README.md#reproduce).
 
 ## Three earlier results
 
