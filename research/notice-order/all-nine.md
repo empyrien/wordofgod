@@ -1,0 +1,9 @@
+# What changes when the other three quotations are included?
+
+**After inspecting the boundaries, before computing this extension.** In BH00101 the original paragraph screen selected six quoted passages. A visual check found three more between or after them and two opening invocations split by paragraph breaks. The report contains nine conventional closing markers. Use *all nine*. This example has been selected using the six-way result. There is no new independent test or chance claim.
+
+Beginning after the previous close, take the **first** occurrence of قوله and skip the introductory honorifics. The three observed introductions end after تبارك و تعالى, تعالى, or عز بيانه و جل برهانه. Keep any following invocation inside the body. Stop immediately before انتهی. The interior قوله in the address to Rustam is part of that address. Use the same 60-token cap for descriptions. Record all coordinates, including the previously split openings.
+
+Apply the unaltered G, C and J rules to nine simultaneous assignments, reporting the optimum, ties, the rank of the documented order and which slots are unique across all winners. Also compare the six previous passages with the complete opening of the fourth, before adding any new pieces. No reweighting. Verify all eighteen boundary regions against typed volume 18, and compare each whole body between the two matched ends. Inspect the parallel PI Browser snapshots for the enclosing report. These are support for the reading of the order and an audit of selection. They cannot show that a message crosses a join.
+
+The nine-block screen also motivates a more general test. A later plan will define eligible new cases and evaluate the effect of completing quotations in a wider sample. The original six-way result remains reported with every other six-way opportunity.
