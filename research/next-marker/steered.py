@@ -86,7 +86,15 @@ class Corpus:
         rank = ar[:n] - np.maximum.accumulate(np.where(new, ar[:n], 0))
         grp = np.cumsum(new | (rank % BLOCK == 0))
         X = np.tile(x[:, None], REPS)
-        for r in range(1, REPS): X[o, r] = xo[np.lexsort((rng.random(n), grp))]
+        protected = self.val[f] >= 0
+        if getattr(self, "protect", False):
+            move = np.flatnonzero(~protected[o])
+            for r in range(1, REPS):
+                X[o[move], r] = xo[move[np.lexsort((rng.random(n)[move], grp[move]))]]
+            assert np.all(X[protected] == x[protected, None])
+        else:
+            for r in range(1, REPS): X[o, r] = xo[np.lexsort((rng.random(n), grp))]
+        assert np.all(self.cls[u[X]] == c[:n, None])
         E = np.full((5, n + 1, REPS), -1e9, np.float32)
         for k in range(5):
             i = np.flatnonzero(nxt[k, :n] < n)
@@ -132,8 +140,9 @@ class Corpus:
                 return t
 
 
-def run(docs, abjad):
+def run(docs, abjad, protect=False, trace=None):
     t0, rng, C = time.process_time(), np.random.default_rng(SEED), Corpus(docs, abjad)
+    C.protect = protect
     cut = lambda w: slice(*C.meta[w][3:5])
     marks = dict(zip(VALUES, np.bincount(C.val[C.ids] + 1, minlength=6)[1:].tolist()))
     res = {}
@@ -143,6 +152,9 @@ def run(docs, abjad):
     if not res:
         return {"verdict": "NOT TESTABLE: no work holds a 33-marker walk", "markers": marks}
     W, B = list(res), np.array([r[0] for r in res.values()])
+
+    if trace is not None:
+        trace.add(C, W, res, B)
 
     def judge(h, z, end, fams, r):
         t, (m, q) = r[:2]
@@ -167,6 +179,8 @@ def run(docs, abjad):
         assert (z[C.walk(z, end, q, g)] == line).all()        # reader returns the exact line
         fams = {int(C.fam[w]), int(C.fam[C.wk[t]])}
         j = judge(h, z, end, fams, C.scan(z, end, fams, rng))
+        if trace is not None:
+            trace.sample(C, w, m, z, put, j)
         n["recovered" if j[0] and len(set(j[3]) & set(put)) >= 25 else "missed"] += 1
         pairs = set(zip(line[:-1].tolist(), line[1:].tolist()))
         for _ in range(500):                                  # same words, no original neighbours
@@ -178,6 +192,8 @@ def run(docs, abjad):
 
     h = int(B[:, 0].argmax()); w = W[h]
     flag, p, o, pos, m = judge(h, C.ids[cut(w)], C.end[cut(w)], {int(C.fam[w])}, res[w])
+    if trace is not None:
+        trace.end(C,w,pos,m)
     fit = n["missed"] + n["recovered"]; power = n["recovered"] / max(fit, 1)
     if n["jumbled_alarms"] > max(1, .1 * n["jumbled"]): v = "INVALID: jumbled controls raise alarms"
     elif flag: v = "CANDIDATE ORDER SIGNAL: needs blind reading and replication; not evidence of meaning"
