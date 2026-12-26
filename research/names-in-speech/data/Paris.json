@@ -1,0 +1,242 @@
+{
+  "audit": [
+    {
+      "bits": 1.7,
+      "family": "BH02391",
+      "half": 0,
+      "inventory_paragraph": 6,
+      "inventory_words": [
+        1,
+        56
+      ],
+      "lang": "ar",
+      "names off route": 1,
+      "paragraph": 5,
+      "q": 1.0,
+      "route": [
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 21,
+          "name": "عزیز",
+          "place": 11,
+          "row": 11,
+          "word": 20
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 34,
+          "name": "علیم",
+          "place": 12,
+          "row": 12,
+          "word": 33
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 43,
+          "name": "حکیم",
+          "place": 13,
+          "row": 13,
+          "word": 42
+        }
+      ],
+      "words": [
+        0,
+        56
+      ],
+      "work": "BH02391"
+    },
+    {
+      "bits": 1.3,
+      "family": "BH09938",
+      "half": 1,
+      "inventory_paragraph": 2,
+      "inventory_words": [
+        20,
+        79
+      ],
+      "lang": "ar",
+      "names off route": 1,
+      "paragraph": 1,
+      "q": 1.0,
+      "route": [
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 43,
+          "name": "علیم",
+          "place": 12,
+          "row": 12,
+          "word": 42
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 44,
+          "name": "حکیم",
+          "place": 13,
+          "row": 13,
+          "word": 43
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 69,
+          "name": "قویم",
+          "place": 18,
+          "row": 18,
+          "word": 68
+        }
+      ],
+      "words": [
+        19,
+        79
+      ],
+      "work": "BH09938"
+    },
+    {
+      "bits": 0.8,
+      "family": "BH01079",
+      "half": 1,
+      "inventory_paragraph": 3,
+      "inventory_words": [
+        1,
+        79
+      ],
+      "lang": "ar",
+      "names off route": 1,
+      "paragraph": 2,
+      "q": 1.0,
+      "route": [
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 14,
+          "name": "عظیم",
+          "place": 6,
+          "row": 6,
+          "word": 13
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 26,
+          "name": "رحیم",
+          "place": 8,
+          "row": 8,
+          "word": 25
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 78,
+          "name": "عزیز",
+          "place": 11,
+          "row": 11,
+          "word": 77
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 79,
+          "name": "علیم",
+          "place": 12,
+          "row": 12,
+          "word": 78
+        }
+      ],
+      "words": [
+        0,
+        79
+      ],
+      "work": "BH01079"
+    }
+  ],
+  "data": {
+    "cells not used": 0,
+    "copies dropped": 35,
+    "list names": 57081,
+    "other passages": 1398,
+    "speech families": 578,
+    "speech passages": 683,
+    "words": 4516307,
+    "works": 11658
+  },
+  "input": {
+    "assignment": {
+      "catalogue_ar": 289,
+      "catalogue_fa": 391,
+      "classified_ar": 6284,
+      "classified_fa": 1718,
+      "marker_ar": 5,
+      "marker_fa": 2971
+    },
+    "corpus": "BH",
+    "language": {
+      "ar": 6578,
+      "fa": 5080
+    },
+    "links_blocked": 392,
+    "traditional_links_changed": 0,
+    "vocabulary": 355
+  },
+  "meaning": "No order effect, but this corpus could not reliably reveal routes in 2% of families.",
+  "other": {
+    "pass": false,
+    "scrambled list": {
+      "bits": 5.2,
+      "control mean": 9.0,
+      "control sd": 6.2,
+      "p": 0.685,
+      "p by half": [
+        0.65,
+        0.58
+      ]
+    },
+    "usage reorder": {
+      "bits": 5.2,
+      "control mean": 6.3,
+      "control sd": 2.6,
+      "p": 0.625,
+      "p by half": [
+        0.75,
+        0.355
+      ]
+    }
+  },
+  "power": {
+    "0.005": 0.0,
+    "0.01": 0.0,
+    "0.02": 0.5,
+    "0.04": 0.95,
+    "0.08": 1.0
+  },
+  "readings": [],
+  "reversed list bits": 3.3,
+  "speech": {
+    "pass": false,
+    "scrambled list": {
+      "bits": 2.6,
+      "control mean": 3.3,
+      "control sd": 3.2,
+      "p": 0.49,
+      "p by half": [
+        0.6,
+        0.295
+      ]
+    },
+    "usage reorder": {
+      "bits": 2.6,
+      "control mean": 3.5,
+      "control sd": 1.8,
+      "p": 0.65,
+      "p by half": [
+        0.64,
+        0.645
+      ]
+    }
+  },
+  "verdict": "INCONCLUSIVE"
+}

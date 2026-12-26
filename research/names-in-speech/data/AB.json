@@ -1,0 +1,215 @@
+{
+  "audit": [
+    {
+      "bits": 6.2,
+      "family": "AB04962",
+      "half": 0,
+      "inventory_paragraph": 1,
+      "inventory_words": [
+        4,
+        79
+      ],
+      "lang": "ar",
+      "names off route": 1,
+      "paragraph": 0,
+      "q": 0.155,
+      "route": [
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 8,
+          "name": "اعظم",
+          "place": 10,
+          "row": 10,
+          "word": 7
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 11,
+          "name": "انور",
+          "place": 11,
+          "row": 11,
+          "word": 10
+        },
+        {
+          "column": 3,
+          "group": 1,
+          "inventory_word": 19,
+          "name": "عالم",
+          "place": 17,
+          "row": 17,
+          "word": 18
+        }
+      ],
+      "words": [
+        3,
+        79
+      ],
+      "work": "AB04962"
+    },
+    {
+      "bits": 2.6,
+      "family": "AB00003",
+      "half": 0,
+      "inventory_paragraph": 165,
+      "inventory_words": [
+        98,
+        205
+      ],
+      "lang": "fa",
+      "names off route": 2,
+      "paragraph": 164,
+      "q": 0.565,
+      "route": [
+        {
+          "column": 2,
+          "group": 14,
+          "inventory_word": 107,
+          "name": "ختام",
+          "place": 1,
+          "row": 248,
+          "word": 106
+        },
+        {
+          "column": 2,
+          "group": 14,
+          "inventory_word": 161,
+          "name": "رکاب",
+          "place": 4,
+          "row": 251,
+          "word": 160
+        }
+      ],
+      "words": [
+        97,
+        205
+      ],
+      "work": "AB00003"
+    },
+    {
+      "bits": 2.1,
+      "family": "AB00023",
+      "half": 0,
+      "inventory_paragraph": 13,
+      "inventory_words": [
+        1,
+        101
+      ],
+      "lang": "ar",
+      "names off route": 3,
+      "paragraph": 12,
+      "q": 0.565,
+      "route": [
+        {
+          "column": 1,
+          "group": 2,
+          "inventory_word": 98,
+          "name": "امنع",
+          "place": 4,
+          "row": 23,
+          "word": 97
+        },
+        {
+          "column": 1,
+          "group": 2,
+          "inventory_word": 99,
+          "name": "اقدس",
+          "place": 5,
+          "row": 24,
+          "word": 98
+        }
+      ],
+      "words": [
+        0,
+        101
+      ],
+      "work": "AB00023"
+    }
+  ],
+  "data": {
+    "cells not used": 0,
+    "copies dropped": 25,
+    "list names": 23468,
+    "other passages": 889,
+    "speech families": 341,
+    "speech passages": 404,
+    "words": 2104133,
+    "works": 10902
+  },
+  "input": {
+    "assignment": {
+      "catalogue_ar": 96,
+      "catalogue_fa": 426,
+      "classified_ar": 1228,
+      "classified_fa": 8329,
+      "marker_ar": 5,
+      "marker_fa": 818
+    },
+    "corpus": "AB",
+    "language": {
+      "ar": 1329,
+      "fa": 9573
+    },
+    "links_blocked": 5737,
+    "traditional_links_changed": 0,
+    "vocabulary": 1412
+  },
+  "meaning": "No order effect, but this corpus could not reliably reveal routes in 2% of families.",
+  "other": {
+    "pass": false,
+    "scrambled list": {
+      "bits": 6.3,
+      "control mean": 11.7,
+      "control sd": 5.3,
+      "p": 0.85,
+      "p by half": [
+        0.645,
+        0.87
+      ]
+    },
+    "usage reorder": {
+      "bits": 6.3,
+      "control mean": 6.9,
+      "control sd": 3.0,
+      "p": 0.535,
+      "p by half": [
+        0.475,
+        0.495
+      ]
+    }
+  },
+  "power": {
+    "0.005": 0.0,
+    "0.01": 0.0,
+    "0.02": 0.5,
+    "0.04": 1.0,
+    "0.08": 1.0
+  },
+  "readings": [],
+  "reversed list bits": 5.6,
+  "speech": {
+    "pass": false,
+    "scrambled list": {
+      "bits": 6.2,
+      "control mean": 3.5,
+      "control sd": 2.9,
+      "p": 0.2,
+      "p by half": [
+        0.31,
+        0.11
+      ]
+    },
+    "usage reorder": {
+      "bits": 6.2,
+      "control mean": 0.9,
+      "control sd": 1.5,
+      "p": 0.025,
+      "p by half": [
+        0.085,
+        0.005
+      ]
+    }
+  },
+  "verdict": "INCONCLUSIVE"
+}

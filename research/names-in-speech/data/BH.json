@@ -1,0 +1,215 @@
+{
+  "audit": [
+    {
+      "bits": 5.8,
+      "family": "BH00261",
+      "half": 1,
+      "inventory_paragraph": 24,
+      "inventory_words": [
+        82,
+        115
+      ],
+      "lang": "fa",
+      "names off route": 1,
+      "paragraph": 23,
+      "q": 0.773,
+      "route": [
+        {
+          "column": 1,
+          "group": 2,
+          "inventory_word": 99,
+          "name": "اعلی",
+          "place": 9,
+          "row": 28,
+          "word": 98
+        },
+        {
+          "column": 2,
+          "group": 2,
+          "inventory_word": 108,
+          "name": "جواد",
+          "place": 12,
+          "row": 31,
+          "word": 107
+        },
+        {
+          "column": 4,
+          "group": 2,
+          "inventory_word": 115,
+          "name": "رحیم",
+          "place": 14,
+          "row": 33,
+          "word": 114
+        }
+      ],
+      "words": [
+        81,
+        115
+      ],
+      "work": "BH00261"
+    },
+    {
+      "bits": 4.4,
+      "family": "BH07896",
+      "half": 0,
+      "inventory_paragraph": 2,
+      "inventory_words": [
+        57,
+        73
+      ],
+      "lang": "fa",
+      "names off route": 2,
+      "paragraph": 1,
+      "q": 0.773,
+      "route": [
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 61,
+          "name": "اعظم",
+          "place": 10,
+          "row": 10,
+          "word": 60
+        },
+        {
+          "column": 1,
+          "group": 1,
+          "inventory_word": 70,
+          "name": "انور",
+          "place": 11,
+          "row": 11,
+          "word": 69
+        }
+      ],
+      "words": [
+        56,
+        73
+      ],
+      "work": "BH07896"
+    },
+    {
+      "bits": 4.1,
+      "family": "BH01137",
+      "half": 1,
+      "inventory_paragraph": 8,
+      "inventory_words": [
+        69,
+        104
+      ],
+      "lang": "fa",
+      "names off route": 2,
+      "paragraph": 7,
+      "q": 0.773,
+      "route": [
+        {
+          "column": 4,
+          "group": 2,
+          "inventory_word": 72,
+          "name": "کریم",
+          "place": 11,
+          "row": 30,
+          "word": 71
+        },
+        {
+          "column": 2,
+          "group": 2,
+          "inventory_word": 98,
+          "name": "جواد",
+          "place": 12,
+          "row": 31,
+          "word": 97
+        }
+      ],
+      "words": [
+        68,
+        104
+      ],
+      "work": "BH01137"
+    }
+  ],
+  "data": {
+    "cells not used": 0,
+    "copies dropped": 583,
+    "list names": 138673,
+    "other passages": 6461,
+    "speech families": 2429,
+    "speech passages": 3720,
+    "words": 4516307,
+    "works": 11658
+  },
+  "input": {
+    "assignment": {
+      "catalogue_ar": 289,
+      "catalogue_fa": 391,
+      "classified_ar": 6284,
+      "classified_fa": 1718,
+      "marker_ar": 5,
+      "marker_fa": 2971
+    },
+    "corpus": "BH",
+    "language": {
+      "ar": 6578,
+      "fa": 5080
+    },
+    "links_blocked": 5737,
+    "traditional_links_changed": 0,
+    "vocabulary": 1412
+  },
+  "meaning": "Order beats both controls, but too few credible speech passages. No language claim.",
+  "other": {
+    "pass": true,
+    "scrambled list": {
+      "bits": 138.9,
+      "control mean": 66.5,
+      "control sd": 17.6,
+      "p": 0.005,
+      "p by half": [
+        0.015,
+        0.005
+      ]
+    },
+    "usage reorder": {
+      "bits": 138.9,
+      "control mean": 97.0,
+      "control sd": 10.8,
+      "p": 0.005,
+      "p by half": [
+        0.005,
+        0.035
+      ]
+    }
+  },
+  "power": {
+    "0.005": 0.7,
+    "0.01": 1.0,
+    "0.02": 1.0,
+    "0.04": 1.0,
+    "0.08": 1.0
+  },
+  "readings": [],
+  "reversed list bits": 46.9,
+  "speech": {
+    "pass": false,
+    "scrambled list": {
+      "bits": 48.7,
+      "control mean": 38.7,
+      "control sd": 12.5,
+      "p": 0.185,
+      "p by half": [
+        0.125,
+        0.48
+      ]
+    },
+    "usage reorder": {
+      "bits": 48.7,
+      "control mean": 50.0,
+      "control sd": 7.8,
+      "p": 0.575,
+      "p by half": [
+        0.395,
+        0.655
+      ]
+    }
+  },
+  "verdict": "FORMAL ORDER ONLY"
+}
