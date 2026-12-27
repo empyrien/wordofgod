@@ -4,6 +4,8 @@
 
 [Plan](plan.md) · [Main results](data/first.json) · [Reversed copy priority](data/last.json) · [All gaps enforced](data/strict.json) · [Shorter test](local-plan.md)
 
+[Does a word survive a change of copy?](copies.md) · [Nine photographic checks](branches.md) · [A forecast for a fourth witness](outside.md) · [Can the form of a word choose the next number?](call.md)
+
 ## A concrete choice at each step
 
 **من** has mīm (40) and nūn (50). **في** has fāʾ (80) and yāʾ (10). Both can introduce a prepositional phrase, roughly “from” and “in.” Take the next word after the first eligible occurrence of either one. Repeat that rule in the next Tablet. Keep the selected words in order, even when the result reads poorly. Can equal numbers plus a shared grammatical setting tell us which words to read across different texts?
