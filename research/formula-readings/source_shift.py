@@ -14,12 +14,14 @@ from physician import inv,base,save
 K=12
 START=time.monotonic()
 def log(*a):print(round(time.monotonic()-START,1),*a,flush=True)
-def documents(collection,raw,brl):
+def documents(collection,raw,brl,*,vocab=None):
     families={r['pin']:r['family']for r in csv.DictReader((raw/'records.csv').open())}
     first=defaultdict(set)
     for name,r in base(collection).items():
         for ref in re.findall(r'bahai[.]org/r/(\d+)[^>]*>BRL_DA#',r['Publications']):first[ref].add(name)
-    names=[];para=[];fam=[];xref=[];word={};flat=[];bounds=[0]
+    names=[];para=[];fam=[];xref=[];flat=[];bounds=[0]
+    word={} if vocab is None else vocab
+    assert not word
     def add(k,f,tables,refs=()):
         loc=[]
         for ref,t in tables:
