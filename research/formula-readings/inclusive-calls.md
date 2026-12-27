@@ -9,3 +9,7 @@ The [inclusive form comparison](inclusive-form-plan.md) returned three prefixes 
 | Id3ef89ab62f1, BH00346 ¶14 | seven to eight, **ثمانية** and **عرش** | The setting is a traditional report of Saʿd’s judgment. I expect a word for the heavens, specifically **سماوات**, after **فوق سبعة**, based on familiarity with the report. The sentence does not appear to invoke eight bearers. No numerical guess beyond the literal machine forecast. |
 
 For the competing word calls, score the first normalized token only, including any prefixed letters and distinguishing alternative spellings. Also record the looser sense. Neither the alternative word calls nor having guessed the subject by recognizing the source can rescue the original mechanical prediction. Record implicit and explicit relations separately.
+
+## Reader commitments, still masked
+
+[Three Claude Code readings](data/inclusive-readers.csv) classify ده as “give.” The first ventures **از آسايش** next, the other two **و آسايش**. All three choose **احرف** after the number three. All choose **أرقعة** in the seven context, citing memory of the traditional wording and grammatical gender. That is more specific than my expectation of a term for the heavens. They do not assent to simple numerical succession or name the expected additional item. None of the language alternatives replaces the original numerical rule. Their training may include the passages. Correct recall is not new prose.
