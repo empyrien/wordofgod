@@ -1,0 +1,10 @@
+# Can the Báb’s other works distinguish the readings?
+
+Before counting, here is [the original question](fourth-copy-plan.md) plus a follow-up suggested by Claude Code review 904 after inspecting the rival readings. Other works by the Báb might reveal which version of a formula he habitually used. Rarity would still allow both originality and scribal error.
+
+Use all BB records except the two Bayāns (BB00001 and BB00020). Find **لا إله إلا هو** followed immediately by **المهيمن القيوم** with or without **الحي** before those titles. Retain even those with a different opening. Classify the previous word as **الله**, **إنه**, or other. Give both a whole-token table and a check with all words joined, showing possible embedded words or missing spaces. Use the same inventory folding as the [heading comparison](opening_pair.py), with and without the common ي spelling of الحي. Compare the same contexts in BH and AB. These broader panels are descriptive.
+
+* Compare the four combinations when either introductory word is possible in the specific syntax. Exclude the other beginnings, obvious direct reproductions of the two comparison passages, works of doubtful attribution and cases where the known manuscripts actively disagree. Record ambiguities. Include one vote per independent work for each attested complete form, with repeated copies collapsed. Where dependence or variant status is unclear, give the raw data and a sensitivity bound.
+* To favor rarity of one opening or of an omission, require a strict difference in number of works which survives leaving out any single work. If the preference reverses between the two lengths do not pool. Record ties. Also show the prevalence of the shorter pairs after any testimony with a different opening. A broad test of frequencies is separate from evidence of which Persian form has priority.
+
+The before/after distinction concerns this particular comparison. Other investigations have already examined some testimony formulas and many of these works. A second distinct Persian copy with the UCLA combination is the stronger, separate request.
