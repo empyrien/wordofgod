@@ -1,6 +1,6 @@
 # Where the two Bayāns get back into step
 
-**Three articles run one place apart. Then the extra Arabic instruction changes the alignment.** Two readers got the same result without seeing the numbers. They both rejected a rule that we thought would work eleven times. Here is where it broke.
+**Three subjects run one place apart. At VIII.11 the numbers agree again.** [Nicolas noted an offset in 1914](https://bahai-library.com/pdf/b/bab_nicolas_beyan_persan_4.pdf#page=101). Two readers got the same result without seeing the numbers. They both rejected a rule that we thought would work eleven times. Here is where it broke.
 
 | Persian Bayān, unit VIII | Arabic Bayān, unit VIII | What matches |
 |---|---|---|
@@ -30,9 +30,9 @@ Over Arabic rows 8–18 the sum of weighted word similarities was largest at **z
 
 ### A third ordering
 
-Neither of the two complete maps predicted a third text. In [*Haykal al-Dīn* VIII.7](https://portlandiator.github.io/PI_browser/?id=BB00035&paragraph=149&lang=original) the cloak and hair match the Arabic address. At 8 the direction concerns the *qibla*. At 9 the person brought up in a group returns. At 10 the rules include eating and ablution. At 11 and 12 the burial and beating subjects agree. At **13 and 14**, however, the two counted practices change places relative to **both** Bayāns. See [the Báb’s two sections in the image, p. 35](https://bayanic.com/lib/scan/sacred/Point/Din/Haykal/HKL35.jpg). The prepared copy ends with VIII.15. It cannot test IX.10.
+Neither of the two complete maps predicted a third text. In [*Haykal al-Dīn* VIII.7](https://portlandiator.github.io/PI_browser/?id=BB00035&paragraph=149&lang=original) the cloak and hair match the Arabic address. At 8 the direction concerns the *qibla*. At 9 the person brought up in a group returns. At 10 the rules include eating and ablution. At 11 and 12 the burial and beating subjects agree. At **13 and 14**, however, the two counted practices change places relative to **both** Bayāns. [The two counts and their occasions](gate-13.md) qualify this comparison. See [the Báb’s two sections in the image, p. 35](https://bayanic.com/lib/scan/sacred/Point/Din/Haykal/HKL35.jpg). The prepared copy ends with VIII.15. It cannot test IX.10.
 
-The two tenths in [Arabic IX](gates-map.md) merit their own study. A reference to possessing the Point’s writings even in print does not necessarily repeat an instruction to print them. The correction of an offset by VIII.11 already rules out a simple uninterrupted displacement all the way to IX.10. No missing guidance is recovered by applying a uniform shift.
+For the two tenths in [Arabic IX](gates-map.md), [several manuscripts](printing.md) differ over the repetition of the ordinal. A reference to possessing the Point’s writings even in print does not necessarily repeat an instruction to print them. The correction of an offset by VIII.11 already rules out a simple uninterrupted displacement all the way to IX.10. No missing guidance is recovered by applying a uniform shift.
 
 ### Replay
 
