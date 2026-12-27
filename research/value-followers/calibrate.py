@@ -14,7 +14,10 @@ from assign import held
 from coverage import save
 from long import dataset
 from pair_ids import MASK
-from direction import make_direction
+if '--claude' in sys.argv[4:]:
+    from direction_claude import make_direction
+else:
+    from direction import make_direction
 
 SCALE=10**6
 
@@ -90,4 +93,4 @@ def run(raw,tmp,out,score=False):
     save(out/'calibration.csv',rows)
 
 if __name__=='__main__':
-    run(*map(Path,sys.argv[1:4]),score=sys.argv[4:]==['--score'])
+    run(*map(Path,sys.argv[1:4]),score='--score' in sys.argv[4:])
