@@ -1,5 +1,7 @@
 # What changes inside a repeated prayer?
 
+[Research checkpoint](checkpoint.md) · [The chapter of Unity](highest.md) · [The Prayer of the Tens](tens.md) · [After the quotation](after-unity.md) · [A manuscript comparison](cup.md)
+
 **The surest reading here is an opening written a second time.** In the Báb’s [prayer for the beginning of each night](https://portlandiator.github.io/PI_browser/?id=BB00256&paragraph=2&lang=original) the prayer asks for blessings on one letter at a time. Read those letters in order. They give the four words at the top, through all 19 places. This example was already on the [project record](../letter-streams/README.md). We used it to test harder questions.
 
 | Question | Outcome |
