@@ -11,7 +11,8 @@ from calibration import SCALE
 def measure(tmp,which,kind):
     x,a=index(tmp,kind)
     both=np.memmap(tmp/which/(kind+'-scores.i32'),dtype='<i4',mode='r').reshape(-1,2)
-    assert len(a)==len(both) and both.max()<=60*SCALE and both.min()>=-60*SCALE
+    bound=144 if which=='sequence'else 60
+    assert len(a)==len(both) and both.max()<=bound*SCALE and both.min()>=-bound*SCALE
     pick=np.argmax(both,axis=1)
     n=np.bitwise_count(a[:,2])
     assert n.max()<=15 and n.min()>=12

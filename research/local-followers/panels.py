@@ -26,10 +26,13 @@ def positions(works,home,ends,avoid,n,rng):
             return p,list(range(start,start+n))
     raise ValueError(home)
 
-def prepare(raw,tmp,out):
+def prepare(raw,tmp,out,scorer='primary'):
+    folder=tmp if scorer=='primary' else tmp/scorer
+    new=scorer=='sequence'
+    assert scorer in ('sequence','primary')
     v,f,w,b,end,d=read(raw,tmp)
     data={k:index(tmp,k)[1]for k in FAMILIES}
-    leaders=list(csv.DictReader((tmp/'primary'/'selected.csv').open()))
+    leaders=list(csv.DictReader((folder/'selected.csv').open()))
     runs=[]
     for j,r in enumerate(leaders):
         family=r['family']
@@ -41,7 +44,7 @@ def prepare(raw,tmp,out):
         kind=family if int(r['map'])else 'selected'
         runs.append((rank,kind,key,q))
         if kind!='selected':continue
-        seed=int(digest('local-27-'+key),16)
+        seed=int(digest(('local-27-sequence-' if new else 'local-27-')+key),16)
         rng=Random(seed)
         shuffle=q[:16];extra=q[16:]
         rng.shuffle(shuffle);rng.shuffle(extra)
@@ -57,7 +60,7 @@ def prepare(raw,tmp,out):
     record=[dict(group=r,condition=k,work=p,global_indices=' '.join(str(i+1)for i in pos))
             for r,k,p,pos in runs]
     for n in (16,24):
-        rng=Random(710761+n)
+        rng=Random((728379 if new else 710761)+n)
         decks=[[]for _ in range(6)]
         for rank in range(1,6):
             ids=[j for j,item in enumerate(runs)if item[0]==rank]
@@ -72,16 +75,16 @@ def prepare(raw,tmp,out):
                 src=' '.join(f[w[i]]for i in runs[j][3][:n])
                 token=used.get(src)
                 if token is None:
-                    token=f'P{n}{y}{len(lines)+1}'
+                    token=('Q' if new else 'P')+f'{n}{y}{len(lines)+1}'
                     used[src]=token
                     lines.append(token+' '+src)
                 record[j]['t'+str(n)]=token
                 record[j]['sha'+str(n)]=digest(src)
             counts.append(len(lines))
-            target=tmp/f'panel-{n}-{y}.txt'
+            target=folder/f'panel-{n}-{y}.txt'
             target.write_text(TASK.format(n=n,count=len(lines))+'\n'+'\n'.join(lines)+'\n')
         print('stage',n,counts,len(used),flush=True)
         assert min(counts)>=3
     save(out/'cards.csv',record)
 
-if __name__=='__main__':prepare(*map(Path,sys.argv[1:]))
+if __name__=='__main__':prepare(*map(Path,sys.argv[1:4]),*sys.argv[4:])

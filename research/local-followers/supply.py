@@ -9,13 +9,13 @@ from maps import read,save
 from rebuild import LANG,FAMILIES,index
 from calibration import starts,paragraphs,train_reader,SCALE
 
-def samples(tmp,meta,w,b):
+def samples(tmp,meta,w,b,stop=100):
     for lang in LANG:
         src=list(paragraphs(w,b,meta,'test',lang))
         draw=starts(src,47)
         for kind in FAMILIES:
             x,a=index(tmp,kind)
-            for k,off,n,h in x[1:101]:
+            for k,off,n,h in x[1:stop+1]:
                 rng=Random(2708271+10000*LANG.index(lang)+1000*FAMILIES.index(kind)+k)
                 works=defaultdict(list)
                 for j,t in enumerate(a[off:off+n,0].tolist(),off):works[t].append(j)
