@@ -6,7 +6,7 @@ This is a reproducible reading of a known text. We saw the recitation before mak
 
 ## Read the page before the numbers
 
-In the [prayer for Niʿma, ¶¶68–69](https://portlandiator.github.io/PI_browser/?id=BB00041&paragraph=68&lang=original), a reference to the [Supplication of the Tens](tens-plan.md) is followed by the opening invocation, the four verses, a response and a request for forgiveness. Here is the core of a tentative normalized reading of [the reproduction, p. 36, lines 8–9](https://bayanic.com/lib/scan/sacred/Point/Tablets/taba36.jpg).
+In the [prayer for Niʿma, ¶¶68–69](https://portlandiator.github.io/PI_browser/?id=BB00041&paragraph=68&lang=original), a reference to the [Supplication of the Tens](tens.md) is followed by the opening invocation, the four verses, a response and a request for forgiveness. Here is the core of a tentative normalized reading of [the reproduction, p. 36, lines 8–9](https://bayanic.com/lib/scan/sacred/Point/Tablets/taba36.jpg).
 
 > لأنك ما ذكرت في تلك السورة أعلى عدداً من حرف الصاد بل لا يجري فيه عن فوق عدة القاف
 
