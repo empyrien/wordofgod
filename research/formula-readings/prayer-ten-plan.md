@@ -1,0 +1,7 @@
+# Can a calendar restore the neighbors of one visible subject?
+
+A request for **handwriting controls** supplied the phrase وكل قولك at [Prayer 10 ¶259](https://portlandiator.github.io/PI_browser/?id=BB00011&paragraph=259&lang=original) and قوتك at ¶262. I have not seen either side of that قولك for this test. The report points to a list, so calendar words are expected. I have seen the first 64 characters of Prayer 12 ¶302 and the openings of all its paragraphs including **في بهاء الأبهى**. The other forecasts stay in force.
+
+1. At the first وكل قولك in ¶259 predict the two immediately preceding entries علمك then قدرتك, and the following five مسائلك، شرفك، سلطانك، ملكك، علائك each with وكل. Allow separate و. Score head and marker separately. No jumping over another invocation, maximum gap 30 tokens. A stop is a miss. Compare قدرة before علم, and علوّ in place of علاء. Also predict **قولك رضي** as the head and the next word, based on the traditional supplication.
+2. In ¶302 predict a different series beginning **بهاء الأبهى، جلال الأجل، جمال الأجمل، عظمة الأعظم** with optional في before each. Allow up to 30 positions between pairs and none *inside* a pair. Specifically predict **قول الأرضى** at the fourteenth place. The first item was given. Score actual spacing. Other echoed roots are observations.
+3. Look in all prayers 1–13 for sequences of at least three calendar heads with comparable grammatical forms. Keep an initial paragraph census and check boundaries. Compare both common source sequences. Traditional phrases are controls, not new language.
