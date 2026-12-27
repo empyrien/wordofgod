@@ -1,0 +1,7 @@
+# Can we tell a continuation from a reordered one?
+
+The first [panel](stage-pairs-plan.md) and the [isolated judgments](apart-plan.md) agree on nine intended openings. All nine are continuous prose placed in the experiment as positive controls. None of the ten selected numerical openings or eight one-word shifts met the standard. The records were fixed in cdaba4a4 before opening the reserve.
+
+To check the sensitivity of the *continuation* test, include each of the nine ordinary openings with its four original next words and three alternatives (positions 2134, 3412 and 4321). Retain repeats, mark ties. Present full 14-word readings in mixed order, one version of each base per prompt. Ask one reading for sense and one for structure. Require agreement that the very end of the opening connects to **all four** words without edits. Track abstentions. Do not turn a vote for a grammatical fragment into an assertion that the clause says something new.
+
+Include two diagnostic negatives. S24 is the sole selected ten-word line with a shorter fragment endorsed in both arms. S12 option 20 is a **shuffled alternative** to an already shifted extraction. It is the only such negative with eight words independently endorsed in both arms. We know its last two words and the reserve for S12 and S24. Give these the original reserve and the three reorderings too. These two checks cannot alter the original result. If the correct order cannot be distinguished in known prose, report the limitation.
