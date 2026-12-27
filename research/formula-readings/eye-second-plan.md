@@ -1,0 +1,5 @@
+# Can two readers point to the same place?
+
+The [primary experiment](eye-transfer-plan.md) has a deck of 49 inventory paragraphs and 32 controls. No decisions or additional readings have been consulted. A second team of three Codex readers will have the **same** question and passages, divided four consecutive sets each. Keep each reader's calls even on disagreement. Compare the secondary panel by the same criteria as the first. Because the two teams use the same examples, this does not multiply the number of independent texts. Treat it as a diagnostic.
+
+For a joint call require two non-abstentions within **two positions of one another**. Use the position of the primary reader for distance, including failed matches. Report agreement and joint recall on the planted breaks and errors on their unaltered controls. Record words proposed before collation. When a conjecture closely resembles the longer source, compare it character by character. A recollection from a familiar quotation is different from a fresh inference about the passage.
