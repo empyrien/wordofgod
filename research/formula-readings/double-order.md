@@ -23,7 +23,7 @@ The next line is a different citation, from Ḥusayn Akhlāṭī. [Vahid Rafati,
 
 ## Where the names do occur
 
-The [Tigris Tablet, closing paragraph](https://www.bahai.org/r/534037043) uses ‘Alí before Muḥammad and then Muḥammad before ‘Alí. The second has the description **معدن امر الله**. A [letter signed Khādim, ¶¶10 and 14](https://portlandiator.github.io/PI_browser/?id=BH00831&paragraph=10&lang=original) considers exactly that wording and identifies Quddús **provided the copyist has not made a mistake**. The signature matters. We cannot simply attribute the explanation to Bahá’u’lláh. The source link is a [previous project result](../twenty-eight-relations/offices.md). [Lambden’s earlier discussion](https://hurqalya.ucmerced.edu/sites/g/files/ufvvjh1056/f/page/documents/bsb_3-1_0.pdf#page=29) names the Báb and Quddús.
+The [Tigris Tablet, closing paragraph](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668296/1#534037043) uses ‘Alí before Muḥammad and then Muḥammad before ‘Alí. The second has the description **معدن امر الله**. A [letter signed Khādim, ¶¶10 and 14](https://portlandiator.github.io/PI_browser/?id=BH00831&paragraph=10&lang=original) considers exactly that wording and identifies Quddús **provided the copyist has not made a mistake**. The signature matters. We cannot simply attribute the explanation to Bahá’u’lláh. The source link is a [previous project result](../twenty-eight-relations/offices.md). [Lambden’s earlier discussion](https://hurqalya.ucmerced.edu/sites/g/files/ufvvjh1056/f/page/documents/bsb_3-1_0.pdf#page=29) names the Báb and Quddús.
 
 **Prediction that failed.** There is no initial pair of simple names in that series. It proceeds from a profession of oneness to the two compound names and then to two further expressions. None of the other paired formulas supplied all four forms either. Within 150 words, five non-overlapping pairs reverse the order of ‘Alí and Muḥammad if Nabíl is accepted. A sixth shares a middle word. Three comparisons switch between Muḥammad and Nabíl with no reversal. The [audit](data/before-both.csv) retains all nine, including BH00020 which the first exploratory comparison missed by comparing only the leading initial.
 
@@ -33,7 +33,7 @@ The [Tigris Tablet, closing paragraph](https://www.bahai.org/r/534037043) uses �
 
 ## Does a repeated distance help?
 
-Only one other pair has the same spacing as the Tigris Tablet. The [second text, the Sūriy-i-Qamīṣ](https://www.bahai.org/r/892011438), uses Nabíl, also worth 92, in the first combination. The [test before reading it](nine-apart-plan.md) asked if the same words connect the two names and whether two specific titles come next.
+Only one other pair has the same spacing as the Tigris Tablet. The [second text, the Sūriy-i-Qamīṣ](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668286/1#892011438), uses Nabíl, also worth 92, in the first combination. The [test before reading it](nine-apart-plan.md) asked if the same words connect the two names and whether two specific titles come next.
 
 | Test | [Tigris, ¶17](https://portlandiator.github.io/PI_browser/?id=BH00394&paragraph=17&lang=original) | [Qamīṣ, ¶53](https://portlandiator.github.io/PI_browser/?id=BH00052&paragraph=53&lang=original) |
 |---|---|---|
