@@ -66,9 +66,9 @@ def check(F,lift,n):
             assert PI[c.state(F[i][l])]==v and i<j and all(v not in F[h]for h in range(i+1,j))
 
 
-def choose(host,donor,meta,labels):
+def choose(host,donor,meta,labels,exclude=(),seed=27411,reps=REPS):
     allwords=[(f,w)for tab,(_,f,_) in zip(donor,meta,strict=True)for w in tab[10:]]
-    used=set()
+    used=set(exclude)
     for n in (16,32,64):
         r=np.random.default_rng(1)
         for j in range(20):
@@ -85,9 +85,9 @@ def choose(host,donor,meta,labels):
         if f in used:continue
         for p,w in ps:
             if len(w)>=84:good[f].append((h,p,[t.fold(k)for k in w]))
-    r=np.random.default_rng(27411)
+    r=np.random.default_rng(seed)
     families=list(good)
-    pending=r.choice(len(families),size=REPS,replace=False)
+    pending=r.choice(len(families),size=reps,replace=False)
     print('excluded families, available families, paragraphs',len(used),len(good),sum(map(len,good.values())),flush=True)
     for rep,idx in enumerate(pending,1):
         f=families[idx]
