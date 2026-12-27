@@ -1,0 +1,12 @@
+# Is the space after “as ʿAlī said” exceptional in this copy?
+
+Two [readings deposited before comparison](data/eye-answers.csv) of R30 identified the same boundary in a control. The [electronic text](https://portlandiator.github.io/PI_browser/?id=BB00677&paragraph=21&lang=original) has no visible omission marker there. The [Berlin page, folio 53v](https://content.staatsbibliothek-berlin.de/dc/1737970457-0110/full/full/0/default.jpg) clearly does have a long space on its seventeenth line. Keep the R30 false positive in the six-word deletion experiment. This investigation asks a different question.
+
+## Before measuring the rest
+
+Use [Berlin Ms. or. oct. 3655](https://content.staatsbibliothek-berlin.de/dc/PPN1737970457/manifest), images 107–121, folios 52r–59r inclusive. The project has previously discussed the alphabet on 53v and part of the grammar section on 56r–v. I have inspected 53v and used that page to set the screen. No claim that all the leaves are new or independent.
+
+* Count text rows in the body column in that rectangle of folios, including boundary pages. Keep headings, fragments, and non-prose lines in view. Exclude marginal notes and catchwords. Use the darkest band of the writing on each line, ignoring isolated specks. Save coordinates and flag all internal spaces at least a fifth of the typical full line width on their page. Require ink on both sides. Save all lengths and check the flags against the full pages. Report structural breaks and alphabet lists separately. Repeat at a tenth and three tenths for context.
+* The question is whether the target is the largest internal space in continuous prose, and what the other wide spaces separate. This is a census, with no probability calculated for finding a previously seen example.
+* Check the inventory for other contexts in which the Báb and Bahá’u’lláh cite ʿAlī, the veil, the point and the letters. Consider rival sayings that complete the **preceding** discussion. Check catalogues and published quotations for a different witness to the **same** words in situ. Even if one completion seems to fit the space particularly well, without an independent witness it stays a conjecture.
+* Do not give a reader the proposed words when asking them to transcribe the page. Separate historical attribution of a saying from evidence of its actual use here. A familiar saying completed from memory does not count as new language extracted by a rule.
