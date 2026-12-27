@@ -7,6 +7,8 @@ The [Berlin note](dawn-tests.md) ends **سرّ المبدء والمآب** by ou
 
 This is a **selected** test. We know a plausible explanation before opening the rest. In the two Qurʾān transcriptions we just checked, the narrow stems for return (مآب or إياب) occur with حساب in consecutive verses in three places. Two in Q 38 (25–26 and 39–40) and one at the end of Q 88 (25–26). The first exposed line has **فصل الخطاب** from 38:20, David. The second has **الإياب** itself, and the witnessed and promised day can be compared with 85:2–3, the other chapter in the Friday letter. Q 11:103 is a serious rival for the witnessed day, and rhymed prose is a plausible independent source of this pairing. The two lines have notably different ordering of beginning and return. We have not established whose speech these are, nor whether the text before the salutation in either case is editorial.
 
+A second clue noticed after recording the forecasts and before opening the rest is **وهدانا إلى سواء الصراط**, very close to the request in 38:22. It strengthens the case for **influence of 38 in the known words**, but would place the sequence of source verses out of order. No new endpoint is being added.
+
 ## Fixed check
 
 The **primary verbal prediction** is **حساب** following the exposed return in each text. Test the next 100 original normalized words after the exposed window, without skipping salutations or moving the start. Allow a preceding article, attached preposition, conjunction, and a possessive ending. Count the written noun, not an unrelated sequence like بحسب. Then report the full work separately as a sensitivity check. Require the exposed words and the continuation to be in the same speaker's voice.
