@@ -33,7 +33,7 @@ In a separate comparison we kept both original texts unchanged. We allowed joine
 | Báb | 38 | 0 | 0 | 0 |
 | Bahá’u’lláh | 9 | 0 | 0 | 0 |
 
-The only match was the known pen example. This is a positive check that the rule detects a documented use and a failure to generalize it. Eight longer runs in six BB records yield at least 19 initials. Their eligibility is recorded regardless of whether the initials make sense. A separate language test is needed to judge material that would **not** reproduce a nearby word.
+The only match was the known pen example. This is a positive check that the rule detects a documented use and a failure to generalize it. Eight longer runs in six BB records yield at least 19 initials. Their eligibility is recorded regardless of whether the initials make sense. [The unspaced language test](unspaced.md) checks those eight runs for material that need not reproduce a nearby word.
 
 Run with the [pinned original collection](../partial-inventory/snapshot.json) and a private output folder.
 

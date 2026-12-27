@@ -26,6 +26,19 @@ def run(out,private):
             data.append(dict(code=code,tag=rows[k]['tag'],arm=rows[k]['kind'],
                              n=len(s),sha256=digest(s)))
     write(out/'unspaced-panel.csv',data)
+    scores=read(Path(__file__).parent/'data/unspaced-reader.csv')
+    results={q['id']:q for q in scores}
+    assert len(results)==len(scores)==len(data)==24
+    for q,k in zip(data,picks):
+        z=results[q['code']]
+        if z['answer']=='YES':
+            s=rows[k]['text'];pieces=[];start=0
+            for n in map(int,z['lengths'].split()):
+                pieces.append(s[start:start+n]);start+=n
+            assert start==len(s) and digest(s)==z['unspaced_sha256']
+            assert digest(' '.join(pieces))==z['spaced_sha256']
+        else:assert z['answer']=='NO'and not z['lengths']
+        assert (z['answer']=='YES')==(q['arm']=='ordinary')
 
 
 if __name__=='__main__':run(*map(Path,sys.argv[1:]))
