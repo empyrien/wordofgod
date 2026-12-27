@@ -1,6 +1,6 @@
 # Three page turns in a Tablet of Bahá’u’lláh
 
-**The words at the edges and the sense of the sentences independently point to the same reading order.** In the first Tablet of [Iranian National Bahá’í Archives volume 77](https://afnanlibrary.org/d/inba_v077/?page=8), read pages **14–15 immediately after 9**. Two other copies give the sequence this restores. The research recovered the order of existing prose. It did not recover another message.
+**The words at the edges and the sense of the sentences point to the same reading order even when the repeated words are hidden from the readers.** In the first Tablet of [Iranian National Bahá’í Archives volume 77](https://afnanlibrary.org/d/inba_v077/?page=8), read pages **14–15 immediately after 9**. Two other copies give the sequence this restores. The research recovered the order of existing prose. It did not recover another message.
 
 | Order | Start | Next | Then | End |
 |---|---|---|---|---|
@@ -53,6 +53,8 @@ We compared the page ending with ten possible beginnings from the same volume, a
 The mean after 9,999 blockwise shuffles was 140.69. None equalled the observed count (Monte Carlo p = .0001 with add-one correction). This tests dependence between edge texts. It **does not** test for hidden prose. The planned transfer criterion was five other books, each with at least 30 comparisons and at least half recovered on one side. Eight passed, all on odd pages. They were [volumes 7, 8, 22, 31, 35, 41, 42 and 71](data/page-order.csv). The later pages of 77 gave zero of 80. It is a mistake to assume the practice continues in every hand.
 
 Among those eight volumes no unique different opening with five or more letters within the fixed six-page range qualified when the ordinary opening scored below four. There was no second proposed rearrangement under that rule. These observations concern numbered pages within books. We found no justification here for rearranging whole Tablets.
+
+[The other three movements](moved-other.md) include a marginal passage, a recurring formula and a reference to a pool. They required three different explanations. A [comparison of two texts of the commentary on Joseph](moved-joseph.md) also found intact passages changing position without producing a sequence of new joins.
 
 ## Why we were looking for displaced words
 
