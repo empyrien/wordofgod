@@ -1,0 +1,17 @@
+# Can a reading survive the next three words?
+
+The [coverage check](coverage-plan.md) turns out to allow **23** runs in the writings attributed to Bahá’u’lláh with eight or more consecutive eligible sites. Six are catalogued as Arabic and seventeen as Persian. Eleven are in BH00002. I have seen the identifiers, values, continuation lengths and ending coordinates at the eighth word. I have not inspected or scored the words selected by this rule. These works have been used before.
+
+**Take every one of the 23, regardless of how the separate aggregate direction study turns out.** One marker value for the entire run. Use the first eight sites, with no gap in the chain of eligible links. The selection cannot cross a failed marker or a work boundary. The marker spellings on the two sides of each link must differ and have that same abjad value. Read each immediate follower once. The endpoints may cut into a sentence. The order cannot be changed.
+
+For each run make three alternatives. Use a fixed pseudorandom origin for each choice, derived from its coordinates.
+
+* **Same words, different order.** Uniformly shuffle the eight words, requiring the result to differ in at least four positions. If that is impossible, label as ineligible for that comparison.
+* **Same marker spellings, different locations.** For each site draw a follower from an eligible occurrence of the exact same marker in a different work in the same coverage group. Preserve the eight marker spellings and their order. Sample with replacement.
+* **Positive control.** Draw eight consecutive words uniformly from legal starting points in the same work, in one paragraph, outside the eight marker and follower pairs. No suppression of common words in this control. It checks recognition of ordinary prose.
+
+Distribute these four readings among four masked packets so that each packet has one row from each run. Use a neutral random order, without the names of works, numbers, language assignments, marker words or conditions. First show the opening five words alone to one new Codex reader and one Claude Code reader per packet. Ask whether there is a syntactically and semantically plausible single reading with those five unchanged words, allowing only clipped ends, and to describe it or identify a specific break. Archive every answer before sending the eight words to new readers. Do not give the second readers any first-stage interpretation. Preserve uncertainty.
+
+**Main endpoint.** Both models independently judge all five words coherent, and both judge all eight coherent without changing order, adding or omitting words. Any uncertainty fails. Compare the stated readings to ensure the last three words do not require an incompatible interpretation of the first five. Report all disagreements. Require at least half the intact controls to meet the four-vote rule before drawing negative conclusions. Also report the ratio of short to extended readings separately for each condition. Do not promote a short fragment as a new reading if it fails at the extension.
+
+This is a descriptive challenge, not a guarantee of language or a claim about all possible marker rules. In particular, repeated works and an artificial excess of eight-word sequences in long books preclude treating the 23 as independent trials. A candidate must next survive comparison to the surrounding text, variant spellings in manuscripts where available, and whatever follows the eighth site. A positive result would require independent specialist review.
