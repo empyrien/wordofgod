@@ -107,6 +107,13 @@ def calibrate(cal,vs,edge,arm,kind,seed):
     return summary,detail,c
 
 
+def exact_tail(x):
+    # Enumerate every whole-volume reversal exactly, as a separate audit.
+    sums=np.array([0.0])
+    for y in x:sums=np.concatenate([sums+y,sums-y])
+    return float((sums>=x.sum()-1e-9).mean())
+
+
 def run(raw,out):
     train,cal,sites=load(raw,out)
     s.cal=list(cal.values())
@@ -128,6 +135,9 @@ def run(raw,out):
         x,d=[np.array([s.gain(values[t['volume']][i],values[t['volume']][i])for t in detail])for i in (1,3)]
         lo,hi,unstable=judge(x,ref,r['seed']+30)
         p,over=s.pval(x),s.pval(x-d)
+        for t,actual,control in zip(detail,x,d,strict=True):t.update(actual=actual,companion=control)
+        r.update(exact_forward=exact_tail(x),exact_over=exact_tail(x-d),actual_sum=x.sum(),
+                 control_sum=d.sum(),proportion=x.sum()/ref.sum(),wins=int((x>0).sum()))
         r.update(archive=p,over=over,archive_lo=lo,archive_hi=hi,unstable3=unstable,
                  positive_reading=int(p<=.005 and over<=.05 and lo>.5 and unstable<=499))
     write(out/'syntax-controls.csv',summary)
