@@ -75,25 +75,26 @@ def judge(d, ref):  # the same rule for the adverse control and for X
     lo, hi = np.quantile(d[i].sum(1) / ref[i].sum(1), [.05, .95])
     return "YES" if pval(d) <= .01 and lo > .5 else "NO" if hi < .5 else "UNDECIDED", float(lo), float(hi)
 
-data = json.load(open(sys.argv[1], encoding="utf-8"))
-T, Q, S = ({f for r in data[k] for f in r["fam"]} for k in ("train", "cal", "sites"))
-assert not (T & Q or (T | Q) & S), "families overlap"
-train, cal = ([[p for p in map(toks, w["pars"]) if len(p) > 3] for w in data[k]] for k in ("train", "cal"))
-SEEN = {hash(tuple(p[i:i + 4])) for w in train for p in w for i in range(len(p) - 3)}
-W, C = learn(train)
-vols = [tuple(zip(*([toks(s[k]) for k in "LXRD"] for s in v))) for _, g in itertools.groupby(
-    sorted(data["sites"], key=lambda s: (s["vol"], s["pos"])), lambda s: s["vol"]) if len(v := list(g)) > 2]
-spare, G = sorted(cal, key=lambda w: sum(map(len, w))), []
-for L, X, R, D in vols:  # one unseen work per volume; StopIteration here means the calibration corpus is too small
-    need, n = sum(len(x) + 3 for x in X) + 2 * K, len(X)
-    w = spare.pop(next(i for i, w in enumerate(spare) if sum(map(len, w)) > need and len(w) >= n))
-    F, H = cut_like([t for p in w for t in p], X, L), (X[0],) + R[:-1]  # forward in (X, H) is X then its own R
-    G.append([gain(X, H), gain(D, H), gain(F, F), gain(w[:n], w[:n])])
-host, hostD, cut, par = np.array(G).T
-c, h, hd, u, adverse = complete(), pval(host), pval(host - hostD), pval(cut), judge(par, cut)
-print(f"completeness {c:.2f} | X then R p={h:.5f} | over D then R p={hd:.5f} | real prose p={u:.5f} | paragraphs {adverse}")
-if not (c >= .7 and h <= .01 and hd <= .05 and u <= .01 and adverse[0] == "NO"):
-    sys.exit("NO VERDICT: calibration failed, X chain not scored")
-x, d = (np.array([gain(v[k], v[k]) for v in vols]) for k in (1, 3))
-(verdict, lo, hi), over = judge(x, cut), pval(x - d)
-print("UNDECIDED" if verdict == "YES" and over > .05 else verdict, "strength", (lo, hi), "p", pval(x), "over D p", over)
+if __name__ == "__main__":
+    data = json.load(open(sys.argv[1], encoding="utf-8"))
+    T, Q, S = ({f for r in data[k] for f in r["fam"]} for k in ("train", "cal", "sites"))
+    assert not (T & Q or (T | Q) & S), "families overlap"
+    train, cal = ([[p for p in map(toks, w["pars"]) if len(p) > 3] for w in data[k]] for k in ("train", "cal"))
+    SEEN = {hash(tuple(p[i:i + 4])) for w in train for p in w for i in range(len(p) - 3)}
+    W, C = learn(train)
+    vols = [tuple(zip(*([toks(s[k]) for k in "LXRD"] for s in v))) for _, g in itertools.groupby(
+        sorted(data["sites"], key=lambda s: (s["vol"], s["pos"])), lambda s: s["vol"]) if len(v := list(g)) > 2]
+    spare, G = sorted(cal, key=lambda w: sum(map(len, w))), []
+    for L, X, R, D in vols:  # one unseen work per volume; StopIteration here means the calibration corpus is too small
+        need, n = sum(len(x) + 3 for x in X) + 2 * K, len(X)
+        w = spare.pop(next(i for i, w in enumerate(spare) if sum(map(len, w)) > need and len(w) >= n))
+        F, H = cut_like([t for p in w for t in p], X, L), (X[0],) + R[:-1]  # forward in (X, H) is X then its own R
+        G.append([gain(X, H), gain(D, H), gain(F, F), gain(w[:n], w[:n])])
+    host, hostD, cut, par = np.array(G).T
+    c, h, hd, u, adverse = complete(), pval(host), pval(host - hostD), pval(cut), judge(par, cut)
+    print(f"completeness {c:.2f} | X then R p={h:.5f} | over D then R p={hd:.5f} | real prose p={u:.5f} | paragraphs {adverse}")
+    if not (c >= .7 and h <= .01 and hd <= .05 and u <= .01 and adverse[0] == "NO"):
+        sys.exit("NO VERDICT: calibration failed, X chain not scored")
+    x, d = (np.array([gain(v[k], v[k]) for v in vols]) for k in (1, 3))
+    (verdict, lo, hi), over = judge(x, cut), pval(x - d)
+    print("UNDECIDED" if verdict == "YES" and over > .05 else verdict, "strength", (lo, hi), "p", pval(x), "over D p", over)
