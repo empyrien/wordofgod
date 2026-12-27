@@ -78,17 +78,18 @@ struct Case {
     vector<VI> positions;
     VI type;
     vector<vector<U>> seen;
-    explicit Case(istream &in) {
+    explicit Case(istream &in,int max_down) {
         n=read1(in);cut=read1(in);classes=read1(in);width=read1(in);
         id=readn<int>(in,n);closed=readn<int>(in,n);number=readn<int>(in,classes);
         a=readn<int>(in,n);matrix=readn<int>(in,width*width);original=readn<int>(in,n);
         donor=readn<int>(in,99);
-        int top=*max_element(number.begin(),number.end())+25;
+        assert(0<max_down && max_down<1000000);
+        int top=*max_element(number.begin(),number.end())+max_down;
         assert(top<1000000 && top>0);
         for(int j=0;j<=D;j++){
             reports.push_back(readn<int>(in,read1(in)));
             seen.emplace_back(top+1,0);
-            for(int val:reports.back())if(val<=top)seen.back()[val]=1;
+            for(int val:reports.back())if(val>0 && val<=top)seen.back()[val]=1;
         }
         overlap=readn<U>(in,classes*(D+1));positions.resize(classes);
         for(int i=0;i<n;i++){
@@ -102,7 +103,9 @@ struct Case {
         }
     }
     bool chosen(int c,int r,int up,int down)const{
-        int v=number[c];return (v>up && seen[r][v-up])||seen[r][v+down];
+        int v=number[c];
+        assert(up>0 && down>0 && v>0 && size_t(v+down)<seen[r].size());
+        return (v>up && seen[r][v-up])||seen[r][v+down];
     }
     pair<double,int> score(const vector<U>&on,const vector<U>&free)const{
         int hist[5]={};int used=0;long long total=0;int k=0;
@@ -241,9 +244,11 @@ int main(int argc,char **argv){
     assert(in&&out);
     int n=read1(in);assert(n==1287);
     VI decoys=readn<int>(in,198);
+    int max_down=10;
+    for(int j=1;j<198;j+=2)max_down=max(max_down,decoys[j]);
     vector<VD> details,all,other;
     for(int i=0;i<n;i++){
-        Case c(in);
+        Case c(in,max_down);
         uint64_t seed=27152ULL+uint64_t(i)*201;
         auto result=experiment(c,0,31,10,1000,seed);
         details.push_back(result.details);

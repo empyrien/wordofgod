@@ -58,6 +58,14 @@ Of these, 943 pairs from 349 works allowed at least 100 choices, with 45,589 sco
 
 The real reports and the proposed differences place close to the middle. This is an exploratory follow-up using familiar texts. The alternative reports and differences need not be exchangeable with the original reports or cover the same cases. Treat the table as relative ranks under the stated models. [Cases](data/asked-tied-cases.csv) · [50 comparisons per report](data/asked-tied-matches.csv) · [other differences](data/asked-tied-offsets.csv) · [ranks](data/asked-tied-summary.csv) · [coverage of each trial](data/asked-tied-distribution.csv) · [affix counts](data/asked-tied-affixes.csv).
 
+## What an independent audit caught
+
+Claude reviewed the scoring code without the result tables. The comparisons preserve the order of the reply while changing the positions selected. They test associations with the report. A single value in a report can select two groups in the answer. Our first randomization need not keep these two groups together. The comparisons with other reports and offsets apply the numerical rule itself. None of the three ranks supports an advantage. They share data and assumptions.
+
+There are other limitations. Repetition of the same word, differences in how far apart occurrences lie, unequal selection weights, a zero score when a simulation has no links, and the varying set of eligible replies can change the comparisons. For a substitute report there are at most 49 comparison reports, against 50 for the real one, and there can be another from the substitute's own work. Counting possible sets is an upper bound on effective support. We checked the design for missing links. No eligible **actual** reading lacked links. The reader and the authors of the code did not interpret any change as a new reading of a Tablet.
+
+The earlier array bound provided for subtractions up to 25. The maximum in the study was 19. A larger subtraction could exceed the buffer in a future run. We now compute that bound from the specified offsets. Repeating the calculation on all 1,287 pairs gave a byte-identical result file.
+
 ## Reproduce
 
 From this directory use the [prepared corpus](../partial-inventory/README.md), the [complete official XHTML](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml) as BOOK and a separate PRIVATE directory. The study used the XHTML with SHA-256 `5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d`. The reading judgements are fixed observations. The commands regenerate the stimuli and the numerical comparisons. Use Python 3.12 and NumPy 2.3.5. The local files include source text, numerical arrays and reader prompts.
