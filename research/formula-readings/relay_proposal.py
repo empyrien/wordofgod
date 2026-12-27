@@ -71,45 +71,46 @@ def plant(msg):  # hide real prose under the same rule
         t = hit[0] + 1; tok[t] = m
     return tok
 
-raw = toy() if len(sys.argv) < 2 else [r.rstrip("\n").split("\t") for r in open(sys.argv[1], encoding="utf-8")]
-rows = [(k, q, w) for k, q, x in raw if (w := words(x))]
-lex = [""] + sorted({w for r in rows for w in r[2]}); V = len(lex); ix = {w: i for i, w in enumerate(lex)}
-part = lambda k: [(q, np.array([ix[w] for w in ws])) for s, q, ws in rows if s == k]
-test = part("test"); prose = [x for _, x in part("prose") if len(x) >= L + M + 4]
-t = np.concatenate([np.append(0, x) for _, x in part("train")]); C = np.bincount(t, minlength=V) * 1.
-T2 = np.unique(H(t[:-1], t[1:]), return_counts=True)
-T3 = np.unique(H(t[:-2], t[1:-1], t[2:]), return_counts=True)
-pick = np.array([look(T2, H(np.full(V, f), np.arange(V))) / C[f] for f in np.argsort(-C)[:40]])
-ROLE = np.where(pick.max(0) > 0, pick.argmax(0), 40)  # the frequent word x most characteristically follows
-R = np.zeros((V, 41)); np.add.at(R, (t[:-1], ROLE[t[1:]]), 1); base = (R.sum(0) + 1) / (R.sum() + 41)
-LIFT = np.log((R + 10 * base) / (R.sum(1, keepdims=True) + 10) / base)
-TOK = np.concatenate([x for _, x in test]); size = [len(x) for _, x in test]
-para = np.repeat(np.arange(len(test)), size)
-seq = np.repeat(np.unique([q for q, _ in test], return_inverse=True)[1], size)
-sig = np.unique(["".join(sorted(LOAN.get(c, c) for c in w)) for w in lex], return_inverse=True)[1]  # anagrams
-value = lambda key: np.array([sum(key[LOAN.get(c, c)] for c in w) for w in lex]); val = value(AB)
-strata = np.log2(np.bincount(TOK, minlength=V) + 1).astype(int) * 10 + np.minimum([len(w) for w in lex], 9)
+if __name__ == '__main__':
+    raw = toy() if len(sys.argv) < 2 else [r.rstrip("\n").split("\t") for r in open(sys.argv[1], encoding="utf-8")]
+    rows = [(k, q, w) for k, q, x in raw if (w := words(x))]
+    lex = [""] + sorted({w for r in rows for w in r[2]}); V = len(lex); ix = {w: i for i, w in enumerate(lex)}
+    part = lambda k: [(q, np.array([ix[w] for w in ws])) for s, q, ws in rows if s == k]
+    test = part("test"); prose = [x for _, x in part("prose") if len(x) >= L + M + 4]
+    t = np.concatenate([np.append(0, x) for _, x in part("train")]); C = np.bincount(t, minlength=V) * 1.
+    T2 = np.unique(H(t[:-1], t[1:]), return_counts=True)
+    T3 = np.unique(H(t[:-2], t[1:-1], t[2:]), return_counts=True)
+    pick = np.array([look(T2, H(np.full(V, f), np.arange(V))) / C[f] for f in np.argsort(-C)[:40]])
+    ROLE = np.where(pick.max(0) > 0, pick.argmax(0), 40)  # the frequent word x most characteristically follows
+    R = np.zeros((V, 41)); np.add.at(R, (t[:-1], ROLE[t[1:]]), 1); base = (R.sum(0) + 1) / (R.sum() + 41)
+    LIFT = np.log((R + 10 * base) / (R.sum(1, keepdims=True) + 10) / base)
+    TOK = np.concatenate([x for _, x in test]); size = [len(x) for _, x in test]
+    para = np.repeat(np.arange(len(test)), size)
+    seq = np.repeat(np.unique([q for q, _ in test], return_inverse=True)[1], size)
+    sig = np.unique(["".join(sorted(LOAN.get(c, c) for c in w)) for w in lex], return_inverse=True)[1]  # anagrams
+    value = lambda key: np.array([sum(key[LOAN.get(c, c)] for c in w) for w in lex]); val = value(AB)
+    strata = np.log2(np.bincount(TOK, minlength=V) + 1).astype(int) * 10 + np.minimum([len(w) for w in lex], 9)
 
-def labels():  # values shuffled among words matched on frequency and length
-    return val[np.lexsort((rng.random(V), strata))][np.argsort(np.argsort(strata, kind="stable"))]
-def letters():  # letter values shuffled within units, tens, hundreds
-    v = np.array([*AB.values()]); new = [rng.permutation(v[i:j]) for i, j in ((0, 9), (9, 18), (18, 28))]
-    return value(dict(zip(AB, np.concatenate(new))))
-def run(v, **kw):
-    nxt = links(TOK, v, **kw); return transfer(TOK, nxt), *read(TOK, nxt)
-obs, word, place = run(val), run(np.arange(V), same=True), run(val, shift=2); bar = -np.inf
-for name, make in (("matched words", labels), ("other letter codes", letters)):
-    null = [run(make()) for _ in range(KEYS)]; mid = np.mean([r[0] for r in null])
-    p = [(1 + sum(r[k] >= obs[k] for r in null)) / (KEYS + 1) for k in (0, 1)]
-    bar = max(bar, *(r[1] for r in null))
-    print(f"vs {name}: role p={p[0]:.2f}, share={(obs[0] - mid) / (word[0] - mid):.2f}; reading p={p[1]:.2f}")
-for name, r in (("abjad", obs), ("same word", word), ("two words on", place)):
-    print(name, "role/continuation/trigram", np.round(r[:3], 2), "chains", r[4], "|", " ".join(lex[i] for i in r[3]))
-made = hits = 0
-for _ in range(50 * PLANTS):
-    x = prose[rng.integers(len(prose))]; s = rng.integers(len(x) - L - M - 3); msg = x[s:s + L + M + 4]
-    t = plant(msg) if made < PLANTS else None
-    if t is None: continue
-    total, tri, out, _ = read(t, links(t, val)); made += 1
-    hits += bool(total > bar and tri > word[2] and any(np.array_equal(msg[i:i + L + M], out) for i in range(5)))
-print(f"control: {hits}/{made} unseen passages read verbatim above every threshold")
+    def labels():  # values shuffled among words matched on frequency and length
+        return val[np.lexsort((rng.random(V), strata))][np.argsort(np.argsort(strata, kind="stable"))]
+    def letters():  # letter values shuffled within units, tens, hundreds
+        v = np.array([*AB.values()]); new = [rng.permutation(v[i:j]) for i, j in ((0, 9), (9, 18), (18, 28))]
+        return value(dict(zip(AB, np.concatenate(new))))
+    def run(v, **kw):
+        nxt = links(TOK, v, **kw); return transfer(TOK, nxt), *read(TOK, nxt)
+    obs, word, place = run(val), run(np.arange(V), same=True), run(val, shift=2); bar = -np.inf
+    for name, make in (("matched words", labels), ("other letter codes", letters)):
+        null = [run(make()) for _ in range(KEYS)]; mid = np.mean([r[0] for r in null])
+        p = [(1 + sum(r[k] >= obs[k] for r in null)) / (KEYS + 1) for k in (0, 1)]
+        bar = max(bar, *(r[1] for r in null))
+        print(f"vs {name}: role p={p[0]:.2f}, share={(obs[0] - mid) / (word[0] - mid):.2f}; reading p={p[1]:.2f}")
+    for name, r in (("abjad", obs), ("same word", word), ("two words on", place)):
+        print(name, "role/continuation/trigram", np.round(r[:3], 2), "chains", r[4], "|", " ".join(lex[i] for i in r[3]))
+    made = hits = 0
+    for _ in range(50 * PLANTS):
+        x = prose[rng.integers(len(prose))]; s = rng.integers(len(x) - L - M - 3); msg = x[s:s + L + M + 4]
+        t = plant(msg) if made < PLANTS else None
+        if t is None: continue
+        total, tri, out, _ = read(t, links(t, val)); made += 1
+        hits += bool(total > bar and tri > word[2] and any(np.array_equal(msg[i:i + L + M], out) for i in range(5)))
+    print(f"control: {hits}/{made} unseen passages read verbatim above every threshold")
