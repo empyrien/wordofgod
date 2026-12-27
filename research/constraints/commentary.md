@@ -43,6 +43,6 @@ In [¶32](https://portlandiator.github.io/PI_browser/?id=BH00132&paragraph=32&la
 
 ## Source limits
 
-The [INBA 33 opening](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=3) and [early text](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=7) allow a partial comparison. A [lexicon excerpt, printed p. 276](https://bahai-library.com/bahailib/431.pdf#page=150), also supports the transition into Persian. We could not collate the crucial closing paragraphs 31, 35 and 37 against a second witness. Those readings depend on the PI transcription. A complete second copy would improve this result more than another numerical fit.
+The [INBA 33 opening](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=3) and [early text](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=7) allow a partial comparison. A [lexicon excerpt, printed p. 276](https://bahai-library.com/bahailib/431.pdf#page=150), also supports the transition into Persian. A [later collation of printed pp. 401–404](../formula-readings/endpoints-print.md) confirms the pivotal distinctions in ¶¶31, 34, 35 and 37. The printing has omissions and its relationship to the electronic text is unknown. The [two manuscript fragments we checked](../formula-readings/endpoints.md) end before those paragraphs.
 
 [Research question](follow-up.md) · [Arithmetic checks](check.py) · [Multiple constraints](README.md) · [Invocations and initials](letters.md)
