@@ -1,5 +1,5 @@
 """Colour screen for four aligned strips on a leaf. No OCR or language input.
-python3 -B vertical.py SOURCE_DIR OUT pilot|validation|compare
+python3 -B vertical.py SOURCE_DIR OUT pilot|validation|legacy|expanded|margins|compare
 """
 from pathlib import Path
 import csv,sys,hashlib
@@ -9,13 +9,15 @@ from PIL import Image
 U='https://figgy.princeton.edu/concern/scanned_resources/3975ef8a-d0af-4cfc-b3ce-d9018de5cfe4/manifest'
 N={4:1560}
 PILOT=[4,9,10]
+CHECK=[2*i+j for i in (7,11,21,27,41,47,57,63)for j in (1,2)]
 V=[31,32,51,71,91,111,131,141]
 COLUMBIA=[5,15,25,35,55,75,95,115]
 
 
 def jobs(arm):
-    if arm in ('pilot','validation'):
-        for i in (PILOT if arm=='pilot'else V):
+    sets={'pilot':PILOT,'validation':V,'legacy':CHECK,'margins':CHECK,'expanded':PILOT+V}
+    if arm in sets:
+        for i in sets[arm]:
             yield '366Y',str(i//2 if i%2 else i//2-1)+('a'if i%2 else'b'),i,'eye-unwan-%s-%s.jpg'%(i,N.get(i,1780))
     if arm=='compare':
         for v in ('10382','10403'):
@@ -25,7 +27,7 @@ def jobs(arm):
                     yield v,str(n)+z,f,'%s_%04d_web.jpg'%(v,f)
 
 
-def record(im):
+def record(im,buffer=0):
     # Use fixed width and the dark-pixel quantiles to measure the page.
     im=im.convert('RGB').resize((1000,round(im.height*1000/im.width)),Image.Resampling.BICUBIC)
     r,g,b=np.asarray(im).astype(np.int16).transpose(2,0,1)
@@ -39,6 +41,7 @@ def record(im):
     y0,y1=np.percentile(yy,[1.5,98.5]).astype(int)
     if x1-x0<200 or y1-y0<300:return None
     red=(r-g>=29)&(r-b>=44)&(g<169)&(r>=80)
+    x0=max(0,x0-buffer);x1=min(1000,x1+buffer)
     area=red[y0:y1,x0:x1]
     bins=np.linspace(0,area.shape[1],33).astype(int)[:-1]
     blocks=np.array([np.add.reduceat(t.sum(0),bins)for t in np.array_split(area,16,axis=0)])
@@ -84,7 +87,7 @@ def main(src,out,arm):
         base['sha256']=hashlib.sha256(d.read_bytes()).hexdigest()
         with Image.open(d)as im:
             base.update(width=im.width,height=im.height)
-            val=record(im)
+            val=record(im,44 if arm in ("compare","margins","expanded")else 0)
         if val is None:
             rows.append(dict(**a,state='no_box',**base));continue
         box,ink,blocks=val
