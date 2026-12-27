@@ -1,0 +1,17 @@
+rule,types,first,second,a,b,equal,name
+existing,44,علي,محمد,110,92,0,0
+existing,44,علي,نبيل,110,92,0,0
+existing,44,محمد,علي,92,110,0,0
+existing,44,حسين,جمال,128,74,0,0
+existing,44,جمال,حسين,74,128,1,0
+existing,44,امين,امين,101,101,0,0
+existing,44,نبيل,علي,92,110,0,0
+title_admitted,45,علي,محمد,110,92,0,0
+title_admitted,45,علي,نبيل,110,92,0,0
+title_admitted,45,محمد,علي,92,110,0,0
+title_admitted,45,حسين,جمال,128,74,0,0
+title_admitted,45,حسين,سيد,128,74,0,0
+title_admitted,45,جمال,حسين,74,128,1,0
+title_admitted,45,امين,امين,101,101,0,0
+title_admitted,45,نبيل,علي,92,110,0,0
+title_admitted,45,سيد,حسين,74,128,1,1
