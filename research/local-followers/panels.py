@@ -32,7 +32,7 @@ def prepare(raw,tmp,out,scorer='primary'):
     assert scorer in ('sequence','primary')
     v,f,w,b,end,d=read(raw,tmp)
     data={k:index(tmp,k)[1]for k in FAMILIES}
-    leaders=list(csv.DictReader((folder/'selected.csv').open()))
+    leaders=list(csv.DictReader((tmp/scorer/'selected.csv').open()))
     runs=[]
     for j,r in enumerate(leaders):
         family=r['family']
