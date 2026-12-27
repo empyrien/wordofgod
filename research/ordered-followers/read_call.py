@@ -2,7 +2,8 @@
 python3 -B read_call.py RAW OUT PRIVATE_WORD_PATH
 """
 from confirm_call import (qualifies,flag,raw_sets,scan,evaluate,PI,N,Path,
-                         csv,sys,np,c,dump,log2)
+                         csv,sys,np,c,dump)
+from math import log2
 from audit import inputs,t,RESEARCH
 from functools import partial
 from itertools import permutations
@@ -101,11 +102,9 @@ def run(raw,out,words):
     rng=np.random.default_rng(27435)
     comparisons=[]
     for fn in [c.reorder,c.relabel]:
-        ge=0
         for b in range(999):
             rotated={n:fn(H,rng)for n,H in books.items()}
             value=top(rotated,lift)[0]
-            ge+=value>=s-1e-10
             comparisons.append(dict(draw=b+1,control=fn.__name__,maximum=round(value,7),
                               at_least=int(value>=s-1e-10)))
             if b%200==199:
