@@ -1,0 +1,9 @@
+poem,shift,openings,rows,surface,hits,scrambled,nominal,recognized_rows_any,inactive_rows_any,verdict,equality
+A,0,15,5,5,5,0,4.166666666666667e-05,53,23,SUPPORTED,0
+A,1,14,4,4,0,0,1.0000000000000002,53,23,,0
+B,0,11,3,3,3,0,0.0020000000000000005,40,16,ABSTAIN: marks too few or unreliable,0
+B,1,10,4,4,0,0,1.0,40,16,,0
+C,0,15,5,5,0,0,1.0,58,23,REJECTED,0
+C,1,14,4,4,1,0,0.4,58,23,,0
+D,0,11,7,7,1,0,0.2285714285714286,42,10,REJECTED,0
+D,1,10,4,4,0,0,1.0,42,10,,0
