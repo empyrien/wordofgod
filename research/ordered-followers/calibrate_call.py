@@ -12,7 +12,7 @@ import call as c
 c.value=cache(value)
 
 
-def raw_sets(raw):
+def raw_sets(raw, details=False):
     names,books,train,_=inputs(raw,False)
     seen=set()
     data={}
@@ -43,14 +43,16 @@ def raw_sets(raw):
             host.append(x if x in data[names[j]] else [])
         else:host.append([])
     assert k==len(books[j])
-    fit=[];donor=[];by={}
+    fit=[];donor=[];by={};catalogue=[]
     for h,f,lang,ps in train:
         if not h.startswith('BH')or lang!='ar':continue
         x=[t.fold(k)for _,w in ps for k in w if k]
         if not x or t.dup(t.shingles(x),seen):continue
         n=by.setdefault(f,len(by)+1)
         (fit if n%5 else donor).append(x)
+        if details and not n%5:catalogue.append((h,f,ps))
     print('fit donor host available',len(fit),len(donor),len(host),sum(map(bool,host)),flush=True)
+    if details:return fit,host,donor,catalogue
     return fit,host,donor
 
 
