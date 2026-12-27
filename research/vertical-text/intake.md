@@ -1,0 +1,5 @@
+# Six test canvases received
+
+After [locking both programs](https://github.com/empyrien/wordofgod/commit/4ac6659833cb84dbe793de72343c78aaf22f0800) and filling two unused final fields in the pilot table, the six other transcriptions were opened mechanically. All 102 rows have 13 tab-separated fields. No repairs made. No target is blank. Normalized line lengths range from 47 to 91 letters. Seven question marks occur in the full readings, one inside a target. The second readings have two question marks. Of 204 strip fragments, 198 agree exactly after folding, ranging from 15 to 17 per strip. These are separate sessions of the same model looking at the same copy. Mutually reinforcing errors are possible. The first and second readings of the pilot set and its 60 agreements used a different second-reader protocol.
+
+No references, positions or comparison votes are used in the unmarked input. There is no additional screening for legibility. All six canvases and both interior strips go forward.
