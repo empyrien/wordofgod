@@ -1,0 +1,5 @@
+# Is 52 independently distinct here?
+
+Four 52s occur in the typescript of INBA 36, on pp. 107, 110, 111 and 113. Our [comparison](bare-figures-plan.md) already found conflicting figures of 52 and 152 on p. 113. A second example on p. 111 appeared during the [formula check](inlaid-plan.md). The reading at p. 111 resembles an enclosure with 52 and no visible first digit. The initial auxiliary line and the 1 sometimes merge. A 1 looks clearly present on p. 113.
+
+Forecast for the other two. I expect all four to perform the role of 152 at a boundary. But whether a vertical stroke **apart from the enclosure** actually survives is a separate test. On that question I predict such a stroke on p. 107 and on p. 110. We saw the full page of 110 reduced while checking its first line. No score for inventing the initial stroke. Ask a second reader for the complete set of endings on the four pages without the expected value. Preserve a case as ambiguous where a trace might be just the surrounding arc. Check the other copy for the last figure in the same context.
