@@ -1,0 +1,7 @@
+# How consistently is each letter interpreted?
+
+Before reviewing the continuation, two [additional readings](data/asr-readers.csv) of the prompt and the 43 source positions have returned. The second used the modal choice with ties to the earliest occurrence, identical to [the previous commitment](asr-plan.md). Count it only once.
+
+The first (1139) reported a possible memory involving the initial wāw. It suggested a separate hypothesis which does not require the **same** word to be carried over. All five source nūns use نور and all four lāms take different headwords. In the target, **nūns should take one noun, and no single noun should account for more than half of the lāms**. Either counterexample defeats the joint prediction. Use the same first distinctive noun beginning with the letter being discussed, identified manually within the first 12 words following that letter. Give the full series as well as the distribution ignoring blanks. Require at least two glossed occurrences of each. Distinguish the literal wording from the associated headword stripped of an unambiguous article. Do not replace missing tokens with related vocabulary.
+
+The primary claim of exact, ordered transfer remains unchanged even if this secondary claim succeeds. A secondary prediction shared by highly frequent or formulaic nouns would justify a contrast with other authors or passages, not an inference about a longer hidden passage.
