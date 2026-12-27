@@ -1,0 +1,12 @@
+packet,type,actual,switch,pairs,reverse,unique
+S01,ordinary,YY,NN,NN,NN,1
+S10,ordinary,YY,NN,NN,NN,1
+S11,ordinary,YY,YY,NN,NN,0
+S12,negative,NN,NN,NY,NN,0
+S13,ordinary,YY,NN,NN,NN,1
+S18,ordinary,YY,NY,NN,NN,1
+S19,ordinary,YN,NN,NN,NN,0
+S22,ordinary,YY,YY,YU,NN,0
+S24,negative,NN,NN,NN,NN,0
+S26,ordinary,YY,YY,NN,NN,0
+S27,ordinary,YY,NN,NN,NN,1
