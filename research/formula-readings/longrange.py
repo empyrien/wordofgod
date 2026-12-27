@@ -77,20 +77,21 @@ def control(kind, real, plants, rnd):  # uses only the real length and known-wor
     for k in rnd.sample(spare, max(0, len(spare) - known)): x[k] = OOV
     return x
 
-data = json.load(open(sys.argv[1], encoding="utf-8"))
-raw = [(lang, words) for _, lang, words in data["runs"] if len(words) >= 2 * SIDE]
-longest = max((len(words) for _, words in raw), default=0)
-models = {lang: fit(data["bank"][lang], longest) for lang in sorted({r[0] for r in raw})}
-runs = [(lang, models[lang][0](words)) for lang, words in raw]
-print("usable runs:", len(runs), "words:", sum(len(x) for _, x in runs))
-passes = {}
-for kind in ("intact", "half") + NEGATIVE:
-    rnd = random.Random(kind)
-    sets = ([(lang, control(kind, x, models[lang][4], rnd)) for lang, x in runs] for _ in range(REPS))
-    passes[kind] = sum(score(s, models, rnd) <= ALPHA for s in sets)
-    print(f"{kind}: {passes[kind]}/{REPS}")
-if passes["intact"] < 0.8 * REPS or max(passes[k] for k in NEGATIVE) > 5:
-    print("UNINFORMATIVE: gate failed, real score withheld")
-    sys.exit(0)
-p = score(runs, models, random.Random("real"))
-print(f"p = {p:.3g}:", "long-range regularity" if p <= ALPHA else "not detected")
+if __name__ == "__main__":
+    data = json.load(open(sys.argv[1], encoding="utf-8"))
+    raw = [(lang, words) for _, lang, words in data["runs"] if len(words) >= 2 * SIDE]
+    longest = max((len(words) for _, words in raw), default=0)
+    models = {lang: fit(data["bank"][lang], longest) for lang in sorted({r[0] for r in raw})}
+    runs = [(lang, models[lang][0](words)) for lang, words in raw]
+    print("usable runs:", len(runs), "words:", sum(len(x) for _, x in runs))
+    passes = {}
+    for kind in ("intact", "half") + NEGATIVE:
+        rnd = random.Random(kind)
+        sets = ([(lang, control(kind, x, models[lang][4], rnd)) for lang, x in runs] for _ in range(REPS))
+        passes[kind] = sum(score(s, models, rnd) <= ALPHA for s in sets)
+        print(f"{kind}: {passes[kind]}/{REPS}")
+    if passes["intact"] < 0.8 * REPS or max(passes[k] for k in NEGATIVE) > 5:
+        print("UNINFORMATIVE: gate failed, real score withheld")
+        sys.exit(0)
+    p = score(runs, models, random.Random("real"))
+    print(f"p = {p:.3g}:", "long-range regularity" if p <= ALPHA else "not detected")
