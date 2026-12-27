@@ -2,6 +2,8 @@
 
 **We found no sustained passage in the five strongest candidates.** In two rounds, Claude Code and Codex each recognized all five intact comparison texts. Neither accepted a numerical reading at 16 words or after the next eight were revealed. What remains uncertain is whether a good reading could be buried farther down the list. Our own tests show that can happen.
 
+[Follow-up with three-word sequences and 400 more trials per condition](sequence.md)
+
 [The five choices](data/primary/selected.csv) · [First readings](data/votes-16.csv) · [Continuations](data/votes-24.csv) · [Sarráj in four sources](sarraj.md) · [Recheck](#reproducing-the-study)
 
 ## Try the rule
