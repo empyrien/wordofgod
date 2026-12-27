@@ -1,5 +1,7 @@
 # A test on the words after “unseen” and “seen”
 
+**Further evidence for the numerical assignment.** A [table published in 2020](../formula-readings/seven-pairs.md) supplies a comparison outside the original test. All four positions that distinguish the two orders agree. In the second seven, two separate cells qualify the result. The source behind this publication remains to be checked.
+
 **Later collation.** [The same seven in a second work](../one-more-ali/README.md) helped predict another manuscript reading. The exact internal order in BB00657 depends on the source. [A quotation in print](../one-more-ali/sources.md#the-competing-ending) ends the visible seven with Muḥammad then Ḥasan, where the inventory gives Ḥasan then Muḥammad. Both preserve the exchange of groups.
 
 [Why use these groups?](two-sevens.md) · [Plan for names](seven-people-plan.md) · [Plan for numbers](seen-plan.md) · [Fixed test on prose](https://github.com/empyrien/wordofgod/blob/dc0caec/research/twenty-eight-relations/two-sevens-plan.md) · [Second test with context](https://github.com/empyrien/wordofgod/blob/daa5e3f/research/twenty-eight-relations/seams-plan.md)

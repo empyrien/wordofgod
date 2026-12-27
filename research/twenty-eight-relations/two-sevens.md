@@ -1,5 +1,7 @@
 # Fourteen people, seven names, two orders
 
+**Further evidence for the numerical assignment.** A [table published in 2020](../formula-readings/seven-pairs.md) supplies a comparison outside the original test. All four positions that distinguish the two orders agree. In the second seven, two separate cells qualify the result. The source behind this publication remains to be checked.
+
 **Later collation.** [The same seven in a second work](../one-more-ali/README.md) helped predict another manuscript reading. The exact internal order in BB00657 depends on the source. [A quotation in print](../one-more-ali/sources.md#the-competing-ending) ends the visible seven with Muḥammad then Ḥasan, where the inventory gives Ḥasan then Muḥammad. Both preserve the exchange of groups.
 
 [What was recorded before opening the copies](https://github.com/empyrien/wordofgod/blob/bcaf3826e95f5e24b9e085a24989b73ee376631c/research/twenty-eight-relations/seven-people-plan.md) · [Numerical check](seen-plan.md) · [Test on Bahá’u’lláh](two-sevens-test.md) · [How this came up](offices.md)

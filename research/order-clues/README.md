@@ -1,5 +1,7 @@
 # When two names have the same number, which word comes next?
 
+**Follow-up to the name forecast.** A [published table](../formula-readings/seven-pairs.md) reads **مظلل ضار عظم** in three successive rows. It supplies exactly the earlier proposal for the middle word in the expected place, including both neighbors. We still need a direct image of the Báb’s commentary.
+
 17 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
 
 **Can one Tablet give distances to read in another?** [A jump of 361 returns to the same word](traverse.md) · [What the readers heard and what failed to repeat](traverse-evidence.md)
