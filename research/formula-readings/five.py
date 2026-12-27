@@ -51,7 +51,7 @@ def rules(s):
     return dict(small=n<=5,weight=n==5,mirror=mirror,mirror5=mirror and n==5,
                 lighter3=len(s)>=3 and n<5,literal=len(s)==5,
                 literal5=len(s)==5 and n==5,inside=len(s)==5 and inside,
-                shortest=len(s)==3 and s[1]=='ا' and s[0]==s[-1] and s[0]=='ب')
+                literal_bab=s=='باب')
 
 
 def assess(rows,kind,mode):
@@ -62,11 +62,10 @@ def assess(rows,kind,mode):
         if w.startswith('ال') and len(w)>2:art[w]+=1
     res=[];sites=[]
     for cut in (0,1):
-        terms=Counter();one={};freq=Counter()
+        terms=Counter();one={}
         for w in ctr:
             z=w[2:] if cut and w in art else w
             terms[z]+=ctr[w];one.setdefault(z,w)
-            if z=='باب':freq[w]+=ctr[w]
         classes=defaultdict(list)
         for s in terms:
             for k,v in rules(s).items():
@@ -90,6 +89,9 @@ def main(path,raw,out):
     assert hashlib.sha256(path.read_bytes()).hexdigest()==QSUM
     q=json.loads(path.read_text())
     results=[];allrows=[]
+    sites=[dict(verse=loc.rsplit('.',1)[0],position=loc.rsplit('.',1)[1],
+                spelling=x,form=w,weight=abjad(w))for w,loc,x in qwords(q,'plain')if abjad(w)<=5]
+    write(out/'five-sites.csv',sites)
     for m in MODE:
         r,s=assess(qwords(q,m),'Q',m)
         results+=r;allrows+=s
