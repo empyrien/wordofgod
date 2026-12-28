@@ -1,0 +1,66 @@
+"""Recreate source selections, control tables and packet digests without any model calls."""
+
+import argparse
+import shutil
+import subprocess
+import sys
+from filecmp import cmp
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SAVED = ROOT / "data"
+
+
+def run(raw, destination):
+    if not raw.is_dir() or not (raw / "forms.tsv").is_file():
+        raise ValueError("Supply the prepared inventory directory")
+    destination.mkdir(parents=True, exist_ok=False)
+    out, private = destination / "data", destination / "packets"
+    out.mkdir()
+    private.mkdir()
+    inputs = [
+        p
+        for p in SAVED.glob("*.csv")
+        if p.name.endswith(("-proposals.csv", "-grades.csv", "-sessions.csv"))
+    ]
+    for file in inputs:
+        shutil.copyfile(file, out / file.name)
+
+    def job(name, *args):
+        print("Checking", name, flush=True)
+        subprocess.run([sys.executable, "-B", str(ROOT / (name + ".py")), *args], check=True)
+
+    job("sample_texts", raw, out, private)
+    for group in ("A", "B"):
+        job("edits", raw, out, private, group)
+    job("persian_pairs", raw, out, private)
+    job("persian_pairs", "report", out)
+    job("fold_edit", raw, out, private)
+    job("fold", raw, out, private)
+    job("residue", raw, out, private)
+    job("residue", "editor", raw, out)
+    job("earlier", raw, out)
+    job("edges", raw, out, private)
+    job("patterns", raw, out)
+    job("conditional", raw, out)
+    job("comparisons", out)
+    job("extend", "choose", out)
+    job("extend", raw, out, private)
+    job("audit_positions", raw, out)
+    job("verify", raw, out, private)
+    expected = {p.name for p in SAVED.glob("*.csv")}
+    actual = {p.name for p in out.glob("*.csv")}
+    changed = {s for s in expected & actual if not cmp(SAVED / s, out / s, shallow=False)}
+    bad = sorted(changed | (actual ^ expected))
+    if bad:
+        raise ValueError("Mismatch in " + ", ".join(bad))
+    print("Verified", len(actual), "tables including", len(inputs), "observation tables")
+    print("Local reading packets at", private)
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser()
+    cli.add_argument("raw", type=Path)
+    cli.add_argument("destination", type=Path)
+    opts = cli.parse_args()
+    run(opts.raw, opts.destination)
