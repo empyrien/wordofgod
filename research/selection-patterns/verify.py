@@ -90,7 +90,7 @@ def run(raw, out, private):
             assert min(pos) >= 1 and len(set(pos)) == len(pos)
             assert tag(" ".join(sources[pin][2][i - 1] for i in pos)) == r["sha256"]
             arm = r["arm"]
-            if arm not in ("random", "scramble", "scrambled"):
+            if arm not in ("random", "scramble", "scrambled", "reverse"):
                 assert pos == tuple(sorted(pos))
             if arm == "prose":
                 assert pos == tuple(range(pos[0], pos[0] + len(pos)))
@@ -104,7 +104,7 @@ def run(raw, out, private):
             words = tuple(sources[pin][1][i - 1] for i in pos)
             edges = [i for i in range(1, len(pos)) if pos[i] != pos[i - 1] + 1]
             targets.append((ident, words, edges))
-        for name in ("random", "scramble", "scrambled"):
+        for name in ("random", "scramble", "scrambled", "reverse"):
             paired(rows, gradebase(stage), name)
         for arm, card in sorted(arms.items()):
             tally = Counter(q["low"] for q in card)
