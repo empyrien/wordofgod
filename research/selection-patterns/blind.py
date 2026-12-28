@@ -15,7 +15,7 @@ For each ID give one plain tab-separated line with four fields: ID, digit, a bri
 
 
 def rubric(study):
-    return CHALLENGE if study == "choices" else RUBRIC
+    return CHALLENGE if study in ("choices", "fourth") else RUBRIC
 
 
 def string(seq):
