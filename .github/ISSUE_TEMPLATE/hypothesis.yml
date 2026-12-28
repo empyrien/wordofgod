@@ -10,10 +10,10 @@ body:
     validations:
       required: true
   - type: textarea
-    id: prediction
+    id: procedure
     attributes:
-      label: How does the rule work, and what would count as success?
-      description: Describe how the inputs produce the output, including start, order, choices and stopping point. No visible pattern or particular method is required. For unknown text, leave the words open. How will you tell whether the words express a connected thought in Arabic or Persian and whether it continues? See READING.md.
+      label: What will this procedure produce?
+      description: Give the units, order, choices, start and stopping point. For new text, leave the words and meaning open. How will you extract Arabic or Persian and assess the joins and continuation without an answer key? A known-word prediction can only calibrate this search. See READING.md.
     validations:
       required: true
   - type: textarea

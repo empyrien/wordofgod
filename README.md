@@ -1,5 +1,7 @@
 # Word of God
 
+**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+
 **Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
 Can a reproducible procedure recover a previously unknown, intelligible passage from the Arabic or Persian Writings of the Báb and Bahá’u’lláh? We test different ways of reading and ask [what the words actually say](READING.md#what-does-it-say). A numerical or visual symmetry alone cannot answer that question.

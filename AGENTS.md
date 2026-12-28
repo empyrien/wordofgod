@@ -1,5 +1,7 @@
 # Word of God research
 
+**Standing rule for the search for new text.** Extract first. Do not make predicting known words the objective, the success measure or the default next experiment. Would the study still produce a passage for readers to judge if there were no answer key? If not, redesign it before proceeding. Use word prediction only as a separately labelled calibration or when specifically requested. After calibration return to extraction. Apply this rule to collaborators and handoffs. [Full protocol](READING.md#before-choosing-an-experiment)
+
 **Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
 For an existing checkout on `main`, run `git fetch origin refs/heads/research/order-clues` and read `git show FETCH_HEAD:START_HERE.md` before choosing a study. Preserve the current worktree and follow the setup guide in a new worktree.

@@ -2,6 +2,19 @@
 
 **When looking for previously unknown language, leave the words and the subject open.** Fix how to read, then ask whether the result makes sense in Arabic or Persian. A recognizable sentence can be a discovery even if no one anticipated a single word. A correct guess about a familiar formula can be useful even if it reveals no new text. Keep those two results separate.
 
+## Before choosing an experiment
+
+**Can this procedure yield intelligible Arabic or Persian that we did not specify beforehand?** This is the standing decision rule for the search for new text. It applies when planning, delegating, resuming and choosing the next experiment.
+
+1. **Write down what the reader will receive.** Name the source units and the fixed procedure that will produce an uninterrupted sequence in the original script. Leave the words, subject and intended meaning open. If the only possible result is a score for guessing an existing word, name, order, missing line or translation, redesign the experiment.
+2. **Judge the sequence itself.** Before opening the output, say how you will test grammar and a specific connected meaning, including across newly joined words. Allow a fragment with open edges. Keep the original order and all the awkward words. Reserve the next stretch and apply the same rule without repairs.
+3. **Give chance the same opportunities.** Blind readers to origin and conditions. Compare against reordered versions of the same words, matched alternative selections and genuine prose. Preserve every attempt and account for selection. Check quotations, common formulas and copied spans before calling a reading new.
+4. **Report the language first.** State what, if anything, could be read, how far it continued and how the controls did. If nothing held together, record the failure and choose a different extraction or a justified replication. Never replace a failed reading with a successful word prediction.
+
+A known answer can check a reader, transcription or tool. Label that check **calibration**, state what it checks and return to the planned extraction. It earns no credit toward discovering a passage. A separately requested prediction or documentary study can stand on its own. Evidence of readable language, unfamiliar wording, a new idea, intent and religious authority are separate questions.
+
+**Plan in one sentence.** “We will use ___ to extract ___ in order, keep ___ unseen, compare it blindly with ___, and stop if ___.” If a collaborator is reading blind, send only the shuffled packet and neutral scoring instructions.
+
 ## What does it say?
 
 For the search for new guidance, prioritize experiments that can actually produce a passage. A perfect symmetry in numbers, words or shapes can be studied as composition. By itself it tells us nothing about the content of a proposed message. Pursue such a clue here only when it specifies how to read.
