@@ -14,6 +14,7 @@ from residue import cuts, positions as residue_positions, sums
 from audit_positions import instruction as independent
 from extend import control_sets
 from lengths import search, summarize
+from address import edges as new_edges, grades as new_grades, score as new_score
 from fold import counterpart, score
 from fold_edit import positions, codes
 from patterns import small, shortcode
@@ -169,6 +170,21 @@ class TestReadings(unittest.TestCase):
         rows = list(summarize(spec, spec[::-1], hist))
         self.assertEqual(rows[-1][1:3], [1, 0])
         self.assertEqual(rows[-1][3:], [1799, 0, 1799, 0])
+
+    def test_new_edges(self):
+        start = ((1, 2), (1, 2), (3, 2))
+        extra = ((2, 1), (2, 1), (2, 3))
+        self.assertEqual(new_edges(start + extra), (6, 7, 8))
+        dest = tuple(range(1, 50))
+        r = expand(start + extra)
+        self.assertEqual(new_score(r, (6, 7, 8), ({r[5:7]}, {r[5:8]})), 3)
+        two = set(zip(r, r[1:]))
+        three = set(zip(r, r[1:], r[2:]))
+        a, b = new_grades(dest, start, extra, (two, three))
+        self.assertEqual(a[0], 9)
+        self.assertEqual(a[2], a[0])
+        self.assertGreater(a[0], a[5])
+        self.assertLess(b[0], a[0])
 
     def test_constant_order(self):
         must, jobs, seen = design(
