@@ -73,6 +73,7 @@ def run(raw, destination):
     job("columns", "extend", raw, out, private)
     job("conditional", raw, out)
     job("comparisons", out)
+    job("specificity", out)
     job("extend", "choose", out)
     job("extend", raw, out, private)
     job("audit_positions", raw, out)
