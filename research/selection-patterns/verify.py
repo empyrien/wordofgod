@@ -5,12 +5,13 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from blind import nums, results, RUBRIC
+from blind import nums, results, rubric
 from sample_texts import source_map, table, tag, write
 from overlaps import measure
 
 
 def audit_packet(out, private, name):
+    instructions = rubric(name)
     keys = table(out, name + "-key")
     cards = {r["id"]: r["text"] for r in table(private, name + "-local")}
     assert len(keys) == len(cards) == len({r["id"] for r in keys})
@@ -29,10 +30,10 @@ def audit_packet(out, private, name):
     expected = {}
     for packet, t in tasks.items():
         text = (private / (packet + ".txt")).read_text()
-        assert text.startswith(RUBRIC + "\n")
+        assert text.startswith(instructions + "\n")
         assert tag(text) == t["sha256"] == sessions[packet]["prompt"]
         ids = []
-        for line in text.removeprefix(RUBRIC + "\n").splitlines():
+        for line in text.removeprefix(instructions + "\n").splitlines():
             code, shown = line.split(" ", 1)
             ids.append(code)
             assert cards[code] == shown
@@ -55,9 +56,9 @@ def audit_packet(out, private, name):
     for extra in sessions.keys() - tasks.keys():
         assert extra.endswith("-extra")
         base = extra.removesuffix("-extra")
-        original = (private / (base + ".txt")).read_text().removeprefix(RUBRIC + "\n")
+        original = (private / (base + ".txt")).read_text().removeprefix(instructions + "\n")
         lines = [x for x in original.splitlines() if x.split(" ", 1)[0] in batches[extra]]
-        assert tag(RUBRIC + "\n" + "\n".join(lines) + "\n") == sessions[extra]["prompt"]
+        assert tag(instructions + "\n" + "\n".join(lines) + "\n") == sessions[extra]["prompt"]
     return list(results(out, name).values())
 
 

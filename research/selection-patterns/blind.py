@@ -10,6 +10,14 @@ RUBRIC = (
 )
 
 
+CHALLENGE = """Act as a rigorous philologist of classical and nineteenth-century literary Arabic. These are anonymous excerpts and exercises. Do not assume any passage was edited. No tools. Do all the words as written, in order, carry one coherent thought through the interior? Missing context at the two outside edges is allowed. Do not silently restore words or supply a missing link. Distinguish legitimate ellipsis or personification from a strained repair. Test pronoun reference and agreement, verbal government and what is actually asserted. An unusual construction need not be wrong.
+For each ID give one plain tab-separated line with four fields: ID, digit, a brief literal English account including what the closing words actually assert, and the most serious internal grammatical difficulty or strongest link, quoting two to four of its Arabic words and explaining it. Mark any phrase you recognize. Grade 0 for nothing connected, 1 for isolated fragments or a formula, 2 for a strong stretch with a doubtful internal relation, 3 only for a defensible unbroken reading of the whole sequence. Up to 75 words per row. No preface or table."""
+
+
+def rubric(study):
+    return CHALLENGE if study == "choices" else RUBRIC
+
+
 def string(seq):
     return " ".join(map(str, seq))
 
@@ -53,7 +61,7 @@ def pack(raw, out, private, study, trials, maxrows=10, texts=None):
         for panel in (1, 2):
             mixed = sorted(cards, key=lambda v: tag(f"masked/{study}/{panel}/{v[0]}"))
             packet = f"{study}-{j:02}-{panel}"
-            body = RUBRIC + "\n" + "".join(f"{key} {s}\n" for key, s in mixed)
+            body = rubric(study) + "\n" + "".join(f"{key} {s}\n" for key, s in mixed)
             (private / (packet + ".txt")).write_text(body, encoding="utf-8")
             tasks.append([packet, j, panel, len(cards), tag(body)])
     assert len({r[0] for r in rows}) == len(rows)
