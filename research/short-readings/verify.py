@@ -32,6 +32,16 @@ def run(raw, out, private, names=("places",), grades=True):
                 assert seq != items["main", side][1] and sorted(seq) == items["main", side][1]
             if k == "prose":
                 assert seq == [(seq[0][0], seq[0][1] + i) for i in range(len(seq))]
+    same = defaultdict(list)
+    for key, (stage, row, idx) in rows.items():
+        same[stage.endswith("Long"), row["sha256"]].append((key, row["group"], row["kind"]))
+    repeated = []
+    for (long, sha), matches in sorted(same.items()):
+        if len(matches) < 2:
+            continue
+        for key, group, kind in sorted(matches):
+            repeated.append(["full" if long else "opening", sha, len(matches), key, group, kind])
+    write(out, "repeated-displays", "stage sha256 copies id group arm", repeated)
     if not grades:
         return
     labels = verify_grades(out, private, rows, stages)
