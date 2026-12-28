@@ -16,6 +16,8 @@ from extend import control_sets
 from lengths import search, summarize
 from columns import amount, step, reverse
 from variants import openings, revise
+from switch_fit import apply, constraints, infer, bestscore, calibration, valid, cell, states
+from switch_read import moves, forced
 from address import edges as new_edges, grades as new_grades, score as new_score
 from fold import counterpart, score
 from fold_edit import positions, codes
@@ -213,6 +215,33 @@ class TestReadings(unittest.TestCase):
         for _ in range(200):
             vals = [rng.randint(1, 990) for i in range(19)]
             self.assertEqual(sorted(openings(vals)), cuts(vals))
+
+    def test_state_switch(self):
+        r = tuple(states((19, 1, 1, 17, 19, 1, 2, 10, -1)))
+        self.assertEqual(r, (0, 1, 2, 0, 0, 1, 3, 13))
+        # Omit through zero, leave at two.
+        route = ((1, 2),)
+        req = infer(r, route)
+        self.assertTrue(valid(req))
+        self.assertEqual(req, (cell(0, 0) | cell(2, 1), cell(1, 1)))
+        self.assertEqual(moves(r, req[0]), route)
+        self.assertEqual(forced(r, route, req, 3), (5, 1, 1, 1))
+        impossible = infer((0, 1, 2, 0, 0, 1, 3, 13), ((1, 2), (2, 1)))
+        self.assertFalse(valid(impossible))
+        self.assertEqual(bestscore([("a", req), ("b", req), ("b", req), ("c", impossible)]), 2)
+        self.assertEqual(calibration(r)[:4], [8, 6, 32, 2])
+
+    def test_invert(self):
+        rng = Random(803)
+        for n in (8, 38, 60):
+            for i in range(50):
+                residues = tuple(rng.randrange(19) for _ in range(n))
+                flip = rng.randrange(2**38)
+                steps = tuple(apply(residues, flip))
+                on, off = constraints(residues, tuple(t[0] for t in steps), steps[-1][1])
+                self.assertEqual(on & off, 0)
+                self.assertEqual(tuple(apply(residues, on)), steps)
+                self.assertEqual(tuple(apply(residues, ((1 << 38) - 1) ^ off)), steps)
 
     def test_constant_order(self):
         must, jobs, seen = design(

@@ -12,6 +12,8 @@ STAGES = {
     "Next": (
         "furthershort",
         "columnshort",
+        "ownshort",
+        "freeshort",
         "deepshort",
         "bestshort",
         "omitshort",
@@ -23,6 +25,8 @@ STAGES = {
     "Long": (
         "furtherlong",
         "columnlong",
+        "ownlong",
+        "freelong",
         "deeplong",
         "bestlong",
         "omitlong",
