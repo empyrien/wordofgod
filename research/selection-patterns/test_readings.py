@@ -8,6 +8,8 @@ from random import Random
 
 from conditional import combination, design, draw, hit_score
 from edits import expand, key, measure, orbit, pairs
+from extend import control_sets
+from fold import counterpart, score
 from fold_edit import positions, codes
 from patterns import small, shortcode
 from persian_pairs import route
@@ -88,6 +90,29 @@ class TestReadings(unittest.TestCase):
         self.assertEqual(set(observed), set(exact))
         for events, n in exact.items():
             self.assertAlmostEqual(observed[events] / 10000, n / 24, delta=0.02)
+
+    def test_extension(self):
+        initial = ((8, 3), (1, 5), (8, 4))
+        added = ((9, 5), (4, 2), (7, 1), (3, 3), (6, 5), (5, 6))
+        short = control_sets("unit", initial, added[:3])
+        full = control_sets("unit", initial, added)
+        for arm, row in full.items():
+            self.assertEqual(len(row), 34)
+            self.assertEqual(row[:20], short[arm])
+            self.assertEqual(len(row), len(set(row)))
+            if arm != "prose":
+                self.assertEqual(row[:12], expand(initial))
+        self.assertNotEqual(full["main"], full["reordered"])
+        self.assertEqual(full["main"][-1], full["reordered"][-1])
+        self.assertEqual(sorted(full["scrambled"]), list(full["main"]))
+        self.assertEqual(full["append"][12], 30)
+        self.assertEqual(full["prose"], tuple(range(9, 43)))
+
+    def test_reflection(self):
+        self.assertEqual(counterpart((1, 8, 15), 24, "mirror"), (10, 17, 24))
+        self.assertEqual(score(24, [((1, 8, 15), (10, 17, 24))]), (0, 3))
+        self.assertEqual(score(24, [((1, 8, 15), (1, 8, 15))]), (3, 0))
+        self.assertEqual(score(24, [((1, 8, 15), (2, 9, 16))], -1), (3, 0))
 
     def test_constant_order(self):
         must, jobs, seen = design(
