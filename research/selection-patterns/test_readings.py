@@ -8,6 +8,10 @@ from random import Random
 
 from conditional import combination, design, draw, hit_score
 from edits import expand, key, measure, orbit, pairs
+from earlier import segments
+from edges import letters, reads
+from residue import cuts, positions as residue_positions, sums
+from audit_positions import instruction as independent
 from extend import control_sets
 from fold import counterpart, score
 from fold_edit import positions, codes
@@ -113,6 +117,34 @@ class TestReadings(unittest.TestCase):
         self.assertEqual(score(24, [((1, 8, 15), (10, 17, 24))]), (0, 3))
         self.assertEqual(score(24, [((1, 8, 15), (1, 8, 15))]), (3, 0))
         self.assertEqual(score(24, [((1, 8, 15), (2, 9, 16))], -1), (3, 0))
+
+    def test_letter_order(self):
+        self.assertEqual(letters("الله"), (1, 5))
+        self.assertEqual(letters("صمد"), (90, 4))
+        self.assertEqual(letters("ل"), (30, 30))
+        self.assertEqual(reads((4, 8, 3, 10, 1, 1), 15), (4, 8, 3))
+        self.assertEqual(reads((5, 0, 1), 100), (5,))
+        self.assertEqual(independent("اللّه"), (3, 4))
+        self.assertEqual(independent("صمد"), (8, 3))
+
+    def test_maximal_spans(self):
+        self.assertEqual(segments((1, 2, 5, 8, 9)), ((0, 2), (2, 1), (2, 2)))
+        self.assertEqual(segments((4, 5, 6)), ((3, 3),))
+
+    def test_unique_cuts(self):
+        self.assertEqual(cuts([1] * 19), [])
+        # One exact deletion in the center, with an independent spelling of the margins.
+        q = [1] * 19
+        q[5:7] = [10, 9]
+        self.assertEqual(cuts(q), [(5, 7, 19)])
+        self.assertEqual(len(cuts([19] * 19)), 45)
+        blocks = [(5, 7, 19)] * 3
+        self.assertEqual(len(residue_positions(blocks, 0)), 51)
+        for shift in (-1, 0, 1):
+            pos = residue_positions(blocks, shift)
+            self.assertEqual((pos[0], pos[-1]), (1, 57))
+            self.assertTrue(all(i + shift not in pos for i in (6, 7, 25, 26, 44, 45)))
+        self.assertEqual(sums(q, ((1, 4), (2, 3), (3, 2))), (1, 19, 3))
 
     def test_constant_order(self):
         must, jobs, seen = design(
