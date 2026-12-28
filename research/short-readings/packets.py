@@ -13,7 +13,7 @@ from temple import make as addresses
 
 
 def extended(raw, rows):
-    texts = source_map(raw, {q["main"][0] for q in rows.values()})
+    texts = source_map(raw, {triple[0] for q in rows.values() for triple in q.values()})
     for g, v in sorted(rows.items()):
         p, z, k = v["main"]
         a = min(z[0], len(texts[p][2]) - len(z) + 1)
@@ -22,13 +22,13 @@ def extended(raw, rows):
         order = [
             q for j, q in sorted(enumerate(z), key=lambda b: (b[0] >= k, tag(f"perm/{g}/{b[0]}")))
         ]
-        v["random"] = (p, order, k)
+        v.setdefault("random", (p, order, k))
     return texts
 
 
-def prepare(raw, rows, out, private, name):
+def prepare(raw, rows, out, private, name, min_packets=1):
     texts = extended(raw, rows)
-    n = max(len(a) for a in rows.values())
+    n = max(min_packets, max(len(a) for a in rows.values()))
     # One alternative of a given trial per packet. Deal shorter trials to the least loaded packets.
     groups = defaultdict(list)
     for g, v in sorted(rows.items(), key=lambda r: (-len(r[1]), tag("group/" + r[0]))):
