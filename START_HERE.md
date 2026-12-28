@@ -1,5 +1,7 @@
 # Contributing to Word of God
 
+**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+
 We study how letters, numbers and visual arrangements work in the Arabic and Persian Writings of the Báb and Bahá’u’lláh. **Can a rule supported by the text recover a previously unknown, intelligible passage in its original order?** So far we have documented deliberate structures and recovered some attested readings. No result has established a hidden message.
 
 [Ranked findings](research/landscape/README.md) · [One line per series](research/landscape/map.md) · [Plans](research/landscape/plans.md) · [Reading protocol](READING.md) · [What counts as a breakthrough](research/continuation/README.md#threshold-for-a-major-breakthrough)
@@ -66,12 +68,14 @@ For other studies, start in their own README. [Source guide](research/partial-in
 
 ## Choose one contribution
 
+For the main search, start with extraction. The other tasks below support replication and source verification. Keep them separate from evidence of a new reading.
+
 | If you can… | Start here | What to deliver |
 |---|---|---|
+| Extract a new reading | [Reading protocol](READING.md#before-choosing-an-experiment) and [pitfalls](research/pitfalls.md) | Commit the procedure first. Supply the whole sequence, blind comparisons, source overlap and a fresh continuation. Explain the joins or record where the sense breaks. |
 | Work entirely offline | [Four repeated totals](research/seven-meets-eight/README.md) and [the 320 proposal](research/forty-and-eight/README.md) | Reconstruct the runs directly from [the numerals](research/abjad-weights/table.json) and [the cells](research/seven-meets-eight/cells.csv). Compare numeral and name readings separately, including disagreements. Label this a replication. |
 | Locate an original leaf | [Browne’s BBF. 3, item 18, f. 84b](research/the-third-clause/README.md) | Establish its identity and obtain a transcription from someone unaware of the two predicted words. Cite the leaf and line. Record illegibility or lack of access explicitly. |
 | Check a different manuscript | [Niʿma prayer](research/verse-spans/witnesses.md#an-outstanding-prayer-comparison) or [chapter 101 of the commentary on Joseph](research/parallel-tablets/skips.md) | Check prior exposure and descent first. Reserve a distinct copy for an independent transcription before showing the reader the forecast. |
-| Test a new extraction rule | [Reading protocol](READING.md) and [pitfalls](research/pitfalls.md) | Specify what would distinguish coherent language from chance. Commit a plan before opening the comparison material. Preserve the complete output and controls. |
 
 ## Protect the evidence
 

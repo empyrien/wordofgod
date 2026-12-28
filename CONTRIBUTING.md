@@ -1,5 +1,7 @@
 # Contributing to Word of God
 
+**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+
 **Contributing research?** [Start here](START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
 Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
@@ -12,7 +14,7 @@ To propose a cross-author cipher, identify the Báb’s passage that supplies th
 
 Search the [issues](https://github.com/empyrien/wordofgod/issues) and the [published record index](https://www.empyrien.com/wordofgod/records/index.json) to find related work. Choose a [hypothesis, replication, or correction form](https://github.com/empyrien/wordofgod/issues/new/choose) to start a discussion. An account is required to submit on GitHub. Anyone can read the site, the evidence, and public discussions.
 
-For a prediction, identify the unit of analysis and what counts as a hit before inspecting a fresh passage or manuscript. If you have already seen the pattern, document that and propose a new test. Include the author's name, original language and edition, the passage number or shelfmark, the spelling convention, and any exclusions. For a grid, include its dimensions, orientation, starting point, and reading order. Explain what outcome would count against your reading.
+For a separate calibration or an explicitly requested prediction, identify the unit of analysis and what counts as a hit before inspecting a fresh passage or manuscript. If you have already seen the pattern, document that and propose a new test. Include the author's name, original language and edition, the passage number or shelfmark, the spelling convention, and any exclusions. For a grid, include its dimensions, orientation, starting point, and reading order. Explain what outcome would count against your reading.
 
 A replication should reference the earlier claim, record the expected and observed result, and explain differences in normalization, source selection or transcription. Include negative results and uncertainty about damaged or faint writing. A correction can be as small as identifying a misread letter on a particular folio.
 
