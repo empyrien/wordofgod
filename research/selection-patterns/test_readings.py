@@ -1,0 +1,102 @@
+"""Small independent checks. No private texts or model required."""
+
+import unittest
+from collections import Counter
+from fractions import Fraction
+from itertools import permutations, product
+from random import Random
+
+from conditional import combination, design, draw, hit_score
+from edits import expand, key, measure, orbit, pairs
+from fold_edit import positions, codes
+from patterns import small, shortcode
+from persian_pairs import route
+
+
+class TestReadings(unittest.TestCase):
+    def test_digits(self):
+        for value, want in [(0, 0), (66, 3), (134, 8), (361, 1), (18, 9), (1, 1), (95, 5), (19, 1)]:
+            self.assertEqual(small(value), want)
+        self.assertEqual(shortcode(9, 7), 97)
+        for gap, width in ((0, 5), (10, 5), (2, 1), (2, 8)):
+            self.assertEqual(shortcode(gap, width), 0)
+
+    def test_preserve(self):
+        answer = ((8, 3), (1, 5), (8, 4))
+        self.assertEqual(measure((9, 11, 13, 17, 26, 29)), ("ok", answer))
+        self.assertEqual(pairs(key(answer)), answer)
+        self.assertEqual(expand(answer), (9, 10, 11, 13, 14, 15, 16, 17, 26, 27, 28, 29))
+        self.assertEqual(len(orbit(answer)), 18)
+        for o in orbit(answer):
+            self.assertEqual(len(expand(o)), 12)
+            self.assertEqual(expand(o)[-1], 29)
+            self.assertEqual(
+                tuple(sorted(x) for x in zip(*o)), tuple(sorted(x) for x in zip(*answer))
+            )
+
+    def test_rejections(self):
+        for result, idx in [
+            ("missing", ()),
+            ("gap", (1, 4, 12, 17, 24, 31)),
+            ("gap", (2, 6, 17, 23, 31, 34)),
+            ("short", (10, 12, 20, 22, 29, 32)),
+            ("width", (2, 9, 15, 20, 26, 31)),
+            ("end", (3, 7, 10, 14, 19, 25)),
+            ("end", (10, 16, 26, 32, 38, 40)),
+        ]:
+            self.assertEqual(measure(idx)[0], result)
+
+    def test_pair(self):
+        lens = [3, 2, 1, 9, 2, 2, 1, 2, 4] + [1] * 60
+        pos, gaps = route(lens)
+        self.assertEqual(pos[:6], (1, 2, 8, 9, 16, 17))
+        self.assertEqual(gaps[:2], (5, 6))
+        b, check = route([4] * 100, gaps)
+        self.assertEqual((pos, gaps), (b, check))
+        self.assertLess(len(route(lens[:19])[0]), 14)
+
+    def test_labels(self):
+        for size in (60, 61, 106, 139):
+            a, b = positions(size)
+            self.assertEqual(a[0], 6)
+            self.assertEqual(b[-1], size - 5)
+            self.assertEqual(len(a), len(b))
+            self.assertEqual(set(a) & set(b), set())
+            self.assertTrue(all(i + j == size + 1 for i, j in zip(a, b[::-1])))
+            tags = codes("H33", len(a) * 2, 2)
+            self.assertEqual(len(set(tags)), 2 * len(a))
+
+    def test_target_weight(self):
+        pool = [("a", 1, (2, 3)), ("a", 2, (1, 3)), ("b", 1, (2,))]
+        weights, den = combination(pool)
+        self.assertEqual(sum(weights.values()), 0)
+        self.assertEqual(Fraction(hit_score({1}, weights), den), Fraction(5, 8))
+        self.assertEqual(Fraction(hit_score({3}, weights), den), Fraction(-1, 4))
+
+    def test_condition(self):
+        sample = [(1, 2), (3, 2), (1, 0), (1, 4)]
+        requested = set(product([1, 3], [5], [2, 4]))
+        must, jobs, seen = design([(5, sample)], requested)
+        self.assertEqual(must, {(1, 5, 2)})
+        self.assertEqual(seen, {(1, 5, 2), (3, 5, 2), (1, 5, 4)})
+        exact = Counter()
+        for perm in permutations([b for a, b in sample]):
+            v = frozenset({(a, 5, y) for (a, _), y in zip(sample, perm)} & requested)
+            exact[v] += 1
+        rng = Random(1)
+        observed = Counter(frozenset(draw(must, jobs, rng)) for _ in range(10000))
+        self.assertEqual(set(observed), set(exact))
+        for events, n in exact.items():
+            self.assertAlmostEqual(observed[events] / 10000, n / 24, delta=0.02)
+
+    def test_constant_order(self):
+        must, jobs, seen = design(
+            [(6, [(1, 3), (2, 3), (1, 3)])], {(1, 6, 3), (2, 6, 3), (9, 6, 3)}
+        )
+        self.assertEqual(must, {(1, 6, 3), (2, 6, 3)})
+        self.assertEqual(jobs, [])
+        self.assertEqual(must, seen)
+
+
+if __name__ == "__main__":
+    unittest.main()
