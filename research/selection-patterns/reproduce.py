@@ -48,6 +48,7 @@ def run(raw, destination):
     job("phrases", raw, out)
     job("uncertainty", out)
     job("unit_read", raw, out, private)
+    job("fragments", raw, out)
     job("phase_read", raw, out, private)
     job("residue", "editor", raw, out)
     job("earlier", raw, out)
