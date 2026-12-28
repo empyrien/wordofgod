@@ -20,6 +20,8 @@ from birdsong import decisions
 from phase import stats as phase_stats, unique as one_cut
 from nineteen import closure
 from fourth import retained
+from uncertainty import estimate, event, convolution
+from math import gcd
 from itertools import accumulate
 from switch_fit import apply, constraints, infer, bestscore, calibration, valid, cell, states
 from switch_read import moves, forced
@@ -264,6 +266,27 @@ class TestReadings(unittest.TestCase):
         atoms[7] = 19
         self.assertEqual(len(decisions(atoms * 4, 19)[0]), 4)
         self.assertEqual(len(decisions(atoms * 4, 38)[0]), 2)
+
+    def test_post_selection_bound(self):
+        columns = [(1463, 1463, 418), (836, 836, 837), (1672, 1672, 19), (1881, 1881, 1)]
+        events = event(columns)
+        mu, pairs = estimate(3, events)
+        hist = Counter()
+        for b, c, d in product(*(list(permutations(v)) for v in columns[1:])):
+            count = 0
+            for x, y, z, q in zip(columns[0], b, c, d):
+                unit = gcd(x, y)
+                count += int(unit >= 209 and x + y + z == unit * 19 and q % unit == 0)
+            hist[count] += 1
+        n = sum(hist.values())
+        self.assertEqual(mu * n, sum(k * v for k, v in hist.items()))
+        self.assertEqual(pairs * n, sum(k * (k - 1) * v // 2 for k, v in hist.items()))
+        self.assertLessEqual((mu - pairs) * n, n - hist[0])
+        self.assertGreaterEqual(mu * n, n - hist[0])
+        self.assertEqual(
+            convolution([Counter({(1, 1): 2, (0, 1): 1}), Counter({(1, 0): 3})]),
+            Counter({(2, 1): 6, (1, 1): 3}),
+        )
 
     def test_constant_order(self):
         must, jobs, seen = design(
