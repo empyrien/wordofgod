@@ -1,0 +1,7 @@
+# What the marks denote
+
+A later diagnostic, after seeing the raw and centered maxima. BH00169 has the most locally unusual ordering of all 5,320 opening comparisons. The first eight sites are all بهاء followed by الله, and the record contains a sender's framing material. The eight sites of the top immediate 361 example all use a single joined spelling. We counted the most common trigger spellings in all numerical groups. This follow-up records them and examines the dependence on spelling throughout.
+
+Check every trigger in each complete block. Report the full distribution of normalized triggering words for each number, the number of source works, the following word when uniform and the proportion ending in or containing a separately written hamza. In a sensitivity check count how many existing marks would **retain their value** under a rule omitting ء. Count exactly joined and two-word spellings of كلشيء and كل شيء in the same source paragraphs. Neither change licenses a different reading. Count every occurrence, separating these totals from the disjoint windows.
+
+On the highest-ranked openings, check how much of each first eight really differs. Include identical pieces and their order controls. Record the relative score of the unbroken source at the same location where available. Distinguish continuity of the selected text from the mere presence of a repeated word or letter. There will be no new tuning or choice of winner.
