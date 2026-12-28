@@ -157,7 +157,7 @@ def source_map(raw, ids):
     return contents
 
 
-def panels(cards, stage, count, private, out):
+def panels(cards, stage, count, private, out, rotate=False):
     # Separate any variants of the same opening so a reader cannot solve the puzzle by sorting them.
     public = []
     answers = []
@@ -165,9 +165,11 @@ def panels(cards, stage, count, private, out):
     grouped = defaultdict(list)
     for q in cards:
         grouped[q[0]].append(q)
-    for batch, qs in sorted(grouped.items()):
+    for serial, (batch, qs) in enumerate(sorted(grouped.items())):
         for deck, q in enumerate(sorted(qs, key=lambda s: tag(stage + batch + s[1]))):
             assert deck < count
+            if rotate:
+                deck = (deck + serial) % count
             _, condition, p, positions, v = q
             code = tag(f"packet/{stage}/{batch}/{condition}")[:8]
             text = " ".join(v)

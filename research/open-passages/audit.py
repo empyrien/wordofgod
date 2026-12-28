@@ -107,10 +107,11 @@ def summarize(data):
         ("actions", "after"),
         ("bridge", "full"),
         ("spacing", "extended"),
+        ("continuity", None),
     ]:
         stages = {}
         for stage in (first, last):
-            if not (data / (stage + "-key.csv")).is_file():
+            if not stage or not (data / (stage + "-key.csv")).is_file():
                 continue
             keys, groups = packet(data, stage)
             grades = read(data, stage + "-grades")
@@ -139,6 +140,18 @@ def summarize(data):
                     ]
                 )
             stages[stage] = groups, scores
+        if first == "continuity":
+            original = packet(data, "extra")[1]
+            count = Counter()
+            for work, items in groups.items():
+                seq, fwd = items["forward"]
+                original_seq, _ = original[work]["forward"]
+                prose, intact = items["prose"]
+                assert seq == original_seq and len(prose) == len(seq) and prose[0] == seq[0]
+                d = min(scores[fwd, j] for j in (1, 2)) - min(scores[intact, j] for j in (1, 2))
+                count[(d > 0) - (d < 0)] += 1
+            comparison.append([first, "forward", "prose", count[1], count[0], count[-1]])
+            continue
         if len(stages) != 2:
             continue
         earlier, u = stages[first]
@@ -185,7 +198,17 @@ def summarize(data):
 
 
 def checklist(data):
-    for k in ("open", "next", "persian", "extra", "bridge", "full", "spacing", "extended"):
+    for k in (
+        "open",
+        "next",
+        "persian",
+        "extra",
+        "bridge",
+        "full",
+        "spacing",
+        "extended",
+        "continuity",
+    ):
         packet(data, k)
     simple = read(data, "phases")
     sums = []
