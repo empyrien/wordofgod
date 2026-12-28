@@ -62,7 +62,7 @@ def packet(data, stage):
     for g, items in groups.items():
         assert len({keys[i]["packet"] for _, i in items.values()}) == len(items)
         for k in ("pieces", "words"):
-            if k in items:
+            if k in items and stage not in ("spacing", "extended"):
                 source = {
                     "open": "first",
                     "persian": "forward",
@@ -106,6 +106,7 @@ def summarize(data):
         ("persian", "extra"),
         ("actions", "after"),
         ("bridge", "full"),
+        ("spacing", "extended"),
     ]:
         stages = {}
         for stage in (first, last):
@@ -150,6 +151,8 @@ def summarize(data):
                 assert idx[: len(ix)] == ix
                 marks = (u[prev, 1], u[prev, 2], v[item, 1], v[item, 2])
                 paired.append([g, kind, prev, item, *marks, int(min(marks) == 3)])
+        if first == "spacing":
+            continue
         for stage, (groups, scores) in stages.items():
             primary = {"open": "first", "persian": "forward", "actions": "linked", "bridge": "19"}[
                 first
@@ -182,7 +185,7 @@ def summarize(data):
 
 
 def checklist(data):
-    for k in ("open", "next", "persian", "extra", "bridge", "full"):
+    for k in ("open", "next", "persian", "extra", "bridge", "full", "spacing", "extended"):
         packet(data, k)
     simple = read(data, "phases")
     sums = []

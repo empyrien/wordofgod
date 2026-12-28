@@ -11,7 +11,18 @@ from strips import records, source_map, tag, write
 
 def candidates(raw, data):
     rows = []
-    for part in ("open", "next", "persian", "extra", "actions", "after", "bridge", "full"):
+    for part in (
+        "open",
+        "next",
+        "persian",
+        "extra",
+        "actions",
+        "after",
+        "bridge",
+        "full",
+        "spacing",
+        "extended",
+    ):
         f = data / (part + "-key.csv")
         if not f.exists():
             continue
