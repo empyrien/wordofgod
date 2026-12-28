@@ -68,7 +68,7 @@ So for days 3 to 7 and 9 the register tells us whose name stands behind “that 
 | 8 | الأعز | the Fruit of Eternity (الثمرة الأزلية) | al-‘Azíz to the Fruit of Eternity |
 | 9 | الأجمل | al-‘Aẓím al-Akbar | “al-Jalíl” to al-‘Aẓím |
 
-The recipients agree on all seven days, for days 3 and 7 with the index, because the register itself could not be read there. One name differs. For ‘Aẓím the typed letter repeats «الجليل» where day 9’s «الأجمل» suggested «الجميل». A later [check of Princeton 3](../formula-readings/day-nine.md) found «الجليل» in both places.
+The recipients agree on all seven days, for days 3 and 7 with the index, because the register itself could not be read there. One name differs. For ‘Aẓím the typed letter repeats «الجليل» where day 9’s «الأجمل» suggested «الجميل». A later [check of Princeton 3](https://github.com/empyrien/wordofgod/blob/5e0c1828bb6733bfdef107e614e407a85935712c/research/formula-readings/day-nine.md) found «الجليل» in both places.
 
 **Day 6 remains disputed.** The edition’s editor takes the Tree of Bahá to be Ṭáhirih, while others take it to be Bahá’u’lláh. The letter speaks to the Tree in the feminine. “Tree” is itself feminine in Arabic, so this decides nothing.
 
@@ -98,7 +98,7 @@ It has been said that the Báb chose each day’s divine name to equal the recip
 
 ## What to check next
 
-1. Is the name for ‘Aẓím «الجميل»? *Since checked.* Two readers of [Princeton 3, f. 138r](../formula-readings/day-nine.md) read «الجليل».
+1. Is the name for ‘Aẓím «الجميل»? *Since checked.* Two readers of [Princeton 3, f. 138r](https://github.com/empyrien/wordofgod/blob/5e0c1828bb6733bfdef107e614e407a85935712c/research/formula-readings/day-nine.md) read «الجليل».
 2. A manuscript with day 8, 10, 13, 15 or 16, which the edition lacks. For day 8 the register predicts “that Letter” five times by night and day, the return of ‘Alí son of Ḥusayn, and an address to the Fruit of Eternity. This can be tested without any freedom of choice.
 3. Who are the Letters of days 11, 12 and 14? *Since tried:* blind readers [could not name them](../day-letters/README.md), and could not name the known figures of days 3 to 9 either.
 
