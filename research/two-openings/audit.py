@@ -31,21 +31,21 @@ def positions(row):
     return idx
 
 
-def rows(out):
+def rows(out, stages=STAGES):
     table = {}
-    for s in STAGES:
+    for s in stages:
         for r in read(out, s + "-key"):
             assert r["id"] not in table
             table[r["id"]] = s, r, positions(r)
     return table
 
 
-def verify_positions(raw, out, priv):
-    table = rows(out)
+def verify_positions(raw, out, priv, stages=STAGES):
+    table = rows(out, stages)
     src = source_map(raw, {p for _, _, seq in table.values() for p, i in seq})
     targets = []
     same = defaultdict(list)
-    for s in STAGES:
+    for s in stages:
         with (priv / (s + "-all.csv")).open() as h:
             import csv
 
@@ -77,7 +77,7 @@ def verify_positions(raw, out, priv):
     return table
 
 
-def verify_grades(out, priv, table):
+def verify_grades(out, priv, table, stages=STAGES):
     rubric = (
         (Path(__file__).resolve().parent.parent / "open-passages/continuation.txt")
         .read_text()
@@ -85,7 +85,7 @@ def verify_grades(out, priv, table):
     )
     seen = set()
     labels = defaultdict(dict)
-    for s in STAGES:
+    for s in stages:
         receipts = {r["review"]: r for r in read(out, s + "-sessions")}
         used = defaultdict(set)
         for r in read(out, s + "-grades"):
