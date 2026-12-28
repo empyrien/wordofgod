@@ -50,6 +50,7 @@ def run(raw, destination):
     job("uncertainty", out)
     job("unit_read", raw, out, private)
     job("fragments", raw, out)
+    job("long_pieces", raw, out, private)
     job("phase_read", raw, out, private)
     job("residue", "editor", raw, out)
     job("earlier", raw, out)
