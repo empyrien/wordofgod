@@ -71,7 +71,7 @@ def run(raw, out, private):
         tally[language] += 1
         group = "AB"[k // 8]
         arm = 0 if language == "ar" else 1
-        key = f"T{1+k+arm*16:02}"
+        key = f"T{1 + k + arm * 16:02}"
         entries.append([key, group, language, k // 4 + 1, pin, fam, j, start, length, digest])
     assert tally == Counter(ar=16, fa=16)
     src = source_map(raw, used_pins := {x[4] for x in entries})
@@ -89,10 +89,21 @@ def run(raw, out, private):
         (private / (name + ".txt")).write_text(text, encoding="utf-8")
         prompts.append((name, tag(text)))
     write(out, "editors", "packet prompt", prompts)
-    write(out, "targets", "id set lang packet pin family paragraph offset words priority", sorted(entries))
-    write(out, "eligible", "lang paragraphs records", [
-        (kind, counts[kind], len({x[2] for x in candidates if x[1] == kind})) for kind in ("ar", "fa")
-    ])
+    write(
+        out,
+        "targets",
+        "id set lang packet pin family paragraph offset words priority",
+        sorted(entries),
+    )
+    write(
+        out,
+        "eligible",
+        "lang paragraphs records",
+        [
+            (kind, counts[kind], len({x[2] for x in candidates if x[1] == kind}))
+            for kind in ("ar", "fa")
+        ],
+    )
     print(len(used), "records in", len(packets), "packets", counts)
 
 
