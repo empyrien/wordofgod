@@ -15,6 +15,7 @@ from audit_positions import instruction as independent
 from extend import control_sets
 from lengths import search, summarize
 from columns import amount, step, reverse
+from variants import openings, revise
 from address import edges as new_edges, grades as new_grades, score as new_score
 from fold import counterpart, score
 from fold_edit import positions, codes
@@ -200,6 +201,18 @@ class TestReadings(unittest.TestCase):
         for s in ["الله", "صمد", "واحد", "كلشيء"]:
             self.assertEqual(step(amount(s))[0], independent(s)[0])
             self.assertLessEqual(step(amount(s))[1], len(s))
+
+    def test_changes(self):
+        text = "ايهٴ و من و و".split()
+        self.assertEqual(
+            revise(text, [17, 6, 90, 6, 6], True, True),
+            ([0, 1, 3, 4], [1, 3, 4, 5], [16, 96, 6, 6]),
+        )
+        self.assertEqual(revise(["و", "و", "من"], [6, 6, 90], False, True), ([0], [3], [102]))
+        rng = Random(19)
+        for _ in range(200):
+            vals = [rng.randint(1, 990) for i in range(19)]
+            self.assertEqual(sorted(openings(vals)), cuts(vals))
 
     def test_constant_order(self):
         must, jobs, seen = design(

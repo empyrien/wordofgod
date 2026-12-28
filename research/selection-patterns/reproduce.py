@@ -38,6 +38,7 @@ def run(raw, destination):
     job("fold_edit", raw, out, private)
     job("fold", raw, out, private)
     job("residue", raw, out, private)
+    job("variants", raw, out)
     job("residue", "editor", raw, out)
     job("earlier", raw, out)
     job("edges", raw, out, private)
