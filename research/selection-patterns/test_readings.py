@@ -14,6 +14,7 @@ from residue import cuts, positions as residue_positions, sums
 from audit_positions import instruction as independent
 from extend import control_sets
 from lengths import search, summarize
+from columns import amount, step, reverse
 from address import edges as new_edges, grades as new_grades, score as new_score
 from fold import counterpart, score
 from fold_edit import positions, codes
@@ -185,6 +186,20 @@ class TestReadings(unittest.TestCase):
         self.assertEqual(a[2], a[0])
         self.assertGreater(a[0], a[5])
         self.assertLess(b[0], a[0])
+
+    def test_middle(self):
+        self.assertEqual((amount("الله"), amount("صمد"), amount("واحد")), (12, 17, 19))
+        self.assertEqual(amount("ھ"), 0)
+        self.assertEqual(step(0), (0, 0))
+        self.assertEqual(step(9), (9, 1))
+        self.assertEqual(step(10), (1, 2))
+        self.assertEqual(step(17), (8, 2))
+        self.assertEqual(step(19), (1, 3))
+        for i in range(1, 1001):
+            self.assertEqual(reverse([step(i)]), (i,))
+        for s in ["الله", "صمد", "واحد", "كلشيء"]:
+            self.assertEqual(step(amount(s))[0], independent(s)[0])
+            self.assertLessEqual(step(amount(s))[1], len(s))
 
     def test_constant_order(self):
         must, jobs, seen = design(

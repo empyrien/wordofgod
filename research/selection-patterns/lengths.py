@@ -107,5 +107,34 @@ def run(raw, out):
         assert hist[3][bytes(codes(pairs(r["pattern"])))] == int(r["hits"])
 
 
+def choose(out):
+    from blind import results
+    from extend import select
+
+    counts = {r["item"]: r["edit_hits"] for r in table(out, "five-prefixes") if r["k"] == "5"}
+    choices = table(out, "five-choices")
+    for r in choices:
+        r["hits"] = counts[r["item"]]
+    select(
+        out,
+        results(out, "five"),
+        table(out, "five-targets"),
+        table(out, "five-sources"),
+        choices,
+        "five-",
+    )
+
+
+def extend(raw, out, private):
+    from extend import follow
+
+    follow(raw, out, private, words(raw), table(out, "five-targets"), "five-", "deep")
+
+
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:3]))
+    if sys.argv[1] == "select":
+        choose(Path(sys.argv[2]))
+    elif sys.argv[1] == "extend":
+        extend(*map(Path, sys.argv[2:5]))
+    else:
+        run(*map(Path, sys.argv[1:3]))

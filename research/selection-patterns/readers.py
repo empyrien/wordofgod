@@ -9,8 +9,26 @@ from sample_texts import table, tag
 
 STAGES = {
     "Opening": ("openinga", "openingb", "five"),
-    "Next": ("furthershort", "bestshort", "foldshort", "pairshort", "edgeshort", "cutshort"),
-    "Long": ("furtherlong", "bestlong", "foldlong", "pairlong", "edgelong", "cutlong"),
+    "Next": (
+        "furthershort",
+        "columnshort",
+        "deepshort",
+        "bestshort",
+        "foldshort",
+        "pairshort",
+        "edgeshort",
+        "cutshort",
+    ),
+    "Long": (
+        "furtherlong",
+        "columnlong",
+        "deeplong",
+        "bestlong",
+        "foldlong",
+        "pairlong",
+        "edgelong",
+        "cutlong",
+    ),
 }
 NOTE = """# Reading sheet
 

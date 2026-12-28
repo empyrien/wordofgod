@@ -13,19 +13,27 @@ from sample_texts import source_map, table, tag, write
 def choose(out):
     """Uses only the saved readings and source triples. Never loads a text."""
     grade = {k: v for study in LABELS for k, v in results(out, study).items()}
+    select(out, grade, table(out, "targets"), table(out, "sources"), table(out, "matches"))
+
+
+def select(out, grade, targets, sources, matches, prefix="", distinct_family=False):
     hits = defaultdict(list)
-    for site in table(out, "sources"):
+    for site in sources:
         hits[site["pattern"]].append(site)
     by = defaultdict(list)
-    for match in table(out, "matches"):
+    for match in matches:
         t, edit = match["target"], match["item"]
         if int(match["hits"]) and grade[edit, "edit"]["pass"]:
             by[t].append((edit, match["edit"]))
     rows = []
     lost = []
-    for t in table(out, "targets"):
+    for t in targets:
         target = t["id"]
-        options = by[target]
+
+        def available(pattern):
+            return [s for s in hits[pattern] if not distinct_family or t["family"] != s["family"]]
+
+        options = [(e, p) for e, p in by[target] if available(p)]
         if not options:
             lost.append([target, "no approved exact match"])
             continue
@@ -34,8 +42,8 @@ def choose(out):
         def priority(s):
             return tag(f"continue/{item}/{s['pin']}/{s['first']}")
 
-        sources = hits[pattern]
-        site = min(sources, key=priority)
+        options_here = available(pattern)
+        site = min(options_here, key=priority)
         rows.append(
             [
                 target,
@@ -43,7 +51,7 @@ def choose(out):
                 item,
                 pattern,
                 len(options),
-                len(sources),
+                len(options_here),
                 site["pin"],
                 site["paragraph"],
                 site["first"],
@@ -53,11 +61,11 @@ def choose(out):
         )
     write(
         out,
-        "starts",
+        prefix + "starts",
         "target pin item pattern choices sources bb paragraph first shared priority",
         rows,
     )
-    write(out, "no-start", "target note", lost)
+    write(out, prefix + "no-start", "target note", lost)
     print("Selected", len(rows), "of", len(rows) + len(lost), "targets")
 
 
@@ -86,14 +94,17 @@ def control_sets(item, opening, extra):
 
 
 def run(raw, out, private):
-    starts = table(out, "starts")
+    follow(raw, out, private, words(raw), table(out, "targets"))
+
+
+def follow(raw, out, private, measured, inventory, prefix="", stage_prefix="further"):
+    starts = table(out, prefix + "starts")
     if not starts:
         return
-    targets = {q["id"]: q for q in table(out, "targets")}
-    measured = words(raw)
+    targets = {q["id"]: q for q in inventory}
     src = source_map(raw, {r[auth] for r in starts for auth in ("pin", "bb")})
     rows = []
-    stages = {"furthershort": [], "furtherlong": []}
+    stages = {stage_prefix + duration: [] for duration in ("short", "long")}
     for spec in starts:
         t, p, q, item = spec["target"], spec["pin"], spec["bb"], spec["item"]
         dest = targets[t]
@@ -102,13 +113,16 @@ def run(raw, out, private):
         ends, stream, _ = src[q]
         j = int(spec["paragraph"])
         k = int(spec["first"]) - 1
-        assert (0 if j == 1 else ends[j - 2]) <= k and k + 3 <= ends[j - 1]
-        counts = tuple(measured[w] for w in stream[k : min(k + 9, ends[j - 1])])
-        original = counts[:3]
+        size = len(pairs(spec["pattern"]))
+        assert size in (3, 5)
+        visible = 38 if size == 3 else 60
+        assert (0 if j == 1 else ends[j - 2]) <= k and k + size <= ends[j - 1]
+        counts = tuple(measured[w] for w in stream[k : min(k + size + 6, ends[j - 1])])
+        original = counts[:size]
         assert original == pairs(spec["pattern"])
-        assert min(expand(original)) > 1 and max(expand(original)) <= 38
-        for length, stage in ((3, "furthershort"), (6, "furtherlong")):
-            extra = counts[3 : length + 3]
+        assert min(expand(original)) > 1 and max(expand(original)) <= visible
+        for length, stage in ((3, stage_prefix + "short"), (6, stage_prefix + "long")):
+            extra = counts[size : length + size]
             reason = "available"
             fresh = last = kept = 0
             if len(extra) < length:
@@ -119,7 +133,7 @@ def run(raw, out, private):
                 pos = expand(original + extra)
                 last = pos[-1]
                 kept = len(pos)
-                fresh = sum(i > 38 for i in pos)
+                fresh = sum(i > visible for i in pos)
                 if last > n:
                     reason = "destination exhausted"
             if reason == "available":
@@ -129,7 +143,7 @@ def run(raw, out, private):
                     assert min(pos) >= 1 and max(pos) <= n
                     stages[stage].append((t, item, arm, p, tuple(off + i for i in pos)))
             rows.append([t, item, stage, key(extra), kept, last, fresh, reason])
-    write(out, "next", "target item stage extra words final beyond38 status", rows)
+    write(out, prefix + "next", "target item stage extra words final beyond_visible status", rows)
     print(Counter(r[-1] for r in rows))
     for study, trials in stages.items():
         if trials:
