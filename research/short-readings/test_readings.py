@@ -118,6 +118,60 @@ class TestReadings(unittest.TestCase):
                 ]
                 self.assertEqual(positions, list(map(int, k["positions"].split())))
 
+    def test_repeated_readings(self):
+        by_id = {}
+        counts = Counter()
+        for study in ("places", "marks", "trail", "gain"):
+            for step in ("Start", "Long"):
+                for r in read(D, study + step + "-key"):
+                    self.assertNotIn(r["id"], by_id)
+                    by_id[r["id"]] = r["sha256"]
+                    counts[step, r["sha256"]] += 1
+        self.assertEqual(len(by_id), 372)
+        self.assertEqual(Counter(step for step, digest in counts), {"Start": 174, "Long": 174})
+        groups = defaultdict(lambda: defaultdict(list))
+        seen = set()
+        for r in read(D, "outcomes"):
+            hashes = []
+            passes = []
+            for stage in ("start", "full"):
+                ident = r[stage + "_id"]
+                self.assertNotIn(ident, seen)
+                seen.add(ident)
+                hashes.append(by_id[ident])
+                passes.append(all(r[stage + "_panel" + p] == "3" for p in ("1", "2")))
+                self.assertEqual(int(r[stage + "_joint"]), passes[-1])
+            self.assertEqual(int(r["both"]), all(passes))
+            groups[r["arm"]][tuple(hashes)].append(all(passes))
+        self.assertEqual(seen, set(by_id))
+        for arm, expected in [
+            ("main", (41, 0, 37, 0, 0)),
+            ("random", (41, 0, 41, 0, 0)),
+            ("prose", (41, 32, 37, 28, 29)),
+        ]:
+            cards = list(groups[arm].values())
+            self.assertEqual(
+                (
+                    sum(map(len, cards)),
+                    sum(map(sum, cards)),
+                    len(cards),
+                    sum(map(all, cards)),
+                    sum(map(any, cards)),
+                ),
+                expected,
+            )
+
+    def test_reserved_example(self):
+        ident = "BH00169-9-fa-2"
+        for file, prefix, expected in [
+            ("difference-blocks", "", (10, 4.75, 59)),
+            ("last-blocks", "late_", (1, 1.25, 24)),
+        ]:
+            (r,) = [x for x in read(D, file) if x["id"] == ident and x.get("shift", "1") == "1"]
+            self.assertEqual(
+                tuple(float(r[prefix + col]) for col in ("score", "mean", "at_least")), expected
+            )
+
     def test_histograms(self):
         for group in ["trail", "difference"]:
             hist = read(D, group + "-hist")
