@@ -68,6 +68,7 @@ def packet(data, stage):
                     "persian": "forward",
                     "actions": "linked",
                     "after": "linked",
+                    "bridge": "19",
                 }[stage]
                 assert sorted(items[k][0]) == items[source][0]
         if "prose" in items:
@@ -80,6 +81,14 @@ def packet(data, stage):
                 assert a % 152 == 0 and seq == [
                     a + shift + 19 * i + j for i in range(len(seq) // 5) for j in range(5)
                 ]
+        if stage in ("bridge", "full"):
+            for d in ("18", "19", "20"):
+                if d not in items:
+                    continue
+                seq = items[d][0]
+                assert [y - x for x, y in zip(seq, seq[1:]) if y != x + 1] == [int(d) + 1] * (
+                    3 if stage == "bridge" else 4
+                )
         if stage in ("persian", "extra"):
             assert set(items["forward"][0]).isdisjoint(items["reverse"][0])
             assert set(items["original"][0]) <= (
@@ -92,7 +101,12 @@ def summarize(data):
     result = []
     paired = []
     comparison = []
-    for first, last in [("open", "next"), ("persian", "extra"), ("actions", "after")]:
+    for first, last in [
+        ("open", "next"),
+        ("persian", "extra"),
+        ("actions", "after"),
+        ("bridge", "full"),
+    ]:
         stages = {}
         for stage in (first, last):
             if not (data / (stage + "-key.csv")).is_file():
@@ -137,7 +151,9 @@ def summarize(data):
                 marks = (u[prev, 1], u[prev, 2], v[item, 1], v[item, 2])
                 paired.append([g, kind, prev, item, *marks, int(min(marks) == 3)])
         for stage, (groups, scores) in stages.items():
-            primary = {"open": "first", "persian": "forward", "actions": "linked"}[first]
+            primary = {"open": "first", "persian": "forward", "actions": "linked", "bridge": "19"}[
+                first
+            ]
             for variant in sorted(set.union(*(set(t) for t in groups.values())) - {primary}):
                 count = Counter()
                 for g, items in groups.items():
@@ -166,7 +182,7 @@ def summarize(data):
 
 
 def checklist(data):
-    for k in ("open", "next", "persian", "extra"):
+    for k in ("open", "next", "persian", "extra", "bridge", "full"):
         packet(data, k)
     simple = read(data, "phases")
     sums = []
