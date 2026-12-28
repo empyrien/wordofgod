@@ -18,8 +18,9 @@ def expand(steps):
     return tuple(pos)
 
 
-def measure(indices):
-    if len(indices) != 6:
+def measure(indices, five=False):
+    lower, upper, minimum = (46, 60, 20) if five else (28, 38, 12)
+    if len(indices) != (10 if five else 6):
         return "missing", ()
     steps = []
     end = 0
@@ -30,9 +31,9 @@ def measure(indices):
         return "gap", ()
     if not all(2 <= n <= 7 for g, n in steps):
         return "width", ()
-    if not 28 <= end <= 38:
+    if not lower <= end <= upper:
         return "end", ()
-    if sum(w for g, w in steps) < 12:
+    if sum(w for g, w in steps) < minimum:
         return "short", ()
     return "ok", tuple(steps)
 
@@ -66,9 +67,12 @@ def departure(steps, lengths):
 
 
 def run(raw, out, private, group):
-    assert group in ("A", "B")
-    label = "opening" + group.lower()
-    targets = {r["id"]: r for r in table(out, "targets") if r["set"] == group}
+    assert group in ("A", "B", "F")
+    five = group == "F"
+    label = "five" if five else "opening" + group.lower()
+    target_table = "five-targets" if five else "targets"
+    editor = "fiveedit-" if five else "editor-"
+    targets = {r["id"]: r for r in table(out, target_table) if r["set"] == group}
     src = source_map(raw, {r["pin"] for r in targets.values()})
     sizes = {}
     with (raw / "forms-index.tsv").open(encoding="utf-8") as f:
@@ -86,7 +90,7 @@ def run(raw, out, private, group):
     for r in inputs:
         t = r["target"]
         info = targets[t]
-        assert r["packet"] == "editor-" + info["lang"] + info["packet"]
+        assert r["packet"] == editor + info["lang"] + info["packet"]
         item = r["proposal"]
         assert item not in submitted
         submitted.add(item)
@@ -94,7 +98,7 @@ def run(raw, out, private, group):
         base = int(info["offset"])
         words = src[pin][2]
         indices = tuple(int(i) for i in r["bounds"].split())
-        verdict, primary = measure(indices)
+        verdict, primary = measure(indices, five)
         if r["flag"] != "ranges":
             verdict = r["flag"]
         if verdict == "ok":
@@ -102,7 +106,7 @@ def run(raw, out, private, group):
             text = tuple(words[i - 1] for i in original)
             if text in presented[t]:
                 verdict = "duplicate"
-            elif names[t] >= 6:
+            elif names[t] >= (4 if five else 6):
                 verdict = "excess"
         status.append([t, item, verdict])
         if verdict != "ok":
@@ -116,7 +120,7 @@ def run(raw, out, private, group):
         if other:
             trials.append((t, item, "comparison", pin, tuple(i + base for i in expand(other))))
         by[t].append((item, pin, original))
-        lengths = [sizes[w] for w in src[pin][1][base : base + 38]]
+        lengths = [sizes[w] for w in src[pin][1][base : base + (60 if five else 38)]]
         losses = [departure(c, lengths) for c in candidates]
         diff = departure(primary, lengths)
         rows.append(

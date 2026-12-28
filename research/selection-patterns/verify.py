@@ -70,7 +70,7 @@ def paired(rows, base, comparison):
 
 
 def gradebase(study):
-    return "edit" if study.startswith("opening") else "main"
+    return "edit" if study.startswith("opening") or study == "five" else "main"
 
 
 def run(raw, out, private):

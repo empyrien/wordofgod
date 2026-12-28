@@ -13,6 +13,7 @@ from edges import letters, reads
 from residue import cuts, positions as residue_positions, sums
 from audit_positions import instruction as independent
 from extend import control_sets
+from lengths import search, summarize
 from fold import counterpart, score
 from fold_edit import positions, codes
 from patterns import small, shortcode
@@ -145,6 +146,29 @@ class TestReadings(unittest.TestCase):
             self.assertEqual((pos[0], pos[-1]), (1, 57))
             self.assertTrue(all(i + shift not in pos for i in (6, 7, 25, 26, 44, 45)))
         self.assertEqual(sums(q, ((1, 4), (2, 3), (3, 2))), (1, 19, 3))
+
+    def test_five(self):
+        spec = ((3, 6), (5, 5), (5, 4), (6, 7), (6, 6))
+        bounds = (4, 9, 15, 19, 25, 28, 35, 41, 48, 53)
+        self.assertEqual(measure(bounds, True), ("ok", spec))
+        self.assertEqual(measure(bounds)[0], "missing")
+        self.assertEqual(measure(bounds[:-2] + (51, 53), True)[0], "ok")
+        self.assertEqual(measure(bounds[:-2] + (43, 45), True)[0], "end")
+        self.assertEqual(measure((9, 11, 20, 22, 31, 33, 42, 44, 53, 55), True)[0], "short")
+        answer = bytes([36, 55, 54, 67, 66])
+        data = [
+            ("p", "f", j, offset, s, s)
+            for j, offset, s in [(1, 0, [36, 55]), (2, 2, [54, 67, 66, 0]), (3, 6, answer)]
+        ]
+        totals, hist, sites = search(data, {answer: key(spec)})
+        self.assertEqual(sites, [(key(spec), "p", "f", 3, 1, 7)])
+        self.assertEqual(totals[3], 5)
+        self.assertEqual(hist[2][answer[:2]], 2)
+        self.assertEqual(hist[2][answer[1:3]], 1)
+        self.assertNotIn(bytes([66, 0]), hist[2])
+        rows = list(summarize(spec, spec[::-1], hist))
+        self.assertEqual(rows[-1][1:3], [1, 0])
+        self.assertEqual(rows[-1][3:], [1799, 0, 1799, 0])
 
     def test_constant_order(self):
         must, jobs, seen = design(
