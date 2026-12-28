@@ -39,8 +39,11 @@ def candidates(raw, data):
 
 
 def coverage(raw, data):
+    measure(raw, data, list(candidates(raw, data)))
+
+
+def measure(raw, data, targets):
     # All contiguous subspans of the selected fragments. A joined span must contain both sides.
-    targets = list(candidates(raw, data))
     needed = set()
     for _, w, _ in targets:
         for i in range(len(w) - 1):
