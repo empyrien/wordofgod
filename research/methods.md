@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 1889 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1894 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 5 | 89 | 18 | 11 | 0 | 27 |
+| Numerical word positions and shared openings | 5 | 91 | 18 | 11 | 0 | 27 |
 | Recovering words and word order from abjad values | 17 | 86 | 25 | 2 | 0 | 45 |
 | Letter skips, paragraph endings and repeating keys | 15 | 70 | 3 | 4 | 0 | 39 |
 | Square grids imposed on prose | 1 | 13 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 32 | 10 | 45 | 14 | 0 | 120 |
+| Manuscript diagrams, marks and spacing | 32 | 10 | 45 | 14 | 0 | 121 |
 | Abjad totals, divisibility and periodicity | 20 | 54 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 67 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 75 | 167 | 61 | 28 | 0 | 244 |
+| Quotation, vocabulary and passage retrieval | 75 | 168 | 61 | 29 | 0 | 244 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 19 |
 | Author-stated numbers, names and units | 22 | 25 | 36 | 16 | 0 | 81 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -221,6 +221,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **No reliable support.** [Can the proposed two works yield an additional sentence?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/two-epistles/findings.md) Rejected. Two masked readers both rejected the focus passage. The primary sensitivity test also failed. Exploratory audit. 57 of 161 matched pairs ranked at least as high.
 
 - **No reliable support.** [Can the competing arrangements yield a sustained reading in order?](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/witness-additions/words-in-order.md) No qualifying continuation. Repeat selection of the best twelve on the same words shuffled. The best window in INBA 36 does not continue clearly. A separate exact trigram measure misses most genuine Arabic.. 20 assessable streams. Best window p = .01355 before adjustment. Adjusted p = .542 for 40 opportunities.
+
+- **No reliable support.** [Can four jumps between repeated words carry a thought at distance nineteen?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#four-jumps) The clearest opening loses the people it refers to. BH02252 skips Muḥammad, his family and companions. All four jumps use the conjunction meaning and, a frequent result at all three spacings. No advantage established. The starts overlap and the samples are small.. Both readers accepted 0, 1 and 2 of six openings at 18, 19 and 20. Zero of the 18 full extractions passed. Five of six continuous passages passed.
+
+- **No reliable support.** [Do five words out of every nineteen yield sustained language?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#five-words-in-nineteen) Familiar Arabic praise breaks at the next selection. The strongest opening in the Book of Names restarts a relative clause. Three copies share all 62 underlying words. Selection for familiar word combinations favors familiar expressions.. 34,111 blocks at each offset. One of eight main openings and zero of eight continuations passed. Starting seven words later gave zero and zero.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -1433,6 +1437,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Which page continues the Tablet of Job in INBA 36?](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/witness-additions/turns.md) The catchword identifies an earlier scan. The word at the foot of p. 177 recurs at the head of p. 178. INBA 73 confirms the join.
 
 - **Observed.** [Does a first mention precede the repetition at the twenty-fourth letter?](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/witness-additions/short-copies.md) Two readings found. Three grants are present in four reproductions. INBA 69 passes directly from the first to the repetition.
+
+- **Observed.** [Does the Arabic opening survive counting a word split over two lines as one?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#one-word-across-a-line-break) Both readers doubted the transition at word fifteen. INBA 29 p.155 and its related typesetting explain a space inside ساجدون. Changing only that space shifts the selected words.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -2696,6 +2702,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Do phrase links identify the six preserved joins in BH00788?](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/witness-additions/counsel.md) No reliable separation. Two retained and one broken join share a qualifying phrase. Five features did not generalize across comparisons. No reliable rule for recovering the other order.. 2/6 versus 1/21. Exact descriptive tail .115.
 
+- **No reliable support.** [Can an object marked by را take the next Persian predicate and sustain six clauses?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#persian-clauses) A line about justice changes the object of the verb. BH00086 substitutes the people of the earth for oppression and transgression. The apparent thought depends on how freely it is translated. Separated original clauses also failed. Both readers accepted 11 of 12 same-length continuous passages and none of the extractions.. Of 1,817 pairs, 96 were excluded for previously attested wording. Neither direction gave a jointly clear six-clause reading in twelve selected works.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2873,6 +2881,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Could not test.** [Do other petition lists supply a fresh trial?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/letter-packet/README.md) No qualifying list. After removing the known family, no paragraph met the fixed request syntax and vocabulary.
 
 - **Could not test.** [Do answers to questions about named works appear later?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/questions-by-date/findings.md) Indeterminate. Repairing date parsing did not produce matched comparisons.
+
+- **Could not test.** [Can an Arabic object's grammatical person carry forward to the next acting subject?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#arabic-verbs) Two sequences stop after six and seven actions. 162 forms passed both contextual readings. Agreement on grammatical person cannot establish who the actors are.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 

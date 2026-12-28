@@ -12397,3 +12397,37 @@ A stated total leads to a particular place to check. The fuller wording must com
 - **Insufficient coverage.** Six candidates for the Báb and three for Bahá’u’lláh. The list remains unopened.
 - **Statistical significance** · No test of the main prediction.. 9 eligible against a required 20. None had both joins in another inventory version.
 - **Previously known?** Existing registered ordinal protocol.. Codex, December 2026. Manuscript readings are provisional.
+
+## Does the next passage still make sense?
+
+Open-ended Arabic and Persian readings with reserved continuations. The examples are experimental assemblies.
+
+### [Can four jumps between repeated words carry a thought at distance nineteen?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#four-jumps)
+
+- **The clearest opening loses the people it refers to.** BH02252 skips Muḥammad, his family and companions. All four jumps use the conjunction meaning and, a frequent result at all three spacings.
+- **Statistical significance** · No advantage established. The starts overlap and the samples are small.. Both readers accepted 0, 1 and 2 of six openings at 18, 19 and 20. Zero of the 18 full extractions passed. Five of six continuous passages passed.
+- **Previously known?** Earlier single repetitions, nineteen-word rows and the first five-word test informed this follow-up.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do five words out of every nineteen yield sustained language?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#five-words-in-nineteen)
+
+- **Familiar Arabic praise breaks at the next selection.** The strongest opening in the Book of Names restarts a relative clause. Three copies share all 62 underlying words.
+- **Statistical significance** · Selection for familiar word combinations favors familiar expressions.. 34,111 blocks at each offset. One of eight main openings and zero of eight continuations passed. Starting seven words later gave zero and zero.
+- **Previously known?** The span and phrase length were suggested by a circular prayer and the five-pointed star. No text prescribes the procedure.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the Arabic opening survive counting a word split over two lines as one?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#one-word-across-a-line-break)
+
+- **Both readers doubted the transition at word fifteen.** INBA 29 p.155 and its related typesetting explain a space inside ساجدون. Changing only that space shifts the selected words.
+- **Statistical significance** · Local sensitivity to a line break. The first score remains on record.. Within BB00003 the opening moved from rank 1 of 2,002 to 1,272 of 2,003. Both full selections failed.
+- **Previously known?** The original reading and both shifted outputs were known before this follow-up.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can an object marked by را take the next Persian predicate and sustain six clauses?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#persian-clauses)
+
+- **A line about justice changes the object of the verb.** BH00086 substitutes the people of the earth for oppression and transgression. The apparent thought depends on how freely it is translated.
+- **Statistical significance** · Separated original clauses also failed. Both readers accepted 11 of 12 same-length continuous passages and none of the extractions.. Of 1,817 pairs, 96 were excluded for previously attested wording. Neither direction gave a jointly clear six-clause reading in twelve selected works.
+- **Previously known?** Opus proposed exchanging object and predicate. Earlier verb studies informed the screen.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can an Arabic object's grammatical person carry forward to the next acting subject?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#arabic-verbs)
+
+- **Two sequences stop after six and seven actions.** 162 forms passed both contextual readings. Agreement on grammatical person cannot establish who the actors are.
+- **Statistical significance** · Insufficient length for the planned eight actions and four more.. The generous upper bound reached eight in BH. Four BB works could reach twelve before filtering. Neither final path reached twelve.
+- **Previously known?** Opus proposed the handoff. We limited this test to three plural roles.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
