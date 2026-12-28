@@ -16,6 +16,11 @@ from extend import control_sets
 from lengths import search, summarize
 from columns import amount, step, reverse
 from variants import openings, revise
+from birdsong import decisions
+from phase import stats as phase_stats, unique as one_cut
+from nineteen import closure
+from fourth import retained
+from itertools import accumulate
 from switch_fit import apply, constraints, infer, bestscore, calibration, valid, cell, states
 from switch_read import moves, forced
 from address import edges as new_edges, grades as new_grades, score as new_score
@@ -242,6 +247,23 @@ class TestReadings(unittest.TestCase):
                 self.assertEqual(on & off, 0)
                 self.assertEqual(tuple(apply(residues, on)), steps)
                 self.assertEqual(tuple(apply(residues, ((1 << 38) - 1) ^ off)), steps)
+
+    def test_closed_unit(self):
+        self.assertEqual(phase_stats(1463, 836, 1672, 1881), [209, 1, 1, 1, 1])
+        self.assertEqual(phase_stats(1463, 836, 1672, 1872), [209, 0, 0, 0, 0])
+        self.assertEqual(closure(1463, 836), 1672)
+        self.assertEqual(closure(1254, 2299), 418)
+        self.assertEqual(len(retained(range(4))), 65)
+        self.assertEqual(len(retained(range(3))), 68)
+        rng = Random(64)
+        for i in range(500):
+            vals = [rng.randint(1, 2300) for _ in range(24)]
+            prefix = [q % 19 for q in accumulate(vals, initial=0)]
+            self.assertEqual(one_cut(prefix, 3), len(cuts(vals[3:22])) == 1)
+        atoms = [1] * 19
+        atoms[7] = 19
+        self.assertEqual(len(decisions(atoms * 4, 19)[0]), 4)
+        self.assertEqual(len(decisions(atoms * 4, 38)[0]), 2)
 
     def test_constant_order(self):
         must, jobs, seen = design(

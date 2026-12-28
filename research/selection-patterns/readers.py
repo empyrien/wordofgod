@@ -8,11 +8,15 @@ from pathlib import Path
 from sample_texts import table, tag
 
 STAGES = {
+    "Cuts": ("choices", "fourth"),
+    "Removed": ("removed",),
     "Opening": ("openinga", "openingb", "five"),
     "Next": (
         "furthershort",
         "columnshort",
         "ownshort",
+        "unitshort",
+        "phaseshort",
         "freeshort",
         "deepshort",
         "bestshort",
@@ -26,6 +30,8 @@ STAGES = {
         "furtherlong",
         "columnlong",
         "ownlong",
+        "unitlong",
+        "phaselong",
         "freelong",
         "deeplong",
         "bestlong",
