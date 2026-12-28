@@ -8,7 +8,9 @@ We study how letters, numbers and visual arrangements work in the Arabic and Per
 
 Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
-**To check the latest language work**, start with [the two openings and the continuations](research/open-passages/README.md). Two Arabic selections sounded coherent at first. Neither carried the thought into the next stretch. [Replay all four tests](research/open-passages/replay.md) or read the [Persian example about justice](research/open-passages/README.md#persian-clauses).
+**Recent language studies · 28 December.** [What came from the numbers?](research/two-openings/README.md) Follow one prayer through three Tablets, [check the photographs behind a repeated reply](research/two-openings/arabic.md) or [read what changes in different copies](research/two-openings/witnesses.md). The [Persian comparison](research/two-openings/persian.md) tests how many alternative endings also make sense. [Reproduce the searches and check the ratings](research/two-openings/replay.md).
+
+For the earlier study, start with [the two openings and the continuations](research/open-passages/README.md). Two Arabic selections sounded coherent at first. Neither carried the thought into the next stretch. [Replay all four tests](research/open-passages/replay.md) or read the [Persian example about justice](research/open-passages/README.md#persian-clauses).
 
 For manuscript work, begin with [the two Arabic orders and the missing river](research/witness-additions/README.md). [Download the six comparisons](research/witness-additions/pages.html) and open them locally. Each includes its own sources. The [page ledger](research/witness-additions/physical.md) separates a reading in the body from a margin note or a digital interruption.
 

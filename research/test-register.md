@@ -12431,3 +12431,97 @@ Open-ended Arabic and Persian readings with reserved continuations. The examples
 - **Two sequences stop after six and seven actions.** 162 forms passed both contextual readings. Agreement on grammatical person cannot establish who the actors are.
 - **Statistical significance** · Insufficient length for the planned eight actions and four more.. The generous upper bound reached eight in BH. Four BB works could reach twelve before filtering. Neither final path reached twelve.
 - **Previously known?** Opus proposed the handoff. We limited this test to three plural roles.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+## Which joins change what a passage says?
+
+Handwritten readings, Persian clauses and new Arabic passages. The composites are experimental.
+
+### [Does the longer Book of Names praise repair the reading every nineteen words?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#the-book-of-names-ix1)
+
+- **A second version removes a doubled conjunction and loses a negation.** Two further copies have seven extra words before the opening and two within it. A longer difference begins after the tested selection.
+- **Statistical significance** · Local witness evidence. Independence and priority remain uncertain.. 24 count projections. Both readers gave 1 to each of five full cuts and 3 to same-start continuous prose.
+- **Previously known?** An earlier comparison found a break within a word in INBA 29.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can a single word restore the people dropped by the four BH02252 jumps?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#could-a-single-word-have-gone-missing)
+
+- **No such correction in the tested window.** The named letters spell Muḥammad. Three jumps discard essential parts of the reference. Other works preserve the salutation.
+- **Statistical significance** · Bounded edit test. The two listed manuscript copies were unavailable.. 20,271 trials in the first 116 words. 9,750 preserved the opening. None recovered the name and the people.
+- **Previously known?** The prior three-jump opening already lacked its context.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does removing shared three-word phrases leave a coherent passage?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases)
+
+- **All six remainders broke.** The shifted mask gave two readable starts and no clear full passage.
+- **Statistical significance** · Small feasibility screen.. Zero of six main openings and zero of six extended passages earned two clear readings.
+- **Previously known?** Opus suggested subtracting shared language.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do Arabic stretches ending in the second most frequent letter pair connect?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases)
+
+- **Only a displaced comparison continued.** A familiar prayer in BH06296 survived a shift of one position.
+- **Statistical significance** · Small feasibility screen.. Zero of six main openings and zero of six extended passages earned two clear readings.
+- **Previously known?** Opus suggested selecting by changes of sound.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do successive phrases with totals divisible by nineteen make sense together?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases)
+
+- **No sustained reading.** Select whole spans between detached conjunctions. The one-higher condition also failed.
+- **Statistical significance** · Small feasibility screen.. Zero of six main openings and zero of six extended passages earned two clear readings.
+- **Previously known?** Earlier single-word and interval tests informed this procedure.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does moving to and from the same Persian term carry a reference?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/persian.md#the-missing-action)
+
+- **A readable sentence changes the action in view.** The opening drops the action behind “does so” in the Persian Bayán. Further context readings rejected the connection.
+- **Statistical significance** · One usable work. Only one new join.. One of one passed both lengths. The final 19 of 23 words occur together.
+- **Previously known?** Opus proposed matching prepositions in Persian.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does a Persian although clause require the second later contrast?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/persian.md#would-other-endings-work)
+
+- **One ending fits all five beginnings.** Among the two initially clear results, a reading about feeding children moves from offspring to teaching.
+- **Statistical significance** · Descriptive exchange after selection. No independent confirmation.. Two of five passed both lengths. In the rereading 12 of 120 assignments tied at three. Zero of eight additional same-work starts passed.
+- **Previously known?** The two original cases were visible before the crossing.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can common running abjad totals in paired works select a passage?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words)
+
+- **No reading across two halves.** Read Bahá’u’lláh at a shared word endpoint, restarting for corresponding paragraphs.
+- **Statistical significance** · First blocks chosen before scores. All five source controls for both studies passed.. 603 Arabic pairs and 58 Persian. Zero of two first blocks passed.
+- **Previously known?** Opus proposed the numerical selection.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the word with equal value on both sides lead to connected text?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words)
+
+- **No reading across two halves.** Compare exact balance with a left sum one larger inside conjunctions.
+- **Statistical significance** · First blocks chosen before scores. All five source controls for both studies passed.. Zero of three first blocks passed. The fourth stream was too short.
+- **Previously known?** Opus proposed the numerical selection.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Are any of the later numerical blocks more connected than shuffled words?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words)
+
+- **Search-wide maxima were ordinary.** The screen uses adjacent pairs in a separate corpus, with the search repeated on each shuffle.
+- **Statistical significance** · Plus-one estimates with ties, 0.511 exact and 0.516 shifted. The statistic is only a screen.. 105 exact and 78 shifted blocks, 999 shuffles. None of seven new winners received two top scores.
+- **Previously known?** All-block screen was specified after first counts and before first scores.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Are both numerical alternatives and an unfiltered comparison possible from the same Arabic start?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-fair-comparison)
+
+- **The paired design had no eligible starts.** In the BH petition pool every closing enters at remainder 14.
+- **Statistical significance** · The separate descriptive reading cannot restore this comparison.. 399 units. 26 exact paths and six one-higher paths. Zero complete triples.
+- **Previously known?** Opus suggested combining parts from different works.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do abjad remainders connect three sections of a prayer?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-prayer-in-three-parts)
+
+- **Fluent readings survive removal of the numerical rule.** Among 115 possible BH closings 114 have the same first word after the marker. The 19 exact paths used six distinct normalized closing texts.
+- **Statistical significance** · The three distinguishing cases share material. No advantage established.. Both lengths passed for 19 of 19 exact and 16 of 19 unfiltered paths. No numerical path finished a second cycle.
+- **Previously known?** Descriptive design after the original comparison proved impossible.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can two conditions and replies from four different works carry a thought?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-fair-comparison)
+
+- **One comparison passed both lengths.** That opening already occurs continuously in the Commentary on the Súrih of Divine Unity.
+- **Statistical significance** · The exact and shifted readings do not share starts.. Zero of seven exact and one of five one-higher paths passed.
+- **Previously known?** Same separate descriptive design as the petition experiment.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [How often can four works give identical replies to two similarly ending conditions?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/arabic.md#how-much-depends-on-modern-order)
+
+- **The catalogue yields one echo.** Only two tuples are possible in any order. The same answer supplies the same numerical difference twice. A manuscript supplies the disputed verb.
+- **Statistical significance** · Echo defined after inspection. Frequencies are descriptive only.. 520 of 40,320 relevant orders. 129 of 9,999 shuffles of all books within authors.
+- **Previously known?** This follow-up was motivated by the exact reading a57be98b.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can changing author once complete a second cycle?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#the-next-passage)
+
+- **No complete second cycle at the chosen offset.** The exposed change turns a caution into a positive acknowledgment. Both readers doubted it.
+- **Statistical significance** · Retrospective transfer. Unchosen entry offsets do not establish success.. Zero of 32 numerical paths completed another cycle within author. Three of nine gained a pair on transfer and none finished.
+- **Previously known?** The exposed fifth condition and availability of BH responses were known.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.

@@ -24966,5 +24966,191 @@
         "assessment": "not-testable"
       }
     ]
+  },
+  {
+    "title": "Which joins change what a passage says?",
+    "note": "Handwritten readings, Persian clauses and new Arabic passages. The composites are experimental.",
+    "rows": [
+      {
+        "test": "Does the longer Book of Names praise repair the reading every nineteen words?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#the-book-of-names-ix1",
+        "outcome": "A second version removes a doubled conjunction and loses a negation",
+        "observation": "Two further copies have seven extra words before the opening and two within it. A longer difference begins after the tested selection.",
+        "significance": "Local witness evidence. Independence and priority remain uncertain.",
+        "statistic": "24 count projections. Both readers gave 1 to each of five full cuts and 3 to same-start continuous prose.",
+        "prior": "An earlier comparison found a break within a word in INBA 29.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can a single word restore the people dropped by the four BH02252 jumps?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#could-a-single-word-have-gone-missing",
+        "outcome": "No such correction in the tested window",
+        "observation": "The named letters spell Muḥammad. Three jumps discard essential parts of the reference. Other works preserve the salutation.",
+        "significance": "Bounded edit test. The two listed manuscript copies were unavailable.",
+        "statistic": "20,271 trials in the first 116 words. 9,750 preserved the opening. None recovered the name and the people.",
+        "prior": "The prior three-jump opening already lacked its context.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-pointers",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does removing shared three-word phrases leave a coherent passage?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases",
+        "outcome": "All six remainders broke",
+        "observation": "The shifted mask gave two readable starts and no clear full passage.",
+        "significance": "Small feasibility screen.",
+        "statistic": "Zero of six main openings and zero of six extended passages earned two clear readings.",
+        "prior": "Opus suggested subtracting shared language.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Do Arabic stretches ending in the second most frequent letter pair connect?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases",
+        "outcome": "Only a displaced comparison continued",
+        "observation": "A familiar prayer in BH06296 survived a shift of one position.",
+        "significance": "Small feasibility screen.",
+        "statistic": "Zero of six main openings and zero of six extended passages earned two clear readings.",
+        "prior": "Opus suggested selecting by changes of sound.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Do successive phrases with totals divisible by nineteen make sense together?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#three-other-ways-of-choosing-phrases",
+        "outcome": "No sustained reading",
+        "observation": "Select whole spans between detached conjunctions. The one-higher condition also failed.",
+        "significance": "Small feasibility screen.",
+        "statistic": "Zero of six main openings and zero of six extended passages earned two clear readings.",
+        "prior": "Earlier single-word and interval tests informed this procedure.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does moving to and from the same Persian term carry a reference?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/persian.md#the-missing-action",
+        "outcome": "A readable sentence changes the action in view",
+        "observation": "The opening drops the action behind “does so” in the Persian Bayán. Further context readings rejected the connection.",
+        "significance": "One usable work. Only one new join.",
+        "statistic": "One of one passed both lengths. The final 19 of 23 words occur together.",
+        "prior": "Opus proposed matching prepositions in Persian.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "inconclusive"
+      },
+      {
+        "test": "Does a Persian although clause require the second later contrast?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/persian.md#would-other-endings-work",
+        "outcome": "One ending fits all five beginnings",
+        "observation": "Among the two initially clear results, a reading about feeding children moves from offspring to teaching.",
+        "significance": "Descriptive exchange after selection. No independent confirmation.",
+        "statistic": "Two of five passed both lengths. In the rereading 12 of 120 assignments tied at three. Zero of eight additional same-work starts passed.",
+        "prior": "The two original cases were visible before the crossing.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Can common running abjad totals in paired works select a passage?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words",
+        "outcome": "No reading across two halves",
+        "observation": "Read Bahá’u’lláh at a shared word endpoint, restarting for corresponding paragraphs.",
+        "significance": "First blocks chosen before scores. All five source controls for both studies passed.",
+        "statistic": "603 Arabic pairs and 58 Persian. Zero of two first blocks passed.",
+        "prior": "Opus proposed the numerical selection.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Does the word with equal value on both sides lead to connected text?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words",
+        "outcome": "No reading across two halves",
+        "observation": "Compare exact balance with a left sum one larger inside conjunctions.",
+        "significance": "First blocks chosen before scores. All five source controls for both studies passed.",
+        "statistic": "Zero of three first blocks passed. The fourth stream was too short.",
+        "prior": "Opus proposed the numerical selection.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Are any of the later numerical blocks more connected than shuffled words?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words",
+        "outcome": "Search-wide maxima were ordinary",
+        "observation": "The screen uses adjacent pairs in a separate corpus, with the search repeated on each shuffle.",
+        "significance": "Plus-one estimates with ties, 0.511 exact and 0.516 shifted. The statistic is only a screen.",
+        "statistic": "105 exact and 78 shifted blocks, 999 shuffles. None of seven new winners received two top scores.",
+        "prior": "All-block screen was specified after first counts and before first scores.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "no-support"
+      },
+      {
+        "test": "Are both numerical alternatives and an unfiltered comparison possible from the same Arabic start?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-fair-comparison",
+        "outcome": "The paired design had no eligible starts",
+        "observation": "In the BH petition pool every closing enters at remainder 14.",
+        "significance": "The separate descriptive reading cannot restore this comparison.",
+        "statistic": "399 units. 26 exact paths and six one-higher paths. Zero complete triples.",
+        "prior": "Opus suggested combining parts from different works.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "not-testable"
+      },
+      {
+        "test": "Do abjad remainders connect three sections of a prayer?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-prayer-in-three-parts",
+        "outcome": "Fluent readings survive removal of the numerical rule",
+        "observation": "Among 115 possible BH closings 114 have the same first word after the marker. The 19 exact paths used six distinct normalized closing texts.",
+        "significance": "The three distinguishing cases share material. No advantage established.",
+        "statistic": "Both lengths passed for 19 of 19 exact and 16 of 19 unfiltered paths. No numerical path finished a second cycle.",
+        "prior": "Descriptive design after the original comparison proved impossible.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "inconclusive"
+      },
+      {
+        "test": "Can two conditions and replies from four different works carry a thought?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#a-fair-comparison",
+        "outcome": "One comparison passed both lengths",
+        "observation": "That opening already occurs continuously in the Commentary on the Súrih of Divine Unity.",
+        "significance": "The exact and shifted readings do not share starts.",
+        "statistic": "Zero of seven exact and one of five one-higher paths passed.",
+        "prior": "Same separate descriptive design as the petition experiment.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "no-support"
+      },
+      {
+        "test": "How often can four works give identical replies to two similarly ending conditions?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/arabic.md#how-much-depends-on-modern-order",
+        "outcome": "The catalogue yields one echo",
+        "observation": "Only two tuples are possible in any order. The same answer supplies the same numerical difference twice. A manuscript supplies the disputed verb.",
+        "significance": "Echo defined after inspection. Frequencies are descriptive only.",
+        "statistic": "520 of 40,320 relevant orders. 129 of 9,999 shuffles of all books within authors.",
+        "prior": "This follow-up was motivated by the exact reading a57be98b.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "word-values",
+        "assessment": "observed"
+      },
+      {
+        "test": "Can changing author once complete a second cycle?",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#the-next-passage",
+        "outcome": "No complete second cycle at the chosen offset",
+        "observation": "The exposed change turns a caution into a positive acknowledgment. Both readers doubted it.",
+        "significance": "Retrospective transfer. Unchosen entry offsets do not establish success.",
+        "statistic": "Zero of 32 numerical paths completed another cycle within author. Three of nine gained a pair on transfer and none finished.",
+        "prior": "The exposed fifth condition and availability of BH responses were known.",
+        "attribution": "Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.",
+        "method": "text-links",
+        "assessment": "no-support"
+      }
+    ]
   }
 ]

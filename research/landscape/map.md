@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**307 series · 1,894 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**308 series · 1,909 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 218 |
-| No reliable support | 585 |
-| Inconclusive | 263 |
-| Could not test | 102 |
+| No reliable support | 595 |
+| Inconclusive | 265 |
+| Could not test | 103 |
 | Reported only | 5 |
-| Observed | 721 |
+| Observed | 723 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -351,6 +351,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [300](../test-register.md#read-the-word-immediately-after-a-value-of-nineteen) | 4 | One eight-word assembly reads well. Four of its words preserve the source grammar, its continuation breaks, and three six-word agreements in 187 blocks compare with five for shuffling. | [300.3](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/after-nineteen/README.md) |
 | [301](../test-register.md#does-the-preceding-word-value-anticipate-the-needed-grammatical-role) | 4 | The best noun and verb pair lost nearly its entire advantage on evaluation. Two masked readings yielded no continuation in the direct or flexible searches. | [301.1](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/roles-and-values/README.md) |
 | [307](../test-register.md#does-the-next-passage-still-make-sense) | 5 | Two Arabic openings sounded connected. One broke at a doubled conjunction, the other lost the people it needed. No Persian sequence continued clearly. | [307.1](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#four-jumps) |
+| [308](../test-register.md#which-joins-change-what-a-passage-says) | 15 | Two variants changed an opening. Most fluent prayers also worked without arithmetic. A repeated answer failed to continue. | [308.1](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#the-book-of-names-ix1) |
 
 ## Scope and updates
 
