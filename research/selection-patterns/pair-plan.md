@@ -1,0 +1,13 @@
+# Do two words measure the gap to the next two?
+
+Claude's Persian study proposal suggested that the combined number of letters of two kept words might set the space to the next two. We adopt the forward check, add an extension, and keep the original inventory word boundaries rather than joining Persian affixes. We will also record the discrepancy between the two observed gaps and the two preceding lengths in the separate three-span editing trial. In that descriptive comparison use all the words of the preceding span. These are exploratory alternatives. A useful result must convey an intelligible thought without anyone editing it.
+
+Use the same family and exposure restrictions as the [primary study](editor-plan.md). Exclude all families used by the 32 editor paragraphs. Draw a further 20 distinct BH records in fixed digest order. Use paragraph three or later, at least 145 words, Persian by the standard test on both the first 38 and the whole paragraph. Keep the first two words. Skip the number of letters they contain under the prepared spelling, take the next two words and repeat. Read four pairs, then seven. Keep all subjects and every supplied word. Stop at the paragraph end. Record shortfalls.
+
+Compare the gaps of each record with those used by its partner in digest order (1 and 2, 3 and 4, etc.). Each record serves once in each direction. The first pair is unchanged. Add a fixed permutation of the selected words within each stage and an unbroken source passage of the same length. Grade each row twice in separate, masked packets. Require two 3s at both stages and evidence of connected meaning throughout. A recognized original is reported as possible reuse. No decision to skip a row based on the outcome.
+
+For the original and exchanged gaps, report the difference in the count passing at both lengths and the difference in summed minimum panel scores across both stages. For each, reverse the sign for each whole pair in every possible combination to describe how often a difference of at least that size is possible. The exchange is a diagnostic. Since gaps depend on words and may be related to normal syntax, this need not be a valid randomization of authorial intent.
+
+## Source overlap in the first study
+
+Before reading any proposals or measuring matches we noticed that T05 (BH00004) belongs to inventory family BB00060. Keep the specified complete first-family source comparison and separately count coverage excluding this family. Do not attribute cross-work independence to a shared family. Any match for T05 in that same family is ineligible as new cross-work evidence. Preserve all addresses for review.
