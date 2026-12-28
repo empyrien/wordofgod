@@ -10,9 +10,10 @@ from sample_texts import table, tag
 STAGES = {
     "Cuts": ("choices", "fourth"),
     "Removed": ("removed",),
-    "Opening": ("openinga", "openingb", "five"),
+    "Opening": ("openinga", "openingb", "five", "rearranged"),
     "Next": (
         "furthershort",
+        "carriedshort",
         "columnshort",
         "ownshort",
         "unitshort",
@@ -28,6 +29,7 @@ STAGES = {
     ),
     "Long": (
         "furtherlong",
+        "carriedlong",
         "columnlong",
         "ownlong",
         "unitlong",
