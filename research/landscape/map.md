@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**308 series · 1,909 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**309 series · 1,920 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 218 |
-| No reliable support | 595 |
-| Inconclusive | 265 |
-| Could not test | 103 |
+| No reliable support | 601 |
+| Inconclusive | 266 |
+| Could not test | 105 |
 | Reported only | 5 |
-| Observed | 723 |
+| Observed | 725 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -352,6 +352,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [301](../test-register.md#does-the-preceding-word-value-anticipate-the-needed-grammatical-role) | 4 | The best noun and verb pair lost nearly its entire advantage on evaluation. Two masked readings yielded no continuation in the direct or flexible searches. | [301.1](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/roles-and-values/README.md) |
 | [307](../test-register.md#does-the-next-passage-still-make-sense) | 5 | Two Arabic openings sounded connected. One broke at a doubled conjunction, the other lost the people it needed. No Persian sequence continued clearly. | [307.1](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#four-jumps) |
 | [308](../test-register.md#which-joins-change-what-a-passage-says) | 15 | Two variants changed an opening. Most fluent prayers also worked without arithmetic. A repeated answer failed to continue. | [308.1](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#the-book-of-names-ix1) |
+| [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) | 11 | No sustained passage in 37 distinct readings. Every order of four further pieces matched or beat the original for both leading openings. | [309.1](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#twelve-addresses) |
 
 ## Scope and updates
 

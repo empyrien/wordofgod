@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 1909 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1920 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 5 | 92 | 18 | 11 | 0 | 27 |
-| Recovering words and word order from abjad values | 17 | 90 | 26 | 3 | 0 | 46 |
-| Letter skips, paragraph endings and repeating keys | 15 | 70 | 3 | 4 | 0 | 39 |
+| Numerical word positions and shared openings | 5 | 94 | 18 | 11 | 0 | 27 |
+| Recovering words and word order from abjad values | 17 | 91 | 26 | 3 | 0 | 47 |
+| Letter skips, paragraph endings and repeating keys | 15 | 71 | 3 | 4 | 0 | 40 |
 | Square grids imposed on prose | 1 | 13 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 32 | 10 | 45 | 14 | 0 | 122 |
 | Abjad totals, divisibility and periodicity | 20 | 54 | 25 | 6 | 0 | 68 |
 | Name forms, letter changes and order | 25 | 50 | 35 | 18 | 0 | 67 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 75 | 173 | 62 | 29 | 0 | 244 |
+| Quotation, vocabulary and passage retrieval | 75 | 175 | 63 | 31 | 0 | 244 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 19 |
 | Author-stated numbers, names and units | 22 | 25 | 36 | 16 | 0 | 81 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -227,6 +227,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **No reliable support.** [Do five words out of every nineteen yield sustained language?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#five-words-in-nineteen) Familiar Arabic praise breaks at the next selection. The strongest opening in the Book of Names restarts a relative clause. Three copies share all 62 underlying words. Selection for familiar word combinations favors familiar expressions.. 34,111 blocks at each offset. One of eight main openings and zero of eight continuations passed. Starting seven words later gave zero and zero.
 
 - **No reliable support.** [Can a single word restore the people dropped by the four BH02252 jumps?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/witnesses.md#could-a-single-word-have-gone-missing) No such correction in the tested window. The named letters spell Muḥammad. Three jumps discard essential parts of the reference. Other works preserve the salutation. Bounded edit test. The two listed manuscript copies were unavailable.. 20,271 trials in the first 116 words. 9,750 preserved the opening. None recovered the name and the people.
+
+- **No reliable support.** [Do the words after 5, 9, 19, 95, 361 or one of three written signs yield a readable passage?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#moving-the-pieces) The best raw score came from repeating the same three words. Compare the joins of the first eight pieces with pairs and triples in a separate index. Only the last four pieces were reserved. All 999 permutations of the whole search matched or beat the maximum. 2,660 groups in 591 records. Maximum 14/21. Zero of fourteen selected main readings against thirteen continuous comparisons at both lengths.
+
+- **No reliable support.** [Does the source order of the eight pieces help after allowing for familiar words?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#moving-the-pieces) Two openings tied and the wider search explained the size of the advantage. The strongest Arabic set followed alternating letters. The strongest Persian set began one word later after 9. Exploratory follow-up after seeing repetition. Combined plus-one estimate 0.339. Both scored 5.25 above their mean over all 40,320 orders. Of 999 whole searches, 256 surpassed and 82 tied. Zero of eight main readings passed.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -558,6 +562,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Are any of the later numerical blocks more connected than shuffled words?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#two-other-ways-of-choosing-words) Search-wide maxima were ordinary. The screen uses adjacent pairs in a separate corpus, with the search repeated on each shuffle. Plus-one estimates with ties, 0.511 exact and 0.516 shifted. The statistic is only a screen.. 105 exact and 78 shifted blocks, 999 shuffles. None of seven new winners received two top scores.
 
+- **No reliable support.** [Does an apparent advantage after 361 carry into the final four pieces?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#what-the-numbers-selected) Little advantage over other orders of the same words. The immediate cuts often beat a one-word shift. Much of that difference was present regardless of order. All groups came from Arabic texts of the Báb. Exploratory comparison of eight records. Twelve of sixteen opening groups beat the shift. In the extension only three records surpassed the immediate pieces’ own mean over 24 orders. Three tied and two fell below.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -707,6 +713,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [How often does the full role test recognize planted effects?](https://github.com/empyrien/wordofgod/blob/900fd5f43318d950ce614fa6c3974cf35d044d4c/research/roles-and-values/sensitivity.md) Detects broad, strong effects in the simulation. It recovered the pair and passed every gate in 100/100 at 20% replacement across eligible types.
 
 - **Observed.** [How often can four works give identical replies to two similarly ending conditions?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/arabic.md#how-much-depends-on-modern-order) The catalogue yields one echo. Only two tuples are possible in any order. The same answer supplies the same numerical difference twice. A manuscript supplies the disputed verb.
+
+- **Observed.** [How often do 9 and 361 mark a single familiar expression?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#what-the-numbers-selected) Single spellings dominate the eligible sites. The 9 sites often captured the first part of a name. The 361 sites almost always marked a joined spelling of all things.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -882,6 +890,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Would a small shift of the prayer’s divisions rescue a run?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) No run longer than three. Allowing every internal cut to shift by two joined words left maxima of 2, 1 and 2. Giving doubtful letters the most favorable reading yielded 3, 3 and 2. Exact conditional limits. The first ring requires a shift of at least 31 units at some boundary to reach eight, or 17 with doubtful letters free.
 
+- **No reliable support.** [Do the three words immediately after each of eight written marks carry a new thought?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#written-marks) No complete readings. We tried opposite kinds of words, alternating letter types and reversible words. Neither reading before the mark nor starting a word later helped. Descriptive masked comparisons. Zero of twelve main readings. Nine of twelve continuous controls passed at both lengths.
+
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
 - **Inconclusive.** [Do the four named positions determine how to reflect all abjad letters?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) Two incompatible models agree at all four. Reflecting within a decimal family or across the full alphabet gives different answers for every remaining letter.
@@ -973,6 +983,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Observed.** [Could the second and third rings supply eight consecutive matches under any division?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) Both remain too short. At most five and four sectors in succession could match, or seven and four with every uncertain letter free. The first band could reach nine or eleven under fitted divisions.
 
 - **Observed.** [Does the method recover the reported alignment in the Cambridge drawing?](https://github.com/empyrien/wordofgod/blob/41d4c0a2bc238c4572bc1c23acf0d35187bf0fa3/research/sector-initials/README.md) 18 matches out of 19. The longest run had 17 names and the second-best turn had five matches. The accompanying Throne Verse matched four places.
+
+- **Observed.** [Does treating final yá as unpointed preserve the first eight locations in each sample?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#sensitivity-to-final-yá) Opposite-word positions were sensitive to the convention. Alternation was more stable. Reversal is independent of point classification.
 
 ## Square grids imposed on prose
 
@@ -2732,6 +2744,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **No reliable support.** [Can changing author once complete a second cycle?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/README.md#the-next-passage) No complete second cycle at the chosen offset. The exposed change turns a caution into a positive acknowledgment. Both readers doubted it. Retrospective transfer. Unchosen entry offsets do not establish success.. Zero of 32 numerical paths completed another cycle within author. Three of nine gained a pair on transfer and none finished.
 
+- **No reliable support.** [Do shorter Temple diagonals or alternating verbs lead to a connected passage?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#why-the-best-sounding-address-falls-apart) The strongest join lost the expected consequence. Reading by verb number left out the verb that had completed the thought in the source. Neither four-word diagonal survived. Descriptive check with masked sessions. Zero of three sustained readings. All three continuous comparisons passed. No cyclic rotation passed.
+
+- **No reliable support.** [Do the next four pieces continue either of the two leading openings in its original order?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#four-more-pieces) Both continuations scored at the bottom. The eighth piece stayed fixed while pieces nine through twelve changed places. Both complete readings received two grades of 1. Descriptive test of reserved material. Arabic scored 3 against a mean of 4. Persian scored 1 against 1.25. All 24 orders equalled or surpassed each observed continuation.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2856,6 +2872,8 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 
 - **Inconclusive.** [Does moving to and from the same Persian term carry a reference?](https://github.com/empyrien/wordofgod/blob/7aeb182658db4a438143367ccad232563a031bfa/research/two-openings/persian.md#the-missing-action) A readable sentence changes the action in view. The opening drops the action behind “does so” in the Persian Bayán. Further context readings rejected the connection.
 
+- **Inconclusive.** [Do the four words to alternating sides of separate Qur’án parallels make sense in order?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#around-a-quotation) Four trials broke and source sensitivity was low. Neither switching sides nor taking both sides of every other site helped. Cutting into genuine prose was hard to judge here.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
@@ -2913,6 +2931,10 @@ The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-
 - **Could not test.** [Do answers to questions about named works appear later?](https://github.com/empyrien/wordofgod/blob/d9e59313f12ad108de9e27f53e9c08e76817d582/research/questions-by-date/findings.md) Indeterminate. Repairing date parsing did not produce matched comparisons.
 
 - **Could not test.** [Can an Arabic object's grammatical person carry forward to the next acting subject?](https://github.com/empyrien/wordofgod/blob/3028f13acf32f8de263195ae6c7bf358677ca7cf/research/open-passages/README.md#arabic-verbs) Two sequences stop after six and seven actions. 162 forms passed both contextual readings. Agreement on grammatical person cannot establish who the actors are.
+
+- **Could not test.** [Can a diagonal through ten addresses to the members of the Temple be read?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#twelve-addresses) Too few distinct addresses. The inventory supplied six addresses to members and six to the Temple itself. Collecting verb spans across both sets ran short.
+
+- **Could not test.** [Are there twelve Persian interruptions with matching grammatical edges around Qur’án parallels in one record?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#around-a-quotation) Too few interruptions. Nine eligible sites occurred in nine different BH records. None qualified among BB records.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 

@@ -12525,3 +12525,73 @@ Handwritten readings, Persian clauses and new Arabic passages. The composites ar
 - **No complete second cycle at the chosen offset.** The exposed change turns a caution into a positive acknowledgment. Both readers doubted it.
 - **Statistical significance** · Retrospective transfer. Unchosen entry offsets do not establish success.. Zero of 32 numerical paths completed another cycle within author. Three of nine gained a pair on transfer and none finished.
 - **Previously known?** The exposed fifth condition and availability of BH responses were known.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+## Do short selections carry through the next four joins?
+
+Short readings at written, grammatical and numerical locations. Source order and every reserved piece are retained.
+
+### [Can a diagonal through ten addresses to the members of the Temple be read?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#twelve-addresses)
+
+- **Too few distinct addresses.** The inventory supplied six addresses to members and six to the Temple itself. Collecting verb spans across both sets ran short.
+- **Statistical significance** · Eligibility only. Eight usable spans of ten. The first five took 28 words, outside 18–25.
+- **Previously known?** Claude proposed moving through the addresses by verbs.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do shorter Temple diagonals or alternating verbs lead to a connected passage?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#why-the-best-sounding-address-falls-apart)
+
+- **The strongest join lost the expected consequence.** Reading by verb number left out the verb that had completed the thought in the source. Neither four-word diagonal survived.
+- **Statistical significance** · Descriptive check with masked sessions. Zero of three sustained readings. All three continuous comparisons passed. No cyclic rotation passed.
+- **Previously known?** Adaptations fixed after counting the addresses.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Are there twelve Persian interruptions with matching grammatical edges around Qur’án parallels in one record?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#around-a-quotation)
+
+- **Too few interruptions.** Nine eligible sites occurred in nine different BH records. None qualified among BB records.
+- **Statistical significance** · Eligibility only. At most one qualifying site per record of twelve needed.
+- **Previously known?** Claude suggested moving from the Persian before one quotation to the Persian after another.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the four words to alternating sides of separate Qur’án parallels make sense in order?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#around-a-quotation)
+
+- **Four trials broke and source sensitivity was low.** Neither switching sides nor taking both sides of every other site helped. Cutting into genuine prose was hard to judge here.
+- **Statistical significance** · Small exploratory sample. Zero of four main passages, one of four unbroken controls at both lengths. Two Arabic and two Persian records.
+- **Previously known?** Fixed width allowed a test where the grammatical filter gave too few sites.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the three words immediately after each of eight written marks carry a new thought?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#written-marks)
+
+- **No complete readings.** We tried opposite kinds of words, alternating letter types and reversible words. Neither reading before the mark nor starting a word later helped.
+- **Statistical significance** · Descriptive masked comparisons. Zero of twelve main readings. Nine of twelve continuous controls passed at both lengths.
+- **Previously known?** The devices are literary precedents. BH00564 does not direct readers to use them this way.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does treating final yá as unpointed preserve the first eight locations in each sample?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/sources.md#sensitivity-to-final-yá)
+
+- **Opposite-word positions were sensitive to the convention.** Alternation was more stable. Reversal is independent of point classification.
+- **Statistical significance** · Spelling sensitivity in prepared text only. Of 32 sites per device, 17, 28 and 32 survived. Only 2, 20 and 32 kept their ordinal slot.
+- **Previously known?** Alternative pointing had been used in the earlier constrained verse study.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the words after 5, 9, 19, 95, 361 or one of three written signs yield a readable passage?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#moving-the-pieces)
+
+- **The best raw score came from repeating the same three words.** Compare the joins of the first eight pieces with pairs and triples in a separate index. Only the last four pieces were reserved.
+- **Statistical significance** · All 999 permutations of the whole search matched or beat the maximum. 2,660 groups in 591 records. Maximum 14/21. Zero of fourteen selected main readings against thirteen continuous comparisons at both lengths.
+- **Previously known?** The earlier study after nineteen took single words.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the source order of the eight pieces help after allowing for familiar words?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#moving-the-pieces)
+
+- **Two openings tied and the wider search explained the size of the advantage.** The strongest Arabic set followed alternating letters. The strongest Persian set began one word later after 9.
+- **Statistical significance** · Exploratory follow-up after seeing repetition. Combined plus-one estimate 0.339. Both scored 5.25 above their mean over all 40,320 orders. Of 999 whole searches, 256 surpassed and 82 tied. Zero of eight main readings passed.
+- **Previously known?** The first screen ranked by raw score.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the next four pieces continue either of the two leading openings in its original order?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#four-more-pieces)
+
+- **Both continuations scored at the bottom.** The eighth piece stayed fixed while pieces nine through twelve changed places. Both complete readings received two grades of 1.
+- **Statistical significance** · Descriptive test of reserved material. Arabic scored 3 against a mean of 4. Persian scored 1 against 1.25. All 24 orders equalled or surpassed each observed continuation.
+- **Previously known?** These two tied for the largest opening advantage.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [How often do 9 and 361 mark a single familiar expression?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#what-the-numbers-selected)
+
+- **Single spellings dominate the eligible sites.** The 9 sites often captured the first part of a name. The 361 sites almost always marked a joined spelling of all things.
+- **Statistical significance** · Counts after selection, sensitive to spacing and hamza. 687 of 972 sites at 9 were بهاء followed by الله. Of 192 sites at 361, 175 were كلشيء.
+- **Previously known?** Earlier studies identified the role of written hamza in both values.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does an apparent advantage after 361 carry into the final four pieces?](https://github.com/empyrien/wordofgod/blob/917a77ea97d7eae36e9d1ca3710a1adf15f0e698/research/short-readings/README.md#what-the-numbers-selected)
+
+- **Little advantage over other orders of the same words.** The immediate cuts often beat a one-word shift. Much of that difference was present regardless of order. All groups came from Arabic texts of the Báb.
+- **Statistical significance** · Exploratory comparison of eight records. Twelve of sixteen opening groups beat the shift. In the extension only three records surpassed the immediate pieces’ own mean over 24 orders. Three tied and two fell below.
+- **Previously known?** Reserved check specified after inspecting the opening comparison.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
