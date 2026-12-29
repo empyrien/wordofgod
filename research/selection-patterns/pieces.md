@@ -36,3 +36,23 @@ In context, the first selected word belongs to an image of the birds of understa
 Six source words remain in the paragraph after the first group, too few for another block of 19. Even allowing the next paragraph, **four** intervals in that block are divisible by 19. They are worth 988, 1,710, 1,900 and 190. Keeping the earlier unit of 76 still gives two choices, 988 and 1,900. Neither is preferred by the rule. Across the full eleven, no second group qualified under the same procedure even when paragraph crossings were allowed.
 
 The other two readable variants belonged to different works. BH00941 passed with the pieces reversed and BB00014 with each removal one word later. Their success is a reason to keep the comparisons. We have no sustained new reading here.
+
+## Take every longest run
+
+A [later search](long-pieces-plan.md) began at all the eligible starts in the paragraph survey. There are [13 distinct ways](data/pieces-sites.csv) to take five or more successive pieces. Ten use 19 throughout. Three more require the third and later amounts to divide evenly by the greatest common divisor of the first two. Two of those reach six pieces, in BH00974 and BH01176. This is a broader search than the original six-block test.
+
+| Method | Readable after three | Readable at the end | Both |
+|---|---:|---:|---:|
+| Fixed at 19 | 1/10 | 0/10 | 0/10 |
+| Additional routes using a larger divisor | 0/3 | 0/3 | 0/3 |
+| Move every cut earlier | 0/13 | 0/13 | 0/13 |
+| Move every cut later | 0/13 | 0/13 | 0/13 |
+| Reverse the pieces within each stage | 1/13 | 0/13 | 0/13 |
+| Shuffle the words within each stage | 0/13 | 0/13 | 0/13 |
+| Consecutive words | 9/13 | 11/13 | 9/13 |
+
+In [BH09416 ¶2](https://portlandiator.github.io/PI_browser/?id=BH09416&paragraph=2&lang=original), the first three amounts are 418, 38 and 836. The last two are 513 and 703. Here are the five pieces in order.
+
+> الّا هو له القدرة | یحیی | بقدرته و یحکم ما | ملک البهآء و النّور فی | الملک المتعالی
+
+The first nine words suggest “…but He, His is the power, He gives life by His power and decrees what…” Both assessments left that last “what” open. The source supplies شآء immediately after ما. The next numerical step instead goes to ملک. Both calls read the ending as a series of titles that fails to complete what went before. A different reading of ملک as a verb is possible, but neither call found it natural here. This is why we retain loose ends at one stage and make the next stage answer for them. [Short readings](data/piecesshort-key.csv) · [Long readings](data/pieceslong-key.csv) · [Scores](data/paired.csv)
