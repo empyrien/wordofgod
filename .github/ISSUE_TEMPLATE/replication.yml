@@ -20,6 +20,6 @@ body:
     id: observed
     attributes:
       label: Expected and observed outcomes
-      description: For an unknown reading, give the original sequence, independent readings and comparison results. Describe what the rule did on fresh material. Include variants, uncertainty, exclusions and links to shareable code or data.
+      description: For a proposed reading, show the Arabic or Persian in order. What sense, if any, survived on fresh material? Report blind comparisons separately from repeated counts. Include variants, uncertainty, exclusions and links to code or data.
     validations:
       required: true

@@ -1,14 +1,12 @@
 # Word of God
 
-**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+**Can readers understand the words without seeing the numbers?** We look for previously unknown, intelligible Arabic or Persian in the Writings of the Báb and Bahá’u’lláh. A fixed rule may use numbers or geometry to select words. The evidence we seek is a connected thought in the order recovered, even if it is only part of a sentence. [How to judge a reading](READING.md#before-choosing-an-experiment)
 
 **Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
-Can a reproducible procedure recover a previously unknown, intelligible passage from the Arabic or Persian Writings of the Báb and Bahá’u’lláh? We test different ways of reading and ask [what the words actually say](READING.md#what-does-it-say). A numerical or visual symmetry alone cannot answer that question.
+A numerical pattern, however rare, cannot establish that a passage exists. No visible pattern is needed to begin. We leave the words and subject open and test how far the sense continues.
 
 **The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
-
-**How to test an unknown reading.** Fix the method and leave the wording open. Can readers independently make sense of the Arabic or Persian in the order recovered, even when it is only part of a longer sentence? [Standing reading protocol](READING.md)
 
 ## Sources, methods, and results
 
@@ -20,6 +18,8 @@ Can a reproducible procedure recover a previously unknown, intelligible passage 
 Bahá’u’lláh’s image of diving into an ocean of words for pearls of wisdom is a guiding passage for this project. In paragraph 180 He uses the image when speaking about the Bayán. In paragraph 182 He invites readers to immerse themselves in His own words. [The Kitáb-i-Aqdas, ¶180](https://www.bahai.org/r/085561333) · [¶182](https://www.bahai.org/r/912049805)
 
 ## Before running another test
+
+For a search for new text, describe the original words or letters that the procedure will put before a reader. Give the selection rule without choosing the message in advance. Keep predictions of familiar wording separate as calibration.
 
 1. Start with the [method ledger](research/methods.md) for scoped misses and conditions for retesting. Read the [full experiment register](research/test-register.md) or its [machine-readable JSON](public/wordofgod/test-register.json) for previous attempts, results, significance and prior art.
 2. Check the [open questions](research/frontiers.md) and [decipherment criteria](research/decipherment.md) when choosing a new test.

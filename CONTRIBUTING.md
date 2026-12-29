@@ -1,16 +1,14 @@
 # Contributing to Word of God
 
-**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+**Searching for new text?** Start with the [linguistic test](READING.md#before-choosing-an-experiment). What ordered Arabic or Persian will a reader see without the numbers or your interpretation? A count, symmetry or statistical result alone cannot establish a reading.
 
 **Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
 Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
 
-A new reading can start with ordinary numbers and two unremarkable passages. Show what a fixed procedure produces without choosing the desired words first. [Why start with a procedure?](READING.md#why-start-with-a-procedure) explains why no visible pattern is required and why cumulative counting is only one example. If the wording helped you choose the procedure, identify that exploration and set aside fresh material for testing.
+Explain how the rule selects and orders the words. No particular number, shape, text pairing or visible pattern is required. If one text supplies instructions for reading another, identify both. If a readable edit suggested the rule, label that step exploratory and reserve fresh material for confirmation.
 
-Use the [reading protocol](READING.md) to evaluate intelligibility. Include fragments, all original positions and the comparisons that could give a similar impression by chance. Keep predictions of known wording as a separate check.
-
-To propose a cross-author cipher, identify the Báb’s passage that supplies the key and Bahá’u’lláh’s passage to decode. Publish the full original-script output, including uncertain letters, and explain how independent readers can check the proposed meaning. [Decipherment criteria](research/decipherment.md) · [Reviewed experiments from the contributor handoff](research/handoff-review.md)
+Lead the report with what the words say or where the sense breaks. Include the full original script, every position, uncertainties and any open edges of a fragment. Compare independent readings with shuffled words, matched alternatives and ordinary prose. Report whether the same procedure carried the thought into the next passage. Keep predictions of familiar wording separate as calibration. [Reading protocol](READING.md) · [Decipherment criteria](research/decipherment.md) · [Reviewed experiments from the contributor handoff](research/handoff-review.md)
 
 Search the [issues](https://github.com/empyrien/wordofgod/issues) and the [published record index](https://www.empyrien.com/wordofgod/records/index.json) to find related work. Choose a [hypothesis, replication, or correction form](https://github.com/empyrien/wordofgod/issues/new/choose) to start a discussion. An account is required to submit on GitHub. Anyone can read the site, the evidence, and public discussions.
 
