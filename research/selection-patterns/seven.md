@@ -6,7 +6,7 @@ Of the 24 [drawn locations with room to continue](openings.md), one supplied a f
 
 ## What can be read
 
-In the [original Persian, BH00199 ¶27](https://www.bahai.org/r/443861267), an editor saw only the first 38 words, without the Arabic, the calculations or any scores. The editor chose 17 of them. In rough English, the shortened opening asks that by the grace of the Merciful all should see everything as passing and God as abiding.
+In the [original Persian, BH00199 ¶27](https://www.bahai.org/r/443861267), an editor saw only the first 38 words, without the Arabic, the calculations or any scores. The editor chose 17 of them. In rough English, the shortened opening asks that by the grace of the Merciful they should see all as passing and God as abiding. The editor has already made “all” the object of seeing. In the original all see *themselves* as passing.
 
 The arithmetic alone then extends the thought to continual service, guiding the heedless and drawing veiled souls toward oneness. The last word means **strife**. It is included even though its connection is still open. Counting a loose end as permissible was part of the reading standard. Of the 21 words added here, 18 lie beyond the editor’s view. A reader requiring a complete sentence would already stop.
 
