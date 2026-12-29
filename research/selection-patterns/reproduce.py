@@ -89,6 +89,8 @@ def run(raw, destination):
     job("meaning", "report", out)
     job("placements", raw, out, private)
     job("placements", "report", out)
+    job("jacob", raw, out, private)
+    job("jacob", "report", out)
     job("neutral", out, private)
     job("neutral", "report", out)
     job("verify", raw, out, private)
