@@ -82,6 +82,7 @@ def run(raw, destination):
     job("seven", raw, out, private)
     job("next_persian", raw, out, private)
     job("anchored", raw, out, private)
+    job("near", raw, out)
     job("verify", raw, out, private)
     expected = {p.name for p in SAVED.glob("*.csv")}
     actual = {p.name for p in out.glob("*.csv")}
