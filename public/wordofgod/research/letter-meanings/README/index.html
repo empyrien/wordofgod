@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-meanings/README/">
+<meta name="description" content="Test whether the meanings that the Báb gives to letters are a key to those that Bahá’u’lláh gives, and read the name he finds in الم.">
+<title>Are the Báb’s letter meanings a key to Bahá’u’lláh’s? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Are the Báb’s letter meanings a key to Bahá’u’lláh’s?</h1>
+<p>The Báb often says what a letter stands for: “the Dál is His nearness”, “the Wáv is guardianship”. Collected, these sayings look like a key. I collected them all with a fixed search and tested the key on the letters that Bahá’u’lláh explains.</p>
+<p><strong>Result: no. It is not a fixed key, even for the Báb himself.</strong></p>
+<ul>
+<li><strong>The key fails.</strong> Of 26 letter meanings in Bahá’u’lláh’s texts it gives one. Chance alone would give about five.</li>
+<li><strong>The older Shí‘í key fails too.</strong> It gives none of the 26.</li>
+<li><strong>The Báb gives one letter many meanings.</strong> Alif has 56 in his texts and Há’ 30. Only 84 of his 318 meanings come back in a second text of his.</li>
+<li><strong>Both authors say why.</strong> Each explains the same letter again “in another station”.</li>
+<li><strong>One passage does use letters as a key, and says so.</strong> Bahá’u’lláh reads the order of the Báb’s name, ‘Alí before Muḥammad, from the letters الم at the head of the Qur’an’s second chapter. I found this while checking places. It was not a prediction of the test.</li>
+</ul>
+<p>So the Báb’s letter meanings should not be used to spell out a letter that Bahá’u’lláh leaves unexplained.</p>
+<h2>The test</h2>
+<p><a href="../extract.py"><code>extract.py</code></a> found 643 passages by the Báb and 546 by Bahá’u’lláh that name letters close to one another or to a word for “letter” or “meaning”. Two model readers read every passage, shuffled and without the author’s name. They wrote down each letter that stands for something, and its meaning (<a href="../reader-instructions/">instructions</a>). Of the 482 meanings found by either reader, both gave 385. Only those are used.</p>
+<p>The <a href="../protocol/">protocol</a> was fixed before any of Bahá’u’lláh’s passages was read. Chance was made hard to beat. Many meanings begin with their own letter, so chance also draws words that begin with that letter. The second test sets the Báb’s key against the meanings in two traditions of the alphabet, the tradition of the Basmala and the saying on the word ‘abd.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Result</th>
+<th align="right">p</th>
+<th align="right">Adjusted p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Is the meaning in the Báb’s key more often than by chance?</td>
+<td>1 of 26, against 5.0 expected</td>
+<td align="right">.999</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>2. Is the Báb’s key right more often than the traditional key, both cut to the same length?</td>
+<td>neither is ever right</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+</tbody></table></div>
+<p>A hit needed both. The one match is Alif for the oneness of God (الأحدية), in <a href="https://portlandiator.github.io/PI_browser/?id=BH00020&amp;paragraph=40&amp;lang=original">BH00020 ¶40</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BB00014&amp;paragraph=79&amp;lang=original">BB00014 ¶79</a>.</p>
+<p>Other ways of counting agree. One unit per text gives 1 of 11. Counting what either reader found gives 7 of 41 against 8.8 expected. Matching by root consonants gives 5 of 26 against 6.9 (<a href="../result.json"><code>result.json</code></a>).</p>
+<p><strong>How firm is it?</strong> If the key were right half the time, the test would have shown it 96 times in 100. If it were right 30% of the time, only 37 times in 100. The true share is unlikely to be above 17%, if the 26 meanings are taken as separate cases.</p>
+<h2>The same letters in both authors</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Bahá’u’lláh</th>
+<th>The Báb, in the most texts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ا</td>
+<td>divinity, oneness, the white earth, completion, rising, making manifest</td>
+<td>appearance, fire, Muḥammad, command, will</td>
+</tr>
+<tr>
+<td>ل</td>
+<td>guardianship (two texts), hidden knowledge, establishing</td>
+<td>banner, kindness, link, ‘Alí</td>
+</tr>
+<tr>
+<td>م</td>
+<td>prophethood, the reality of Muḥammad, the Giver, the four pillars</td>
+<td>glory (four texts), Fáṭimah</td>
+</tr>
+<tr>
+<td>ه</td>
+<td>the hidden, the eye of the temple of letters, the family of the cloak</td>
+<td>unity (four texts), spirit, gate</td>
+</tr>
+<tr>
+<td>و</td>
+<td>the manifest, the creation of the heavens</td>
+<td>guardianship (four texts)</td>
+</tr>
+<tr>
+<td>ن</td>
+<td>the bounty of love</td>
+<td>light (three texts), will</td>
+</tr>
+</tbody></table></div>
+<p>The sharpest contrast is guardianship, ولاية. For Bahá’u’lláh “the Lám is the letter of guardianship”. The Báb gives that meaning to Wáv, the letter it begins with, in four texts, and to Lám in none of the meanings collected. He does once call Lám the letter of ‘Alí, which is close in sense (<a href="https://portlandiator.github.io/PI_browser/?id=BB00008&amp;paragraph=6&amp;lang=original">BB00008 ¶6</a>). The test counts words and not ideas, so it misses that.</p>
+<p><strong>Both say that a letter has more than one meaning.</strong> The Báb writes of the Wáv that “this letter has many stations” (<a href="https://portlandiator.github.io/PI_browser/?id=BB00010&amp;paragraph=135&amp;lang=original">BB00010 ¶135</a>). In one commentary Bahá’u’lláh explains الم three times over, each “in a station” of its own (<a href="https://portlandiator.github.io/PI_browser/?id=BH00020&amp;paragraph=27&amp;lang=original">BH00020 ¶¶27 and 40</a>).</p>
+<p><strong>The Báb is not random either.</strong> When his meanings are dealt out again within each text, 32 of 318 come back in another text by chance, against the real 84 (p = .0001). Most of that is the habit of using a word that begins with the letter. For the 178 meanings that do not, it is 28 against 20 (p = .04, noticed afterwards and not corrected).</p>
+<h2>A name read from three letters</h2>
+<p>In his Commentary on the Disconnected Letters, Bahá’u’lláh gives a rule for الم and then uses it. In my translation:</p>
+<blockquote>
+<p>… by the Lám the guardianship of His guardian, for the Lám is the letter of guardianship, if you but knew it, and by the Mím the prophethood of His beloved, for it is the letter of prophethood … And He put the letter of guardianship before the letter of prophethood, that those who have hearts may testify that this is good news … that He who comes after Muḥammad puts, in His mighty name, the name of guardianship before the name of prophethood, as you know in “‘Alí before Muḥammad”. (<a href="https://portlandiator.github.io/PI_browser/?id=BH00020&amp;paragraph=41&amp;lang=original">BH00020 ¶¶40–41</a>)</p>
+</blockquote>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What he says</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Key</td>
+<td>ل is guardianship, so ‘Alí. م is prophethood, so Muḥammad.</td>
+</tr>
+<tr>
+<td>Order</td>
+<td>In الم the Lám stands before the Mím.</td>
+</tr>
+<tr>
+<td>Reading</td>
+<td>‘Alí, then Muḥammad: ‘Alí-Muḥammad, the Báb</td>
+</tr>
+</tbody></table></div>
+<p>The passage stands in two copies I could check: <a href="https://reference.bahai.org/fa/t/b/MAS4/mas4-68.html">the print, Má’idiy-i-Ásmání 4, p. 68</a>, and the manuscript <a href="https://afnanlibrary.org/d/inba_v036/?page=228">INBA 36, p. 227</a>. Both agree with the typed text in the words quoted, apart from a small difference in one verb in the manuscript.</p>
+<p>This is the clearest case so far in this project of an author giving a key, an order and the name that results. It is an open reading, printed long ago, and no hidden message was recovered by this study. Three cautions apply.</p>
+<ul>
+<li><strong>It cannot be tested further on the Qur’an.</strong> Eight chapters open with both letters (الم six times, المص and المر), and Lám comes first in all of them. There is no case in which the order could have gone the other way.</li>
+<li><strong>The Báb’s reading of the same letters is different.</strong> For him الم is Muḥammad, ‘Alí and Fáṭimah, in that order (<a href="https://portlandiator.github.io/PI_browser/?id=BB00008&amp;paragraph=6&amp;lang=original">BB00008 ¶6</a>). The two agree on Lám and not on Mím.</li>
+<li><strong>The name was known beforehand.</strong> He explains why the letters fit it. He does not say that a reader could have found it from them.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>Few places.</strong> Bahá’u’lláh seldom explains letters. Most of his 546 passages only use letters as short forms of people’s names and places, or name the Káf and Nún of “Be”. Ten of the 26 meanings come from one commentary. The protocol asked for at least 10 texts and there are 11, three of which have only a saying that he quotes from Shaykh Aḥmad (“the Alif is completion”). Without it there are 23 meanings in 8 texts, still with one match.</li>
+<li><strong>The search misses some places.</strong> The letters of the Temple in the Súriy-i-Haykal, which he addresses one by one, are not among the meanings. They were <a href="../../order/temple-plan/">tested before</a>: two of four initials and one of four words agreed. Letters written as single characters are missing too.</li>
+<li><strong>Model readers.</strong> All readers were copies of Claude Opus 5.5, so their agreement is not that of two people. I checked all 23 of Bahá’u’lláh’s passages with a meaning and 28 of the Báb’s 318. Some choices are open to doubt, such as “the eye of the temple of letters”.</li>
+<li><strong>Typed texts.</strong> Apart from the passage on الم no manuscript was consulted. At least one of the Báb’s words looks like a typing error (قبر for Ṣád).</li>
+<li>The traditional key was copied from a <a href="https://thaqalayn.com/chapter/28/1/24">web edition of Ma‘ání al-Akhbár</a>. The wording on ‘abd is the one the Báb quotes.</li>
+<li>I checked the manuscript page myself, knowing what it should say. The translations are the model’s and no person has checked them. I could not open Stephen Lambden’s page on this commentary, which may already discuss the passage.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>Whether Bahá’u’lláh or the Báb reads a name from the order of letters in any other place. The pattern to look for is a letter called “the letter of” something, followed by words for before and after. This has since been <a href="../../letter-rank/README/">searched</a>. The Báb gives the two letters of كن to ‘Alí and Muḥammad, in both directions, and does not call it a name.</li>
+<li>Two people who read Arabic could mark the passages in <a href="../passages.csv"><code>passages.csv</code></a>.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 extract.py COLLECTION
+python3 score.py COLLECTION
+python3 after.py
+</code></pre>
+<p><a href="../reading-1.tsv"><code>reading-1.tsv</code></a> and <a href="../reading-2.tsv"><code>reading-2.tsv</code></a> hold what each reader wrote, <a href="../bab-key.csv"><code>bab-key.csv</code></a> the Báb’s meanings with their texts, and <a href="../tested.csv"><code>tested.csv</code></a> the 26 meanings tested. <a href="../frozen.sha256"><code>frozen.sha256</code></a> has the hashes of the protocol, the instructions, the scripts and the passages as they stood before the reading. The addendum was added to the protocol later.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

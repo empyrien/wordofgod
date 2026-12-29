@@ -1,0 +1,268 @@
+{
+ "texts": 1860,
+ "streams": 3720,
+ "at": [
+  {
+   "p": 0.0005,
+   "streams": 3,
+   "expected": 1.9
+  },
+  {
+   "p": 0.001,
+   "streams": 4,
+   "expected": 3.7
+  },
+  {
+   "p": 0.005,
+   "streams": 12,
+   "expected": 18.6
+  },
+  {
+   "p": 0.01,
+   "streams": 29,
+   "expected": 37.2
+  },
+  {
+   "p": 0.05,
+   "streams": 116,
+   "expected": 186.0
+  }
+ ],
+ "smallest_holm": 1,
+ "power": [
+  {
+   "author": "BB",
+   "planted": 0.02,
+   "found": 0,
+   "runs": 10
+  },
+  {
+   "author": "BB",
+   "planted": 0.05,
+   "found": 0,
+   "runs": 10
+  },
+  {
+   "author": "BB",
+   "planted": 0.1,
+   "found": 6,
+   "runs": 10
+  },
+  {
+   "author": "BB",
+   "planted": 0.2,
+   "found": 10,
+   "runs": 10
+  },
+  {
+   "author": "BH",
+   "planted": 0.02,
+   "found": 0,
+   "runs": 10
+  },
+  {
+   "author": "BH",
+   "planted": 0.05,
+   "found": 10,
+   "runs": 10
+  },
+  {
+   "author": "BH",
+   "planted": 0.1,
+   "found": 10,
+   "runs": 10
+  },
+  {
+   "author": "BH",
+   "planted": 0.2,
+   "found": 10,
+   "runs": 10
+  }
+ ],
+ "test_2": [
+  {
+   "author": "BB",
+   "family": "C",
+   "direction": 1,
+   "control": false,
+   "planted": 0,
+   "texts": 546,
+   "observed": -5.2444,
+   "chance": -5.074,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BB",
+   "family": "C",
+   "direction": -1,
+   "control": false,
+   "planted": 0,
+   "texts": 546,
+   "observed": -5.1884,
+   "chance": -5.0737,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BB",
+   "family": "D",
+   "direction": 1,
+   "control": false,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.8768,
+   "chance": -4.7442,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BB",
+   "family": "D",
+   "direction": -1,
+   "control": false,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.8869,
+   "chance": -4.7447,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BH",
+   "family": "C",
+   "direction": 1,
+   "control": false,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2592,
+   "chance": -4.2213,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BH",
+   "family": "C",
+   "direction": -1,
+   "control": false,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2581,
+   "chance": -4.222,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BH",
+   "family": "D",
+   "direction": 1,
+   "control": false,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2577,
+   "chance": -4.2289,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BH",
+   "family": "D",
+   "direction": -1,
+   "control": false,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2725,
+   "chance": -4.2287,
+   "p": 1.0,
+   "holm": 1
+  },
+  {
+   "author": "BB",
+   "family": "C",
+   "direction": 1,
+   "control": true,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.6555,
+   "chance": -4.5127,
+   "p": 1.0
+  },
+  {
+   "author": "BB",
+   "family": "C",
+   "direction": -1,
+   "control": true,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.682,
+   "chance": -4.5125,
+   "p": 1.0
+  },
+  {
+   "author": "BB",
+   "family": "D",
+   "direction": 1,
+   "control": true,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.4992,
+   "chance": -4.3809,
+   "p": 1.0
+  },
+  {
+   "author": "BB",
+   "family": "D",
+   "direction": -1,
+   "control": true,
+   "planted": 0,
+   "texts": 546,
+   "observed": -4.5033,
+   "chance": -4.3808,
+   "p": 1.0
+  },
+  {
+   "author": "BH",
+   "family": "C",
+   "direction": 1,
+   "control": true,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -3.9296,
+   "chance": -3.9012,
+   "p": 1.0
+  },
+  {
+   "author": "BH",
+   "family": "C",
+   "direction": -1,
+   "control": true,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -3.9393,
+   "chance": -3.9016,
+   "p": 1.0
+  },
+  {
+   "author": "BH",
+   "family": "D",
+   "direction": 1,
+   "control": true,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2535,
+   "chance": -4.1669,
+   "p": 1.0
+  },
+  {
+   "author": "BH",
+   "family": "D",
+   "direction": -1,
+   "control": true,
+   "planted": 0,
+   "texts": 5454,
+   "observed": -4.2346,
+   "chance": -4.167,
+   "p": 1.0
+  }
+ ]
+}

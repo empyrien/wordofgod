@@ -1,0 +1,87 @@
+{
+  "units": 176,
+  "eligible_units": 112,
+  "units_in_modal_tests": 56,
+  "units_in_rank_test": 24,
+  "test_1_signature_in_predicted_order": {
+    "M": 106,
+    "of": 168,
+    "expected_under_null": 49.25,
+    "p_one_sided": 9.99990000099999e-06,
+    "alpha": 0.0167,
+    "hit": true
+  },
+  "test_2_position_carries_signature": {
+    "S": 0.5261,
+    "p_one_sided": 9.99990000099999e-06,
+    "alpha": 0.0167,
+    "hit": true
+  },
+  "test_3_first_section_rhymes_most": {
+    "mean_rank": 1.667,
+    "p_one_sided": 6.999930000699993e-05,
+    "alpha": 0.0167,
+    "hit": true
+  },
+  "by_position": {
+    "1": {
+      "sections": 112,
+      "modal_letters": {
+        "ن": 104.83,
+        "ا": 4.5,
+        "ر": 1.0,
+        "و": 0.5,
+        "ت": 0.5,
+        "ب": 0.33
+      },
+      "mean_R": 0.458,
+      "words_per_paragraph": 84.2
+    },
+    "2": {
+      "sections": 112,
+      "modal_letters": {
+        "ا": 40.42,
+        "ك": 33.62,
+        "ن": 11.23,
+        "ء": 4.02,
+        "ل": 3.83,
+        "ت": 3.53
+      },
+      "mean_R": 0.1725,
+      "words_per_paragraph": 76.8
+    },
+    "3": {
+      "sections": 112,
+      "modal_letters": {
+        "ه": 26.53,
+        "ن": 14.12,
+        "ل": 7.17,
+        "ر": 5.33,
+        "ت": 4.87,
+        "ا": 4.0
+      },
+      "mean_R": 0.1964,
+      "words_per_paragraph": 85.5
+    },
+    "4": {
+      "sections": 112,
+      "modal_letters": {
+        "ه": 25.75,
+        "ن": 18.95,
+        "ا": 6.83,
+        "ل": 5.03,
+        "ر": 3.53,
+        "ء": 3.17
+      },
+      "mean_R": 0.1195,
+      "words_per_paragraph": 85.6
+    }
+  },
+  "predicted": {
+    "1": "ن",
+    "2": "ك",
+    "3": "ه"
+  },
+  "shuffles": 100000,
+  "seed": 20261216
+}

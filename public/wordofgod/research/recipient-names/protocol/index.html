@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/recipient-names/protocol/">
+<meta name="description" content="The sample, rules, controls and three addenda fixed before each part of the study of recipients’ names.">
+<title>Protocol: is the recipient’s name spelled in the letters of a tablet? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: is the recipient’s name spelled in the letters of a tablet?</h1>
+<p>Written on 12 December 2026, before any letter stream in these texts was compared with a recipient. I had seen the list of recipients in the catalogue, the lengths of the texts, and the openings of five texts, which I read to learn the file format.</p>
+<h2>The question</h2>
+<p>Many of the texts were sent to a named person. The <em>Partial Inventory</em> catalogue gives a recipient for most of them. If either author put names into the initial letters of words or paragraphs, or chose divine names with the same letter value as the recipient’s name, a text should contain its own recipient’s name more often than it contains the names of other people’s recipients. That comparison needs no guess about what a message should say.</p>
+<p>Two things point this way. The letters addressed in BH03402 <a href="../../order/README/">spell the name of Mírzá Mihdí</a>. Scholars report that the Báb paired people with names of God of the same value (<a href="../../frontiers/">frontier 2</a>).</p>
+<p><strong>Earlier tests that are close.</strong> A <a href="../../letter-streams/README/">search of letters at repeated markers</a>, which also read paragraph openings, looked for fourteen or more letters that spell words found elsewhere. It could not see a short name. A <a href="../../parallel-composition/README/">test of invocations</a> compared the first word of an address with the invocation, including equal values, and found nothing. It used the addressed word, often a title, and not the recipient in the catalogue.</p>
+<h2>Texts and names</h2>
+<ul>
+<li><strong>Texts.</strong> Every original text in the pinned collection, by the Báb (BB) or Bahá’u’lláh (BH), whose recipient field yields a name in <a href="../names.json"><code>names.json</code></a>.</li>
+<li><strong>Names.</strong> <code>names.json</code> was made from the recipient field alone. It maps romanised given names and well-known titles to Arabic spelling. The longest match wins. Names shorter than three letters are left out.</li>
+<li><strong>Left out.</strong> Recipients described through a relation (“wife of”, “son of” and so on), and everything after “et al”, “and” or an opening relation word.</li>
+<li><strong>Repeats.</strong> Texts with the same names and the same first ten words after the opening paragraph count once. The lowest ID is kept.</li>
+<li><strong>Spelling.</strong> The project’s <code>normalize</code>, then ة as ه, ؤ as و, ئ as ي, and no hamza.</li>
+</ul>
+<h2>Letter streams</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Stream</th>
+<th>A hit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>First letters of successive paragraphs</td>
+<td>The name stands in the stream without a gap</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Last letters of successive paragraphs</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>3</td>
+<td>First letters of successive words, whole text</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Last letters of successive words, whole text</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>5</td>
+<td>First letters of words, from the first word of the text or of the second paragraph</td>
+<td>The name starts exactly there</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Opening paragraph of up to 16 words, Bahá’u’lláh</td>
+<td>A word of three or more letters, with or without its article, has the same value as the name and is not the name</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The same, the Báb</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Streams 1 to 4 together</td>
+<td>Two or more of the recipient’s names run together in catalogue order, six letters or more</td>
+</tr>
+</tbody></table></div>
+<p>Forward order only. No skips, no reversal, no other alphabets.</p>
+<h2>Score and comparison</h2>
+<p>A hit counts −ln(r), where r is the share of all texts in which that name is a hit in that stream, so a rare name counts for more. A text’s score is the sum over its names. The statistic is the total over all texts. In test 8 every hit counts one.</p>
+<p>The comparison deals the recipients out again at random among texts with the same author, the same catalogue language, the same fifth of the length range and the same sex of recipient. 9,999 deals, seed 20261212, one-sided, (1 + deals at least as high) / 10,000. Holm correction over the eight tests.</p>
+<p><strong>A hit for the idea</strong> is an adjusted p of .05 or less with at least five different recipients among the texts that count. Then the matches are read one by one. Every match in test 8 is read whatever its p.</p>
+<p><strong>A miss</strong> is anything else.</p>
+<h2>Can the method find a name at all?</h2>
+<p>Two controls are run first. If either fails, the eight tests are not run.</p>
+<ul>
+<li><strong>A.</strong> The name as an ordinary word of the text. Cataloguers took many recipients from the text itself, so this must be far above chance. It checks the spelling table.</li>
+<li><strong>B.</strong> The name spelled by letters written separately or by letter names («ميم», «الحاء»), read in order. The single letter و is left out because it is the word “and”.</li>
+</ul>
+<p><strong>Sensitivity.</strong> For each of tests 1 to 5, names are planted in k randomly chosen texts that have a long enough stream, and k is raised until at least 80% of 200 trials pass p ≤ .05/8. The smallest such k is reported. A miss then means that fewer than about k texts carry a name in that way.</p>
+<h2>What this cannot show</h2>
+<p>A name in a stream would be a feature of composition and not a message. A miss covers these eight rules and these typed texts only. Paragraph divisions in the typed texts may be the editors’.</p>
+<h2>Addendum: control B failed, and the rule for stopping is changed</h2>
+<p>Written after the two controls were run and before any of the eight tests was scored.</p>
+<p><strong>What happened.</strong> Control A passed: 3,316 texts contain their recipient’s name as a word, far above chance. Control B failed: one hit, where shuffled recipients give about 0.8 (p = .61). The rule above says that the eight tests are then not run.</p>
+<p><strong>Why it failed</strong> (<a href="../control-b.json"><code>control-b.json</code></a>). The detector was faulty. It misses the known case, BH03402, because the letter names «هاء» and «ياء» lose their hamza in the spelling rule and were then left out as ordinary words. The control was also badly chosen. Only 477 of 6,869 texts have three or more separate letters, and only 17 have three in a row. The catalogue, too, gives such recipients by single letters, which are not in the name table. So the control tested whether a rare practice is common. It did not test whether the method works.</p>
+<p><strong>What changes.</strong></p>
+<ol>
+<li>The detector is corrected: «هاء» and «ياء» are recognised before the hamza is dropped, and the letters that directly follow the vocative «يا» are also read as a stream of their own. The correction is accepted only if it finds مهدي in BH03402. Control B is then run once more and reported as B2, whatever it gives. The first result stays in the record.</li>
+<li>B and B2 no longer decide whether the tests run. In their place, a name planted in each of streams 1 to 5 must be found by the same code in 100 of 100 trials.</li>
+<li>The eight tests, their score, the shuffling and the threshold stay as they were.</li>
+</ol>
+<p><strong>What this costs.</strong> The stopping rule was changed after it had said stop. For that reason a positive result in the eight tests will be reported as a lead that needs a fresh sample, and not as a confirmed finding, whatever its p. A null result will be read only as far as the sensitivity figures allow.</p>
+<h2>Second addendum: does the opening play on the recipient’s name?</h2>
+<p>Written after the eight tests gave no result, and before the rule below was run on any text.</p>
+<p><strong>What was noticed.</strong> All three matches of test 7 share the recipient’s own root: «الأجود» in two letters to Siyyid Javád Karbalá’í (جواد, root ج و د) and «أدين» in a letter to Dayyán (ديان, root د ي ن). That is open wordplay, not a hidden number. The examples were found by chance and cannot test the idea.</p>
+<p><strong>Rule.</strong> In the opening paragraph, up to its first 16 words, look for a word that has the root of the recipient’s name and is not the name itself. The roots and their patterns are in <a href="../roots.json"><code>roots.json</code></a>, written from the list of names without opening any text. Names without an Arabic root of their own (Ibráhím, Ismá‘íl, Manúchihr, Nawrúz, Ja‘far, Gawhar) are left out. A word that follows عبد, ابو, ابا, ابي, اسم or اسمي is skipped, because it belongs to a name.</p>
+<p><strong>Sample.</strong> The Báb: every recipient in this study except Siyyid Javád Karbalá’í and Dayyán, and except entries that the catalogue marks with “?”. Bahá’u’lláh: the same roots and rule, every recipient not marked with “?”.</p>
+<p><strong>Score.</strong> Each recipient has one vote, whatever the number of texts: the mean over the recipient’s texts of the sum of −ln(r) over the roots found, where r is the share of that author’s texts in which the root occurs. Names are dealt out again among recipients of the same author and sex. 9,999 deals, seed 20261213, one-sided, Holm over the two authors.</p>
+<p><strong>A hit</strong> is an adjusted p of .05 or less with at least five different recipients. The matches are then read one by one.</p>
+<p><strong>Weak points known in advance.</strong> A cataloguer may have inferred a recipient from such a word in the opening, which would make the argument circular. A hit would show a visible habit of address. It would not be a cipher and would not support one.</p>
+<h2>Third addendum: seven openings in manuscript photographs</h2>
+<p>Written after the second addendum was scored and after I had seen one of the seven places myself (BH04183, INBA 51, image 43). It checks the typed text and is not a significance test.</p>
+<p>Seven of the 36 matches for Bahá’u’lláh that do not involve the name ‘Alí have a link to a photographed INBA volume. Two language-model readers copy the lines above each text and above five other texts drawn at random from the same volumes (<a href="../reader-instructions/">instructions</a>). They are not told the typed opening, the recipient or the purpose. A match is confirmed if both readers give the divine name. It is independent of the catalogue if the manuscript itself names the recipient, above the text or in it.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

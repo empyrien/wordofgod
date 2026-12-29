@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-recipes/reader-instructions/">
+<meta name="description" content="The instructions for finding elements tied to letters, words or amounts.">
+<title>Instructions for the readers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions for the readers</h1>
+<p>You will read numbered Arabic and Persian passages. Each has a little text BEFORE and AFTER it for context. The typed texts contain spelling errors.</p>
+<p>Find every place where one of the four elements, <strong>fire</strong> (نار, آتش), <strong>air</strong> (هواء), <strong>water</strong> (ماء, آب) or <strong>earth</strong> (تراب, خاک, ارض when it stands for the element), is tied by the text itself to</p>
+<ul>
+<li>a <strong>letter</strong> (for example “the letter X is the element Y”, or letters of a word distributed among elements),</li>
+<li>a <strong>word or name</strong> or a part of a phrase (for example “the word X is the element Y”),</li>
+<li>or an <strong>amount</strong> (for example “of Y take so many parts”).</li>
+</ul>
+<p>Report only what the text says. Do not fill in an element or a letter that is not stated, and do not use any outside system of letters and elements. Ordinary mentions of fire, water and so on without such a tie are left out. Most passages have nothing. If the text ties several sets, give one entry for each set.</p>
+<p>Write a JSON list. One entry for each set:</p>
+<p>{&quot;id&quot;: &quot;one-12&quot;,
+ &quot;whole&quot;: &quot;the word, name or phrase whose letters or parts are distributed, in Arabic script as written, or null&quot;,
+ &quot;whole_is_explicit&quot;: true or false,
+ &quot;ties&quot;: [{&quot;element&quot;: &quot;fire|air|water|earth&quot;, &quot;kind&quot;: &quot;letter|word|amount&quot;, &quot;item&quot;: &quot;the letter as a single character, or the word, as written&quot;, &quot;amount&quot;: number or null}],
+ &quot;quote&quot;: &quot;the Arabic or Persian words that say it&quot;,
+ &quot;note&quot;: &quot;one short sentence in English, with any doubt&quot;}</p>
+<p>Give the ties in the order of the text. Read every passage yourself from beginning to end. Do not search with a script, do not open any other file, and do not look for the source of the passages.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

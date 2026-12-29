@@ -1,0 +1,33 @@
+{
+ "left_out": {
+  "BB: dates and references": 44,
+  "BB: figures outside brackets": 503,
+  "BB: in a table": 297,
+  "BH: dates and references": 468,
+  "BH: figures outside brackets": 4113,
+  "BH: known forms of Bahá": 1539
+ },
+ "tests": {
+  "A BB": {
+   "places": 66,
+   "hits": 2,
+   "expected": 0.57,
+   "p": 0.1042,
+   "adjusted": 0.2084
+  },
+  "A BH": {
+   "places": 425,
+   "hits": 4,
+   "expected": 1.45,
+   "p": 0.05,
+   "adjusted": 0.15
+  },
+  "C": {
+   "places": 485,
+   "hits": 2,
+   "expected": 4.54,
+   "p": 0.9505,
+   "adjusted": 0.9505
+  }
+ }
+}

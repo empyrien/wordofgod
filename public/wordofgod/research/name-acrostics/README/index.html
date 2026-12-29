@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/name-acrostics/README/">
+<meta name="description" content="Read whether the lines of poems or the paragraphs of tablets spell one of 281 names.">
+<title>Do the lines of a poem or the paragraphs of a tablet spell a name? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Do the lines of a poem or the paragraphs of a tablet spell a name?</h1>
+<p>In Persian and Arabic verse the usual acrostic is short: the first letters of the lines spell a person’s name. Earlier studies here could not see that. The <a href="../../acrostics/README/">acrostic study</a> looked for stretches that read like language, and would usually miss a name. The <a href="../../recipient-names/README/">recipient study</a> looked only for a text’s own recipient and only forward. This study looks for 281 names, downward and upward, in all 7,546 texts of the Báb and Bahá’u’lláh that have at least four lines or paragraphs.</p>
+<p><strong>Result: no name was found.</strong></p>
+<ul>
+<li><strong>Verse.</strong> In 73 texts typed in short lines one name of four letters turns up, where chance gives about as much (p = .36). Three poems with a name in them would very probably have shown.</li>
+<li><strong>All texts.</strong> The first letters of paragraphs (p = .30) and the last letters (p = .49) hold no more names than the same paragraphs in random order.</li>
+<li><strong>The recipient’s own name.</strong> It stands there in two of 4,330 texts, adjusted p = .11. Both are short names, امين and علي.</li>
+<li><strong>No single text stands out.</strong> Every adjusted p is 1.</li>
+<li><strong>The poems do carry a name, in the open.</strong> Eight of 18 poems by Bahá’u’lláh have his pen name درويش, Darvísh, in the last couplet or the one before. This was noticed afterwards. It is the ordinary way for a Persian poet to sign.</li>
+</ul>
+<h2>The tests</h2>
+<p>The <a href="../protocol/">protocol</a> and the <a href="../names.py">list of names</a> were fixed before any letter was compared with a name. The list has the names of recipients in the catalogue, and names and titles of the Báb, Bahá’u’lláh and their circle. Names of three letters fall together by chance too often and count only in test 5.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th align="right">Streams</th>
+<th align="right">Hits</th>
+<th align="right">Score</th>
+<th align="right">By chance</th>
+<th align="right">p</th>
+<th align="right">Adjusted p</th>
+<th align="right">The same names with letters scrambled, p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. First letters of lines, 73 line texts, any place</td>
+<td align="right">73</td>
+<td align="right">1</td>
+<td align="right">4.1</td>
+<td align="right">3.1</td>
+<td align="right">.36</td>
+<td align="right">.90</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>2. First letters of half-lines, seven texts typed that way</td>
+<td align="right">21</td>
+<td align="right">3</td>
+<td align="right">13.7</td>
+<td align="right">5.7</td>
+<td align="right">.10</td>
+<td align="right">.39</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>3. First letters of paragraphs, at the beginning or end</td>
+<td align="right">7,546</td>
+<td align="right">19</td>
+<td align="right">88.0</td>
+<td align="right">78.8</td>
+<td align="right">.30</td>
+<td align="right">.90</td>
+<td align="right">.99</td>
+</tr>
+<tr>
+<td>4. Last letters of paragraphs, the same</td>
+<td align="right">7,546</td>
+<td align="right">36</td>
+<td align="right">162.9</td>
+<td align="right">163.2</td>
+<td align="right">.49</td>
+<td align="right">.90</td>
+<td align="right">.98</td>
+</tr>
+<tr>
+<td>5. The recipient’s own name in these places</td>
+<td align="right">4,330 texts</td>
+<td align="right">2</td>
+<td align="right">14.6</td>
+<td align="right">3.5</td>
+<td align="right">.02</td>
+<td align="right">.11</td>
+<td align="right"></td>
+</tr>
+</tbody></table></div>
+<p>A hit counts more the less likely it is. Chance is 9,999 random orders of each text’s own lines or paragraphs, and in test 5 as many deals of the recipients among similar texts. No hit is longer than five letters. The two of five letters are قاييم in BH01234, with an unusual spelling, and ايران, “Iran”, in the last letters of BH01675. The second is the least likely of all. One such hit or a less likely one is expected in any given text with a chance of 1 in 6,000, and 7,546 texts were read in two ways. <a href="../hits.csv"><code>hits.csv</code></a> has every hit.</p>
+<h2>What would have been found</h2>
+<p>Names were planted in shuffled texts.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Planted</th>
+<th>Found</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A name in each of 3 line texts, total of test 1</td>
+<td>93 times in 100</td>
+</tr>
+<tr>
+<td>In 3 of the half-line streams, test 2</td>
+<td>97 in 100</td>
+</tr>
+<tr>
+<td>In each of 8 texts by first letters of paragraphs, test 3</td>
+<td>86 in 100</td>
+</tr>
+<tr>
+<td>In each of 15 texts by last letters, test 4</td>
+<td>97 in 100</td>
+</tr>
+<tr>
+<td>One line text only, name of 4, 6 or 8 letters</td>
+<td>11, 59 or 93 in 100</td>
+</tr>
+<tr>
+<td>One prose text only, first letters, name of 6, 8 or 10 letters</td>
+<td>3, 37 or 71 in 100</td>
+</tr>
+</tbody></table></div>
+<p>So a habit of hiding names would have shown. A single short name such as محمد in one text would not. It could not be told from chance by this method or by any reader.</p>
+<h2>Reading the initials</h2>
+<p><a href="../line-texts.csv"><code>line-texts.csv</code></a> prints the first letters of all 73 line texts, so that anyone can look for names that are not on the list. I read those of the poems after the tests, knowing what they were, and saw none. Many line texts are not poems. In the Báb’s, most lines begin with و or with the same word.</p>
+<h2>The name in the last couplet</h2>
+<p>Persian poets usually name themselves near the end of a poem. Bahá’u’lláh used the name Darvísh Muḥammad in Kurdistan. Of the 18 texts I took to be poems, eight name a Darvísh in the last couplet or the one before it, and no poem does so anywhere else (<a href="../pen-name.json"><code>pen-name.json</code></a>): BH01838, BH02406, BH02479, BH02846, BH02867, BH03242, BH03843 and BH05338. For example, <a href="https://portlandiator.github.io/PI_browser/?id=BH01838&amp;paragraph=40&amp;lang=original">BH01838</a> ends, in my translation: “Enough, O Darvísh, say no more than this: the secret of God is better hidden.”</p>
+<p>This is an open signature, known to readers of his poems. The choice of the 18 poems is mine, and the count was made after the endings had been seen. It may help with authorship: a Persian poem ascribed to him without this name is no less his, since ten here lack it.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>Only the names on the list.</strong> Only names of four letters or more count, without gaps. Initials of words, sentences and clauses were not read.</li>
+<li><strong>Poems typed in fewer than four paragraphs are missing,</strong> among them BH10988, BH11851 and BH04287, whose couplets are not marked.</li>
+<li><strong>The order of couplets can differ between copies.</strong> The typed order was used, and no manuscript was consulted. In prose the paragraphs may be an editor’s.</li>
+<li><strong>Two steps ran out of order.</strong> The check that the scan finds planted names crashed on a file-name clash, and the second power run was skipped with it. The scoring ran before both were repeated. The check then found 281 of 281 names in each test. The scoring code and the rules were not changed after the scoring. The way single texts are corrected was changed before it, as the protocol’s addendum says.</li>
+<li><strong>The scrambled names</strong> do worse than chance (p = .98 to 1). Random orders are therefore not a perfect model of real texts. This does not help the names, whose totals are ordinary.</li>
+<li>The investigator is a language model, Claude Opus 5.5. No person has checked the list of names or the translation.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>A photograph of a poem in Bahá’u’lláh’s own hand would settle the order of its couplets. <a href="https://afnanlibrary.org/d/inba_v030/?page=84">INBA 30</a>, where several of these poems stand together, gives a second source for the typed order.</li>
+<li>The plain acrostic has now been tried on words, paragraphs, verses, manuscript lines and names. It should not be tried again on this collection without a statement by an author that points to it.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 selfcheck.py COLLECTION
+python3 run.py COLLECTION power
+python3 run.py COLLECTION score
+python3 after.py COLLECTION
+python3 pen_name.py COLLECTION
+</code></pre>
+<p><a href="../result.json"><code>result.json</code></a> has the totals, <a href="../power.json"><code>power.json</code></a> the planted names and <a href="../power-first.json"><code>power-first.json</code></a> the power before the correction was divided. <a href="../frozen.sha256"><code>frozen.sha256</code></a> has the hashes: the first three lines from before the first power run, the next four from after the addendum, and the last three from after the result.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

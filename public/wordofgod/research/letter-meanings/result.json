@@ -1,0 +1,231 @@
+{
+ "lines": [
+  421,
+  446
+ ],
+ "rejected": [
+  0,
+  0
+ ],
+ "agreed": 385,
+ "either": 482,
+ "pool": {
+  "ا": [
+   65,
+   7184
+  ],
+  "ب": [
+   21,
+   5120
+  ],
+  "ت": [
+   10,
+   252
+  ],
+  "ث": [
+   2,
+   133
+  ],
+  "ج": [
+   12,
+   305
+  ],
+  "ح": [
+   22,
+   1850
+  ],
+  "خ": [
+   9,
+   204
+  ],
+  "د": [
+   5,
+   146
+  ],
+  "ذ": [
+   4,
+   952
+  ],
+  "ر": [
+   17,
+   891
+  ],
+  "ز": [
+   3,
+   39
+  ],
+  "س": [
+   23,
+   2025
+  ],
+  "ش": [
+   17,
+   294
+  ],
+  "ص": [
+   10,
+   451
+  ],
+  "ض": [
+   1,
+   7
+  ],
+  "ط": [
+   9,
+   66
+  ],
+  "ظ": [
+   3,
+   230
+  ],
+  "ع": [
+   29,
+   2407
+  ],
+  "غ": [
+   8,
+   193
+  ],
+  "ف": [
+   22,
+   676
+  ],
+  "ق": [
+   17,
+   635
+  ],
+  "ك": [
+   18,
+   2710
+  ],
+  "ل": [
+   5,
+   704
+  ],
+  "م": [
+   37,
+   1156
+  ],
+  "ن": [
+   18,
+   1587
+  ],
+  "ه": [
+   8,
+   64
+  ],
+  "و": [
+   9,
+   1097
+  ],
+  "ي": [
+   3,
+   811
+  ]
+ },
+ "agreed_dropped_as_quotation": 0,
+ "either_dropped_as_quotation": 0,
+ "bab_units": 318,
+ "bab_texts": 34,
+ "main": {
+  "units": 26,
+  "texts": 11,
+  "hits": 1,
+  "expected": 4.96,
+  "p1": 0.9990389634133521,
+  "hits_needed_for_.025": 9,
+  "bab_short": 0,
+  "tradition": 0,
+  "only_bab": 0,
+  "only_tradition": 0,
+  "p2": 1.0,
+  "adjusted": [
+   1,
+   1
+  ],
+  "initial_units": 6,
+  "initial_hits": 1
+ },
+ "can_decide": true,
+ "hit": false,
+ "one_per_letter_and_head": {
+  "units": 23,
+  "texts": 9,
+  "hits": 1,
+  "expected": 4.11,
+  "p1": 0.9973697983118446,
+  "hits_needed_for_.025": 8,
+  "bab_short": 0,
+  "tradition": 0,
+  "only_bab": 0,
+  "only_tradition": 0,
+  "p2": 1.0,
+  "adjusted": [
+   1,
+   1
+  ],
+  "initial_units": 6,
+  "initial_hits": 1
+ },
+ "one_per_text": {
+  "units": 11,
+  "texts": 11,
+  "hits": 1,
+  "expected": 2.81,
+  "p1": 0.9815953093564553,
+  "hits_needed_for_.025": 6,
+  "bab_short": 0,
+  "tradition": 0,
+  "only_bab": 0,
+  "only_tradition": 0,
+  "p2": 1.0,
+  "adjusted": [
+   1,
+   1
+  ],
+  "initial_units": 2,
+  "initial_hits": 1
+ },
+ "either_reader": {
+  "units": 41,
+  "texts": 17,
+  "hits": 7,
+  "expected": 8.8,
+  "p1": 0.855044156622287,
+  "hits_needed_for_.025": 14,
+  "bab_short": 0,
+  "tradition": 1,
+  "only_bab": 0,
+  "only_tradition": 1,
+  "p2": 1.0,
+  "adjusted": [
+   1,
+   1
+  ],
+  "initial_units": 10,
+  "initial_hits": 4
+ },
+ "loose_match": {
+  "units": 26,
+  "texts": 11,
+  "hits": 5,
+  "expected": 6.87,
+  "p1": 0.8936618863160314,
+  "hits_needed_for_.025": 12,
+  "bab_short": 1,
+  "tradition": 0,
+  "only_bab": 1,
+  "only_tradition": 0,
+  "p2": 0.5,
+  "adjusted": [
+   1,
+   1
+  ],
+  "initial_units": 6,
+  "initial_hits": 3
+ },
+ "bab_against_his_other_texts": {
+  "units": 318,
+  "repeated_in_another_text": 84
+ }
+}

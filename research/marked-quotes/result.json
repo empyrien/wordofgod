@@ -1,0 +1,69 @@
+{
+ "places": 33,
+ "cued": 13,
+ "quoted_by_reader": [
+  {
+   "W": 19,
+   "T": 1,
+   "A": 9,
+   "Q": 1,
+   "U": 3
+  },
+  {
+   "W": 18,
+   "T": 1,
+   "A": 9,
+   "Q": 1,
+   "U": 4
+  }
+ ],
+ "both_A": 8,
+ "both_W": 17,
+ "both_quoted": 12,
+ "explained": 7,
+ "explained_cued": 4,
+ "means_by_reader": [
+  {
+   "0": 22,
+   "P": 10,
+   "M": 1
+  },
+  {
+   "P": 10,
+   "0": 22,
+   "M": 1
+  }
+ ],
+ "kappa": {
+  "quoted": 0.848,
+  "explains": 0.713,
+  "means": 0.738
+ },
+ "tests": {
+  "test1_any_reader": {
+   "marked_explained": 7,
+   "marked_L": 0,
+   "unmarked_explained": 47,
+   "unmarked_L": 0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "supported": false
+  },
+  "test2_both_readers": {
+   "marked_explained": 7,
+   "marked_L": 0,
+   "unmarked_explained": 47,
+   "unmarked_L": 0,
+   "p": 1.0,
+   "p_holm": 1.0,
+   "supported": false
+  }
+ },
+ "pooled_with_earlier_marked": {
+  "explained": 11,
+  "any_L": 0
+ },
+ "any_M_or_L": [
+  "M010"
+ ]
+}

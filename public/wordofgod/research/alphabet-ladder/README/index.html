@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/alphabet-ladder/README/">
+<meta name="description" content="Compare four typed texts of the Báb’s commentary on the mystery of Há’ at the ladder of letters, where the Partial Inventory text gives no letter for air, water and earth.">
+<title>The letters for the four elements in the commentary on the mystery of Há’ · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>The letters for the four elements in the commentary on the mystery of Há’</h1>
+<p><strong>Result.</strong> In BB00029 ¶69 the Báb gives each rank of creation a letter, going down the abjad order from Alif. The Partial Inventory text gives Ṣád to fire and then names air, water and earth with no letter. An earlier study restored «ق, ر, ش» for them from the order of the alphabet. Four typed texts were compared here. <strong>Three have the same gap. The typed INBA 67 has a letter at every element: «ثم للنار القاف و للهوآء الرآء و للماء الشين وللتراب التاء».</strong> So the letters ق, ر and ش were in at least one copy, in that order. They stand one place higher than the restoration put them, at fire, air and water. Ṣád is missing, earth has Tá’, and Thá’ then serves both the mineral and the plant. The restoration gives an unbroken alphabet from Alif to Ẓá’ with each letter once, and INBA 67 does not. That argues for the restoration, but it is the same argument from regularity that produced it. Only the photographs of INBA 67, pp. 73–74, or another manuscript, can say what a scribe wrote. Over the whole commentary the Partial Inventory text is closest to INBA 53 (93% of words matching) and furthest from INBA 67 (89%), so INBA 67 is a separate line of the text and not its source.</p>
+<p>The Báb states this scheme openly. Nothing here concerns a hidden message.</p>
+<h2>Why this was asked</h2>
+<p>The <a href="../../letter-recipes/README/">letter-recipes study</a> found that the Báb gives the four elements letters in more than one way. In one of them, BB00029 ¶69, he walks down the abjad: Alif is the Universal Spirit, Bá’ the Universal Soul, and so on through the spheres to Fá’ for the moon. Then the typed text reads “for fire Ṣád, and for air, and for water, and for earth”, and goes on to Tá’ for the mineral. Three letters are missing, and the alphabet has exactly three between Ṣád and Tá’. That study wrote on 13 December 2026: “The missing letters must be ق, ر and ش. A manuscript can check this.”</p>
+<p>The project’s local sources include the typed Afnan transcriptions of three manuscript volumes that hold the commentary, INBA 53 (pp. 125–156), 67 (pp. 52–85) and 86 (pp. 154–193). None had been read at this paragraph.</p>
+<h2>What was done</h2>
+<p>I first searched the typed volumes for «للنار» and read the lines around ¶69, so the outcome at the elements was known to me before the <a href="../protocol/">protocol</a> was written. The protocol records this, fixes the scoring of the earlier prediction, and adds one question that had not been looked at: which typed volume the Partial Inventory text follows. It was hashed before the first run (<a href="../frozen.sha256"><code>frozen.sha256</code></a>).</p>
+<p><a href="../collate.py"><code>collate.py</code></a> reads the four texts, normalizes them as the project’s <a href="../../partial-inventory/inventory.py">inventory reader</a> does, cuts the ladder from «فلك القمر» to «رتبة الحروف», extracts the letter given to each rank (<a href="../ladder.csv"><code>ladder.csv</code></a>), and aligns the whole commentary word by word between each pair of texts (<a href="../result.json"><code>result.json</code></a>). The ladder windows as normalized are in <a href="../windows.json"><code>windows.json</code></a>. Two faults of the parser were mended after the first run and are listed in the protocol’s addendum. Neither touches the elements.</p>
+<h2>Results</h2>
+<h3>The ladder</h3>
+<p>All four texts agree on the seventeen letters from Alif to Fá’. From the moon on:</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Unbroken abjad</th>
+<th>Partial Inventory</th>
+<th>INBA 53</th>
+<th>INBA 67</th>
+<th>INBA 86</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Moon</td>
+<td>ف</td>
+<td>ف</td>
+<td>ف</td>
+<td>ف</td>
+<td>ف</td>
+</tr>
+<tr>
+<td>Fire</td>
+<td>ص</td>
+<td>ص</td>
+<td>ص</td>
+<td><strong>ق</strong></td>
+<td>ص</td>
+</tr>
+<tr>
+<td>Air</td>
+<td>ق</td>
+<td>—</td>
+<td>—</td>
+<td><strong>ر</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Water</td>
+<td>ر</td>
+<td>—</td>
+<td>—</td>
+<td><strong>ش</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Earth</td>
+<td>ش</td>
+<td>—</td>
+<td>—</td>
+<td><strong>ت</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Mineral</td>
+<td>ت</td>
+<td>ت</td>
+<td>ت</td>
+<td>ث</td>
+<td>ب</td>
+</tr>
+<tr>
+<td>Plant</td>
+<td>ث</td>
+<td>ث</td>
+<td>ث</td>
+<td>ث</td>
+<td>not named</td>
+</tr>
+<tr>
+<td>Animal</td>
+<td>خ</td>
+<td>خ</td>
+<td>خ</td>
+<td>خ</td>
+<td>خ</td>
+</tr>
+<tr>
+<td>Jinn</td>
+<td>ذ</td>
+<td>ذ</td>
+<td>ذ</td>
+<td>ذ</td>
+<td>د</td>
+</tr>
+<tr>
+<td>Angel</td>
+<td>ض</td>
+<td>ض</td>
+<td>rank not named</td>
+<td>ض</td>
+<td>ض</td>
+</tr>
+<tr>
+<td>Man</td>
+<td>ظ</td>
+<td>ظ</td>
+<td>ظ</td>
+<td>ظ</td>
+<td>ظ</td>
+</tr>
+</tbody></table></div>
+<p>INBA 86 has slips of its own: Bá’ for the mineral, «حرف الثاء و هو الثاء» where the plant should be named, and Dál for Dhál. INBA 53 drops the word for the angel and writes «الضال».</p>
+<p><strong>The earlier prediction, scored as the protocol fixed it.</strong> No text has ق, ر, ش at air, water and earth, so it is not a hit. INBA 67 has ق, ر, ش in this order inside the ladder, one rank higher. By the protocol that is a partial result. INBA 53 and 86 give no verdict.</p>
+<p><strong>Which reading is the older?</strong> Two accounts fit INBA 67.</p>
+<ul>
+<li>Its line could be the original, and the other three copies could have lost three letters. Then Ṣád has no rank, and Thá’ has two.</li>
+<li>Or a copy that had the gap was filled in by someone counting on from Fá’ who passed over the Ṣád already written. Then ق, ر, ش, ت were supplied by a reader, and their agreement with the restoration is not independent of the alphabet.</li>
+</ul>
+<p>The first leaves the ladder broken where the rest of it is regular. The second needs a filler who skipped a letter in plain view. Neither can be decided from typed texts. The restoration still gives the only ladder that runs through the alphabet from Alif to Ẓá’ with no letter missing or repeated. Ghayn, the last letter, is not given a rank in any copy. The passage ends “and to this the rank of the letters ends”.</p>
+<h3>Which copy the Partial Inventory text follows</h3>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>Matching words, share of the shorter text</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Partial Inventory / INBA 53</td>
+<td>.934</td>
+</tr>
+<tr>
+<td>Partial Inventory / INBA 86</td>
+<td>.925</td>
+</tr>
+<tr>
+<td>INBA 53 / INBA 86</td>
+<td>.912</td>
+</tr>
+<tr>
+<td>Partial Inventory / INBA 67</td>
+<td>.890</td>
+</tr>
+<tr>
+<td>INBA 53 / INBA 67</td>
+<td>.874</td>
+</tr>
+<tr>
+<td>INBA 67 / INBA 86</td>
+<td>.874</td>
+</tr>
+</tbody></table></div>
+<p>The Partial Inventory text is nearest INBA 53, as the protocol expected. INBA 67 is the furthest from all three. So the gap is not the work of whoever made the Partial Inventory text, and INBA 67 stands apart. These shares measure typed texts, with their typists’ habits, and are not a stemma of the manuscripts.</p>
+<p><strong>Noticed afterwards.</strong> At the head of the ladder the Partial Inventory text has «الالف فى مقام ابجد», “Alif in the station of <em>abjad</em>”. All three typed volumes have «فى مقام الحدّ», “in the station of the limit”. The Partial Inventory reading is in none of the three. It may come from a fourth copy or from an editor.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>All four texts are typed.</strong> A typist may restore, fill or drop letters. The project has shown that the typed text of the commentary on Joseph <a href="../../disputed-runs/README/">sometimes restores the Qur’an</a> where the scribe did not. The letters in INBA 67 may be the typist’s.</li>
+<li>I read the windows knowing the earlier prediction and the INBA 67 line. Nothing was read blind, because there was no image to read. The extraction is by script, and the table above can be checked against <a href="../windows.json"><code>windows.json</code></a>.</li>
+<li>The whole-text shares depend on the normalization and on the page ranges taken from the catalogue. A few lines from the neighbouring works on the first and last pages are included.</li>
+<li>Other copies named in the catalogue, INBA 14, the Princeton and other Afnan volumes, were not available here.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li><strong>The photographs of INBA 67, pp. 73–74</strong> (<a href="https://afnanlibrary.org/d/inba_v067/?page=75">Afnan Library</a>). If the scribe wrote «القاف … الرآء … الشين … التاء», the line is in a manuscript and the question becomes which copy is older. If the scribe left blanks or wrote Ṣád, the letters are the typist’s.</li>
+<li><strong>INBA 14, pp. 283–320</strong>, and any other early copy of BB00029, at the same line.</li>
+<li>Where the Partial Inventory text has «مقام ابجد», whether any copy has it.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>. The three text files are the typed Afnan transcriptions of INBA 53, 67 and 86 (<a href="https://bahai-library.com/inba/_typed_pdf/INBA_typed_67.pdf">bahai-library.com, INBA typed volumes</a>), saved as plain text with their page markers «ص N».</p>
+<pre><code class="language-sh">python3 collate.py COLLECTION INBA53.txt INBA67.txt INBA86.txt
+</code></pre>
+<p>It writes <a href="../ladder.csv"><code>ladder.csv</code></a>, <a href="../windows.json"><code>windows.json</code></a> and <a href="../result.json"><code>result.json</code></a>.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -1,0 +1,24 @@
+{
+ "BB": {
+  "recipients": 121,
+  "texts": 158,
+  "texts_that_hit": 26,
+  "recipients_that_hit": 19,
+  "score": 55.89,
+  "chance_mean": 16.57,
+  "chance_sd": 6.08,
+  "p": 0.0001,
+  "adjusted_p": 0.0002
+ },
+ "BH": {
+  "recipients": 1861,
+  "texts": 5185,
+  "texts_that_hit": 425,
+  "recipients_that_hit": 245,
+  "score": 331.6,
+  "chance_mean": 218.62,
+  "chance_sd": 16.88,
+  "p": 0.0001,
+  "adjusted_p": 0.0002
+ }
+}

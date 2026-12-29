@@ -1,0 +1,18 @@
+{
+ "surname": {
+  "units": 72,
+  "hits": 18,
+  "expected": 11.95,
+  "p": 0.01716,
+  "adjusted_p": 0.01716
+ },
+ "same_text": {
+  "units": 885,
+  "texts": 583,
+  "hits": 41,
+  "expected": 26.68,
+  "p": 0.00147,
+  "adjusted_p": 0.00294
+ },
+ "deals": 99999
+}

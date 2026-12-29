@@ -1,0 +1,44 @@
+{
+ "places": 100,
+ "steps_reader_1": 14,
+ "steps_reader_2": 14,
+ "agreed_steps": 14,
+ "agreed_source": 13,
+ "sources": {
+  "N": 1,
+  "Q": 6,
+  "W": 3,
+  "A": 2,
+  "disagree": 1,
+  "S": 1
+ },
+ "A_by_either_reader_any_place": 2,
+ "test1": {
+  "frame": 546,
+  "texts": 389,
+  "tested": 538,
+  "dropped": 8,
+  "touching": 36,
+  "touching_all": 39,
+  "expected": 32.25,
+  "p_more": 0.25696,
+  "p_fewer": 0.80194,
+  "matches": 6635,
+  "draws": 100000
+ },
+ "test2": {
+  "k": 2,
+  "n": 14,
+  "share": 0.143,
+  "upper95": 0.385,
+  "p_below_third": 0.10533,
+  "decision": "cannot decide"
+ },
+ "holm": {
+  "test2": 0.21067,
+  "test1": 0.25696
+ },
+ "kappa_step": 1.0,
+ "kappa_source": 0.9,
+ "agreed_steps_touching_bab": 0
+}

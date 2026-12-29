@@ -1,0 +1,63 @@
+{
+ "words": {
+  "1": 8125,
+  "2": 6741,
+  "3": 8012,
+  "4": 6762,
+  "5": 7139,
+  "6": 8213,
+  "7": 7949,
+  "9": 8337,
+  "11": 8196,
+  "12": 8251,
+  "14": 9073,
+  "17": 8586
+ },
+ "tests": {
+  "1 figure stated": {
+   "score": 0.788,
+   "chance": 0.501,
+   "p": 0.17836,
+   "predictions": 7,
+   "own_group_first": [
+    5
+   ],
+   "adjusted_p": 0.71344
+  },
+  "2 figure implied by the order": {
+   "score": 0.212,
+   "chance": 0.167,
+   "p": 0.3057,
+   "predictions": 3,
+   "own_group_first": [],
+   "adjusted_p": 0.9171
+  },
+  "3 recipient": {
+   "score": 1.234,
+   "chance": 0.499,
+   "p": 0.01266,
+   "predictions": 6,
+   "own_group_first": [
+    11,
+    12
+   ],
+   "adjusted_p": 0.0633
+  },
+  "4 first letters": {
+   "score": 0.0,
+   "chance": 0.084,
+   "p": 1.0,
+   "predictions": 8,
+   "own_group_first": [],
+   "adjusted_p": 1
+  },
+  "5 last letters": {
+   "score": 0.0,
+   "chance": 0.168,
+   "p": 1.0,
+   "predictions": 8,
+   "own_group_first": [],
+   "adjusted_p": 1
+  }
+ }
+}

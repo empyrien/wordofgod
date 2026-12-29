@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/baha-modes-rhyme/protocol/">
+<meta name="description" content="The classification by opening, the measure and the three planned tests with a control in the Báb, written before any ending was counted, with one addendum on headings.">
+<title>Protocol: do Bahá’u’lláh’s prayers and tablets end in the letters of the Báb’s modes? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: do Bahá’u’lláh’s prayers and tablets end in the letters of the Báb’s modes?</h1>
+<p>Written on 16 December 2026, before any paragraph ending of a text by Bahá’u’lláh was counted or read for this study.</p>
+<h2>What I had seen before writing this</h2>
+<p>Two earlier studies measured the Báb’s Arabic. In the <a href="../../five-modes-rhyme/README/">Book of Five Modes</a> each mode was noticed afterwards to have its own usual last letter: verses ن, prayers ك, homilies ه. In the <a href="../../names-modes-rhyme/README/">Book of Names</a> the same letters were predicted and found for the first three sections of each name. Its second section often ends in the refrain «انك كنت على كل شيء قديرا», so the prayers there end in alif as often as in ك.</p>
+<p>For Bahá’u’lláh I have not seen any table of paragraph endings by kind of text. Earlier studies of this project read the last letters of paragraphs of all his typed texts as letter streams (<a href="../../acrostics/README/">acrostics</a>, <a href="../../recipient-names/README/">recipient-names</a>, <a href="../../name-acrostics/README/">name-acrostics</a>); none of them sorted texts by whether they are prayers, and I have not looked at their stream files for this study. From general reading I expect his prayers to address God in the second person, which by grammar gives many endings in ك. I have no expectation for ن in his tablets, and that is the informative part.</p>
+<h2>Question</h2>
+<p>The Báb’s mode carries a usual last letter in two of his works. Does the same hold in Bahá’u’lláh’s Arabic, where the mode is not marked by sections and has to be judged from a text’s opening? The answer gives the baseline a reader of last letters in Bahá’u’lláh would need: which letters to expect from a prayer and which from a tablet, before any run of them is read as a message.</p>
+<h2>Texts</h2>
+<ul>
+<li>The pinned Partial Inventory collection, read with the <a href="../../partial-inventory/inventory.py">inventory reader</a>.</li>
+<li><strong>Primary sample:</strong> inventory IDs beginning BH, catalogue language <code>Ara</code>, not marked <code>ext</code> (extract).</li>
+<li><strong>Control sample:</strong> IDs beginning BB, language <code>Ara</code>, not <code>ext</code>, leaving out BB00003 and BB00005, whose endings were measured before.</li>
+<li>Duplicates: within an author, a text whose first ten body words (after the heading, below) equal those of a text with a lower ID is left out.</li>
+</ul>
+<h2>Kind of text, from the opening only</h2>
+<p>Words are normalized with the project’s <code>normalize</code>, ة folded to ه and ى to ي.</p>
+<ol>
+<li><strong>Heading.</strong> Up to two leading paragraphs of eight words or fewer whose first word is هو, بسم, باسم, بسمي, بنام or الله are dropped.</li>
+<li>The first remaining paragraph is the <strong>opening</strong>. Its first words decide the kind:<ul>
+<li><strong>Prayer (P)</strong> if it begins with سبحانك; الهي; اللهم; لك الحمد; يا الهي; يا ربي; يا رب; يا الله; يا من; اي رب; ربي; رب; or قل سبحانك / قل اللهم / قل الهي / قل يا الهي.</li>
+<li><strong>Praise (H)</strong> if it begins with الحمد لله.</li>
+<li>If it begins with a heading word (هو, بسم, باسم, بسمي), the first of سبحانك, اللهم, يا الهي, لك الحمد or الحمد لله within its first 15 words decides P or H; if none, it is V.</li>
+<li><strong>Tablet (V)</strong>: every other opening.</li>
+</ul>
+</li>
+<li>The classification is made by script and written to a file before any ending is computed.</li>
+</ol>
+<h2>Measure</h2>
+<p>As in the two earlier studies: the last letter of the last word of each paragraph of the text after the heading. Paragraphs of one word or of fewer than 15 letters are dropped.</p>
+<ul>
+<li><strong>Modal letter</strong> of a text: its most common last letter. A text needs at least 3 retained paragraphs. Ties count for every tied letter, as before.</li>
+<li><strong>R</strong> of a text: the share of adjacent pairs of retained paragraphs whose last letters agree. A text needs at least 4 retained paragraphs.</li>
+</ul>
+<h2>Planned tests, Bahá’u’lláh</h2>
+<p>Null for all three: the labels P and V are permuted among the P and V texts within strata of retained paragraph count (3, 4–5, 6–9, 10 or more), 20,000 permutations, seed 20261216. H texts are described, not tested. One-sided p = (count at least as extreme + 1) / 20,001. Each test is judged at <strong>α = .0167</strong> (Bonferroni over three).</p>
+<ol>
+<li><strong>Prayers end in ك.</strong> D_k = share of P texts with ك among their modal letters − the same share among V texts. Hit if D_k is larger than chance gives.</li>
+<li><strong>Tablets end in ن.</strong> D_n = share of V texts with ن among their modal letters − the same share among P texts. Hit if larger than chance gives.</li>
+<li><strong>Tablets rhyme more than prayers.</strong> D_R = mean R of V texts − mean R of P texts. Hit if larger than chance gives.</li>
+</ol>
+<h2>Control, the Báb</h2>
+<p>The same three tests on the control sample, with the same rule and α. They check that a classification by opening recovers in the Báb what the two section-marked works showed. If the control misses, a miss in Bahá’u’lláh says little.</p>
+<h2>Description, not tested</h2>
+<p>For each author and kind: the count of texts, the distribution of modal letters, mean R, words per paragraph. After the tests, the most common last words of each kind, reported as noticed afterwards.</p>
+<h2>What would count against a mode baseline in Bahá’u’lláh</h2>
+<ul>
+<li>Test 1 alone hitting shows only the grammar of address to God, which needs no baseline beyond the second person.</li>
+<li>Test 2 or 3 hitting would show that his tablets, like the Báb’s verses, carry a rhyme letter of their own, so last letters in his tablets must be compared with tablets.</li>
+<li>A miss on test 2 with a hit in the control means the Báb’s verse-ending ن does not carry over, and a baseline for Bahá’u’lláh has to come from his own texts by kind.</li>
+</ul>
+<h2>Addendum, written after the first structure check and before any ending was printed or counted</h2>
+<p><code>measure.py --structure</code> (which computes no endings) classified 6,098 texts of Bahá’u’lláh and 557 of the Báb. I printed the first two words of the openings in each kind, and the first word of every short first paragraph with the kind of the paragraph after it. No paragraph’s last word was printed.</p>
+<p>This showed short headings the rule did not drop, so that a heading such as «الاقدس الاعظم …» or «بسمه المهيمن …» became the opening and the text was called V whatever followed. It also showed 67 openings «فسبحانك اللهم». Repairs to the classification, and nothing else:</p>
+<ol>
+<li>The heading words are extended to: هو, بسم, باسم, بسمي, باسمي, بسمه, باسمه, بسمك, بنام, الله, هوالله, هوالابهي, دعاء, زياره, زيارت, صلوه, and the elatives الاقدس, الاعظم, الاقدم, الابدع, الامنع, الابهي, الاظهر, الاطهر, العلي, written alone as the first word. As before, at most two leading paragraphs of eight words or fewer are dropped.</li>
+<li>فسبحانك and «هو فسبحانك» open a prayer (P), as سبحانك does.</li>
+</ol>
+<p>The three tests, the measure, the null and α are unchanged. <a href="../frozen.sha256"><code>frozen.sha256</code></a> holds the hash of the protocol without this addendum.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

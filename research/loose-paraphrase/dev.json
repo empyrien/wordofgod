@@ -1,0 +1,3228 @@
+{
+ "rule": {
+  "match": 1.0,
+  "mismatch": -1.0,
+  "gap": -1.5,
+  "xdrop": 4.0,
+  "band": 3,
+  "maxlen": 80,
+  "min_equal": 6,
+  "min_letters": 16,
+  "min_share": 0.6,
+  "stock": 3
+ },
+ "which": "dev",
+ "corrections_applied": 12,
+ "corrections": 12,
+ "chapters": [
+  {
+   "chapter": 1,
+   "words": 780,
+   "segments": [
+    {
+     "chapter": 1,
+     "i0": 6,
+     "i1": 13,
+     "j0": 46618,
+     "j1": 46624,
+     "first": [
+      25,
+      1
+     ],
+     "last": [
+      25,
+      1
+     ],
+     "equal": 6,
+     "letters": 26,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 8,
+       "verse": 2,
+       "kind": "substituted",
+       "commentary": "الكتب",
+       "commentary_spelling": "الْكِتَابَ",
+       "quran": "الفرقن",
+       "quran_spelling": "ٱلۡفُرۡقَانَ",
+       "set_aside": ""
+      },
+      {
+       "i": 11,
+       "verse": 2,
+       "kind": "inserted",
+       "commentary": "بلحق",
+       "commentary_spelling": "بِالْحَقِّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "الَّذِي نَزَّلَ الْكِتَابَ عَلَي عَبْدِهِ بِالْحَقِّ لِيَكُونَ لِلْعَالَمِينَ",
+     "quran_text": "ٱلَّذِي نَزَّلَ ٱلۡفُرۡقَانَ عَلَىٰ عَبۡدِهِۦ لِيَكُونَ لِلۡعَٰلَمِينَ"
+    },
+    {
+     "chapter": 1,
+     "i0": 178,
+     "i1": 192,
+     "j0": 6462,
+     "j1": 6474,
+     "first": [
+      3,
+      18
+     ],
+     "last": [
+      3,
+      18
+     ],
+     "equal": 12,
+     "letters": 35,
+     "substituted": 1,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 185,
+       "verse": 10,
+       "kind": "substituted",
+       "commentary": "قوم",
+       "commentary_spelling": "قُوّام",
+       "quran": "قيم",
+       "quran_spelling": "قَآئِمَۢا",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 186,
+       "verse": 10,
+       "kind": "inserted",
+       "commentary": "حول",
+       "commentary_spelling": "حول",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 187,
+       "verse": 10,
+       "kind": "inserted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "لا إِله إِلَّا هو الملئکة أُولو العلم قُوّام حول الذّكر بالقسط لا إِله إِلَّا هو",
+     "quran_text": "لَآ إِلَٰهَ إِلَّا هُوَ وَٱلۡمَلَـٰٓئِكَةُ وَأُوْلُواْ ٱلۡعِلۡمِ قَآئِمَۢا بِٱلۡقِسۡطِۚ لَآ إِلَٰهَ إِلَّا هُوَ"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "words": 995,
+   "segments": []
+  },
+  {
+   "chapter": 5,
+   "words": 681,
+   "segments": [
+    {
+     "chapter": 5,
+     "i0": 640,
+     "i1": 654,
+     "j0": 7529,
+     "j1": 7540,
+     "first": [
+      3,
+      78
+     ],
+     "last": [
+      3,
+      78
+     ],
+     "equal": 11,
+     "letters": 34,
+     "substituted": 1,
+     "inserted": 3,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 644,
+       "verse": 41,
+       "kind": "inserted",
+       "commentary": "كن",
+       "commentary_spelling": "كان",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 649,
+       "verse": 41,
+       "kind": "inserted",
+       "commentary": "علي",
+       "commentary_spelling": "عَلي",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 650,
+       "verse": 41,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 651,
+       "verse": 41,
+       "kind": "substituted",
+       "commentary": "افتقولون",
+       "commentary_spelling": "أَفتقولون",
+       "quran": "ويقولون",
+       "quran_spelling": "وَيَقُولُونَ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "مِن عند اللّه ما كان هو مِن عند اللّه عَلي الحقّ أَفتقولون عَلي اللّه الكذب",
+     "quran_text": "مِنۡ عِندِ ٱللَّهِ وَمَا هُوَ مِنۡ عِندِ ٱللَّهِۖ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلۡكَذِبَ"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "words": 599,
+   "segments": []
+  },
+  {
+   "chapter": 9,
+   "words": 645,
+   "segments": [
+    {
+     "chapter": 9,
+     "i0": 182,
+     "i1": 191,
+     "j0": 72762,
+     "j1": 72771,
+     "first": [
+      65,
+      12
+     ],
+     "last": [
+      65,
+      12
+     ],
+     "equal": 7,
+     "letters": 18,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 185,
+       "verse": 12,
+       "kind": "substituted",
+       "commentary": "رقيب",
+       "commentary_spelling": "رقيباً",
+       "quran": "قدير",
+       "quran_spelling": "قَدِيرٞ",
+       "set_aside": ""
+      },
+      {
+       "i": 186,
+       "verse": 13,
+       "kind": "substituted",
+       "commentary": "وهو",
+       "commentary_spelling": "هو",
+       "quran": "ون",
+       "quran_spelling": "وَأَنَّ",
+       "set_aside": ""
+      },
+      {
+       "i": 189,
+       "verse": 13,
+       "kind": "substituted",
+       "commentary": "كن",
+       "commentary_spelling": "كان",
+       "quran": "احط",
+       "quran_spelling": "أَحَاطَ",
+       "set_aside": "stock phrase of the commentary"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "عَلَي كلّ شيء رقيباً هو اللّه قد كان بكلّ شيء",
+     "quran_text": "عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ وَأَنَّ ٱللَّهَ قَدۡ أَحَاطَ بِكُلِّ شَيۡءٍ"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "words": 641,
+   "segments": [
+    {
+     "chapter": 11,
+     "i0": 4,
+     "i1": 19,
+     "j0": 30413,
+     "j1": 30429,
+     "first": [
+      12,
+      10
+     ],
+     "last": [
+      12,
+      10
+     ],
+     "equal": 15,
+     "letters": 54,
+     "substituted": 1,
+     "inserted": 0,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 12,
+       "verse": 2,
+       "kind": "substituted",
+       "commentary": "غيبه",
+       "commentary_spelling": "غَيَابَةِ",
+       "quran": "غي",
+       "quran_spelling": "غَيا",
+       "set_aside": "one word split in two in the Qur'an file"
+      }
+     ],
+     "dropped_words": [
+      "بَتِ"
+     ],
+     "commentary_text": "قَالَ قَائِلٌ مِنْهُمْ لَا تَقْتُلُوا يُوسُفَ أَلْقُوهُ فِي غَيَابَةِ الْجُبِّ يَلْتَقِطْهُ بَعْضُ السَّيَّارَةِ إِنْ كُنْتُمْ فَاعِلِينَ",
+     "quran_text": "قَالَ قَآئِلٞ مِّنۡهُمۡ لَا تَقۡتُلُواْ يُوسُفَ وَأَلۡقُوهُ فِي غَيا بَتِ ٱلۡجُبِّ يَلۡتَقِطۡهُ بَعۡضُ ٱلسَّيَّارَةِ إِن كُنتُمۡ فَٰعِلِينَ"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "words": 678,
+   "segments": []
+  },
+  {
+   "chapter": 14,
+   "words": 672,
+   "segments": [
+    {
+     "chapter": 14,
+     "i0": 30,
+     "i1": 38,
+     "j0": 18154,
+     "j1": 18160,
+     "first": [
+      6,
+      106
+     ],
+     "last": [
+      6,
+      106
+     ],
+     "equal": 7,
+     "letters": 17,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 33,
+       "verse": 5,
+       "kind": "inserted",
+       "commentary": "انه",
+       "commentary_spelling": "إِنَّهُ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 34,
+       "verse": 5,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِليك من ربّك إِنَّهُ الحقّ لا إِله إِلَّا هو",
+     "quran_text": "إِلَيۡكَ مِن رَّبِّكَۖ لَآ إِلَٰهَ إِلَّا هُوَۖ"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "words": 656,
+   "segments": []
+  },
+  {
+   "chapter": 17,
+   "words": 850,
+   "segments": [
+    {
+     "chapter": 17,
+     "i0": 500,
+     "i1": 508,
+     "j0": 72766,
+     "j1": 72774,
+     "first": [
+      65,
+      12
+     ],
+     "last": [
+      66,
+      1
+     ],
+     "equal": 7,
+     "letters": 17,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 503,
+       "verse": 26,
+       "kind": "substituted",
+       "commentary": "كن",
+       "commentary_spelling": "كان",
+       "quran": "احط",
+       "quran_spelling": "أَحَاطَ",
+       "set_aside": "stock phrase of the commentary"
+      },
+      {
+       "i": 506,
+       "verse": 26,
+       "kind": "substituted",
+       "commentary": "عليم",
+       "commentary_spelling": "عليماً",
+       "quran": "علم",
+       "quran_spelling": "عِلۡمَۢا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِنَّ اللهَ قد كان بكلّ شيء عليماً يا أَيُّها",
+     "quran_text": "وَأَنَّ ٱللَّهَ قَدۡ أَحَاطَ بِكُلِّ شَيۡءٍ عِلۡمَۢا يا أَيُّهَا"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "words": 575,
+   "segments": []
+  },
+  {
+   "chapter": 21,
+   "words": 761,
+   "segments": [
+    {
+     "chapter": 21,
+     "i0": 674,
+     "i1": 685,
+     "j0": 77960,
+     "j1": 77972,
+     "first": [
+      112,
+      1
+     ],
+     "last": [
+      112,
+      4
+     ],
+     "equal": 11,
+     "letters": 30,
+     "substituted": 1,
+     "inserted": 0,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 677,
+       "verse": 38,
+       "kind": "substituted",
+       "commentary": "صمد",
+       "commentary_spelling": "صمد",
+       "quran": "الله",
+       "quran_spelling": "ٱللَّهُ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "ٱلصَّمَدُ"
+     ],
+     "commentary_text": "هو اللّه أَحد صمد لم يلد لم يولد لم يكن له كفوا",
+     "quran_text": "هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "words": 612,
+   "segments": [
+    {
+     "chapter": 23,
+     "i0": 104,
+     "i1": 120,
+     "j0": 77605,
+     "j1": 77620,
+     "first": [
+      98,
+      8
+     ],
+     "last": [
+      98,
+      8
+     ],
+     "equal": 14,
+     "letters": 50,
+     "substituted": 1,
+     "inserted": 2,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 106,
+       "verse": 9,
+       "kind": "inserted",
+       "commentary": "الله",
+       "commentary_spelling": "الله",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 115,
+       "verse": 9,
+       "kind": "inserted",
+       "commentary": "سرمد",
+       "commentary_spelling": "سرمداً",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 118,
+       "verse": 10,
+       "kind": "substituted",
+       "commentary": "البب",
+       "commentary_spelling": "الباب",
+       "quran": "الله",
+       "quran_spelling": "ٱللَّهُ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "عَدۡنٖ"
+     ],
+     "commentary_text": "جزاؤهم عند الله ربّهم جنات تجري من تحتها الأَنهار خالدين فيها سرمداً أَبداً رَضِيَ الباب عنهم رضوا",
+     "quran_text": "جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "words": 844,
+   "segments": [
+    {
+     "chapter": 25,
+     "i0": 594,
+     "i1": 603,
+     "j0": 76907,
+     "j1": 76915,
+     "first": [
+      88,
+      6
+     ],
+     "last": [
+      88,
+      7
+     ],
+     "equal": 8,
+     "letters": 21,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 598,
+       "verse": 28,
+       "kind": "substituted",
+       "commentary": "عين",
+       "commentary_spelling": "عين",
+       "quran": "ضريع",
+       "quran_spelling": "ضَرِيعٖ",
+       "set_aside": ""
+      },
+      {
+       "i": 599,
+       "verse": 28,
+       "kind": "inserted",
+       "commentary": "النيه",
+       "commentary_spelling": "الآنيّة",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "لهم طعاماً إِلَّا من عين الآنيّة لا يُسمِن لا يُغنِي",
+     "quran_text": "لَهُمۡ طَعَامٌ إِلَّا مِن ضَرِيعٖ لَّا يُسۡمِنُ وَلَا يُغۡنِي"
+    },
+    {
+     "chapter": 25,
+     "i0": 648,
+     "i1": 658,
+     "j0": 76837,
+     "j1": 76845,
+     "first": [
+      87,
+      7
+     ],
+     "last": [
+      87,
+      7
+     ],
+     "equal": 9,
+     "letters": 26,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 652,
+       "verse": 31,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 653,
+       "verse": 31,
+       "kind": "inserted",
+       "commentary": "بلحق",
+       "commentary_spelling": "بالحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِلَّا ما شآء اللّه الحقّ بالحقّ إِنَّهُ يعلم الجهر ما يخفي",
+     "quran_text": "إِلَّا مَا شَآءَ ٱللَّهُۚ إِنَّهُۥ يَعۡلَمُ ٱلۡجَهۡرَ وَمَا يَخۡفَىٰ"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "words": 1234,
+   "segments": [
+    {
+     "chapter": 27,
+     "i0": 651,
+     "i1": 661,
+     "j0": 36445,
+     "j1": 36453,
+     "first": [
+      17,
+      12
+     ],
+     "last": [
+      17,
+      12
+     ],
+     "equal": 9,
+     "letters": 39,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 655,
+       "verse": 22,
+       "kind": "inserted",
+       "commentary": "وقد",
+       "commentary_spelling": "قد",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 659,
+       "verse": 22,
+       "kind": "inserted",
+       "commentary": "هذ",
+       "commentary_spelling": "هذا",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "آيتين فمحونا آية اللّيل قد جعلنا آية النّهار هذا مبصرة لتبتغوا",
+     "quran_text": "ءَايَتَيۡنِۖ فَمَحَوۡنَآ ءَايَةَ ٱلَّيۡلِ وَجَعَلۡنَآ ءَايَةَ ٱلنَّهَارِ مُبۡصِرَةٗ لِّتَبۡتَغُواْ"
+    },
+    {
+     "chapter": 27,
+     "i0": 829,
+     "i1": 838,
+     "j0": 36848,
+     "j1": 36857,
+     "first": [
+      17,
+      42
+     ],
+     "last": [
+      17,
+      42
+     ],
+     "equal": 7,
+     "letters": 16,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 833,
+       "verse": 32,
+       "kind": "substituted",
+       "commentary": "بب",
+       "commentary_spelling": "باباً",
+       "quran": "الهه",
+       "quran_spelling": "ءَالِهَةٞ",
+       "set_aside": ""
+      },
+      {
+       "i": 835,
+       "verse": 32,
+       "kind": "substituted",
+       "commentary": "تقولون",
+       "commentary_spelling": "تقولون",
+       "quran": "يقولون",
+       "quran_spelling": "يَقُولُونَ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 837,
+       "verse": 32,
+       "kind": "substituted",
+       "commentary": "لبتغيتم",
+       "commentary_spelling": "لابتغيتم",
+       "quran": "لبتغو",
+       "quran_spelling": "لَّٱبۡتَغَوۡاْ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "قل لو كان معه باباً كما تقولون إذاً لابتغيتم إِلَي",
+     "quran_text": "قُل لَّوۡ كَانَ مَعَهُۥٓ ءَالِهَةٞ كَمَا يَقُولُونَ إِذٗا لَّٱبۡتَغَوۡاْ إِلَىٰ"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "words": 1309,
+   "segments": [
+    {
+     "chapter": 29,
+     "i0": 978,
+     "i1": 985,
+     "j0": 37858,
+     "j1": 37864,
+     "first": [
+      18,
+      1
+     ],
+     "last": [
+      18,
+      1
+     ],
+     "equal": 6,
+     "letters": 24,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 981,
+       "verse": 31,
+       "kind": "inserted",
+       "commentary": "قد",
+       "commentary_spelling": "قد",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 984,
+       "verse": 31,
+       "kind": "substituted",
+       "commentary": "عبدن",
+       "commentary_spelling": "عبدنا",
+       "quran": "عبده",
+       "quran_spelling": "عَبۡدِهِ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "الحمد للّه الّذي قد أَنزل عَلَي عبدنا الكتاب",
+     "quran_text": "ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِيٓ أَنزَلَ عَلَىٰ عَبۡدِهِ ٱلۡكِتَٰبَ"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "words": 736,
+   "segments": [
+    {
+     "chapter": 31,
+     "i0": 559,
+     "i1": 568,
+     "j0": 45592,
+     "j1": 45601,
+     "first": [
+      24,
+      21
+     ],
+     "last": [
+      24,
+      21
+     ],
+     "equal": 9,
+     "letters": 27,
+     "substituted": 0,
+     "inserted": 1,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 562,
+       "verse": 34,
+       "kind": "inserted",
+       "commentary": "وكلمته",
+       "commentary_spelling": "كلمته",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "وَرَحۡمَتُهُۥ"
+     ],
+     "commentary_text": "لولا فضل اللّه كلمته عليكم ما زكيّ منكم من أَحد",
+     "quran_text": "وَلَوۡلَا فَضۡلُ ٱللَّهِ عَلَيۡكُمۡ وَرَحۡمَتُهُۥ مَا زَكَىٰ مِنكُم مِّنۡ أَحَدٍ"
+    },
+    {
+     "chapter": 31,
+     "i0": 720,
+     "i1": 729,
+     "j0": 30723,
+     "j1": 30731,
+     "first": [
+      12,
+      30
+     ],
+     "last": [
+      12,
+      30
+     ],
+     "equal": 8,
+     "letters": 21,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 722,
+       "verse": 42,
+       "kind": "inserted",
+       "commentary": "بنفسه",
+       "commentary_spelling": "بنفسه",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 727,
+       "verse": 42,
+       "kind": "substituted",
+       "commentary": "لنريه",
+       "commentary_spelling": "لنريها",
+       "quran": "لنره",
+       "quran_spelling": "لَنَرَاهَا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "عن نفسها بنفسه قد شغفها حُبّاً إِنَّا لنريها في ضلال",
+     "quran_text": "عَن نَّفۡسِهِۦۖ قَدۡ شَغَفَهَا حُبًّاۖ إِنَّا لَنَرَاهَا فِي ضَلَٰلٖ"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "words": 787,
+   "segments": []
+  },
+  {
+   "chapter": 35,
+   "words": 628,
+   "segments": []
+  },
+  {
+   "chapter": 37,
+   "words": 840,
+   "segments": [
+    {
+     "chapter": 37,
+     "i0": 200,
+     "i1": 210,
+     "j0": 37921,
+     "j1": 37930,
+     "first": [
+      18,
+      7
+     ],
+     "last": [
+      18,
+      7
+     ],
+     "equal": 9,
+     "letters": 34,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 205,
+       "verse": 11,
+       "kind": "substituted",
+       "commentary": "للمومنين",
+       "commentary_spelling": "للمؤمنين",
+       "quran": "له",
+       "quran_spelling": "لَّهَا",
+       "set_aside": ""
+      },
+      {
+       "i": 208,
+       "verse": 11,
+       "kind": "inserted",
+       "commentary": "بلبب",
+       "commentary_spelling": "بالباب",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "جعلنا ما عَلَي الأَرض زينة للمؤمنين لنبلوهم أيّهم بالباب أَحسن عملاً",
+     "quran_text": "جَعَلۡنَا مَا عَلَى ٱلۡأَرۡضِ زِينَةٗ لَّهَا لِنَبۡلُوَهُمۡ أَيُّهُمۡ أَحۡسَنُ عَمَلٗا"
+    },
+    {
+     "chapter": 37,
+     "i0": 317,
+     "i1": 331,
+     "j0": 38319,
+     "j1": 38332,
+     "first": [
+      18,
+      29
+     ],
+     "last": [
+      18,
+      29
+     ],
+     "equal": 12,
+     "letters": 38,
+     "substituted": 2,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 320,
+       "verse": 18,
+       "kind": "substituted",
+       "commentary": "عندن",
+       "commentary_spelling": "عندنا",
+       "quran": "ربكم",
+       "quran_spelling": "رَّبِّكُمۡۖ",
+       "set_aside": ""
+      },
+      {
+       "i": 327,
+       "verse": 18,
+       "kind": "substituted",
+       "commentary": "ون",
+       "commentary_spelling": "إِنَّا",
+       "quran": "ان",
+       "quran_spelling": "إِنَّآ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 328,
+       "verse": 18,
+       "kind": "inserted",
+       "commentary": "قد",
+       "commentary_spelling": "قد",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "قل الحقّ من عندنا فمن شآء فليؤمن من شآء فليكفر إِنَّا قد أَعتدنا للظّالمين ناراً",
+     "quran_text": "وَقُلِ ٱلۡحَقُّ مِن رَّبِّكُمۡۖ فَمَن شَآءَ فَلۡيُؤۡمِن وَمَن شَآءَ فَلۡيَكۡفُرۡۚ إِنَّآ أَعۡتَدۡنَا لِلظَّـٰلِمِينَ نَارًا"
+    },
+    {
+     "chapter": 37,
+     "i0": 569,
+     "i1": 579,
+     "j0": 38676,
+     "j1": 38686,
+     "first": [
+      18,
+      51
+     ],
+     "last": [
+      18,
+      51
+     ],
+     "equal": 9,
+     "letters": 33,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 574,
+       "verse": 30,
+       "kind": "substituted",
+       "commentary": "انفسكم",
+       "commentary_spelling": "أَنفسكم",
+       "quran": "انفسهم",
+       "quran_spelling": "أَنفُسِهِمۡ",
+       "set_aside": ""
+      },
+      {
+       "i": 576,
+       "verse": 30,
+       "kind": "substituted",
+       "commentary": "كن",
+       "commentary_spelling": "كنّا",
+       "quran": "كنت",
+       "quran_spelling": "كُنتُ",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "خلق السّموات الأَرض لا خلق أَنفسكم ما كنّا متّخذ المضلّين عضداً",
+     "quran_text": "خَلۡقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلَا خَلۡقَ أَنفُسِهِمۡ وَمَا كُنتُ مُتَّخِذَ ٱلۡمُضِلِّينَ عَضُدٗا"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "words": 869,
+   "segments": [
+    {
+     "chapter": 39,
+     "i0": 87,
+     "i1": 95,
+     "j0": 53277,
+     "j1": 53284,
+     "first": [
+      31,
+      6
+     ],
+     "last": [
+      31,
+      6
+     ],
+     "equal": 7,
+     "letters": 27,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 89,
+       "verse": 7,
+       "kind": "substituted",
+       "commentary": "بعض",
+       "commentary_spelling": "بعض",
+       "quran": "لهو",
+       "quran_spelling": "لَهۡوَ",
+       "set_aside": ""
+      },
+      {
+       "i": 92,
+       "verse": 7,
+       "kind": "inserted",
+       "commentary": "النس",
+       "commentary_spelling": "النّاس",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "من يشتري بعض الحديث ليضلّ النّاس عن سبيل اللّه",
+     "quran_text": "مَن يَشۡتَرِي لَهۡوَ ٱلۡحَدِيثِ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ"
+    },
+    {
+     "chapter": 39,
+     "i0": 265,
+     "i1": 282,
+     "j0": 54936,
+     "j1": 54952,
+     "first": [
+      33,
+      42
+     ],
+     "last": [
+      33,
+      44
+     ],
+     "equal": 16,
+     "letters": 68,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 278,
+       "verse": 16,
+       "kind": "inserted",
+       "commentary": "الله",
+       "commentary_spelling": "اللهُ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 281,
+       "verse": 17,
+       "kind": "substituted",
+       "commentary": "تحيتكم",
+       "commentary_spelling": "تحيّتكم",
+       "quran": "تحيتهم",
+       "quran_spelling": "تَحِيَّتُهُمۡ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "بُكرة أَصيلاً هو الّذي يصلّي عليكم ملئكته ليخرجكم مِنَ الظّلمات إِلَي النّور كانَ اللهُ بالمؤمنين رحيماً تحيّتكم يوم",
+     "quran_text": "بُكۡرَةٗ وَأَصِيلًا هُوَ ٱلَّذِي يُصَلِّي عَلَيۡكُمۡ وَمَلَـٰٓئِكَتُهُۥ لِيُخۡرِجَكُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِۚ وَكَانَ بِٱلۡمُؤۡمِنِينَ رَحِيمٗا تَحِيَّتُهُمۡ يَوۡمَ"
+    },
+    {
+     "chapter": 39,
+     "i0": 750,
+     "i1": 767,
+     "j0": 30876,
+     "j1": 30893,
+     "first": [
+      12,
+      38
+     ],
+     "last": [
+      12,
+      38
+     ],
+     "equal": 16,
+     "letters": 48,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 758,
+       "verse": 39,
+       "kind": "substituted",
+       "commentary": "لي",
+       "commentary_spelling": "لي",
+       "quran": "لن",
+       "quran_spelling": "لَنَآ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 760,
+       "verse": 39,
+       "kind": "substituted",
+       "commentary": "اشرك",
+       "commentary_spelling": "أُشرك",
+       "quran": "نشرك",
+       "quran_spelling": "نُّشۡرِكَ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "اتّبعت ملّة آبائي إِبراهيم إِسحق يعقوب ما كان لي أَن أُشرك باللّه مِن شيء ذلك مِن فضل اللّه",
+     "quran_text": "وَٱتَّبَعۡتُ مِلَّةَ ءَابَآءِيٓ إِبۡرَٰهِيمَ وَإِسۡحَٰقَ وَيَعۡقُوبَۚ مَا كَانَ لَنَآ أَن نُّشۡرِكَ بِٱللَّهِ مِن شَيۡءٖۚ ذَٰلِكَ مِن فَضۡلِ ٱللَّهِ"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "words": 1302,
+   "segments": []
+  },
+  {
+   "chapter": 43,
+   "words": 748,
+   "segments": []
+  },
+  {
+   "chapter": 45,
+   "words": 657,
+   "segments": []
+  },
+  {
+   "chapter": 47,
+   "words": 1382,
+   "segments": []
+  },
+  {
+   "chapter": 49,
+   "words": 1208,
+   "segments": [
+    {
+     "chapter": 49,
+     "i0": 835,
+     "i1": 842,
+     "j0": 11784,
+     "j1": 11790,
+     "first": [
+      4,
+      92
+     ],
+     "last": [
+      4,
+      92
+     ],
+     "equal": 6,
+     "letters": 25,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 838,
+       "verse": 29,
+       "kind": "substituted",
+       "commentary": "ولي",
+       "commentary_spelling": "وليّ",
+       "quran": "اهله",
+       "quran_spelling": "أَهۡلِهِۦ",
+       "set_aside": ""
+      },
+      {
+       "i": 839,
+       "verse": 29,
+       "kind": "inserted",
+       "commentary": "المقتول",
+       "commentary_spelling": "المقتول",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "ديّة مسلّمةً إِلَي وليّ المقتول تحرير رقبةٍ مؤمنةٍ",
+     "quran_text": "فَدِيَةٞ مُّسَلَّمَةٌ إِلَىٰٓ أَهۡلِهِۦ وَتَحۡرِيرُ رَقَبَةٖ مُّؤۡمِنَةٖۖ"
+    },
+    {
+     "chapter": 49,
+     "i0": 1138,
+     "i1": 1146,
+     "j0": 13551,
+     "j1": 13557,
+     "first": [
+      5,
+      3
+     ],
+     "last": [
+      5,
+      3
+     ],
+     "equal": 7,
+     "letters": 28,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 1140,
+       "verse": 40,
+       "kind": "inserted",
+       "commentary": "المسفوح",
+       "commentary_spelling": "المسفوح",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 1143,
+       "verse": 40,
+       "kind": "inserted",
+       "commentary": "ولسبع",
+       "commentary_spelling": "السّباع",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "الميتة الدّم المسفوح لحم الخنزير السّباع ما أَهل لغير",
+     "quran_text": "ٱلۡمَيۡتَةُ وَٱلدَّمُ وَلَحۡمُ ٱلۡخِنزِيرِ وَمَآ أُهِلَّ لِغَيۡرِ"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "words": 1029,
+   "segments": [
+    {
+     "chapter": 51,
+     "i0": 71,
+     "i1": 78,
+     "j0": 10945,
+     "j1": 10952,
+     "first": [
+      4,
+      54
+     ],
+     "last": [
+      4,
+      54
+     ],
+     "equal": 6,
+     "letters": 18,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 73,
+       "verse": 7,
+       "kind": "substituted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "النس",
+       "quran_spelling": "ٱلنَّاسَ",
+       "set_aside": ""
+      },
+      {
+       "i": 76,
+       "verse": 7,
+       "kind": "substituted",
+       "commentary": "اته",
+       "commentary_spelling": "آتاه",
+       "quran": "اتهم",
+       "quran_spelling": "ءَاتَاهُمُ",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "أَمْ يحسدون الذّكر عَلَي ما آتاه اللّه من",
+     "quran_text": "أَمۡ يَحۡسُدُونَ ٱلنَّاسَ عَلَىٰ مَآ ءَاتَاهُمُ ٱللَّهُ مِن"
+    },
+    {
+     "chapter": 51,
+     "i0": 700,
+     "i1": 713,
+     "j0": 37838,
+     "j1": 37849,
+     "first": [
+      17,
+      111
+     ],
+     "last": [
+      17,
+      111
+     ],
+     "equal": 12,
+     "letters": 38,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 705,
+       "verse": 30,
+       "kind": "inserted",
+       "commentary": "صحبه",
+       "commentary_spelling": "صاحبة",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 706,
+       "verse": 30,
+       "kind": "inserted",
+       "commentary": "ول",
+       "commentary_spelling": "لا",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "الحمد للّه الّذي لم يتّخذ صاحبة لا ولداً لم يكن له شريك في المُلْكِ",
+     "quran_text": "ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي لَمۡ يَتَّخِذۡ وَلَدٗا وَلَمۡ يَكُن لَّهُۥ شَرِيكٞ فِي ٱلۡمُلۡكِ"
+    },
+    {
+     "chapter": 51,
+     "i0": 722,
+     "i1": 732,
+     "j0": 11603,
+     "j1": 11612,
+     "first": [
+      4,
+      86
+     ],
+     "last": [
+      4,
+      87
+     ],
+     "equal": 8,
+     "letters": 17,
+     "substituted": 2,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 726,
+       "verse": 30,
+       "kind": "substituted",
+       "commentary": "قدير",
+       "commentary_spelling": "قديراً",
+       "quran": "حسيب",
+       "quran_spelling": "حَسِيبًا",
+       "set_aside": ""
+      },
+      {
+       "i": 727,
+       "verse": 31,
+       "kind": "substituted",
+       "commentary": "هو",
+       "commentary_spelling": "هو",
+       "quran": "الله",
+       "quran_spelling": "ٱللَّهُ",
+       "set_aside": ""
+      },
+      {
+       "i": 728,
+       "verse": 31,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "كان عَلَي كلّ شيء قديراً هو الحقّ لا إِله إِلَّا هو",
+     "quran_text": "كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "words": 1034,
+   "segments": [
+    {
+     "chapter": 53,
+     "i0": 617,
+     "i1": 627,
+     "j0": 18099,
+     "j1": 18108,
+     "first": [
+      6,
+      101
+     ],
+     "last": [
+      6,
+      102
+     ],
+     "equal": 8,
+     "letters": 21,
+     "substituted": 2,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 620,
+       "verse": 29,
+       "kind": "substituted",
+       "commentary": "فسبحن",
+       "commentary_spelling": "فسبحان",
+       "quran": "ذلكم",
+       "quran_spelling": "ذَٰلِكُمُ",
+       "set_aside": ""
+      },
+      {
+       "i": 622,
+       "verse": 29,
+       "kind": "substituted",
+       "commentary": "العظيم",
+       "commentary_spelling": "العظيم",
+       "quran": "ربكم",
+       "quran_spelling": "رَبُّكُمۡۖ",
+       "set_aside": ""
+      },
+      {
+       "i": 623,
+       "verse": 29,
+       "kind": "inserted",
+       "commentary": "الذي",
+       "commentary_spelling": "الّذي",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "بكلّ شيء عليماً فسبحان اللّه العظيم الّذي لا إِله إِلَّا هو",
+     "quran_text": "بِكُلِّ شَيۡءٍ عَلِيمٞ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمۡۖ لَآ إِلَٰهَ إِلَّا هُوَۖ"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "words": 941,
+   "segments": [
+    {
+     "chapter": 55,
+     "i0": 173,
+     "i1": 182,
+     "j0": 1437,
+     "j1": 1446,
+     "first": [
+      2,
+      86
+     ],
+     "last": [
+      2,
+      86
+     ],
+     "equal": 8,
+     "letters": 38,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 176,
+       "verse": 12,
+       "kind": "substituted",
+       "commentary": "الحيوه",
+       "commentary_spelling": "الحيوة",
+       "quran": "الحيه",
+       "quran_spelling": "ٱلۡحَيَوٰةَ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 179,
+       "verse": 12,
+       "kind": "substituted",
+       "commentary": "ول",
+       "commentary_spelling": "لا",
+       "quran": "فل",
+       "quran_spelling": "فَلَا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "أولئك الّذين اشتروا الحيوة الدُّنيا بالآخرة لا يخفّف عنهم العذاب",
+     "quran_text": "أُوْلَـٰٓئِكَ ٱلَّذِينَ ٱشۡتَرَوُاْ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا بِٱلۡأٓخِرَةِۖ فَلَا يُخَفَّفُ عَنۡهُمُ ٱلۡعَذَابُ"
+    },
+    {
+     "chapter": 55,
+     "i0": 508,
+     "i1": 518,
+     "j0": 26207,
+     "j1": 26218,
+     "first": [
+      9,
+      116
+     ],
+     "last": [
+      9,
+      116
+     ],
+     "equal": 10,
+     "letters": 30,
+     "substituted": 1,
+     "inserted": 0,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 511,
+       "verse": 27,
+       "kind": "substituted",
+       "commentary": "لعبدن",
+       "commentary_spelling": "لعبدنا",
+       "quran": "يحي",
+       "quran_spelling": "يُحۡيِۦ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "وَيُمِيتُۚ"
+     ],
+     "commentary_text": "ملك السّموات الأَرض لعبدنا ما لكم من دون اللّه من وليّ",
+     "quran_text": "مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۚ وَمَا لَكُم مِّن دُونِ ٱللَّهِ مِن وَلِيّٖ"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "words": 857,
+   "segments": []
+  },
+  {
+   "chapter": 59,
+   "words": 793,
+   "segments": []
+  },
+  {
+   "chapter": 61,
+   "words": 953,
+   "segments": [
+    {
+     "chapter": 61,
+     "i0": 382,
+     "i1": 394,
+     "j0": 12992,
+     "j1": 13004,
+     "first": [
+      4,
+      153
+     ],
+     "last": [
+      4,
+      153
+     ],
+     "equal": 11,
+     "letters": 37,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 387,
+       "verse": 20,
+       "kind": "substituted",
+       "commentary": "العذب",
+       "commentary_spelling": "العذاب",
+       "quran": "الصعقه",
+       "quran_spelling": "ٱلصَّـٰعِقَةُ",
+       "set_aside": ""
+      },
+      {
+       "i": 388,
+       "verse": 20,
+       "kind": "substituted",
+       "commentary": "بكفرهم",
+       "commentary_spelling": "بكفرهم",
+       "quran": "بظلمهم",
+       "quran_spelling": "بِظُلۡمِهِمۡۚ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "فقالوا أَرِنا اللّه جهرة فَأَخذتهم العذاب بكفرهم ثمّ اتّخذوا العجل من بعد ما",
+     "quran_text": "فَقَالُوٓاْ أَرِنَا ٱللَّهَ جَهۡرَةٗ فَأَخَذَتۡهُمُ ٱلصَّـٰعِقَةُ بِظُلۡمِهِمۡۚ ثُمَّ ٱتَّخَذُواْ ٱلۡعِجۡلَ مِنۢ بَعۡدِ مَا"
+    },
+    {
+     "chapter": 61,
+     "i0": 702,
+     "i1": 715,
+     "j0": 13297,
+     "j1": 13309,
+     "first": [
+      4,
+      171
+     ],
+     "last": [
+      4,
+      171
+     ],
+     "equal": 10,
+     "letters": 27,
+     "substituted": 3,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 704,
+       "verse": 33,
+       "kind": "substituted",
+       "commentary": "الرض",
+       "commentary_spelling": "الأَرض",
+       "quran": "الكتب",
+       "quran_spelling": "ٱلۡكِتَٰبِ",
+       "set_aside": ""
+      },
+      {
+       "i": 708,
+       "verse": 33,
+       "kind": "substituted",
+       "commentary": "كلمه",
+       "commentary_spelling": "كلمة",
+       "quran": "دينكم",
+       "quran_spelling": "دِينِكُمۡ",
+       "set_aside": ""
+      },
+      {
+       "i": 709,
+       "verse": 33,
+       "kind": "inserted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 713,
+       "verse": 33,
+       "kind": "substituted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "الله",
+       "quran_spelling": "ٱللَّهِ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "يا أَهل الأَرض لا تُغْلُوا في كلمة الذّكر لا تقولوا عَلَي الذّكر إِلَّا الحقّ",
+     "quran_text": "يا أَهۡلَ ٱلۡكِتَٰبِ لَا تَغۡلُواْ فِي دِينِكُمۡ وَلَا تَقُولُواْ عَلَى ٱللَّهِ إِلَّا ٱلۡحَقَّۚ"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "words": 1012,
+   "segments": []
+  },
+  {
+   "chapter": 65,
+   "words": 994,
+   "segments": [
+    {
+     "chapter": 65,
+     "i0": 224,
+     "i1": 233,
+     "j0": 7854,
+     "j1": 7863,
+     "first": [
+      3,
+      97
+     ],
+     "last": [
+      3,
+      98
+     ],
+     "equal": 8,
+     "letters": 24,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 228,
+       "verse": 10,
+       "kind": "substituted",
+       "commentary": "لغني",
+       "commentary_spelling": "لغنيّ",
+       "quran": "غني",
+       "quran_spelling": "غَنِيٌّ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 231,
+       "verse": 10,
+       "kind": "substituted",
+       "commentary": "جميع",
+       "commentary_spelling": "جميعاً",
+       "quran": "قل",
+       "quran_spelling": "قُلۡ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "من كفر فإِنَّ اللهَ لغنيّ عَنِ العالمين جميعاً يا أَهل",
+     "quran_text": "وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنِ ٱلۡعَٰلَمِينَ قُلۡ يا أَهۡلَ"
+    },
+    {
+     "chapter": 65,
+     "i0": 639,
+     "i1": 648,
+     "j0": 42455,
+     "j1": 42463,
+     "first": [
+      21,
+      66
+     ],
+     "last": [
+      21,
+      66
+     ],
+     "equal": 8,
+     "letters": 24,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 642,
+       "verse": 25,
+       "kind": "inserted",
+       "commentary": "ربكم",
+       "commentary_spelling": "ربّكم",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 643,
+       "verse": 25,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "شَيۡـٔٗا"
+     ],
+     "commentary_text": "من دون اللّه ربّكم الحقّ ما لا ينفعكم لا يضرّكم",
+     "quran_text": "مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُكُمۡ شَيۡـٔٗا وَلَا يَضُرُّكُمۡ"
+    },
+    {
+     "chapter": 65,
+     "i0": 709,
+     "i1": 717,
+     "j0": 17554,
+     "j1": 17561,
+     "first": [
+      6,
+      73
+     ],
+     "last": [
+      6,
+      73
+     ],
+     "equal": 7,
+     "letters": 26,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 713,
+       "verse": 28,
+       "kind": "substituted",
+       "commentary": "بلحق",
+       "commentary_spelling": "بالحقّ",
+       "quran": "يوم",
+       "quran_spelling": "يَوۡمَ",
+       "set_aside": ""
+      },
+      {
+       "i": 714,
+       "verse": 28,
+       "kind": "inserted",
+       "commentary": "وبمره",
+       "commentary_spelling": "بأَمره",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "قوله الحقّ له المُلْكُ بالحقّ بأَمره ينفخ في الصّور",
+     "quran_text": "قَوۡلُهُ ٱلۡحَقُّۚ وَلَهُ ٱلۡمُلۡكُ يَوۡمَ يُنفَخُ فِي ٱلصُّورِۚ"
+    },
+    {
+     "chapter": 65,
+     "i0": 961,
+     "i1": 969,
+     "j0": 31294,
+     "j1": 31301,
+     "first": [
+      12,
+      64
+     ],
+     "last": [
+      12,
+      64
+     ],
+     "equal": 7,
+     "letters": 19,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 962,
+       "verse": 39,
+       "kind": "substituted",
+       "commentary": "اخويه",
+       "commentary_spelling": "أَخويه",
+       "quran": "اخيه",
+       "quran_spelling": "أَخِيهِ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 966,
+       "verse": 39,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "عَلَي أَخويه من قبل فاللّه الحقّ خير حافظاً هو",
+     "quran_text": "عَلَىٰٓ أَخِيهِ مِن قَبۡلُ فَٱللَّهُ خَيۡرٌ حَٰفِظٗاۖ وَهُوَ"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "words": 1029,
+   "segments": [
+    {
+     "chapter": 67,
+     "i0": 657,
+     "i1": 669,
+     "j0": 19994,
+     "j1": 20006,
+     "first": [
+      7,
+      40
+     ],
+     "last": [
+      7,
+      40
+     ],
+     "equal": 10,
+     "letters": 33,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 659,
+       "verse": 28,
+       "kind": "substituted",
+       "commentary": "عليهم",
+       "commentary_spelling": "عليهم",
+       "quran": "لهم",
+       "quran_spelling": "لَهُمۡ",
+       "set_aside": ""
+      },
+      {
+       "i": 666,
+       "verse": 28,
+       "kind": "substituted",
+       "commentary": "تلج",
+       "commentary_spelling": "تلج",
+       "quran": "يلج",
+       "quran_spelling": "يَلِجَ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 667,
+       "verse": 28,
+       "kind": "substituted",
+       "commentary": "النفوس",
+       "commentary_spelling": "النّفوس",
+       "quran": "الجمل",
+       "quran_spelling": "ٱلۡجَمَلُ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "لا تفتح عليهم أَبواب السّمآء لا يدخلون الجنّة حتّى تلج النّفوس في سمّ",
+     "quran_text": "لَا تُفَتَّحُ لَهُمۡ أَبۡوَٰبُ ٱلسَّمَآءِ وَلَا يَدۡخُلُونَ ٱلۡجَنَّةَ حَتَّىٰ يَلِجَ ٱلۡجَمَلُ فِي سَمِّ"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "words": 844,
+   "segments": [
+    {
+     "chapter": 69,
+     "i0": 46,
+     "i1": 55,
+     "j0": 54185,
+     "j1": 54194,
+     "first": [
+      33,
+      1
+     ],
+     "last": [
+      33,
+      2
+     ],
+     "equal": 8,
+     "letters": 26,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 48,
+       "verse": 4,
+       "kind": "substituted",
+       "commentary": "عزيز",
+       "commentary_spelling": "عزيزاً",
+       "quran": "عليم",
+       "quran_spelling": "عَلِيمًا",
+       "set_aside": ""
+      },
+      {
+       "i": 51,
+       "verse": 5,
+       "kind": "substituted",
+       "commentary": "لم",
+       "commentary_spelling": "لما",
+       "quran": "م",
+       "quran_spelling": "مَا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "اللّه كان عزيزاً حكيماً فاتّبع لما يُوحي إِليك من ربّك",
+     "quran_text": "ٱللَّهَ كَانَ عَلِيمًا حَكِيمٗا وَٱتَّبِعۡ مَا يُوحَىٰٓ إِلَيۡكَ مِن رَّبِّكَۚ"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "words": 1118,
+   "segments": [
+    {
+     "chapter": 71,
+     "i0": 482,
+     "i1": 497,
+     "j0": 26207,
+     "j1": 26220,
+     "first": [
+      9,
+      116
+     ],
+     "last": [
+      9,
+      116
+     ],
+     "equal": 14,
+     "letters": 43,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 485,
+       "verse": 19,
+       "kind": "inserted",
+       "commentary": "هو",
+       "commentary_spelling": "هو",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 486,
+       "verse": 19,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "ملك السّموات الأَرض هو الحقّ يحيي يميت ما لكم من دون اللّه من وليّ لا نصيراً",
+     "quran_text": "مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ يُحۡيِۦ وَيُمِيتُۚ وَمَا لَكُم مِّن دُونِ ٱللَّهِ مِن وَلِيّٖ وَلَا نَصِيرٖ"
+    },
+    {
+     "chapter": 71,
+     "i0": 672,
+     "i1": 685,
+     "j0": 26480,
+     "j1": 26491,
+     "first": [
+      9,
+      129
+     ],
+     "last": [
+      9,
+      129
+     ],
+     "equal": 12,
+     "letters": 36,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 675,
+       "verse": 26,
+       "kind": "inserted",
+       "commentary": "الذي",
+       "commentary_spelling": "الّذي",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 683,
+       "verse": 26,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "قُل حَسْبِيَ اللّهُ الّذي لا إِله إِلَّا هو عليه توكّلت هو الحقّ ربّ العرش",
+     "quran_text": "فَقُلۡ حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ"
+    },
+    {
+     "chapter": 71,
+     "i0": 1030,
+     "i1": 1041,
+     "j0": 26762,
+     "j1": 26773,
+     "first": [
+      10,
+      15
+     ],
+     "last": [
+      10,
+      15
+     ],
+     "equal": 9,
+     "letters": 27,
+     "substituted": 2,
+     "inserted": 1,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 1034,
+       "verse": 38,
+       "kind": "substituted",
+       "commentary": "تلق",
+       "commentary_spelling": "تلقآء",
+       "quran": "تلقي",
+       "quran_spelling": "تِلۡقَآيِٕ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 1036,
+       "verse": 38,
+       "kind": "substituted",
+       "commentary": "ال",
+       "commentary_spelling": "أَلَا",
+       "quran": "ان",
+       "quran_spelling": "إِنۡ",
+       "set_aside": ""
+      },
+      {
+       "i": 1037,
+       "verse": 38,
+       "kind": "inserted",
+       "commentary": "اني",
+       "commentary_spelling": "إِنِّي",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "إِلَّا"
+     ],
+     "commentary_text": "لي أَنْ أُبَدِّلُهُ من تلقآء نفسي أَلَا إِنِّي أَتّبع ما يُوحي إِلَيَّ",
+     "quran_text": "لِيٓ أَنۡ أُبَدِّلَهُۥ مِن تِلۡقَآيِٕ نَفۡسِيٓۖ إِنۡ أَتَّبِعُ إِلَّا مَا يُوحَىٰٓ إِلَيَّۖ"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "words": 873,
+   "segments": []
+  },
+  {
+   "chapter": 75,
+   "words": 672,
+   "segments": []
+  },
+  {
+   "chapter": 77,
+   "words": 630,
+   "segments": []
+  },
+  {
+   "chapter": 79,
+   "words": 812,
+   "segments": []
+  },
+  {
+   "chapter": 81,
+   "words": 1028,
+   "segments": [
+    {
+     "chapter": 81,
+     "i0": 200,
+     "i1": 208,
+     "j0": 8588,
+     "j1": 8595,
+     "first": [
+      3,
+      145
+     ],
+     "last": [
+      3,
+      145
+     ],
+     "equal": 7,
+     "letters": 19,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 204,
+       "verse": 11,
+       "kind": "substituted",
+       "commentary": "يومن",
+       "commentary_spelling": "يؤمن",
+       "quran": "تموت",
+       "quran_spelling": "تَمُوتَ",
+       "set_aside": ""
+      },
+      {
+       "i": 205,
+       "verse": 11,
+       "kind": "inserted",
+       "commentary": "بلذكر",
+       "commentary_spelling": "بالذّكر",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "ما كان لنفس أَنْ يؤمن بالذّكر إِلَّا بإِذن اللّه",
+     "quran_text": "وَمَا كَانَ لِنَفۡسٍ أَن تَمُوتَ إِلَّا بِإِذۡنِ ٱللَّهِ"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "words": 810,
+   "segments": []
+  },
+  {
+   "chapter": 85,
+   "words": 830,
+   "segments": [
+    {
+     "chapter": 85,
+     "i0": 183,
+     "i1": 190,
+     "j0": 35074,
+     "j1": 35081,
+     "first": [
+      16,
+      49
+     ],
+     "last": [
+      16,
+      49
+     ],
+     "equal": 6,
+     "letters": 21,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 185,
+       "verse": 13,
+       "kind": "substituted",
+       "commentary": "من",
+       "commentary_spelling": "من",
+       "quran": "م",
+       "quran_spelling": "مَا",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 188,
+       "verse": 13,
+       "kind": "substituted",
+       "commentary": "ومن",
+       "commentary_spelling": "من",
+       "quran": "وم",
+       "quran_spelling": "وَمَا",
+       "set_aside": "stock phrase of the commentary"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "للّه يسجد من في السّموات من في الأَرض",
+     "quran_text": "وَلِلَّهِۤ يَسۡجُدُۤ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ"
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "words": 1012,
+   "segments": [
+    {
+     "chapter": 87,
+     "i0": 943,
+     "i1": 952,
+     "j0": 11602,
+     "j1": 11611,
+     "first": [
+      4,
+      86
+     ],
+     "last": [
+      4,
+      87
+     ],
+     "equal": 7,
+     "letters": 19,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 946,
+       "verse": 40,
+       "kind": "substituted",
+       "commentary": "قديم",
+       "commentary_spelling": "قديماً",
+       "quran": "كل",
+       "quran_spelling": "كُلِّ",
+       "set_aside": ""
+      },
+      {
+       "i": 947,
+       "verse": 41,
+       "kind": "substituted",
+       "commentary": "اني",
+       "commentary_spelling": "إِنِّي",
+       "quran": "شي",
+       "quran_spelling": "شَيۡءٍ",
+       "set_aside": ""
+      },
+      {
+       "i": 948,
+       "verse": 41,
+       "kind": "substituted",
+       "commentary": "ان",
+       "commentary_spelling": "أَنا",
+       "quran": "حسيب",
+       "quran_spelling": "حَسِيبًا",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "اللّه كان عليّاً قديماً إِنِّي أَنا اللّه لا إِله إِلَّا",
+     "quran_text": "ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا ٱللَّهُ لَآ إِلَٰهَ إِلَّا"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "words": 810,
+   "segments": []
+  },
+  {
+   "chapter": 91,
+   "words": 886,
+   "segments": []
+  },
+  {
+   "chapter": 93,
+   "words": 945,
+   "segments": [
+    {
+     "chapter": 93,
+     "i0": 287,
+     "i1": 295,
+     "j0": 72766,
+     "j1": 72774,
+     "first": [
+      65,
+      12
+     ],
+     "last": [
+      66,
+      1
+     ],
+     "equal": 7,
+     "letters": 17,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 290,
+       "verse": 12,
+       "kind": "substituted",
+       "commentary": "كن",
+       "commentary_spelling": "كان",
+       "quran": "احط",
+       "quran_spelling": "أَحَاطَ",
+       "set_aside": "stock phrase of the commentary"
+      },
+      {
+       "i": 293,
+       "verse": 12,
+       "kind": "substituted",
+       "commentary": "عليم",
+       "commentary_spelling": "عليماً",
+       "quran": "علم",
+       "quran_spelling": "عِلۡمَۢا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِنَّ اللهَ قد كان بكلّ شيء عليماً يا أَيُّها",
+     "quran_text": "وَأَنَّ ٱللَّهَ قَدۡ أَحَاطَ بِكُلِّ شَيۡءٍ عِلۡمَۢا يا أَيُّهَا"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "words": 777,
+   "segments": [
+    {
+     "chapter": 95,
+     "i0": 262,
+     "i1": 269,
+     "j0": 37367,
+     "j1": 37374,
+     "first": [
+      17,
+      77
+     ],
+     "last": [
+      17,
+      77
+     ],
+     "equal": 6,
+     "letters": 21,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 266,
+       "verse": 16,
+       "kind": "substituted",
+       "commentary": "البوب",
+       "commentary_spelling": "الأَبواب",
+       "quran": "رسلن",
+       "quran_spelling": "رُّسُلِنَاۖ",
+       "set_aside": ""
+      },
+      {
+       "i": 267,
+       "verse": 16,
+       "kind": "substituted",
+       "commentary": "ولن",
+       "commentary_spelling": "لن",
+       "quran": "ول",
+       "quran_spelling": "وَلَا",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "قَدْ أَرسلنا قبلك مِنَ الأَبواب لن تجد لِسُنَّتِنَا",
+     "quran_text": "قَدۡ أَرۡسَلۡنَا قَبۡلَكَ مِن رُّسُلِنَاۖ وَلَا تَجِدُ لِسُنَّتِنَا"
+    },
+    {
+     "chapter": 95,
+     "i0": 612,
+     "i1": 621,
+     "j0": 36389,
+     "j1": 36397,
+     "first": [
+      17,
+      7
+     ],
+     "last": [
+      17,
+      7
+     ],
+     "equal": 7,
+     "letters": 23,
+     "substituted": 2,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 614,
+       "verse": 32,
+       "kind": "substituted",
+       "commentary": "ادخلنكم",
+       "commentary_spelling": "أَدخلناكم",
+       "quran": "دخلوه",
+       "quran_spelling": "دَخَلُوهُ",
+       "set_aside": ""
+      },
+      {
+       "i": 617,
+       "verse": 32,
+       "kind": "substituted",
+       "commentary": "ال",
+       "commentary_spelling": "أَلَّا",
+       "quran": "وليتبرو",
+       "quran_spelling": "وَلِيُتَبِّرُواْ",
+       "set_aside": ""
+      },
+      {
+       "i": 618,
+       "verse": 32,
+       "kind": "inserted",
+       "commentary": "تبترو",
+       "commentary_spelling": "تُبَتِّرُوا",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "المسجد كما أَدخلناكم أَوّل مرّة أَلَّا تُبَتِّرُوا مَا عَلَوا تتبيراً",
+     "quran_text": "ٱلۡمَسۡجِدَ كَمَا دَخَلُوهُ أَوَّلَ مَرَّةٖ وَلِيُتَبِّرُواْ مَا عَلَوۡاْ تَتۡبِيرًا"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "words": 813,
+   "segments": [
+    {
+     "chapter": 97,
+     "i0": 73,
+     "i1": 82,
+     "j0": 24088,
+     "j1": 24096,
+     "first": [
+      9,
+      6
+     ],
+     "last": [
+      9,
+      6
+     ],
+     "equal": 8,
+     "letters": 28,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 75,
+       "verse": 6,
+       "kind": "substituted",
+       "commentary": "المومنين",
+       "commentary_spelling": "المؤمنين",
+       "quran": "المشركين",
+       "quran_spelling": "ٱلۡمُشۡرِكِينَ",
+       "set_aside": ""
+      },
+      {
+       "i": 80,
+       "verse": 6,
+       "kind": "inserted",
+       "commentary": "من",
+       "commentary_spelling": "من",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "أَحد من المؤمنين استجارك فأَجره حتّى يسمع من كلام اللّه",
+     "quran_text": "أَحَدٞ مِّنَ ٱلۡمُشۡرِكِينَ ٱسۡتَجَارَكَ فَأَجِرۡهُ حَتَّىٰ يَسۡمَعَ كَلَٰمَ ٱللَّهِ"
+    },
+    {
+     "chapter": 97,
+     "i0": 426,
+     "i1": 440,
+     "j0": 54573,
+     "j1": 54587,
+     "first": [
+      33,
+      23
+     ],
+     "last": [
+      33,
+      23
+     ],
+     "equal": 11,
+     "letters": 41,
+     "substituted": 4,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 430,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "بم",
+       "commentary_spelling": "بما",
+       "quran": "م",
+       "quran_spelling": "مَا",
+       "set_aside": ""
+      },
+      {
+       "i": 431,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "قد",
+       "commentary_spelling": "قد",
+       "quran": "عهدو",
+       "quran_spelling": "عَٰهَدُواْ",
+       "set_aside": ""
+      },
+      {
+       "i": 432,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "عهدن",
+       "commentary_spelling": "عهدنا",
+       "quran": "الله",
+       "quran_spelling": "ٱللَّهَ",
+       "set_aside": ""
+      },
+      {
+       "i": 433,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "عليهم",
+       "commentary_spelling": "عليهم",
+       "quran": "عليه",
+       "quran_spelling": "عَلَيۡهِۖ",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "مِنَ المؤمنين رجالاً صدقوا بما قد عهدنا عليهم فمنهم مَن قضي نحبه منهم من ينتظر",
+     "quran_text": "مِّنَ ٱلۡمُؤۡمِنِينَ رِجَالٞ صَدَقُواْ مَا عَٰهَدُواْ ٱللَّهَ عَلَيۡهِۖ فَمِنۡهُم مَّن قَضَىٰ نَحۡبَهُۥ وَمِنۡهُم مَّن يَنتَظِرُۖ"
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "words": 822,
+   "segments": [
+    {
+     "chapter": 99,
+     "i0": 448,
+     "i1": 456,
+     "j0": 5077,
+     "j1": 5085,
+     "first": [
+      2,
+      249
+     ],
+     "last": [
+      2,
+      249
+     ],
+     "equal": 8,
+     "letters": 27,
+     "substituted": 0,
+     "inserted": 1,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 452,
+       "verse": 29,
+       "kind": "inserted",
+       "commentary": "قد",
+       "commentary_spelling": "قد",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "فِئَةٗ"
+     ],
+     "commentary_text": "كم من فئةٍ قليلةٍ قد غلبت كثيرة بإِذن اللّه",
+     "quran_text": "كَم مِّن فِئَةٖ قَلِيلَةٍ غَلَبَتۡ فِئَةٗ كَثِيرَةَۢ بِإِذۡنِ ٱللَّهِۗ"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "words": 1114,
+   "segments": [
+    {
+     "chapter": 101,
+     "i0": 4,
+     "i1": 50,
+     "j0": 31875,
+     "j1": 31922,
+     "first": [
+      12,
+      100
+     ],
+     "last": [
+      12,
+      100
+     ],
+     "equal": 46,
+     "letters": 145,
+     "substituted": 1,
+     "inserted": 0,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 16,
+       "verse": 2,
+       "kind": "substituted",
+       "commentary": "روي",
+       "commentary_spelling": "رُؤْيَايَ",
+       "quran": "ري",
+       "quran_spelling": "رُءۡيا",
+       "set_aside": "spelling or ending only"
+      }
+     ],
+     "dropped_words": [
+      "يَ"
+     ],
+     "commentary_text": "رَفَعَ أَبَوَيْهِ عَلَي الْعَرْشِ خَرُّوا لَهُ سُجَّداً قَالَ يَا أَبَتِ هَذَا تَأْوِيلُ رُؤْيَايَ مِنْ قَبْلُ قَدْ جَعَلَهَا رَبِّي حَقًّا قَدْ أَحْسَنَ بِي إِذْ أَخْرَجَنِي مِنَ السِّجْنِ جَاءَ بِكُمْ مِنَ الْبَدْوِ مِنْ بَعْدِ أَنْ نَزَغَ الشَّيْطَانُ بَيْنِي بَيْنَ إِخْوَتِي إِنَّ رَبِّي لَطِيفٌ لِمَا يَشَاءُ إِنَّهُ هُوَ الْعَلِيمُ الحَكِيمُ",
+     "quran_text": "وَرَفَعَ أَبَوَيۡهِ عَلَى ٱلۡعَرۡشِ وَخَرُّواْ لَهُۥ سُجَّدٗاۖ وَقَالَ يا أَبَتِ هَٰذَا تَأۡوِيلُ رُءۡيا يَ مِن قَبۡلُ قَدۡ جَعَلَهَا رَبِّي حَقّٗاۖ وَقَدۡ أَحۡسَنَ بِيٓ إِذۡ أَخۡرَجَنِي مِنَ ٱلسِّجۡنِ وَجَآءَ بِكُم مِّنَ ٱلۡبَدۡوِ مِنۢ بَعۡدِ أَن نَّزَغَ ٱلشَّيۡطَٰنُ بَيۡنِي وَبَيۡنَ إِخۡوَتِيٓۚ إِنَّ رَبِّي لَطِيفٞ لِّمَا يَشَآءُۚ إِنَّهُۥ هُوَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ"
+    },
+    {
+     "chapter": 101,
+     "i0": 95,
+     "i1": 106,
+     "j0": 23191,
+     "j1": 23203,
+     "first": [
+      8,
+      32
+     ],
+     "last": [
+      8,
+      32
+     ],
+     "equal": 9,
+     "letters": 27,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 1,
+     "changed": [
+      {
+       "i": 99,
+       "verse": 6,
+       "kind": "substituted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "هو",
+       "quran_spelling": "هُوَ",
+       "set_aside": ""
+      },
+      {
+       "i": 100,
+       "verse": 6,
+       "kind": "substituted",
+       "commentary": "لحق",
+       "commentary_spelling": "لحقّ",
+       "quran": "الحق",
+       "quran_spelling": "ٱلۡحَقَّ",
+       "set_aside": "spelling or ending only"
+      },
+      {
+       "i": 103,
+       "verse": 6,
+       "kind": "substituted",
+       "commentary": "فنزل",
+       "commentary_spelling": "فأَنزل",
+       "quran": "فمطر",
+       "quran_spelling": "فَأَمۡطِرۡ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [
+      "حِجَارَةٗ"
+     ],
+     "commentary_text": "اللَّهُمَّ إِنْ كان هذا الذّكر لحقّ من عندك فأَنزل علينا مِنَ السّمآء",
+     "quran_text": "ٱللَّهُمَّ إِن كَانَ هَٰذَا هُوَ ٱلۡحَقَّ مِنۡ عِندِكَ فَأَمۡطِرۡ عَلَيۡنَا حِجَارَةٗ مِّنَ ٱلسَّمَآءِ"
+    },
+    {
+     "chapter": 101,
+     "i0": 185,
+     "i1": 193,
+     "j0": 23314,
+     "j1": 23321,
+     "first": [
+      8,
+      39
+     ],
+     "last": [
+      8,
+      39
+     ],
+     "equal": 7,
+     "letters": 26,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 189,
+       "verse": 9,
+       "kind": "substituted",
+       "commentary": "وحده",
+       "commentary_spelling": "وحده",
+       "quran": "فن",
+       "quran_spelling": "فَإِنِ",
+       "set_aside": ""
+      },
+      {
+       "i": 190,
+       "verse": 9,
+       "kind": "inserted",
+       "commentary": "ون",
+       "commentary_spelling": "إنْ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "يكون الدّين كلّه للّه وحده إنْ انتهوا فإِنَّ اللهَ",
+     "quran_text": "وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِۚ فَإِنِ ٱنتَهَوۡاْ فَإِنَّ ٱللَّهَ"
+    },
+    {
+     "chapter": 101,
+     "i0": 491,
+     "i1": 510,
+     "j0": 23743,
+     "j1": 23760,
+     "first": [
+      8,
+      63
+     ],
+     "last": [
+      8,
+      65
+     ],
+     "equal": 14,
+     "letters": 54,
+     "substituted": 4,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 494,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "قره",
+       "commentary_spelling": "قُرَّةَ",
+       "quran": "ايه",
+       "quran_spelling": "أَيُّهَا",
+       "set_aside": ""
+      },
+      {
+       "i": 495,
+       "verse": 22,
+       "kind": "substituted",
+       "commentary": "العين",
+       "commentary_spelling": "العَيْنِ",
+       "quran": "النبي",
+       "quran_spelling": "ٱلنَّبِيُّ",
+       "set_aside": ""
+      },
+      {
+       "i": 498,
+       "verse": 22,
+       "kind": "inserted",
+       "commentary": "ومليكته",
+       "commentary_spelling": "ملآئكته",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 503,
+       "verse": 22,
+       "kind": "inserted",
+       "commentary": "قليل",
+       "commentary_spelling": "قليلاً",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 505,
+       "verse": 23,
+       "kind": "substituted",
+       "commentary": "قره",
+       "commentary_spelling": "قُرَّةَ",
+       "quran": "ايه",
+       "quran_spelling": "أَيُّهَا",
+       "set_aside": ""
+      },
+      {
+       "i": 506,
+       "verse": 23,
+       "kind": "substituted",
+       "commentary": "العين",
+       "commentary_spelling": "العَيْنِ",
+       "quran": "النبي",
+       "quran_spelling": "ٱلنَّبِيُّ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "عزيزاً حكيماً يَا قُرَّةَ العَيْنِ حسبك اللّه ملآئكته مَن اتّبعك مِنَ المؤمنين قليلاً يَا قُرَّةَ العَيْنِ حَرِّض المؤمنين عَلَي القتال",
+     "quran_text": "عَزِيزٌ حَكِيمٞ يا أَيُّهَا ٱلنَّبِيُّ حَسۡبُكَ ٱللَّهُ وَمَنِ ٱتَّبَعَكَ مِنَ ٱلۡمُؤۡمِنِينَ يا أَيُّهَا ٱلنَّبِيُّ حَرِّضِ ٱلۡمُؤۡمِنِينَ عَلَى ٱلۡقِتَالِۚ"
+    },
+    {
+     "chapter": 101,
+     "i0": 565,
+     "i1": 576,
+     "j0": 23886,
+     "j1": 23895,
+     "first": [
+      8,
+      72
+     ],
+     "last": [
+      8,
+      72
+     ],
+     "equal": 10,
+     "letters": 40,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 569,
+       "verse": 25,
+       "kind": "inserted",
+       "commentary": "مع",
+       "commentary_spelling": "مع",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 570,
+       "verse": 25,
+       "kind": "inserted",
+       "commentary": "الذكر",
+       "commentary_spelling": "الذّكر",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِنَّ الّذين آمنوا هاجروا مع الذّكر جاهدوا بأَموالهم أَنفسهم في سبيل اللّه",
+     "quran_text": "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَهَاجَرُواْ وَجَٰهَدُواْ بِأَمۡوَٰلِهِمۡ وَأَنفُسِهِمۡ فِي سَبِيلِ ٱللَّهِ"
+    },
+    {
+     "chapter": 101,
+     "i0": 808,
+     "i1": 816,
+     "j0": 72766,
+     "j1": 72774,
+     "first": [
+      65,
+      12
+     ],
+     "last": [
+      66,
+      1
+     ],
+     "equal": 7,
+     "letters": 17,
+     "substituted": 2,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 811,
+       "verse": 34,
+       "kind": "substituted",
+       "commentary": "كن",
+       "commentary_spelling": "كان",
+       "quran": "احط",
+       "quran_spelling": "أَحَاطَ",
+       "set_aside": "stock phrase of the commentary"
+      },
+      {
+       "i": 814,
+       "verse": 34,
+       "kind": "substituted",
+       "commentary": "خبير",
+       "commentary_spelling": "خبيراً",
+       "quran": "علم",
+       "quran_spelling": "عِلۡمَۢا",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِنَّ اللهَ قد كان بكلّ شيء خبيراً يا أَيُّها",
+     "quran_text": "وَأَنَّ ٱللَّهَ قَدۡ أَحَاطَ بِكُلِّ شَيۡءٍ عِلۡمَۢا يا أَيُّهَا"
+    }
+   ]
+  },
+  {
+   "chapter": 103,
+   "words": 894,
+   "segments": [
+    {
+     "chapter": 103,
+     "i0": 529,
+     "i1": 538,
+     "j0": 3040,
+     "j1": 3049,
+     "first": [
+      2,
+      168
+     ],
+     "last": [
+      2,
+      168
+     ],
+     "equal": 7,
+     "letters": 17,
+     "substituted": 3,
+     "inserted": 0,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 531,
+       "verse": 26,
+       "kind": "substituted",
+       "commentary": "المومنون",
+       "commentary_spelling": "المؤمنون",
+       "quran": "النس",
+       "quran_spelling": "ٱلنَّاسُ",
+       "set_aside": ""
+      },
+      {
+       "i": 534,
+       "verse": 26,
+       "kind": "substituted",
+       "commentary": "رزقكم",
+       "commentary_spelling": "رزقكم",
+       "quran": "في",
+       "quran_spelling": "فِي",
+       "set_aside": ""
+      },
+      {
+       "i": 535,
+       "verse": 26,
+       "kind": "substituted",
+       "commentary": "الله",
+       "commentary_spelling": "اللّه",
+       "quran": "الرض",
+       "quran_spelling": "ٱلۡأَرۡضِ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "يا أَيُّها المؤمنون كلوا ممّا رزقكم اللّه حلالاً طيّباً لا",
+     "quran_text": "يا أَيُّهَا ٱلنَّاسُ كُلُواْ مِمَّا فِي ٱلۡأَرۡضِ حَلَٰلٗا طَيِّبٗا وَلَا"
+    }
+   ]
+  },
+  {
+   "chapter": 105,
+   "words": 853,
+   "segments": [
+    {
+     "chapter": 105,
+     "i0": 278,
+     "i1": 288,
+     "j0": 15601,
+     "j1": 15609,
+     "first": [
+      5,
+      90
+     ],
+     "last": [
+      5,
+      90
+     ],
+     "equal": 9,
+     "letters": 38,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 282,
+       "verse": 16,
+       "kind": "inserted",
+       "commentary": "وكل",
+       "commentary_spelling": "كلّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 283,
+       "verse": 16,
+       "kind": "inserted",
+       "commentary": "ذلك",
+       "commentary_spelling": "ذلك",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "الْخَمْرُ الْمَيْسِرُ الْأَنْصَابُ الْأَزْلَامُ كلّ ذلك رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+     "quran_text": "ٱلۡخَمۡرُ وَٱلۡمَيۡسِرُ وَٱلۡأَنصَابُ وَٱلۡأَزۡلَٰمُ رِجۡسٞ مِّنۡ عَمَلِ ٱلشَّيۡطَٰنِ فَٱجۡتَنِبُوهُ"
+    }
+   ]
+  },
+  {
+   "chapter": 107,
+   "words": 946,
+   "segments": []
+  },
+  {
+   "chapter": 109,
+   "words": 1504,
+   "segments": [
+    {
+     "chapter": 109,
+     "i0": 4,
+     "i1": 13,
+     "j0": 41843,
+     "j1": 41851,
+     "first": [
+      21,
+      7
+     ],
+     "last": [
+      21,
+      7
+     ],
+     "equal": 8,
+     "letters": 28,
+     "substituted": 1,
+     "inserted": 1,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 6,
+       "verse": 2,
+       "kind": "inserted",
+       "commentary": "من",
+       "commentary_spelling": "مِنْ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 12,
+       "verse": 2,
+       "kind": "substituted",
+       "commentary": "من",
+       "commentary_spelling": "مِنْ",
+       "quran": "فسلو",
+       "quran_spelling": "فَسۡـَٔلُوٓاْ",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "مَا أَرْسَلْنَا مِنْ قَبْلِكَ إِلَّا رِجَالًا نُوحِي إِليهم مِنْ أَهل",
+     "quran_text": "وَمَآ أَرۡسَلۡنَا قَبۡلَكَ إِلَّا رِجَالٗا نُّوحِيٓ إِلَيۡهِمۡۖ فَسۡـَٔلُوٓاْ أَهۡلَ"
+    },
+    {
+     "chapter": 109,
+     "i0": 1059,
+     "i1": 1075,
+     "j0": 53978,
+     "j1": 53992,
+     "first": [
+      32,
+      15
+     ],
+     "last": [
+      32,
+      15
+     ],
+     "equal": 15,
+     "letters": 53,
+     "substituted": 0,
+     "inserted": 2,
+     "dropped": 0,
+     "changed": [
+      {
+       "i": 1068,
+       "verse": 30,
+       "kind": "inserted",
+       "commentary": "لله",
+       "commentary_spelling": "للّه",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      },
+      {
+       "i": 1069,
+       "verse": 30,
+       "kind": "inserted",
+       "commentary": "الحق",
+       "commentary_spelling": "الحقّ",
+       "quran": "",
+       "quran_spelling": "",
+       "set_aside": ""
+      }
+     ],
+     "dropped_words": [],
+     "commentary_text": "إِنِّما يؤمن بآياتنا الّذين إِذا ذُكِّروا بها خرّوا سُجَّداً للّه الحقّ سبّحوا بحمد ربّهم هم لا يستكبرون",
+     "quran_text": "إِنَّمَا يُؤۡمِنُ بِـَٔايَٰتِنَا ٱلَّذِينَ إِذَا ذُكِّرُواْ بِهَا خَرُّواْۤ سُجَّدٗاۤ وَسَبَّحُواْ بِحَمۡدِ رَبِّهِمۡ وَهُمۡ لَا يَسۡتَكۡبِرُونَ۩"
+    }
+   ]
+  },
+  {
+   "chapter": 111,
+   "words": 1076,
+   "segments": []
+  }
+ ]
+}

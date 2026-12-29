@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/verse-acrostics/README/">
+<meta name="description" content="Read whether the first or last letters of the verses of the commentary on Joseph spell a hidden text.">
+<title>Do the first letters of the verses of the commentary on Joseph spell anything? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Do the first letters of the verses of the commentary on Joseph spell anything?</h1>
+<p>The <a href="../../acrostics/README/">acrostic study</a> read the first and last letters of words and paragraphs in every text of the collection. It named three units that the typed texts do not mark: lines of a manuscript page, couplets typed as one paragraph, and rhymed clauses. The Báb’s commentary on the Sura of Joseph, the <em>Qayyúmu’l-Asmá’</em>, is the one long work whose rhymed clauses are marked. The typed transcription of INBA 3 puts an asterisk at each verse end, and the photographs agree with those marks at 339 of 352 places (<a href="../../forty-two-verses/README/">forty-two verses</a>). This study reads the first and last letters of its 4,269 rhymed verses in order.</p>
+<p><strong>Result: no hidden text was found. A phrase of 16 letters in the first letters of verses would very probably have been found.</strong></p>
+<ul>
+<li><strong>The whole book.</strong> The first letters of the verses, read through all 111 chapters, are no more like Arabic than the same letters in random order within each chapter (p = .10, adjusted .31). Taking off a leading «و» or «ف» first gives p = .59.</li>
+<li><strong>Chapter by chapter.</strong> One chapter of 111 reaches p ≤ .01 where chance gives 1.1. It is chapter 2, at p = .0003 with 9,999 orders, adjusted p = .10 over the 333 chapter tests, so it does not pass. Its best stretch is nine letters with no phrase in it.</li>
+<li><strong>The last letters of verses carry nothing.</strong> 4,254 of the 4,269 verses end in alif, the rhyme of the book. A message there could not be found by this method, and the protocol did not foresee this.</li>
+</ul>
+<p>The verse is the natural line of this book, as the couplet is of a poem. This closes the plain verse acrostic in the one copy whose verses are typed.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written and its hash recorded in <a href="../frozen.sha256"><code>frozen.sha256</code></a> before any verse letter was taken out. It fixes:</p>
+<ul>
+<li><strong>The verses.</strong> Units closed by the typed asterisks, divided by the forty-two-verses study’s <a href="../../forty-two-verses/qa_parse.py">parser</a>. In each chapter the invocation, the verse of the Sura of Joseph and the detached letters are left out, so that what remains are the rhymed verses, 33 to 44 a chapter.</li>
+<li><strong>Three families.</strong> VF, the first letter of each verse’s first word of two or more letters. VW, the same after a leading و or ف is taken off. VL, the last letter of the last word. The controls are the second letter of that first word and the last letter but one of that last word.</li>
+<li><strong>The score.</strong> The acrostic study’s <a href="../../acrostics/streams.py">score</a>, unchanged: a letter model of running text against a model of paragraph openings or endings, both from the half of the collection that does not hold the commentary. Each stream is read forward and backward, plain and under that study’s two keys, the abjad reversed and the Báb’s word قيوم.</li>
+<li><strong>The null.</strong> The verses of each chapter in random order, chapters in their order. So each chapter keeps its letters. The study’s bound of N·e^−t is not used, since the verses open with the same few words again and again.</li>
+</ul>
+<h2>How long a hidden phrase would have to be</h2>
+<p>Before the real streams were scored, pieces of running text from the other half of the collection were planted in shuffled streams of first letters, 200 times for each length (<a href="../power.json"><code>power.json</code></a>). Halves are rounded down.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Planted letters</th>
+<th align="right">12</th>
+<th align="right">16</th>
+<th align="right">20</th>
+<th align="right">25</th>
+<th align="right">30</th>
+<th align="right">40</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Whole book, found</td>
+<td align="right">68%</td>
+<td align="right">92%</td>
+<td align="right">98%</td>
+<td align="right">100%</td>
+<td align="right">100%</td>
+<td align="right">100%</td>
+</tr>
+<tr>
+<td>Whole book, one letter in ten wrong</td>
+<td align="right">40%</td>
+<td align="right">58%</td>
+<td align="right">78%</td>
+<td align="right">84%</td>
+<td align="right">90%</td>
+<td align="right">98%</td>
+</tr>
+<tr>
+<td>One chapter at p ≤ .01</td>
+<td align="right">91%</td>
+<td align="right">97%</td>
+<td align="right">99%</td>
+<td align="right">100%</td>
+<td align="right">100%</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td>One chapter, one letter in ten wrong</td>
+<td align="right">76%</td>
+<td align="right">90%</td>
+<td align="right">94%</td>
+<td align="right">96%</td>
+<td align="right">98%</td>
+<td align="right"></td>
+</tr>
+</tbody></table></div>
+<p>A phrase of 16 letters is three or four words, and would take sixteen consecutive verses, less than half a chapter. The test is stronger than the acrostic study’s test of paragraphs, because a random order of the same letters is a closer comparison than a model of all paragraphs.</p>
+<h2>Test 1: the whole book</h2>
+<p><a href="../result.json"><code>result.json</code></a> has every figure. The score is the best stretch over twelve readings.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th align="right">Score</th>
+<th align="right">Mean of 999 orders</th>
+<th align="right">p</th>
+<th align="right">Holm</th>
+<th>Best stretch</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>VF, first letters</td>
+<td align="right">16.84</td>
+<td align="right">14.48</td>
+<td align="right">.102</td>
+<td align="right">.31</td>
+<td>9 letters, chapter 2, verses 24 back to 16</td>
+</tr>
+<tr>
+<td>VW, after و or ف</td>
+<td align="right">13.42</td>
+<td align="right">14.13</td>
+<td align="right">.594</td>
+<td align="right">1</td>
+<td>5 letters, chapter 109</td>
+</tr>
+<tr>
+<td>VL, last letters</td>
+<td align="right">2.98</td>
+<td align="right">3.03</td>
+<td align="right">.970</td>
+<td align="right">1</td>
+<td>1 letter</td>
+</tr>
+<tr>
+<td>Control of VF</td>
+<td align="right">14.23</td>
+<td align="right">16.63</td>
+<td align="right">.942</td>
+<td align="right"></td>
+<td>1 letter</td>
+</tr>
+<tr>
+<td>Control of VW</td>
+<td align="right">14.23</td>
+<td align="right">17.07</td>
+<td align="right">.978</td>
+<td align="right"></td>
+<td>1 letter</td>
+</tr>
+<tr>
+<td>Control of VL</td>
+<td align="right">17.60</td>
+<td align="right">18.40</td>
+<td align="right">.589</td>
+<td align="right"></td>
+<td>5 letters</td>
+</tr>
+</tbody></table></div>
+<p>The verse numbers count the invocation and the verse of the Sura of Joseph, as the forty-two-verses study does. Some best stretches are one letter long. The score compares the text model with the stream model of paragraph openings, and a single letter that is rare in the openings of paragraphs but common in running text scores high under a key. That is why the p-value comes from random orders of the same letters and not from the score alone.</p>
+<h2>Test 2: chapter by chapter</h2>
+<p><a href="../chapters.csv"><code>chapters.csv</code></a> has all 666 chapter tests, real and control.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th align="right">Chapters at p ≤ .01</th>
+<th align="right">Chance</th>
+<th align="right">Binomial p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>VF</td>
+<td align="right">1</td>
+<td align="right">1.1</td>
+<td align="right">.67</td>
+</tr>
+<tr>
+<td>VW</td>
+<td align="right">0</td>
+<td align="right">1.1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>VL</td>
+<td align="right">0</td>
+<td align="right">1.1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Control of VF</td>
+<td align="right">0</td>
+<td align="right">1.1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Control of VW</td>
+<td align="right">1</td>
+<td align="right">1.1</td>
+<td align="right">.67</td>
+</tr>
+<tr>
+<td>Control of VL</td>
+<td align="right">2</td>
+<td align="right">1.1</td>
+<td align="right">.30</td>
+</tr>
+</tbody></table></div>
+<p>Real families have as few low chapters as the controls. The one real chapter, chapter 2, is the same stretch that leads Test 1. Its verses 16 to 24 open «و عسى», «و إن», «لتعلموا», «و إن», «يسئل», «فسوف», «يا أيها», «تالله», «و ما», and the letters taken from them, read backward, give «متيفيالاع». The letter model sees «متى في» in it. It does not reach the adjusted bound, and by the protocol it was not sent to blind readers.</p>
+<h2>What the streams are made of</h2>
+<p><a href="../streams.csv"><code>streams.csv</code></a> prints every chapter’s three streams. The first letters are mostly ا (45%), from «إن», «إنا», «الله» and «اتقوا», and ي (20%), from «يا». The rest follow the few words that open most verses: ه from «هو», م from «ما» and «من», ق from «قل» and «قد», ل from «لا» and «لقد», ف from «فسوف». Ten words open 2,807 of the 4,269 verses once a separate «و» is passed over. A stream so made of openings that recur has little room for a second text, and none was found.</p>
+<h2>Limits</h2>
+<ul>
+<li>The verse marks are those of one typed transcription. A missing or extra mark changes one letter of a stream. The photographs have been read for marks in six chapters only.</li>
+<li>The last letters of verses are the rhyme and so cannot carry a message that this method would find. The family VL tests nothing, and should not be counted as a null.</li>
+<li>Only the keys of the acrostic study were tried.</li>
+<li>The commentary is the only long text here with typed verse ends. Bahá’u’lláh’s rhymed Arabic and the Báb’s other works would need a rule for finding clause ends before the same test.</li>
+</ul>
+<h2>Reproduce</h2>
+<p>The scripts need Python 3.9 or later and no packages. <code>inba3.txt</code> is the typed transcription used by the <a href="../../forty-two-verses/README/">forty-two-verses study</a>, and <code>COLLECTION</code> is the pinned Partial Inventory collection.</p>
+<pre><code class="language-bash">python3 run.py inba3.txt COLLECTION --power
+python3 run.py inba3.txt COLLECTION --score
+</code></pre>
+<p><a href="../run.py"><code>run.py</code></a> writes <code>power.json</code>, then <code>result.json</code>, <code>chapters.csv</code> and <code>streams.csv</code>. Random orders are seeded, so a run gives the same numbers.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

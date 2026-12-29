@@ -1,0 +1,431 @@
+{
+ "note": "noticed afterwards; paragraphs whose last word is انتهي dropped",
+ "alpha": 0.008333333333333333,
+ "A_bahaullah_persian": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 291,
+    "P": 2,
+    "V": 289,
+    "observed": -0.0484,
+    "p": 1.0,
+    "hit": false
+   },
+   "2_prayers_end_in_ya": {
+    "texts": 291,
+    "P": 2,
+    "V": 289,
+    "observed": -0.0727,
+    "p": 1.0,
+    "hit": false
+   },
+   "3_tablets_end_in_dal": {
+    "texts": 291,
+    "P": 2,
+    "V": 289,
+    "observed": 0.019,
+    "p": 0.73666,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 11,
+    "with_modal": 2,
+    "with_R": 1,
+    "modal_letters": {
+     "ن": 1.0,
+     "د": 1.0
+    },
+    "mean_R": 0.667,
+    "words_per_paragraph": 52.2
+   },
+   "H": {
+    "texts": 86,
+    "with_modal": 64,
+    "with_R": 51,
+    "modal_letters": {
+     "د": 19.8,
+     "ن": 13.7,
+     "م": 13.2,
+     "ه": 5.7,
+     "ر": 4.3,
+     "ب": 2.5,
+     "ل": 1.6,
+     "ت": 1.5
+    },
+    "mean_R": 0.153,
+    "words_per_paragraph": 76.8
+   },
+   "V": {
+    "texts": 759,
+    "with_modal": 289,
+    "with_R": 210,
+    "modal_letters": {
+     "د": 112.1,
+     "م": 44.5,
+     "ن": 44.3,
+     "ه": 18.2,
+     "ر": 17.1,
+     "ي": 9.9,
+     "ت": 9.2,
+     "ا": 8.1
+    },
+    "mean_R": 0.208,
+    "words_per_paragraph": 59.4
+   }
+  },
+  "prayers": [
+   "BH06339",
+   "BH07227",
+   "BH08160",
+   "BH08596",
+   "BH09284",
+   "BH10840",
+   "BH10995",
+   "BH11234",
+   "BH11390",
+   "BH11428",
+   "BH11652"
+  ]
+ },
+ "B_bahaullah_mixed": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 2361,
+    "P": 47,
+    "V": 2314,
+    "observed": 0.1348,
+    "p": 0.0001,
+    "hit": true
+   },
+   "2_prayers_end_in_ya": {
+    "texts": 2361,
+    "P": 47,
+    "V": 2314,
+    "observed": -0.0205,
+    "p": 0.76701,
+    "hit": false
+   },
+   "3_tablets_end_in_dal": {
+    "texts": 2361,
+    "P": 47,
+    "V": 2314,
+    "observed": 0.0491,
+    "p": 0.33053,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 60,
+    "with_modal": 47,
+    "with_R": 39,
+    "modal_letters": {
+     "د": 13.9,
+     "ن": 10.4,
+     "م": 8.2,
+     "ك": 5.5,
+     "ر": 3.4,
+     "ه": 1.9,
+     "ا": 1.0,
+     "ت": 0.9
+    },
+    "mean_R": 0.205,
+    "words_per_paragraph": 73.7
+   },
+   "H": {
+    "texts": 741,
+    "with_modal": 673,
+    "with_R": 614,
+    "modal_letters": {
+     "د": 206.1,
+     "م": 160.2,
+     "ن": 122.6,
+     "ه": 60.7,
+     "ر": 50.4,
+     "ي": 16.2,
+     "ل": 16.1,
+     "ت": 11.0
+    },
+    "mean_R": 0.138,
+    "words_per_paragraph": 77.4
+   },
+   "V": {
+    "texts": 3382,
+    "with_modal": 2314,
+    "with_R": 1870,
+    "modal_letters": {
+     "د": 701.2,
+     "م": 496.0,
+     "ن": 484.6,
+     "ر": 203.9,
+     "ه": 80.6,
+     "ت": 70.2,
+     "ي": 54.3,
+     "ا": 47.7
+    },
+    "mean_R": 0.177,
+    "words_per_paragraph": 68.4
+   }
+  },
+  "prayers": [
+   "BH00015",
+   "BH00024",
+   "BH00117",
+   "BH00211",
+   "BH00221",
+   "BH00247",
+   "BH00265",
+   "BH00439",
+   "BH00620",
+   "BH00883",
+   "BH00889",
+   "BH00970",
+   "BH01031",
+   "BH01102",
+   "BH01502",
+   "BH01585",
+   "BH01626",
+   "BH01905",
+   "BH01949",
+   "BH02046",
+   "BH02086",
+   "BH02150",
+   "BH02361",
+   "BH02537",
+   "BH02821",
+   "BH03245",
+   "BH03261",
+   "BH03503",
+   "BH03524",
+   "BH03666",
+   "BH03677",
+   "BH03680",
+   "BH04014",
+   "BH04583",
+   "BH04767",
+   "BH04937",
+   "BH05354",
+   "BH05526",
+   "BH05616",
+   "BH05652",
+   "BH05858",
+   "BH06040",
+   "BH06194",
+   "BH06696",
+   "BH06896",
+   "BH06922",
+   "BH07023",
+   "BH07120",
+   "BH07433",
+   "BH07447",
+   "BH07695",
+   "BH07778",
+   "BH08825",
+   "BH08903",
+   "BH09084",
+   "BH09598",
+   "BH10248",
+   "BH10992",
+   "BH11082",
+   "BH11706"
+  ]
+ },
+ "corrected_A_bahaullah_persian": {
+  "tests": "not run: no prayer with three or more retained paragraphs",
+  "by_kind": {
+   "P": {
+    "texts": 7,
+    "with_modal": 0,
+    "with_R": 0,
+    "modal_letters": {},
+    "mean_R": null,
+    "words_per_paragraph": 66.8
+   },
+   "H": {
+    "texts": 86,
+    "with_modal": 64,
+    "with_R": 51,
+    "modal_letters": {
+     "د": 19.8,
+     "ن": 13.7,
+     "م": 13.2,
+     "ه": 5.7,
+     "ر": 4.3,
+     "ب": 2.5,
+     "ل": 1.6,
+     "ت": 1.5
+    },
+    "mean_R": 0.153,
+    "words_per_paragraph": 76.8
+   },
+   "V": {
+    "texts": 763,
+    "with_modal": 291,
+    "with_R": 211,
+    "modal_letters": {
+     "د": 113.1,
+     "ن": 45.3,
+     "م": 44.5,
+     "ه": 18.2,
+     "ر": 17.1,
+     "ي": 9.9,
+     "ت": 9.2,
+     "ا": 8.1
+    },
+    "mean_R": 0.21,
+    "words_per_paragraph": 59.4
+   }
+  },
+  "prayers": [
+   "BH08160",
+   "BH08596",
+   "BH09284",
+   "BH10840",
+   "BH10995",
+   "BH11234",
+   "BH11652"
+  ]
+ },
+ "corrected_B_bahaullah_mixed": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 2361,
+    "P": 30,
+    "V": 2331,
+    "observed": 0.2315,
+    "p": 5e-05,
+    "hit": true
+   },
+   "2_prayers_end_in_ya": {
+    "texts": 2361,
+    "P": 30,
+    "V": 2331,
+    "observed": -0.0297,
+    "p": 0.76876,
+    "hit": false
+   },
+   "3_tablets_end_in_dal": {
+    "texts": 2361,
+    "P": 30,
+    "V": 2331,
+    "observed": 0.1543,
+    "p": 0.08835,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 42,
+    "with_modal": 30,
+    "with_R": 26,
+    "modal_letters": {
+     "ن": 7.4,
+     "د": 7.2,
+     "م": 6.4,
+     "ك": 5.5,
+     "ر": 1.9,
+     "ه": 0.7,
+     "ت": 0.6,
+     "ي": 0.3
+    },
+    "mean_R": 0.16,
+    "words_per_paragraph": 78.2
+   },
+   "H": {
+    "texts": 741,
+    "with_modal": 673,
+    "with_R": 614,
+    "modal_letters": {
+     "د": 206.1,
+     "م": 160.2,
+     "ن": 122.6,
+     "ه": 60.7,
+     "ر": 50.4,
+     "ي": 16.2,
+     "ل": 16.1,
+     "ت": 11.0
+    },
+    "mean_R": 0.138,
+    "words_per_paragraph": 77.4
+   },
+   "V": {
+    "texts": 3400,
+    "with_modal": 2331,
+    "with_R": 1883,
+    "modal_letters": {
+     "د": 708.0,
+     "م": 497.7,
+     "ن": 487.6,
+     "ر": 205.4,
+     "ه": 81.9,
+     "ت": 70.6,
+     "ي": 54.8,
+     "ا": 48.7
+    },
+    "mean_R": 0.178,
+    "words_per_paragraph": 68.3
+   }
+  },
+  "prayers": [
+   "BH00015",
+   "BH00024",
+   "BH00117",
+   "BH00211",
+   "BH00221",
+   "BH00247",
+   "BH00265",
+   "BH00439",
+   "BH00883",
+   "BH00889",
+   "BH00970",
+   "BH01031",
+   "BH01102",
+   "BH01502",
+   "BH01626",
+   "BH02086",
+   "BH02150",
+   "BH02361",
+   "BH02537",
+   "BH02821",
+   "BH03245",
+   "BH03261",
+   "BH03503",
+   "BH03524",
+   "BH03666",
+   "BH03677",
+   "BH03680",
+   "BH05354",
+   "BH05652",
+   "BH06194",
+   "BH06896",
+   "BH07120",
+   "BH07695",
+   "BH07778",
+   "BH08825",
+   "BH08903",
+   "BH09084",
+   "BH09598",
+   "BH10248",
+   "BH10992",
+   "BH11082",
+   "BH11706"
+  ]
+ },
+ "tablets_with_dal_modal": {
+  "A": {
+   "tablets": 289,
+   "with_dal": 150
+  },
+  "B": {
+   "tablets": 2314,
+   "with_dal": 1049
+  },
+  "arabic_tablets_of_baha_modes_rhyme": {
+   "tablets": 3083,
+   "with_dal": 355,
+   "note": "with انتهي not dropped, as measured in that study"
+  }
+ }
+}

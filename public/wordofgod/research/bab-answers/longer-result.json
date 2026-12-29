@@ -1,0 +1,98 @@
+{
+ "items read": 47,
+ "same answer": 45,
+ "both readers, sentence names no letter": {
+  "the Báb": "5 of 25",
+  "Bahá’u’lláh": "2 of 31",
+  "p": 0.223,
+  "cases": [
+   "A138",
+   "A218",
+   "B011",
+   "B015",
+   "B030",
+   "B090",
+   "B134"
+  ]
+ },
+ "both readers, all cases": {
+  "the Báb": "6 of 26",
+  "Bahá’u’lláh": "5 of 39",
+  "p": 0.3246,
+  "cases": [
+   "A023",
+   "A077",
+   "A138",
+   "A156",
+   "A218",
+   "B011",
+   "B015",
+   "B029",
+   "B030",
+   "B090",
+   "B134"
+  ]
+ },
+ "both readers, his own answers, sentence names no letter": {
+  "the Báb": "4 of 22",
+  "Bahá’u’lláh": "2 of 31",
+  "p": 0.219,
+  "cases": [
+   "A138",
+   "A218",
+   "B011",
+   "B030",
+   "B090",
+   "B134"
+  ]
+ },
+ "either reader, sentence names no letter": {
+  "the Báb": "6 of 25",
+  "Bahá’u’lláh": "2 of 31",
+  "p": 0.1211,
+  "cases": [
+   "A138",
+   "A218",
+   "B011",
+   "B015",
+   "B030",
+   "B090",
+   "B101",
+   "B134"
+  ]
+ },
+ "either reader, all cases": {
+  "the Báb": "7 of 26",
+  "Bahá’u’lláh": "6 of 39",
+  "p": 0.345,
+  "cases": [
+   "A023",
+   "A077",
+   "A137",
+   "A138",
+   "A156",
+   "A218",
+   "B011",
+   "B015",
+   "B029",
+   "B030",
+   "B090",
+   "B101",
+   "B134"
+  ]
+ },
+ "either reader, his own answers, sentence names no letter": {
+  "the Báb": "5 of 22",
+  "Bahá’u’lláh": "2 of 31",
+  "p": 0.1126,
+  "cases": [
+   "A138",
+   "A218",
+   "B011",
+   "B030",
+   "B090",
+   "B101",
+   "B134"
+  ]
+ }
+}

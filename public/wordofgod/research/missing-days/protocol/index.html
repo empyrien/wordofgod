@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/missing-days/protocol/">
+<meta name="description" content="The candidates, controls and passing rule for the search, with the faults found afterwards.">
+<title>Protocol: is a piece of a missing day among the Báb’s other texts? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: is a piece of a missing day among the Báb’s other texts?</h1>
+<p>Written on 12 December 2026, after the search by fixed phrases and before the body of any candidate was read.</p>
+<h2>The question</h2>
+<p>The printed Book of Five Modes (BB00005) has twelve of its seventeen groups. The Báb’s <a href="../../day-register/README/">register</a> gives the divine names of the five that are missing:</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Name</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td>الأعز</td>
+</tr>
+<tr>
+<td>10</td>
+<td>الأعظم</td>
+</tr>
+<tr>
+<td>13</td>
+<td>الأكمل</td>
+</tr>
+<tr>
+<td>15</td>
+<td>الأحكم</td>
+</tr>
+<tr>
+<td>16</td>
+<td>الأقدر</td>
+</tr>
+</tbody></table></div>
+<p>Each group has five pieces (verses, prayer, homily, commentary, Persian piece), and each piece opens with the name of its day said twice after «بسم الله». Loose pieces may have been catalogued under other titles.</p>
+<h2>What was seen before this was written</h2>
+<p><code>find.py</code> searched the collection, and the typed volumes INBA 3, 29, 36, 37, 49, 61, 62, 69, 1 and five others, for the names and for one fixed phrase of each mode. The phrases were drawn from the sixty known pieces and find 41 of 59 of them. Outside BB00005:</p>
+<ul>
+<li>No text by the Báb opens with the names of days 8, 13, 15 or 16, except one section of a visitation (BB00678).</li>
+<li>Sixteen texts have the name of day 10, «بسم الله الأعظم الأعظم». Twelve are whole texts of their own.</li>
+<li>The only one of these as long as a piece of the book (known pieces: median about 1,600 words) and not a visitation is <strong>BB00654</strong>, 1,842 words, catalogued as “Tafsir al-Hamd”. I have read the beginnings of its first three paragraphs (about 25 words each). Its opening formula, “and the splendour from God be upon the first Váḥid and whoever resembles that Váḥid”, also opens the commentaries of days 9 and 17. That is why it became the candidate, so the opening cannot be counted as evidence.</li>
+</ul>
+<p>For day 10 the register has: the return is mentioned, with the same rule as before. It names no figure and no subject.</p>
+<h2>Test</h2>
+<p><strong>Texts.</strong> All Arabic texts by the Báb in the collection with 700 words or more, without BB00005. Longer texts are cut to their first 1,600 words. The first paragraph and every paragraph that contains a doubled superlative or «وانما البهاء» are removed from all texts, known and unknown, so that opening formulas do not count.</p>
+<p><strong>Measure.</strong> Each text is a vector of its character 4-grams inside words, after <code>norm</code>, weighted by tf-idf over all texts. The score of a text for a mode is its mean cosine with the known pieces of that mode. A known piece is scored against the other eleven (or ten), so it never meets itself.</p>
+<p><strong>First check.</strong> The method is used only if at least 9 of the 12 known commentaries, each left out in turn, score higher than 95% of the Báb’s other texts. If it fails, the test is reported as not able to decide.</p>
+<p><strong>Candidates.</strong> The texts of 700 words or more with the name of a missing day in the first three paragraphs: BB00654, BB00243 and BB00264. Each is scored on the mode where its score is highest among the four Arabic modes, and the controls likewise on their own best mode.</p>
+<p><strong>Two comparisons, both needed.</strong></p>
+<ol>
+<li>All other texts by the Báb of that length.</li>
+<li>Only those of the same late style, that is with a doubled superlative in the first three paragraphs. This is the stricter one, since a late date alone could make texts alike.</li>
+</ol>
+<p>p = (1 + controls at least as high) / (1 + controls). Holm correction over the three candidates in each comparison.</p>
+<p><strong>A hit</strong> for a candidate is an adjusted p of .05 or less in both. <strong>A miss</strong> is anything else. If there are fewer than 60 controls in comparison 2 it cannot reach .05 after correction, and it is then reported as a rank only.</p>
+<h2>Second test: the rule about “that Letter”</h2>
+<p>For day 10 the register predicts the rule of the earlier days, mention of the Letter five times by day and night. In the known commentaries this stands on days 1, 2, 4, 5, 6 and 7, so about half of them have it. Places with «ذلك الحرف», or with «عدد الهاء» or «خمس مرة», are counted in the three candidates and in all controls. Presence would support the candidate. Absence would not count against it.</p>
+<h2>Reading afterwards</h2>
+<p>BB00654 is then read whole and compared with the commentaries of days 9 and 11: who is addressed, what is commented on, whether the roots ع ظ م are played on as the other commentaries play on their day’s name, and whether it names itself. This is descriptive. The root is counted in the known commentaries first, to see what is normal.</p>
+<h2>What this cannot show</h2>
+<p>A high score shows that a text is of the same kind as the known pieces. It does not prove that the Báb placed it in the group of day 10. He wrote other commentaries under other names in the same months. Only a manuscript that has the piece among the others of its group would settle that.</p>
+<h2>Addendum 1: results, and two faults in this protocol</h2>
+<p>The first check passed, 12 of 12. No candidate passed the comparisons. For BB00654 p = .61 against all texts and p = .78 against those of the late style.</p>
+<p>Two faults were found afterwards, and the plan above is left as it was:</p>
+<ul>
+<li><strong>The rule for candidates was too blunt for a commentary.</strong> Scoring every text on its own best mode lets prayers, which are all alike, set the level. By the same rule none of the twelve known commentaries would have passed after correction. The miss therefore says nothing by itself. <code>after.py</code> compares BB00654 on the commentary score alone, where all twelve known pieces stand above 95% of the other texts. This second comparison was chosen after the first result.</li>
+<li><strong>Two counts above were wrong.</strong> Fifteen texts and not sixteen have the name of day 10 after «بسم الله», one of them the Book of Names. And the words “that Letter” stand in the known commentaries of days 4 to 7 only. Days 1 and 2 state the rule in other words.</li>
+</ul>
+<p>In comparison 2 there were 17 controls, so it can only give a rank, as foreseen.</p>
+<h2>Addendum 2: what was looked at after reading BB00654</h2>
+<p>All of this came after the tests and is descriptive. <code>oceans.py</code> lists every “ocean of names” and “ocean of creation” in both authors. <code>dating.py</code> counts five late expressions by the period the catalogue gives. <code>rule.csv</code> and <code>david.csv</code> were filled in by hand from the paragraphs they name.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

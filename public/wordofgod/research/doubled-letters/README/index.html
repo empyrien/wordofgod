@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/doubled-letters/README/">
+<meta name="description" content="Find whether the Báb and Bahá’u’lláh count a doubled letter once or twice when they state a word’s number.">
+<title>Is a doubled letter counted once or twice? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Is a doubled letter counted once or twice?</h1>
+<p>Before a number is computed for a word, a reader has to decide how to count a letter that is written once and pronounced twice. The mark for this is the shadda, as in محمّد, Muḥammad, or حقّ, truth. <a href="../../frontiers/">Frontier 7</a> asks that the choice be fixed before any decoding rule is tried. The Báb names it himself twice. In the <em>Persian Bayán</em> VI.7 he gives للّه as 95, which <a href="../../persian-bayan-vi-7/">needs a third lām</a>. In BB00043 ¶4 he gives the number of «لله» “if the doubled Lám is not counted” as 65. This study asks which count the two authors use when they do not say.</p>
+<p><strong>Result: the doubled letter counts once, as written. This holds at 25 of the 26 places where a stated number decides it. The planned test could not be run, because new stated numbers are rare.</strong></p>
+<ul>
+<li><strong>Not testable.</strong> The search covered every text of both authors, around «عدد», «حساب», «اسم» and, in a second stage, «عدّة». Two blind readers read each vote, and they found only three stated numbers in new places. All three are Bahá’u’lláh’s, and all three count the doubled letter once: بهّاج 11, حبّ 10 and وهّاب 14. Five were needed for each author. None of the Báb’s votes in new places was read as stated by both readers.</li>
+<li><strong>Every number known to the project agrees, except one.</strong> This includes the numbers collected by earlier studies and the stated votes of both stages. At 25 of 26 places the number fits the word with the doubled letter counted once. Examples are محمّد 92, عليّ 110, ربّ 202, حقّ 108, حيّ 18, ديّان 65, متكبّر 662, and the Báb’s «الله ربّ» 268. The one exception is للّه 95 of the <em>Persian Bayán</em>. That paragraph does not name the doubling. This is a description, since most of these places had been seen before.</li>
+<li><strong>The exception is a lost letter, not a doubled one.</strong> This was noticed afterwards. 95 is the lām of “for” added to الله as written: 66, less the alif, plus 30. In writing, لله drops one of these letters, and the shadda marks the drop. Where a word’s own consonant is doubled, as in محمّد, حبّ or وهّاب, it is never counted twice.</li>
+<li><strong>The doubling is rarely discussed.</strong> 222 places name a “doubled” or “repeated” letter. Two readers agree that 217 are not about counting. Most of these are Bahá’u’lláh’s Persian «مكرّر», “repeatedly”. He never discusses whether a doubled letter is counted. The Báb discusses it in BB00043 ¶4. Four of his other passages touch on it, and none of them sets a rule (see below).</li>
+</ul>
+<p>For a test on a new passage, count the letters as written, with nothing added for a shadda. For «لله», state beforehand whether 65 or 95 is meant. Nothing here points to a hidden text.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written before any search was run. Its hashes and those of <a href="../doubled.py"><code>doubled.py</code></a> are in <a href="../frozen.sha256"><code>frozen.sha256</code></a>. A second stage was added to the protocol after stage 1 had been read, and it was frozen with <a href="../stage2.py"><code>stage2.py</code></a> in <a href="../frozen-stage2.sha256"><code>frozen-stage2.sha256</code></a> before it was run.</p>
+<ul>
+<li><strong>Sample.</strong> Every paragraph of every original text in the pinned Partial Inventory collection. Paragraphs linked by earlier studies are kept apart as a “seen” sample, as in the <a href="../../article-rule/README/">article rule</a>.</li>
+<li><strong>Windows.</strong> The ten words on each side of «عدد», «حساب» or «اسم», and in stage 2 also «عدّة».</li>
+<li><strong>Doubled words.</strong> In stage 1, a word typed with a shadda. The shadda of the article before a sun letter does not count. In stage 2, a word counts if its stem carries a shadda in at least half of its occurrences in the whole collection (4,918 stems). This finds words that are typed without the mark in one place, as «الجواد» is in BB00090 ¶18. «الله» and «لله» are kept apart as a group of their own.</li>
+<li><strong>Votes.</strong> A number in the window, in figures or words, equals the word counted once or counted twice, and the two values differ.</li>
+<li><strong>Readers.</strong> Two blind model readers read each vote, two for stage 1 and two new ones for stage 2. They were not told the hypothesis or the two values. A vote counts as stated when both say so.</li>
+<li><strong>Test.</strong> Among stated votes in new places, the share that counts once, against one half. A pass needs at least five stated votes for an author and p &lt; .05.</li>
+</ul>
+<h2>Stated numbers found by the search</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Word</th>
+<th align="right">Number</th>
+<th>Count</th>
+<th>Sample</th>
+<th>Readers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00983&amp;paragraph=4&amp;lang=original">BH00983 ¶4</a></td>
+<td>بهّاج, “by the number of the name Bahháj, 11”</td>
+<td align="right">11</td>
+<td>once (twice would be 16)</td>
+<td>new</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH01286&amp;paragraph=7&amp;lang=original">BH01286 ¶7</a></td>
+<td>حبّ, “in accord with the number of ḥubb, 10”</td>
+<td align="right">10</td>
+<td>once (12)</td>
+<td>new</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH01291&amp;paragraph=9&amp;lang=original">BH01291 ¶9</a></td>
+<td>وهّاب, “by the number of Wahháb, 14”, also BH01944 ¶9</td>
+<td align="right">14</td>
+<td>once (19)</td>
+<td>new</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00001&amp;paragraph=809&amp;lang=original">BB00001 ¶809</a></td>
+<td>حيّ, eighteen mosques “in the name of the Letters of the Living”</td>
+<td align="right">18</td>
+<td>once (28)</td>
+<td>new</td>
+<td>one stated, one other</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00007&amp;paragraph=852&amp;lang=original">BB00007 ¶852</a></td>
+<td>محمّد, “the number of the name Muḥammad … ninety-two”</td>
+<td align="right">92</td>
+<td>once (132)</td>
+<td>seen</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00132&amp;paragraph=26&amp;lang=original">BH00132 ¶26</a></td>
+<td>بهّاج, eleven lines “by the number of Huw and the name Bahháj”</td>
+<td align="right">11</td>
+<td>once (16)</td>
+<td>seen</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1437&amp;lang=original">BB00005 ¶1437</a></td>
+<td>متكبّر, 662</td>
+<td align="right">662</td>
+<td>once (664)</td>
+<td>seen</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00031&amp;paragraph=52&amp;lang=original">BB00031 ¶52</a></td>
+<td>وهّاب, fourteen “is the secret of the name al-Wahháb”</td>
+<td align="right">14</td>
+<td>once (19)</td>
+<td>seen</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00067&amp;paragraph=20&amp;lang=original">BB00067 ¶20</a></td>
+<td>بهيّ, seventeen</td>
+<td align="right">17</td>
+<td>once (27)</td>
+<td>seen</td>
+<td>one stated, one unclear</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00001&amp;paragraph=1038&amp;lang=original">BB00001 ¶1038</a></td>
+<td>للّه, “ninety-five mithqáls of gold, the number of li-lláh”</td>
+<td align="right">95</td>
+<td>twice (65 once)</td>
+<td>الله group</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00109&amp;paragraph=19&amp;lang=original">BH00109 ¶19</a> and 127 more</td>
+<td>الله, the figure 66 written for the word in «اسم 66 الله»</td>
+<td align="right">66</td>
+<td>once (96)</td>
+<td>الله group</td>
+<td>both stated</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00001&amp;paragraph=920&amp;lang=original">BB00001 ¶920</a></td>
+<td>الله, a phrase with the name to be recited 66 times</td>
+<td align="right">66</td>
+<td>once (96)</td>
+<td>الله group</td>
+<td>one other, one unclear</td>
+</tr>
+</tbody></table></div>
+<p>Six more votes were read as other by both readers of their stage: a count of 37 almonds, نوزده, “nineteen”, beside طيّ, “passing through”, and the camels and cattle of the alms beside كلّ, “every” (<a href="../readings.csv"><code>readings.csv</code></a>, <a href="../stage2-readings.csv"><code>stage2-readings.csv</code></a>). In stage 2 the Báb’s “glorify the name of thy Lord seventy times” beside سبّح was also read as other, and so was بحدّ beside fourteen. The two stages found 11 and 18 votes, 7 of them new in stage 2 (<a href="../votes.csv"><code>votes.csv</code></a>, <a href="../stage2-votes.csv"><code>stage2-votes.csv</code></a>). The windows hold numbers so often that chance alone gives one or two votes for each form (<a href="../search.json"><code>search.json</code></a>, <a href="../stage2.json"><code>stage2.json</code></a>). A vote counts for something only when the text states the number.</p>
+<h2>All numbers known to the project</h2>
+<p><a href="../census.py"><code>census.py</code></a> values each number that earlier studies collected for a word with a doubled consonant, both ways. The shadda is put on the consonant that is doubled in the standard vocalization, not taken from the typing. The sources are the <a href="../../counted-words/README/">counted words</a>, the <a href="../../letter-instructions/README/">instructions to count letters</a>, the <a href="../../article-rule/README/">article rule</a> and the <a href="../../number-riddles/README/">number riddles</a>. Two places were noticed afterwards, in BB00090 ¶18 while reading one of the named places. There, “the number of the letters of al-wajh”, 14, is “the number of the names of God al-Jawwád and al-Wahháb”. Both count the doubled letter once. Twice would give 20 and 19.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Expression</th>
+<th>Counted once</th>
+<th>Counted twice</th>
+<th>Fits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>BB00005 ¶1436</td>
+<td>حقّ = 108</td>
+<td>108</td>
+<td>208</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00005 ¶1437, ¶1421</td>
+<td>متكبّر = 662, with the article 693</td>
+<td>662, 693</td>
+<td>664, 695</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00012 ¶92</td>
+<td>عليّ = 110</td>
+<td>110</td>
+<td>120</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00067 ¶16</td>
+<td>ربّ = 202</td>
+<td>202</td>
+<td>204</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00067 ¶19, BB00007 ¶852</td>
+<td>محمّد = 92</td>
+<td>92</td>
+<td>132</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00001 ¶1277</td>
+<td>19 × اللّهمّ − 2001 = 13, and 2032 − 19 × اللّهمّ = حيّ</td>
+<td>13; 18 = 18</td>
+<td>1343; −1312 ≠ 28</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00047 ¶44</td>
+<td>the digits of 33164 = بهيّ</td>
+<td>17</td>
+<td>27</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00289 ¶7</td>
+<td>بسور = الله + ربّ</td>
+<td>268 = 268</td>
+<td>268 ≠ 300</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00079 ¶17</td>
+<td>عليّ محمّد = ربّ</td>
+<td>202 = 202</td>
+<td>252 ≠ 204</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00043 ¶4</td>
+<td>ديّان = لله “if the doubled Lám is not counted”</td>
+<td>65</td>
+<td>75</td>
+<td>once, and named</td>
+</tr>
+<tr>
+<td>BB00003 ¶5173</td>
+<td>شيخ عليّ = عظيم</td>
+<td>1020</td>
+<td>1030</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00090 ¶18</td>
+<td>جوّاد, وهّاب = وجه</td>
+<td>14</td>
+<td>20, 19</td>
+<td>once (noticed afterwards)</td>
+</tr>
+<tr>
+<td>BH01285 ¶5, BH06472 ¶15</td>
+<td>محمّد = نبيل</td>
+<td>92</td>
+<td>132</td>
+<td>once</td>
+</tr>
+<tr>
+<td>BB00001 ¶1038</td>
+<td>للّه = 95</td>
+<td>65</td>
+<td>95</td>
+<td>twice</td>
+</tr>
+<tr>
+<td>BB00032 ¶45</td>
+<td>محمّد رسول الله = 328</td>
+<td>454</td>
+<td>524</td>
+<td>neither</td>
+</tr>
+<tr>
+<td>BB00014 ¶93</td>
+<td>آمنة = الله أكبر − 14</td>
+<td>96 ≠ 275</td>
+<td>96 ≠ 305</td>
+<td>neither</td>
+</tr>
+</tbody></table></div>
+<p>The two that fit neither way were already known not to agree. Counting each place and expression once across the census and the search, 25 fit the single count and one the double (<a href="../result.json"><code>result.json</code></a>, <a href="../census.csv"><code>census.csv</code></a>). No significance is claimed for this, because most of these places had been seen before the question was asked.</p>
+<h2>Places that name a doubled letter</h2>
+<p>The search for «تشديد», «مشدّد», «شدّة» after a letter name, and «مضاعف» or «مكرّر» near one, found 222 places: 212 of Bahá’u’lláh and 10 of the Báb (<a href="../named.csv"><code>named.csv</code></a>). Both readers class 217 as not about counting. They are “repeatedly”, “severity”, a verb ending, or a doubled reward. The other five are all the Báb’s:</p>
+<ul>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BB00043&amp;paragraph=4&amp;lang=original">BB00043 ¶4</a>: لله is counted “if the doubled Lám is not counted”, which gives 65, Dayyán. Both readers: once.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BB00045&amp;paragraph=23&amp;lang=original">BB00045 ¶23</a>: the names of the letters that open the suras are counted “dropping the repeated ones”. This is about letters repeated from one sura to the next, not about the shadda.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BB00032&amp;paragraph=27&amp;lang=original">BB00032 ¶27</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BB00032&amp;paragraph=29&amp;lang=original">¶29</a>: in الله the alif, the lām, the “repeated lām” and the hā’ each stand for something. These are the four letters as written, so the second lām is not a third one. The passage gives meanings and no number.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BB00090&amp;paragraph=19&amp;lang=original">BB00090 ¶19</a>: “its letters are the alif and the repeated yā’”. The word meant is not clear from the passage, and the readers differ. It is left unresolved.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The test was planned for at least five new stated numbers for an author. The Báb has none that both readers accept and Bahá’u’lláh has three, so the planned test gives no verdict. The search also missed the two numbers of BB00090 ¶18, which stand in a paragraph whose number is in the paragraph before. So the anchors do not find every stated number.</li>
+<li>The readers are language models. Their agreement on the search votes was 9 of 11 in stage 1 and 6 of 7 in stage 2, and on the named places 222 of 222 for whether a place is about counting.</li>
+<li>The census uses the standard vocalization to decide which consonants are doubled. For the names here (محمّد, عليّ, ربّ, حقّ, حيّ, ديّان, قيّوم, وهّاب, جوّاد, بهّاج, متكبّر) this is not in doubt.</li>
+<li>Every text here is a typed one, and none of these figures was checked in a manuscript. In BB00067 ¶19 the typed text has 921 for Muḥammad, and the census takes 92 from a second typed text.</li>
+<li>The study shows how the authors count when they state a number. It cannot show that any number hides a word, and it recovers no text.</li>
+</ul>
+<h2>Files</h2>
+<p><a href="../protocol/"><code>protocol.md</code></a> · <a href="../doubled.py"><code>doubled.py</code></a> and <a href="../stage2.py"><code>stage2.py</code></a>, the two searches · <a href="../make_kit.py"><code>make_kit.py</code></a> and <a href="../reader-instructions/"><code>reader-instructions.md</code></a>, the readers’ kit · <a href="../reader-items/"><code>reader-items.md</code></a>, <a href="../reader-key.json"><code>reader-key.json</code></a>, <a href="../stage2-items/"><code>stage2-items.md</code></a> and <a href="../stage2-key.json"><code>stage2-key.json</code></a>, what the readers saw and the key · <a href="../readings.csv"><code>readings.csv</code></a> and <a href="../stage2-readings.csv"><code>stage2-readings.csv</code></a>, every answer of the four readers · <a href="../census.py"><code>census.py</code></a>, <a href="../census.csv"><code>census.csv</code></a> · <a href="../score.py"><code>score.py</code></a>, <a href="../result.json"><code>result.json</code></a> · <a href="../lexicon.json"><code>lexicon.json</code></a>, the doubled stems of stage 2.</p>
+<p>To reproduce: <code>python3 doubled.py COLLECTION</code>, <code>python3 stage2.py COLLECTION</code>, <code>python3 make_kit.py COLLECTION</code>, <code>python3 census.py</code>, <code>python3 score.py</code>. Here COLLECTION is <code>PI_browser/data/collection</code> at the pinned commit.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

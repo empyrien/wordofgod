@@ -1,0 +1,176 @@
+{
+ "agreement": {
+  "who": {
+   "n": 464,
+   "agreement": 0.987,
+   "kappa": 0.982
+  },
+  "story": {
+   "n": 464,
+   "agreement": 0.987,
+   "kappa": 0.974
+  },
+  "ground": {
+   "n": 464,
+   "agreement": 0.961,
+   "kappa": 0.458
+  },
+  "stands": {
+   "n": 105,
+   "agreement": 0.914,
+   "kappa": 0.875
+  }
+ },
+ "tests": {
+  "1": {
+   "places": 68,
+   "not_zero": 29,
+   "key": 1,
+   "story": 28,
+   "total": -25.0,
+   "p": 1.0,
+   "adjusted": 1
+  },
+  "2": {
+   "decided": false,
+   "comparison": 8
+  }
+ },
+ "one_vote_per_text": {
+  "places": 62,
+  "not_zero": 27,
+  "key": 1,
+  "story": 26,
+  "total": -23.0,
+  "p": 1.0
+ },
+ "tables": {
+  "BB joseph": {
+   "places": 109,
+   "who": {
+    "PP": 60,
+    "FF": 28,
+    "TT": 10,
+    "NN": 5,
+    "FP": 5,
+    "UU": 1
+   },
+   "stands": {
+    "II": 11,
+    "WW": 11,
+    "SS": 2,
+    "NW": 1,
+    "IN": 1,
+    "MM": 1,
+    "NN": 1
+   },
+   "story": {
+    "YY": 26,
+    "NN": 1,
+    "NY": 1
+   },
+   "ground": {
+    "00": 24,
+    "0S": 2,
+    "LL": 1,
+    "0L": 1
+   }
+  },
+  "BH abraham": {
+   "places": 40,
+   "who": {
+    "NN": 38,
+    "PP": 2
+   },
+   "stands": {},
+   "story": {},
+   "ground": {}
+  },
+  "BH jesus": {
+   "places": 40,
+   "who": {
+    "PP": 34,
+    "NN": 4,
+    "FF": 2
+   },
+   "stands": {
+    "MM": 2
+   },
+   "story": {
+    "NN": 2
+   },
+   "ground": {
+    "00": 2
+   }
+  },
+  "BH joseph": {
+   "places": 195,
+   "who": {
+    "NN": 109,
+    "FF": 69,
+    "PP": 16,
+    "FP": 1
+   },
+   "stands": {
+    "WW": 37,
+    "VV": 11,
+    "SS": 10,
+    "NW": 2,
+    "NS": 2,
+    "GG": 2,
+    "BB": 1,
+    "VW": 1,
+    "BW": 1,
+    "SW": 1,
+    "NN": 1
+   },
+   "story": {
+    "YY": 66,
+    "NY": 2,
+    "NN": 1
+   },
+   "ground": {
+    "00": 67,
+    "0L": 1,
+    "SS": 1
+   }
+  },
+  "BH moses": {
+   "places": 40,
+   "who": {
+    "PP": 31,
+    "NN": 6,
+    "FF": 3
+   },
+   "stands": {
+    "WW": 1,
+    "SS": 1,
+    "NN": 1
+   },
+   "story": {
+    "YY": 3
+   },
+   "ground": {
+    "00": 3
+   }
+  },
+  "BH noah": {
+   "places": 40,
+   "who": {
+    "UU": 24,
+    "PP": 13,
+    "FF": 3
+   },
+   "stands": {
+    "WW": 2,
+    "SS": 1
+   },
+   "story": {
+    "YY": 3
+   },
+   "ground": {
+    "00": 3
+   }
+  }
+ }
+}

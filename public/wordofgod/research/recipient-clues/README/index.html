@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/recipient-clues/README/">
+<meta name="description" content="Read the recipient’s name from the call in a tablet of Bahá’u’lláh, test the rule on a held-out half, apply it where the catalogue is silent and check scribal headings in the manuscripts.">
+<title>Reading the recipient’s name from the tablet · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading the recipient’s name from the tablet</h1>
+<p>Bahá’u’lláh usually calls the person he writes to by name: «یا علی», «ان یا حسین», Persian «ای رضا», or in the open code «یا محمّد قبل علی» (Muḥammad before ‘Alí, that is Muḥammad-‘Alí). The catalogue of the Partial Inventory gives a recipient for most of his tablets and leaves the field empty for 2,541. This study asks whether one rule, fixed before the test, reads the recipient’s name from the tablet’s own words, how often it agrees with the catalogue where the catalogue knows the answer, and what it says where the catalogue is silent.</p>
+<p><strong>Result: on the held-out half the rule names the catalogue’s recipient exactly 79% of the time and shares a name 95% of the time. It makes a prediction for one tablet in four. Among the silent tablets it makes a prediction for only one in twenty. In the manuscripts a scribe’s heading names someone before 3 of the 22 silent tablets checked, and 1 of the 3 agrees with the prediction: too few to judge.</strong></p>
+<ul>
+<li><strong>Held-out test.</strong> 847 predictions for 3,336 tablets (25.4%). 671 are exact (79.2%) and 806 share a name (95.2%). Dealt out at random among the same tablets, the catalogue’s names match 2.4% and 9.4% of the time (p = .0001, the lowest that 10,000 deals can give). Every figure fell inside the range written down before the test.</li>
+<li><strong>High confidence.</strong> When the call gives two names, as in «یا علی قبل حیدر», 128 of 139 are exact (92.1%).</li>
+<li><strong>Most misses are the same person.</strong> Of 30 misses that I read, 21 give one name of the catalogue’s two (رضا for Muḥammad-Riḍá) or a title (سمندر for Kázim Samandar). Three are short forms (حمید for ‘Abdu’l-Ḥamíd). Only a few call someone else.</li>
+<li><strong>Silent tablets.</strong> 127 of 2,539 get a prediction (5.0%), against 25.4% in the held-out half. Only 8% of them call anyone by name at all, against 36%. This is the selection one would expect: the field is often empty because the text names nobody. How often these 127 are right is not measured.</li>
+<li><strong>Same person or only the same name? Not settled.</strong> The attributed tablet that greets the most of the same people has the same Recipient in 8.1% of cases, against 1.3% by chance. That is real but too weak to use, so no such column was added.</li>
+<li><strong>Manuscript check.</strong> 22 of the 127 have a photographed copy at afnanlibrary.org (<a href="../manuscript-sample.csv"><code>manuscript-sample.csv</code></a>). A blind model reader found all 22, and a second read again every place with a heading. 18 have no heading. Three have a heading that names someone: one agrees with the prediction (Ḥasan) and two do not. One more heading reads «سمیع», which is not in the name table, where «اسمعیل» was predicted. Three named headings are too few to judge, as fixed beforehand. At the 12 controls, all 6 named headings agree with the catalogue.</li>
+</ul>
+<p>The first stage, from the rule to the manuscript sample, was done and written by a language model, Claude Opus 5.5. The study was designed and the first stage reviewed by Claude Fable 5.2, which also wrote the rules of the manuscript check and the script that scores it. The two manuscript readers were Claude Opus 5.5. No person has checked any of it.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written and hashed (<a href="../frozen.sha256"><code>frozen.sha256</code></a>) after the development half (even numbers) had been studied, and before any text of the held-out half (odd numbers) or of a silent tablet was read.</p>
+<p><strong>The rule</strong> (<a href="../clues.py"><code>clues.py</code></a>, <code>predict</code>). Take the first place in the tablet where a person is called by name: «یا» or «ای», up to two titles such as جناب or آقا, then a name of the <a href="../../recipient-names/names.json">name table</a>. Seventeen names are not read as a person, mostly names of God such as «یا محبوب» and «یا مالک». «X قبل Y» is X-Y, «X بعد Y» is Y-X, and «نبیل» in such a code is محمد, as in the <a href="../../name-code/README/">name-code study</a>. A second name that follows directly is joined: «یا علی اکبر». If this first call begins within the first 100 words, predict its names. Otherwise predict nothing.</p>
+<p><strong>Scoring.</strong> A prediction is <em>exact</em> if it equals the names that the <a href="../../recipient-names/common.py">catalogue parser</a> reads from the Recipient field, in order. It is <em>partial</em> if it shares one. The comparison deals the catalogue’s names out again among the tablets with a prediction, 10,000 times with a fixed seed. This gives common names such as محمد and علی the credit they would get by chance.</p>
+<p><strong>What development showed.</strong> Position matters. The first call in the first 15 words was exact 80% of the time, and the first call anywhere 69%. Repetition did not help. A name called twice was no more often right than one called once. Other cues were much weaker on the tablets with no early call. A later call was exact 47% of the time, «جناب» with a name 25%, and any name near the start 8%. Letters called one after another that spell a name are too rare to matter here. A root shared with the name gives a root and not a name.</p>
+<h2>The held-out test</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Predictions</th>
+<th align="right">Coverage</th>
+<th align="right">Exact</th>
+<th align="right">Partial</th>
+<th align="right">Exact by chance</th>
+<th align="right">Partial by chance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Development</td>
+<td align="right">844 of 3,350</td>
+<td align="right">25.2%</td>
+<td align="right">78.6%</td>
+<td align="right">95.0%</td>
+<td align="right">2.6%</td>
+<td align="right">9.2%</td>
+</tr>
+<tr>
+<td><strong>Held-out</strong></td>
+<td align="right"><strong>847 of 3,336</strong></td>
+<td align="right"><strong>25.4%</strong></td>
+<td align="right"><strong>79.2%</strong></td>
+<td align="right"><strong>95.2%</strong></td>
+<td align="right"><strong>2.4%</strong></td>
+<td align="right"><strong>9.4%</strong></td>
+</tr>
+<tr>
+<td>Held-out, high confidence</td>
+<td align="right">139</td>
+<td align="right">4.2%</td>
+<td align="right">92.1%</td>
+<td align="right">97.8%</td>
+<td align="right">7.1%</td>
+<td align="right">58.3%</td>
+</tr>
+</tbody></table></div>
+<p>The protocol said the rule works if exact precision is at least 65% with p ≤ .001. It is 79.2% with p = .0001.</p>
+<p>By cue (<a href="../test.json"><code>test.json</code></a>): one name 543 of 708 exact (76.7%), a code with قبل or بعد 109 of 116 (94.0%), two names together 19 of 23. By language: Arabic 84.1% exact, Persian 84.3%, mixed 73.5%.</p>
+<p>Examples of exact hits:</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tablet</th>
+<th>Catalogue</th>
+<th>Words of the tablet</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH02983&amp;paragraph=2&amp;lang=original">BH02983</a></td>
+<td>Haji Muhammad Ali</td>
+<td>یا محمّد قبل علی قد حضر العبد الحاضر بکتابک</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH02615&amp;paragraph=2&amp;lang=original">BH02615</a></td>
+<td>Ali Naqi</td>
+<td>یا علی قبل نقی علیک بهائی</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH02345&amp;paragraph=2&amp;lang=original">BH02345</a></td>
+<td>Habibullah</td>
+<td>ای حبیب‌اللّه فارغ شو از کلّ ما‌سویه (O Ḥabíbu’lláh, be free of all but Him)</td>
+</tr>
+</tbody></table></div>
+<h3>The misses</h3>
+<p>I read 30 misses drawn at random (seed 20261218) and gave each the first class that fits, in the order fixed in the protocol (<a href="../misses.csv"><code>misses.csv</code></a>). 22 of the 30 share a name with the catalogue.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Class</th>
+<th align="right">Misses</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>More or fewer names of the same person</td>
+<td align="right">21</td>
+<td>«یا رضا» for Muḥammad-Riḍá; «یا سمندر» for Kázim Samandar</td>
+</tr>
+<tr>
+<td>Another form of the name</td>
+<td align="right">3</td>
+<td>«یا حمید» for ‘Abdu’l-Ḥamíd; «یا فرج» for Faraju’lláh</td>
+</tr>
+<tr>
+<td>Not a person</td>
+<td align="right">2</td>
+<td>«یا جمال القدم», O Ancient Beauty; «ای مؤمن مهاجر», O believing emigrant</td>
+</tr>
+<tr>
+<td>Parser</td>
+<td align="right">1</td>
+<td>“Hakim Nasir”: the parser takes Ḥakím, physician, for a name</td>
+</tr>
+<tr>
+<td>The recipient is called later</td>
+<td align="right">1</td>
+<td>Mihdí at word 99, then «یا افنان»</td>
+</tr>
+<tr>
+<td>A third party</td>
+<td align="right">1</td>
+<td>«ان یا مهدی» in a tablet catalogued to Muḥammad Khán</td>
+</tr>
+<tr>
+<td>Other</td>
+<td align="right">1</td>
+<td>«یا اسمی جمال»: the rule does not skip «اسمی» (My Name) and reads the next call</td>
+</tr>
+</tbody></table></div>
+<p>So the exact figure undercounts. Most misses look like the right person under another or a shorter name. The classes are my reading and carry no p-value.</p>
+<h2>The silent tablets</h2>
+<p><a href="../predictions.csv"><code>predictions.csv</code></a> lists the 127 silent tablets with a prediction. It gives the predicted name, the cue, the paragraph and word, at most 12 words of the original, the word count, the language, the manuscripts as plain text (with any afnanlibrary.org link) and the link to the PI browser. 22 are high confidence.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Tablets</th>
+<th align="right">Prediction</th>
+<th align="right">Coverage</th>
+<th align="right">High confidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Held-out half</td>
+<td align="right">3,336</td>
+<td align="right">847</td>
+<td align="right">25.4%</td>
+<td align="right">4.2%</td>
+</tr>
+<tr>
+<td>Silent tablets</td>
+<td align="right">2,539</td>
+<td align="right">127</td>
+<td align="right">5.0%</td>
+<td align="right">0.9%</td>
+</tr>
+</tbody></table></div>
+<p>Two of the 2,541 silent tablets have no typed text. The protocol predicted lower coverage, but not this low.</p>
+<p><strong>The selection problem.</strong> The cataloguer may have left the field empty <em>because</em> the text names nobody. The figures fit this. Only 8.2% of the silent tablets call anyone by name with «یا» or «ای», against 36.4% in the held-out half. Silent tablets are also shorter (median 140 words against 175) and more often in Persian (402 against 152). The tablets that remain are the hard ones, and the rule’s precision on them may be lower than 79%. Nothing in this study measures it.</p>
+<h2>Same person or only the same name?</h2>
+<p>A given name does not identify a person, and there were many men called ‘Alí. <a href="../companion.py"><code>companion.py</code></a> borrows <code>greeted</code> from name-code’s <a href="../../name-code/companion.py"><code>companion.py</code></a> and lists the people greeted with «یا» in each tablet, without the names of God. For each held-out tablet it then finds the attributed tablet that shares the most greeted names, at least two. Ties go to the shorter list, then to the lower number.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Tablets with a neighbour</th>
+<th align="right">Same Recipient</th>
+<th align="right">By chance</th>
+<th align="right">p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Development (pool: development half)</td>
+<td align="right">173</td>
+<td align="right">16 (9.2%)</td>
+<td align="right">1.6%</td>
+<td align="right">.0001</td>
+</tr>
+<tr>
+<td>Held-out (pool: both halves)</td>
+<td align="right">172</td>
+<td align="right">14 (8.1%)</td>
+<td align="right">1.3%</td>
+<td align="right">.0001</td>
+</tr>
+</tbody></table></div>
+<p>The protocol required at least one hit in four before the method would be used. It falls well short, so <code>predictions.csv</code> has no columns for the nearest tablet. Twice as many neighbours (39 of 172) share the same given names. The hits all come from neighbours with two or three shared names. With four or more none of 54 was the same Recipient, probably because such long greeting lists come from letters to whole groups. The exact string is a strict test: “Jamal Burujirdi” and “Jamal Burujirdi et al” count as different. Without “et al” and brackets the hits rise only from 14 to 16.</p>
+<h2>The manuscript check</h2>
+<p>The rules and three predictions were added to the <a href="../protocol/">protocol</a> before any sampled page was opened. <a href="../kit.py"><code>kit.py</code></a> added 12 controls to the 22 silent tablets: held-out tablets with a prediction, a known recipient and a viewer link, drawn with the fixed seed from 224. The 34 places were shuffled. A reader got only the link and the first 14 words of the typed text, with every name hidden (<a href="../manuscript-kit.json"><code>manuscript-kit.json</code></a>, <a href="../reader-instructions/">instructions</a>). It was not told the purpose, the predictions or which places are controls.</p>
+<ul>
+<li><strong>Reader 1</strong> read all 34 places in the Afnan Library’s viewer (<a href="../reader-1.json"><code>reader-1.json</code></a>). It found 33. The one not found is a control, BH03301 in INBA 23.</li>
+<li><strong>Reader 2</strong> read 18 places without seeing reader 1’s answers (<a href="../manuscript-kit-2.json"><code>manuscript-kit-2.json</code></a>, <a href="../reader-2.json"><code>reader-2.json</code></a>). These are the 15 where reader 1 wrote anything but a plain “none”, and 3 without a heading drawn with the seed, so that the list was not all headings.</li>
+<li><strong>Scoring.</strong> A heading is <em>named</em> if both readers have the same name of the name table in it. A named heading is a <em>hit</em> if it shares a name with the prediction, and a <em>miss</em> if not. <a href="../check.py"><code>check.py</code></a> writes <a href="../manuscript-results.csv"><code>manuscript-results.csv</code></a> and <a href="../manuscript-results.json"><code>manuscript-results.json</code></a>. It was written after the readings were in; the details settled then are listed in the last addendum of the protocol.</li>
+</ul>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Places</th>
+<th align="right">Found</th>
+<th align="right">No heading</th>
+<th align="right">Named</th>
+<th align="right">Hit</th>
+<th align="right">Miss</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Silent</td>
+<td align="right">22</td>
+<td align="right">22</td>
+<td align="right">18</td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>Control</td>
+<td align="right">12</td>
+<td align="right">11</td>
+<td align="right">3</td>
+<td align="right">6</td>
+<td align="right">6</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>One silent heading has a name that is not in the table, and two control headings give the name only as letters. They are counted neither as named nor as a hit.</p>
+<p>The four silent tablets with a heading:</p>
+<ul>
+<li><strong>BH10695</strong>, INBA 41. Both readers: «و هذا ما نزل لجناب حسن آقا علیه بهآء الله», “and this is what was revealed for Ḥasan Áqá”. Predicted حسن. A hit.</li>
+<li><strong>BH10417</strong>, INBA 41. Both readers: «و هذا ما کتب لجناب سمیع … علیه بهآء الله», “and this is what was written for Samí‘ …”, with a sign after the name that neither could read. Predicted اسمعیل, from the typed text’s «یا اسمعیل». «سمیع» is not in the name table, so the heading has no name by the rule. It is neither a hit nor a miss. The reviewing model, which knew the prediction, looked at the page afterwards and could not settle whether the word is «سمیع» or «اسمعیل». A person should read it.</li>
+<li><strong>BH02977</strong>, INBA 33. Reader 1: «زیارت نامهٔ جناب بصیر و جناب میرزا محمد علی و جناب اشرف علیهم بهآء الله», “prayer of visitation for Baṣír, Mírzá Muḥammad-‘Alí and Ashraf”. Reader 2 has the same but could not read the first name. Predicted هادی, from «علیک یا هادی الأنام», “upon thee, O guide of mankind”, which is not a person. A miss.</li>
+<li><strong>BH01510</strong>, INBA 74. Reader 1: «سواد خط میرزا آقاجان که از حضرت اقدس ابهی به آقا محمد جواد مرقوم داشته اند». Reader 2: «… به ملّا محمّد جواد مرقوم گشته». That is a copy of the hand of Mírzá Áqá Ján, written from the presence of Bahá’u’lláh to Áqá or Mullá Muḥammad-Javád. Predicted جمال, from «ای جمال جود», not a person. A miss.</li>
+</ul>
+<p>Against the predictions:</p>
+<ol>
+<li><strong>Fewer than half of the silent places have a named heading.</strong> Held: 3 of 22.</li>
+<li><strong>At least half of the named silent headings are hits.</strong> Too small to judge: 3 named headings, where four were needed. 1 is a hit and 2 are misses.</li>
+<li><strong>At least four in five named control headings share a name with the catalogue.</strong> Held: 6 of 6. Two more controls have the name in letters, «ع ل» where the catalogue has ‘Alí and «ع ب» where it has ‘Abdu’lláh. Three controls that were found have no heading.</li>
+</ol>
+<p><strong>For whoever maintains the catalogue links</strong> (from the readers’ notes):</p>
+<ul>
+<li>The viewer address inba_v065 does not exist. The volume is served as inba_v065a, with the same page numbers. This affects BH00113, BH02247, BH10248 and BH07695.</li>
+<li>In INBA 34 each scan holds two leaves. The text of BH06772 is on scan 163, leaf 319. The link’s page=321 does not exist, since the volume has 174 scans.</li>
+<li>Two control texts begin on the scan after the one linked: BH06837 (INBA 15, page=94, leaf 185) and BH05217 (INBA 23, page=26, leaf 14).</li>
+<li>BH03301 (INBA 23:215) was not found on page=123 to page=129. Those scans carry leaves 231 to 243.</li>
+</ul>
+<h2>What was noticed afterwards</h2>
+<p>None of this was fixed in advance, and none of it carries a p-value.</p>
+<ul>
+<li><strong>Some predictions among the silent tablets are plainly not a person.</strong> A scan of the conspicuous names in <code>predictions.csv</code> found «یا جمال القدم» twice, «یا جمال اللّه», «ای جمال جود», «ای هدهد سلیمان عشق» (O hoopoe of the Solomon of love, in a poem), «یا غلام اللّه», «یا ناظر یا دوست» and two «ای بدیع» in Persian verse or prose. That is about nine of 127, against two of 30 misses in the held-out half. It is one sign of the selection described above. These rows are left in the file as the frozen rule wrote them.</li>
+<li><strong>Headings in the text.</strong> BH03791 opens with «نزل لشیخ عبدالحسین» (revealed for Shaykh ‘Abdu’l-Ḥusayn). A rule reading such headings might add correct names, but it has not been tested.</li>
+<li><strong>«یا اسمی X».</strong> Bahá’u’lláh calls some people “My Name”, as in «یا اسمی جمال». The rule skips titles but not «اسمی». Adding it would be a change for a new test.</li>
+<li>Four of the 22 tablets in the manuscript sample are among these: BH00113 (the «ای هدهد» poem), BH00782 («یا جمال القدم»), BH01510 («ای جمال جود») and BH06772 («یا جمال اللّه»). They are left in the sample as it was drawn.</li>
+</ul>
+<p>After the manuscript check:</p>
+<ul>
+<li><strong>Headings follow the catalogue.</strong> A scribal note that names the person stands before 8 of the 11 controls that were found, and before 4 of the 22 silent tablets. This fits the idea that the catalogue’s Recipient field often follows the manuscript’s heading and is empty where the manuscript has none. It was not tested.</li>
+<li><strong>Both misses are predictions that are plainly not a person.</strong> The first stage had flagged «جمال» and «هدهد» beforehand, but not «هادی».</li>
+<li><strong>BH02977.</strong> The catalogue’s Title for it is “Ziyarat-Namih for the (later) martyrs of Zanjan”, which agrees with a heading that names three people. The readers did not see that title. The typed text also names the three, in brackets after «لأحبّائه»: «(جناب اشرف و بصیر و میرزا محمّد علی)». Reader 1 notes that the manuscript’s text has no such brackets. The rule reads only calls, so it did not take these names. For BH01510 the catalogue has no recipient and no title.</li>
+<li><strong>BH10417.</strong> Both readers read the call in the manuscript as «یا سمیع», where the typed text has «یا اسمعیل». So the heading and the call agree in the manuscript as the readers read it. The typed text of BH10417 also ends with «و هذا ما نزل لجناب حسن آقا علیه بهآء اللّه», which is the heading of BH10695, the next text in INBA 41.</li>
+<li><strong>A heading typed at the end of the text before is rare.</strong> After the last point, the reviewing model counted the typed texts of Bahá’u’lláh whose last 14 words hold a note of this kind («هذا ما نزل», «نزل لجناب», «جناب … علیه بهاء»). 33 of 11,659 do. The pattern was loose and the 33 were not read. So this is not a route to many recipients.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The catalogue is the only answer key, and the cataloguer may have read many names from the same calls. Agreement shows that the rule reads what the cataloguer read. It does not show that both are right.</li>
+<li>“Exact” depends on the parser and the name table. Titles such as Samandar or Afnán, and professions such as Ḥakím, count as names.</li>
+<li>The 17 names that are not read as a person were chosen on the development half.</li>
+<li>The silent tablets are not a random sample, so the held-out precision does not carry over to them.</li>
+<li>Only typed texts were read. Paragraph breaks and spelling are the editors’.</li>
+<li>The misses were classified and the silent predictions scanned by the same model that wrote the rule.</li>
+<li>The manuscripts were read by two language models. No person has read the pages.</li>
+<li>Three named headings are too few to say how often the rule is right on a silent tablet.</li>
+<li>The reviewing model wrote <code>check.py</code> after it had seen reader 1’s headings beside the key. The rule is the frozen one, but four details were settled then (see the protocol).</li>
+<li>The 22 silent tablets are every one with both a prediction and a viewer link. They are not a random draw of silent tablets, and they do not say how many of the silent tablets have a heading.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li><strong>BH10417.</strong> A person reads the heading and the call in INBA 41 (<a href="https://afnanlibrary.org/d/inba_v041/?page=101">page=101</a>): «سمیع» or «اسمعیل».</li>
+<li><strong>A census of the headings.</strong> 768 of the 2,541 silent tablets have a linked photographed copy at the Afnan Library (3,072 of the 9,120 with a recipient do). Copying the scribal note before each of the 768 would show how many name someone. The 22 read here were chosen because the rule made a prediction, so they do not give that share.</li>
+<li><strong>The 105 other predictions</strong> have no photographed copy linked and are untested.</li>
+<li><strong>A second rule for a fresh test:</strong> skip «اسمی», read headings such as «نزل ل…» and «لجناب …», and add جمال القدم and غلام اللّه to the names not read as a person. The silent tablets cannot be used to develop it.</li>
+<li><strong>People, not names.</strong> Greeting lists alone do not identify a person. Places, relatives and the people a tablet sends greetings to, together with dates, might.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 score.py COLLECTION dev
+python3 companion.py COLLECTION dev
+python3 score.py COLLECTION test
+python3 companion.py COLLECTION test
+python3 apply.py COLLECTION
+python3 sample.py COLLECTION
+python3 kit.py COLLECTION
+python3 check.py
+</code></pre>
+<p><code>score.py</code> writes <a href="../dev.json"><code>dev.json</code></a>, <a href="../dev.csv"><code>dev.csv</code></a>, <a href="../test.json"><code>test.json</code></a>, <a href="../test.csv"><code>test.csv</code></a> and <code>misses-sample.csv</code>. <a href="../misses.csv"><code>misses.csv</code></a> adds my classes to that sample. <code>companion.py</code> writes <a href="../companion-dev.json"><code>companion-dev.json</code></a>, <a href="../companion-test.json"><code>companion-test.json</code></a> and the matching CSV files. <code>apply.py</code> writes <a href="../predictions.csv"><code>predictions.csv</code></a> and <a href="../silent.json"><code>silent.json</code></a>, and <code>sample.py</code> writes <a href="../manuscript-sample.csv"><code>manuscript-sample.csv</code></a>. <code>kit.py</code> writes <a href="../manuscript-kit.json"><code>manuscript-kit.json</code></a> and <a href="../manuscript-key.json"><code>manuscript-key.json</code></a>. <code>check.py</code> reads the key and the two readings and writes <a href="../manuscript-results.csv"><code>manuscript-results.csv</code></a> and <a href="../manuscript-results.json"><code>manuscript-results.json</code></a>. <a href="../manuscript-kit-2.json"><code>manuscript-kit-2.json</code></a> was made from reader 1’s answers, as the last addendum of the protocol describes. Each run gives the same output. The hash of <code>protocol.md</code> in <code>frozen.sha256</code> is of the text before its addenda. Every other file listed there still matches its hash.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

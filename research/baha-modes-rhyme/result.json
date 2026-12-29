@@ -1,0 +1,168 @@
+{
+ "protocol_sha256": "7903829e86d325d13eddd42e958faa943089bdba08ab5cf00e054562632c99d9",
+ "alpha": 0.016666666666666666,
+ "permutations": 20000,
+ "seed": 20261216,
+ "bahaullah": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 3390,
+    "P": 307,
+    "V": 3083,
+    "observed": 0.6452,
+    "p": 5e-05,
+    "hit": true
+   },
+   "2_tablets_end_in_nun": {
+    "texts": 3390,
+    "P": 307,
+    "V": 3083,
+    "observed": 0.3305,
+    "p": 5e-05,
+    "hit": true
+   },
+   "3_tablets_rhyme_more": {
+    "texts": 2654,
+    "P": 202,
+    "V": 2452,
+    "observed": 0.0338,
+    "p": 0.09505,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 780,
+    "with_modal": 307,
+    "with_R": 202,
+    "modal_letters": {
+     "ك": 158.1,
+     "م": 49.3,
+     "ن": 24.6,
+     "ر": 19.7,
+     "ي": 16.4,
+     "د": 8.1,
+     "ه": 6.9,
+     "ء": 6.3
+    },
+    "mean_R": 0.283,
+    "words_per_paragraph": 55.8
+   },
+   "H": {
+    "texts": 134,
+    "with_modal": 113,
+    "with_R": 98,
+    "modal_letters": {
+     "ن": 28.0,
+     "م": 21.9,
+     "د": 17.7,
+     "ر": 10.3,
+     "ه": 9.0,
+     "ي": 8.9,
+     "ب": 5.2,
+     "ل": 3.6
+    },
+    "mean_R": 0.142,
+    "words_per_paragraph": 63.2
+   },
+   "V": {
+    "texts": 5168,
+    "with_modal": 3083,
+    "with_R": 2452,
+    "modal_letters": {
+     "ن": 1162.3,
+     "م": 608.2,
+     "ر": 282.1,
+     "ا": 259.7,
+     "د": 188.9,
+     "ب": 173.7,
+     "ك": 116.6,
+     "ي": 70.0
+    },
+    "mean_R": 0.317,
+    "words_per_paragraph": 54.9
+   }
+  }
+ },
+ "bab_control": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 416,
+    "P": 122,
+    "V": 294,
+    "observed": 0.3592,
+    "p": 5e-05,
+    "hit": true
+   },
+   "2_tablets_end_in_nun": {
+    "texts": 416,
+    "P": 122,
+    "V": 294,
+    "observed": 0.3379,
+    "p": 5e-05,
+    "hit": true
+   },
+   "3_tablets_rhyme_more": {
+    "texts": 388,
+    "P": 113,
+    "V": 275,
+    "observed": -0.0311,
+    "p": 0.64277,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 131,
+    "with_modal": 122,
+    "with_R": 113,
+    "modal_letters": {
+     "ك": 48.8,
+     "ا": 34.7,
+     "ن": 16.1,
+     "ه": 5.2,
+     "م": 3.5,
+     "ي": 3.2,
+     "ر": 3.1,
+     "د": 2.3
+    },
+    "mean_R": 0.338,
+    "words_per_paragraph": 58.3
+   },
+   "H": {
+    "texts": 90,
+    "with_modal": 89,
+    "with_R": 85,
+    "modal_letters": {
+     "ن": 44.5,
+     "ه": 13.2,
+     "ا": 8.7,
+     "م": 7.5,
+     "ك": 7.0,
+     "ي": 1.8,
+     "ل": 1.6,
+     "د": 1.5
+    },
+    "mean_R": 0.244,
+    "words_per_paragraph": 66.9
+   },
+   "V": {
+    "texts": 329,
+    "with_modal": 294,
+    "with_R": 275,
+    "modal_letters": {
+     "ن": 143.4,
+     "ا": 42.4,
+     "ك": 29.1,
+     "ه": 29.0,
+     "م": 18.2,
+     "ي": 7.3,
+     "ر": 6.7,
+     "ب": 4.4
+    },
+    "mean_R": 0.307,
+    "words_per_paragraph": 52.4
+   }
+  }
+ }
+}

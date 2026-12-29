@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/acrostics/README/">
+<meta name="description" content="Read whether the first or last letters of any text of either author spell a hidden text.">
+<title>Is there readable language in the first or last letters of any text? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Is there readable language in the first or last letters of any text?</h1>
+<p>An acrostic is the simplest way to hide one text in another. The first letters of lines, words or paragraphs, read in order, spell a second text. Earlier studies of this project looked for <a href="../../recipient-names/README/">names of recipients</a>, for <a href="../../letter-streams/README/">phrases that occur elsewhere</a> and for language at <a href="../../hidden-claims/README/">thirteen chosen places</a>. None asked of every text whether its first or last letters look like Arabic or Persian. This study does that for all 12,309 texts of the Báb and Bahá’u’lláh in the collection.</p>
+<p><strong>Result: no hidden text was found. A phrase of about 25 letters in the first letters of words, or 16 in the first letters of paragraphs, would very probably have been found.</strong></p>
+<ul>
+<li><strong>What the search finds is what the authors show openly.</strong> The stretches that pass are alphabets, formulas repeated many times, and the alphabetical verses of one of Bahá’u’lláh’s visitations. The search found them without being told about them.</li>
+<li><strong>One string looked like Persian.</strong> In a Persian poem of Bahá’u’lláh’s, BH01380, the first letters of couplets 45 back to 28 give «كهستندصبرالتربكوبن». Against random orders of its own couplets this has p = .0002. But among 3,720 such streams, 4 reach p = .001 where chance gives 3.7. Two blind readers found one or two words in it, as in the controls, and no phrase.</li>
+<li><strong>No short acrostics in many texts either.</strong> If one text in twenty had a word in the first letters of its paragraphs, the test would have seen it in Bahá’u’lláh’s texts. It did not.</li>
+</ul>
+<p>This is a null result with a measured reach. It closes the plain acrostic, the device a reader would try first, and two simple keys. It says nothing about rules that need a key the reader does not have.</p>
+<h2>What was searched</h2>
+<p>The <a href="../protocol/">protocol</a> was fixed before any stream was taken out. All letters were reduced to the 28 of the abjad. Words of one letter were left out, since they are mostly the word و, which some typists join to the next word.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Letters read in order</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A</td>
+<td>First letter of each word</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Last letter of each word</td>
+</tr>
+<tr>
+<td>C</td>
+<td>First letter of each paragraph (in poems, each couplet)</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Last letter of each paragraph</td>
+</tr>
+<tr>
+<td>E</td>
+<td>First letter of each ten letters, as the Báb puts it in BB00421 ¶1, through the text and from each paragraph. Also the first of each nineteen.</td>
+</tr>
+<tr>
+<td>F</td>
+<td>First letter of the word after a word that occurs at least 12 times in the text</td>
+</tr>
+<tr>
+<td>G</td>
+<td>First letter of the word before such a word</td>
+</tr>
+</tbody></table></div>
+<p>Each stream was read forward and backward, as it stands, and after two decodings from an <a href="../../plaintext/README/">earlier study</a>: the abjad order reversed, and the Báb’s word قيوم as a repeating key.</p>
+<p><strong>The score.</strong> A letter model of the running text of both authors scores each letter of a stream against a model of streams of the same kind. The best stretch of each stream is kept. If a stream is no more than its kind, the chance that any stretch reaches the score t is at most N·e^−t, with N the number of starting places. The collection was split in two halves, and each text was scored with models from the other half. <a href="../streams.py"><code>streams.py</code></a> has the streams and models, <a href="../run.py"><code>run.py</code></a> the scan.</p>
+<p><strong>Controls.</strong> The same was done with letters nobody would use for an acrostic: the second and the last but one letter of words and paragraphs, the sixth of each ten letters, and the second letter of the words beside a marker.</p>
+<h2>How long a hidden phrase would have to be</h2>
+<p>Before the real streams were scored, pieces of other texts were planted in 400 streams of each kind (<a href="../power.json"><code>power.json</code></a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Planted letters</th>
+<th align="right">12</th>
+<th align="right">16</th>
+<th align="right">20</th>
+<th align="right">25</th>
+<th align="right">30</th>
+<th align="right">40</th>
+<th align="right">60</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First letters of words</td>
+<td align="right">16%</td>
+<td align="right">47%</td>
+<td align="right">71%</td>
+<td align="right">88%</td>
+<td align="right">95%</td>
+<td align="right">99%</td>
+<td align="right">100%</td>
+</tr>
+<tr>
+<td>First letters of paragraphs</td>
+<td align="right">70%</td>
+<td align="right">94%</td>
+<td align="right">98%</td>
+<td align="right">99%</td>
+<td align="right">100%</td>
+<td align="right">100%</td>
+<td align="right">100%</td>
+</tr>
+<tr>
+<td>First of each ten letters</td>
+<td align="right">2%</td>
+<td align="right">20%</td>
+<td align="right">40%</td>
+<td align="right">65%</td>
+<td align="right">83%</td>
+<td align="right">92%</td>
+<td align="right">98%</td>
+</tr>
+<tr>
+<td>Word after a marker</td>
+<td align="right">22%</td>
+<td align="right">61%</td>
+<td align="right">80%</td>
+<td align="right">92%</td>
+<td align="right">97%</td>
+<td align="right">98%</td>
+<td align="right">100%</td>
+</tr>
+</tbody></table></div>
+<p>With one letter in ten wrong, as from a copyist’s slips, the shares are about half as high. A phrase of 25 letters is four to six words.</p>
+<h2>Test 1: a readable stretch anywhere</h2>
+<p><a href="../result.json"><code>result.json</code></a> has the counts and <a href="../stretches.csv"><code>stretches.csv</code></a> every stretch that scored 14 or more.</p>
+<p>Every group but one had a stretch that passed. So did most control groups, with readings such as «قبلقبلقبل…». <strong>The bound does not hold where a text repeats a formula,</strong> because the stream model knows nothing of that text. The protocol therefore also asked a stretch to score higher than the best control stretch of its group. 21 stretches did. All but one are a known kind.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Example</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Formula repeated</td>
+<td>«انكانكانك…», 128 letters, last letters of words</td>
+<td>BB00005 ¶1313</td>
+</tr>
+<tr>
+<td>Formula repeated, with a changing letter</td>
+<td>«اسكلابكلايكلاحكلا…» after the key</td>
+<td>BB00038 ¶77</td>
+</tr>
+<tr>
+<td>Repeated every nineteen letters</td>
+<td>«ماللهاعلم…»</td>
+<td>BB00266</td>
+</tr>
+<tr>
+<td>The alphabetical verses of a visitation</td>
+<td>last letters of paragraphs after the key</td>
+<td>BH01570, explained in an <a href="../../letter-streams/visits/">earlier study</a></td>
+</tr>
+<tr>
+<td>Four to eight letters at the end of a long book</td>
+<td>«اججعلهج», «قوحقهبا», «غواز»</td>
+<td>BB00001, BB00003, BB00005</td>
+</tr>
+<tr>
+<td>Persian letters in a poem</td>
+<td>«كهستندصبرالتربكوبن»</td>
+<td>BH01380, couplets 45 to 28</td>
+</tr>
+</tbody></table></div>
+<p>The alphabets that the Báb builds into his prayers, with a letter after each word such as «ذات» or «ينسب», were found in families F and G without being looked for. They score below the best control there, and an earlier study has <a href="../../nineteen/lights/">described them</a>.</p>
+<h3>The poem BH01380</h3>
+<p>The text is a <em>mathnaví</em> of 53 couplets on love and on Bahá’u’lláh’s sufferings. The catalogue gives it to him and lists one manuscript (<a href="https://portlandiator.github.io/PI_browser/?id=BH01380&amp;paragraph=1&amp;lang=original">original</a>). The first twelve couplets nearly all begin with ع, for «عشق», love.</p>
+<p>Read backward from couplet 45, the first letters give ك ه س ت ن د ص ب ر ا ل ت ر ب ك و ب ن. The model sees «كه هستند صبر», “who are … patience”. The stream model was made mostly from Arabic prose, so it is the wrong comparison for Persian verse. Further checks were added for that reason (<a href="../protocol/">addenda in the protocol</a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Against 9,999 random orders of all couplets</td>
+<td>p = .0008</td>
+</tr>
+<tr>
+<td>Couplets 1 to 12 kept, 13 to 53 in random order</td>
+<td>p = .0002</td>
+</tr>
+<tr>
+<td>Among all 32 texts in couplets, Holm’s correction</td>
+<td>adjusted p = .026</td>
+</tr>
+<tr>
+<td>Among all 3,720 paragraph streams of texts with 10 to 400 paragraphs</td>
+<td>4 reach p = .001 where chance gives 3.7. BH01380 has p = .0015 there, adjusted 1</td>
+</tr>
+<tr>
+<td>Two blind readers</td>
+<td>One word, and two words</td>
+</tr>
+</tbody></table></div>
+<p>The last two rows decide. The first three give the string its own chance without counting the thousands of other texts where a like string could have turned up. When they are counted, there are as many low p-values as chance gives (<a href="../paragraphs.csv"><code>paragraphs.csv</code></a>). The readers got the string among 23 others, without being told where any came from (<a href="../reader-instructions/">instructions</a>, <a href="../reader-sheet.csv">sheet</a>, <a href="../sheet-key.csv">key</a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>What the readers saw</th>
+<th align="right">Strings</th>
+<th align="right">Both readers judged “connected” or better</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pieces of real text, 18 letters</td>
+<td align="right">4</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>BH01380</td>
+<td align="right">1</td>
+<td align="right">0. One reader found «هستند», the other «كه هستند»</td>
+</tr>
+<tr>
+<td>The best stretches from random orders of the same couplets</td>
+<td align="right">5</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Other survivors and control stretches</td>
+<td align="right">14</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>So the planned rule, three words in a row read alike by both readers, is not met. The string is a chance arrangement in an unusual stream.</p>
+<h2>Test 2: short acrostics in many texts</h2>
+<p>Most texts have too few paragraphs for Test 1. If many had a word in the first or last letters of paragraphs 2 onward, the order of paragraphs would fit the letter model better than random orders do (<a href="../paragraphs.json"><code>paragraphs.json</code></a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th align="right">Texts</th>
+<th align="right">First letters, forward</th>
+<th align="right">backward</th>
+<th align="right">Last letters, forward</th>
+<th align="right">backward</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Báb</td>
+<td align="right">546</td>
+<td align="right">p = 1</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh</td>
+<td align="right">5,454</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+</tbody></table></div>
+<p>The real order fits <em>worse</em> than random orders, by 0.03 to 0.17 nats a letter. Neighbouring paragraphs often begin with the same word, such as «قل» or «يا», and give runs of one letter. The control letters show the same. Planted words were found in 10 of 10 trials when 5% of Bahá’u’lláh’s texts had one, and in none when 2% had. For the Báb, with fewer texts, it was 6 of 10 at 10% and 10 of 10 at 20%.</p>
+<h2>What this means for the search</h2>
+<ul>
+<li><strong>The plain acrostic is closed for this collection.</strong> No text spells a phrase of the lengths above in the first or last letters of its words or paragraphs, or in the Báb’s first of each ten letters.</li>
+<li><strong>The two simple keys find nothing new either.</strong> Under the reversed alphabet and قيوم, what passes is the same formulas, shifted.</li>
+<li><strong>The method can be used again.</strong> A proposed reading rule can be added as a stream and given the same bound, controls and power before anyone reads its output.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>Typed paragraphs only.</strong> Lines of a manuscript page, rhymed clauses and verses are not marked in the typed texts. A poem written in one paragraph was not read by its couplets. <strong>Done since:</strong> the <a href="../../verse-acrostics/README/">verses of the commentary on Joseph</a> and the <a href="../../line-acrostics/README/">lines of eleven manuscript volumes</a>, with no hidden text found. <a href="../../name-acrostics/README/">Short names</a> in lines and paragraphs were looked for too, and none was found.</li>
+<li><strong>The bound is not exact.</strong> It fails where a text repeats itself. The controls and the shuffles of single texts cover this, but a hidden text in a repetitive passage could be missed.</li>
+<li><strong>Letter models.</strong> The text model knows the language of these two authors. A hidden text in another style, such as a list of names or numbers, would score lower.</li>
+<li><strong>The collection</strong> lacks much of the Báb, and the typists did not all spell alike.</li>
+<li><strong>Model readers.</strong> The two readers and the investigator are the same model, Claude Opus 5.5. No person has read the strings.</li>
+<li><strong>Steps added after the first result</strong> are marked in the protocol. They made it harder for the poem to pass, and it did not.</li>
+</ul>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>. Each command takes one to two minutes on 16 processes.</p>
+<pre><code class="language-sh">python3 run.py COLLECTION --power
+python3 run.py COLLECTION --score
+python3 recheck.py COLLECTION
+python3 readers.py COLLECTION
+python3 paragraphs.py COLLECTION
+</code></pre>
+<p><a href="../frozen.sha256"><code>frozen.sha256</code></a> has the hashes from before each step. One file was changed after its hash was taken. <code>recheck.py</code> stopped on a poem that has no positive score at all, and the line <code>top = (0,)</code> became <code>top = 0.0, 1, &quot;&quot;</code>. Nothing else changed. The protocol has one hash for each of its four versions, so only the last one matches the file now. <a href="../recheck.json"><code>recheck.json</code></a> has the shuffles of single texts and of all poems, <a href="../late-shuffle.json"><code>late-shuffle.json</code></a> the fairer shuffle of BH01380, and <a href="../reader-1.csv"><code>reader-1.csv</code></a> and <a href="../reader-2.csv"><code>reader-2.csv</code></a> the readers’ answers.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

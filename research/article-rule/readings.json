@@ -1,0 +1,69 @@
+{
+ "note": "Votes that both blind readers classed as stated. The main-sample count decides the planned test.",
+ "stated": [
+  {
+   "stage": 1,
+   "sample": "main",
+   "author": "BB",
+   "word": "الوجه",
+   "number": 14,
+   "form": "without",
+   "place": "BB00008 ¶649"
+  },
+  {
+   "stage": 2,
+   "sample": "main",
+   "author": "BB",
+   "word": "البهاء",
+   "number": 9,
+   "form": "without",
+   "place": "BB00047 ¶9"
+  },
+  {
+   "stage": 1,
+   "sample": "seen",
+   "author": "BB",
+   "word": "البهي",
+   "number": 17,
+   "form": "without",
+   "place": "BB00047 ¶44"
+  },
+  {
+   "stage": 1,
+   "sample": "seen",
+   "author": "BH",
+   "word": "الهو",
+   "number": 11,
+   "form": "without",
+   "place": "BH01228 ¶2"
+  }
+ ],
+ "test": {
+  "BB": {
+   "stated_main": 2,
+   "without": 2,
+   "needed": 5,
+   "outcome": "not testable"
+  },
+  "BH": {
+   "stated_main": 0,
+   "without": 0,
+   "needed": 5,
+   "outcome": "not testable"
+  }
+ },
+ "stage1_votes": {
+  "main_BB": 4,
+  "main_BH": 0,
+  "seen_BB": 4,
+  "seen_BH": 1,
+  "allah": 2
+ },
+ "stage2_votes": {
+  "new_main": 2
+ },
+ "agreement": {
+  "stage1": "10 of 11",
+  "stage2": "2 of 2"
+ }
+}

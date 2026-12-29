@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-rank/reader-instructions/">
+<meta name="description" content="The instructions for finding words explained letter by letter and remarks on a letter’s place.">
+<title>Instructions given to the readers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions given to the readers</h1>
+<p>Readers were language model agents (Claude Opus 5.5), started afresh. Each saw a file of passages with a number and the text, in mixed order. They were not told the authors, the question or the ranks.</p>
+<blockquote>
+<p>The passages are in Arabic or Persian and name letters of the alphabet. Write one JSON object per line for each word, name or group of letters that a passage explains <strong>letter by letter</strong>, so that at least two of its letters are each said to stand for, signify, point to or belong to a person, an office, a group of people, a divine quality or anything else:</p>
+<p><code>{&quot;id&quot;: &quot;...&quot;, &quot;word&quot;: &quot;...&quot;, &quot;letters&quot;: [[&quot;ل&quot;, &quot;ولاية&quot;], [&quot;م&quot;, &quot;نبوة&quot;]], &quot;quote&quot;: &quot;...&quot;}</code></p>
+<ul>
+<li><strong>word</strong>: the word or letter group being explained, as written in the passage. If the passage does not say which word the letters come from, put &quot;?&quot;.</li>
+<li><strong>letters</strong>: the letters <strong>in the order in which they stand in that word</strong>. If the word is &quot;?&quot;, use the order in which the passage names them. For each, one character and its first meaning: the noun or name that carries the sense, without article or pronoun. If the passage says that the letter stands for a person by way of a description, give the description in up to five words copied from the passage.</li>
+<li>Leave out letters that the passage does not explain. Leave out meanings that are only number values, sounds, shapes or grammar.</li>
+<li><strong>quote</strong>: up to twelve words copied from the passage where the explanation begins.</li>
+</ul>
+<p>Separately, for each passage that itself <strong>draws a meaning from the place or order of a letter in a word</strong> (that it comes first, last, before or after another letter, was put forward or put back), write:</p>
+<p><code>{&quot;id&quot;: &quot;...&quot;, &quot;place&quot;: &quot;what the passage says about the place, in English, at most 30 words&quot;, &quot;quote&quot;: &quot;up to twelve words copied&quot;}</code></p>
+<p>A passage that only says that a letter begins or ends somebody&#39;s name, or only lists letters in turn, does not draw a meaning from the place.</p>
+<p>Most passages have neither. Write nothing for those. Do not use outside knowledge: only what the passage says. Read every passage yourself and do not write a script to choose the answers.</p>
+</blockquote>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

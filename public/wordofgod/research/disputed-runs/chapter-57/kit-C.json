@@ -1,0 +1,50 @@
+[
+ {
+  "id": "R2",
+  "images": [
+   "p111_b1_right.png",
+   "p111_b1_left.png",
+   "p111_b2_right.png",
+   "p111_b2_left.png",
+   "p111_b3_right.png",
+   "p111_b3_left.png"
+  ],
+  "before": "كان الله عزيزاً قديماً",
+  "after": "من علمائهم يحبونهم كحب",
+  "expected_words": 8
+ },
+ {
+  "id": "R3",
+  "images": [
+   "p169_b1_right.png",
+   "p169_b1_left.png",
+   "p169_b2_right.png",
+   "p169_b2_left.png",
+   "p169_b3_right.png",
+   "p169_b3_left.png"
+  ],
+  "before": "مرشوحاً إنا نحن قد",
+  "after": "من ربك لكن أكثر",
+  "expected_words": 4
+ },
+ {
+  "id": "R1",
+  "images": [
+   "p125_b1_right.png",
+   "p125_b1_left.png",
+   "p125_b2_right.png",
+   "p125_b2_left.png",
+   "p125_b3_right.png",
+   "p125_b3_left.png",
+   "p126_b1_right.png",
+   "p126_b1_left.png",
+   "p126_b2_right.png",
+   "p126_b2_left.png",
+   "p126_b3_right.png",
+   "p126_b3_left.png"
+  ],
+  "before": "أبوابه علواً كبيراً هو",
+  "after": "إذا قلت للمشركين تعالوا",
+  "expected_words": 6
+ }
+]

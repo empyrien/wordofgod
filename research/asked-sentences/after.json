@@ -1,0 +1,117 @@
+{
+ "reader 1": {
+  "cases": 39,
+  "how": {
+   "teaching": 13,
+   "person": 4,
+   "practice": 10,
+   "place": 2,
+   "letters": 3,
+   "other": 3,
+   "event": 2,
+   "wording": 2
+  },
+  "all": {
+   "cases": 27,
+   "share": 0.359,
+   "dealt": 0.267,
+   "p": 0.0072
+  },
+  "source does not share the explanation": {
+   "cases": 23,
+   "share": 0.307,
+   "dealt": 0.24,
+   "p": 0.0137
+  },
+  "source is not the Aqdas": {
+   "cases": 14,
+   "share": 0.367,
+   "dealt": 0.249,
+   "p": 0.001
+  },
+  "source is the Aqdas": {
+   "cases": 10,
+   "share": 0.255,
+   "dealt": 0.255,
+   "p": 1.0
+  }
+ },
+ "fits 1": [
+  [
+   "A102",
+   "انا",
+   "ابكجدلجحقعوحعبوعنوظهدقاظومبانا"
+  ],
+  [
+   "A102",
+   "انا",
+   "كممومفوعبوشاامصككاانا"
+  ],
+  [
+   "A120",
+   "ايه",
+   "اوااااددوشككققاموجاصدعكبكاتايه"
+  ]
+ ],
+ "reader 2": {
+  "cases": 39,
+  "how": {
+   "event": 2,
+   "person": 5,
+   "practice": 11,
+   "place": 2,
+   "letters": 4,
+   "teaching": 9,
+   "wording": 3,
+   "other": 3
+  },
+  "all": {
+   "cases": 27,
+   "share": 0.359,
+   "dealt": 0.265,
+   "p": 0.0054
+  },
+  "source does not share the explanation": {
+   "cases": 23,
+   "share": 0.3,
+   "dealt": 0.233,
+   "p": 0.0129
+  },
+  "source is not the Aqdas": {
+   "cases": 14,
+   "share": 0.356,
+   "dealt": 0.244,
+   "p": 0.0008
+  },
+  "source is the Aqdas": {
+   "cases": 10,
+   "share": 0.255,
+   "dealt": 0.255,
+   "p": 1.0
+  }
+ },
+ "fits 2": [
+  [
+   "A120",
+   "ايه",
+   "اوااااددوشككققاموجاصدعكبكاتايه"
+  ]
+ ],
+ "both readers: letters": [
+  "A077",
+  "A169",
+  "A218"
+ ],
+ "either reader: letters": [
+  "A077",
+  "A156",
+  "A169",
+  "A218"
+ ],
+ "share": {
+  "letters": 3,
+  "cases": 39,
+  "upper 95%": 0.187
+ },
+ "same kind": 34
+}

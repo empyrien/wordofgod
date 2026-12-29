@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/joseph-name/protocol/">
+<meta name="description" content="The sample, the reading and three planned tests on the name Joseph.">
+<title>Protocol: who is Joseph? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: who is Joseph?</h1>
+<p>Written on 14 December 2026, before any passage in the sample was read.</p>
+<h2>The question</h2>
+<p>In chapter 5 of his commentary on the sura of Joseph (<a href="https://portlandiator.github.io/PI_browser/?id=BB00002&amp;paragraph=74&amp;lang=original">BB00002 ¶74</a>) the Báb says that by the mention of Joseph God intended “Ḥusayn son of ‘Alí”. Bahá’u’lláh’s given name is Ḥusayn-‘Alí. The <a href="../../bab-quoted/README/">study of quotations</a> found one place, BH00367 ¶14, where he finds himself in the Báb’s word “Joseph”. It called this the nearest thing to a shared key and asked for every other place.</p>
+<p>When Bahá’u’lláh calls somebody Joseph, does he use the Báb’s key, or the well-known story of the prophet? In the story Joseph is thrown into a well by his brothers, sold cheaply, imprisoned, known by the scent of his shirt, and at last seen in his beauty.</p>
+<h2>What was seen before this was written</h2>
+<ul>
+<li>The key and BH00367 ¶14. That place is left out of every test.</li>
+<li>Counts, with no passage shown. “Ḥusayn” stands within fifteen words of “Joseph” at 4 of 215 mentions in Bahá’u’lláh’s texts and at 3 of 137 in the Báb’s. For Abraham in Bahá’u’lláh’s texts it is 8 of 242, and for Moses 3 of 265. So the two names do not stand together unusually often. This is reported as a count, and is not a test.</li>
+<li>From general reading I know that Bahá’u’lláh calls the Manifestation “the divine Joseph” and uses the brothers, the well and the shirt as images. I therefore expect the story to explain most places.</li>
+</ul>
+<h2>Sample</h2>
+<p><code>extract.py</code> takes every paragraph with the name يوسف in the pinned collection, in both authors’ texts: 195 by Bahá’u’lláh in 152 texts and 109 by the Báb in 20 texts, after leaving out repeats of the same nine words. For comparison it draws 40 paragraphs each with Moses (موسى), Abraham (ابراهيم), Noah (نوح) and Jesus (عيسى) from Bahá’u’lláh’s texts. That is 464 places, mixed and divided into two sheets.</p>
+<h2>Reading</h2>
+<p>Four model readers, two for each sheet, started afresh. The <a href="../reader-instructions/">instructions</a> do not name the authors, the question or the key. Each reader says who is meant by the name, for whom a figure stands, whether the passage uses the old story, and whether the writer gives a ground in the name itself.</p>
+<h2>Tests</h2>
+<p>All three are on Bahá’u’lláh’s texts. A place counts as a <strong>figure</strong> if both readers code it F. Scores are the mean of the two readers.</p>
+<ol>
+<li><strong>Does the key do better than the story?</strong> A place speaks for the key if the figure stands for someone the key allows (W, the writer or the Manifestation now present, or I, Ḥusayn son of ‘Alí) and the passage has no element of the story. It speaks for the story if it has an element of the story and the figure stands for someone or something the key does not allow. Other places are 0. One-sided sign-flip test, 99,999 draws. This is generous to the key, since a bare title could have come from the story too.</li>
+<li><strong>Is Joseph tied to him more than other prophets’ names are?</strong> The share of figures that stand for W or I, Joseph against the four others together. The labels are dealt again between whole texts, 99,999 times, one-sided. With fewer than ten comparison figures it is reported as not able to decide.</li>
+<li><strong>Does he ever state the key?</strong> A place counts if the writer connects the name Joseph with the name Ḥusayn, openly or by letters or number. I read every place where a reader codes a ground in the name, or where Ḥusayn stands in the same paragraph. <strong>The prediction is at least three texts besides BH00367.</strong> There is no p-value.</li>
+</ol>
+<p>Holm’s correction over tests 1 and 2, at .05.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Test 3 is met</td>
+<td>The key is in use in Bahá’u’lláh’s texts</td>
+</tr>
+<tr>
+<td>Test 3 fails, 1 and 2 pass</td>
+<td>The key fits, and is not shown to be in use</td>
+</tr>
+<tr>
+<td>Anything else</td>
+<td>A miss. The key should not be used to read “Joseph” in his texts</td>
+</tr>
+</tbody></table></div>
+<h2>Reported without a test</h2>
+<ul>
+<li>Whom the name stands for in the Báb’s own texts, and in how many of them he gives or uses the key.</li>
+<li>Agreement between readers, as Cohen’s kappa, and results with one vote for each text.</li>
+</ul>
+<h2>What this cannot show</h2>
+<p>The search finds the name only. It misses places that tell the story without it, or that use titles such as “the mighty one of Egypt”. “W” and the key’s “Ḥusayn” are the same man in Bahá’u’lláh’s texts, so a place that fits the key does not show that he had the key in mind.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

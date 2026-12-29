@@ -1,0 +1,46 @@
+{
+ "texts": 650,
+ "invocations": 612,
+ "distinct_words": 81,
+ "judges_differ": [],
+ "both judges": {
+  "detached_strings": 19,
+  "also_in_the_commentary": 9,
+  "fresh": 10,
+  "fresh_alm_with_suffix": 1,
+  "second_test_all_fresh": {
+   "strings": 10,
+   "multiples_of_171": 0,
+   "expected": 0.0488,
+   "p": 1.0
+  },
+  "main_test_alm_with_suffix": {
+   "strings": 1,
+   "multiples_of_171": 0,
+   "expected": 0.0,
+   "p": 1.0,
+   "eligible_at_ten": false,
+   "chance_of_a_result_at_.05_if_rate_is_3_in_25": 0.12
+  }
+ },
+ "with disputed words": {
+  "detached_strings": 19,
+  "also_in_the_commentary": 9,
+  "fresh": 10,
+  "fresh_alm_with_suffix": 1,
+  "second_test_all_fresh": {
+   "strings": 10,
+   "multiples_of_171": 0,
+   "expected": 0.0488,
+   "p": 1.0
+  },
+  "main_test_alm_with_suffix": {
+   "strings": 1,
+   "multiples_of_171": 0,
+   "expected": 0.0,
+   "p": 1.0,
+   "eligible_at_ten": false,
+   "chance_of_a_result_at_.05_if_rate_is_3_in_25": 0.12
+  }
+ }
+}

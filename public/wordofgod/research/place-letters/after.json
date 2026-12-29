@@ -1,0 +1,145 @@
+{
+ "without_countries": {
+  "hits": 39,
+  "expected": 22.87,
+  "p": 0.00015
+ },
+ "one_letter_only": {
+  "hits": 29,
+  "expected": 21.93,
+  "p": 0.05245
+ },
+ "two_or_more_letters": {
+  "hits": 12,
+  "expected": 4.78,
+  "p": 0.00075
+ },
+ "same_text_without_ط": {
+  "hits": 33,
+  "expected": 22.52,
+  "p": 0.01135
+ },
+ "surname_without_ط": {
+  "hits": 16,
+  "expected": 9.66,
+  "p": 0.01
+ },
+ "same_text_without_ص": {
+  "hits": 38,
+  "expected": 24.58,
+  "p": 0.0018
+ },
+ "surname_without_ص": {
+  "hits": 13,
+  "expected": 9.41,
+  "p": 0.0964
+ },
+ "same_text_without_خ": {
+  "hits": 41,
+  "expected": 26.45,
+  "p": 0.00105
+ },
+ "surname_without_خ": {
+  "hits": 15,
+  "expected": 10.78,
+  "p": 0.06445
+ },
+ "same_text_without_ك": {
+  "hits": 37,
+  "expected": 23.65,
+  "p": 0.00145
+ },
+ "surname_without_ك": {
+  "hits": 18,
+  "expected": 11.77,
+  "p": 0.0138
+ },
+ "same_text_without_ش": {
+  "hits": 38,
+  "expected": 25.36,
+  "p": 0.003
+ },
+ "surname_without_ش": {
+  "hits": 17,
+  "expected": 10.71,
+  "p": 0.01045
+ },
+ "same_text_without_ق": {
+  "hits": 41,
+  "expected": 25.56,
+  "p": 0.0006
+ },
+ "surname_without_ق": {
+  "hits": 17,
+  "expected": 10.37,
+  "p": 0.0074
+ },
+ "same_text_without_م": {
+  "hits": 36,
+  "expected": 21.88,
+  "p": 0.0006
+ },
+ "surname_without_م": {
+  "hits": 18,
+  "expected": 10.77,
+  "p": 0.00385
+ },
+ "last_letter_rule_same_text": {
+  "hits": 22,
+  "expected": 18.89,
+  "p": 0.2385
+ },
+ "last_letter_rule_surname": {
+  "hits": 4,
+  "expected": 3.97,
+  "p": 0.61015
+ },
+ "texts_by_first_letter": {
+  "BB": {
+   "ص": 13,
+   "ف": 5,
+   "ت": 4,
+   "ك": 4,
+   "ه": 4,
+   "ق": 4,
+   "م": 2,
+   "ع": 2,
+   "خ": 2,
+   "ي": 2,
+   "ا": 1,
+   "ط": 1,
+   "ن": 1,
+   "ب": 1,
+   "ر": 1,
+   "ز": 1,
+   "ض": 1
+  },
+  "BH": {
+   "ط": 245,
+   "ص": 152,
+   "ك": 86,
+   "خ": 85,
+   "ق": 46,
+   "م": 42,
+   "ش": 42,
+   "ه": 33,
+   "ا": 27,
+   "ي": 27,
+   "ن": 18,
+   "ز": 15,
+   "ت": 14,
+   "ب": 11,
+   "س": 8,
+   "ع": 7,
+   "ف": 4,
+   "د": 3,
+   "ح": 2,
+   "ر": 1
+  }
+ },
+ "beside": 3,
+ "catalogue_place": {
+  "texts": 187,
+  "fits": 50
+ }
+}

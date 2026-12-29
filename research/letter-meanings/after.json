@@ -1,0 +1,64 @@
+{
+ "bab_all": {
+  "units": 318,
+  "repeated": 84,
+  "mean_when_dealt_again": 31.9,
+  "p": 0.0001
+ },
+ "bab_without_the_saying_on_abd": {
+  "units": 305,
+  "repeated": 72,
+  "mean_when_dealt_again": 29.4,
+  "p": 0.0001
+ },
+ "bab_heads_with_another_initial": {
+  "units": 178,
+  "repeated": 28,
+  "mean_when_dealt_again": 20.0,
+  "p": 0.0365
+ },
+ "bab_different_heads_per_letter": {
+  "ا": 56,
+  "ه": 30,
+  "ل": 22,
+  "ك": 15,
+  "و": 14,
+  "ن": 13,
+  "د": 12,
+  "ب": 11,
+  "ي": 11,
+  "م": 10,
+  "ح": 9,
+  "س": 8,
+  "ع": 7,
+  "ص": 7,
+  "ق": 6,
+  "ر": 5,
+  "ت": 4,
+  "ج": 3,
+  "خ": 3,
+  "ذ": 3,
+  "ف": 3,
+  "ط": 3,
+  "ظ": 3,
+  "ش": 2,
+  "ث": 2,
+  "ز": 2,
+  "ض": 2,
+  "غ": 1
+ },
+ "bab_units_beginning_with_their_letter": 139,
+ "upper_95_for_bahaullah": 0.17,
+ "power_if_the_key_were_right": {
+  "0.3": 0.37,
+  "0.4": 0.77,
+  "0.5": 0.96,
+  "0.6": 1.0
+ },
+ "without_the_saying_of_shaykh_ahmad": {
+  "units": 23,
+  "texts": 8,
+  "hits": 1
+ },
+ "bahaullah_repeated_in_another_text": 5
+}

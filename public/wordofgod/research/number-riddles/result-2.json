@@ -1,0 +1,115 @@
+{
+ "divine_names_in_the_pool": 332,
+ "score": 2.0,
+ "p": 0.0305,
+ "blanks": {
+  "A": {
+   "key": "المقيت",
+   "values": [
+    550,
+    581
+   ],
+   "score": 0,
+   "first_match": [
+    null,
+    null
+   ],
+   "share_of_names_with_any_match": 0.398,
+   "p": 1.0,
+   "p_adjusted": 1,
+   "every_match": [
+    [],
+    []
+   ],
+   "p_adjusted_and_doubled": 1,
+   "both_readers_same_substance": false,
+   "solved": false
+  },
+  "B": {
+   "key": "الكشيف",
+   "values": [
+    410,
+    441
+   ],
+   "score": 0,
+   "first_match": [
+    null,
+    null
+   ],
+   "share_of_names_with_any_match": 0.416,
+   "p": 1.0,
+   "p_adjusted": 1,
+   "every_match": [
+    [],
+    []
+   ],
+   "p_adjusted_and_doubled": 1,
+   "both_readers_same_substance": false,
+   "solved": false
+  },
+  "C": {
+   "key": "المليك",
+   "values": [
+    100,
+    131
+   ],
+   "score": 2.0,
+   "first_match": [
+    {
+     "rank": 1,
+     "substance": "copper",
+     "name": "مس"
+    },
+    {
+     "rank": 1,
+     "substance": "copper",
+     "name": "مس"
+    }
+   ],
+   "share_of_names_with_any_match": 0.343,
+   "p": 0.02703,
+   "p_adjusted": 0.10811,
+   "every_match": [
+    [
+     {
+      "rank": 1,
+      "substance": "copper",
+      "name": "مس"
+     }
+    ],
+    [
+     {
+      "rank": 1,
+      "substance": "copper",
+      "name": "مس"
+     }
+    ]
+   ],
+   "p_adjusted_and_doubled": 0.21622,
+   "both_readers_same_substance": true,
+   "solved": false
+  },
+  "D": {
+   "key": "المتكارم",
+   "values": [
+    698,
+    729
+   ],
+   "score": 0,
+   "first_match": [
+    null,
+    null
+   ],
+   "share_of_names_with_any_match": 0.331,
+   "p": 1.0,
+   "p_adjusted": 1,
+   "every_match": [
+    [],
+    []
+   ],
+   "p_adjusted_and_doubled": 1,
+   "both_readers_same_substance": false,
+   "solved": false
+  }
+ }
+}

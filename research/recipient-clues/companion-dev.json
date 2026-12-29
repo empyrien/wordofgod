@@ -1,0 +1,28 @@
+{
+ "half": "dev",
+ "pool": 220,
+ "targets_with_two_greeted": 220,
+ "targets_with_a_neighbour": 173,
+ "same_recipient": 16,
+ "accuracy": 0.0925,
+ "same_given_names": 43,
+ "same_without_et_al": 20,
+ "shuffled_mean": 2.78,
+ "shuffled_accuracy": 0.0161,
+ "p": 9.999000099990002e-05,
+ "by_shared": {
+  "2": {
+   "n": 94,
+   "same": 16
+  },
+  "3": {
+   "n": 27,
+   "same": 0
+  },
+  "4": {
+   "n": 52,
+   "same": 0
+  }
+ },
+ "works": false
+}

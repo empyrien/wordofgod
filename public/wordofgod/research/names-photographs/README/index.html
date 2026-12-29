@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/names-photographs/README/">
+<meta name="description" content="See whether the three derived names of the Book of Names stand in the photographs of INBA 29 where the typed text has them, and where it breaks the order.">
+<title>The three derived names of the Book of Names, read in the photographs · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>The three derived names of the Book of Names, read in the photographs</h1>
+<p>In the first-mode opening of a gate of the Báb’s <em>Kitáb al-Asmá’</em> the epithet is repeated, and after the first «إنه كان» come three words built from its root, as in «رشادا راشدا رشيدا». The <a href="../../names-order/README/">names-order study</a> counted this order in the typed transcription of INBA 29. It is there exactly at 42 of 51 openings after the discovery case. That study read four of the nine exceptions in the photographs. This study read the other five. It also read ten of the typed hits, because the typed file opens with a note that it was keyed from an editor’s corrected words while the manuscript was not at hand. An editor who knew the pattern could have made the triplets regular.</p>
+<p><strong>Result.</strong> The typed text is mostly faithful at these places, the manuscript has real exceptions, and readers from one model family are not reliable on dots and short strokes in this hand.</p>
+<ul>
+<li><strong>Two exceptions are not in the manuscript.</strong> At p. 208 the typing has «ارسلا» for the manuscript’s «راسلا». At p. 178 the scribe splits «ساخرا» at the end of a line and the typed text copies the split, which the earlier count read as two words. With the earlier study’s pp. 132 and 535, four of the nine exceptions are not in the manuscript.</li>
+<li><strong>Real exceptions.</strong> At pp. 352 and 543 the manuscript breaks the rule too. Both readers read «لهاما لاهما الهما» and «مدادا مادا مديدا».</li>
+<li><strong>The typed hits stand, with one spelling difference.</strong> Of the ten typed hits, seven read as typed. At p. 490 both readers have «سابا» where the typed text has «ساببا». That is the short spelling of the same participle of a doubled root, so the transcriber did write a form the scribe did not, but it is not a different word. Two places were left unresolved. The bound on the share of typed hits that the manuscript lacks is wide: 1 of 8 resolved, one-sided 95% upper bound .47.</li>
+<li><strong>The replication failed by the protocol’s rule.</strong> At pp. 170 and 383 the new readers disagreed with the earlier collation, so by the <a href="../protocol/">protocol</a> these readings correct nothing. A second round, noticed and planned afterwards, settled one of the two: at p. 383 two new readers see the dot of «ذ», as the earlier collation did, and not «ز» as the first readers chose. At p. 170 the two new readers disagree with each other.</li>
+<li><strong>A facsimile fault, noticed afterwards.</strong> The Afnan PDF repeats the photograph of manuscript pages 59–60 at PDF page 35, where pages 67–68 should be. It is the same spread as PDF page 31. So the gate typed as «الأعظم» on p. 68 cannot be checked in this facsimile. Its body is about «العصمة» and has «عصاما عاصما عصيما» further on, so the typed heading may be a slip for «الأعصم».</li>
+</ul>
+<p>Nothing here bears on a hidden text. The study gives a more exact picture of one witness and its transcription, which any count on the typed Book of Names inherits.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a>, the sampling script <a href="../select.py"><code>select.py</code></a> and the drawn sample <a href="../places.json"><code>places.json</code></a> were hashed in <a href="../frozen.sha256"><code>frozen.sha256</code></a> before any photograph was rendered. The sample was five test places (the unread exceptions), four replication places (the exceptions read by the earlier study) and ten controls drawn with a fixed seed from the 42 typed hits. The 19 places were put in one shuffled order.</p>
+<p>Each place was read by two language-model readers (Claude Opus 5.5 subagents), from page images only. They were given the invocation to find and asked to copy the three words after the first «انه كان», letter by letter, without being told the typed text, the rule, the earlier readings or the purpose (<a href="../reader-instructions/">instructions</a>, <a href="../reader-places.txt">places</a>). A place counts only where both readers give the same three words. <a href="../score.py"><code>score.py</code></a> normalizes the readings as the earlier study’s <code>check.py</code> normalizes the typed text.</p>
+<h2>The planned reading</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th align="right">Places</th>
+<th align="right">As typed</th>
+<th align="right">As predicted by the rule</th>
+<th align="right">Other</th>
+<th align="right">Unresolved</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Test: the five unread exceptions</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Replication: exceptions read before</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Control: typed hits</td>
+<td align="right">10</td>
+<td align="right">6</td>
+<td align="right">—</td>
+<td align="right">1</td>
+<td align="right">3</td>
+</tr>
+</tbody></table></div>
+<p><a href="../results.csv">All 19 places with both readings</a> · <a href="../results.json">Counts</a> · <a href="../readings.json">Readers’ answers</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Group</th>
+<th>Typed</th>
+<th>Both readers</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>178</td>
+<td>test</td>
+<td>سخارا سا خرا</td>
+<td>سخارا ساخرا سخيرا</td>
+<td>the scribe splits the word at a line end, and the typing follows</td>
+</tr>
+<tr>
+<td>208</td>
+<td>test</td>
+<td>رسالا ارسلا رسيلا</td>
+<td>رسالا راسلا رسيلا</td>
+<td>typing slip</td>
+</tr>
+<tr>
+<td>352</td>
+<td>test</td>
+<td>الهاما لاهما لهيما</td>
+<td>لهاما لاهما الهما</td>
+<td>the manuscript breaks the rule at the third word</td>
+</tr>
+<tr>
+<td>543</td>
+<td>test</td>
+<td>مدادا ماددامديدا</td>
+<td>مدادا مادا مديدا</td>
+<td>the manuscript has the short form of the middle word</td>
+</tr>
+<tr>
+<td>68</td>
+<td>test</td>
+<td>علي كل شييء</td>
+<td>—</td>
+<td>not on the image: see the facsimile fault below</td>
+</tr>
+<tr>
+<td>490</td>
+<td>control</td>
+<td>سبابا ساببا سبيبا</td>
+<td>سبابا سابا سبيبا</td>
+<td>short form of the same word</td>
+</tr>
+<tr>
+<td>451</td>
+<td>control</td>
+<td>قساطا قاسطا قسيطا</td>
+<td>one reader «قسطا»</td>
+<td>unresolved</td>
+</tr>
+<tr>
+<td>465</td>
+<td>control</td>
+<td>نعاما ناعما نعيما</td>
+<td>one reader «انعيما»</td>
+<td>unresolved</td>
+</tr>
+<tr>
+<td>201 (typed), 301</td>
+<td>control</td>
+<td>سماقا سامقا سميقا</td>
+<td>not found</td>
+<td>the typed page marker reads «٢٠١» for 301</td>
+</tr>
+</tbody></table></div>
+<p>At the four replication places both readers gave the rule’s triplet. At pp. 132 and 535 that agrees with the earlier collation, which found a typing slip at each. At p. 170 the earlier collation read «فطا» in the manuscript, and at p. 383 «ذراعا» with ذ. The new readers gave «فطارا» and «زراعا». Both first-round readers of p. 383 said the dots were unclear. Two disagreements out of four met the protocol’s stop rule, so no reading of this study is used to correct the typed text. The table above reports what the readers saw.</p>
+<h2>Afterwards</h2>
+<p>Three things were followed up after scoring. Each is labelled as such, and none changes the planned counts.</p>
+<p><strong>A second round.</strong> Two new readers took four tasks (<a href="../second-round-instructions/">instructions</a>, <a href="../second-readings.json">answers</a>).</p>
+<ul>
+<li>Place 4, read on its true page, 301: both readers give «سماقا سامقا سميقا», as typed. One reader rated the second and third words low. Counting it, the controls are 7 as typed, 1 other, 2 unresolved, and the upper bound is .47.</li>
+<li>An enlarged strip of p. 383: both see one dot above the first letter of the first two words, «ذراعا ذارعا». This agrees with the earlier collation.</li>
+<li>An enlarged strip of p. 170: one reader reads «فطارا فاطرا فطيرا», the other a run of ink that they cannot divide. Unresolved.</li>
+<li>The upper part of the image given for p. 68: both readers transcribe a first-mode opening, which they read as «الأكثن» and «الأكنز».</li>
+</ul>
+<p><strong>The facsimile fault.</strong> The typed text has the «الأكنز» opening at the top of p. 60, word for word as the readers transcribed it. The page numbers and text of PDF pages 31 and 35 show that both hold the spread of pages 59 and 60. PDF page 34 holds pages 65–66 and PDF page 36 pages 69–70. Pages 67 and 68 are not at their place in this facsimile. A rescan or another copy is needed for the «الأعظم» gate. The <a href="../../text-families/order/">page concordance</a> for INBA 3 records a similar fault in that facsimile.</p>
+<p><strong>A prediction on doubled roots that failed.</strong> Four first-mode gates have a doubled root letter. At pp. 490 and 543 the manuscript has the short middle word where the typed text has the long one. Before pp. 108 and 549 were rendered, this was written down as a <a href="../geminate-prediction/">prediction</a>: the scribe writes «ضارا» and «ظالا». Two new readers did not bear it out (<a href="../geminate-readings.json">answers</a>, <a href="../geminate-result.json">result</a>). At p. 108 both see a fifth letter in the middle word, the long form, but one of them marks it unreadable. At p. 549 both are unsure of the middle word. Neither place is resolved, and neither reader saw the short form. The short spelling is not shown to be the scribe’s habit.</p>
+<h2>What this means for the names-order count</h2>
+<p>Counted on the photographs where they have been read, the first-mode rule holds at 45 of the 51 openings, against 42 in the typed text. That is 42, plus the four places where the break is not in the manuscript (pp. 132, 208 and 535 typing slips, p. 178 a word split at a line end), less p. 490, which has the short spelling. Four exceptions are in the manuscript: pp. 170 (on the earlier reading), 352, 383 and 543. P. 68 is not in the facsimile. The 33 typed hits outside the sample have not been read in the photographs. Two of the four manuscript exceptions are the short spelling of a doubled root (543) or a different word (352). The other two are a single letter (170, 383).</p>
+<h2>Limits</h2>
+<ul>
+<li>All readers were Claude models. They share training and may share errors. At p. 383 two of them misread a dot that two others saw.</li>
+<li>A reader who sees the epithet may expect a regular form. That bias favours the rule at the test places and hides regularization at the controls. The control result is therefore weaker evidence than its numbers suggest.</li>
+<li>Ten controls give a wide bound. The worry about editorial regularization is reduced, not settled.</li>
+<li>One manuscript is read. Agreement with it says nothing about the Báb’s autograph.</li>
+</ul>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>inba29.txt</code> is the <code>textutil</code> export of the Afnan Library’s Word file (SHA-256 <code>4b66895c7ad2398447f46a7b99255b798ff3dc0b430d50fd559dceb993862bcc</code>). The facsimile is the Afnan PDF of INBA 29 (SHA-256 <code>6debbb38146519d42f6a00ae623f2d627c45efa832c7a74ced8b0688cf84d46c</code>). Page images were made with <a href="../../forty-two-verses/render.swift"><code>render.swift</code></a> at scale 12, the odd page from 0.40 to 0.92 of the spread’s width and the even page from 0.05 to 0.57.</p>
+<pre><code class="language-sh">python3 select.py inba29.txt places.json
+python3 score.py places.json readings.json results.csv results.json
+python3 geminate.py geminate-readings.json geminate-result.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

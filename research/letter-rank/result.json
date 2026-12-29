@@ -1,0 +1,82 @@
+{
+ "readers": {
+  "words": [
+   25,
+   23
+  ],
+  "places": [
+   11,
+   19
+  ]
+ },
+ "order_differs": [],
+ "both BB": {
+  "units": 4,
+  "agree": 7,
+  "reversed": 1,
+  "p": 0.04861,
+  "best_p": 0.006944444444444444,
+  "chance": 4.0
+ },
+ "both BB without Fatimah": {
+  "units": 4,
+  "agree": 7,
+  "reversed": 1,
+  "p": 0.04861,
+  "best_p": 0.006944444444444444,
+  "chance": 4.0
+ },
+ "both BH": {
+  "units": 1,
+  "agree": 2,
+  "reversed": 1,
+  "p": 0.5,
+  "best_p": 0.16666666666666666,
+  "chance": 1.5
+ },
+ "both BH without Fatimah": {
+  "units": 1,
+  "agree": 2,
+  "reversed": 1,
+  "p": 0.5,
+  "best_p": 0.16666666666666666,
+  "chance": 1.5
+ },
+ "either BB": {
+  "units": 4,
+  "agree": 7,
+  "reversed": 1,
+  "p": 0.04861,
+  "best_p": 0.006944444444444444,
+  "chance": 4.0
+ },
+ "either BB without Fatimah": {
+  "units": 4,
+  "agree": 7,
+  "reversed": 1,
+  "p": 0.04861,
+  "best_p": 0.006944444444444444,
+  "chance": 4.0
+ },
+ "either BH": {
+  "units": 1,
+  "agree": 2,
+  "reversed": 1,
+  "p": 0.5,
+  "best_p": 0.16666666666666666,
+  "chance": 1.5
+ },
+ "either BH without Fatimah": {
+  "units": 1,
+  "agree": 2,
+  "reversed": 1,
+  "p": 0.5,
+  "best_p": 0.16666666666666666,
+  "chance": 1.5
+ },
+ "holm": {
+  "BB": 0.09722,
+  "BH": 0.5
+ },
+ "places_both": 9
+}

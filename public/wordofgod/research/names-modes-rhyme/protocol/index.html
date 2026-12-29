@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/names-modes-rhyme/protocol/">
+<meta name="description" content="The segmentation, the measure and the three planned tests, written before any ending was counted, with one addendum on the section markers.">
+<title>Protocol: do the endings of the Five Modes carry over to the Book of Names? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: do the endings of the Five Modes carry over to the Book of Names?</h1>
+<p>Written on 16 December 2026, before any paragraph ending of BB00003 was counted or read for this study.</p>
+<h2>What I had seen before writing this</h2>
+<p>The <a href="../../five-modes-rhyme/README/">five-modes-rhyme</a> study measured BB00005, the Book of Five Modes. It found, as a pattern <strong>noticed afterwards and not tested</strong>, that each mode has its own usual last letter: the verses end most often in ن (12 of 12 days), the prayers in ك (11 of 12), the homilies in ه (10 of 12), the fourth mode in ه (9 of 12) and the Persian in د (9 of 12).</p>
+<p>For BB00003, the Partial Inventory text of the Báb&#39;s Book of Names (<em>Kitáb-i-Asmá’</em>), I listed only the paragraphs of six words or fewer: their most common first two words, and the first 70 of them in full (¶¶1–358). These are markers of the form «[واحد ٢ باب ١٠ ارشد]», section markers «الاوّل فی الاوّل» … «الرّابع فی الرّابع», and headings «بسم الله الارفع الارفع». I did not print any longer paragraph, any opening of a section&#39;s text, or any paragraph&#39;s last word. I have not looked at which mode each of the four sections is written in. Earlier studies used BB00003 for letter recipes and stated numbers (<a href="../../letter-recipes/README/">letter-recipes</a>, <a href="../../article-rule/README/">article-rule</a>); none measured endings.</p>
+<h2>Question</h2>
+<p>Is the ending signature of the Five Modes a property of the Báb&#39;s modes in general, so that it can serve as a baseline for any reading of last letters? The Book of Names treats each divine name in four numbered sections. If its sections follow the order of the modes as in the Five Modes, verses, prayers and homilies, the signature predicts their usual last letters before they are seen.</p>
+<h2>Text and segmentation</h2>
+<ul>
+<li>Text: BB00003 as pinned in the Partial Inventory collection, split into paragraphs by the <a href="../../partial-inventory/inventory.py">inventory reader</a>.</li>
+<li>A <strong>name unit</strong> begins at a paragraph that starts with «[واحد». It runs to the next such marker or the end of the text.</li>
+<li>Within a unit, a <strong>section</strong> begins at a short paragraph (six words or fewer) whose first word, normalized with the project&#39;s <code>normalize</code> and with the article and marks kept as normalized, is one of the ordinals الاول/الأول/الاوّل, الثاني/الثانى/الثانی, الثالث, الرابع (in any spelling the normalizer folds to these). The ordinal gives the section number 1–4.</li>
+<li>Not measured: unit markers, section markers, headings (a paragraph of six words or fewer that starts with «بسم» or «بسْم»), and any paragraph before the first section of its unit.</li>
+<li>A unit enters the tests only if its sections are numbered 1, 2, 3, 4 in this order, each once. Other units are listed and excluded.</li>
+</ul>
+<h2>Measure</h2>
+<p>As in five-modes-rhyme: normalize, fold ة to ه and ى to ي, take the last letter of the last word. Paragraphs of one word or of fewer than 15 letters are dropped.</p>
+<ul>
+<li><strong>Modal letter</strong> of a section: its most common last letter. A section needs at least 3 retained paragraphs to have one. Where letters tie for first place, the section matches a prediction if the predicted letter is among them.</li>
+<li><strong>R</strong> of a section: the share of adjacent pairs of retained paragraphs whose last letters agree. A section needs at least 4 retained paragraphs (3 pairs).</li>
+</ul>
+<h2>Planned tests</h2>
+<p>Null for all three: within each eligible unit, the four sections&#39; lists of endings are permuted among the four positions, independently across units (100,000 shuffles, seed 20261216). One-sided p = (count of shuffles at least as extreme + 1) / (100,001). Each test is judged at <strong>α = .0167</strong> (Bonferroni over three).</p>
+<ol>
+<li><strong>The signature in the predicted order.</strong> Score M = the number of sections in positions 1, 2 and 3 whose modal letter is the predicted one: ن for 1, ك for 2, ه for 3. Hit if M is larger than chance gives. Position 4 has no prediction.</li>
+<li><strong>Position carries a signature, whatever the order.</strong> For each position, take the share of its eligible sections that have the most common modal letter at that position; S is the mean over the four positions. Hit if S is larger than chance gives. This test does not depend on which section holds which mode.</li>
+<li><strong>The first section rhymes most.</strong> Rank the four sections of each unit by R (1 = highest, ties averaged). Hit if the mean rank of section 1 is lower than chance gives.</li>
+</ol>
+<p>Units missing a modal letter or an R in any of their four sections are left out of the test concerned and counted.</p>
+<h2>Description, not tested</h2>
+<p>For each position: the distribution of modal letters, mean R, words per paragraph. A catalogue of units and sections. Which mode each section is written in will be judged from its opening words only after the tests have run, and reported as noticed afterwards.</p>
+<h2>What would count against the signature as a baseline</h2>
+<p>If test 2 misses, the four sections of the Book of Names do not have position-specific endings, and the Five Modes pattern is not a general property of the Báb&#39;s sections. If test 2 hits and test 1 misses, the sections differ but not in the order or letters the Five Modes predict, and an ending baseline has to be taken from the same work. If both hit, the Five Modes table can serve as a baseline for Arabic passages of the Báb whose mode is known.</p>
+<h2>Addendum, written after the first structure check and before any ending was printed or counted</h2>
+<p>The first run of <code>measure.py --structure</code> (which prints no endings) found 176 units, of which only 54 had sections 1–4 in order. To see why, I printed the first four words of every paragraph in seven excluded units (from ¶¶803, 1040, 2822, 3101, 3974, 4010 and 5047), and all words of paragraphs of twelve words or fewer. I did not print any paragraph&#39;s last word.</p>
+<p><strong>What this showed me about the modes, before the tests.</strong> In these units section 1 opens with «لا اله الا هو», «شهد الله» and «قل …», section 2 with «سبحانك اللهم», section 3 with «الحمد لله الذي قد …», and section 4 with «بسم الله الذي لا …» or «و ان …». So the order verses, prayers, homilies was seen before the test. Test 1 therefore no longer tests the order of the modes. It still tests what it was meant to carry over: whether those modes end in the letters the Five Modes predicts, ن, ك and ه. No ending has been seen. A unit such as ¶803, where the section-2 to 4 markers are missing, has prayers inside its &quot;section 1&quot;; it stays excluded.</p>
+<p><strong>Repairs to the segmentation, and nothing else:</strong></p>
+<ol>
+<li>A section marker may be a paragraph of up to eight words that contains an ordinal followed by «فی/في/فى» and the same ordinal, after the fold. This catches «و له اربع مراتب الأوّل فى الأوّل» (the text itself says each name has four ranks) and «و الرّابع فى الرّابع». The earlier rule (six words or fewer, first word an ordinal) still applies.</li>
+<li>The misspelling «الرّاربع» (¶75) counts as الرابع.</li>
+<li>If the first marker of a unit is 2, its section 1 is the paragraphs after the first heading «بسم …» that follows the unit marker, as at ¶1040, where the line «الباب الاول من الواحد الرابع …» stands in place of a marker.</li>
+<li>Paragraphs that begin with «[» inside a section (editorial notes such as «[در حاشیة این صفحه: …]») are not measured.</li>
+</ol>
+<p>A unit still enters the tests only if its sections are 1, 2, 3, 4 in order, each once. The tests, the measure, the thresholds and the seed are unchanged.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

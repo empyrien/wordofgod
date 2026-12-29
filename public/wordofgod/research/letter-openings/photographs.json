@@ -1,0 +1,138 @@
+{
+ "chapters read now": 87,
+ "results": {
+  "confirmed": 77,
+  "readers differ, looked at again": 3,
+  "corrected": 2,
+  "corrected, looked at again": 5
+ },
+ "both readers agree": {
+  "chapters_with_an_opening": 102,
+  "distinct_strings": 54,
+  "distinct_strings_with_alm_and_a_suffix": 25,
+  "chapters_divisible_by_19": {
+   "13": [
+    "طهسم",
+    114
+   ],
+   "16": [
+    "المق",
+    171
+   ],
+   "17": [
+    "المعرا",
+    342
+   ],
+   "27": [
+    "المق",
+    171
+   ],
+   "65": [
+    "المق",
+    171
+   ],
+   "105": [
+    "المعرا",
+    342
+   ]
+  },
+  "chapters_divisible_by_171": [
+   16,
+   17,
+   27,
+   65,
+   105
+  ],
+  "distinct_strings_divisible_by_171": [
+   "المعرا",
+   "المق"
+  ],
+  "all_strings": {
+   "divisible_by_171": 2,
+   "of": 54,
+   "expected": 0.4787,
+   "probability": 0.08296
+  },
+  "alm_and_a_suffix": {
+   "divisible_by_171": 2,
+   "of": 25,
+   "expected": 0.7916,
+   "probability": 0.1867
+  }
+ },
+ "with places looked at again": {
+  "chapters_with_an_opening": 104,
+  "distinct_strings": 53,
+  "distinct_strings_with_alm_and_a_suffix": 25,
+  "chapters_divisible_by_19": {
+   "13": [
+    "طهسم",
+    114
+   ],
+   "16": [
+    "المق",
+    171
+   ],
+   "17": [
+    "المعرا",
+    342
+   ],
+   "27": [
+    "المق",
+    171
+   ],
+   "65": [
+    "المق",
+    171
+   ],
+   "105": [
+    "المعرا",
+    342
+   ]
+  },
+  "chapters_divisible_by_171": [
+   16,
+   17,
+   27,
+   65,
+   105
+  ],
+  "distinct_strings_divisible_by_171": [
+   "المعرا",
+   "المق"
+  ],
+  "all_strings": {
+   "divisible_by_171": 2,
+   "of": 53,
+   "expected": 0.4814,
+   "probability": 0.08375
+  },
+  "alm_and_a_suffix": {
+   "divisible_by_171": 2,
+   "of": 25,
+   "expected": 0.7524,
+   "probability": 0.17257
+  }
+ },
+ "letters used": {
+  "ا": 85,
+  "ل": 72,
+  "م": 72,
+  "ط": 23,
+  "ه": 30,
+  "ع": 33,
+  "س": 11,
+  "ص": 23,
+  "ن": 4,
+  "غ": 2,
+  "ك": 14,
+  "ق": 5,
+  "ر": 19,
+  "ي": 11,
+  "ظ": 1,
+  "ح": 8,
+  "ف": 2,
+  "ب": 2,
+  "د": 1
+ }
+}
