@@ -1,23 +1,31 @@
 # Can we read what the rule produces?
 
-**When looking for previously unknown language, leave the words and the subject open.** Fix how to read, then ask whether the result makes sense in Arabic or Persian. A recognizable sentence can be a discovery even if no one anticipated a single word. A correct guess about a familiar formula can be useful even if it reveals no new text. Keep those two results separate.
+**The test is linguistic.** Can readers independently explain what the Arabic or Persian says, in the order recovered, without knowing the numbers behind it? A fragment can express a specific thought even if its beginning or end lies outside the selection.
 
 ## Before choosing an experiment
 
-**Can this procedure yield intelligible Arabic or Persian that we did not specify beforehand?** This is the standing decision rule for the search for new text. It applies when planning, delegating, resuming and choosing the next experiment.
+**What will readers see when the numbers are hidden?** Every proposal to recover new text must answer this question before anyone starts searching or assigns work. If the answer is only a table of values, a symmetry, a repeated word or a prediction score, redesign the proposal.
+
+| Proposed observation | How to treat it |
+|---|---|
+| Several totals are multiples of nineteen. The pattern is statistically significant. | A fact about the counts. It gives readers no words to interpret. |
+| A fixed rule selects words at specified positions. The words share a theme but have no grammatical connection. | A completed test with no connected reading. Keep the whole result. |
+| The words form part of a clause. Independent readers agree on who does what, including across a gap, without adding words. | A linguistic lead. Compare alternatives and test the unseen continuation before claiming more. |
+
+Numbers may determine what to read even when they look entirely ordinary. If you develop a rule by fitting it to a readable edit, that edit is an example used in design. **Test whether the rule carries the thought forward on material you kept unseen.** Never use the rarity of the numbers to rescue a reading that breaks down.
+
+## How to test a reading
 
 1. **Write down what the reader will receive.** Name the source units and the fixed procedure that will produce an uninterrupted sequence in the original script. Leave the words, subject and intended meaning open. If the only possible result is a score for guessing an existing word, name, order, missing line or translation, redesign the experiment.
 2. **Judge the sequence itself.** Before opening the output, say how you will test grammar and a specific connected meaning, including across newly joined words. Allow a fragment with open edges. Keep the original order and all the awkward words. Reserve the next stretch and apply the same rule without repairs.
 3. **Give chance the same opportunities.** Blind readers to origin and conditions. Compare against reordered versions of the same words, matched alternative selections and genuine prose. Preserve every attempt and account for selection. Check quotations, common formulas and copied spans before calling a reading new.
-4. **Report the language first.** State what, if anything, could be read, how far it continued and how the controls did. If nothing held together, record the failure and choose a different extraction or a justified replication. Never replace a failed reading with a successful word prediction.
+4. **Report the language first.** State what, if anything, could be read, how far it continued and how the controls did. If nothing held together, record where the sense broke. Keep any numerical observations or successful word predictions separate from that outcome.
 
 A known answer can check a reader, transcription or tool. Label that check **calibration**, state what it checks and return to the planned extraction. It earns no credit toward discovering a passage. A separately requested prediction or documentary study can stand on its own. Evidence of readable language, unfamiliar wording, a new idea, intent and religious authority are separate questions.
 
 **Plan in one sentence.** “We will use ___ to extract ___ in order, keep ___ unseen, compare it blindly with ___, and stop if ___.” If a collaborator is reading blind, send only the shuffled packet and neutral scoring instructions.
 
 ## What does it say?
-
-For the search for new guidance, prioritize experiments that can actually produce a passage. A perfect symmetry in numbers, words or shapes can be studied as composition. By itself it tells us nothing about the content of a proposed message. Pursue such a clue here only when it specifies how to read.
 
 In a progress report, say whether any connected thought emerged. If it did, show the original words, a literal reading, what is being asserted or asked, where the sense breaks down, and what happened on the next stretch. If readers supplied the thought from context, or the method recovered an existing quotation, say so. Test whether the **idea** is new separately from whether the **wording** is new. Neither finding would by itself establish religious authority.
 
@@ -77,6 +85,7 @@ Present candidates and comparisons together in random order without showing thei
 | Source and motivation | Passage, edition, revision, exposures and justification |
 | Frozen rule | Link to plan, all variants, boundaries, exclusions, unit of inference |
 | Output | Full stream or reproducible file, coordinates, uncertain characters, unchanged order |
+| Linguistic result | Literal sense, grammatical links across joins, where the sense fails, or an explicit finding of no connected reading |
 | Blind assessment | Shuffled packet, reader type, readings before unmasking, disagreements |
 | Comparisons | Positive examples, same-word permutations, matched alternatives, trial counts and results |
 | Follow-up | Nearest attested reading, ordinary sources, unused continuation, replication and limits |

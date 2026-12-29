@@ -1,12 +1,12 @@
 # Contributing to Word of God
 
-**Searching for new text?** [Extract a passage and judge what it says](READING.md#before-choosing-an-experiment). Keep the words and subject open. Predicting familiar wording is useful only as a separate calibration in this search.
+**The goal is linguistic.** Can a reproducible rule recover a previously unknown, connected thought in the original Arabic or Persian of the Báb or Bahá’u’lláh? We have documented structures and recovered some attested readings. No result has established a hidden message.
 
-We study how letters, numbers and visual arrangements work in the Arabic and Persian Writings of the Báb and Bahá’u’lláh. **Can a rule supported by the text recover a previously unknown, intelligible passage in its original order?** So far we have documented deliberate structures and recovered some attested readings. No result has established a hidden message.
+**Before planning or delegating a search**, say what sequence a reader will receive with the counts and scores hidden. A proposal that ends with an unusual number, symmetry or prediction of familiar wording needs a different question. [Check the three examples in the reading protocol](READING.md#before-choosing-an-experiment).
 
 [Ranked findings](research/landscape/README.md) · [One line per series](research/landscape/map.md) · [Plans](research/landscape/plans.md) · [Reading protocol](READING.md) · [What counts as a breakthrough](research/continuation/README.md#threshold-for-a-major-breakthrough)
 
-Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
+Use numbers or other features when they determine or test a reading. The inputs may look ordinary. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
 **From a readable edit to its numbers.** [Trace a choice of words into the Báb’s Writings](research/selection-patterns/README.md), compare [all five ways to move one cut](research/selection-patterns/placements.md), or [make the interactive guide and unscored reading sheets](research/selection-patterns/replay.md#read-it-yourself). The first question is whether the numbers distinguish a good reading. The next is whether they keep it going.
 
@@ -76,7 +76,7 @@ For other studies, start in their own README. [Source guide](research/partial-in
 
 ## Choose one contribution
 
-For the main search, start with extraction. The other tasks below support replication and source verification. Keep them separate from evidence of a new reading.
+For the main search, choose a procedure that yields text for readers. The other tasks below support replication and source verification. Keep those results separate from evidence of a new reading.
 
 | If you can… | Start here | What to deliver |
 |---|---|---|

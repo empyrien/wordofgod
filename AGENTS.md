@@ -1,6 +1,18 @@
 # Word of God research
 
-**Standing rule for the search for new text.** Extract first. Do not make predicting known words the objective, the success measure or the default next experiment. Would the study still produce a passage for readers to judge if there were no answer key? If not, redesign it before proceeding. Use word prediction only as a separately labelled calibration or when specifically requested. After calibration return to extraction. Apply this rule to collaborators and handoffs. [Full protocol](READING.md#before-choosing-an-experiment)
+## The goal is linguistic
+
+The search for new text aims to recover **a connected thought in Arabic or Persian**. The words may form part of a longer sentence. A reader should be able to explain how they fit together in the order recovered and what they mean.
+
+**Before choosing, resuming or delegating a study, ask what a reader could read with the calculations, diagrams and scores hidden.** If there is no sequence of original words or letters to read, stop and redesign the proposal. Do not send an agent to find numerical patterns first.
+
+- Numbers, abjad, geometry and repetition may specify how to select or order text. No visible pattern is required. Rank leads by how clearly and how far the words convey meaning. An exact or statistically significant numerical match cannot establish a reading.
+- Leave the subject and wording open. Predicting familiar words belongs only in a separately labelled calibration or an explicitly requested study. It cannot substitute for extraction.
+- Carry this rule into every research brief and handoff. A supporting calculation should name the reading it tests. Keep blind readers unaware of the proposed interpretation and the numerical evidence.
+
+[Apply the reading protocol](READING.md#before-choosing-an-experiment) before opening the results. If the words fail to connect, report that failure first. Keep observations about composition, transcription and arithmetic separate.
+
+## Working in this repository
 
 **Contributing research?** [Start here](START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
@@ -8,10 +20,6 @@ For an existing checkout on `main`, run `git fetch origin refs/heads/research/or
 
 Run `python3 -B scripts/check_research.py` from the root for an offline check. Search `python3 -B scripts/find_studies.py` with the catalogue ID or method before choosing inputs. Check open pull requests and the [plan index](research/landscape/plans.md) for previous exposure. Label replications, retain earlier rows and record stopped attempts.
 
-**When the aim is new guidance, lead with what the words say.** Give priority to experiments that can produce a passage. A symmetry, repetition or numerical coincidence alone does not advance this claim. Pursue a structural clue here only if it specifies a testable way to read. Report plainly when no connected thought emerged.
-
-**Search from a procedure to its output.** Give methods that start with ordinary-looking numbers or text a fair test even when neither source shows a pattern. Try distinct approaches across the project. No particular method, number, pair of authors or expected message is required. A recurrence, a striking sum or a rule fitted to a phrase already seen can motivate an experiment. Record it as exploration and test the unchanged procedure on unused material before claiming a new reading.
-
-When searching for additional Arabic or Persian text, use the [standing reading protocol](READING.md). Fix the extraction rule and comparisons before examining the output. Leave its words, order of ideas and subject open. Test whether the original sequence conveys an intelligible thought, including a fragment of a longer sentence. Preserve the complete result and source positions. Compare blinded readings with shuffled words, matched alternatives and genuine prose. Record exact predictions about familiar wording separately.
+Fix the procedure, comparisons and stopping point in advance. Preserve the whole output and source positions. Compare blinded readings with shuffled words, matched alternatives and genuine prose. Apply the same rule to an unseen continuation without repairs. If an appealing passage suggested the rule, record that exploration and keep it out of confirmation.
 
 When a result comes close, check available manuscripts, editions or parallels for small differences. Record the original score and every attested reading. Distinguish a readable result from evidence for novelty, intentional encoding or authorship. Follow [CONTRIBUTING.md](CONTRIBUTING.md) for the research record.
