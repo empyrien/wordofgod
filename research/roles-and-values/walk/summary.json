@@ -1,0 +1,352 @@
+{
+  "comparisons": {
+    "BB_opposite_1": {
+      "losses": 143,
+      "p": 0.5939465623786032,
+      "ties": 13,
+      "wins": 140
+    },
+    "BB_opposite_7": {
+      "losses": 145,
+      "p": 0.6388243158363641,
+      "ties": 11,
+      "wins": 140
+    },
+    "BB_ordinary_1": {
+      "losses": 287,
+      "p": 1.0,
+      "ties": 0,
+      "wins": 9
+    },
+    "BB_ordinary_7": {
+      "losses": 256,
+      "p": 1.0,
+      "ties": 0,
+      "wins": 40
+    },
+    "BB_remapped_1": {
+      "losses": 153,
+      "p": 0.7575880432992066,
+      "ties": 1,
+      "wins": 142
+    },
+    "BB_remapped_7": {
+      "losses": 162,
+      "p": 0.9769686557161292,
+      "ties": 5,
+      "wins": 129
+    },
+    "BB_shuffle_1": {
+      "losses": 168,
+      "p": 0.9939907067743877,
+      "ties": 2,
+      "wins": 126
+    },
+    "BB_shuffle_7": {
+      "losses": 149,
+      "p": 0.7013849618191782,
+      "ties": 6,
+      "wins": 141
+    },
+    "BH_opposite_1": {
+      "losses": 113,
+      "p": 0.9867222284048076,
+      "ties": 0,
+      "wins": 83
+    },
+    "BH_opposite_7": {
+      "losses": 105,
+      "p": 0.8740888020631254,
+      "ties": 1,
+      "wins": 90
+    },
+    "BH_ordinary_1": {
+      "losses": 185,
+      "p": 1.0,
+      "ties": 0,
+      "wins": 11
+    },
+    "BH_ordinary_7": {
+      "losses": 181,
+      "p": 1.0,
+      "ties": 0,
+      "wins": 15
+    },
+    "BH_remapped_1": {
+      "losses": 116,
+      "p": 0.9959714314357238,
+      "ties": 0,
+      "wins": 80
+    },
+    "BH_remapped_7": {
+      "losses": 100,
+      "p": 0.639457562620057,
+      "ties": 0,
+      "wins": 96
+    },
+    "BH_shuffle_1": {
+      "losses": 107,
+      "p": 0.9127089178669592,
+      "ties": 0,
+      "wins": 89
+    },
+    "BH_shuffle_7": {
+      "losses": 98,
+      "p": 0.5569191074348023,
+      "ties": 1,
+      "wins": 97
+    }
+  },
+  "counts": {
+    "BB_exchanged": {
+      "eighteen": 3,
+      "kept": 3,
+      "known": 5,
+      "matched": 4,
+      "n": 579,
+      "requestedN": 195,
+      "requestedV": 93,
+      "requests": 288,
+      "six": 14,
+      "twelve": 3
+    },
+    "BB_nine": {
+      "eighteen": 7,
+      "kept": 8,
+      "known": 13,
+      "matched": 7,
+      "n": 579,
+      "requestedN": 274,
+      "requestedV": 203,
+      "requests": 477,
+      "six": 23,
+      "twelve": 8
+    },
+    "BB_nineteen": {
+      "eighteen": 7,
+      "kept": 11,
+      "known": 18,
+      "matched": 13,
+      "n": 579,
+      "requestedN": 472,
+      "requestedV": 181,
+      "requests": 653,
+      "six": 26,
+      "twelve": 11
+    },
+    "BB_opposite": {
+      "eighteen": 244,
+      "kept": 296,
+      "known": 334,
+      "matched": 214,
+      "n": 579,
+      "requestedN": 3915,
+      "requestedV": 2924,
+      "requests": 6839,
+      "six": 503,
+      "twelve": 336
+    },
+    "BB_ordinary": {
+      "eighteen": 574,
+      "kept": 296,
+      "known": 362,
+      "matched": 234,
+      "n": 579,
+      "requestedN": 5579,
+      "requestedV": 4246,
+      "requests": 9825,
+      "six": 579,
+      "twelve": 578
+    },
+    "BB_rank": {
+      "eighteen": 246,
+      "kept": 296,
+      "known": 373,
+      "matched": 198,
+      "n": 579,
+      "requestedN": 3888,
+      "requestedV": 2990,
+      "requests": 6878,
+      "six": 497,
+      "twelve": 345
+    },
+    "BB_remapped": {
+      "eighteen": 214,
+      "kept": 296,
+      "known": 347,
+      "matched": 233,
+      "n": 579,
+      "requestedN": 3709,
+      "requestedV": 2828,
+      "requests": 6537,
+      "six": 492,
+      "twelve": 316
+    },
+    "BB_selected": {
+      "eighteen": 3,
+      "kept": 6,
+      "known": 5,
+      "matched": 3,
+      "n": 579,
+      "requestedN": 286,
+      "requestedV": 94,
+      "requests": 380,
+      "six": 16,
+      "twelve": 6
+    },
+    "BB_shuffle": {
+      "eighteen": 246,
+      "kept": 296,
+      "known": 373,
+      "matched": 204,
+      "n": 579,
+      "requestedN": 3873,
+      "requestedV": 3005,
+      "requests": 6878,
+      "six": 497,
+      "twelve": 345
+    },
+    "BH_exchanged": {
+      "eighteen": 1,
+      "kept": 2,
+      "known": 6,
+      "matched": 3,
+      "n": 3189,
+      "requestedN": 156,
+      "requestedV": 291,
+      "requests": 447,
+      "six": 5,
+      "twelve": 2
+    },
+    "BH_nine": {
+      "eighteen": 1,
+      "kept": 2,
+      "known": 35,
+      "matched": 17,
+      "n": 3189,
+      "requestedN": 353,
+      "requestedV": 213,
+      "requests": 566,
+      "six": 7,
+      "twelve": 2
+    },
+    "BH_nineteen": {
+      "eighteen": 1,
+      "kept": 2,
+      "known": 21,
+      "matched": 16,
+      "n": 3189,
+      "requestedN": 468,
+      "requestedV": 145,
+      "requests": 613,
+      "six": 9,
+      "twelve": 2
+    },
+    "BH_opposite": {
+      "eighteen": 130,
+      "kept": 196,
+      "known": 590,
+      "matched": 365,
+      "n": 3189,
+      "requestedN": 9899,
+      "requestedV": 7284,
+      "requests": 17183,
+      "six": 1533,
+      "twelve": 282
+    },
+    "BH_ordinary": {
+      "eighteen": 3170,
+      "kept": 196,
+      "known": 2122,
+      "matched": 1567,
+      "n": 3189,
+      "requestedN": 31459,
+      "requestedV": 22661,
+      "requests": 54120,
+      "six": 3188,
+      "twelve": 3184
+    },
+    "BH_rank": {
+      "eighteen": 137,
+      "kept": 196,
+      "known": 583,
+      "matched": 306,
+      "n": 3189,
+      "requestedN": 10100,
+      "requestedV": 6943,
+      "requests": 17043,
+      "six": 1505,
+      "twelve": 286
+    },
+    "BH_remapped": {
+      "eighteen": 105,
+      "kept": 196,
+      "known": 519,
+      "matched": 328,
+      "n": 3189,
+      "requestedN": 8968,
+      "requestedV": 6846,
+      "requests": 15814,
+      "six": 1367,
+      "twelve": 237
+    },
+    "BH_selected": {
+      "eighteen": 0,
+      "kept": 2,
+      "known": 7,
+      "matched": 4,
+      "n": 3189,
+      "requestedN": 448,
+      "requestedV": 71,
+      "requests": 519,
+      "six": 4,
+      "twelve": 2
+    },
+    "BH_shuffle": {
+      "eighteen": 137,
+      "kept": 196,
+      "known": 583,
+      "matched": 334,
+      "n": 3189,
+      "requestedN": 9963,
+      "requestedV": 7080,
+      "requests": 17043,
+      "six": 1505,
+      "twelve": 286
+    }
+  },
+  "preferences": {
+    "BB_ar": {
+      "NN": 36125,
+      "NV": 704,
+      "VN": 11326,
+      "VV": 5259,
+      "available": 1330473,
+      "known": 780080
+    },
+    "BB_fa": {
+      "NN": 955,
+      "NV": 96,
+      "VN": 235,
+      "VV": 245,
+      "available": 19450,
+      "known": 15884
+    },
+    "BH_ar": {
+      "NN": 12785,
+      "NV": 426,
+      "VN": 2364,
+      "VV": 2509,
+      "available": 602992,
+      "known": 354415
+    },
+    "BH_fa": {
+      "NN": 9353,
+      "NV": 617,
+      "VN": 2067,
+      "VV": 1123,
+      "available": 228031,
+      "known": 190641
+    }
+  }
+}

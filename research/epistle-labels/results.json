@@ -1,0 +1,611 @@
+{
+  "outcome": "candidates_need_reading",
+  "note": "Counts of labels made from nearby words. Nothing here has been read.",
+  "self_check": {
+    "sentences": 20,
+    "failed": [],
+    "spelling_clashes": []
+  },
+  "calibration": {
+    "status": "recovered",
+    "hits": [
+      {
+        "pin": "BH00383",
+        "paragraph": 6,
+        "word": 59,
+        "label": "defined_against",
+        "cues": [
+          "same",
+          "volume"
+        ]
+      }
+    ]
+  },
+  "input": {
+    "records_listed": 23220,
+    "records_with_text": 23210,
+    "pins_not_listed": 0,
+    "paragraphs": 148545,
+    "words": 8259678,
+    "unreadable_rows": 0,
+    "paragraphs_held_back": 9,
+    "ambiguous_spellings_left_out": {
+      "khutba": 60,
+      "kitab": 3306,
+      "sura": 102
+    }
+  },
+  "cross_check": {
+    "status": "compared",
+    "records_compared": 23219,
+    "records_not_compared": 1,
+    "records_with_different_length": 0,
+    "records_with_different_sahifa_count": 0,
+    "sahifa_in_index_copy": 1290,
+    "sahifa_in_written_copy": 1290
+  },
+  "sahifa_tokens": {
+    "BB": 230,
+    "BH": 851,
+    "AB": 209
+  },
+  "sahifa_passages": {
+    "counted_classes": {
+      "BB": 4,
+      "BH": 0,
+      "AB": 0
+    },
+    "defined_against": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0
+    },
+    "titled_against": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0
+    },
+    "paired": {
+      "BB": 4,
+      "BH": 1,
+      "AB": 1
+    },
+    "composed": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0
+    }
+  },
+  "self_names": [
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "risala",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "sura",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 1
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "khutba",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 1
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "waraqa",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "kitab",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 21
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "lawh",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 2
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "tawqi",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 2
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "mushaf",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BB",
+      "other": "nama",
+      "sahifa_only": 3,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "risala",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "sura",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 16
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "khutba",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "waraqa",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 32
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "kitab",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 533
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "lawh",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 360
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "tawqi",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "mushaf",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "opening",
+      "panel": "BH",
+      "other": "nama",
+      "sahifa_only": 0,
+      "both": 0,
+      "other_only": 4
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "risala",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 1
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "sura",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 7
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "khutba",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 4
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "waraqa",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 10
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "kitab",
+      "sahifa_only": 4,
+      "both": 1,
+      "other_only": 55
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "lawh",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 7
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "tawqi",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 2
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "mushaf",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BB",
+      "other": "nama",
+      "sahifa_only": 5,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "risala",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 3
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "sura",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 16
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "khutba",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "waraqa",
+      "sahifa_only": 0,
+      "both": 1,
+      "other_only": 84
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "kitab",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 863
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "lawh",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 1361
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "tawqi",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 5
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "mushaf",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 0
+    },
+    {
+      "scope": "anywhere",
+      "panel": "BH",
+      "other": "nama",
+      "sahifa_only": 1,
+      "both": 0,
+      "other_only": 35
+    }
+  ],
+  "one_draw_per_family": [
+    {
+      "panel": "BB",
+      "other": "risala",
+      "primary": true,
+      "families_with_both_nouns": 7,
+      "both_specific": 0,
+      "only_sahifa_specific": 1,
+      "only_other_specific": 0,
+      "neither": 6,
+      "exact_p_unadjusted": 1.0
+    },
+    {
+      "panel": "BB",
+      "other": "sura",
+      "primary": false,
+      "families_with_both_nouns": 24,
+      "both_specific": 0,
+      "only_sahifa_specific": 3,
+      "only_other_specific": 5,
+      "neither": 16,
+      "exact_p_unadjusted": 0.7266
+    },
+    {
+      "panel": "BB",
+      "other": "khutba",
+      "primary": false,
+      "families_with_both_nouns": 15,
+      "both_specific": 0,
+      "only_sahifa_specific": 1,
+      "only_other_specific": 2,
+      "neither": 12,
+      "exact_p_unadjusted": 1.0
+    },
+    {
+      "panel": "BB",
+      "other": "waraqa",
+      "primary": false,
+      "families_with_both_nouns": 25,
+      "both_specific": 1,
+      "only_sahifa_specific": 3,
+      "only_other_specific": 1,
+      "neither": 20,
+      "exact_p_unadjusted": 0.625
+    },
+    {
+      "panel": "BB",
+      "other": "kitab",
+      "primary": false,
+      "families_with_both_nouns": 39,
+      "both_specific": 1,
+      "only_sahifa_specific": 6,
+      "only_other_specific": 2,
+      "neither": 30,
+      "exact_p_unadjusted": 0.2891
+    },
+    {
+      "panel": "BB",
+      "other": "lawh",
+      "primary": false,
+      "families_with_both_nouns": 19,
+      "both_specific": 0,
+      "only_sahifa_specific": 5,
+      "only_other_specific": 1,
+      "neither": 13,
+      "exact_p_unadjusted": 0.2188
+    },
+    {
+      "panel": "BB",
+      "other": "tawqi",
+      "primary": false,
+      "families_with_both_nouns": 3,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 1,
+      "neither": 2,
+      "exact_p_unadjusted": 1.0
+    },
+    {
+      "panel": "BB",
+      "other": "mushaf",
+      "primary": false,
+      "families_with_both_nouns": 3,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 0,
+      "neither": 3,
+      "exact_p_unadjusted": null
+    },
+    {
+      "panel": "BB",
+      "other": "nama",
+      "primary": false,
+      "families_with_both_nouns": 1,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 0,
+      "neither": 1,
+      "exact_p_unadjusted": null
+    },
+    {
+      "panel": "BH",
+      "other": "risala",
+      "primary": true,
+      "families_with_both_nouns": 3,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 1,
+      "neither": 2,
+      "exact_p_unadjusted": 1.0
+    },
+    {
+      "panel": "BH",
+      "other": "sura",
+      "primary": false,
+      "families_with_both_nouns": 4,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 3,
+      "neither": 1,
+      "exact_p_unadjusted": 0.25
+    },
+    {
+      "panel": "BH",
+      "other": "khutba",
+      "primary": false,
+      "families_with_both_nouns": 1,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 0,
+      "neither": 1,
+      "exact_p_unadjusted": null
+    },
+    {
+      "panel": "BH",
+      "other": "waraqa",
+      "primary": false,
+      "families_with_both_nouns": 63,
+      "both_specific": 0,
+      "only_sahifa_specific": 1,
+      "only_other_specific": 8,
+      "neither": 54,
+      "exact_p_unadjusted": 0.0391
+    },
+    {
+      "panel": "BH",
+      "other": "kitab",
+      "primary": false,
+      "families_with_both_nouns": 205,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 7,
+      "neither": 198,
+      "exact_p_unadjusted": 0.0156
+    },
+    {
+      "panel": "BH",
+      "other": "lawh",
+      "primary": false,
+      "families_with_both_nouns": 144,
+      "both_specific": 0,
+      "only_sahifa_specific": 1,
+      "only_other_specific": 40,
+      "neither": 103,
+      "exact_p_unadjusted": 0.0
+    },
+    {
+      "panel": "BH",
+      "other": "tawqi",
+      "primary": false,
+      "families_with_both_nouns": 2,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 0,
+      "neither": 2,
+      "exact_p_unadjusted": null
+    },
+    {
+      "panel": "BH",
+      "other": "mushaf",
+      "primary": false,
+      "families_with_both_nouns": 0,
+      "both_specific": 0,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 0,
+      "neither": 0,
+      "exact_p_unadjusted": null
+    },
+    {
+      "panel": "BH",
+      "other": "nama",
+      "primary": false,
+      "families_with_both_nouns": 31,
+      "both_specific": 1,
+      "only_sahifa_specific": 0,
+      "only_other_specific": 5,
+      "neither": 25,
+      "exact_p_unadjusted": 0.0625
+    }
+  ],
+  "packets": {
+    "first": {
+      "items": 14,
+      "sahifa_items": 8,
+      "sahifa_left_out": 0,
+      "matching": {
+        "match_1": 4,
+        "match_3": 2,
+        "unmatched": 2
+      },
+      "items_scored_for_guess": 12,
+      "least_correct_for_5_percent": 10
+    },
+    "reserved": {
+      "items": 2,
+      "sahifa_items": 1,
+      "sahifa_left_out": 0,
+      "matching": {
+        "match_1": 1
+      },
+      "items_scored_for_guess": 2,
+      "least_correct_for_5_percent": null
+    }
+  },
+  "settings": {
+    "seed": "sahifa-1",
+    "known": [
+      "BH00383"
+    ],
+    "held": [
+      "BB00373"
+    ],
+    "reserved_split": 4,
+    "near": 6,
+    "partner": 12,
+    "window": 25,
+    "opening": 60,
+    "shared": 6,
+    "formula": 4,
+    "cap": 80,
+    "short": 8
+  }
+}

@@ -1,0 +1,106 @@
+{
+ "cards_built": 36,
+ "cards_dropped": [],
+ "cards_per_arm": {
+  "ABJAD": 6,
+  "FACE": 6,
+  "PLAIN": 6,
+  "PLANT": 6,
+  "STEPS": 6,
+  "WORDS": 6
+ },
+ "census": {
+  "eligible_records": 17983,
+  "excluded_homograph_tokens": 9699,
+  "instruction_tokens": 7082,
+  "records_with_any_instruction": 2390,
+  "skipped_tokens": 5283094
+ },
+ "deck_sizes": {
+  "A": 18,
+  "B": 18
+ },
+ "eligible_records": 17983,
+ "fixed_threshold": {
+  "cont": 3,
+  "need": 9,
+  "open": 6
+ },
+ "instruction_lexicon_size": 75,
+ "insufficient_to_fill_quota": false,
+ "note": "counts only; no passage text; no result is claimed here",
+ "plant_draws_by_panel": {
+  "AB": {
+   "available": 9551,
+   "drawn": 2
+  },
+  "BB": {
+   "available": 577,
+   "drawn": 2
+  },
+  "BH": {
+   "available": 7842,
+   "drawn": 2
+  }
+ },
+ "plants_per_panel": 2,
+ "quota": {
+  "AB": 2,
+  "BB": 2,
+  "BH": 2
+ },
+ "receiving_coverage_face_landings_by_panel": {
+  "AB": 18,
+  "BB": 18,
+  "BH": 18
+ },
+ "rule_version": "clean-number-facevalue-v2",
+ "seeds": {
+  "deck": "pilot-deck-v2/{deck}/{i}",
+  "plain": "pilot-plain-v2/{pin}",
+  "plant": "pilot-plant-v2/{pin}",
+  "steps": "pilot-steps-v2/{pin}",
+  "words": "pilot-words-v2/{pin}/{open|cont}"
+ },
+ "source_draws_by_panel": {
+  "AB": {
+   "available": 26,
+   "drawn": 2,
+   "quota": 2,
+   "shortfall": 0
+  },
+  "BB": {
+   "available": 44,
+   "drawn": 2,
+   "quota": 2,
+   "shortfall": 0
+  },
+  "BH": {
+   "available": 16,
+   "drawn": 2,
+   "quota": 2,
+   "shortfall": 0
+  }
+ },
+ "supplying_coverage_by_panel": {
+  "AB": {
+   "candidates": 26,
+   "eligible": 9557,
+   "with_any": 1681,
+   "with_ge_need": 26
+  },
+  "BB": {
+   "candidates": 44,
+   "eligible": 579,
+   "with_any": 221,
+   "with_ge_need": 44
+  },
+  "BH": {
+   "candidates": 16,
+   "eligible": 7847,
+   "with_any": 488,
+   "with_ge_need": 16
+  }
+ },
+ "tape_tokens": 5299875
+}

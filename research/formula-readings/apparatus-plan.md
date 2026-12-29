@@ -1,0 +1,7 @@
+# How often could editorial matter move the reading?
+
+The five speech failures exposed two different problems in the inventory inputs. In the raw BH00405 the bracketed spellings رؤوسهم and بأکاليل are explicitly marked alternatives. In BH08566 a visible space in the form [ ... ] is an explicit gap. The prepared words omit the editorial punctuation, which conceals the gap and counts both readings of an alternative. No source change is implied.
+
+Before rerunning any language score, measure these two kinds of marks across the original snapshot, with counts by author. Use the known star-in-parentheses form, the mirror form if found separately, and bracketed ellipsis. Separate unclosed and multiline marks. Show the affected family and work counts in the complete set, the 690 introductions, and the two experiments that use numerical successors and parallel insertion sites. Distinguish membership anywhere in a work from an actual change to a selection. Quantify what changes if just properly marked in-line star-parentheses are omitted. Never make up the words in an ellipsis.
+
+The first pass with the [relay](relay-plan.md) will use the exact planned inputs, without silent corrections. Repeat any positive result after (i) omitting these explicit variant strings and excluding any paragraphs with ellipses, and (ii) excluding entire affected works. Do not promote a result that shows up only after a change, or say that a negative is robust until it is rechecked. If the source preparation is ambiguous, checks are sensitivity tests, not restorations.

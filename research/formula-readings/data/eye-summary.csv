@@ -1,0 +1,10 @@
+team,panel,n,with_site,calls,both,exact,hit,expected,tail
+first,omit,16,16,13,10,10,12,1.37322654,6.246850882812833e-12
+first,intact,16,0,4,2,0,0,0.0,
+first,test,49,0,12,8,0,0,0.0,
+second,omit,16,16,10,10,9,9,0.96103004,2.6626832031945934e-09
+second,intact,16,0,4,2,0,0,0.0,
+second,test,49,0,13,8,0,0,0.0,
+joint,omit,16,16,10,10,8,9,0.96103004,2.6626832031945934e-09
+joint,intact,16,0,2,2,0,0,0.0,
+joint,test,49,0,8,8,0,0,0.0,

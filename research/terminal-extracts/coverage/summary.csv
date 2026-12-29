@@ -1,0 +1,165 @@
+section,item,value
+check,records_csv_rows,23220
+check,records_tsv_rows,23220
+check,records_where_the_two_files_differ,0
+check,words,8260110
+check,word_ids_missing_from_index,0
+check,families_whose_split_is_not_the_expected_hash,0
+check,records_whose_panel_is_not_their_prefix,0
+check,written_words_in_forms,8260110
+check,paragraphs_of_different_length_in_forms,0
+example,"BB00060 main, first and largest panel",BB BH BH
+example,BB00060 records by panel,BB:4 BH:23
+labels,families,22942
+labels,families_with_several_records,173
+labels,mixed_panel_families,2
+labels,mixed_panel_families_with_text_in_both,2
+labels,words_in_mixed_panel_families,174363
+labels,main_id_is_not_a_record,0
+labels,main_record_has_no_text,9
+labels,first_record_label_differs_from_main,1
+labels,largest_panel_differs_from_main,2
+labels,non_main_records,278
+labels,words_in_non_main_records,273785
+labels,non_main_records_in_test_splits,111
+labels,words_in_non_main_records_in_test_splits,46599
+labels,records_labelled_unlike_main,24
+labels,words_in_records_labelled_unlike_main,170726
+labels,mixed_panel_families_in_split_0,1
+labels,mixed_panel_families_in_split_2,1
+labels,AB_records,10908
+labels,AB_families,10908
+labels,BB_records,651
+labels,BB_families,617
+labels,BH_records,11661
+labels,BH_families,11419
+check,exact_passages_that_differ_on_rereading,0
+check,near_occurrence_cap_used,24
+check,near_pairs_of_places_at_most,1172552
+check,near_seeds_left_out_by_cap,584
+exact_passages,rows,1957
+exact_passages,longest_in_words,783
+exact_passages,family_pairs_listed,951
+exact_passages,family_pairs_listed_across_splits,753
+exact_passages,family_pairs_listed_across_panels,134
+exact_passages,family_pairs_listed_test_with_reference,462
+exact_passages,family_pairs_listed_both_in_reference,331
+near_passages,rows,1202
+near_passages,longest_in_words,682
+near_passages,family_pairs_listed,673
+near_passages,family_pairs_listed_across_splits,544
+near_passages,family_pairs_listed_across_panels,136
+near_passages,family_pairs_listed_test_with_reference,330
+near_passages,family_pairs_listed_both_in_reference,240
+groups_by_exact,groups,140
+groups_by_exact,groups_across_splits,119
+groups_by_exact,families_in_groups,747
+groups_by_exact,largest_group_families,398
+groups_by_exact,largest_group_words,2037561
+groups_by_exact_or_near,groups,164
+groups_by_exact_or_near,groups_across_splits,138
+groups_by_exact_or_near,families_in_groups,895
+groups_by_exact_or_near,largest_group_families,504
+groups_by_exact_or_near,largest_group_words,2248364
+test_splits BB+BH,words,2655073
+test_splits BB+BH,words_exact_any,39971
+test_splits BB+BH,families_exact_any,227
+test_splits BB+BH,words_exact_other_split,34754
+test_splits BB+BH,families_exact_other_split,206
+test_splits BB+BH,words_exact_same_panel,32504
+test_splits BB+BH,families_exact_same_panel,189
+test_splits BB+BH,words_exact_cross_panel,2541
+test_splits BB+BH,families_exact_cross_panel,33
+test_splits BB+BH,words_exact_reference,32231
+test_splits BB+BH,families_exact_reference,190
+test_splits BB+BH,words_either_any,49839
+test_splits BB+BH,families_either_any,277
+test_splits BB+BH,words_either_other_split,44149
+test_splits BB+BH,families_either_other_split,253
+test_splits BB+BH,words_either_same_panel,40825
+test_splits BB+BH,families_either_same_panel,234
+test_splits BB+BH,words_either_cross_panel,3887
+test_splits BB+BH,families_either_cross_panel,45
+test_splits BB+BH,words_either_reference,40062
+test_splits BB+BH,families_either_reference,229
+test_splits AB,words,796051
+test_splits AB,words_exact_any,3910
+test_splits AB,families_exact_any,56
+test_splits AB,words_exact_other_split,2576
+test_splits AB,families_exact_other_split,47
+test_splits AB,words_exact_same_panel,1625
+test_splits AB,families_exact_same_panel,40
+test_splits AB,words_exact_cross_panel,1123
+test_splits AB,families_exact_cross_panel,16
+test_splits AB,words_exact_reference,2184
+test_splits AB,families_exact_reference,44
+test_splits AB,words_either_any,5906
+test_splits AB,families_either_any,75
+test_splits AB,words_either_other_split,4031
+test_splits AB,families_either_other_split,62
+test_splits AB,words_either_same_panel,2779
+test_splits AB,families_either_same_panel,52
+test_splits AB,words_either_cross_panel,1610
+test_splits AB,families_either_cross_panel,19
+test_splits AB,words_either_reference,3167
+test_splits AB,families_either_reference,58
+known_link,TERMINAL BB00652 BB00195,chain
+known_link,TERMINAL BB00674 BB00461,not found
+known_link,INITIAL BH04458 BB00381,exact+chain
+known_link,INTERIOR BB00525 BB00080,exact+chain
+known_link,INTERIOR BB00554 BH00011,exact+chain
+known_link,INTERIOR BB00569 BB00651,not found
+known_link,INTERIOR BB00575 BB00506,not found
+known_link,INTERIOR BH06088 BH00703,not found
+known_link,INTERIOR BH09205 BH00254,exact+chain
+known_link,INTERIOR BH10130 BH00004,chain
+known_link,INTERIOR BH10879 BH01913,not found
+known_link,INTERIOR BH11123 BB00659,not found
+known_link,INTERIOR BH11395 BH00528,not found
+known_link,CITED BH03905 BH01110,exact+chain
+known_link,CITED BH06826 BH00816,chain
+known_link,CITED BH08455 BH00263,not found
+known_link,COMMON BB00603 BB00003,not found
+known_link,COMMON BB00603 BB00243,not found
+known_link,COMMON BB00603 BB00361,not found
+known_link,COMMON BB00603 BB00499,not found
+known_link,COMMON BB00603 BB00506,not found
+known_link,COMMON BB00603 BB00551,not found
+known_link,COMMON BB00620 BB00107,not found
+drawn_BB+BH common_piece,windows,2024
+drawn_BB+BH common_piece,touching_any_repeated_passage,21
+drawn_BB+BH common_piece,touching_a_reference_copy,18
+drawn_BB+BH common_piece,with_over_12_words_in_a_reference_copy,11
+drawn_BB+BH copied_join,windows,176
+drawn_BB+BH copied_join,touching_any_repeated_passage,9
+drawn_BB+BH copied_join,touching_a_reference_copy,8
+drawn_BB+BH copied_join,with_over_12_words_in_a_reference_copy,7
+drawn_BB+BH in_sets,windows,1092
+drawn_BB+BH in_sets,touching_any_repeated_passage,4
+drawn_BB+BH in_sets,touching_a_reference_copy,2
+drawn_BB+BH in_sets,with_over_12_words_in_a_reference_copy,0
+drawn_BB+BH left_over,windows,14
+drawn_BB+BH left_over,touching_any_repeated_passage,0
+drawn_BB+BH left_over,touching_a_reference_copy,0
+drawn_BB+BH left_over,with_over_12_words_in_a_reference_copy,0
+drawn_BB+BH repeated_piece,windows,3
+drawn_BB+BH repeated_piece,touching_any_repeated_passage,0
+drawn_BB+BH repeated_piece,touching_a_reference_copy,0
+drawn_BB+BH repeated_piece,with_over_12_words_in_a_reference_copy,0
+drawn_BB+BH shared_piece,windows,1
+drawn_BB+BH shared_piece,touching_any_repeated_passage,0
+drawn_BB+BH shared_piece,touching_a_reference_copy,0
+drawn_BB+BH shared_piece,with_over_12_words_in_a_reference_copy,0
+sets,BB+BH_works_in_sets,1092
+sets,works_sharing_a_passage_with_another_work_in_sets,35
+rating,pairs,24
+rating,works,168
+rating,works_from_mixed_panel_families,0
+rating,excerpts_shown,168
+rating,excerpts_touching_a_repeated_passage,0
+rating,excerpts_touching_a_reference_copy,0
+rating,works_sharing_a_passage_with_another_rated_work,0
+rating,works_in_a_text_group_with_another_rated_work,3
+rating,pairs_no_longer_matched_by_family_and_panel,0
+rating,pairs_no_longer_matched_by_text_group,0
+rating,pairs_no_longer_matched_by_outside_repeats,1

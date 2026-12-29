@@ -1,0 +1,136 @@
+{
+  "version": "verify-1",
+  "status": "done",
+  "self_check": {
+    "spelling": true,
+    "digits": true,
+    "tiles": true,
+    "rearranged_copy": true,
+    "too_little": true,
+    "part": true,
+    "places": true,
+    "word_start": true,
+    "edges": true,
+    "hidden": true
+  },
+  "rules": {
+    "SEQ": 20,
+    "MIN_LETTERS": 160,
+    "MIN_LONGEST": 48,
+    "OF_WINDOW": 0.5,
+    "OF_OTHER": 0.8,
+    "FLANK": 240,
+    "LOSS": 0.1,
+    "SAMPLE": 40,
+    "SAMPLE_LETTERS": [
+      600,
+      6000
+    ],
+    "SIGN_EVERY": 600,
+    "MIN_WITH_COPY": 10,
+    "FAMILY_LOSS": 0.5,
+    "INSERT_MAX_FAMILIES": 4,
+    "INSERT_RECORD_EDGE": 6,
+    "INSERT_PARAGRAPH_EDGE": 2
+  },
+  "inputs": {
+    "records": 23220,
+    "words": 8260110,
+    "letters": 31115513,
+    "records_without_words": 9,
+    "paragraphs_with_another_length": 0
+  },
+  "splits": {
+    "open": [
+      "0",
+      "1"
+    ],
+    "named_by_supervisor": false
+  },
+  "known_overlap_found": true,
+  "windows": {
+    "D1": {
+      "verdict": "none_found",
+      "pin": "BH00085",
+      "paragraphs": "38-38",
+      "letters": 255,
+      "letters_after_it_in_the_record": 4036,
+      "host_language_label": "-",
+      "host_date": "1307-04-05 [1889-Nov-29]",
+      "other_records_in_host_family": 0,
+      "families_with_a_copy": 0,
+      "found": {},
+      "thinned_copy_recognized": true,
+      "records_matching_shuffled_words": 0
+    },
+    "D2": {
+      "verdict": "none_found",
+      "pin": "BH00085",
+      "paragraphs": "42-58",
+      "letters": 3052,
+      "letters_after_it_in_the_record": 0,
+      "host_language_label": "-",
+      "host_date": "1307-04-05 [1889-Nov-29]",
+      "other_records_in_host_family": 0,
+      "families_with_a_copy": 0,
+      "found": {},
+      "thinned_copy_recognized": true,
+      "records_matching_shuffled_words": 0
+    },
+    "D3": {
+      "verdict": "copy_in_own_family",
+      "pin": "BH00018",
+      "paragraphs": "73-76",
+      "letters": 961,
+      "letters_after_it_in_the_record": 4657,
+      "host_language_label": "-",
+      "host_date": "ca. 1307 [1889-1890]",
+      "other_records_in_host_family": 26,
+      "families_with_a_copy": 1,
+      "found": {
+        "copy same_family open": 1,
+        "part other_family masked": 1,
+        "part same_family open": 1
+      },
+      "thinned_copy_recognized": true,
+      "records_matching_shuffled_words": 0
+    },
+    "D3_next": {
+      "verdict": "none_found",
+      "pin": "BH00018",
+      "paragraphs": "77-81",
+      "letters": 1510,
+      "letters_after_it_in_the_record": 3147,
+      "host_language_label": "-",
+      "host_date": "ca. 1307 [1889-1890]",
+      "other_records_in_host_family": 26,
+      "families_with_a_copy": 0,
+      "found": {},
+      "thinned_copy_recognized": true,
+      "records_matching_shuffled_words": 0
+    }
+  },
+  "retrieval": {
+    "by_family_kind": {
+      "several": {
+        "prayers": 14,
+        "with_a_copy": 11,
+        "own_family_only": 10,
+        "no_copy": 3,
+        "visible": 1
+      },
+      "one": {
+        "prayers": 40,
+        "with_a_copy": 2,
+        "no_copy": 38,
+        "visible": 2
+      }
+    },
+    "reading": "family_rule_hides_most_copies"
+  },
+  "share_of_word_positions_insert_accepts_as_an_edge": {
+    "BH00085": 0.061,
+    "BH00018": 0.0548,
+    "open_BH_and_BB_records": 0.0878
+  }
+}

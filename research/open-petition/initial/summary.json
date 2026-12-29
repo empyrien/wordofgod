@@ -1,0 +1,850 @@
+{
+ "part": "open, splits 0-2",
+ "constructed examples read correctly": 9,
+ "settings": {
+  "by-phrase within": 8,
+  "join within": 64,
+  "request within": 64,
+  "margin": 0.15,
+  "fewest joins": 30,
+  "fewest works": 10,
+  "resamples": 1000,
+  "shuffles": 200,
+  "seed": "second by-phrase"
+ },
+ "text": {
+  "BB": {
+   "works in the other part": 245,
+   "works in this part": 369,
+   "works set aside as examples": 3,
+   "paragraphs": 11893,
+   "words": 630055,
+   "repeated passages left out": 13
+  },
+  "BH": {
+   "works in this part": 6820,
+   "works in the other part": 4596,
+   "works set aside as examples": 1,
+   "paragraphs": 44452,
+   "words": 2484046
+  },
+  "AB": {
+   "works in the other part": 4400,
+   "works in this part": 6508,
+   "paragraphs": 23902,
+   "words": 1190516,
+   "works without text": 4
+  }
+ },
+ "authors": {
+  "BB": {
+   "verdict": "too few joins",
+   "differences": {
+    "carried minus repeated": {
+     "difference": -0.055,
+     "low": -0.737,
+     "high": 0.5
+    },
+    "carried minus parallel only": {
+     "difference": 0.429,
+     "low": 0.209,
+     "high": 0.659
+    },
+    "carried minus no join yet": {
+     "difference": 0.187,
+     "low": 0.004,
+     "high": 0.374
+    },
+    "repeated minus no join yet": {
+     "difference": 0.102,
+     "low": -0.093,
+     "high": 0.442
+    }
+   },
+   "clauses shuffled": {
+    "mean difference": -0.042,
+    "largest difference": 1.0,
+    "share reaching the real order": 0.5
+   },
+   "forms": {
+    "carried": {
+     "units": 18,
+     "works": 17,
+     "share from the largest work": 0.111,
+     "held open": 0.5,
+     "complete before the join": 0.333,
+     "not completed in reach": 0.167,
+     "by distance": {
+      "1-8 words": {
+       "units": 5,
+       "held open": 1.0
+      },
+      "9-16 words": {
+       "units": 7,
+       "held open": 0.571
+      },
+      "17-32 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 5,
+       "held open": 0.0
+      }
+     }
+    },
+    "repeated": {
+     "units": 7,
+     "works": 6,
+     "share from the largest work": 0.286,
+     "held open": 0.286,
+     "complete before the join": 0.571,
+     "not completed in reach": 0.143,
+     "by distance": {
+      "1-8 words": {
+       "units": 1,
+       "held open": 1.0
+      },
+      "9-16 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "17-32 words": {
+       "units": 3,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 2,
+       "held open": 0.5
+      }
+     }
+    },
+    "repeated without by-phrase": {
+     "units": 4,
+     "works": 4,
+     "share from the largest work": 0.25,
+     "held open": 0.25,
+     "complete before the join": 0.75,
+     "not completed in reach": 0.0,
+     "by distance": {
+      "1-8 words": {
+       "units": 0,
+       "held open": null
+      },
+      "9-16 words": {
+       "units": 0,
+       "held open": null
+      },
+      "17-32 words": {
+       "units": 2,
+       "held open": 0.5
+      },
+      "33-64 words": {
+       "units": 2,
+       "held open": 0.0
+      }
+     }
+    },
+    "no join yet": {
+     "units": 951,
+     "works": 57,
+     "share from the largest work": 0.088,
+     "held open": 0.349,
+     "complete before the join": 0.589,
+     "not completed in reach": 0.062,
+     "by distance": {
+      "1-8 words": {
+       "units": 318,
+       "held open": 0.846
+      },
+      "9-16 words": {
+       "units": 310,
+       "held open": 0.155
+      },
+      "17-32 words": {
+       "units": 267,
+       "held open": 0.041
+      },
+      "33-64 words": {
+       "units": 56,
+       "held open": 0.071
+      }
+     }
+    },
+    "parallel only": {
+     "units": 37,
+     "works": 29,
+     "share from the largest work": 0.081,
+     "held open": 0.027,
+     "complete before the join": 0.027,
+     "not completed in reach": 0.946,
+     "by distance": {
+      "1-8 words": {
+       "units": 13,
+       "held open": 0.077
+      },
+      "9-16 words": {
+       "units": 2,
+       "held open": 0.0
+      },
+      "17-32 words": {
+       "units": 6,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 16,
+       "held open": 0.0
+      }
+     }
+    }
+   },
+   "inside single works": {
+    "works with both forms": 2,
+    "mean difference": 0.0,
+    "works above zero": 1
+   },
+   "main difference under other choices": {
+    "request within 32 words": -0.087,
+    "request within 128 words": 0.018,
+    "request before another asking verb": -0.055,
+    "still open at the join": 0.077,
+    "no nearer by-phrase": 0.018,
+    "at least 64 words left": 1.0
+   },
+   "repeats while the request is open": {
+    "1-8 words": {
+     "units": 6,
+     "repeated": 0.167
+    },
+    "9-16 words": {
+     "units": 6,
+     "repeated": 0.167
+    },
+    "17-32 words": {
+     "units": 1,
+     "repeated": 0.0
+    },
+    "33-64 words": {
+     "units": 2,
+     "repeated": 0.5
+    }
+   },
+   "likeness of the two by-phrases": {
+    "carried, same shape": {
+     "units": 9,
+     "held open": 0.333
+    },
+    "carried, different shape": {
+     "units": 9,
+     "held open": 0.667
+    },
+    "repeated, same shape": {
+     "units": 4,
+     "held open": 0.0
+    },
+    "repeated, different shape": {
+     "units": 3,
+     "held open": 0.667
+    }
+   },
+   "verbs completed in repeated series": {
+    "every verb": 11,
+    "no verb": 2,
+    "last verb only": 5,
+    "some verbs": 1
+   },
+   "order after the asking verb": {
+    "request first": 63,
+    "by-phrase first": 364,
+    "neither": 32
+   }
+  },
+  "BH": {
+   "verdict": "undecided",
+   "differences": {
+    "carried minus repeated": {
+     "difference": 0.113,
+     "low": 0.054,
+     "high": 0.179
+    },
+    "carried minus parallel only": {
+     "difference": 0.657,
+     "low": 0.566,
+     "high": 0.751
+    },
+    "carried minus no join yet": {
+     "difference": 0.25,
+     "low": 0.225,
+     "high": 0.274
+    },
+    "repeated minus no join yet": {
+     "difference": 0.061,
+     "low": 0.023,
+     "high": 0.107
+    }
+   },
+   "clauses shuffled": {
+    "mean difference": -0.084,
+    "largest difference": 0.043,
+    "share reaching the real order": 0.0
+   },
+   "forms": {
+    "carried": {
+     "units": 638,
+     "works": 514,
+     "share from the largest work": 0.016,
+     "held open": 0.848,
+     "complete before the join": 0.138,
+     "not completed in reach": 0.014,
+     "by distance": {
+      "1-8 words": {
+       "units": 383,
+       "held open": 0.979
+      },
+      "9-16 words": {
+       "units": 152,
+       "held open": 0.934
+      },
+      "17-32 words": {
+       "units": 66,
+       "held open": 0.364
+      },
+      "33-64 words": {
+       "units": 37,
+       "held open": 0.0
+      }
+     }
+    },
+    "repeated": {
+     "units": 135,
+     "works": 124,
+     "share from the largest work": 0.022,
+     "held open": 0.185,
+     "complete before the join": 0.815,
+     "not completed in reach": 0.0,
+     "by distance": {
+      "1-8 words": {
+       "units": 14,
+       "held open": 1.0
+      },
+      "9-16 words": {
+       "units": 10,
+       "held open": 0.8
+      },
+      "17-32 words": {
+       "units": 35,
+       "held open": 0.029
+      },
+      "33-64 words": {
+       "units": 76,
+       "held open": 0.026
+      }
+     }
+    },
+    "repeated without by-phrase": {
+     "units": 167,
+     "works": 158,
+     "share from the largest work": 0.018,
+     "held open": 0.012,
+     "complete before the join": 0.988,
+     "not completed in reach": 0.0,
+     "by distance": {
+      "1-8 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "9-16 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "17-32 words": {
+       "units": 42,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 123,
+       "held open": 0.016
+      }
+     }
+    },
+    "no join yet": {
+     "units": 5694,
+     "works": 1434,
+     "share from the largest work": 0.011,
+     "held open": 0.416,
+     "complete before the join": 0.574,
+     "not completed in reach": 0.01,
+     "by distance": {
+      "1-8 words": {
+       "units": 2021,
+       "held open": 0.876
+      },
+      "9-16 words": {
+       "units": 1704,
+       "held open": 0.316
+      },
+      "17-32 words": {
+       "units": 1445,
+       "held open": 0.04
+      },
+      "33-64 words": {
+       "units": 524,
+       "held open": 0.004
+      }
+     }
+    },
+    "parallel only": {
+     "units": 54,
+     "works": 52,
+     "share from the largest work": 0.037,
+     "held open": 0.019,
+     "complete before the join": 0.056,
+     "not completed in reach": 0.926,
+     "by distance": {
+      "1-8 words": {
+       "units": 22,
+       "held open": 0.045
+      },
+      "9-16 words": {
+       "units": 10,
+       "held open": 0.0
+      },
+      "17-32 words": {
+       "units": 11,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 11,
+       "held open": 0.0
+      }
+     }
+    }
+   },
+   "inside single works": {
+    "works with both forms": 37,
+    "mean difference": 0.682,
+    "works above zero": 28
+   },
+   "main difference under other choices": {
+    "request within 32 words": 0.107,
+    "request within 128 words": 0.119,
+    "request before another asking verb": 0.179,
+    "still open at the join": -0.015,
+    "no nearer by-phrase": 0.161,
+    "at least 64 words left": 0.111
+   },
+   "repeats while the request is open": {
+    "1-8 words": {
+     "units": 396,
+     "repeated": 0.035
+    },
+    "9-16 words": {
+     "units": 151,
+     "repeated": 0.053
+    },
+    "17-32 words": {
+     "units": 26,
+     "repeated": 0.038
+    },
+    "33-64 words": {
+     "units": 2,
+     "repeated": 1.0
+    }
+   },
+   "likeness of the two by-phrases": {
+    "carried, same shape": {
+     "units": 264,
+     "held open": 0.848
+    },
+    "carried, different shape": {
+     "units": 374,
+     "held open": 0.848
+    },
+    "repeated, same shape": {
+     "units": 44,
+     "held open": 0.341
+    },
+    "repeated, different shape": {
+     "units": 91,
+     "held open": 0.11
+    }
+   },
+   "verbs completed in repeated series": {
+    "every verb": 436,
+    "last verb only": 23,
+    "some verbs": 10
+   },
+   "order after the asking verb": {
+    "by-phrase first": 2230,
+    "request first": 833,
+    "neither": 55
+   }
+  },
+  "AB": {
+   "verdict": "too few joins",
+   "differences": {
+    "carried minus repeated": {
+     "difference": null,
+     "low": null,
+     "high": null
+    },
+    "carried minus parallel only": {
+     "difference": 1.0,
+     "low": 1.0,
+     "high": 1.0
+    },
+    "carried minus no join yet": {
+     "difference": 0.533,
+     "low": 0.255,
+     "high": 0.821
+    },
+    "repeated minus no join yet": {
+     "difference": null,
+     "low": null,
+     "high": null
+    }
+   },
+   "clauses shuffled": null,
+   "forms": {
+    "carried": {
+     "units": 5,
+     "works": 5,
+     "share from the largest work": 0.2,
+     "held open": 1.0,
+     "complete before the join": 0.0,
+     "not completed in reach": 0.0,
+     "by distance": {
+      "1-8 words": {
+       "units": 2,
+       "held open": 1.0
+      },
+      "9-16 words": {
+       "units": 2,
+       "held open": 1.0
+      },
+      "17-32 words": {
+       "units": 0,
+       "held open": null
+      },
+      "33-64 words": {
+       "units": 1,
+       "held open": 1.0
+      }
+     }
+    },
+    "repeated": {
+     "units": 0,
+     "works": 0,
+     "share from the largest work": null,
+     "held open": null,
+     "complete before the join": null,
+     "not completed in reach": null,
+     "by distance": {
+      "1-8 words": {
+       "units": 0,
+       "held open": null
+      },
+      "9-16 words": {
+       "units": 0,
+       "held open": null
+      },
+      "17-32 words": {
+       "units": 0,
+       "held open": null
+      },
+      "33-64 words": {
+       "units": 0,
+       "held open": null
+      }
+     }
+    },
+    "repeated without by-phrase": {
+     "units": 1,
+     "works": 1,
+     "share from the largest work": 1.0,
+     "held open": 0.0,
+     "complete before the join": 1.0,
+     "not completed in reach": 0.0,
+     "by distance": {
+      "1-8 words": {
+       "units": 0,
+       "held open": null
+      },
+      "9-16 words": {
+       "units": 0,
+       "held open": null
+      },
+      "17-32 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 0,
+       "held open": null
+      }
+     }
+    },
+    "no join yet": {
+     "units": 157,
+     "works": 47,
+     "share from the largest work": 0.038,
+     "held open": 0.389,
+     "complete before the join": 0.554,
+     "not completed in reach": 0.057,
+     "by distance": {
+      "1-8 words": {
+       "units": 48,
+       "held open": 0.771
+      },
+      "9-16 words": {
+       "units": 48,
+       "held open": 0.396
+      },
+      "17-32 words": {
+       "units": 41,
+       "held open": 0.122
+      },
+      "33-64 words": {
+       "units": 20,
+       "held open": 0.0
+      }
+     }
+    },
+    "parallel only": {
+     "units": 15,
+     "works": 15,
+     "share from the largest work": 0.067,
+     "held open": 0.0,
+     "complete before the join": 0.2,
+     "not completed in reach": 0.8,
+     "by distance": {
+      "1-8 words": {
+       "units": 5,
+       "held open": 0.0
+      },
+      "9-16 words": {
+       "units": 1,
+       "held open": 0.0
+      },
+      "17-32 words": {
+       "units": 5,
+       "held open": 0.0
+      },
+      "33-64 words": {
+       "units": 4,
+       "held open": 0.0
+      }
+     }
+    }
+   },
+   "inside single works": {
+    "works with both forms": 0,
+    "mean difference": null,
+    "works above zero": 0
+   },
+   "main difference under other choices": {
+    "request within 32 words": null,
+    "request within 128 words": null,
+    "request before another asking verb": null,
+    "still open at the join": null,
+    "no nearer by-phrase": null,
+    "at least 64 words left": null
+   },
+   "repeats while the request is open": {
+    "1-8 words": {
+     "units": 2,
+     "repeated": 0.0
+    },
+    "9-16 words": {
+     "units": 2,
+     "repeated": 0.0
+    },
+    "17-32 words": {
+     "units": 0,
+     "repeated": null
+    },
+    "33-64 words": {
+     "units": 1,
+     "repeated": 0.0
+    }
+   },
+   "likeness of the two by-phrases": {
+    "carried, same shape": {
+     "units": 4,
+     "held open": 1.0
+    },
+    "carried, different shape": {
+     "units": 1,
+     "held open": 1.0
+    },
+    "repeated, same shape": {
+     "units": 0,
+     "held open": null
+    },
+    "repeated, different shape": {
+     "units": 0,
+     "held open": null
+    }
+   },
+   "verbs completed in repeated series": {
+    "every verb": 2
+   },
+   "order after the asking verb": {
+    "request first": 17,
+    "by-phrase first": 50,
+    "neither": 5
+   }
+  }
+ },
+ "main difference between authors": {
+  "BB minus BH": {
+   "difference": -0.168,
+   "low": -0.834,
+   "high": 0.371
+  },
+  "BB minus AB": {
+   "difference": null,
+   "low": null,
+   "high": null
+  },
+  "BH minus AB": {
+   "difference": null,
+   "low": null,
+   "high": null
+  }
+ },
+ "forms by language code": {
+  "BB": {
+   "repeated without by-phrase, ar": 4,
+   "parallel only, ar": 35,
+   "carried, ar": 18,
+   "repeated, ar": 6,
+   "repeated, fa": 1,
+   "parallel only, -": 2
+  },
+  "BH": {
+   "carried, ar": 331,
+   "carried, -": 297,
+   "repeated without by-phrase, -": 100,
+   "repeated, -": 59,
+   "parallel only, ar": 37,
+   "repeated without by-phrase, fa": 4,
+   "repeated without by-phrase, ar": 63,
+   "repeated, ar": 73,
+   "parallel only, -": 17,
+   "repeated, fa": 3,
+   "carried, fa": 10
+  },
+  "AB": {
+   "parallel only, ar": 8,
+   "parallel only, -": 4,
+   "parallel only, fa": 3,
+   "carried, ar": 4,
+   "repeated without by-phrase, ar": 1,
+   "carried, fa": 1
+  }
+ },
+ "words found": {
+  "BB": {
+   "asking verbs": {
+    "اسيلك": 359,
+    "فاسيلك": 84,
+    "اسالك": 9,
+    "فاسالك": 2,
+    "واسيلك": 2,
+    "لاسيلك": 2,
+    "فلاسيلك": 1
+   },
+   "added by-phrases": {
+    "ثم باياتك": 20,
+    "و بحق": 4,
+    "و باياتك": 3,
+    "و باسمك": 2,
+    "ثم بالركن": 2,
+    "و بالاجابه": 1,
+    "و بحقك": 1,
+    "و بخدمتك": 1,
+    "وبالذين": 1,
+    "و بحرمه": 1,
+    "وبجبروتك": 1,
+    "و بالعسل": 1,
+    "و بقدرتك": 1,
+    "و بايات": 1,
+    "و بنظرتك": 1
+   },
+   "request clauses": {
+    "ان": 395,
+    "وان": 8,
+    "بان": 7
+   }
+  },
+  "BH": {
+   "asking verbs": {
+    "اسيلك": 2703,
+    "اسالك": 367,
+    "نسيلك": 36,
+    "نسالك": 8,
+    "فاسيلك": 4
+   },
+   "added by-phrases": {
+    "و باسمك": 127,
+    "و باياتك": 82,
+    "و بامرك": 36,
+    "و بالاجابه": 31,
+    "و بالذي": 31,
+    "و بالكلمه": 25,
+    "و بانوار": 25,
+    "و بنور": 24,
+    "و بالنور": 23,
+    "و بسلطانك": 22,
+    "و بقدرتك": 19,
+    "و بنفحات": 15,
+    "و ببحر": 14,
+    "و بالذين": 13,
+    "و باسرار": 13,
+    "و بفضلك": 12,
+    "و بالاسم": 12,
+    "و بالاسرار": 11,
+    "و بندايك": 9,
+    "و باقتدارك": 9,
+    "و برحمتك": 9,
+    "و بهذا": 8,
+    "و بعنايتك": 8,
+    "و بنورك": 8,
+    "و بظهورات": 8,
+    "و بروزك": 7,
+    "و باقتدار": 7,
+    "و بانبيايك": 7,
+    "و بالنار": 7,
+    "و بالسفينه": 6
+   },
+   "request clauses": {
+    "بان": 2258,
+    "ان": 831,
+    "بالا": 1
+   }
+  },
+  "AB": {
+   "asking verbs": {
+    "اسيلك": 61,
+    "اسالك": 8,
+    "فاسيلك": 1,
+    "واسيلك": 1,
+    "نسالك": 1
+   },
+   "added by-phrases": {
+    "و بموهبتك": 1,
+    "و بنورك": 1,
+    "و بغيوث": 1,
+    "و بانوار": 1,
+    "وبرحمتك": 1,
+    "و بعفوك": 1
+   },
+   "request clauses": {
+    "ان": 47,
+    "بان": 19,
+    "الا": 1
+   }
+  }
+ }
+}

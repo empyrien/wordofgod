@@ -1,0 +1,7 @@
+# A check on the four reserved pieces in all eight families
+
+We have seen the opening selection, including 12 main wins, 3 ties and one loss to the displaced arm for 361. The 16 groups come from only eight works and the order advantage is positive for exactly eight. For 9 the displaced openings often win. We have not opened the reserved trail or gain grades, or calculated the scores on the four reserved pieces. The following full-table diagnostic will not select new readings.
+
+Score every group on the four new seams (8 to 9, 9 to 10, 10 to 11, 11 to 12), using the same independent pair/triple reference. For both arms center on the exact mean from rearranging only the **last four** pieces, keeping number 8 fixed. This is the relevant comparison if the opening has already been selected. Record all 24 possibilities, ties and every winning opening's subsequent score. Equal-weight works within each marker by first averaging the groups in a work. Report the number of works gaining or losing on both raw comparisons (immediate minus displaced) and centered comparisons, and on the immediate order advantage itself. As a check on repetitions, record proportions with four identical first words among pieces 9 through 12, and whether all four marker words are identical.
+
+No confirmatory claim. These groupings are motivated by earlier observations. Short excerpts of real script can be readable without containing familiar three-word sequences. A numerical edge cannot turn a failed reading into a successful passage.

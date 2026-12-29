@@ -1,0 +1,140 @@
+{
+  "alt_suffix_letter": "ر",
+  "denominators": {
+    "below_floor": false,
+    "cards_emitted": 132,
+    "continuations_withheld": 28,
+    "cores_rendered": 28,
+    "cores_selected": 28,
+    "dropped_before_build": [],
+    "dropped_render": [],
+    "eligible_bh_records": 8001,
+    "malformed_records": 0,
+    "primary_runs_available": 11339,
+    "qualifying_runs_fa_exploratory": 16,
+    "qualifying_runs_primary_ar": 11339,
+    "qualifying_runs_split4_ar": 2806,
+    "records_seen": 23220
+  },
+  "direction_tally": {
+    "cores_rendered": 28,
+    "forward_gt_altsuffix": 6,
+    "forward_gt_perm_mean": 13,
+    "forward_gt_prose": 0,
+    "forward_gt_reverse": 13,
+    "forward_strict_beats_reverse_and_perm": 10
+  },
+  "interpretation": "A 'lead' (not a result) would need forward to strictly beat both reverse and the permutation mean for >=70% of rendered cores AND a majority of independent blind readers to prefer the forward order. Given Series 149/188/219, the pre-registered expectation is null.",
+  "note": "Machine screening and packaging only. No reading is asserted. Blind packet = cards.json; coordinates.csv, key.json and this file are for investigators only.",
+  "parameters": {
+    "carded_roles": [
+      "core_forward",
+      "core_reverse",
+      "perm1",
+      "prose",
+      "altsuffix"
+    ],
+    "continuation_len": 8,
+    "excluded_families": [
+      "BB00005",
+      "BB00038",
+      "BB00055",
+      "BB00247",
+      "BB00485",
+      "BH00181"
+    ],
+    "lang": "ar",
+    "max_per_family": 2,
+    "max_single_word_fraction": 0.5,
+    "n_permutations": 3,
+    "panel": "BH",
+    "run_max": 9,
+    "run_min": 4,
+    "span_factor": 1.5,
+    "target_cores": 28,
+    "test_splits": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "routes_scored": {
+    "altsuffix": 20,
+    "core_forward": 28,
+    "core_reverse": 28,
+    "perm1": 28,
+    "perm2": 28,
+    "perm3": 28,
+    "person_123": 23,
+    "person_321": 23,
+    "prose": 28
+  },
+  "rule_version": "person-run/forward/arabic v1",
+  "screen_attested_rate_by_role": {
+    "altsuffix": {
+      "max": 0.6,
+      "mean": 0.1725,
+      "median": 0.1,
+      "min": 0.0,
+      "n": 20
+    },
+    "core_forward": {
+      "max": 0.6667,
+      "mean": 0.1973,
+      "median": 0.1834,
+      "min": 0.0,
+      "n": 28
+    },
+    "core_reverse": {
+      "max": 0.6,
+      "mean": 0.0952,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 28
+    },
+    "perm1": {
+      "max": 0.5,
+      "mean": 0.1369,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 28
+    },
+    "perm2": {
+      "max": 0.5,
+      "mean": 0.1411,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 28
+    },
+    "perm3": {
+      "max": 0.6667,
+      "mean": 0.103,
+      "median": 0.0,
+      "min": 0.0,
+      "n": 28
+    },
+    "person_123": {
+      "max": 0.5,
+      "mean": 0.1618,
+      "median": 0.1667,
+      "min": 0.0,
+      "n": 23
+    },
+    "person_321": {
+      "max": 0.5,
+      "mean": 0.1564,
+      "median": 0.2,
+      "min": 0.0,
+      "n": 23
+    },
+    "prose": {
+      "max": 1.0,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "n": 28
+    }
+  },
+  "seed": 20261224
+}

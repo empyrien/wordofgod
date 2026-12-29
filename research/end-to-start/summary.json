@@ -1,0 +1,124 @@
+{
+  "experiment": "ending-to-beginning letter chain",
+  "config": {
+    "rule": "ending-to-beginning letter chain; one chain per paragraph; seed at word 1; each link is the nearest later word (index >= current+2) whose initial letter equals the current word's final letter; stay within the paragraph; no abjad, no wraparound.",
+    "min_gap": 2,
+    "seed_word": 1,
+    "show_words": 6,
+    "n_originals": 8,
+    "n_ab_controls": 4,
+    "n_intact": 6,
+    "n_shuffled": 4,
+    "intact_pool": 64,
+    "intact_min_paragraph": 12,
+    "candidate_max_paragraph_words": 100,
+    "candidate_panels": [
+      "BB",
+      "BH"
+    ],
+    "candidate_splits": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "held_out_split": "4",
+    "control_panel": "AB",
+    "salt": "chain-v1",
+    "normalisation": "drop combining marks + tatweel(0640) + ZWJ/ZWNJ; keep category Lo only; fold alef-variants->0627, {0649,06CC}->064A, 06A9->0643, {0629,06C0,06C1,06C2,06C3}->0647; keep persian 067E 0686 0698 06AF distinct."
+  },
+  "inputs": {
+    "records_csv_sha256": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms_tsv_content_sha256": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records_with_metadata": 23220
+  },
+  "corpus": {
+    "paragraphs_read": 148554,
+    "tokens_read": 8260110,
+    "paragraphs_no_meta": 0,
+    "paragraphs_other_panel": 0
+  },
+  "chain_length_histograms": {
+    "BB_splits_0_3": {
+      "1": 7524,
+      "2": 4960,
+      "6": 1028,
+      "4": 2219,
+      "5": 1539,
+      "3": 3138,
+      "7": 664,
+      "8": 499,
+      "10+": 1155,
+      "9": 375
+    },
+    "BH_splits_0_3": {
+      "1": 21544,
+      "7": 1766,
+      "5": 4094,
+      "3": 9354,
+      "10+": 1855,
+      "6": 2698,
+      "4": 6343,
+      "2": 13328,
+      "9": 745,
+      "8": 1122
+    },
+    "AB_all": {
+      "7": 707,
+      "1": 16800,
+      "4": 3430,
+      "2": 9960,
+      "6": 1194,
+      "3": 5856,
+      "8": 458,
+      "5": 2028,
+      "10+": 850,
+      "9": 295
+    },
+    "BB_BH_heldout_split4": {
+      "1": 6996,
+      "2": 4646,
+      "4": 2148,
+      "5": 1394,
+      "3": 3087,
+      "9": 284,
+      "10+": 587,
+      "7": 587,
+      "6": 908,
+      "8": 389
+    }
+  },
+  "families_with_a_chain": {
+    "BB_BH_splits_0_3": 9545,
+    "AB": 10553
+  },
+  "selection": {
+    "originals_chosen": 8,
+    "ab_controls_chosen": 4,
+    "intact_chosen": 6,
+    "shuffled_chosen": 4,
+    "originals_from_short_paragraphs_lt40w": 0,
+    "originals_paragraph_words_sorted": [
+      58,
+      72,
+      74,
+      85,
+      86,
+      87,
+      95,
+      96
+    ],
+    "longest_original_chain": 25,
+    "originals_with_withheld_continuation": 8
+  },
+  "role_counts": {
+    "intact": 6,
+    "shuffled": 4,
+    "original": 8,
+    "reorder": 8,
+    "ab_chain": 4
+  },
+  "total_cards": 30,
+  "distinct_card_texts": 13,
+  "note": "summary contains no card text and no card-number->role map; those are in key.json. If distinct_card_texts < total_cards, some 6-token strings collided and were left as separate cards."
+}

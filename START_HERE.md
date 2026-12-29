@@ -8,6 +8,22 @@
 
 Use numbers or other features when they determine or test a reading. The inputs may look ordinary. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
+**From a readable edit to its numbers.** [Trace a choice of words into the Báb’s Writings](research/selection-patterns/README.md), compare [all five ways to move one cut](research/selection-patterns/placements.md), or [make the interactive guide and unscored reading sheets](research/selection-patterns/replay.md#read-it-yourself). The first question is whether the numbers distinguish a good reading. The next is whether they keep it going.
+
+**Short Arabic and Persian readings.** [Follow the eight searches](research/short-readings/README.md) after five abjad values and three kinds of written mark. See why two promising openings lost their advantage on [the next four pieces](research/short-readings/README.md#four-more-pieces). [Prepare an independent reading](research/short-readings/replay.md#arrange-a-human-reading) of the short selections or the earlier Arabic prayers.
+
+**Recent language studies · 28 December.** [What came from the numbers?](research/two-openings/README.md) Follow one prayer through three Tablets, [check the photographs behind a repeated reply](research/two-openings/arabic.md) or [read what changes in different copies](research/two-openings/witnesses.md). The [Persian comparison](research/two-openings/persian.md) tests how many alternative endings also make sense. [Reproduce the searches and check the ratings](research/two-openings/replay.md).
+
+For the earlier study, start with [the two openings and the continuations](research/open-passages/README.md). Two Arabic selections sounded coherent at first. Neither carried the thought into the next stretch. [Replay all four tests](research/open-passages/replay.md) or read the [Persian example about justice](research/open-passages/README.md#persian-clauses).
+
+For manuscript work, begin with [the two Arabic orders and the missing river](research/witness-additions/README.md). [Download the six comparisons](research/witness-additions/pages.html) and open them locally. Each includes its own sources. The [page ledger](research/witness-additions/physical.md) separates a reading in the body from a margin note or a digital interruption.
+
+For the language tests, compare [reading after 19](research/after-nineteen/README.md) and [predicting a grammatical role](research/roles-and-values/README.md). For Tablet order, see [reassigning whole replies](research/notice-order/README.md) and [quotations within paragraphs](research/complete-quotations/README.md). Each study includes the controls, failures and replay instructions.
+
+For a separate prediction calibration, see [a Tablet for each](research/notice-replies/README.md). A short list predicted the three headings in a longer record. One new group could be checked. [Why the blinded readers were often wrong](research/notice-replies/readings.md) explains the test with missing answers. Use the [offline diagrams](research/epistle-context/map.html#each) to compare the actual order with the predictions.
+
+**Latest manuscript results, 26 December 2026.** [What we could recover](research/reading-followup/README.md) includes a letter and a separate reply, differences between the handwriting and typed files, the Báb’s numbered commentary, failed tests and an offline replay. [Open the diagrams locally](research/epistle-context/map.html). Review the [two-person reference](research/letter-packet/README.md#two-people-in-a-passage-with-three-addresses) before testing recipient order.
+
 ## Start in the working branch
 
 Use `research/order-clues` for research and as your pull request base. The default branch `main` publishes a curated archive. The website download contains only part of the work. No chat history, private workspace or account is needed to read or run the examples.

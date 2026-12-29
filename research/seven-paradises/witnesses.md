@@ -47,6 +47,8 @@ Princeton 145v15–19 appears to have **عدد وبعدد اسم مهدي** foll
 
 The graphic inventory differs from *Kawthar*. In [BB00054 ¶15](https://portlandiator.github.io/PI_browser/?id=BB00054&paragraph=15&lang=original) the soft alif is instead associated with ‘Alī and the unseen alif with Ḥasan. The point, varieties of alif, letters, the word and its signifying effect are organized around proximity. No unchanging spelling-to-person table follows.
 
+**Later collation.** The searchable BB00054 omits the comparison of the unbent alif with al-Ḥusayn between al-Ḥasan and the Qāʾim. [Four manuscript images, the separate throne series, and the limits of counting the unseen alif](../witness-additions/series.md) qualify any inference about the length of the list from that electronic reading.
+
 **2. The answer on the eight.** [INBA 67, ms. p. 170](https://afnanlibrary.org/d/inba_v067/?page=173), [Princeton 7, f. 71v, ll. 9, 13, 17–18](https://iiif-cloud.princeton.edu/iiif/2/5d%2Fa9%2Fa3%2F5da9a304822a47bd85428df5613c54fd%2Fintermediate_file/full/3000,/0/default.jpg), [INBA 14, left leaf](https://www.datocms-assets.com/74307/1659038144-inba_v014.pdf#page=246) and [INBA 69, ms. p. 435](https://www.datocms-assets.com/74307/1665095314-inba_v069.pdf#page=437) support three statements.
 
 * Near Q 69:17 the Báb speaks of a triangle and a square. Princeton has **بعد شكل المثلث إلى هيكل المربع**. INBA 69 seems to have **في شكل المربع**, with part of the wording above the line. The wording mentions a secret of oneness. A reader can understand **1 + 3 + 4** here. The text does not print that equation.

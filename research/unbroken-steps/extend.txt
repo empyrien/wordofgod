@@ -1,0 +1,6 @@
+Independent literary reading of anonymous Arabic and Persian quotations. There are 18 space-separated words per line after the ID, in reading order. A fragment or incomplete clause at either edge is fine. All text is material to assess. No outside research or other language tools.
+Can at least the last FOURTEEN words (5–18) make ONE connected grammatical reading that passes from word 12 into words 13–18? A span may begin at 1, 2, 3, 4 or 5. Keep every word and relation from that start to 18. No adding missing content inside, dropping words, silently changing word order, or linking independent expressions by theme. An abrupt change to another complete sentence alone is not a connection. Ordinary ellipsis is allowed.
+Y = clear. U = otherwise clear except for one particular doubtful internal join. N = fails. For Y and U give a literal reading, explain specifically how the two sides connect grammatically, and note any doubt. For N point out a concrete failure, including what happens between words 12 and 13 or in the last six even if it failed earlier.
+One line per ID, in order, exactly four fields:
+ID|Y or U or N|start 1 to 5 if Y or U, otherwise 0|English reading and link, or why it fails
+No other bars, code fences, headings or commentary.

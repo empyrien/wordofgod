@@ -1,0 +1,145 @@
+{
+  "all_zero": {
+    "both": 0,
+    "exchanged": 0,
+    "intact": 5,
+    "neither": 2,
+    "sign_p": 0.0625
+  },
+  "breakdown": {
+    "1-ar-BH": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 7,
+      "neither": 0,
+      "sign_p": 0.015625
+    },
+    "1-fa-BH": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 1,
+      "neither": 2,
+      "sign_p": 1.0
+    },
+    "3-ar-BB": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 0,
+      "neither": 2,
+      "sign_p": 1.0
+    },
+    "3-ar-BH": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 5,
+      "neither": 2,
+      "sign_p": 0.0625
+    },
+    "3-fa-BH": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 2,
+      "neither": 3,
+      "sign_p": 0.5
+    }
+  },
+  "consistency": {
+    "NU": 1,
+    "UU": 3,
+    "YU": 1,
+    "YY": 15
+  },
+  "five_joins": {
+    "both": 0,
+    "exchanged": 0,
+    "intact": 15,
+    "neither": 9,
+    "sign_p": 6.103515625e-05
+  },
+  "link_table": {
+    "exchanged/different": {
+      "0links/0": 11,
+      "1links/0": 29,
+      "2links/0": 26,
+      "3links/0": 6
+    },
+    "exchanged/written": {
+      "0links/0": 10,
+      "1links/0": 6,
+      "2links/0": 5,
+      "3links/0": 3
+    },
+    "intact/different": {
+      "0links/0": 10,
+      "1links/0": 22,
+      "1links/1": 2,
+      "2links/0": 18,
+      "2links/1": 4,
+      "3links/0": 6,
+      "3links/1": 10
+    },
+    "intact/written": {
+      "1links/0": 2,
+      "1links/1": 1,
+      "2links/1": 7,
+      "3links/0": 2,
+      "3links/1": 12
+    }
+  },
+  "orders": {
+    "1234": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 20,
+      "neither": 4,
+      "sign_p": 1.9073486328125e-06
+    },
+    "2413": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 5,
+      "neither": 19,
+      "sign_p": 0.0625
+    },
+    "3142": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 3,
+      "neither": 21,
+      "sign_p": 0.25
+    },
+    "4321": {
+      "both": 0,
+      "exchanged": 0,
+      "intact": 8,
+      "neither": 16,
+      "sign_p": 0.0078125
+    }
+  },
+  "pairs_by_source": {
+    "1-ar-BH": 7,
+    "1-fa-BH": 3,
+    "3-ar-BB": 2,
+    "3-ar-BH": 7,
+    "3-fa-BH": 5
+  },
+  "profiles": {
+    "00000": 7,
+    "00002": 1,
+    "00020": 1,
+    "00022": 1,
+    "00023": 1,
+    "00032": 1,
+    "00033": 1,
+    "00202": 1,
+    "00320": 1,
+    "02000": 2,
+    "02220": 1,
+    "03000": 1,
+    "03002": 1,
+    "20000": 1,
+    "20002": 1,
+    "30020": 1,
+    "30202": 1
+  }
+}

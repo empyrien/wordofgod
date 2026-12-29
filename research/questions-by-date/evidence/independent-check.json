@@ -1,0 +1,171 @@
+{
+  "usable": true,
+  "problems": [],
+  "explained_in_a_later_tablet": "DATES_UNREAD",
+  "test": {
+    "sets": 0,
+    "titles": 0,
+    "controls": 0
+  },
+  "questions_not_tested": {
+    "undated": 7
+  },
+  "certain_dates_only": {
+    "status": "TOO_FEW",
+    "test": {
+      "sets": 0,
+      "titles": 0,
+      "controls": 0
+    },
+    "not_tested": {}
+  },
+  "explained_in_the_same_text": "TOO_FEW",
+  "same_text": {
+    "questions": {
+      "passages": 10,
+      "after_only": 2,
+      "before_only": 2,
+      "both": 0,
+      "share_after": 0.5,
+      "p_two_sided": 1.0
+    },
+    "mentions": {
+      "passages": 168,
+      "after_only": 10,
+      "before_only": 11,
+      "both": 1,
+      "share_after": 0.47619047619047616,
+      "p_two_sided": 1.0
+    }
+  },
+  "wording_of_closest_explanations": {
+    "not_ordered": {
+      "echoes": 1,
+      "none": 2
+    }
+  },
+  "passages": {
+    "answered": 9,
+    "directs": 11,
+    "explains": 11,
+    "mention": 264,
+    "other_question": 5,
+    "question": 7
+  },
+  "markers": {
+    "opener": 7,
+    "purpose": 9,
+    "that_is": 4
+  },
+  "families_before_removing_repeats": {
+    "explanation": 13,
+    "mention": 216,
+    "question": 7
+  },
+  "families_after_removing_repeats": {
+    "explanation": 13,
+    "question": 7,
+    "mention": 199
+  },
+  "set_aside": {
+    "temple_set_aside": 5,
+    "inside_the_work_itself": 8,
+    "dated_before_the_work_existed": 0
+  },
+  "audit_of_response_py": {
+    "records_whose_family_label_is_not_a_pin": 0,
+    "records_given_a_borrowed_date": 0,
+    "records_given_a_different_date": 0,
+    "records_moved_to_a_certainly_different_time": 0,
+    "other_versions_of_the_work_kept": 0,
+    "verb_read_as_the_bayan": 0,
+    "relative_chih_read_as_question": 0,
+    "each_read_as_which": 0,
+    "because_read_as_why": 0,
+    "petitioner_read_as_questioner": 2
+  },
+  "dates": {
+    "absent": 2568,
+    "exact": 2,
+    "not_in_catalogue": 0,
+    "open": 9,
+    "rough": 1,
+    "unread": 7235
+  },
+  "unread_date_share": 0.9983441424037532,
+  "unread_date_shapes": [
+    [
+      "9999 ? [9999-9999]",
+      1982
+    ],
+    [
+      "9999-99-99 [9999-aaa-99]",
+      1431
+    ],
+    [
+      "9999-99 [9999-aaa]",
+      1299
+    ],
+    [
+      "9999 [9999] aa aaaaaaa",
+      776
+    ],
+    [
+      "9999-99-99 [9999-aaa-9]",
+      629
+    ],
+    [
+      "aa. 9999-9999?",
+      549
+    ],
+    [
+      "9999 [9999-9999]",
+      132
+    ],
+    [
+      "9999? [9999-9999]",
+      109
+    ],
+    [
+      "9999-99-99 ? [9999-aaa-99]",
+      23
+    ],
+    [
+      "aaaaaaa (aaaa aa aaaaaaa)",
+      22
+    ]
+  ],
+  "held_out": {
+    "splits": [
+      "4"
+    ],
+    "records": 4757
+  },
+  "open_records_without_text": 2,
+  "rules": {
+    "held_out_splits": [
+      "4"
+    ],
+    "near": 12,
+    "window": 25,
+    "reach": 60,
+    "copy_run": 8,
+    "phrase": 4,
+    "formula_families": 3,
+    "common_share": 0.05,
+    "date_gap_years": 2,
+    "rough_years": 2,
+    "max_controls": 5,
+    "min_sets": 10,
+    "min_titles": 4,
+    "alpha_each_side": 0.025,
+    "max_unread_dates": 0.2,
+    "draws": 20000,
+    "seed": 20261225
+  },
+  "inputs": {
+    "catalog.csv": "af54663527ff1cfa5efbd140981f0780556754c38e5534fecd06562807df9f35",
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  }
+}

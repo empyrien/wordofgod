@@ -1,0 +1,592 @@
+{
+  "arms": {
+    "control": {
+      "n": 24,
+      "opening_both_Y": 2,
+      "continuation_both_Y": 9,
+      "both_stages_Y": 2,
+      "recognition_flagged": 1,
+      "passes": 2
+    },
+    "intact": {
+      "n": 24,
+      "opening_both_Y": 0,
+      "continuation_both_Y": 4,
+      "both_stages_Y": 0,
+      "recognition_flagged": 1,
+      "passes": 0
+    },
+    "prose": {
+      "n": 6,
+      "opening_both_Y": 5,
+      "continuation_both_Y": 5,
+      "both_stages_Y": 5,
+      "recognition_flagged": 1,
+      "passes": 4
+    }
+  },
+  "paired_outcomes": {
+    "opening_both_Y": {
+      "intact_only": 0,
+      "control_only": 2,
+      "both": 0,
+      "neither": 22
+    },
+    "continuation_both_Y": {
+      "intact_only": 2,
+      "control_only": 7,
+      "both": 2,
+      "neither": 13
+    },
+    "both_stages_Y": {
+      "intact_only": 0,
+      "control_only": 2,
+      "both": 0,
+      "neither": 22
+    },
+    "pass": {
+      "intact_only": 0,
+      "control_only": 2,
+      "both": 0,
+      "neither": 22
+    }
+  },
+  "minimum_pairs_met": true,
+  "prose_sensitivity": {
+    "n": 6,
+    "strict_passes": 4,
+    "any_passes": true,
+    "all_pass": false,
+    "note": "Plan gives no numerical sensitivity threshold; report both."
+  },
+  "primary_sign_test_two_sided_p": 0.5,
+  "cards": {
+    "V001": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V002": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V003": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {
+        "later/b": "Qur'anic formula عما يشركون"
+      },
+      "pass": false
+    },
+    "V004": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {
+        "later/a": "Echo of the shahada, without its negative and final divine name",
+        "later/b": "Islamic formula لا إله إلا الله echoed without the name الله"
+      },
+      "pass": false
+    },
+    "V005": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V006": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V007": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V008": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V009": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V010": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V011": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V012": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {
+        "open/b": "Hadith of Reality (reference)",
+        "later/a": "Hadith al-Haqiqa (Kumayl tradition)",
+        "later/b": "Opening narrative associated with Hadith al-Haqiqa, attributed to Ali and Kumayl"
+      },
+      "pass": false
+    },
+    "V013": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V014": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V015": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V016": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V017": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V018": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V019": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V020": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V021": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V022": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V023": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    },
+    "V024": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V025": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    },
+    "V026": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    },
+    "V027": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V028": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V029": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V030": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V031": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V032": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V033": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V034": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V035": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V036": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V037": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V038": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    },
+    "V039": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V040": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V041": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V042": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V043": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V044": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V045": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V046": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V047": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    },
+    "V048": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V049": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V050": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V051": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V052": {
+      "opening_both_Y": false,
+      "continuation_both_Y": true,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [
+        "b"
+      ],
+      "recognitions": {},
+      "pass": false
+    },
+    "V053": {
+      "opening_both_Y": false,
+      "continuation_both_Y": false,
+      "both_stages_Y": false,
+      "opening_non_neighbor_relations_reported": [],
+      "recognitions": {},
+      "pass": false
+    },
+    "V054": {
+      "opening_both_Y": true,
+      "continuation_both_Y": true,
+      "both_stages_Y": true,
+      "opening_non_neighbor_relations_reported": [
+        "a",
+        "b"
+      ],
+      "recognitions": {},
+      "pass": true
+    }
+  }
+}

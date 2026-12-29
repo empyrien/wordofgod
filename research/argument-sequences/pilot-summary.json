@@ -1,0 +1,83 @@
+{
+  "BH_families": 11416,
+  "controls": {
+    "BH00018": 40,
+    "BH00085": 40
+  },
+  "enough_material": {
+    "controls": false,
+    "ideas": false
+  },
+  "identity_confirmed": true,
+  "largest_p_with_a_segment_dropped": 1.0,
+  "malformed_records": 0,
+  "order_checks": {
+    "any_segment_dropped_p_at_most_0.05": false,
+    "chain_of_5_over_half_of_each_work": false,
+    "first_held_rank_at_most_0.05": false,
+    "second_held_rank_at_most_0.05": false,
+    "segment_shuffles_p_at_most_0.01": false
+  },
+  "outcome": "not testable: too few ideas or usable controls",
+  "planted_order_recovered": 1.0,
+  "question": "Do BH00085 and BH00018 take up distinct ideas in the same order?",
+  "ranks": {
+    "first_held": {
+      "controls_within_5_years": 0,
+      "number_of_ideas_rank": 0.7560975609756098,
+      "order_rank": 1.0,
+      "order_rank_within_5_years": 1.0,
+      "raw_T_rank": 1.0,
+      "usable_controls": 0
+    },
+    "second_held": {
+      "controls_within_5_years": 0,
+      "number_of_ideas_rank": 0.8780487804878049,
+      "order_rank": 1.0,
+      "order_rank_within_5_years": 1.0,
+      "raw_T_rank": 1.0,
+      "usable_controls": 0
+    }
+  },
+  "setting": {
+    "chosen_among_eligible": false,
+    "distance": 40,
+    "segments": 12,
+    "word_limit": 0.04
+  },
+  "target": {
+    "T": 0.0,
+    "Z": 0.0,
+    "ideas": 1,
+    "p": 1.0,
+    "places": 69,
+    "usable": false,
+    "wide_T": -0.13069016152716592,
+    "wide_Z": -0.8510402429693361,
+    "wide_p": 0.7865606719664017
+  },
+  "target_chain_segments": [
+    [
+      10,
+      8
+    ]
+  ],
+  "target_words_removed": {
+    "BH00018": 1436,
+    "BH00085": 1149
+  },
+  "written_forms_check": {
+    "BH00018": {
+      "rows": 91,
+      "rows_of_other_length": 0,
+      "words": 8320,
+      "words_spelled_otherwise": 0
+    },
+    "BH00085": {
+      "rows": 58,
+      "rows_of_other_length": 0,
+      "words": 4738,
+      "words_spelled_otherwise": 0
+    }
+  }
+}

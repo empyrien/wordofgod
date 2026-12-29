@@ -1,0 +1,100 @@
+[
+  {
+    "BB": {
+      "intact_confirm": 70,
+      "intact_exact": 20,
+      "intact_exact_confirm": 17,
+      "intact_found": 77,
+      "scrambled_confirm": 0,
+      "scrambled_exact": 0,
+      "scrambled_exact_confirm": 0,
+      "scrambled_found": 2,
+      "trials": 100
+    },
+    "BH": {
+      "intact_confirm": 73,
+      "intact_exact": 16,
+      "intact_exact_confirm": 14,
+      "intact_found": 83,
+      "scrambled_confirm": 0,
+      "scrambled_exact": 2,
+      "scrambled_exact_confirm": 0,
+      "scrambled_found": 4,
+      "trials": 100
+    },
+    "by_author": {
+      "AB": 321,
+      "BB": 270,
+      "BH": 1300
+    },
+    "candidates": [],
+    "controls": 399,
+    "length_proxy": 3.675027045259474,
+    "lines": 681730,
+    "mode": "word",
+    "model_gain_bits": 2.071593355388179,
+    "rates": {
+      "forward": {
+        "hits": 122,
+        "own": 0.06451612903225806,
+        "p": 1.0
+      },
+      "reversed": {
+        "hits": 112,
+        "own": 0.059227921734531994,
+        "p": 0.17
+      }
+    },
+    "routes": 12747,
+    "works": 1891
+  },
+  {
+    "BB": {
+      "intact_confirm": 73,
+      "intact_exact": 11,
+      "intact_exact_confirm": 11,
+      "intact_found": 80,
+      "scrambled_confirm": 0,
+      "scrambled_exact": 0,
+      "scrambled_exact_confirm": 0,
+      "scrambled_found": 2,
+      "trials": 100
+    },
+    "BH": {
+      "intact_confirm": 73,
+      "intact_exact": 17,
+      "intact_exact_confirm": 15,
+      "intact_found": 81,
+      "scrambled_confirm": 1,
+      "scrambled_exact": 2,
+      "scrambled_exact_confirm": 0,
+      "scrambled_found": 5,
+      "trials": 100
+    },
+    "by_author": {
+      "AB": 321,
+      "BB": 285,
+      "BH": 1310
+    },
+    "candidates": [],
+    "controls": 399,
+    "length_proxy": 4.147010081813651,
+    "lines": 900202,
+    "mode": "value",
+    "model_gain_bits": 2.071593355388179,
+    "rates": {
+      "forward": {
+        "hits": 116,
+        "own": 0.060542797494780795,
+        "p": 1.0
+      },
+      "reversed": {
+        "hits": 104,
+        "own": 0.054279749478079335,
+        "p": 0.16
+      }
+    },
+    "routes": 17430,
+    "works": 1916
+  }
+]

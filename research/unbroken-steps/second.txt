@@ -1,0 +1,6 @@
+Independently read the anonymous extracts below in literary Arabic or Persian. Each is a quotation only. There are 12 space-separated words, numbered from one in the order printed after the ID. The start and end may fall inside a sentence. Focus on the LAST EIGHT WORDS (5–12) and allow yourself to begin earlier if necessary. Do these words, including the last word, make one understandable connected construction or fragment? Judge its actual grammar and sense even if the idea is unfamiliar.
+Y = you can give an exact reading using the entire ending without any strained internal connection. U = almost, with just one doubtful internal link, which you can specify. N = no. Allow ordinary historical spelling and grammatical ellipsis. Do not discard, insert, change or rearrange a word, assume a convenient missing verb in the middle, or rely on shared themes or a list of phrases.
+For Y or U, give the longest valid span through the last word, its literal reading AND how the difficult links fit grammatically. For N identify a specific internal failure. No outside research, language tools or discussion.
+Return every ID once in order. One line per ID, exactly four fields:
+ID|Y or U or N|start 1 to 5 if Y or U, otherwise 0|brief English reading and links, or point of failure
+No other bars, code fences or commentary.

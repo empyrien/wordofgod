@@ -1,0 +1,237 @@
+{
+  "calibration": {
+    "labels_found": [
+      "joint_specified",
+      "one_texts"
+    ],
+    "paragraph": 6,
+    "passed": true,
+    "record": "BH00383"
+  },
+  "candidate_passages": 0,
+  "cards": {
+    "strata": {
+      "comparison": {
+        "drawn": 21,
+        "passages": 43
+      },
+      "joint_specified": {
+        "drawn": 0,
+        "passages": 0
+      },
+      "joint_unlisted": {
+        "drawn": 4,
+        "passages": 4
+      },
+      "no_action": {
+        "drawn": 2,
+        "passages": 46
+      },
+      "object_only": {
+        "drawn": 10,
+        "passages": 10
+      },
+      "one_texts": {
+        "drawn": 13,
+        "passages": 13
+      }
+    },
+    "total": 50
+  },
+  "input": {
+    "paragraphs_read": 148545,
+    "pins_missing_from_records_csv": 0,
+    "records": 23220,
+    "records_whose_word_count_differs": 0,
+    "reserved_family_skipped": "BB00373",
+    "words_read": 8259678
+  },
+  "main_panels": {
+    "friend:classifier": {
+      "BH": {
+        "families": 2,
+        "hits": 2,
+        "passages": 2
+      }
+    },
+    "friend:figurative": {
+      "BH": {
+        "families": 15,
+        "hits": 15,
+        "passages": 15
+      }
+    },
+    "friend:tree": {
+      "BH": {
+        "families": 2,
+        "hits": 2,
+        "passages": 2
+      }
+    },
+    "joint_unlisted": {
+      "BB": {
+        "families": 2,
+        "hits": 2,
+        "passages": 2
+      },
+      "BH": {
+        "families": 2,
+        "hits": 2,
+        "passages": 2
+      }
+    },
+    "many_volumes": {
+      "BH": {
+        "families": 3,
+        "hits": 4,
+        "passages": 4
+      }
+    },
+    "no_action": {
+      "BB": {
+        "families": 4,
+        "hits": 7,
+        "passages": 6
+      },
+      "BH": {
+        "families": 38,
+        "hits": 41,
+        "passages": 41
+      }
+    },
+    "object_only": {
+      "BB": {
+        "families": 3,
+        "hits": 4,
+        "passages": 3
+      },
+      "BH": {
+        "families": 8,
+        "hits": 8,
+        "passages": 7
+      }
+    },
+    "one_texts": {
+      "BB": {
+        "families": 3,
+        "hits": 3,
+        "passages": 3
+      },
+      "BH": {
+        "families": 10,
+        "hits": 10,
+        "passages": 10
+      }
+    },
+    "report": {
+      "BB": {
+        "families": 5,
+        "hits": 6,
+        "passages": 6
+      },
+      "BH": {
+        "families": 15,
+        "hits": 15,
+        "passages": 15
+      }
+    }
+  },
+  "names_leads": 0,
+  "other_panels_not_on_cards": {
+    "friend:classifier": {
+      "AB": {
+        "families": 3,
+        "hits": 3,
+        "passages": 3
+      }
+    },
+    "friend:figurative": {
+      "AB": {
+        "families": 1,
+        "hits": 1,
+        "passages": 1
+      }
+    },
+    "friend:numbered": {
+      "AB": {
+        "families": 1,
+        "hits": 1,
+        "passages": 1
+      }
+    },
+    "friend:skin": {
+      "AB": {
+        "families": 1,
+        "hits": 1,
+        "passages": 1
+      }
+    },
+    "joint_specified": {
+      "AB": {
+        "families": 1,
+        "hits": 1,
+        "passages": 1
+      }
+    },
+    "joint_unlisted": {
+      "AB": {
+        "families": 2,
+        "hits": 2,
+        "passages": 2
+      }
+    },
+    "no_action": {
+      "AB": {
+        "families": 16,
+        "hits": 19,
+        "passages": 19
+      }
+    },
+    "object_only": {
+      "AB": {
+        "families": 9,
+        "hits": 10,
+        "passages": 10
+      }
+    },
+    "one_texts": {
+      "AB": {
+        "families": 20,
+        "hits": 20,
+        "passages": 20
+      }
+    },
+    "report": {
+      "AB": {
+        "families": 11,
+        "hits": 12,
+        "passages": 12
+      }
+    }
+  },
+  "passages_parallel_to_anchor": [],
+  "self_check": {
+    "failures": [],
+    "sentences": 27
+  },
+  "settings": {
+    "piece_window": [
+      30,
+      12
+    ],
+    "quota": {
+      "comparison": 6,
+      "joint_specified": 22,
+      "joint_unlisted": 8,
+      "no_action": 2,
+      "object_only": 4,
+      "one_texts": 8
+    },
+    "verb_window": [
+      14,
+      10
+    ]
+  },
+  "status": "no_candidate_under_these_rules",
+  "version": "leaf-1"
+}

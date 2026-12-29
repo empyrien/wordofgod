@@ -1,0 +1,601 @@
+{
+  "cards": 31,
+  "passages": 11,
+  "readers": 3,
+  "by_kind": {
+    "name": {
+      "cards": 11,
+      "needed_right": 9,
+      "chance_of_reaching_needed_if_true_rate_is": {
+        "0.7": 0.3127,
+        "0.8": 0.6174
+      },
+      "readers": {
+        "a": {
+          "right": 11,
+          "of": 11,
+          "p": 0.000488
+        },
+        "b": {
+          "right": 11,
+          "of": 11,
+          "p": 0.000488
+        },
+        "c": {
+          "right": 11,
+          "of": 11,
+          "p": 0.000488
+        }
+      },
+      "passages_by_majority": {
+        "right": 11,
+        "of": 11,
+        "p": 0.000488
+      },
+      "passages_all_right": 11,
+      "passages_all_wrong": 0,
+      "passages_split": 0,
+      "answers_marked_guess": {
+        "right": 0,
+        "of": 0
+      },
+      "answers_with_reason_only": {
+        "right": 33,
+        "of": 33
+      },
+      "challenged_cards": {
+        "cards": 0,
+        "answers_right": 0,
+        "answers": 0
+      },
+      "same_answer_by_reader_pair": {
+        "ab": 11,
+        "ac": 11,
+        "bc": 11
+      },
+      "right_if_always_the_same_letter": {
+        "X": 4,
+        "Y": 7
+      }
+    },
+    "outside": {
+      "cards": 11,
+      "needed_right": 9,
+      "chance_of_reaching_needed_if_true_rate_is": {
+        "0.7": 0.3127,
+        "0.8": 0.6174
+      },
+      "readers": {
+        "a": {
+          "right": 7,
+          "of": 11,
+          "p": 0.274414
+        },
+        "b": {
+          "right": 7,
+          "of": 11,
+          "p": 0.274414
+        },
+        "c": {
+          "right": 8,
+          "of": 11,
+          "p": 0.113281
+        }
+      },
+      "passages_by_majority": {
+        "right": 8,
+        "of": 11,
+        "p": 0.113281
+      },
+      "passages_all_right": 6,
+      "passages_all_wrong": 3,
+      "passages_split": 2,
+      "answers_marked_guess": {
+        "right": 4,
+        "of": 10
+      },
+      "answers_with_reason_only": {
+        "right": 18,
+        "of": 23
+      },
+      "challenged_cards": {
+        "cards": 7,
+        "answers_right": 10,
+        "answers": 21
+      },
+      "same_answer_by_reader_pair": {
+        "ab": 9,
+        "ac": 10,
+        "bc": 10
+      },
+      "right_if_always_the_same_letter": {
+        "X": 8,
+        "Y": 3
+      }
+    },
+    "next": {
+      "cards": 9,
+      "needed_right": 8,
+      "chance_of_reaching_needed_if_true_rate_is": {
+        "0.7": 0.196,
+        "0.8": 0.4362
+      },
+      "readers": {
+        "a": {
+          "right": 4,
+          "of": 9,
+          "p": 0.746094
+        },
+        "b": {
+          "right": 6,
+          "of": 9,
+          "p": 0.253906
+        },
+        "c": {
+          "right": 4,
+          "of": 9,
+          "p": 0.746094
+        }
+      },
+      "passages_by_majority": {
+        "right": 4,
+        "of": 9,
+        "p": 0.746094
+      },
+      "passages_all_right": 3,
+      "passages_all_wrong": 2,
+      "passages_split": 4,
+      "answers_marked_guess": {
+        "right": 9,
+        "of": 21
+      },
+      "answers_with_reason_only": {
+        "right": 5,
+        "of": 6
+      },
+      "challenged_cards": {
+        "cards": 8,
+        "answers_right": 11,
+        "answers": 24
+      },
+      "same_answer_by_reader_pair": {
+        "ab": 5,
+        "ac": 7,
+        "bc": 7
+      },
+      "right_if_always_the_same_letter": {
+        "X": 3,
+        "Y": 6
+      }
+    }
+  },
+  "by_passage": {
+    "P01": {
+      "pin": "BB00181",
+      "paragraph": 26,
+      "name": {
+        "card": "105",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "303",
+        "right": 0,
+        "readers_right": "",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 4,
+          "b": 4,
+          "c": 4
+        }
+      },
+      "next": {
+        "card": "202",
+        "right": 0,
+        "readers_right": "",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 5,
+          "b": 5,
+          "c": 5
+        }
+      }
+    },
+    "P02": {
+      "pin": "BB00212",
+      "paragraph": 8,
+      "name": {
+        "card": "309",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "203",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 3,
+          "b": 3,
+          "c": 3
+        }
+      },
+      "next": {
+        "card": "102",
+        "right": 1,
+        "readers_right": "a",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 5,
+          "b": 5,
+          "c": 5
+        }
+      }
+    },
+    "P03": {
+      "pin": "BB00254",
+      "paragraph": 16,
+      "name": {
+        "card": "206",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "103",
+        "right": 2,
+        "readers_right": "bc",
+        "readers_guessing": "",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 4,
+          "b": 4,
+          "c": 4
+        }
+      },
+      "next": null
+    },
+    "P04": {
+      "pin": "BB00254",
+      "paragraph": 12,
+      "name": {
+        "card": "108",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "306",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 2,
+          "b": 2,
+          "c": 2
+        }
+      },
+      "next": {
+        "card": "210",
+        "right": 0,
+        "readers_right": "",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 3,
+          "b": 3,
+          "c": 3
+        }
+      }
+    },
+    "P05": {
+      "pin": "BB00254",
+      "paragraph": 2,
+      "name": {
+        "card": "305",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "205",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 3,
+          "b": 3,
+          "c": 3
+        }
+      },
+      "next": null
+    },
+    "P06": {
+      "pin": "BB00254",
+      "paragraph": 24,
+      "name": {
+        "card": "208",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "104",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 2,
+          "b": 2,
+          "c": 2
+        }
+      },
+      "next": {
+        "card": "301",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "c",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 4,
+          "b": 4,
+          "c": 4
+        }
+      }
+    },
+    "P07": {
+      "pin": "BB00181",
+      "paragraph": 22,
+      "name": {
+        "card": "107",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "302",
+        "right": 0,
+        "readers_right": "",
+        "readers_guessing": "b",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 4,
+          "b": 4,
+          "c": 4
+        }
+      },
+      "next": {
+        "card": "204",
+        "right": 2,
+        "readers_right": "bc",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 6,
+          "b": 6,
+          "c": 6
+        }
+      }
+    },
+    "P08": {
+      "pin": "BB00254",
+      "paragraph": 5,
+      "name": {
+        "card": "310",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "207",
+        "right": 2,
+        "readers_right": "ac",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 6,
+          "b": 6,
+          "c": 6
+        }
+      },
+      "next": {
+        "card": "106",
+        "right": 1,
+        "readers_right": "b",
+        "readers_guessing": "ab",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 8,
+          "b": 8,
+          "c": 8
+        }
+      }
+    },
+    "P09": {
+      "pin": "BB00016",
+      "paragraph": 218,
+      "name": {
+        "card": "209",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "109",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "a",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 4,
+          "b": 4,
+          "c": 4
+        }
+      },
+      "next": {
+        "card": "304",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 7,
+          "b": 7,
+          "c": 7
+        }
+      }
+    },
+    "P10": {
+      "pin": "BB00016",
+      "paragraph": 150,
+      "name": {
+        "card": "110",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "307",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "b",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 3,
+          "b": 3,
+          "c": 3
+        }
+      },
+      "next": {
+        "card": "211",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 6,
+          "b": 6,
+          "c": 6
+        }
+      }
+    },
+    "P11": {
+      "pin": "BB00016",
+      "paragraph": 157,
+      "name": {
+        "card": "308",
+        "right": 3,
+        "readers_right": "abc",
+        "readers_guessing": "",
+        "challenged": false,
+        "blanks_in_opening": {
+          "a": 0,
+          "b": 0,
+          "c": 0
+        }
+      },
+      "outside": {
+        "card": "201",
+        "right": 0,
+        "readers_right": "",
+        "readers_guessing": "a",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 5,
+          "b": 5,
+          "c": 5
+        }
+      },
+      "next": {
+        "card": "101",
+        "right": 1,
+        "readers_right": "b",
+        "readers_guessing": "abc",
+        "challenged": true,
+        "blanks_in_opening": {
+          "a": 10,
+          "b": 10,
+          "c": 10
+        }
+      }
+    }
+  },
+  "same_literal_reading": [
+    {
+      "cards": [
+        "302",
+        "303"
+      ],
+      "readers": "abc"
+    }
+  ]
+}

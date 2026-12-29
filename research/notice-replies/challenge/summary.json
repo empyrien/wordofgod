@@ -1,0 +1,107 @@
+{
+  "simple_totals": {
+    "masks": 8.5,
+    "script": 11.0,
+    "common_types": 13,
+    "matching_counts": 9
+  },
+  "C": {
+    "all": {
+      "correct": 16,
+      "total": 20,
+      "p": 0.005908966064453125
+    },
+    "no_flags": {
+      "correct": 14,
+      "total": 18,
+      "p": 0.01544189453125
+    },
+    "packet_sha256": "428345f277d1f3e193e7ac942cb267d3515ae99d33f7eae9ac1ad4e96489730d"
+  },
+  "D": {
+    "all": {
+      "correct": 16,
+      "total": 20,
+      "p": 0.005908966064453125
+    },
+    "no_flags": {
+      "correct": 14,
+      "total": 18,
+      "p": 0.01544189453125
+    },
+    "packet_sha256": "7a97d9a5bbc0f8ba71c4518327dcc84a2e586477012c0562f2dbcca8e7edea7d"
+  },
+  "possible_names": [
+    4,
+    7
+  ],
+  "E": {
+    "all": {
+      "n": 40,
+      "available": 30,
+      "correct_first": 6,
+      "accepted_correct": 4,
+      "accepted_wrong": 11,
+      "false_if_absent": 3,
+      "absent": 10,
+      "precision": 0.266667
+    },
+    "threshold": false,
+    "shuffle": {
+      "correct_first": 6,
+      "at_least_as_high": 10,
+      "p": 0.00011
+    },
+    "packet_sha256": "b4128ae68c562fb433ad3fc3991373a2d51d67df5443310383de4712af789032",
+    "no_flags": {
+      "n": 37,
+      "available": 27,
+      "correct_first": 6,
+      "accepted_correct": 4,
+      "accepted_wrong": 10,
+      "false_if_absent": 3,
+      "absent": 10,
+      "precision": 0.285714
+    }
+  },
+  "F": {
+    "all": {
+      "n": 40,
+      "available": 30,
+      "correct_first": 6,
+      "accepted_correct": 4,
+      "accepted_wrong": 8,
+      "false_if_absent": 3,
+      "absent": 10,
+      "precision": 0.333333
+    },
+    "threshold": false,
+    "shuffle": {
+      "correct_first": 6,
+      "at_least_as_high": 13,
+      "p": 0.00014
+    },
+    "packet_sha256": "16fbff94e0c6cbcc8e21270ec23ad7d99f3967e96a6fc927a8eed755fa067ac0",
+    "no_flags": {
+      "n": 37,
+      "available": 27,
+      "correct_first": 6,
+      "accepted_correct": 4,
+      "accepted_wrong": 8,
+      "false_if_absent": 3,
+      "absent": 10,
+      "precision": 0.333333
+    }
+  },
+  "agreement": {
+    "same_choice": 17,
+    "same_right": 4,
+    "same_wrong": 13,
+    "both_accept": 7,
+    "jointly_accepted_right": 2,
+    "jointly_accepted_same_wrong": 4,
+    "common_six_pairs": 1
+  },
+  "both_pass": false,
+  "both_beat_shuffle": true
+}

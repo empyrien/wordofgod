@@ -1,0 +1,7 @@
+# A language check using positions within devotional prose
+
+After seeing how few devotional words the strict contemporary reference recognized, one independent reader developed [a contextual measure](context.py) using the AB corpus only. Its training and held-out AB results are known. It estimates which words favour contexts such as prepositions, the future or a grammatical particle. Calling a word noun-like or verb-like here says nothing certain about its part of speech in a particular sentence. Persian auxiliary constructions and Arabic prepositions have additional readings.
+
+Freeze this measure before applying it to the other two authors. Keep the **same observed marker rows, matching groups, lexical partitions and numerical choices** from the main study. Recalculate the two responses after 245 and 306 using these independent contextual labels. Also determine the new development winner on the contextual indicators, without looking at evaluation outcomes to select the pair. Repeat both randomization families on the new choice. This is sensitivity analysis, no replacement of the primary test. No retuning the walk.
+
+Report separately the original strict outcomes on BB after removing any representative whose family has a BH member. Retain the original panel as recorded. Exclude the overlapped families also when reporting the sensitivity comparisons of opening and continuation scores. Inspect positional overlap of the calibration text with the reading list.

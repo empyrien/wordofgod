@@ -1,0 +1,17 @@
+# Are there words in a copy that the electronic record skips?
+
+An independent Claude Code review found a selection problem in the [first comparison](../manuscript-extension/README.md#how-much-more-is-there). It looked for additions *after* requiring the two passages to differ by at most 12% of their length. A substantial extra sentence can itself disqualify a short item. A tiny artificial example tested only the last step.
+
+## A different search fixed before the scan
+
+Use all 33 existing companion transcriptions from the two source lists. Use all prepared records for the Báb, Bahá’u’lláh and ‘Abdu’l-Bahá, partitioned by author in reporting. No need for a quotation marker, preselected candidate or catalogue title. This is discovery work on previously consulted materials.
+
+* Normalize letters as in the other manuscript checks. Search for two exact stretches in the same record in the same order, each covering 20 complete record words or more. In the record they touch or overlap. In the transcription an interval equivalent to **12 to 600 words** intervenes. Permit the end or beginning of a matched stretch to take coincidentally equal letters at a boundary. Count complete transcription words between the reconstructed edges, reporting edge ambiguity. Keep slight differences from literal adjacency (up to two source words separating the stretches) in a separate diagnostic table. Require at least one exact 24-letter string found in at most three source families on each side to treat a lead as distinctive. Shorter stretches alone are insufficient.
+* No cap on the percentage of the work that is added. Keep an item even if its surroundings continue. Coalesce repeated searches of the same physical gap. Count the sources, extent, locations and all rejections. To qualify as a possible new passage, at least 12 consecutive additional words must lack a matching sequence in the collection or elsewhere in the same record. Check other volumes, any repetitions and possible movement from a different place. A failure to match does not establish that a phrase is unrecorded.
+* Before calling any additional words authentic, require grammatical continuity at both joins and an independent reading of the main text on the image without showing the suggested words. Flag headings, numbered lists, marginalia, collation marks, catchwords, editorial notes, repeated formulae, new works, publication extracts and material shifted within an existing work. Treat marks indicating a restoration as a separate possibility. Distinguish a variant reading, missing words in an electronic file, recovery of a known text, and any claim of hidden language.
+
+## Checks before the real search
+
+Run the previous edge-and-distance method and this one on artificial cases with the same flanks, including additions of 12, 24, 60 and 200 words. Include a 60–90 word item and a longer item. Include controls with no change, simple spelling and spacing differences, a longer ending, reversed flanks, a repeated phrase, a note and an excerpt moved from elsewhere in the same record. The last three may trigger the detector. Keep such results to measure why a source check is necessary. Tests of sensitivity to exact flanks and controls with known inserted prose are distinct from tests on historical variants.
+
+No null rate for divine intent can be derived. Report the number actually searched and the limits of sensitivity, even if no eligible interval remains.

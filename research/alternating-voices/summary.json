@@ -1,0 +1,165 @@
+{
+  "settings": {
+    "rounds": 8,
+    "pieces_per_card": 4,
+    "round_words": [
+      7,
+      40
+    ],
+    "largest_piece": 10,
+    "commonest_words_barred": 20,
+    "most_sources": 36,
+    "fewest_sources": 24,
+    "reserved_split": "4",
+    "seed": "two-voices-1"
+  },
+  "sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+    "study.py": "5202ca551d8835922d39ca87fcbc570c123adab32a54a658b58e61e657c632d6"
+  },
+  "stages": {
+    "main_records": {
+      "BH": 11417,
+      "BB": 617,
+      "AB": 10908
+    },
+    "excluded_as_seen": {
+      "BH": 16,
+      "BB": 9,
+      "AB": 0
+    },
+    "searched": {
+      "BH": 9089,
+      "BB": 480,
+      "AB": 8648
+    },
+    "qualifying_stretches": 76,
+    "families_with_a_stretch": {
+      "BH": 1,
+      "BB": 23,
+      "AB": 0
+    },
+    "written_forms_line_up": {
+      "BH": 1,
+      "BB": 23,
+      "AB": 0
+    },
+    "opening_not_already_consecutive": {
+      "BH": 1,
+      "BB": 23,
+      "AB": 0
+    },
+    "set_aside_for_shared_pieces": 2,
+    "chosen": {
+      "BH": 1,
+      "BB": 21,
+      "AB": 0
+    },
+    "chosen_by_language": {
+      "-": 3,
+      "ar": 18,
+      "fa": 1
+    }
+  },
+  "reserve": {
+    "searched": {
+      "BH": 2312,
+      "BB": 128,
+      "AB": 2260
+    },
+    "families_with_a_stretch": {
+      "BH": 0,
+      "BB": 11,
+      "AB": 0
+    }
+  },
+  "insufficient_material": true,
+  "families_with_six_rounds": {
+    "BH": 4,
+    "BB": 32,
+    "AB": 0
+  },
+  "cards": {
+    "voice": {
+      "deck-1": 6,
+      "deck-2": 6,
+      "deck-3": 5,
+      "deck-4": 5
+    },
+    "backward": {
+      "deck-1": 5,
+      "deck-2": 6,
+      "deck-3": 6,
+      "deck-4": 5
+    },
+    "shuffled": {
+      "deck-1": 5,
+      "deck-2": 5,
+      "deck-3": 6,
+      "deck-4": 6
+    },
+    "crossing": {
+      "deck-1": 6,
+      "deck-2": 5,
+      "deck-3": 5,
+      "deck-4": 6
+    },
+    "prose": {
+      "deck-1": 5,
+      "deck-2": 6,
+      "deck-3": 6,
+      "deck-4": 5
+    }
+  },
+  "opening_words": {
+    "voice": 20.0,
+    "backward": 20.0,
+    "shuffled": 20.0,
+    "crossing": 19.5,
+    "prose": 20.0
+  },
+  "words_between_joined_pieces": {
+    "voice": {
+      "least": 6,
+      "median": 16.0,
+      "most": 31
+    },
+    "backward": {
+      "least": 6,
+      "median": 16.0,
+      "most": 31
+    },
+    "shuffled": {
+      "least": 15,
+      "median": 38.5,
+      "most": 98
+    },
+    "crossing": {
+      "least": 1,
+      "median": 16.0,
+      "most": 49
+    }
+  },
+  "joins_also_adjacent_in_corpus": {
+    "voice": {
+      "joins": 66,
+      "adjacent": 12
+    },
+    "backward": {
+      "joins": 66,
+      "adjacent": 13
+    },
+    "shuffled": {
+      "joins": 66,
+      "adjacent": 11
+    },
+    "crossing": {
+      "joins": 66,
+      "adjacent": 12
+    }
+  },
+  "cards_rebuilt_from_key": 110
+}

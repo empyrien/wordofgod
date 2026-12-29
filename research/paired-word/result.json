@@ -1,0 +1,394 @@
+{
+ "role": "pilot",
+ "salt": "shared-word-1",
+ "inputs_sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb"
+ },
+ "script_sha256": "675960406ba417dba4b1bae211a985f52e0aec56a3365b2ac575b0cb63f5b6cd",
+ "records_read": 23220,
+ "records_or_forms_dropped": {},
+ "counts": {
+  "1 words used by one family of each author": 3346,
+  "2 both main records usable, same language": 1559,
+  "3 once in each, with room on both sides": 344,
+  "4 no shared wording around it": 281,
+  "5 mixed": 142,
+  "5 pilot": 84,
+  "5 reserve": 55,
+  "6 dropped, too few other places in a work": 6,
+  "7 scored": 78,
+  "8 scored, with an ordinary shared word": 57
+ },
+ "scored_by_language": {
+  "ar": 77,
+  "fa": 1
+ },
+ "largest_bb_families": [
+  [
+   "BB00002",
+   14
+  ],
+  [
+   "BB00008",
+   12
+  ],
+  [
+   "BB00023",
+   3
+  ]
+ ],
+ "largest_bh_families": [
+  [
+   "BH00021",
+   6
+  ],
+  [
+   "BH00168",
+   5
+  ],
+  [
+   "BH00034",
+   3
+  ]
+ ],
+ "training": {
+  "ar": {
+   "records": 1228,
+   "words": 263529,
+   "scored_vocabulary": 5883
+  },
+  "fa": {
+   "records": 8329,
+   "words": 1607592,
+   "scored_vocabulary": 15467
+  }
+ },
+ "machine": {
+  "near": {
+   "real_prose": {
+    "joins": 78,
+    "by_bb": {
+     "families": 42,
+     "mean": 0.04622,
+     "p": 0.0265
+    },
+    "by_bh": {
+     "families": 59,
+     "mean": 0.03358,
+     "p": 0.0835
+    },
+    "families": 42,
+    "p": 0.0835,
+    "passes": false
+   },
+   "observed": {
+    "direction": {
+     "joins": 78,
+     "by_bb": {
+      "families": 42,
+      "mean": 0.01527,
+      "p": 0.4485
+     },
+     "by_bh": {
+      "families": 59,
+      "mean": -0.0005,
+      "p": 0.5035
+     },
+     "families": 42,
+     "p": 0.5035,
+     "passes": false
+    },
+    "address": {
+     "joins": 57,
+     "by_bb": {
+      "families": 30,
+      "mean": 0.15766,
+      "p": 0.0235
+     },
+     "by_bh": {
+      "families": 38,
+      "mean": 0.06152,
+      "p": 0.158
+     },
+     "families": 30,
+     "p": 0.158,
+     "passes": false
+    }
+   },
+   "planted_percent": {
+    "25": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": 0.04049,
+       "p": 0.3145
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": 0.02223,
+       "p": 0.3005
+      },
+      "families": 42,
+      "p": 0.3145,
+      "passes": false
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.18207,
+       "p": 0.004
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.08821,
+       "p": 0.0845
+      },
+      "families": 30,
+      "p": 0.0845,
+      "passes": false
+     }
+    },
+    "50": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": -0.01736,
+       "p": 0.7065
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": -0.00317,
+       "p": 0.5295
+      },
+      "families": 42,
+      "p": 0.7065,
+      "passes": false
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.11085,
+       "p": 0.0105
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.05802,
+       "p": 0.102
+      },
+      "families": 30,
+      "p": 0.102,
+      "passes": false
+     }
+    },
+    "100": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": 0.01782,
+       "p": 0.2745
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": 0.02022,
+       "p": 0.244
+      },
+      "families": 42,
+      "p": 0.2745,
+      "passes": false
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.13937,
+       "p": 0.0005
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.09668,
+       "p": 0.0075
+      },
+      "families": 30,
+      "p": 0.0075,
+      "passes": true
+     }
+    }
+   },
+   "result": "cannot tell"
+  },
+  "next": {
+   "real_prose": {
+    "joins": 78,
+    "by_bb": {
+     "families": 42,
+     "mean": 0.0463,
+     "p": 0.005
+    },
+    "by_bh": {
+     "families": 59,
+     "mean": 0.05796,
+     "p": 0.001
+    },
+    "families": 42,
+    "p": 0.005,
+    "passes": true
+   },
+   "observed": {
+    "direction": {
+     "joins": 78,
+     "by_bb": {
+      "families": 42,
+      "mean": 0.07351,
+      "p": 0.0305
+     },
+     "by_bh": {
+      "families": 59,
+      "mean": 0.08146,
+      "p": 0.0495
+     },
+     "families": 42,
+     "p": 0.0495,
+     "passes": false
+    },
+    "address": {
+     "joins": 57,
+     "by_bb": {
+      "families": 30,
+      "mean": 0.05327,
+      "p": 0.168
+     },
+     "by_bh": {
+      "families": 38,
+      "mean": 0.03244,
+      "p": 0.216
+     },
+     "families": 30,
+     "p": 0.216,
+     "passes": false
+    }
+   },
+   "planted_percent": {
+    "25": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": 0.0799,
+       "p": 0.018
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": 0.0921,
+       "p": 0.0195
+      },
+      "families": 42,
+      "p": 0.0195,
+      "passes": true
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.05913,
+       "p": 0.0965
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.04652,
+       "p": 0.119
+      },
+      "families": 30,
+      "p": 0.119,
+      "passes": false
+     }
+    },
+    "50": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": 0.08115,
+       "p": 0.0045
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": 0.08896,
+       "p": 0.026
+      },
+      "families": 42,
+      "p": 0.026,
+      "passes": false
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.06418,
+       "p": 0.0475
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.04885,
+       "p": 0.123
+      },
+      "families": 30,
+      "p": 0.123,
+      "passes": false
+     }
+    },
+    "100": {
+     "direction": {
+      "joins": 78,
+      "by_bb": {
+       "families": 42,
+       "mean": 0.10807,
+       "p": 0.001
+      },
+      "by_bh": {
+       "families": 59,
+       "mean": 0.13087,
+       "p": 0.0005
+      },
+      "families": 42,
+      "p": 0.001,
+      "passes": true
+     },
+     "address": {
+      "joins": 57,
+      "by_bb": {
+       "families": 30,
+       "mean": 0.07488,
+       "p": 0.0175
+      },
+      "by_bh": {
+       "families": 38,
+       "mean": 0.09567,
+       "p": 0.003
+      },
+      "families": 30,
+      "p": 0.0175,
+      "passes": true
+     }
+    }
+   },
+   "result": "not supported"
+  }
+ },
+ "reading": {
+  "shared_words": 24,
+  "cards": 96,
+  "by_language": {
+   "ar": 24
+  },
+  "intact_passes_needed": 18,
+  "status": "ready"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "volumes": 49,
+  "other_records": 23211,
+  "segment_lengths": [
+    164,
+    175,
+    173
+  ],
+  "total_tokens": 512,
+  "interval_18": {
+    "left": 81676,
+    "right": 81724,
+    "words": 49,
+    "letters": 192,
+    "notice_tokens": 23,
+    "para_start": 1716,
+    "para_end": 1718,
+    "source_ordinal": "one based"
+  },
+  "initial_join": {
+    "letters": 176,
+    "edits": 22
+  },
+  "invocation_join": {
+    "letters": 169,
+    "edits": 2
+  }
+}

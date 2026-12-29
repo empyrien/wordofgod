@@ -1,0 +1,2131 @@
+{
+  "params": {
+    "seed": 20261224,
+    "gap_min": 3,
+    "gap_max": 40,
+    "stops_min": 9,
+    "primary_len": 9,
+    "cont_len": 9,
+    "min_cand": 24,
+    "max_cand": 36,
+    "reserved_split": 0,
+    "n_decks": 4,
+    "rhyme_len": 2,
+    "proclitics": [
+      "ب",
+      "ثم",
+      "ف",
+      "ل",
+      "لا",
+      "و",
+      "وا",
+      "ولا",
+      "يا",
+      "یا"
+    ]
+  },
+  "notes": [],
+  "counts": {
+    "main_records_seen": 22942,
+    "aligned": 22933,
+    "qualified_nonreserved": 6039,
+    "qualified_reserved": 1525,
+    "candidates_kept": 36
+  },
+  "deck_sizes": {
+    "0": 45,
+    "1": 45,
+    "2": 45,
+    "3": 45
+  },
+  "per_candidate": [
+    {
+      "pin": "BB00004",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 545,
+      "gap_var": 18.325,
+      "jumps": [
+        5,
+        5,
+        6,
+        12,
+        4,
+        8,
+        6,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 47382,
+          "abjad": 761
+        },
+        {
+          "g": 47387,
+          "abjad": 32
+        },
+        {
+          "g": 47392,
+          "abjad": 110
+        },
+        {
+          "g": 47398,
+          "abjad": 83
+        },
+        {
+          "g": 47410,
+          "abjad": 1061
+        },
+        {
+          "g": 47414,
+          "abjad": 272
+        },
+        {
+          "g": 47422,
+          "abjad": 41
+        },
+        {
+          "g": 47428,
+          "abjad": 701
+        },
+        {
+          "g": 47433,
+          "abjad": 13
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00071",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 207,
+      "gap_var": 2.468,
+      "jumps": [
+        30,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "primary_coords": [
+        {
+          "g": 724,
+          "abjad": 214
+        },
+        {
+          "g": 754,
+          "abjad": 701
+        },
+        {
+          "g": 763,
+          "abjad": 701
+        },
+        {
+          "g": 772,
+          "abjad": 701
+        },
+        {
+          "g": 781,
+          "abjad": 701
+        },
+        {
+          "g": 790,
+          "abjad": 701
+        },
+        {
+          "g": 799,
+          "abjad": 701
+        },
+        {
+          "g": 808,
+          "abjad": 701
+        },
+        {
+          "g": 817,
+          "abjad": 701
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00005",
+      "lang": "-",
+      "split": "2",
+      "n_stops": 177,
+      "gap_var": 0.006,
+      "jumps": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "primary_coords": [
+        {
+          "g": 47827,
+          "abjad": 90
+        },
+        {
+          "g": 47831,
+          "abjad": 451
+        },
+        {
+          "g": 47834,
+          "abjad": 451
+        },
+        {
+          "g": 47838,
+          "abjad": 90
+        },
+        {
+          "g": 47842,
+          "abjad": 451
+        },
+        {
+          "g": 47846,
+          "abjad": 451
+        },
+        {
+          "g": 47850,
+          "abjad": 90
+        },
+        {
+          "g": 47854,
+          "abjad": 451
+        },
+        {
+          "g": 47858,
+          "abjad": 451
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BH00870",
+      "lang": "ar",
+      "split": "2",
+      "n_stops": 152,
+      "gap_var": 9.27,
+      "jumps": [
+        3,
+        3,
+        10,
+        3,
+        3,
+        3,
+        10,
+        3
+      ],
+      "primary_coords": [
+        {
+          "g": 8,
+          "abjad": 110
+        },
+        {
+          "g": 11,
+          "abjad": 96
+        },
+        {
+          "g": 14,
+          "abjad": 17
+        },
+        {
+          "g": 24,
+          "abjad": 113
+        },
+        {
+          "g": 27,
+          "abjad": 150
+        },
+        {
+          "g": 30,
+          "abjad": 401
+        },
+        {
+          "g": 33,
+          "abjad": 65
+        },
+        {
+          "g": 43,
+          "abjad": 113
+        },
+        {
+          "g": 46,
+          "abjad": 13
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00185",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 141,
+      "gap_var": 23.078,
+      "jumps": [
+        7,
+        6,
+        6,
+        8,
+        26,
+        5,
+        5,
+        11
+      ],
+      "primary_coords": [
+        {
+          "g": 29,
+          "abjad": 17
+        },
+        {
+          "g": 36,
+          "abjad": 17
+        },
+        {
+          "g": 42,
+          "abjad": 17
+        },
+        {
+          "g": 48,
+          "abjad": 17
+        },
+        {
+          "g": 56,
+          "abjad": 17
+        },
+        {
+          "g": 82,
+          "abjad": 17
+        },
+        {
+          "g": 87,
+          "abjad": 17
+        },
+        {
+          "g": 92,
+          "abjad": 17
+        },
+        {
+          "g": 103,
+          "abjad": 17
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00011",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 135,
+      "gap_var": 19.534,
+      "jumps": [
+        40,
+        29,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "primary_coords": [
+        {
+          "g": 24941,
+          "abjad": 46
+        },
+        {
+          "g": 24981,
+          "abjad": 46
+        },
+        {
+          "g": 25010,
+          "abjad": 46
+        },
+        {
+          "g": 25019,
+          "abjad": 46
+        },
+        {
+          "g": 25028,
+          "abjad": 46
+        },
+        {
+          "g": 25037,
+          "abjad": 46
+        },
+        {
+          "g": 25046,
+          "abjad": 46
+        },
+        {
+          "g": 25055,
+          "abjad": 46
+        },
+        {
+          "g": 25064,
+          "abjad": 46
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00003",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 132,
+      "gap_var": 22.935,
+      "jumps": [
+        21,
+        4,
+        14,
+        11,
+        5,
+        11,
+        14,
+        17
+      ],
+      "primary_coords": [
+        {
+          "g": 61663,
+          "abjad": 32
+        },
+        {
+          "g": 61684,
+          "abjad": 986
+        },
+        {
+          "g": 61688,
+          "abjad": 147
+        },
+        {
+          "g": 61702,
+          "abjad": 147
+        },
+        {
+          "g": 61713,
+          "abjad": 596
+        },
+        {
+          "g": 61718,
+          "abjad": 56
+        },
+        {
+          "g": 61729,
+          "abjad": 90
+        },
+        {
+          "g": 61743,
+          "abjad": 90
+        },
+        {
+          "g": 61760,
+          "abjad": 86
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00002",
+      "lang": "ar",
+      "split": "1",
+      "n_stops": 94,
+      "gap_var": 71.246,
+      "jumps": [
+        6,
+        21,
+        6,
+        5,
+        11,
+        10,
+        14,
+        39
+      ],
+      "primary_coords": [
+        {
+          "g": 39506,
+          "abjad": 139
+        },
+        {
+          "g": 39512,
+          "abjad": 71
+        },
+        {
+          "g": 39533,
+          "abjad": 254
+        },
+        {
+          "g": 39539,
+          "abjad": 131
+        },
+        {
+          "g": 39544,
+          "abjad": 141
+        },
+        {
+          "g": 39555,
+          "abjad": 260
+        },
+        {
+          "g": 39565,
+          "abjad": 139
+        },
+        {
+          "g": 39579,
+          "abjad": 110
+        },
+        {
+          "g": 39618,
+          "abjad": 273
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00143",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 93,
+      "gap_var": 31.404,
+      "jumps": [
+        16,
+        4,
+        11,
+        16,
+        3,
+        11,
+        16,
+        3
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 51
+        },
+        {
+          "g": 30,
+          "abjad": 71
+        },
+        {
+          "g": 34,
+          "abjad": 151
+        },
+        {
+          "g": 45,
+          "abjad": 51
+        },
+        {
+          "g": 61,
+          "abjad": 71
+        },
+        {
+          "g": 64,
+          "abjad": 151
+        },
+        {
+          "g": 75,
+          "abjad": 51
+        },
+        {
+          "g": 91,
+          "abjad": 71
+        },
+        {
+          "g": 94,
+          "abjad": 151
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BH01007",
+      "lang": "-",
+      "split": "2",
+      "n_stops": 93,
+      "gap_var": 42.202,
+      "jumps": [
+        3,
+        3,
+        15,
+        3,
+        3,
+        16,
+        3,
+        3
+      ],
+      "primary_coords": [
+        {
+          "g": 13,
+          "abjad": 705
+        },
+        {
+          "g": 16,
+          "abjad": 700
+        },
+        {
+          "g": 19,
+          "abjad": 230
+        },
+        {
+          "g": 34,
+          "abjad": 772
+        },
+        {
+          "g": 37,
+          "abjad": 119
+        },
+        {
+          "g": 40,
+          "abjad": 216
+        },
+        {
+          "g": 56,
+          "abjad": 14
+        },
+        {
+          "g": 59,
+          "abjad": 109
+        },
+        {
+          "g": 62,
+          "abjad": 76
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00127",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 90,
+      "gap_var": 21.688,
+      "jumps": [
+        6,
+        9,
+        16,
+        6,
+        9,
+        16,
+        6,
+        9
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 311
+        },
+        {
+          "g": 20,
+          "abjad": 1101
+        },
+        {
+          "g": 29,
+          "abjad": 311
+        },
+        {
+          "g": 45,
+          "abjad": 311
+        },
+        {
+          "g": 51,
+          "abjad": 1101
+        },
+        {
+          "g": 60,
+          "abjad": 311
+        },
+        {
+          "g": 76,
+          "abjad": 311
+        },
+        {
+          "g": 82,
+          "abjad": 1101
+        },
+        {
+          "g": 91,
+          "abjad": 311
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00192",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 90,
+      "gap_var": 62.782,
+      "jumps": [
+        26,
+        15,
+        5,
+        5,
+        6,
+        35,
+        4,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 93,
+          "abjad": 131
+        },
+        {
+          "g": 119,
+          "abjad": 90
+        },
+        {
+          "g": 134,
+          "abjad": 41
+        },
+        {
+          "g": 139,
+          "abjad": 41
+        },
+        {
+          "g": 144,
+          "abjad": 41
+        },
+        {
+          "g": 150,
+          "abjad": 41
+        },
+        {
+          "g": 185,
+          "abjad": 508
+        },
+        {
+          "g": 189,
+          "abjad": 41
+        },
+        {
+          "g": 194,
+          "abjad": 50
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00189",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 88,
+      "gap_var": 46.942,
+      "jumps": [
+        23,
+        4,
+        5,
+        22,
+        4,
+        5,
+        8,
+        13
+      ],
+      "primary_coords": [
+        {
+          "g": 79,
+          "abjad": 50
+        },
+        {
+          "g": 102,
+          "abjad": 508
+        },
+        {
+          "g": 106,
+          "abjad": 41
+        },
+        {
+          "g": 111,
+          "abjad": 50
+        },
+        {
+          "g": 133,
+          "abjad": 508
+        },
+        {
+          "g": 137,
+          "abjad": 41
+        },
+        {
+          "g": 142,
+          "abjad": 50
+        },
+        {
+          "g": 150,
+          "abjad": 57
+        },
+        {
+          "g": 163,
+          "abjad": 508
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00681",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 85,
+      "gap_var": 12.807,
+      "jumps": [
+        13,
+        4,
+        11,
+        12,
+        4,
+        11,
+        12,
+        4
+      ],
+      "primary_coords": [
+        {
+          "g": 15,
+          "abjad": 51
+        },
+        {
+          "g": 28,
+          "abjad": 71
+        },
+        {
+          "g": 32,
+          "abjad": 315
+        },
+        {
+          "g": 43,
+          "abjad": 51
+        },
+        {
+          "g": 55,
+          "abjad": 71
+        },
+        {
+          "g": 59,
+          "abjad": 315
+        },
+        {
+          "g": 70,
+          "abjad": 51
+        },
+        {
+          "g": 82,
+          "abjad": 71
+        },
+        {
+          "g": 86,
+          "abjad": 315
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00162",
+      "lang": "ar",
+      "split": "2",
+      "n_stops": 84,
+      "gap_var": 29.0,
+      "jumps": [
+        16,
+        3,
+        11,
+        16,
+        3,
+        11,
+        16,
+        3
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 51
+        },
+        {
+          "g": 30,
+          "abjad": 71
+        },
+        {
+          "g": 33,
+          "abjad": 151
+        },
+        {
+          "g": 44,
+          "abjad": 51
+        },
+        {
+          "g": 60,
+          "abjad": 71
+        },
+        {
+          "g": 63,
+          "abjad": 151
+        },
+        {
+          "g": 74,
+          "abjad": 51
+        },
+        {
+          "g": 90,
+          "abjad": 71
+        },
+        {
+          "g": 93,
+          "abjad": 151
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00144",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 84,
+      "gap_var": 33.592,
+      "jumps": [
+        4,
+        16,
+        16,
+        4,
+        16,
+        14,
+        4,
+        16
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 311
+        },
+        {
+          "g": 18,
+          "abjad": 1101
+        },
+        {
+          "g": 34,
+          "abjad": 311
+        },
+        {
+          "g": 50,
+          "abjad": 311
+        },
+        {
+          "g": 54,
+          "abjad": 1101
+        },
+        {
+          "g": 70,
+          "abjad": 311
+        },
+        {
+          "g": 84,
+          "abjad": 311
+        },
+        {
+          "g": 88,
+          "abjad": 751
+        },
+        {
+          "g": 104,
+          "abjad": 311
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00251",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 80,
+      "gap_var": 27.715,
+      "jumps": [
+        10,
+        16,
+        10,
+        20,
+        6,
+        16,
+        5,
+        6
+      ],
+      "primary_coords": [
+        {
+          "g": 4,
+          "abjad": 75
+        },
+        {
+          "g": 14,
+          "abjad": 1101
+        },
+        {
+          "g": 30,
+          "abjad": 310
+        },
+        {
+          "g": 40,
+          "abjad": 1101
+        },
+        {
+          "g": 60,
+          "abjad": 310
+        },
+        {
+          "g": 66,
+          "abjad": 1101
+        },
+        {
+          "g": 82,
+          "abjad": 310
+        },
+        {
+          "g": 87,
+          "abjad": 310
+        },
+        {
+          "g": 93,
+          "abjad": 1101
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00141",
+      "lang": "ar",
+      "split": "2",
+      "n_stops": 80,
+      "gap_var": 36.165,
+      "jumps": [
+        4,
+        12,
+        15,
+        4,
+        16,
+        17,
+        32,
+        16
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 311
+        },
+        {
+          "g": 18,
+          "abjad": 1101
+        },
+        {
+          "g": 30,
+          "abjad": 311
+        },
+        {
+          "g": 45,
+          "abjad": 311
+        },
+        {
+          "g": 49,
+          "abjad": 1101
+        },
+        {
+          "g": 65,
+          "abjad": 311
+        },
+        {
+          "g": 82,
+          "abjad": 1101
+        },
+        {
+          "g": 114,
+          "abjad": 1101
+        },
+        {
+          "g": 130,
+          "abjad": 361
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00139",
+      "lang": "ar",
+      "split": "1",
+      "n_stops": 77,
+      "gap_var": 17.068,
+      "jumps": [
+        4,
+        3,
+        9,
+        14,
+        31,
+        5,
+        4,
+        4
+      ],
+      "primary_coords": [
+        {
+          "g": 2,
+          "abjad": 192
+        },
+        {
+          "g": 6,
+          "abjad": 741
+        },
+        {
+          "g": 9,
+          "abjad": 32
+        },
+        {
+          "g": 18,
+          "abjad": 110
+        },
+        {
+          "g": 32,
+          "abjad": 50
+        },
+        {
+          "g": 63,
+          "abjad": 336
+        },
+        {
+          "g": 68,
+          "abjad": 208
+        },
+        {
+          "g": 72,
+          "abjad": 140
+        },
+        {
+          "g": 76,
+          "abjad": 19
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00001",
+      "lang": "-",
+      "split": "4",
+      "n_stops": 76,
+      "gap_var": 66.916,
+      "jumps": [
+        6,
+        14,
+        13,
+        6,
+        7,
+        16,
+        12,
+        6
+      ],
+      "primary_coords": [
+        {
+          "g": 71730,
+          "abjad": 90
+        },
+        {
+          "g": 71736,
+          "abjad": 245
+        },
+        {
+          "g": 71750,
+          "abjad": 88
+        },
+        {
+          "g": 71763,
+          "abjad": 195
+        },
+        {
+          "g": 71769,
+          "abjad": 204
+        },
+        {
+          "g": 71776,
+          "abjad": 64
+        },
+        {
+          "g": 71792,
+          "abjad": 121
+        },
+        {
+          "g": 71804,
+          "abjad": 3
+        },
+        {
+          "g": 71810,
+          "abjad": 53
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00178",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 72,
+      "gap_var": 31.405,
+      "jumps": [
+        10,
+        18,
+        9,
+        16,
+        4,
+        10,
+        16,
+        4
+      ],
+      "primary_coords": [
+        {
+          "g": 18,
+          "abjad": 1101
+        },
+        {
+          "g": 28,
+          "abjad": 311
+        },
+        {
+          "g": 46,
+          "abjad": 1101
+        },
+        {
+          "g": 55,
+          "abjad": 311
+        },
+        {
+          "g": 71,
+          "abjad": 311
+        },
+        {
+          "g": 75,
+          "abjad": 1101
+        },
+        {
+          "g": 85,
+          "abjad": 311
+        },
+        {
+          "g": 101,
+          "abjad": 311
+        },
+        {
+          "g": 105,
+          "abjad": 1101
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00078",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 70,
+      "gap_var": 0.043,
+      "jumps": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "primary_coords": [
+        {
+          "g": 827,
+          "abjad": 511
+        },
+        {
+          "g": 831,
+          "abjad": 511
+        },
+        {
+          "g": 835,
+          "abjad": 511
+        },
+        {
+          "g": 839,
+          "abjad": 511
+        },
+        {
+          "g": 843,
+          "abjad": 511
+        },
+        {
+          "g": 847,
+          "abjad": 511
+        },
+        {
+          "g": 851,
+          "abjad": 511
+        },
+        {
+          "g": 855,
+          "abjad": 511
+        },
+        {
+          "g": 859,
+          "abjad": 511
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00110",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 70,
+      "gap_var": 6.131,
+      "jumps": [
+        3,
+        5,
+        3,
+        4,
+        8,
+        23,
+        5,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 526,
+          "abjad": 171
+        },
+        {
+          "g": 529,
+          "abjad": 702
+        },
+        {
+          "g": 534,
+          "abjad": 702
+        },
+        {
+          "g": 537,
+          "abjad": 702
+        },
+        {
+          "g": 541,
+          "abjad": 702
+        },
+        {
+          "g": 549,
+          "abjad": 311
+        },
+        {
+          "g": 572,
+          "abjad": 35
+        },
+        {
+          "g": 577,
+          "abjad": 35
+        },
+        {
+          "g": 582,
+          "abjad": 35
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00116",
+      "lang": "ar",
+      "split": "2",
+      "n_stops": 69,
+      "gap_var": 37.649,
+      "jumps": [
+        5,
+        5,
+        5,
+        10,
+        5,
+        5,
+        5,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 8,
+          "abjad": 128
+        },
+        {
+          "g": 13,
+          "abjad": 296
+        },
+        {
+          "g": 18,
+          "abjad": 105
+        },
+        {
+          "g": 23,
+          "abjad": 110
+        },
+        {
+          "g": 33,
+          "abjad": 376
+        },
+        {
+          "g": 38,
+          "abjad": 109
+        },
+        {
+          "g": 43,
+          "abjad": 355
+        },
+        {
+          "g": 48,
+          "abjad": 256
+        },
+        {
+          "g": 53,
+          "abjad": 232
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00118",
+      "lang": "ar",
+      "split": "1",
+      "n_stops": 69,
+      "gap_var": 39.184,
+      "jumps": [
+        4,
+        3,
+        19,
+        4,
+        10,
+        8,
+        9,
+        9
+      ],
+      "primary_coords": [
+        {
+          "g": 2,
+          "abjad": 192
+        },
+        {
+          "g": 6,
+          "abjad": 56
+        },
+        {
+          "g": 9,
+          "abjad": 32
+        },
+        {
+          "g": 28,
+          "abjad": 134
+        },
+        {
+          "g": 32,
+          "abjad": 90
+        },
+        {
+          "g": 42,
+          "abjad": 32
+        },
+        {
+          "g": 50,
+          "abjad": 170
+        },
+        {
+          "g": 59,
+          "abjad": 170
+        },
+        {
+          "g": 68,
+          "abjad": 170
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00007",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 65,
+      "gap_var": 67.687,
+      "jumps": [
+        16,
+        27,
+        19,
+        36,
+        22,
+        10,
+        20,
+        38
+      ],
+      "primary_coords": [
+        {
+          "g": 17150,
+          "abjad": 45
+        },
+        {
+          "g": 17166,
+          "abjad": 90
+        },
+        {
+          "g": 17193,
+          "abjad": 140
+        },
+        {
+          "g": 17212,
+          "abjad": 961
+        },
+        {
+          "g": 17248,
+          "abjad": 155
+        },
+        {
+          "g": 17270,
+          "abjad": 114
+        },
+        {
+          "g": 17280,
+          "abjad": 649
+        },
+        {
+          "g": 17300,
+          "abjad": 151
+        },
+        {
+          "g": 17338,
+          "abjad": 134
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00296",
+      "lang": "-",
+      "split": "2",
+      "n_stops": 64,
+      "gap_var": 3.388,
+      "jumps": [
+        5,
+        7,
+        4,
+        7,
+        4,
+        7,
+        4,
+        7
+      ],
+      "primary_coords": [
+        {
+          "g": 2,
+          "abjad": 727
+        },
+        {
+          "g": 7,
+          "abjad": 9
+        },
+        {
+          "g": 14,
+          "abjad": 701
+        },
+        {
+          "g": 18,
+          "abjad": 812
+        },
+        {
+          "g": 25,
+          "abjad": 701
+        },
+        {
+          "g": 29,
+          "abjad": 102
+        },
+        {
+          "g": 36,
+          "abjad": 701
+        },
+        {
+          "g": 40,
+          "abjad": 112
+        },
+        {
+          "g": 47,
+          "abjad": 701
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BH00015",
+      "lang": "-",
+      "split": "4",
+      "n_stops": 62,
+      "gap_var": 4.37,
+      "jumps": [
+        6,
+        7,
+        6,
+        8,
+        5,
+        10,
+        5,
+        8
+      ],
+      "primary_coords": [
+        {
+          "g": 3590,
+          "abjad": 1140
+        },
+        {
+          "g": 3596,
+          "abjad": 104
+        },
+        {
+          "g": 3603,
+          "abjad": 602
+        },
+        {
+          "g": 3609,
+          "abjad": 104
+        },
+        {
+          "g": 3617,
+          "abjad": 210
+        },
+        {
+          "g": 3622,
+          "abjad": 104
+        },
+        {
+          "g": 3632,
+          "abjad": 251
+        },
+        {
+          "g": 3637,
+          "abjad": 104
+        },
+        {
+          "g": 3645,
+          "abjad": 1270
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00181",
+      "lang": "ar",
+      "split": "3",
+      "n_stops": 61,
+      "gap_var": 26.114,
+      "jumps": [
+        15,
+        5,
+        15,
+        5,
+        15,
+        5,
+        15,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 5,
+          "abjad": 61
+        },
+        {
+          "g": 20,
+          "abjad": 61
+        },
+        {
+          "g": 25,
+          "abjad": 61
+        },
+        {
+          "g": 40,
+          "abjad": 61
+        },
+        {
+          "g": 45,
+          "abjad": 61
+        },
+        {
+          "g": 60,
+          "abjad": 61
+        },
+        {
+          "g": 65,
+          "abjad": 61
+        },
+        {
+          "g": 80,
+          "abjad": 61
+        },
+        {
+          "g": 85,
+          "abjad": 61
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00227",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 60,
+      "gap_var": 37.207,
+      "jumps": [
+        29,
+        14,
+        5,
+        14,
+        5,
+        14,
+        5,
+        14
+      ],
+      "primary_coords": [
+        {
+          "g": 13,
+          "abjad": 116
+        },
+        {
+          "g": 42,
+          "abjad": 90
+        },
+        {
+          "g": 56,
+          "abjad": 474
+        },
+        {
+          "g": 61,
+          "abjad": 90
+        },
+        {
+          "g": 75,
+          "abjad": 1735
+        },
+        {
+          "g": 80,
+          "abjad": 90
+        },
+        {
+          "g": 94,
+          "abjad": 661
+        },
+        {
+          "g": 99,
+          "abjad": 90
+        },
+        {
+          "g": 113,
+          "abjad": 532
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00177",
+      "lang": "ar",
+      "split": "2",
+      "n_stops": 59,
+      "gap_var": 77.152,
+      "jumps": [
+        5,
+        22,
+        5,
+        21,
+        5,
+        22,
+        5,
+        22
+      ],
+      "primary_coords": [
+        {
+          "g": 21,
+          "abjad": 122
+        },
+        {
+          "g": 26,
+          "abjad": 701
+        },
+        {
+          "g": 48,
+          "abjad": 122
+        },
+        {
+          "g": 53,
+          "abjad": 701
+        },
+        {
+          "g": 74,
+          "abjad": 122
+        },
+        {
+          "g": 79,
+          "abjad": 701
+        },
+        {
+          "g": 101,
+          "abjad": 122
+        },
+        {
+          "g": 106,
+          "abjad": 701
+        },
+        {
+          "g": 128,
+          "abjad": 122
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00180",
+      "lang": "ar",
+      "split": "1",
+      "n_stops": 58,
+      "gap_var": 0.424,
+      "jumps": [
+        13,
+        14,
+        13,
+        14,
+        13,
+        14,
+        13,
+        14
+      ],
+      "primary_coords": [
+        {
+          "g": 14,
+          "abjad": 51
+        },
+        {
+          "g": 27,
+          "abjad": 71
+        },
+        {
+          "g": 41,
+          "abjad": 51
+        },
+        {
+          "g": 54,
+          "abjad": 71
+        },
+        {
+          "g": 68,
+          "abjad": 51
+        },
+        {
+          "g": 81,
+          "abjad": 71
+        },
+        {
+          "g": 95,
+          "abjad": 51
+        },
+        {
+          "g": 108,
+          "abjad": 71
+        },
+        {
+          "g": 122,
+          "abjad": 51
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00161",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 58,
+      "gap_var": 14.034,
+      "jumps": [
+        16,
+        14,
+        16,
+        14,
+        16,
+        14,
+        16,
+        14
+      ],
+      "primary_coords": [
+        {
+          "g": 13,
+          "abjad": 51
+        },
+        {
+          "g": 29,
+          "abjad": 71
+        },
+        {
+          "g": 43,
+          "abjad": 51
+        },
+        {
+          "g": 59,
+          "abjad": 71
+        },
+        {
+          "g": 73,
+          "abjad": 51
+        },
+        {
+          "g": 89,
+          "abjad": 71
+        },
+        {
+          "g": 103,
+          "abjad": 51
+        },
+        {
+          "g": 119,
+          "abjad": 71
+        },
+        {
+          "g": 133,
+          "abjad": 51
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BH01026",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 58,
+      "gap_var": 18.193,
+      "jumps": [
+        9,
+        11,
+        12,
+        19,
+        12,
+        12,
+        14,
+        12
+      ],
+      "primary_coords": [
+        {
+          "g": 5,
+          "abjad": 79
+        },
+        {
+          "g": 14,
+          "abjad": 212
+        },
+        {
+          "g": 25,
+          "abjad": 212
+        },
+        {
+          "g": 37,
+          "abjad": 212
+        },
+        {
+          "g": 56,
+          "abjad": 212
+        },
+        {
+          "g": 68,
+          "abjad": 212
+        },
+        {
+          "g": 80,
+          "abjad": 212
+        },
+        {
+          "g": 94,
+          "abjad": 212
+        },
+        {
+          "g": 106,
+          "abjad": 212
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00236",
+      "lang": "ar",
+      "split": "4",
+      "n_stops": 58,
+      "gap_var": 64.244,
+      "jumps": [
+        20,
+        5,
+        3,
+        21,
+        5,
+        3,
+        21,
+        5
+      ],
+      "primary_coords": [
+        {
+          "g": 277,
+          "abjad": 741
+        },
+        {
+          "g": 297,
+          "abjad": 470
+        },
+        {
+          "g": 302,
+          "abjad": 106
+        },
+        {
+          "g": 305,
+          "abjad": 568
+        },
+        {
+          "g": 326,
+          "abjad": 470
+        },
+        {
+          "g": 331,
+          "abjad": 106
+        },
+        {
+          "g": 334,
+          "abjad": 552
+        },
+        {
+          "g": 355,
+          "abjad": 470
+        },
+        {
+          "g": 360,
+          "abjad": 106
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    },
+    {
+      "pin": "BB00254",
+      "lang": "ar",
+      "split": "1",
+      "n_stops": 56,
+      "gap_var": 24.4,
+      "jumps": [
+        15,
+        7,
+        14,
+        7,
+        14,
+        7,
+        14,
+        7
+      ],
+      "primary_coords": [
+        {
+          "g": 7,
+          "abjad": 46
+        },
+        {
+          "g": 22,
+          "abjad": 61
+        },
+        {
+          "g": 29,
+          "abjad": 46
+        },
+        {
+          "g": 43,
+          "abjad": 61
+        },
+        {
+          "g": 50,
+          "abjad": 46
+        },
+        {
+          "g": 64,
+          "abjad": 61
+        },
+        {
+          "g": 71,
+          "abjad": 46
+        },
+        {
+          "g": 85,
+          "abjad": 61
+        },
+        {
+          "g": 92,
+          "abjad": 46
+        }
+      ],
+      "continuation_len": 9,
+      "has_rotation": true,
+      "has_prose_positive": true
+    }
+  ]
+}

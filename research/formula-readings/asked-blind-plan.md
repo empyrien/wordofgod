@@ -1,0 +1,11 @@
+# Does a reader see anything in the strongest unsuccessful cases?
+
+No opening cleared the [individual tests](data/asked-test-size.csv). The shorter test recognized only 34 of 99 eligible controls, so a miss need not mean gibberish. The leading openings and their tail ranks have been seen. We have not examined their words. These examples are deliberately selected for their scores and cannot revive the statistical claim.
+
+Take the four lowest worst opening-screen probabilities in each panel, among rows with enough possible orders for both parts, ties by tag. Include the row already seen under the high-hamza alternate even if it was the only one to reach an extended comparison. Use the words from the original arm. Require the same passage to make sense without moving words across the recorded division. For each one draw the following from different sources. Give a blind reader no rank, source or group sizes.
+
+* A genuine paragraph fragment of exactly the same length and split from an unused AB work in split 4, chosen by seed. No requirement to pass the scorer.
+* A marker-matched selection from another of the 1,500 exchanges with enough reply words to make a control of the same length. Draw the same number of words per marker class as in the original candidate if possible, matching the actual group assignments seen in the new answer. Use a different work for each, excluding the eight candidates. If necessary allow a shorter answer with sufficient words. If no comparison meets these constraints report failure.
+* A further AB passage of the same length, from a different work, cut into groups according to the candidate's exact pattern of adjacent selections. Shuffle these groups, keeping internally adjacent words intact. A fully unchanged ordering is excluded.
+
+Use original-language words normalized as for the calculations. For each request a judgement on whether one intelligible thought is present on each side, and whether one carries into the next. Preserve genuine formulae, quotations and lists separately. No supplying words or ignoring an awkward sequence. Question the reader about the connection, without asking for a particular insight. Keep broken passages. Check especially for partial phrases copied straight from the quotation before suggesting a further reading.

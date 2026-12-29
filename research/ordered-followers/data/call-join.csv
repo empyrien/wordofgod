@@ -1,0 +1,15 @@
+condition,kind,trials,complete,detected,order_check,accepted,joint,lag
+intact,prose,60,60,60,60,60,60,20
+intact,order,60,60,0,4,0,,
+intact,labels,60,60,0,2,0,,
+intact,words,60,60,0,0,0,,
+intact,pairs,60,60,12,3,1,,
+intact,fours,60,60,48,55,47,,
+intact,eights,60,60,58,60,58,,
+loss,prose,60,60,48,59,48,48,14
+loss,order,60,60,0,10,0,,
+loss,labels,60,60,0,4,0,,
+loss,words,60,60,0,1,0,,
+loss,pairs,60,60,2,7,1,,
+loss,fours,60,60,26,51,24,,
+loss,eights,60,60,38,60,38,,

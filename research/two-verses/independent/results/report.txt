@@ -1,0 +1,40 @@
+1. COMPLETENESS
+records 23211, paragraphs 148554, tokens 8260110
+tokens asserted by the survey: 8260110 (same)
+disagreements between files: 60 (completeness.csv)
+
+2. BOUNDARIES
+paragraph 1, letters per word: 5 2 6 3 3 4 4 2 3 7 6
+last word: والغلت
+paragraph 2, letters per word: 4 4 4 3 3 5 5 2 6 5
+last word: انجلت
+paragraph 1, first version: window 1/45 leaves out 0 letters, spare edits 10; whole line 1/45 passes a quarter: yes; lengths fit: yes
+paragraph 1, second version: window 1/45 leaves out 0 letters, spare edits 10; whole line 1/45 passes a quarter: yes; lengths fit: yes
+paragraph 1, third version: window 1/45 leaves out 0 letters, spare edits 10; whole line 1/45 passes a quarter: yes; lengths fit: yes
+paragraph 2, first version: window 9/36 leaves out 5 letters, spare edits 0; whole line 13/41 passes a quarter: no; lengths fit: yes
+paragraph 2, second version: window 9/41 leaves out 0 letters, spare edits 1; whole line 9/41 passes a quarter: yes; lengths fit: yes
+paragraph 2, third version: window 8/40 leaves out 5 letters, spare edits 2; whole line 9/41 passes a quarter: yes; lengths fit: yes
+
+3 AND 4. SEARCH WITH THE INVENTORY TEXT
+query, order, letters, quarter, nearest in BB00675, nearest elsewhere, places elsewhere within a quarter
+line1, text, 45, 11, 0, 24, 0
+line1, reversed, 45, 11, 29, 24, 0
+line1-a, text, 23, 5, 0, 9, 0
+line1-a, reversed, 23, 5, 12, 10, 0
+line1-b, text, 22, 5, 0, 8, 0
+line1-b, reversed, 22, 5, 13, 9, 0
+line2, text, 41, 10, 0, 23, 0
+line2, reversed, 41, 10, 26, 21, 0
+line2-a, text, 18, 4, 0, 7, 0
+line2-a, reversed, 18, 4, 10, 7, 0
+line2-b, text, 23, 5, 0, 10, 0
+line2-b, reversed, 23, 5, 13, 10, 0
+
+whole-line places elsewhere, up to a third of the line: 0
+  that also pass the survey's rule: 0
+  that cross a paragraph boundary: 0
+
+A place listed elsewhere needs to be read. It is not automatically a
+survey error, because the survey's queries came from the poem. If none
+is listed, the lines were not found; other lines of the poem and single
+half-lines quoted in prose remain untested here.

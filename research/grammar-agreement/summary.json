@@ -1,0 +1,205 @@
+{
+  "status": "no packet",
+  "obstacles": [
+    "thought cards: 13 works, 40 needed"
+  ],
+  "form_test": "agreement rejoins halves of opposite gender",
+  "form": {
+    "opposite_gender": {
+      "units": 118,
+      "right": 110,
+      "wrong": 0,
+      "silent": 8,
+      "p": 0.0
+    },
+    "opposite_gender_both_petitions": {
+      "units": 2,
+      "right": 2,
+      "wrong": 0,
+      "silent": 0,
+      "p": 0.25
+    },
+    "opposite_gender_other_prose": {
+      "units": 116,
+      "right": 108,
+      "wrong": 0,
+      "silent": 8,
+      "p": 0.0
+    },
+    "same_units_with_a_later_pronoun": {
+      "units": 118,
+      "right": 18,
+      "wrong": 22,
+      "silent": 78,
+      "p": 0.785205
+    },
+    "successive_clauses_of_any_gender": {
+      "units": 748,
+      "right": 135,
+      "wrong": 4,
+      "silent": 609,
+      "p": 0.0
+    },
+    "first_cued_clause_per_work": {
+      "word 1, agrees": 536,
+      "word 1, differs": 1,
+      "word 2, agrees": 236,
+      "word 2, differs": 11,
+      "word 3, agrees": 78,
+      "word 3, differs": 5
+    },
+    "choosing_among_all_halves_of_a_work": {
+      "works_with_four_or_more": 210,
+      "median_halves": 6.0,
+      "median_left_by_agreement": 6.0,
+      "works_with_one_half_left": 1
+    }
+  },
+  "works": {
+    "studied": 4882,
+    "with_text": 4882,
+    "word_totals_differ": [],
+    "excluded_by_number": [
+      "BB00060",
+      "BH00018",
+      "BH00603",
+      "BH00843",
+      "BH03676",
+      "BH04088",
+      "BH08342"
+    ]
+  },
+  "clauses": {
+    "found": 10711,
+    "sharing_words_with_another_work": 2959
+  },
+  "how_far_works_got": {
+    "neither": {
+      "usable": 86,
+      "a root or the wording is always shared": 97,
+      "overt agreement always differs": 448,
+      "no two clauses of one kind": 3050
+    },
+    "thought": {
+      "a root or the wording is always shared": 12,
+      "usable": 13,
+      "overt agreement always differs": 118,
+      "no two clauses of one kind": 3538
+    }
+  },
+  "works_available": {
+    "thought": 13,
+    "neither": 86,
+    "form": 110
+  },
+  "works_chosen": {
+    "thought": 13,
+    "neither": 48,
+    "form": 12
+  },
+  "shortcuts": {
+    "thought": {
+      "blanks": {
+        "units": 13,
+        "right": 5,
+        "wrong": 4,
+        "silent": 4,
+        "p": 1.0
+      },
+      "small words": {
+        "units": 13,
+        "right": 6,
+        "wrong": 1,
+        "silent": 6,
+        "p": 0.125
+      }
+    },
+    "neither": {
+      "blanks": {
+        "units": 48,
+        "right": 18,
+        "wrong": 13,
+        "silent": 17,
+        "p": 0.47313
+      },
+      "small words": {
+        "units": 48,
+        "right": 7,
+        "wrong": 13,
+        "silent": 28,
+        "p": 0.263176
+      }
+    }
+  },
+  "audit_clauses": {
+    "relative": 40,
+    "join": 40
+  },
+  "right_needed_by_units_decided": {
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 7,
+    "9": 8,
+    "10": 9,
+    "11": 9,
+    "12": 10,
+    "13": 10,
+    "14": 11,
+    "15": 12,
+    "16": 12,
+    "17": 13,
+    "18": 13,
+    "19": 14,
+    "20": 15,
+    "21": 15,
+    "22": 16,
+    "23": 16,
+    "24": 17,
+    "25": 18,
+    "26": 18,
+    "27": 19,
+    "28": 19,
+    "29": 20,
+    "30": 20,
+    "31": 21,
+    "32": 22,
+    "33": 22,
+    "34": 23,
+    "35": 23,
+    "36": 24,
+    "37": 24,
+    "38": 25,
+    "39": 26,
+    "40": 26,
+    "41": 27,
+    "42": 27,
+    "43": 28,
+    "44": 28,
+    "45": 29,
+    "46": 30,
+    "47": 30,
+    "48": 31
+  },
+  "power_with_40_units": {
+    "0.55": 0.169,
+    "0.6": 0.474,
+    "0.65": 0.804,
+    "0.7": 0.965,
+    "0.75": 0.998
+  },
+  "input_sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  },
+  "script_sha256": {
+    "study.py": "7479f22184f6d7be5541859e5e7007aad0472d8e21fdf6dc56444c7566d65738",
+    "design.md": "f5f3b0221635d57dd561eab0c33261f236985fa98aa55bdfe0c7f3f2b3f2e956"
+  },
+  "output_sha256": {
+    "audit_sheet.md": "3ce1bc14ec1cd95b04b7f96785b62519fd6856760cc03c776654a277396ebb31",
+    "clauses.csv": "78ff5cb63e14be6dba94fbada610d5272d93fe8e2838b3bd046da3b9af466731",
+    "pairs.csv": "cfeb3dfb4edbc9c358c5430b05a1dcbb89a17dd93f674381801c7474bab6faab",
+    "works.csv": "290df8d02023c5276a5b5e5399fc428a2ddab5d33ab836c4ef99a3b856e83ec4"
+  }
+}

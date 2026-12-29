@@ -1,0 +1,23 @@
+# A check with the last eight positions removed from selection
+
+The [broad scan](data/refrain.json) found no qualifying openings. It could locate much of an injected passage, but exact starting positions were recovered only 11–20 times per 100. A single fluent opening and its *continuation* deserve separate tests. This is a new, more limited rule on a previously examined corpus. The target words have been analyzed by other algorithms. The separation below is within this test.
+
+## Choose positions before using the follower words
+
+1. Use only family fold 2 for testing. Train the word-pair score in [refrain.py](refrain.py) on folds 0 and 1. Select one work per test family by length, with the first in corpus order winning a tie. Split families by the parity of the CRC32 of this work's catalogue identifier. Even uses a **word** marker, odd a **value**. Keep BH, BB and AB separate in the report.
+2. Use the first **quarter** of the work to choose one marker. Use positions with a successor in the same paragraph, from which count each spelling or full value greedily with a gap of at least 19. Highest count wins, ties go to the earliest appearance. Do not choose on follower fluency. Keep the prefix out of the reading.
+3. In the other three quarters, read after the first eligible marker and skip ahead 19 source positions from that marker before looking again. Take exactly 25 such positions. There is no retry if too short. The program must still select the same positions after all 25 words are replaced. Never use a second marker or another start. Mark the absence of space explicitly.
+4. Store a digest of the selected work and positions. Read and score **only 17** of the words. A second program phase makes positions 18–25 available. Run a test of invariance to replacing the concealed words. The first phase must use no endpoint statistic involving any pair of the later words or the last transition.
+
+## Decide from order
+
+* For the 16 junctions, use the sum of the capped log conditional lifts in the first direction minus the positive part of their sum in the opposite direction, as in the broad scan. Suppression of duplicate pairs is off for this version. Require at least 12 distinct junctions for any candidate. Score the reverse as a control. A reversed result at the corrected threshold blocks a positive claim.
+* Shuffle within occurrences of **the same spelled marker** in each group of six among the 17, leaving 5 in the last group. For each work use 49,999 shuffles plus the observation. Include ties with a floating tolerance of 1e-9. Use Bonferroni over every eligible work across all three groups. Record the proportion of nominal p ≤ .05 in the controls. Over 10% in reverse makes the result inconclusive. The correction uses all works even when exchanges are sparse.
+* In the second phase use the last word of the opening and eight more. Exhaust all 8! orders of the eight positions that preserve marker spelling, including the observation. Require p ≤ .05 after correcting for all passing openings. Include the number of possible orders. A second look at freely permuting the eight values is descriptive. No substitution, deletion or selection of another starting point.
+* Report an aggregate independent check of typical ordering. Use the sum over works of the same scores in each synchronized randomization, separately by author and mode. Report both directions with adjustment for 12 ranks. This subsidiary test cannot qualify a line for reading.
+
+## Check sensitivity on the same positions
+
+Insert 25 consecutive words in test copies, in order and scrambled, from actual unmodified paragraphs in another test family. As the positions have been fixed independently, no donor word needs to be removed. Run up to 100 paired trials in each mode for each of BH and BB, cycling through available destinations before reuse. The opening test includes the full multiplicity penalty. Use 49,999 draws here too. Use the same extension test with one passing plant and record the local and corrected rates separately. A positive with only one admissible order cannot pass merely by default. Report how often the intact copy and the scrambled twin pass both tests. Treat negative evidence in a cell as weak if <40/100 ordered positives pass the opening or >5/100 scrambled twins pass. The experiment has no positive capacity in a group without eligible works. Repeated host opportunities do not count as extra works.
+
+Only after these checks would an eligible reading be compared with actual quotations, simpler relationships to the marker and scrambled comparisons by readers who have not seen the output. Scoring a natural bigram is never the same as discovering language.

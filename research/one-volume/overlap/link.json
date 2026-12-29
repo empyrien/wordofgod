@@ -1,0 +1,144 @@
+{
+  "a_available": 30,
+  "b_available": 345,
+  "book_with_term": [
+    "BH00018",
+    "BH00085"
+  ],
+  "comparisons": {
+    "length": {
+      "at_least": {
+        "BH00085/BH00018": {
+          "longest": 0,
+          "restricted": 4
+        },
+        "BH00223/BH00653": {
+          "longest": 0,
+          "restricted": 1
+        },
+        "BH10117/BH06453": {
+          "longest": 310,
+          "restricted": 310
+        }
+      },
+      "max": 17,
+      "max_restricted": 8,
+      "pairs": 310
+    },
+    "names": {
+      "at_least": {
+        "BH00085/BH00018": {
+          "longest": 2,
+          "restricted": 2
+        },
+        "BH00223/BH00653": {
+          "longest": 1,
+          "restricted": 1
+        },
+        "BH10117/BH06453": {
+          "longest": 10350,
+          "restricted": 10350
+        }
+      },
+      "max": 83,
+      "max_restricted": 8,
+      "pairs": 10350
+    },
+    "volume": {
+      "at_least": {
+        "BH00085/BH00018": {
+          "longest": 1,
+          "restricted": 1
+        },
+        "BH00223/BH00653": {
+          "longest": 0,
+          "restricted": 0
+        },
+        "BH10117/BH06453": {
+          "longest": 12,
+          "restricted": 12
+        }
+      },
+      "max": 20,
+      "max_restricted": 6,
+      "pairs": 12
+    }
+  },
+  "official": {
+    "checks": 10,
+    "normalized_substring": 10,
+    "xhtml_sha256": "238d6921bfea1b8dcb44626b4908c01a976bc715fb76b197002f0410e08fb9d7"
+  },
+  "purpose_after_with_term": [
+    "BH00085"
+  ],
+  "purpose_before_with_term": [
+    "BH00018"
+  ],
+  "terms": {
+    "book": {
+      "hits": 8,
+      "records": {
+        "AB": 3,
+        "BH": 2
+      }
+    },
+    "heading": {
+      "hits": 28,
+      "records": {
+        "BH": 28
+      }
+    },
+    "muhammad": {
+      "hits": 127,
+      "records": {
+        "BB": 2,
+        "BH": 104
+      }
+    },
+    "mustaghat_word": {
+      "hits": 2,
+      "records": {
+        "BH": 2
+      }
+    },
+    "nab_before_akbar": {
+      "hits": 1,
+      "records": {
+        "BH": 1
+      }
+    },
+    "purpose_after": {
+      "hits": 1,
+      "records": {
+        "BH": 1
+      }
+    },
+    "purpose_before": {
+      "hits": 1,
+      "records": {
+        "BH": 1
+      }
+    },
+    "quote": {
+      "hits": 7,
+      "records": {
+        "BH": 6
+      }
+    },
+    "reread": {
+      "hits": 1,
+      "records": {
+        "BH": 1
+      }
+    },
+    "term": {
+      "hits": 55,
+      "records": {
+        "AB": 2,
+        "BB": 7,
+        "BH": 19
+      }
+    }
+  }
+}

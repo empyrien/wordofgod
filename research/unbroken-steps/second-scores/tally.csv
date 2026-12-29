@@ -1,0 +1,16 @@
+panel,arm,n,both_y,both_positive,any_y,any_positive
+calibration,mixed,32,0,2,0,4
+calibration,prose,32,28,30,30,31
+calibration,tail,32,19,26,28,30
+early,order,2,0,0,0,0
+early,order_blocks,2,0,0,0,0
+early,rival,2,0,0,0,0
+early,rival_blocks,2,0,0,0,1
+neither,order,16,0,0,0,0
+neither,order_blocks,16,0,0,0,0
+neither,rival,16,0,1,0,1
+neither,rival_blocks,16,0,0,0,2
+screen,order,65,0,6,3,13
+screen,order_blocks,65,0,1,1,5
+screen,rival,65,4,13,10,25
+screen,rival_blocks,65,0,0,2,5

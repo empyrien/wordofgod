@@ -1,0 +1,233 @@
+{
+  "decision": "opposite",
+  "reason": "Repeated wording more often marks parallel phrasing.",
+  "settings": {
+    "run": 4,
+    "merge": 3,
+    "phrase_max": 20,
+    "gap_max": 600,
+    "words_each_side": 20,
+    "content_ceiling": 0.1,
+    "distinctive_families_max": 5,
+    "stock_families_min": 50,
+    "dummies": 4,
+    "clean_shared_words": 2,
+    "block": 40,
+    "association_seams_max": 4000,
+    "edge": 3
+  },
+  "seams": {
+    "found": 13262,
+    "after_dropping_copies": 12708,
+    "by_panel_and_kind": {
+      "BH": {
+        "distinctive": 1804,
+        "middle": 2219,
+        "stock": 3212
+      },
+      "BB": {
+        "distinctive": 2993,
+        "middle": 641,
+        "stock": 189
+      },
+      "AB": {
+        "distinctive": 1076,
+        "middle": 369,
+        "stock": 205
+      }
+    },
+    "distinctive_at_main_setting": 4197,
+    "of_these_without_matched_places": 15
+  },
+  "primary_excess": {
+    "part_one": {
+      "seams": 2239,
+      "families": 581,
+      "mean": -0.2011,
+      "low": -0.2501,
+      "high": -0.152
+    },
+    "part_two": {
+      "seams": 1943,
+      "families": 421,
+      "mean": -0.1824,
+      "low": -0.2338,
+      "high": -0.1309
+    },
+    "both": {
+      "seams": 4182,
+      "families": 1002,
+      "mean": -0.1932,
+      "low": -0.2289,
+      "high": -0.1575
+    },
+    "planted": {
+      "seams": 4182,
+      "families": 1002,
+      "mean": 0.1975,
+      "low": 0.157,
+      "high": 0.2381
+    },
+    "planted_part_one": {
+      "seams": 2239,
+      "families": 581,
+      "mean": 0.215,
+      "low": 0.1648,
+      "high": 0.2652
+    },
+    "planted_part_two": {
+      "seams": 1943,
+      "families": 421,
+      "mean": 0.1734,
+      "low": 0.1062,
+      "high": 0.2406
+    },
+    "as_share_of_planted": -0.9781
+  },
+  "negative_controls": {
+    "stock": {
+      "seams": 3033,
+      "families": 1441,
+      "mean": -0.1231,
+      "low": -0.1467,
+      "high": -0.0994
+    },
+    "distinctive_minus_stock": {
+      "families": [
+        1002,
+        1441
+      ],
+      "mean": -0.0701,
+      "low": -0.1128,
+      "high": -0.0274
+    },
+    "dummy_against_dummies": {
+      "seams": 4182,
+      "families": 1002,
+      "mean": -0.0013,
+      "low": -0.0283,
+      "high": 0.0257
+    }
+  },
+  "average_shared_words": {
+    "distinctive": {
+      "A-B": 0.3684,
+      "A-D2": 0.671,
+      "D1-B": 0.6514
+    },
+    "matched_places": {
+      "A-B": 0.2456,
+      "A-D2": 0.2709,
+      "D1-B": 0.2755
+    },
+    "stock": {
+      "A-B": 0.1282,
+      "A-D2": 0.28,
+      "D1-B": 0.2944
+    },
+    "planted": {
+      "A-B": 0.4558,
+      "A-D2": 0.1939,
+      "D1-B": 0.1835
+    }
+  },
+  "different_words": {
+    "unit": "percentage points of word pairs that keep company",
+    "distinctive": {
+      "seams": 1724,
+      "families": 997,
+      "mean": -0.4704,
+      "low": -0.9026,
+      "high": -0.0381
+    },
+    "distinctive_part_one": {
+      "seams": 1003,
+      "families": 579,
+      "mean": -0.5093,
+      "low": -1.0599,
+      "high": 0.0412
+    },
+    "distinctive_part_two": {
+      "seams": 721,
+      "families": 418,
+      "mean": -0.4164,
+      "low": -1.1109,
+      "high": 0.2781
+    },
+    "stock": {
+      "seams": 2472,
+      "families": 1440,
+      "mean": -0.4399,
+      "low": -0.7602,
+      "high": -0.1197
+    },
+    "distinctive_minus_stock": {
+      "families": [
+        997,
+        1440
+      ],
+      "mean": -0.0304,
+      "low": -0.5738,
+      "high": 0.5129
+    },
+    "planted": {
+      "seams": 1727,
+      "families": 995,
+      "mean": 2.7749,
+      "low": 2.2734,
+      "high": 3.2765
+    }
+  },
+  "shorter_copies": {
+    "seams_searched": 4197,
+    "seams_with_any_second_copy": 79,
+    "outer": {
+      "same_family": 1,
+      "other_family": 4
+    },
+    "loop": {
+      "same_family": 1,
+      "other_family": 1
+    },
+    "long": {
+      "same_family": 45,
+      "other_family": 35
+    },
+    "families_with_more_outer": 4,
+    "families_with_more_loop": 1,
+    "sign_test_p": 0.375
+  },
+  "clean_returns": {
+    "both": {
+      "seams": 4197,
+      "clean_returns": 38,
+      "expected_by_decoy_rule": 179.0,
+      "estimated_false_share": 1.0
+    },
+    "part_one": {
+      "seams": 2246,
+      "clean_returns": 18,
+      "expected_by_decoy_rule": 100.5,
+      "estimated_false_share": 1.0
+    },
+    "part_two": {
+      "seams": 1951,
+      "clean_returns": 20,
+      "expected_by_decoy_rule": 78.5,
+      "estimated_false_share": 1.0
+    },
+    "rule_met_at_stock_phrases": {
+      "yes": 16,
+      "of": 3057
+    },
+    "rule_met_at_matched_places": {
+      "yes": 193,
+      "of": 16728
+    },
+    "rule_met_at_planted_interruptions": {
+      "yes": 216,
+      "of": 4197
+    }
+  },
+  "packet_triples": 3
+}

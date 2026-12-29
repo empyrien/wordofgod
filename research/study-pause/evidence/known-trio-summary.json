@@ -1,0 +1,195 @@
+{
+  "status": "CHECKED",
+  "reasons": [],
+  "scope": "Description of one known case. It tests no hypothesis and opens no other record's text.",
+  "texts": {
+    "BH00223": {
+      "family": "BH00223",
+      "panel": "BH",
+      "lang": "ar",
+      "others_in_family": [],
+      "written_words": 2672,
+      "paragraphs": 46,
+      "dataset_ids_usable": true,
+      "repeated_paragraph_numbers": []
+    },
+    "BH00653": {
+      "family": "BH00653",
+      "panel": "BH",
+      "lang": "-",
+      "others_in_family": [],
+      "written_words": 1156,
+      "paragraphs": 15,
+      "dataset_ids_usable": true,
+      "repeated_paragraph_numbers": []
+    },
+    "BH00475": {
+      "family": "BH00475",
+      "panel": "BH",
+      "lang": "-",
+      "others_in_family": [],
+      "written_words": 1513,
+      "paragraphs": 17,
+      "dataset_ids_usable": true,
+      "repeated_paragraph_numbers": []
+    }
+  },
+  "hub_paragraph_words": 36,
+  "families_distinct": true,
+  "versions": {
+    "BH00653": {
+      "hub_range": "16:1-16:40",
+      "version_range": "11:60-11:99",
+      "hub_words_before_range": 0,
+      "hub_words_after_range": 0,
+      "equal_words": 36,
+      "equal_words_in_named_paragraph": 36,
+      "paired_words_by_version_paragraph": {
+        "11": 36
+      },
+      "paired_words_by_kind": {
+        "same": 36
+      },
+      "unpaired": {
+        "added": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        },
+        "omitted": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        },
+        "replaced": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        },
+        "division": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        }
+      },
+      "address": {},
+      "differences_firm": 0,
+      "differences": 0,
+      "dataset_ids_of_equal_words": {
+        "same": 36
+      },
+      "score": 432,
+      "score_with_order_reversed": 18
+    },
+    "BH00475": {
+      "hub_range": "16:1-16:39",
+      "version_range": "11:61-11:99",
+      "hub_words_before_range": 0,
+      "hub_words_after_range": 1,
+      "equal_words": 32,
+      "equal_words_in_named_paragraph": 32,
+      "paired_words_by_version_paragraph": {
+        "11": 32
+      },
+      "paired_words_by_kind": {
+        "same": 32
+      },
+      "unpaired": {
+        "added": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        },
+        "omitted": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        },
+        "replaced": {
+          "places": 3,
+          "hub_words": 3,
+          "version_words": 3
+        },
+        "division": {
+          "places": 0,
+          "hub_words": 0,
+          "version_words": 0
+        }
+      },
+      "address": {},
+      "differences_firm": 3,
+      "differences": 3,
+      "dataset_ids_of_equal_words": {
+        "same": 32
+      },
+      "score": 366,
+      "score_with_order_reversed": 18
+    }
+  },
+  "three_way": {
+    "places": {
+      "words": {
+        "BH00475 alone": 3
+      }
+    },
+    "words_simply_added_or_omitted_alone": {
+      "BH00653": 0,
+      "BH00475": 0
+    }
+  },
+  "comparison": {
+    "verdict": "AGREES",
+    "versions": {
+      "BH00653": {
+        "pairs_in_both": 36,
+        "address_in_both": 0,
+        "alone_in_both": 0,
+        "pairs_beyond_the_other_range": [],
+        "address_for_a_reader": [],
+        "one_word_for_choice_two_here": [],
+        "pairs_placed_differently": [],
+        "pairs_only_here": [],
+        "address_only_in_choice": [],
+        "address_only_here": [],
+        "alone_only_in_choice": [],
+        "alone_only_here": []
+      },
+      "BH00475": {
+        "pairs_in_both": 29,
+        "address_in_both": 0,
+        "alone_in_both": 0,
+        "pairs_beyond_the_other_range": [
+          [
+            "16:1",
+            "11:61"
+          ],
+          [
+            "16:2",
+            "11:62"
+          ],
+          [
+            "16:3",
+            "11:63"
+          ]
+        ],
+        "address_for_a_reader": [],
+        "one_word_for_choice_two_here": [
+          [
+            "16:34",
+            "11:94"
+          ],
+          [
+            "16:38",
+            "11:98"
+          ]
+        ],
+        "pairs_placed_differently": [],
+        "pairs_only_here": [],
+        "address_only_in_choice": [],
+        "address_only_here": [],
+        "alone_only_in_choice": [],
+        "alone_only_here": []
+      }
+    }
+  }
+}

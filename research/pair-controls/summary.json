@@ -1,0 +1,2227 @@
+{
+  "design": {
+    "planned_passages": 24,
+    "locked_trial_complete": false,
+    "exploratory_passages": 23,
+    "missing_passage": 8,
+    "readers": [
+      {
+        "reader": 1,
+        "model": "gpt-6.2-sol",
+        "effort": "low"
+      },
+      {
+        "reader": 2,
+        "model": "gpt-6.1-sol",
+        "effort": "low"
+      },
+      {
+        "reader": 3,
+        "model": "gpt-6-sol",
+        "effort": "low"
+      },
+      {
+        "reader": 4,
+        "model": "gpt-6.1-terra",
+        "effort": "low"
+      }
+    ]
+  },
+  "input_sha256": {
+    "KEY.tsv": "cf7748beec62bf514cf8c89854bd33ba80f652221f837b9b8941ef2c9afa894a",
+    "first/r1.psv": "866cca15acf92b60c4755dd667be138cd6ae32849e999c61a931c81a7063ae38",
+    "first/r2.psv": "0ae5f555ac9aaf7d2967d7dccee7cf3daffb19500292cdc2ec7ba738a0e7c60e",
+    "first/r3.psv": "c46d05996b0962b35ce087e54c7186b4ae9aaff5344963fded978b347f041da3",
+    "first/r4.psv": "11f3cf4bcb6abaea8cbcb1bce4dad376c5d8d68d8abfcbc3489f695e59cbe76a",
+    "later/r1.psv": "4aced00601d3a334038ab835d8f52585e1639672398ba513d7c193a8a1db27c1",
+    "later/r2.psv": "205b319997f83f6fc54ae0c1877fd096ddc4a607239af8e1148976fbaa45699d",
+    "later/r3.psv": "9713f03b13dc59b7ce4b50a3c2b33cd2805c1e5bddcb9cc52c155d671268af5f",
+    "later/r4.psv": "34ff4c3bc855feefc9a524b7462821cb6222e371c2c29c23cfaf6fff96b1a75e"
+  },
+  "primary": {
+    "outcomes": {
+      "written_only": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        10,
+        12,
+        15,
+        17,
+        19,
+        21
+      ],
+      "placebo_only": [],
+      "both_pass": [],
+      "both_fail": [
+        5,
+        9,
+        11,
+        13,
+        14,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24
+      ]
+    },
+    "written_favored": 12,
+    "discordant": 12,
+    "fraction_written": 1.0,
+    "written_passes": 12,
+    "placebo_passes": 0,
+    "pass_difference": 12,
+    "total_per_arm": 23,
+    "two_sided_exact_sign_p": 0.00048828125,
+    "threshold": 10,
+    "reaches_threshold": true,
+    "threshold_extra_placebo": 11,
+    "survives_extra_placebo": true
+  },
+  "thresholds": {
+    "sign_test_alpha": 0.05,
+    "minimum_discordant": 6,
+    "sign_test_lines": [
+      {
+        "discordant": 6,
+        "original_min_written": 6,
+        "survives_extra_placebo_min_written": null
+      },
+      {
+        "discordant": 7,
+        "original_min_written": 7,
+        "survives_extra_placebo_min_written": null
+      },
+      {
+        "discordant": 8,
+        "original_min_written": 8,
+        "survives_extra_placebo_min_written": 8
+      },
+      {
+        "discordant": 9,
+        "original_min_written": 8,
+        "survives_extra_placebo_min_written": 9
+      },
+      {
+        "discordant": 10,
+        "original_min_written": 9,
+        "survives_extra_placebo_min_written": 10
+      },
+      {
+        "discordant": 11,
+        "original_min_written": 10,
+        "survives_extra_placebo_min_written": 10
+      },
+      {
+        "discordant": 12,
+        "original_min_written": 10,
+        "survives_extra_placebo_min_written": 11
+      },
+      {
+        "discordant": 13,
+        "original_min_written": 11,
+        "survives_extra_placebo_min_written": 12
+      },
+      {
+        "discordant": 14,
+        "original_min_written": 12,
+        "survives_extra_placebo_min_written": 12
+      },
+      {
+        "discordant": 15,
+        "original_min_written": 12,
+        "survives_extra_placebo_min_written": 13
+      },
+      {
+        "discordant": 16,
+        "original_min_written": 13,
+        "survives_extra_placebo_min_written": 13
+      },
+      {
+        "discordant": 17,
+        "original_min_written": 13,
+        "survives_extra_placebo_min_written": 14
+      },
+      {
+        "discordant": 18,
+        "original_min_written": 14,
+        "survives_extra_placebo_min_written": 15
+      },
+      {
+        "discordant": 19,
+        "original_min_written": 15,
+        "survives_extra_placebo_min_written": 15
+      },
+      {
+        "discordant": 20,
+        "original_min_written": 15,
+        "survives_extra_placebo_min_written": 16
+      },
+      {
+        "discordant": 21,
+        "original_min_written": 16,
+        "survives_extra_placebo_min_written": 17
+      },
+      {
+        "discordant": 22,
+        "original_min_written": 17,
+        "survives_extra_placebo_min_written": 17
+      },
+      {
+        "discordant": 23,
+        "original_min_written": 17,
+        "survives_extra_placebo_min_written": 18
+      },
+      {
+        "discordant": 24,
+        "original_min_written": 18,
+        "survives_extra_placebo_min_written": null
+      }
+    ],
+    "written_sensitivity": {
+      "observed": 12,
+      "possible_passes_out_of_24": [
+        12,
+        13
+      ],
+      "fewer_than_12": "does not apply"
+    },
+    "rare_familiar": {
+      "written": {
+        "absolute_gaps_if_missing_familiar_card_fails_or_passes": [
+          4,
+          3
+        ],
+        "reaches_five_both_ways": false
+      },
+      "placebo": {
+        "absolute_gaps_if_missing_familiar_card_fails_or_passes": [
+          0,
+          1
+        ],
+        "reaches_five_both_ways": false
+      }
+    },
+    "within_tier_written_minus_placebo": {
+      "rare": 8,
+      "familiar": 4
+    },
+    "familiar_gap_if_missing_pair_assigned_all_possible_outcomes": [
+      3,
+      4,
+      5
+    ],
+    "zero_placebo_upper_95_percent_rounded": {
+      "out_of_24": 14,
+      "out_of_23": 15
+    }
+  },
+  "secondary": {
+    "passes": {
+      "rare": {
+        "written": {
+          "passes": 8,
+          "total": 12
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 12
+        }
+      },
+      "familiar": {
+        "written": {
+          "passes": 4,
+          "total": 11
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 11
+        }
+      }
+    },
+    "CC": {
+      "rare": {
+        "written": {
+          "passes": 8,
+          "total": 12
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 12
+        }
+      },
+      "familiar": {
+        "written": {
+          "passes": 8,
+          "total": 11
+        },
+        "placebo": {
+          "passes": 1,
+          "total": 11
+        }
+      }
+    },
+    "recognized_passages": [],
+    "custodian_marked_passages": [
+      2,
+      9,
+      11,
+      15,
+      24
+    ],
+    "excluded_passages": [
+      2,
+      9,
+      11,
+      15,
+      24
+    ],
+    "unmarked_unrecognized_passes": {
+      "rare": {
+        "written": {
+          "passes": 7,
+          "total": 9
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 9
+        }
+      },
+      "familiar": {
+        "written": {
+          "passes": 3,
+          "total": 9
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 9
+        }
+      }
+    },
+    "unmarked_unrecognized_CC": {
+      "rare": {
+        "written": {
+          "passes": 7,
+          "total": 9
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 9
+        }
+      },
+      "familiar": {
+        "written": {
+          "passes": 7,
+          "total": 9
+        },
+        "placebo": {
+          "passes": 0,
+          "total": 9
+        }
+      }
+    },
+    "B": {
+      "written": {
+        "cards": 0,
+        "votes": 0
+      },
+      "placebo": {
+        "cards": 2,
+        "votes": 2
+      }
+    },
+    "gloss_audit": {
+      "102": {
+        "classification": "similar",
+        "reason": "Promised messenger, Babi community, reported appearance."
+      },
+      "105": {
+        "classification": "ambiguous",
+        "reason": "First-person creation versus passive creation; both describe the same protective purpose and subsequent fight."
+      },
+      "106": {
+        "classification": "similar",
+        "reason": "Inaccessibility of the divine essence."
+      },
+      "107": {
+        "classification": "different",
+        "reason": "Reader 1 asks why the beloved changed his face; reader 2 says the beloved did not change it."
+      },
+      "108": {
+        "classification": "similar",
+        "reason": "Self and fragrances of holiness and grace."
+      },
+      "110": {
+        "classification": "similar",
+        "reason": "Disclosure and becoming known."
+      },
+      "112": {
+        "classification": "similar",
+        "reason": "The servant's friendship has not slackened."
+      },
+      "118": {
+        "classification": "similar",
+        "reason": "The servant's path is love for God; the final conjunction differs."
+      },
+      "122": {
+        "classification": "similar",
+        "reason": "Divine knowledge and inspiration; glosses differ in wording and temporal or object construction."
+      },
+      "202": {
+        "classification": "ambiguous",
+        "reason": "Self-praise versus praise of Himself; both give elevation of religion as purpose of truth-telling."
+      },
+      "204": {
+        "classification": "ambiguous",
+        "reason": "Reader 3 gives a taking statement; reader 4 reads a purpose clause. Subject matter and taking relation align."
+      },
+      "207": {
+        "classification": "similar",
+        "reason": "Order against departure from Iraq without permission."
+      },
+      "211": {
+        "classification": "similar",
+        "reason": "Manifestation and timing of mission."
+      },
+      "212": {
+        "classification": "similar",
+        "reason": "Mention of Qurrat al-Ayn and servant's lack of knowledge of a letter."
+      },
+      "213": {
+        "classification": "similar",
+        "reason": "Invocation, divine knowledge, witness and will."
+      },
+      "217": {
+        "classification": "similar",
+        "reason": "Second imprisonment and manifestation of unbelief."
+      },
+      "220": {
+        "classification": "similar",
+        "reason": "Creation from followers' lights; uncertain earlier nouns."
+      }
+    }
+  },
+  "cards": [
+    {
+      "card": 101,
+      "passage": 10,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            9
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 102,
+      "passage": 19,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Promised messenger, Babi community, reported appearance."
+      }
+    },
+    {
+      "card": 103,
+      "passage": 14,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 104,
+      "passage": 16,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "B",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": true
+    },
+    {
+      "card": 105,
+      "passage": 3,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            7
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            7
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "ambiguous",
+        "reason": "First-person creation versus passive creation; both describe the same protective purpose and subsequent fight."
+      }
+    },
+    {
+      "card": 106,
+      "passage": 1,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            1,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            1,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Inaccessibility of the divine essence."
+      }
+    },
+    {
+      "card": 107,
+      "passage": 5,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            6,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            7,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "different",
+        "reason": "Reader 1 asks why the beloved changed his face; reader 2 says the beloved did not change it."
+      }
+    },
+    {
+      "card": 108,
+      "passage": 7,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Self and fragrances of holiness and grace."
+      }
+    },
+    {
+      "card": 109,
+      "passage": 24,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 110,
+      "passage": 21,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Disclosure and becoming known."
+      }
+    },
+    {
+      "card": 111,
+      "passage": 23,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 112,
+      "passage": 17,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            3,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            3,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "The servant's friendship has not slackened."
+      }
+    },
+    {
+      "card": 113,
+      "passage": 12,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 114,
+      "passage": 22,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "U",
+          "links": [
+            0,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 115,
+      "passage": 4,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 116,
+      "passage": 11,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            8
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 117,
+      "passage": 20,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 118,
+      "passage": 13,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            8
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            7
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "The servant's path is love for God; the final conjunction differs."
+      }
+    },
+    {
+      "card": 119,
+      "passage": 6,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "B",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": true
+    },
+    {
+      "card": 120,
+      "passage": 18,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 121,
+      "passage": 2,
+      "panel": 1,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 122,
+      "passage": 15,
+      "panel": 1,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Divine knowledge and inspiration; glosses differ in wording and temporal or object construction."
+      }
+    },
+    {
+      "card": 123,
+      "passage": 9,
+      "panel": 1,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 201,
+      "passage": 13,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 202,
+      "passage": 6,
+      "panel": 2,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            6
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            6
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "ambiguous",
+        "reason": "Self-praise versus praise of Himself; both give elevation of religion as purpose of truth-telling."
+      }
+    },
+    {
+      "card": 203,
+      "passage": 14,
+      "panel": 2,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 204,
+      "passage": 22,
+      "panel": 2,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            6,
+            9
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            2,
+            9
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "ambiguous",
+        "reason": "Reader 3 gives a taking statement; reader 4 reads a purpose clause. Subject matter and taking relation align."
+      }
+    },
+    {
+      "card": 205,
+      "passage": 3,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 206,
+      "passage": 24,
+      "panel": 2,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 207,
+      "passage": 4,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            6,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            6,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Order against departure from Iraq without permission."
+      }
+    },
+    {
+      "card": 208,
+      "passage": 7,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 209,
+      "passage": 23,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 210,
+      "passage": 11,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 211,
+      "passage": 16,
+      "panel": 2,
+      "arm": "written",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            8
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            9
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Manifestation and timing of mission."
+      }
+    },
+    {
+      "card": 212,
+      "passage": 2,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Mention of Qurrat al-Ayn and servant's lack of knowledge of a letter."
+      }
+    },
+    {
+      "card": 213,
+      "passage": 15,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            4,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Invocation, divine knowledge, witness and will."
+      }
+    },
+    {
+      "card": 214,
+      "passage": 1,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 215,
+      "passage": 21,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 216,
+      "passage": 19,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 217,
+      "passage": 12,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            7
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            7
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Second imprisonment and manifestation of unbelief."
+      }
+    },
+    {
+      "card": 218,
+      "passage": 20,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            10
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 219,
+      "passage": 17,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            0,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 220,
+      "passage": 10,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            9
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            9
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": true,
+      "CC": true,
+      "any_B": false,
+      "gloss_audit": {
+        "classification": "similar",
+        "reason": "Creation from followers' lights; uncertain earlier nouns."
+      }
+    },
+    {
+      "card": 221,
+      "passage": 9,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "links": [
+            8,
+            9
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 222,
+      "passage": 18,
+      "panel": 2,
+      "arm": "written",
+      "tier": "rare",
+      "openings": [
+        {
+          "verdict": "C",
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "C",
+          "links": [
+            8,
+            8
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    },
+    {
+      "card": 223,
+      "passage": 5,
+      "panel": 2,
+      "arm": "placebo",
+      "tier": "familiar",
+      "openings": [
+        {
+          "verdict": "U",
+          "recognized": "no"
+        },
+        {
+          "verdict": "U",
+          "recognized": "no"
+        }
+      ],
+      "endings": [
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        },
+        {
+          "verdict": "N",
+          "links": [
+            8,
+            0
+          ],
+          "recognized": "no"
+        }
+      ],
+      "pass": false,
+      "CC": false,
+      "any_B": false
+    }
+  ]
+}

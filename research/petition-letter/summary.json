@@ -1,0 +1,56 @@
+{
+  "seed": 20261224,
+  "parameters": {
+    "MIN_RUN": 6,
+    "CONT_LEN": 19,
+    "DISCOVERY_SPLITS": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "cue_normalized": "اسالك",
+    "MAX_DISCOVERY": 8
+  },
+  "main_records": 22942,
+  "cue_occurrences_in_main_records": 21,
+  "runs_with_min_cues": 0,
+  "discovery_runs_examined_splits_0_3": 0,
+  "reproduction": {
+    "six_names_reproduced": false,
+    "location": null,
+    "expected_reduced_normalized": "فردحيقيومحكمعدلقدوس"
+  },
+  "card_counts_by_type": {
+    "c2": 7,
+    "c3": 10,
+    "B": 7
+  },
+  "total_cards": 24,
+  "screen_distribution": {
+    "c2": {
+      "not_tileable": 6,
+      "tileable": 1
+    },
+    "c3": {
+      "tileable": 2,
+      "not_tileable": 8
+    },
+    "B": {
+      "tileable": 2,
+      "not_tileable": 5
+    }
+  },
+  "limits": [
+    "main records only (pin == family)",
+    "discovery and controls from splits 0-3; split 4 reserved",
+    "reproduction check scans all splits",
+    "records.tsv not used; paragraph order from forms.tsv",
+    "normalization is the script's own scheme (protocol §11); verify cue_occurrences before trusting the packet"
+  ],
+  "failure_criteria": [
+    "stop if planted/genuine positives do not out-read c2/c3 controls",
+    "record c2/c3 acceptance as the false-positive rate",
+    "a discovery (D) card is a lead only if it reads, beats controls, and its withheld continuation also reads"
+  ]
+}

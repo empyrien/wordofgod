@@ -1,0 +1,8 @@
+# Which name is written beside ‘Aẓím?
+
+An [earlier report from commit 504107ff](https://github.com/empyrien/wordofgod/blob/504107ff/research/day-register/README.md#who-received-the-texts) found that BB00334, a letter to ‘Abdu’l-Karím, pairs a series of names with the recipients in the register of the Five Modes. The day 9 pair was the exception. The register has الأجمل and the letter's electronic text has الجليل. It also has الجليل for another recipient. The report asked for a check of Princeton.
+
+While examining **other** lines of this letter for [a different name](who-plan.md), we located the photograph in Princeton 3, image 144, left page, **138r**. So far I have seen this page at 644 pixels across the whole double page, without reading these lines, plus a large view of the **other** side of the leaf. I expect the word beside العظيم to be **الجميل**, the Beautiful, with a mīm, as opposed to الجليل, the Majestic, with a lām. The comparison later in the enumeration should read **الجليل** with a lām. I have not yet enlarged or transcribed 138r.
+
+* Keep the register, this prediction and the electronic transcription out of the inputs to two other readers. Ask them separately to read the names and copy the relevant lines. In particular, no multiple choice. Record hesitation and disagreement. Take a character comparison from the same hand seriously even if it goes against the register.
+* Report the literal spelling, the other names in order, and whether a distinction between those two glyphs is supportable. If the hand writes lām twice, keep the register discrepancy. Even a clear different reading would tell us about that copy. It would not establish the autograph, or prove that one table was generated from another.

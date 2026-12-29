@@ -1,0 +1,7 @@
+# Checks before opening cards
+
+The original [24-passage run](locked.json) found 23. The subsequent [amendment](amend.md) keeps the selection fixed and labels this exercise exploratory. Use one model per reader, in numerical order Sol 6.2, Sol 6.1, Sol 6 and Terra 6.1 at low effort. Only give each the eight-word openings. Lock those votes before sending the same reader their own 12-word cards in the original order. Protocol references to readers are to these sessions. They can share training and errors. The cards are for benchmarking and can never count as new language.
+
+* I reviewed the 23 written locations in the marked corpus. The recorded languages look reasonable. No definite heading or separate quotation stood out to me. Item 2 mentions the servant and a letter. It may involve a secretary's voice. Item 11 around بهال ارسل has a possible word division problem. Item 9 changes its form of address, 15 includes an invocation, and 24 contains a Persian to Arabic shift. Retain all.
+* Rare endings average 4.29 versus 4.44 letters per written word (written, placebo). Familiar endings average 3.55 versus 3.73. Differences in vocalization marks per word are 0.02 and 0.00. The shorter original endings may be a clue. There is no adjustment.
+* The custodian has seen the key to check the original wording. The first example of the reader form was visible during setup. None of the readers has access to these notes or the key by design.

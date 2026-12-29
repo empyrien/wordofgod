@@ -7,9 +7,9 @@ from first_scan import requests, find
 
 # Independent spelling check, ordinary unvocalized Arabic, without the basmala.
 TEXT="والعصر إن الإنسان لفي خسر إلا الذين آمنوا وعملوا الصالحات وتواصوا بالحق وتواصوا بالصبر"
-# Paragraphs identified by reading the commentary headings, including the inferred alif.
+# Paragraphs identified by reading the commentary headings, including the mid-paragraph 69th.
 PARAS=(57,58,59,61,62,63,65,66,67,*range(69,86),*range(87,95),*range(96,122),
-       124,*range(131,138),140,141,142,155,156)
+       124,*range(131,138),139,141,142,155,156)
 
 
 def headings(words):
@@ -19,14 +19,18 @@ def headings(words):
         w=words[n]
         z=[inv.normalize(t)for t in w]
         if k==1:j=5
-        elif k==69:j=1
+        elif k==69:
+            # The 69th marker occurs well past the opening of ¶139.
+            phrase="الحرف التاسع و الستين حرف الالف".split()
+            (start,)=(t for t in range(len(z))if z[t:t+len(phrase)]==phrase)
+            j=start+len(phrase)-1
         else:j=max(i for i,u in enumerate(z[:7])if u in ("حرف","حروف"))+1
         stem=z[j][2:]
         assert z[j][:2]=="ال" and stem[0]==sura[k-1],(k,n,stem,sura[k-1])
-        i=next((i for i,u in enumerate(z[:4]) if u in ("حرف","الحرف")),None)
+        i=next((i for i,u in enumerate(z[:j]) if u in ("حرف","الحرف")),None)
         label=string(w[i+1:4 if k==1 else j-1]) if i is not None else ""
         yield dict(ordinal=k,paragraph=n,word=j+1,ordinal_text=label,letter_name=w[j],
-                   letter=stem[0],explicit=int(k!=69))
+                   letter=stem[0],explicit=int(bool(label)))
 
 
 def scan(raw,out):

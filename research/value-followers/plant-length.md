@@ -1,0 +1,5 @@
+# One work can be longer than the source for a control
+
+The natural transfer and prior-value tests had already been run when the first power run stopped before producing its table. One alternative assignment required a single stretch of 5,557 words. The longest held-out AB work in its language contains only 4,657. This is possible for a common marker in the longest writings of the Báb. The Persian maximum is 5,220.
+
+Keep the same 100 assignments, seeds, nominated targets for implantation and single-work rule. Record any trial that would need a longer source as **unavailable** across its three conditions. Leave all its score fields empty. Do not concatenate works or replace the target or trial with an easier one. In applying the 80/100 requirement count no recovery for unavailable trials. For the upper bound of five scrambled successes, also report how many successes would be possible if every missing trial passed. The same correction applies to both models. No changes to natural results.

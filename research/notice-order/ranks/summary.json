@@ -1,0 +1,200 @@
+{
+  "benchmark": {
+    "C": {
+      "ambiguous": 11,
+      "forced": 42,
+      "forced_correct": 26,
+      "losses": 4,
+      "positions": 68,
+      "sign": 0.0245208740234375,
+      "ties": 8,
+      "whole": 10,
+      "wins": 13
+    },
+    "G": {
+      "ambiguous": 11,
+      "forced": 40,
+      "forced_correct": 15,
+      "losses": 7,
+      "positions": 68,
+      "sign": 0.3145294189453125,
+      "ties": 8,
+      "whole": 6,
+      "wins": 10
+    },
+    "J": {
+      "ambiguous": 5,
+      "forced": 58,
+      "forced_correct": 35,
+      "losses": 5,
+      "positions": 68,
+      "sign": 0.005311012268066406,
+      "ties": 2,
+      "whole": 12,
+      "wins": 18
+    },
+    "gain": 5,
+    "loss": 0,
+    "n": 25,
+    "p_gain": null
+  },
+  "benchmark_witnessed": {
+    "C": {
+      "ambiguous": 2,
+      "forced": 7,
+      "forced_correct": 5,
+      "losses": 1,
+      "positions": 11,
+      "sign": null,
+      "ties": 1,
+      "whole": 2,
+      "wins": 2
+    },
+    "G": {
+      "ambiguous": 2,
+      "forced": 7,
+      "forced_correct": 6,
+      "losses": 1,
+      "positions": 11,
+      "sign": null,
+      "ties": 1,
+      "whole": 2,
+      "wins": 2
+    },
+    "J": {
+      "ambiguous": 0,
+      "forced": 11,
+      "forced_correct": 9,
+      "losses": 1,
+      "positions": 11,
+      "sign": null,
+      "ties": 0,
+      "whole": 3,
+      "wins": 3
+    },
+    "gain": 1,
+    "loss": 0,
+    "n": 4,
+    "p_gain": null
+  },
+  "pool_all_BH": {
+    "accepted": 3,
+    "accepted_families": 3,
+    "accepted_true": 0,
+    "complete": [],
+    "hosts": 25,
+    "n": 68,
+    "unique_first": {
+      "C": 0,
+      "G": 0,
+      "J": 0
+    },
+    "when_missing": 3
+  },
+  "pool_benchmark": {
+    "accepted": 4,
+    "accepted_families": 4,
+    "accepted_true": 1,
+    "complete": [],
+    "hosts": 25,
+    "n": 68,
+    "unique_first": {
+      "C": 4,
+      "G": 1,
+      "J": 9
+    },
+    "when_missing": 4
+  },
+  "pool_transfer": {
+    "accepted": 23,
+    "accepted_families": 19,
+    "accepted_true": 7,
+    "complete": [],
+    "hosts": 110,
+    "n": 426,
+    "unique_first": {
+      "C": 31,
+      "G": 1,
+      "J": 29
+    },
+    "when_missing": 17
+  },
+  "transfer": {
+    "C": {
+      "ambiguous": 38,
+      "forced": 286,
+      "forced_correct": 168,
+      "losses": 23,
+      "positions": 371,
+      "sign": 1.897524589083901e-06,
+      "ties": 20,
+      "whole": 36,
+      "wins": 67
+    },
+    "G": {
+      "ambiguous": 55,
+      "forced": 226,
+      "forced_correct": 98,
+      "losses": 32,
+      "positions": 371,
+      "sign": 0.006875192869251455,
+      "ties": 22,
+      "whole": 27,
+      "wins": 56
+    },
+    "J": {
+      "ambiguous": 16,
+      "forced": 339,
+      "forced_correct": 192,
+      "losses": 27,
+      "positions": 371,
+      "sign": 4.850865402264233e-07,
+      "ties": 6,
+      "whole": 42,
+      "wins": 77
+    },
+    "gain": 13,
+    "loss": 3,
+    "n": 110,
+    "p_gain": 0.0106353759765625
+  },
+  "transfer_witnessed": {
+    "C": {
+      "ambiguous": 17,
+      "forced": 93,
+      "forced_correct": 54,
+      "losses": 8,
+      "positions": 132,
+      "sign": 0.002275692066177726,
+      "ties": 8,
+      "whole": 12,
+      "wins": 25
+    },
+    "G": {
+      "ambiguous": 22,
+      "forced": 82,
+      "forced_correct": 33,
+      "losses": 16,
+      "positions": 132,
+      "sign": 0.4320831202203408,
+      "ties": 7,
+      "whole": 8,
+      "wins": 18
+    },
+    "J": {
+      "ambiguous": 7,
+      "forced": 118,
+      "forced_correct": 66,
+      "losses": 9,
+      "positions": 132,
+      "sign": 0.00053250981727615,
+      "ties": 2,
+      "whole": 15,
+      "wins": 30
+    },
+    "gain": 5,
+    "loss": 0,
+    "n": 41,
+    "p_gain": null
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "anagrams": {
+    "D": 6879,
+    "E": 5208,
+    "T": 6565
+  },
+  "overview": {
+    "D_-": {
+      "tokens": 1364415,
+      "works": 2167
+    },
+    "D_ar": {
+      "few_types": 18926,
+      "few_uses": 23277,
+      "first": 521239,
+      "next_G": 179796,
+      "next_N": 15211,
+      "next_O": 3399,
+      "next_U": 321212,
+      "next_V": 1621,
+      "nouns": 6870,
+      "partition_types": 6385,
+      "partition_uses": 258100,
+      "tokens": 907551,
+      "used_types": 6159,
+      "used_uses": 239862,
+      "verbs": 815,
+      "works": 3642
+    },
+    "D_fa": {
+      "few_types": 13012,
+      "few_uses": 15828,
+      "first": 171534,
+      "next_G": 47050,
+      "next_N": 8049,
+      "next_O": 2612,
+      "next_U": 112294,
+      "next_V": 1529,
+      "nouns": 3686,
+      "partition_types": 3585,
+      "partition_uses": 75607,
+      "tokens": 299647,
+      "used_types": 3538,
+      "used_uses": 80099,
+      "verbs": 690,
+      "works": 1014
+    },
+    "E_-": {
+      "tokens": 936457,
+      "works": 1407
+    },
+    "E_ar": {
+      "few_types": 15636,
+      "few_uses": 19196,
+      "first": 358031,
+      "next_G": 123040,
+      "next_N": 10399,
+      "next_O": 2340,
+      "next_U": 221157,
+      "next_V": 1095,
+      "nouns": 4395,
+      "partition_types": 4904,
+      "partition_uses": 163416,
+      "relative_types": 644,
+      "relative_uses": 38379,
+      "tokens": 615732,
+      "used_types": 4434,
+      "used_uses": 137040,
+      "verbs": 423,
+      "works": 2525
+    },
+    "E_fa": {
+      "few_types": 12165,
+      "few_uses": 14810,
+      "first": 119204,
+      "next_G": 33048,
+      "next_N": 5668,
+      "next_O": 1800,
+      "next_U": 77697,
+      "next_V": 991,
+      "nouns": 2062,
+      "partition_types": 2906,
+      "partition_uses": 53898,
+      "relative_types": 383,
+      "relative_uses": 9478,
+      "tokens": 232193,
+      "used_types": 2637,
+      "used_uses": 41018,
+      "verbs": 401,
+      "works": 664
+    },
+    "T_-": {
+      "tokens": 237099,
+      "works": 38
+    },
+    "T_ar": {
+      "few_types": 48894,
+      "few_uses": 57988,
+      "first": 306187,
+      "next_G": 116064,
+      "next_N": 9825,
+      "next_O": 1992,
+      "next_U": 177310,
+      "next_V": 996,
+      "nouns": 3554,
+      "partition_types": 8675,
+      "partition_uses": 123656,
+      "relative_types": 1009,
+      "relative_uses": 22019,
+      "tokens": 1353823,
+      "used_types": 7718,
+      "used_uses": 102524,
+      "verbs": 382,
+      "works": 556
+    },
+    "T_fa": {
+      "few_types": 3659,
+      "few_uses": 4246,
+      "first": 6924,
+      "next_G": 1798,
+      "next_N": 415,
+      "next_O": 92,
+      "next_U": 4466,
+      "next_V": 153,
+      "nouns": 70,
+      "partition_types": 265,
+      "partition_uses": 1390,
+      "relative_types": 51,
+      "relative_uses": 258,
+      "tokens": 19748,
+      "used_types": 209,
+      "used_uses": 1030,
+      "verbs": 24,
+      "works": 23
+    }
+  },
+  "special": {
+    "D_ar_19": {
+      "few_types": 20,
+      "few_uses": 31,
+      "nouns": 28,
+      "partition_types": 4,
+      "partition_uses": 97,
+      "used_types": 6,
+      "used_uses": 458,
+      "verbs": 0
+    },
+    "D_ar_361": {
+      "few_types": 26,
+      "few_uses": 30,
+      "nouns": 1,
+      "partition_types": 6,
+      "partition_uses": 226,
+      "used_types": 7,
+      "used_uses": 37,
+      "verbs": 0
+    },
+    "D_ar_5": {
+      "nouns": 32,
+      "used_types": 3,
+      "used_uses": 402,
+      "verbs": 0
+    },
+    "D_ar_9": {
+      "few_types": 3,
+      "few_uses": 3,
+      "nouns": 0,
+      "partition_types": 4,
+      "partition_uses": 228,
+      "used_types": 4,
+      "used_uses": 16,
+      "verbs": 0
+    },
+    "D_ar_95": {
+      "few_types": 41,
+      "few_uses": 51,
+      "nouns": 36,
+      "partition_types": 15,
+      "partition_uses": 1188,
+      "used_types": 16,
+      "used_uses": 1417,
+      "verbs": 48
+    },
+    "D_fa_19": {
+      "few_types": 17,
+      "few_uses": 21,
+      "nouns": 6,
+      "partition_types": 3,
+      "partition_uses": 66,
+      "used_types": 8,
+      "used_uses": 249,
+      "verbs": 3
+    },
+    "D_fa_361": {
+      "few_types": 19,
+      "few_uses": 24,
+      "nouns": 0,
+      "partition_types": 6,
+      "partition_uses": 85,
+      "used_types": 2,
+      "used_uses": 13,
+      "verbs": 0
+    },
+    "D_fa_5": {
+      "few_types": 3,
+      "few_uses": 4,
+      "nouns": 4,
+      "used_types": 3,
+      "used_uses": 70,
+      "verbs": 0
+    },
+    "D_fa_9": {
+      "few_types": 9,
+      "few_uses": 13,
+      "nouns": 11,
+      "partition_types": 5,
+      "partition_uses": 185,
+      "used_types": 4,
+      "used_uses": 164,
+      "verbs": 3
+    },
+    "D_fa_95": {
+      "few_types": 18,
+      "few_uses": 22,
+      "nouns": 10,
+      "partition_types": 8,
+      "partition_uses": 217,
+      "used_types": 17,
+      "used_uses": 257,
+      "verbs": 5
+    },
+    "E_ar_19": {
+      "few_types": 14,
+      "few_uses": 19,
+      "nouns": 0,
+      "partition_types": 10,
+      "partition_uses": 337,
+      "used_types": 3,
+      "used_uses": 74,
+      "verbs": 0
+    },
+    "E_ar_361": {
+      "few_types": 19,
+      "few_uses": 25,
+      "nouns": 0,
+      "partition_types": 3,
+      "partition_uses": 12,
+      "used_types": 5,
+      "used_uses": 142,
+      "verbs": 2
+    },
+    "E_ar_5": {
+      "few_types": 4,
+      "few_uses": 4,
+      "partition_types": 2,
+      "partition_uses": 230
+    },
+    "E_ar_9": {
+      "few_types": 6,
+      "few_uses": 10,
+      "nouns": 1,
+      "partition_types": 2,
+      "partition_uses": 7,
+      "relative_types": 1,
+      "relative_uses": 84,
+      "used_types": 1,
+      "used_uses": 54,
+      "verbs": 0
+    },
+    "E_ar_95": {
+      "few_types": 42,
+      "few_uses": 54,
+      "nouns": 5,
+      "partition_types": 12,
+      "partition_uses": 990,
+      "relative_types": 2,
+      "relative_uses": 502,
+      "used_types": 10,
+      "used_uses": 264,
+      "verbs": 0
+    },
+    "E_fa_19": {
+      "few_types": 11,
+      "few_uses": 14,
+      "nouns": 0,
+      "partition_types": 8,
+      "partition_uses": 172,
+      "used_types": 6,
+      "used_uses": 43,
+      "verbs": 2
+    },
+    "E_fa_361": {
+      "few_types": 14,
+      "few_uses": 17,
+      "nouns": 0,
+      "partition_types": 1,
+      "partition_uses": 4,
+      "used_types": 6,
+      "used_uses": 50,
+      "verbs": 0
+    },
+    "E_fa_5": {
+      "few_types": 2,
+      "few_uses": 3,
+      "partition_types": 2,
+      "partition_uses": 47
+    },
+    "E_fa_9": {
+      "few_types": 11,
+      "few_uses": 12,
+      "nouns": 2,
+      "partition_types": 5,
+      "partition_uses": 107,
+      "relative_types": 1,
+      "relative_uses": 86,
+      "used_types": 1,
+      "used_uses": 29,
+      "verbs": 0
+    },
+    "E_fa_95": {
+      "few_types": 22,
+      "few_uses": 30,
+      "nouns": 2,
+      "partition_types": 14,
+      "partition_uses": 186,
+      "relative_types": 2,
+      "relative_uses": 44,
+      "used_types": 4,
+      "used_uses": 110,
+      "verbs": 0
+    },
+    "T_ar_19": {
+      "few_types": 30,
+      "few_uses": 36,
+      "nouns": 3,
+      "partition_types": 10,
+      "partition_uses": 289,
+      "used_types": 20,
+      "used_uses": 312,
+      "verbs": 0
+    },
+    "T_ar_361": {
+      "few_types": 53,
+      "few_uses": 61,
+      "nouns": 1,
+      "partition_types": 6,
+      "partition_uses": 35,
+      "relative_types": 1,
+      "relative_uses": 3,
+      "used_types": 9,
+      "used_uses": 155,
+      "verbs": 0
+    },
+    "T_ar_5": {
+      "few_types": 3,
+      "few_uses": 3,
+      "nouns": 2,
+      "partition_types": 3,
+      "partition_uses": 154,
+      "used_types": 2,
+      "used_uses": 20,
+      "verbs": 0
+    },
+    "T_ar_9": {
+      "few_types": 13,
+      "few_uses": 17,
+      "nouns": 1,
+      "partition_types": 4,
+      "partition_uses": 71,
+      "relative_types": 1,
+      "relative_uses": 93,
+      "used_types": 5,
+      "used_uses": 26,
+      "verbs": 0
+    },
+    "T_ar_95": {
+      "few_types": 59,
+      "few_uses": 71,
+      "nouns": 10,
+      "partition_types": 23,
+      "partition_uses": 528,
+      "relative_types": 3,
+      "relative_uses": 275,
+      "used_types": 16,
+      "used_uses": 343,
+      "verbs": 2
+    },
+    "T_fa_19": {
+      "few_types": 8,
+      "few_uses": 11
+    },
+    "T_fa_361": {
+      "few_types": 6,
+      "few_uses": 6
+    },
+    "T_fa_5": {
+      "partition_types": 1,
+      "partition_uses": 5
+    },
+    "T_fa_9": {
+      "few_types": 5,
+      "few_uses": 6,
+      "partition_types": 1,
+      "partition_uses": 4
+    },
+    "T_fa_95": {
+      "few_types": 9,
+      "few_uses": 12,
+      "partition_types": 1,
+      "partition_uses": 4
+    }
+  }
+}

@@ -1,0 +1,106 @@
+section,item,value
+input,records_in_csv,23220
+input,records_with_text,23212
+input,text_records_absent_from_csv,0
+input,families,22934
+input,written_words,8260110
+input,joined_tokens,7486796
+input,records_tsv_rows,23220
+input,records_tsv_rows_agreeing_with_forms,23212
+input,records_tsv_rows_without_text,8
+scope,BB_BH_families,12032
+scope,short_families_eligible,8346
+scope,short_families_eligible_not_exposed,8343
+test,family_groups_voting,11
+test,groups_with_informative_host,11
+test,terminal_observed,1
+test,terminal_expected_by_paragraph_placement,0.732
+test,primary_p_one_sided,0.5529
+test,mirror_terminal_votes,1
+test,mirror_initial_votes,1
+test,mirror_p_two_sided,1
+pairs_short>host,TERMINAL BB>BB,1
+pairs_short>host,TERMINAL BB>BH,0
+pairs_short>host,TERMINAL BH>BB,0
+pairs_short>host,TERMINAL BH>BH,0
+pairs_short>host,INITIAL BB>BB,0
+pairs_short>host,INITIAL BB>BH,0
+pairs_short>host,INITIAL BH>BB,1
+pairs_short>host,INITIAL BH>BH,0
+pairs_short>host,INTERIOR BB>BB,3
+pairs_short>host,INTERIOR BB>BH,1
+pairs_short>host,INTERIOR BH>BB,1
+pairs_short>host,INTERIOR BH>BH,5
+pairs_short>host,CITED BB>BB,0
+pairs_short>host,CITED BB>BH,0
+pairs_short>host,CITED BH>BB,0
+pairs_short>host,CITED BH>BH,3
+pairs_short>host,WHOLE BB>BB,0
+pairs_short>host,WHOLE BB>BH,0
+pairs_short>host,WHOLE BH>BB,0
+pairs_short>host,WHOLE BH>BH,0
+pairs_short>host,COMMON BB>BB,5
+pairs_short>host,COMMON BB>BH,0
+pairs_short>host,COMMON BH>BB,0
+pairs_short>host,COMMON BH>BH,0
+pairs_short>host,TERMINAL main records only,1
+control,short_works tested,8427
+control,short_works TERMINAL,1
+control,short_works INITIAL,1
+control,short_works INTERIOR,10
+control,short_works CITED,3
+control,short_works WHOLE,0
+control,short_works LONGER,0
+control,short_works COMMON,2
+control,control_closings tested,7095
+control,control_closings TERMINAL,0
+control,control_closings INITIAL,1
+control,control_closings INTERIOR,1
+control,control_closings CITED,0
+control,control_closings WHOLE,0
+control,control_closings LONGER,8
+control,control_closings COMMON,2
+control,control_middles tested,7095
+control,control_middles TERMINAL,0
+control,control_middles INITIAL,1
+control,control_middles INTERIOR,1
+control,control_middles CITED,1
+control,control_middles WHOLE,0
+control,control_middles LONGER,12
+control,control_middles COMMON,3
+sensitivity,TERMINAL at 0.70,1
+sensitivity,INITIAL at 0.70,2
+sensitivity,INTERIOR at 0.70,14
+sensitivity,TERMINAL at 0.80,1
+sensitivity,INITIAL at 0.80,1
+sensitivity,INTERIOR at 0.80,10
+sensitivity,TERMINAL at 0.90,0
+sensitivity,INITIAL at 0.90,1
+sensitivity,INTERIOR at 0.90,3
+dedup_terminal_new,family_pairs,1
+dedup_terminal_new,family_pairs_across_splits,1
+dedup_terminal_new,short_families_not_independent,1
+dedup_terminal_new,short_families_with_partner_in_other_split,1
+dedup_terminal_new,families_touched,2
+dedup_terminal_new,groups,1
+dedup_terminal_new,independent_units_lost,1
+dedup_terminal_new,largest_group,2
+dedup_all_specific_new,family_pairs,15
+dedup_all_specific_new,family_pairs_across_splits,13
+dedup_all_specific_new,short_families_not_independent,15
+dedup_all_specific_new,short_families_with_partner_in_other_split,13
+dedup_all_specific_new,families_touched,29
+dedup_all_specific_new,groups,14
+dedup_all_specific_new,independent_units_lost,15
+dedup_all_specific_new,largest_group,3
+dedup_all_specific_with_exposed,family_pairs,16
+dedup_all_specific_with_exposed,family_pairs_across_splits,14
+dedup_all_specific_with_exposed,short_families_not_independent,16
+dedup_all_specific_with_exposed,short_families_with_partner_in_other_split,14
+dedup_all_specific_with_exposed,families_touched,31
+dedup_all_specific_with_exposed,groups,15
+dedup_all_specific_with_exposed,independent_units_lost,16
+dedup_all_specific_with_exposed,largest_group,3
+exposed_example,expected,TERMINAL 31 8 33 8 70
+exposed_example,found,TERMINAL 31 8 33 8 70
+exposed_example,agrees,1

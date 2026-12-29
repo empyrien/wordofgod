@@ -1,0 +1,104 @@
+{
+  "coverage": {
+    "1-claude": 282,
+    "1-sol": 10228,
+    "2-sol": 10510
+  },
+  "follow": {
+    "band/mixed": {
+      "UN+N": 1
+    },
+    "band/order": {
+      "NN+N": 9,
+      "UN+N": 9,
+      "YN+N": 1
+    },
+    "band/prose": {
+      "NY+N": 2,
+      "NY+Y": 1,
+      "YN+N": 1,
+      "YN+Y": 1,
+      "YY+N": 2,
+      "YY+Y": 8
+    },
+    "band/rival": {
+      "NN+N": 9,
+      "UN+N": 10,
+      "YN+N": 1
+    },
+    "radial/mixed": {
+      "UN+N": 1
+    },
+    "radial/order": {
+      "NN+N": 16,
+      "NU+N": 1,
+      "UN+N": 30,
+      "YN+N": 1,
+      "YU+N": 1
+    },
+    "radial/prose": {
+      "NU+U": 1,
+      "NU+Y": 1,
+      "NY+N": 2,
+      "UY+N": 4,
+      "UY+Y": 1,
+      "YU+U": 1,
+      "YU+Y": 1,
+      "YY+N": 8,
+      "YY+U": 3,
+      "YY+Y": 8
+    },
+    "radial/rival": {
+      "NN+N": 14,
+      "NU+N": 5,
+      "UN+N": 16,
+      "YN+N": 1
+    }
+  },
+  "paired": {
+    "band/mixed": {
+      "NN": 14,
+      "UN": 1
+    },
+    "band/order": {
+      "NN": 2078,
+      "UN": 9,
+      "YN": 1
+    },
+    "band/prose": {
+      "NY": 3,
+      "YN": 2,
+      "YY": 10
+    },
+    "band/rival": {
+      "NN": 2077,
+      "UN": 10,
+      "YN": 1
+    },
+    "radial/mixed": {
+      "NN": 32,
+      "UN": 1
+    },
+    "radial/order": {
+      "NN": 3086,
+      "NU": 1,
+      "UN": 30,
+      "YN": 1,
+      "YU": 1
+    },
+    "radial/prose": {
+      "NN": 3,
+      "NU": 2,
+      "NY": 2,
+      "UY": 5,
+      "YU": 2,
+      "YY": 19
+    },
+    "radial/rival": {
+      "NN": 3097,
+      "NU": 5,
+      "UN": 16,
+      "YN": 1
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "counts": {
+    "AB": {
+      "broken_by_paragraph": 242335,
+      "frame_too_common": 12,
+      "junction_already_attested": 41,
+      "member_short_long_or_uneven": 240236,
+      "no_two_shared_cuts": 26146,
+      "no_word_comes_three_times": 250,
+      "opening_lies_further_left": 1373,
+      "other_half": 10,
+      "overlaps_kept_series": 83,
+      "quotation_or_refrain": 12,
+      "read_now": 11,
+      "series_examined": 510259
+    },
+    "BB": {
+      "broken_by_paragraph": 848846,
+      "family_already_represented": 21,
+      "frame_too_common": 87,
+      "junction_already_attested": 128,
+      "member_short_long_or_uneven": 240695,
+      "no_two_shared_cuts": 35561,
+      "no_word_comes_three_times": 8,
+      "opening_lies_further_left": 23638,
+      "other_half": 15,
+      "overlaps_kept_series": 758,
+      "quotation_or_refrain": 197,
+      "read_now": 15,
+      "series_examined": 1149961
+    },
+    "BH": {
+      "broken_by_paragraph": 1056902,
+      "family_already_represented": 8,
+      "frame_too_common": 87,
+      "junction_already_attested": 54,
+      "member_short_long_or_uneven": 459406,
+      "no_two_shared_cuts": 58328,
+      "no_word_comes_three_times": 276,
+      "opening_lies_further_left": 1874,
+      "other_half": 15,
+      "overlaps_kept_series": 202,
+      "quotation_or_refrain": 79,
+      "read_now": 15,
+      "series_examined": 1576970
+    }
+  },
+  "empty_folded_words": {
+    "AB": 2,
+    "BB": 0,
+    "BH": 2
+  },
+  "statuses": {
+    "AB/ar/junction_already_attested": 5,
+    "AB/ar/other_half": 2,
+    "AB/ar/quotation_or_refrain": 1,
+    "AB/ar/read_now": 4,
+    "AB/fa/junction_already_attested": 35,
+    "AB/fa/other_half": 5,
+    "AB/fa/quotation_or_refrain": 9,
+    "AB/fa/read_now": 5,
+    "AB/mixed/junction_already_attested": 1,
+    "AB/mixed/other_half": 3,
+    "AB/mixed/quotation_or_refrain": 2,
+    "AB/mixed/read_now": 2,
+    "BB/ar/family_already_represented": 12,
+    "BB/ar/junction_already_attested": 112,
+    "BB/ar/other_half": 14,
+    "BB/ar/quotation_or_refrain": 179,
+    "BB/ar/read_now": 13,
+    "BB/fa/junction_already_attested": 2,
+    "BB/mixed/family_already_represented": 9,
+    "BB/mixed/junction_already_attested": 14,
+    "BB/mixed/other_half": 1,
+    "BB/mixed/quotation_or_refrain": 18,
+    "BB/mixed/read_now": 2,
+    "BH/ar/family_already_represented": 1,
+    "BH/ar/junction_already_attested": 25,
+    "BH/ar/other_half": 5,
+    "BH/ar/quotation_or_refrain": 32,
+    "BH/ar/read_now": 7,
+    "BH/fa/family_already_represented": 2,
+    "BH/fa/junction_already_attested": 8,
+    "BH/fa/other_half": 2,
+    "BH/fa/quotation_or_refrain": 9,
+    "BH/fa/read_now": 4,
+    "BH/mixed/family_already_represented": 5,
+    "BH/mixed/junction_already_attested": 21,
+    "BH/mixed/other_half": 8,
+    "BH/mixed/quotation_or_refrain": 38,
+    "BH/mixed/read_now": 4
+  },
+  "words": {
+    "AB": 2104133,
+    "BB": 1639670,
+    "BH": 4516307
+  },
+  "works": {
+    "AB": 10902,
+    "BB": 651,
+    "BH": 11658
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "version": "itinerary-1",
+  "outcome": "instruction_not_recognised",
+  "note": "Counts are passages to read, not findings.",
+  "self_check_failures": [],
+  "target": {
+    "paragraphs_read": 17,
+    "catalogue_recipient": "Haydar Qabl-i-Ali et al",
+    "catalogue_date": "masked",
+    "found": {
+      "haydar_before_ali": true,
+      "ibn_abhar": true,
+      "sad": true,
+      "kha": true
+    },
+    "instruction_recognised": false,
+    "events_haydar": [
+      [
+        "E00117",
+        "unclear"
+      ]
+    ],
+    "events_ibn_abhar": [
+      [
+        "E00119",
+        "other_place",
+        "that_land",
+        ""
+      ]
+    ],
+    "possible_back_references": [
+      "BH00383:6 word 91",
+      "BH00383:10 word 4",
+      "BH00383:10 word 10",
+      "BH00383:10 word 111",
+      "BH00383:14 word 35",
+      "BH00383:15 word 5"
+    ],
+    "relevant_paragraphs": [
+      {
+        "paragraph": "BH00383:3",
+        "names": [
+          [
+            "haydar_before_ali",
+            2,
+            4
+          ]
+        ],
+        "places": [
+          [
+            "alif",
+            "people",
+            37,
+            38,
+            ""
+          ],
+          [
+            "that_land",
+            "none",
+            55,
+            56,
+            "alif"
+          ]
+        ]
+      },
+      {
+        "paragraph": "BH00383:6",
+        "names": [
+          [
+            "haydar_before_ali",
+            2,
+            4
+          ],
+          [
+            "muhammad_before_ali",
+            44,
+            46
+          ]
+        ],
+        "places": [
+          [
+            "kha",
+            "ba",
+            8,
+            9,
+            ""
+          ]
+        ]
+      },
+      {
+        "paragraph": "BH00383:10",
+        "names": [
+          [
+            "haydar_before_ali",
+            77,
+            79
+          ]
+        ],
+        "places": [
+          [
+            "that_land",
+            "people",
+            54,
+            55,
+            ""
+          ],
+          [
+            "that_land",
+            "at",
+            87,
+            88,
+            ""
+          ],
+          [
+            "shahrud",
+            "people",
+            124,
+            124,
+            ""
+          ]
+        ]
+      },
+      {
+        "paragraph": "BH00383:12",
+        "names": [
+          [
+            "haydar_before_ali",
+            45,
+            47
+          ]
+        ],
+        "places": [
+          [
+            "sad",
+            "at",
+            50,
+            51,
+            ""
+          ]
+        ]
+      },
+      {
+        "paragraph": "BH00383:14",
+        "names": [
+          [
+            "haydar_before_ali",
+            2,
+            4
+          ]
+        ],
+        "places": []
+      },
+      {
+        "paragraph": "BH00383:15",
+        "names": [
+          [
+            "ali_before_haydar",
+            32,
+            34
+          ]
+        ],
+        "places": [
+          [
+            "that_land",
+            "people",
+            2,
+            3,
+            ""
+          ]
+        ]
+      },
+      {
+        "paragraph": "BH00383:17",
+        "names": [
+          [
+            "ibn_abhar",
+            2,
+            3
+          ],
+          [
+            "ibn_abhar",
+            49,
+            50
+          ]
+        ],
+        "places": [
+          [
+            "that_land",
+            "at",
+            5,
+            6,
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "answers": {
+    "completed_movement_elsewhere": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00073"
+      ]
+    },
+    "warning_about_first_place_elsewhere": {
+      "passages": 0,
+      "separate_texts": 0,
+      "dated": 0,
+      "fewest_assumptions": null,
+      "ids": []
+    },
+    "earlier_wording_inside_target": [
+      "BH00383:6 word 91",
+      "BH00383:10 word 4",
+      "BH00383:10 word 10",
+      "BH00383:10 word 111",
+      "BH00383:14 word 35",
+      "BH00383:15 word 5"
+    ],
+    "one_journey_strict": {
+      "status": "no_dated_report"
+    },
+    "one_journey_loose": {
+      "status": "more_than_one_journey_possible",
+      "first_report": "E00073",
+      "in_first_place_afterwards": [
+        "E00056"
+      ]
+    }
+  },
+  "haydar_by_role": {
+    "report_second": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00073"
+      ]
+    },
+    "seen_in_first": {
+      "passages": 2,
+      "separate_texts": 2,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00056",
+        "E00097"
+      ]
+    },
+    "plan_first": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00086"
+      ]
+    },
+    "contrary": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 4,
+      "ids": [
+        "E00083"
+      ]
+    },
+    "unclear": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00150"
+      ]
+    },
+    "other_place": {
+      "passages": 35,
+      "separate_texts": 29,
+      "dated": 35,
+      "fewest_assumptions": 2,
+      "ids": [
+        "E00155",
+        "E00169",
+        "E00054",
+        "E00058",
+        "E00061",
+        "E00063",
+        "E00065",
+        "E00066",
+        "E00084",
+        "E00085",
+        "E00087",
+        "E00093",
+        "E00094",
+        "E00095",
+        "E00109",
+        "E00110",
+        "E00113",
+        "E00114",
+        "E00115",
+        "E00122",
+        "E00135",
+        "E00152",
+        "E00055",
+        "E00062",
+        "E00064",
+        "E00082",
+        "E00088",
+        "E00089",
+        "E00092",
+        "E00112",
+        "E00121",
+        "E00141",
+        "E00143",
+        "E00151",
+        "E00168"
+      ]
+    }
+  },
+  "haydar_alone_by_role": {},
+  "ibn_abhar_by_role": {
+    "unclear": {
+      "passages": 2,
+      "separate_texts": 2,
+      "dated": 1,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00167",
+        "E00170"
+      ]
+    },
+    "other_place": {
+      "passages": 15,
+      "separate_texts": 13,
+      "dated": 13,
+      "fewest_assumptions": 2,
+      "ids": [
+        "E00096",
+        "E00108",
+        "E00111",
+        "E00120",
+        "E00124",
+        "E00106",
+        "E00145",
+        "E00146",
+        "E00147",
+        "E00171",
+        "E00074",
+        "E00075",
+        "E00107",
+        "E00148",
+        "E00172"
+      ]
+    }
+  },
+  "later_author_by_role": {
+    "unclear": {
+      "passages": 1,
+      "separate_texts": 1,
+      "dated": 1,
+      "fewest_assumptions": 4,
+      "ids": [
+        "E00024"
+      ]
+    },
+    "other_place": {
+      "passages": 50,
+      "separate_texts": 41,
+      "dated": 31,
+      "fewest_assumptions": 3,
+      "ids": [
+        "E00002",
+        "E00003",
+        "E00013",
+        "E00014",
+        "E00015",
+        "E00016",
+        "E00018",
+        "E00026",
+        "E00037",
+        "E00041",
+        "E00051",
+        "E00004",
+        "E00005",
+        "E00006",
+        "E00007",
+        "E00008",
+        "E00009",
+        "E00010",
+        "E00011",
+        "E00012",
+        "E00017",
+        "E00019",
+        "E00020",
+        "E00021",
+        "E00022",
+        "E00023",
+        "E00025",
+        "E00027",
+        "E00028",
+        "E00029",
+        "E00030",
+        "E00031",
+        "E00032",
+        "E00033",
+        "E00035",
+        "E00036",
+        "E00038",
+        "E00039",
+        "E00040",
+        "E00042"
+      ]
+    }
+  },
+  "copies_of_target": [],
+  "haydar_places": {
+    "that_land": 9,
+    "ta_heavy": 6,
+    "kaf": 5,
+    "sad": 4,
+    "shin": 4,
+    "ha": 3,
+    "this_land": 2,
+    "mim": 2,
+    "akka": 2,
+    "qaf": 2,
+    "misr": 1,
+    "kha": 1
+  },
+  "paired_controls": {
+    "units": 1,
+    "later": 0,
+    "earlier": 0,
+    "swapped": 0,
+    "status": "too_few_units",
+    "later_against_earlier": {
+      "later_only": 0,
+      "earlier_only": 0,
+      "sign_test": null
+    },
+    "own_name_against_partner": {
+      "own_only": 0,
+      "partner_only": 0,
+      "sign_test": null
+    }
+  },
+  "name_forms_by_panel": {
+    "ali_before_haydar BH": 19,
+    "haydar_after_ali AB": 4,
+    "haydar_after_ali BH": 34,
+    "haydar_ali AB": 38,
+    "haydar_ali BH": 57,
+    "haydar_alone AB": 19,
+    "haydar_alone BH": 50,
+    "haydar_before_ali AB": 22,
+    "haydar_before_ali BH": 86,
+    "haydar_before_unread BH": 1,
+    "haydar_epithet AB": 2,
+    "haydar_other AB": 2,
+    "ibn_abhar AB": 54,
+    "ibn_abhar BH": 60
+  },
+  "inputs": {
+    "forms": {
+      "paragraphs": 148554,
+      "words": 8260110,
+      "pins_not_in_records_csv": 0
+    },
+    "records_csv_words": 8260110,
+    "paragraph_lengths": {
+      "records_same": 23211,
+      "records_different": 0,
+      "records_not_in_forms": 9,
+      "unreadable_lines": 0
+    },
+    "catalogue": {
+      "BH_counts": {
+        "rows": 11907,
+        "Recipient": 9210,
+        "Manuscripts": 10318,
+        "Date": 8788,
+        "Title": 379
+      },
+      "expected_v6.01": {
+        "rows": 11907,
+        "Recipient": 9210,
+        "Manuscripts": 10318,
+        "Date": 8788,
+        "Title": 379
+      },
+      "counts_match": true,
+      "repeated_PINs": 0,
+      "date_kinds": {
+        "none": 7642,
+        "year": 13018,
+        "range_approx": 3440,
+        "year_approx": 3013,
+        "hijri_approx": 15,
+        "range": 261,
+        "unparsed": 93,
+        "hijri": 8,
+        "open": 1496,
+        "masked": 1,
+        "month": 16,
+        "month_approx": 25
+      },
+      "unparsed_date_shapes": [
+        [
+          "a (a a a)",
+          46
+        ],
+        [
+          "a (a?)",
+          20
+        ],
+        [
+          "a",
+          8
+        ],
+        [
+          "a (a a?)",
+          4
+        ],
+        [
+          "a a a",
+          4
+        ],
+        [
+          "a (a a)",
+          2
+        ],
+        [
+          "a (a a a?)",
+          2
+        ],
+        [
+          "a a a (99 a)",
+          1
+        ],
+        [
+          "a a a (a-a)",
+          1
+        ],
+        [
+          "a?",
+          1
+        ],
+        [
+          "a (a a a a)",
+          1
+        ],
+        [
+          "a (a)",
+          1
+        ],
+        [
+          "a a",
+          1
+        ],
+        [
+          "a (9999a?)",
+          1
+        ]
+      ]
+    }
+  }
+}

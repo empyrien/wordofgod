@@ -1,0 +1,9 @@
+# A reported marginal note and a second Tablet in the same source
+
+Following the [check on Jím](../nineteen-rivers/recipient-plan.md), I recognized BH00232 §§7–10 in [Cole's rendering, pp. 6–8](https://bahai-library.com/pdf/c/cole_messianic_concealment.pdf#page=7) from a different letter addressed to Karbalá. Naráqí apparently had access to a copy of the work in which the [first wine line](README.md) occurs. In English the wine paragraphs are skipped. The passage about the Book of Light after a closing address is expressly presented as writing in the margin. In the inventory the words which seem to match this begin §16.
+
+I have looked at the two handwritten copies of the wine passage and seen the adjacent Princeton images at low resolution and in some details. There are marginal annotations in the volume. I have seen the beginnings and ends of inventory paragraphs. I have not examined Naráqí’s own account of this letter on the original pages.
+
+* Expect that Naráqí identifies the addition by referring to a hand and margin between وکیلا and کتاب نور. Check if he omits all the wine paragraph. Which parts of §16 does he report? Do not fill an ellipsis without support.
+* Expect **at least one** of the two handwritten copies to distinguish the addition by a separate line with new attribution, an insertion sign, explicit word for margin or writing in the margin. Count a stop by itself separately. Compare other publications and the official source. Absence from an excerpt is not evidence of an omission in the letter sent.
+* If this boundary receives independent support, compare all PI BH and BB units ending with the last one, two, three and four words of §15 before a new paragraph. What do the next paragraphs do? Separate continuations, prayers, editorial labels and fresh addresses. This concerns who is speaking and where a reading stops, without accepting or rejecting the historical polemicist's argument.

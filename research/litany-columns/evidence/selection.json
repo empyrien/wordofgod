@@ -1,0 +1,58 @@
+{
+  "study": "columns-cards-v1",
+  "splits": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "status": "PACKETS",
+  "funnel": {
+    "records_considered": 9814,
+    "source_rule_candidates": 73,
+    "with_twelve_words": 53,
+    "records_malformed": 5,
+    "readable_and_varied": 37,
+    "one_per_family": 37,
+    "dropped_unaligned": 5,
+    "dropped_similar": 4,
+    "eligible_BB": 20,
+    "eligible_BH": 8
+  },
+  "columns": 24,
+  "source_agreement": "all 24 columns agree",
+  "cards": 96,
+  "columns_by_author": {
+    "BB": 16,
+    "BH": 8
+  },
+  "columns_by_language": {
+    "-": 9,
+    "ar": 15
+  },
+  "columns_bounded_both_sides": 9,
+  "sensitivity": {
+    "intact": {
+      "cards": 24,
+      "at_least": 18
+    },
+    "rearranged": {
+      "cards": 12,
+      "at_most": 2
+    },
+    "spliced": {
+      "cards": 12,
+      "at_most": 2
+    }
+  },
+  "b_needed_for_each_c": {
+    "0": 5,
+    "1": 7,
+    "2": 9,
+    "3": 10,
+    "4": 12,
+    "5": 13,
+    "6": 15,
+    "7": 16
+  }
+}

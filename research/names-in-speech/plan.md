@@ -1,0 +1,23 @@
+# Does the order of the Báb’s names mark a passage of speech?
+
+Claude Code proposed and programmed [this experiment](route.py) without seeing the inventory results. I supplied the structure of the lists, the input format and a description of previous unsuccessful methods. Its prediction is **no order effect in speech**. I have reviewed and run the three synthetic tests. They find 48 planted examples and no claim on ordinary or formula-laden imitations. The code is preserved as received. No run on real text yet. The underlying works have been used in many project studies, notably [two names](../two-names/README.md), [triple forms](../names-transfer/README.md) and [comparison of the lists](../nineteen-rivers/lag.md).
+
+## Test
+
+Take the 361 entries in [BB00016](../two-names/names.csv) in order. Keep the opening and the three closing words as transcribed. Each form is allowed at every matching position. Ignore the noun column. Do not remove initial alif and lām from these words. They can be part of the word itself. Require an attached article in the target as in the supplied code.
+
+For all nonempty BH records use the project's ordinary script folding. Read them in inventory order. Use the existing language classification where available. In unclassified records prefer catalogue Ara or Per. Otherwise use Persian markers in the text (a Persian-specific letter or one of **که، را، می، است، این، آن، از، در**) to select the Persian opener vocabulary, Arabic as fallback. This is a rough convention for mixed letters. Coordinates count every supplied token. Save actual paragraph numbers and word positions as well as original offsets. Try no arrangement of the selected passages for intelligibility. A finding would **locate** an existing speech. It could not itself be a new sentence.
+
+Bound a passage at paragraph edges and specified forms of address, keeping closely spaced calls together. A speech candidate has a call, 12–150 words and at least four recognized names, no more than 24 or one in four words. The rest act as a separate comparison. Five-word sequences, with the names concealed, screen for copies. This cumulative screen can remove a new passage made from familiar phrases. It does not guarantee independent authorship.
+
+Allow 1–6 rows forward to the next name in the route and look back at most four eligible names. Penalize unused names, larger steps, common rows and conventional pairs. The first name earns no credit. A **positive score can be a short pair** even when a passage has four names. A reading requires four on the route. Families are capped at 16 score units and the two best families are dropped in each of two fixed halves. Estimate common usage from the opposite half. Compare the real order against 199 permutations inside groups of 19, then against 199 reorders of the same names at the same locations according to a fitted model for pairs. Check halves as well as pooled results. Report the reversed list as a diagnostic. Use the original seed and cutoffs.
+
+## What qualifies
+
+Both controls at .01 pooled and .05 in each half, then at least five families represented across both halves with the four-name and estimated false-discovery requirements in the code. Marked prose is primary. Other passages cannot rescue it. The q values, fitted usage model and twenty trials of simulated sensitivity are approximate. The power calculation **adds** artificial routes using name frequencies in the data, treating additions as separate families. It does not test real prose with unknown editorial variation. Read the label REFUTED as a miss in a particular simulation setting, never as a bound on other ways of reading. Scores in bits are an ordering device.
+
+## Spelling audit and further checks
+
+The traditional list written from memory has 97 single words. [Jāmiʿ al-Tirmidhī 3507](https://sunnah.com/tirmidhi:3507) has a different enumeration. For a second run drop **أحد**, keep the spelling of **الرؤوف** in the experiment after normalizing the hamza, and insert the two multiword names as intervening positions before **المقسط**. The initial name Allah is excluded in either case. Record any difference in blocked links. This is a check against one early list.
+
+Also run the unchanged procedure separately on the **first member** in each of the [361 Paris pairs](../nineteen-rivers/list/paris.txt) as a single column, and on the original four columns against AB as a different writer. Use even the provisional Paris readings without supplying missing letters. Neither run is a fallback discovery test. Attribute specificity to no author from AB alone. Inspect the audit locations even when the language test fails. No changes to constants based on results.

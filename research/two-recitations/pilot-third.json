@@ -1,0 +1,117 @@
+{
+  "answer": "NOT_SHOWN",
+  "usable": true,
+  "which_side": {
+    "result": "SHARED_CUT",
+    "trials": 13,
+    "hand_offs": 2,
+    "expected": 5.955,
+    "needed": 10,
+    "p_more": 0.996233,
+    "p_fewer": 0.022031,
+    "chance_of_passing_if": {
+      "odds_x2": 0.2111,
+      "odds_x4": 0.6328,
+      "odds_x8": 0.9142
+    }
+  },
+  "which_order": {
+    "result": "NO_DATA",
+    "trials": 7,
+    "both_reversed": 1,
+    "only_held_reversed": 0,
+    "only_slid_reversed": 0,
+    "both_in_source_order": 6,
+    "p": 0.142857
+  },
+  "known_triple": {
+    "BH00653": {
+      "role": "held",
+      "pieces": 1,
+      "matched_words": 209,
+      "share_in_reported_paragraphs": 1.0
+    },
+    "BH00475": {
+      "role": "slid",
+      "pieces": 2,
+      "matched_words": 176,
+      "share_in_reported_paragraphs": 1.0
+    },
+    "held_then_slid": 0,
+    "slid_then_held": 0,
+    "shared_cuts": 0,
+    "first_cut": null,
+    "order_steps": [],
+    "note": "Exposed. Described only and counted in neither test."
+  },
+  "counts": {
+    "records": 23220,
+    "words": 8260110,
+    "pairs_with_shared_wording": 1869,
+    "sources_with_two_later_texts": 295,
+    "dropped": {
+      "no_piece": 117,
+      "unequal_amounts": 50,
+      "same_passage": 63
+    },
+    "triples_kept": 65,
+    "triples_with_a_side_trial": 13,
+    "triples_with_an_order_trial": 7
+  },
+  "described_only": {
+    "cuts_within_0_words": {
+      "result": "NO_DATA",
+      "trials": 5,
+      "hand_offs": 0,
+      "expected": 2.5,
+      "needed": null,
+      "p_more": 1.0,
+      "p_fewer": 0.03125,
+      "chance_of_passing_if": {}
+    },
+    "cuts_within_2_words": {
+      "result": "NOT_SHOWN",
+      "trials": 19,
+      "hand_offs": 4,
+      "expected": 8.568,
+      "needed": 14,
+      "p_more": 0.993324,
+      "p_fewer": 0.02523,
+      "chance_of_passing_if": {
+        "odds_x2": 0.1935,
+        "odds_x4": 0.6976,
+        "odds_x8": 0.9614
+      }
+    }
+  },
+  "input_checks": {
+    "word_counts_unlike_records_csv": 0,
+    "families_unlike_records_csv": 0,
+    "reported_records": 172,
+    "reported_records_unlike_forms_tsv": []
+  },
+  "settings": {
+    "seed_words": 6,
+    "max_families": 12,
+    "max_places": 60,
+    "min_shared_seeds": 15,
+    "join_words": 5,
+    "min_piece": 15,
+    "max_ratio": 2.0,
+    "max_later_texts": 40,
+    "same_passage_seeds": 10,
+    "near_words": 1,
+    "part_words": 600,
+    "likely_break_share": 0.8,
+    "min_trials": 8,
+    "min_reversed": 3,
+    "alpha_each": 0.025
+  },
+  "inputs_sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+    "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  },
+  "python": "3.9.6"
+}

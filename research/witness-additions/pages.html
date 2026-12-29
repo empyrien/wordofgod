@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The order of the words · Empyrien manuscript studies</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f3eb;--white:#fffefa;--ink:#202d32;--jade:#006058;--jade2:#00423c;--ochre:#985326;--muted:#566461;--soft:#e3eeea;--wash:#f4e5d3;--rule:#cccabc;--neutral:#d9d9cc;--book:"Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#152224;--white:#192c2e;--ink:#f7f1e0;--jade:#89dfcb;--jade2:#89dfcb;--ochre:#f3bc82;--muted:#b4c3bc;--soft:#244440;--wash:#48352a;--rule:#475555;--neutral:#495956}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+main{max-width:1150px;margin:auto;padding:0 clamp(18px,4vw,58px) 40px}
+a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ochre)}
+button,select,input{font:inherit;color:inherit;max-width:100%;accent-color:var(--jade)}
+select,button{appearance:auto;cursor:pointer;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:7px 11px}
+button:hover,select:hover{border-color:var(--jade);color:var(--jade)}
+button[aria-pressed=true]{color:var(--paper);background:var(--jade2);border-color:var(--jade2)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+header,footer,.row,.tools,.controls,nav,.identity,.key,.selected,.citation,.split{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}
+header,footer{font-size:.79rem;color:var(--muted)}
+header{padding:22px 0 17px;border-bottom:1px solid var(--rule)}
+.brand,.eyebrow{font-weight:650;font-size:.71rem;letter-spacing:.17em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:12px;color:var(--jade2)}
+.brand svg{width:33px;height:33px;color:var(--ochre)}
+h1,h2,h3,.large,.serif{font-family:var(--book);font-weight:400;letter-spacing:-.026em;line-height:1.09;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5vw,4.05rem);margin:27px 0 25px}
+h2{font-size:clamp(1.94rem,4vw,2.78rem);margin:12px 0 10px}
+h3{font-size:1.45rem;margin:3px 0 10px}
+p{margin:.35em 0 1.1em}strong{font-weight:650}
+small,.small,.foot{font-size:.84rem;line-height:1.55;color:var(--muted)}
+nav{justify-content:flex-start;border-bottom:1px solid var(--rule);gap:4px clamp(12px,2.18vw,29px)}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 0 13px;background:none;font-size:.92rem;color:var(--muted)}
+nav button[aria-current=true]{border-color:var(--jade);color:var(--jade);font-weight:650}
+nav i{font-family:var(--book);font-size:1em;color:var(--ochre);margin-right:6px}
+article{padding-top:24px}article[hidden],*[hidden]{display:none!important}
+.eyebrow{color:var(--ochre)}
+.lead{font-size:1.055rem;max-width:74ch;color:var(--muted);text-wrap:pretty}
+.sheet{background:var(--white);border:1px solid var(--rule);border-radius:12px;padding:clamp(12px,2.6vw,25px);margin:19px 0}
+.controls{gap:10px}.controls button,.tools button{font-size:.87rem}
+.tools,.controls{justify-content:flex-start;gap:8px}
+.tools{padding-top:12px;border-top:1px solid var(--rule);margin-top:14px}
+.tools .small{margin-right:8px}
+.controls label{min-width:0}
+.figure{width:100%;min-width:0}
+.figure svg{width:100%;display:block;overflow:visible}
+.figure text{fill:var(--ink);font-family:var(--sans);font-size:13px}
+.figure .detail{font-size:12px;fill:var(--muted)}
+.figure .tally{fill:var(--jade);font-weight:650;font-variant-numeric:tabular-nums}
+.figure .spot{fill:var(--white);stroke:var(--jade);stroke-width:2.7}
+.figure .line{fill:none;stroke:var(--ink);opacity:.18;stroke-width:1}
+.figure .chosen{stroke:var(--jade);stroke-width:3;opacity:1}
+.figure .other{stroke:var(--ochre);stroke-width:2.4;opacity:1;stroke-dasharray:5 4}
+.key{justify-content:flex-start;gap:9px;font-size:.78rem;color:var(--muted);margin-top:2px}
+.key i,.key b{width:26px;border-top:3px solid var(--jade)}
+.key b{margin-left:6px;border-top:2px dashed var(--ochre)}
+.selected{gap:8px}
+.selected .large{font-size:clamp(1.55rem,3vw,2.1rem);color:var(--jade)}
+input[type=range]{width:100%;margin:8px 0;cursor:pointer}
+.identity{border-top:1px solid var(--rule);padding:12px 0;flex-wrap:nowrap;gap:9px}
+.identity:last-child{padding-bottom:0}
+.identity>span{flex:1;min-width:94px}
+.identity a,.identity .end{flex:1;text-align:right;font-size:.86rem}
+.triple{display:flex;align-items:center;gap:8px;white-space:nowrap;justify-content:center}
+.token{display:inline-flex;justify-content:center;align-items:center;min-width:39px;min-height:38px;color:var(--muted);background:var(--paper);border-radius:5px;font-variant-numeric:tabular-nums;line-height:1.3;padding:5px 8px}
+.token.pick{background:var(--soft);color:var(--jade);font-weight:700}
+.token.alt{background:var(--wash);color:var(--ochre)}
+.token.long{padding:8px 14px}
+.triple i{font-style:normal;color:var(--muted);font-size:.8em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 36px;margin:26px 0}
+.grid p{font-size:.97rem}
+.aside{border-left:2px solid var(--ochre);padding:0 0 0 16px;margin:24px 0}
+.aside p{max-width:74ch}
+.split{padding:16px 0;border-top:1px solid var(--rule)}
+.split:last-child{padding-bottom:0}
+.split:first-child{border-top:0;padding-top:0}
+.ink{color:var(--jade)}.gold{color:var(--ochre)}
+.large{font-size:clamp(1.65rem,3.6vw,2.65rem)}
+hr{border:0;border-top:1px solid var(--rule);margin:17px 0}
+.chartrow{display:grid;grid-template-columns:95px 1fr 72px;gap:14px;align-items:center;margin:17px 0}
+.chartrow .score{text-align:right;font-variant-numeric:tabular-nums;font-weight:650;color:var(--jade)}
+.links{display:flex;align-items:center;gap:2px;height:30px}
+.links i{flex:1;height:100%;background:var(--neutral)}
+.links i.agree{background:var(--jade)}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left}
+td,th{border-bottom:1px solid var(--rule);padding:13px 7px}
+tr:last-child td{border-bottom:0}
+td[lang=ar],td[lang=fa],.arabic{font:1.4rem/1.65 "Geeza Pro","Noto Naskh Arabic","Times New Roman",serif;letter-spacing:0}
+.aph{color:var(--jade);font-size:clamp(1.35rem,3.8vw,1.95rem);margin:.2em 0;text-align:right}
+.pairs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;text-align:center;margin:.8em 0}
+.pairs>div{min-width:0;border:1px solid var(--rule);border-radius:6px;padding:6px 0}
+.pairs span,.pairs small,.pairs b{display:block}
+.pairs b{color:var(--jade);font-size:1.25rem}
+.pairs .near{background:var(--soft)}
+.pairs .arabic{font-size:clamp(1rem,2.4vw,1.32rem)}
+.pairs span{color:var(--muted)}.pairs small{font-size:.72rem}
+#element-table th:not(:first-child),#element-table td:not(:first-child){text-align:center}
+#element-table .chosen-cell{background:var(--soft);color:var(--jade2);font-weight:650}
+.cell-links{display:flex;gap:8px;flex-wrap:wrap}
+.citation{border-top:1px solid var(--rule);padding-top:15px;font-size:.86rem}
+.note{max-width:74ch;font-size:.95rem}
+.subtle{background:var(--soft);padding:15px 18px;border-radius:8px}
+.subtle p:last-child,.grid p:last-child{margin-bottom:0}
+#alt-text{margin:7px 0}
+.mini{min-width:0;font-size:.87rem}
+footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--rule)}
+@media(max-width:720px){
+.grid{grid-template-columns:1fr;gap:14px}.pairs{grid-template-columns:repeat(4,1fr)}
+nav{gap:0 16px}nav button{padding:8px 0}.identity{font-size:.9em}
+.chartrow{grid-template-columns:70px 1fr 56px;gap:8px;font-size:.9rem}
+.tablewrap td,.tablewrap th{padding:9px 6px;font-size:.89rem}
+.tablewrap td[lang=ar]{font-size:1.2rem}
+.links{gap:1px}header{padding:15px 0}
+}
+@media(max-width:590px){
+header span:last-child{display:none}h1{margin:20px 0}
+.identity{display:grid;grid-template-columns:1fr auto;gap:7px 5px}
+.identity .triple{grid-column:1;grid-row:2;justify-content:flex-start;gap:5px}
+.identity a,.identity .end{grid-column:2;grid-row:2;font-size:.82rem;line-height:1.35}
+.identity>span{grid-column:1/-1}
+.identity .token{min-height:32px;min-width:30px;padding:5px}
+.eyebrow{letter-spacing:.125em}
+.controls label{width:100%}
+.controls label select{width:100%}
+.small,small{font-size:.81rem}.lead{font-size:.98rem}
+.sheet{border-radius:8px;margin:14px 0}
+.pairs .arabic{font-size:1.08rem}
+.tools .small{width:100%}
+#element-table{font-size:.79rem}
+#element-table td,#element-table th{padding:9px 3px}
+#element-table td:first-child{width:25%;overflow-wrap:anywhere}
+#element-table th{font-size:.73rem}
+#element-table td[lang=ar]{font-size:1rem}
+}
+@media(pointer:coarse){button,select{min-height:44px}input[type=range]{height:34px}}
+@media print{body{font-size:11pt}header{padding:8px 0}nav,.controls,.tools,input{display:none}.sheet{break-inside:avoid}.identity{break-inside:avoid}article{padding-top:10px}footer{margin-top:1em}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 7Q12 5 20 11Q28 5 38 7V31Q28 29 20 35Q12 29 2 31Z M20 11V35 M6 12Q13 12 17 15 M23 15Q28 12 34 12 M6 17Q13 17 17 20 M23 20Q28 17 34 17 M6 22Q13 22 17 25 M23 25Q28 22 34 22" stroke-width="1.6"/></svg>Empyrien · Field notes</div>
+<span>Manuscript studies &nbsp; / &nbsp; December 2026</span>
+</header>
+<h1>The order of the words</h1>
+<nav aria-label="Six studies">
+<button data-pane="sayings" aria-current="true"><i>01</i>Hidden Words</button>
+<button data-pane="languages"><i>02</i>Two languages</button>
+<button data-pane="addresses"><i>03</i>Twenty addresses</button>
+<button data-pane="counsels"><i>04</i>The counsels</button>
+<button data-pane="elements"><i>05</i>Four elements</button>
+<button data-pane="nineteen"><i>06</i>After 19</button>
+</nav>
+<noscript>This comparison requires JavaScript. <a href="https://github.com/empyrien/wordofgod/pull/20">Read the research notes</a>.</noscript>
+
+<article id="sayings">
+<div class="eyebrow">Bahá’u’lláh · The Arabic Hidden Words</div>
+<h2>What if justice came first?</h2>
+<p class="lead">Two manuscripts open with justice. The pure heart, first in today’s edition, comes eighteenth in both. Follow one saying along the colored line. Each fine line follows another saying.</p>
+<div class="sheet">
+<div class="selected"><span id="a-title" aria-live="polite" class="large"></span><div class="controls">
+<label><select id="a-pick" aria-label="Choose a saying by today’s number"></select></label>
+</div></div>
+<div id="trace" class="figure"></div>
+<div class="key"><i></i><span id="trace-caption">Your saying</span><b id="trace-dash"></b><span id="trace-partner"></span></div>
+<div class="tools"><span class="small">Follow a change</span>
+<button data-saying="1">Pure heart</button><button data-saying="2">Justice</button><button data-saying="47">First swap</button><button data-saying="14">Second swap</button><button data-saying="66">Plural address</button></div>
+</div>
+<div id="saying-note" class="note"></div>
+<div class="grid">
+<div><h3>Two pairs change places</h3>
+<p>Both copies contain 68 of the 71 sayings. At positions 11–12, numbers 47 and 3 exchange places. At 35–36, numbers 14 and 48 do the same. The final 32 follow the same order.</p></div>
+<div><h3>How much did we predict?</h3>
+<p>After seeing the ends of Princeton 22, we used INBA 36 to predict the middle. We placed <strong>55 of 59</strong> previously unseen starts correctly. The four misses were the two exchanges.</p></div>
+</div>
+<h3>Check the neighbors on the page</h3>
+<p class="small">Numbers identify the sayings in today’s edition. Short English labels describe their themes. The manuscript may use different wording. A dash marks the end of a run.</p>
+<div id="saying-pages"></div>
+<div class="aside"><p>Different arrangements were already known. A letter written on behalf of Shoghi Effendi says <a href="https://reference.bahai.org/en/t/se/UD/ud-624.html">“The Hidden Words have no sequence.”</a> Our comparison describes copies that may share a source. It establishes no prescribed order.</p></div>
+<div class="citation"><a href="https://www.iranicaonline.org/articles/kalemat-e-maknuna/">History of the collection</a><a data-study="hidden-words.md">Predictions and misses</a><a data-study="words-in-order.md">Language and number tests</a></div>
+</article>
+<article id="languages" hidden>
+<div class="eyebrow">Bahá’u’lláh · The Hidden Words</div>
+<h2>The same two collections, two very different results</h2>
+<p class="lead">Compare INBA 36 with the Columbia manuscript. Keep sayings that occur exactly once in each copy. By coincidence, that leaves 67 in each language. How often does the next saying stay the same?</p>
+<div class="sheet">
+<div class="row"><h3>Neighbors that stay together</h3><div class="key"><i></i>Same next saying</div></div>
+<div id="join-bars"></div>
+<p class="small">Each stroke marks one of the 66 transitions in the reduced INBA 36 sequence. A gap in either copy can change which sayings meet after filtering.</p>
+<hr>
+<div class="controls"><button data-compare="fa">See the Persian swap</button><button data-compare="ar">See the Arabic opening</button></div>
+<div id="contrast-body" aria-live="polite"></div>
+</div>
+<h3>Which way does a heading point?</h3>
+<p class="note">In the Persian text, a few short introductions refer to a numbered line. When an introduction moves, the passage before it can change. Watch the passage after it.</p>
+<div class="sheet">
+<div class="controls"><button data-line="1">First line</button><button data-line="8">Eighth line</button><button data-line="3">Third line</button></div>
+<div id="line-body" aria-live="polite"></div>
+</div>
+<p class="note">In five comparison copies, 13 located headings have the expected following saying. Ten keep both neighbors. The three informative changes agree with <a href="https://www.bahai.org/fa/library/authoritative-texts/abdul-baha/additional-tablets-talks-abdul-baha/170476564/1#429345145">‘Abdu’l-Bahá’s explanation</a>.</p>
+<div class="citation"><a data-study="persian.md">Persian order and headings</a><a data-study="quotations.md">References in other writings</a><a data-study="boundary.md">A clause moves between sayings</a></div>
+</article>
+<article id="addresses" hidden>
+<div class="eyebrow">Bahá’u’lláh · Manuscript collections</div>
+<h2>Which Tablets belong together?</h2>
+<p class="lead">A report says names were presented and words were revealed especially for each person. Two volumes collect twenty addresses in one order. A third puts nineteen together in a different order.</p>
+<div class="sheet">
+<div class="selected"><span id="addr-title" aria-live="polite" class="large"></span><div class="controls"><label><select id="addr-pick" aria-label="Select the address"></select></label></div></div>
+<div id="addr-fig" class="figure"></div>
+<div id="addr-note" class="small"></div>
+<div class="tools"><span class="small">Find an address</span><button data-recipient="6">Jaʿfar-Qulī</button><button data-recipient="8">Riḍā</button><button data-recipient="4">The balance</button></div>
+</div>
+<div id="addr-links"></div>
+<div class="grid"><div><h3>Jaʿfar-Qulī and the Covenant</h3><p>The <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/tablets-bahaullah/6">Book of the Covenant</a> introduces an earlier utterance. The sixth address preserves its sequence of images and stops just where the Book turns to the people of the world. We can check the overlap without knowing which sheet was used.</p></div>
+<div><h3>One difference in Persian</h3><div class="arabic ink" lang="fa" dir="rtl">اگر بحق توجّه نماید</div><small>The address, roughly “if one turns towards the Truth”</small>
+<div class="arabic gold" lang="fa" dir="rtl">اگر بحق و راستی تمسّک نماید</div><small>The Book, “were he to hold fast to righteousness and truth”</small></div></div>
+<div class="citation"><a href="https://www.datocms-assets.com/74307/1663709923-inba_v019.pdf#page=149">Report on the names</a><a data-study="packet.md">All twenty addresses</a><a data-study="covenant.md">Parallel in the Covenant</a></div>
+</article>
+<article id="counsels" hidden>
+<div class="eyebrow">Bahá’u’lláh · BH00788</div>
+<h2>How a passage can seem to disappear</h2>
+<p class="lead">A search turned up what looked like 233 extra words. Many were familiar clauses in unexpected places. We numbered the clauses in the searchable text and then traced their order by hand.</p>
+<div class="sheet">
+<div class="selected"><span id="cl-title" aria-live="polite" class="large"></span><div class="controls"><label><select id="cl-pick" aria-label="Select a clause"></select></label></div></div>
+<div id="cl-fig" class="figure"></div>
+<div class="key"><i></i><span>Selected clause</span><b></b><span id="cl-more">What comes next in the inventory</span></div>
+<div class="tools"><button data-counsel="17">Backbiting</button><button data-counsel="6">Two versions</button><button data-counsel="9">Missing here</button><button data-counsel="20">Fortress</button></div>
+</div>
+<div id="cl-where" aria-live="polite"></div>
+<div class="grid"><div><h3>Six pairs stay together</h3><p>Clause 20 ends by leaving a fortress. Clause 21 immediately takes up the same image in both orders. Most other neighbors change. There are 20 reversals of relative order on the first page alone, so moving a whole leaf cannot explain the difference.</p></div>
+<div><h3>What can we recover?</h3><p>A <a href="https://bahai-library.com/bahailib/1484.pdf#page=511">printed excerpt</a> preserves clauses 7–14 together. Two are absent from this manuscript. We don’t know which order came first. Neither shared words nor numerical values reliably reassemble the clauses.</p></div></div>
+<div class="citation"><a data-study="counsel.md">Order, markings and tests</a><a data-study="counsel-hand.csv">All line numbers</a><a data-study="counsel/retention.csv">Every tested join</a></div>
+</article>
+<article id="elements" hidden>
+<div class="eyebrow">The Báb · Commentary on Há</div>
+<h2>Where does the alphabet turn?</h2>
+<p class="lead">The Báb associates a series of ranks with letters. Seventeen letters in abjad order bring us to the moon. Continuing that order looks straightforward. The six handwritten copies we checked split three and three.</p>
+<div class="sheet">
+<div class="controls"><button data-element="letter">Letters</button><button data-element="number">Abjad values</button></div>
+<div class="tablewrap" id="element-table"></div>
+<p class="small">A dash means the element is named with no letter assigned to it. Values in the number view are ours. The first row is a prediction, included for comparison.</p>
+</div>
+<div class="grid">
+<div><h3>Two different openings</h3><p>INBA 14 has <span class="arabic" lang="ar" dir="rtl">مقام ابجد</span>, the reading in the inventory. The other five read <span class="arabic" lang="ar" dir="rtl">مقام الحد</span>. This variation alone does not predict what comes after the moon.</p></div>
+<div><h3>A change of direction</h3><p>The passage describes a descent to earth, then an ascent through the ranks of creation. None of these copies gives the uninterrupted alphabet we predicted. We find no instruction here to reverse the letters or add 400.</p></div>
+</div>
+<div class="citation"><a data-study="ladder.md">Read all six images</a><a data-study="series.md">Another series with a missing name</a><a data-study="hamd.md">The unseen alif</a></div>
+</article>
+<article id="nineteen" hidden>
+<div class="eyebrow">The Báb · Experimental reading</div>
+<h2>What comes after nineteen?</h2>
+<p class="lead">Find a word with an abjad value of 19, such as <span dir="rtl" lang="ar">واحد</span> (6 + 1 + 8 + 4). Keep the very next word. Repeat in the same work. In one stretch of the Báb’s commentary, eight selected words can be read as a sentence.</p>
+<div class="sheet">
+<div class="controls"><button data-window="0">Hits 25–32</button><button data-window="1">Keep reading</button><button data-window="2">Check the hand</button></div>
+<div id="hit-window" aria-live="polite"></div>
+</div>
+<p class="note"><strong>This is an experimental assembly.</strong> It must never be quoted as the Báb’s words. The local source already puts a subject and a dual verb together. The longer reading fails, and the manuscript changes a crucial word.</p>
+<h3>Would readers notice a difference?</h3>
+<p class="note">Two AI readers assessed each block without seeing how it was made. Each count requires both readers to accept an overlapping stretch of at least the stated length.</p>
+<div class="tablewrap"><table><thead><tr><th>Source</th><th>6 words</th><th>8 words</th><th>12 words</th></tr></thead>
+<tbody><tr><td>After 19</td><td>3 / 187</td><td>1 / 187</td><td>0 / 187</td></tr>
+<tr><td>Other number</td><td>3 / 187</td><td>0 / 187</td><td>0 / 187</td></tr>
+<tr><td>Shuffled</td><td>5 / 187</td><td>0 / 187</td><td>0 / 187</td></tr>
+<tr><td>Intact passages</td><td>15 / 16</td><td>15 / 16</td><td>11 / 16</td></tr></tbody></table></div>
+<p class="aside note">No comparison established a sustained reading. A sentence-like fragment is a reason to test the continuation.</p>
+<div class="citation"><a href="https://www.datocms-assets.com/74307/1665095314-inba_v069.pdf#page=206">INBA 69, p. 204</a><a data-study="../after-nineteen/README.md">Selection rule and controls</a><a data-study="../roles-and-values/README.md">Grammar and number</a></div>
+</article>
+<footer><span>Independent study · Working identifications · Open to correction</span><a data-study="README.md">Evidence and replay instructions ↗</a></footer>
+</main>
+<script type="application/json" id="readings">{"starts":{"INBA36":[[2,435,"440","4"],[58,435,"440","9"],[60,435,"440","10"],[42,435,"440","12"],[34,435,"440","13"],[17,436,"441","1"],[61,436,"441","3"],[46,436,"441","4"],[41,436,"441","7"],[36,436,"441","9"],[47,436,"441","10"],[3,436,"441","12"],[37,436,"441","14"],[20,436,"441","16"],[11,437,"442","1"],[65,437,"442","3"],[15,437,"442","5"],[1,437,"442","7"],[10,437,"442","9"],[13,437,"442","10"],[35,437,"442","14"],[28,437,"442","15"],[23,437,"442","17"],[16,438,"443","1"],[30,438,"443","2"],[52,438,"443","3"],[26,438,"443","5"],[59,438,"443","7"],[4,438,"443","8"],[27,438,"443","10"],[29,438,"443","11"],[22,438,"443","13"],[12,438,"443","14"],[38,438,"443","16"],[14,445,"444","1"],[48,445,"444","4"],[49,445,"444","5"],[39,445,"444","7"],[57,445,"444","8"],[50,445,"444","10"],[56,445,"444","12"],[44,445,"444","15"],[18,445,"444","17"],[51,446,"445","2"],[31,446,"445","4"],[45,446,"445","6"],[25,446,"445","7"],[24,446,"445","9"],[40,446,"445","11"],[5,446,"445","12"],[43,446,"445","14"],[7,446,"445","15"],[6,446,"445","16"],[55,447,"446","1"],[8,447,"446","2"],[9,447,"446","5"],[33,447,"446","6"],[19,447,"446","8"],[54,447,"446","10"],[32,447,"446","11"],[53,447,"446","13"],[64,447,"446","15"],[21,448,"447","1"],[62,448,"447","3"],[63,448,"447","6"],[67,448,"447","9"],[70,448,"447","11"],[71,448,"447","14"]],"Princeton22":[[2,52,"49v","6"],[58,52,"49v","13"],[60,52,"50r","2"],[42,52,"50r","3"],[34,52,"50r","5"],[17,52,"50r","8"],[61,52,"50r","10"],[46,52,"50r","12"],[41,53,"50v","2"],[36,53,"50v","4"],[3,53,"50v","6"],[47,53,"50v","8"],[37,53,"50v","11"],[20,53,"50v","13"],[11,53,"51r","3"],[65,53,"51r","6"],[15,53,"51r","10"],[1,53,"51r","13"],[10,54,"51v","2"],[13,54,"51v","4"],[35,54,"51v","8"],[28,54,"51v","10"],[23,54,"51v","12"],[16,54,"52r","1"],[30,54,"52r","3"],[52,54,"52r","5"],[26,54,"52r","8"],[59,54,"52r","10"],[4,54,"52r","12"],[27,54,"52r","13"],[29,55,"52v","3"],[22,55,"52v","5"],[12,55,"52v","6"],[38,55,"52v","10"],[48,55,"52v","12"],[14,55,"53r","1"],[49,55,"53r","6"],[39,55,"53r","8"],[57,55,"53r","9"],[50,55,"53r","12"],[56,56,"53v","3"],[44,56,"53v","7"],[18,56,"53v","9"],[51,56,"53v","12"],[31,56,"54r","2"],[45,56,"54r","4"],[25,56,"54r","7"],[24,56,"54r","9"],[40,56,"54r","12"],[5,57,"54v","2"],[43,57,"54v","3"],[7,57,"54v","5"],[6,57,"54v","8"],[55,57,"54v","11"],[8,57,"54v","12"],[9,57,"55r","4"],[33,57,"55r","5"],[19,57,"55r","8"],[54,57,"55r","10"],[32,57,"55r","13"],[53,58,"55v","2"],[64,58,"55v","5"],[21,58,"55v","8"],[62,58,"55v","11"],[63,58,"56r","3"],[67,58,"56r","8"],[70,58,"56r","12"],[71,59,"56v","3"]],"Columbia":[[1,7,"1v",""],[3,7,"1v",""],[58,7,"1v",""],[2,7,"1v",""],[60,8,"2r",""],[61,9,"2v",""],[20,9,"2v",""],[4,9,"2v",""],[37,10,"3r",""],[59,10,"3r",""],[13,10,"3r",""],[41,11,"3v",""],[11,11,"3v",""],[15,12,"4r",""],[6,12,"4r",""],[40,13,"4v",""],[42,13,"4v",""],[12,14,"5r",""],[43,14,"5r",""],[17,14,"5r",""],[44,15,"5v",""],[18,15,"5v",""],[5,15,"5v",""],[25,16,"6r",""],[14,16,"6r",""],[19,17,"6v",""],[7,17,"6v",""],[34,18,"7r",""],[36,18,"7r",""],[9,18,"7r",""],[50,19,"7v",""],[52,19,"7v",""],[65,19,"7v",""],[66,20,"8r",""],[48,21,"8v",""],[49,21,"8v",""],[16,21,"8v",""],[47,21,"8v",""],[23,22,"9r",""],[35,22,"9r",""],[10,22,"9r",""],[46,23,"9v",""],[45,23,"9v",""],[30,24,"10r",""],[28,24,"10r",""],[31,24,"10r",""],[26,25,"10v",""],[27,25,"10v",""],[29,26,"11r",""],[53,26,"11r",""],[54,26,"11r",""],[56,27,"11v",""],[57,28,"12r",""],[21,28,"12r",""],[38,29,"12v",""],[39,29,"12v",""],[33,29,"12v",""],[8,29,"12v",""],[32,30,"13r",""],[51,30,"13r",""],[62,31,"13v",""],[24,32,"14r",""],[63,32,"14r",""],[22,33,"14v",""],[64,34,"15r",""],[67,34,"15r",""],[68,35,"15v",""],[70,36,"16r",""],[71,37,"16v",""]]},"frames":{"INBA36":{"":"https://www.datocms-assets.com/74307/1670590472-inba_v036.pdf"},"Columbia":{"6":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0006_web.jpg","7":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0007_web.jpg","8":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0008_web.jpg","9":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0009_web.jpg","10":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0010_web.jpg","11":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0011_web.jpg","12":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0012_web.jpg","13":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0013_web.jpg","14":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0014_web.jpg","15":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0015_web.jpg","16":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0016_web.jpg","17":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0017_web.jpg","18":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0018_web.jpg","19":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0019_web.jpg","20":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0020_web.jpg","21":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0021_web.jpg","22":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0022_web.jpg","23":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0023_web.jpg","24":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0024_web.jpg","25":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0025_web.jpg","26":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0026_web.jpg","27":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0027_web.jpg","28":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0028_web.jpg","29":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0029_web.jpg","30":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0030_web.jpg","31":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0031_web.jpg","32":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0032_web.jpg","33":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0033_web.jpg","34":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0034_web.jpg","35":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0035_web.jpg","36":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0036_web.jpg","37":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0037_web.jpg","38":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0038_web.jpg","39":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0039_web.jpg","40":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0040_web.jpg","41":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0041_web.jpg","42":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0042_web.jpg","43":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0043_web.jpg","44":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0044_web.jpg","45":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0045_web.jpg","46":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0046_web.jpg","47":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0047_web.jpg","48":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0048_web.jpg","49":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0049_web.jpg","50":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0050_web.jpg","51":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0051_web.jpg","52":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0052_web.jpg","53":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0053_web.jpg","54":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0054_web.jpg","55":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0055_web.jpg","56":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0056_web.jpg","57":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0057_web.jpg","58":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0058_web.jpg","59":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0059_web.jpg","60":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0060_web.jpg","61":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0061_web.jpg","62":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0062_web.jpg","63":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0063_web.jpg","64":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0064_web.jpg","65":"https://openn.library.upenn.edu/Data/0032/X893_7_B111/data/web/10403_0065_web.jpg"},"Princeton22":{"52":"https://iiif-cloud.princeton.edu/iiif/2/f6%2F3d%2F1d%2Ff63d1d32c9754e8ba21d3f9114fe3652%2Fintermediate_file/full/full/0/default.jpg","53":"https://iiif-cloud.princeton.edu/iiif/2/09%2F6e%2Fe7%2F096ee797088e42098188b131f1e19226%2Fintermediate_file/full/full/0/default.jpg","54":"https://iiif-cloud.princeton.edu/iiif/2/38%2F24%2F8a%2F38248a4b89fd471bab4a39f9dd8b03be%2Fintermediate_file/full/full/0/default.jpg","55":"https://iiif-cloud.princeton.edu/iiif/2/52%2F45%2F61%2F524561df18ab469aaa98f4e5949b78d7%2Fintermediate_file/full/full/0/default.jpg","56":"https://iiif-cloud.princeton.edu/iiif/2/b0%2F5d%2F5a%2Fb05d5acbd21041b6b91646cc2ca82e8b%2Fintermediate_file/full/full/0/default.jpg","57":"https://iiif-cloud.princeton.edu/iiif/2/8e%2F2f%2Fe9%2F8e2fe955b7c9458197cc6916475b7094%2Fintermediate_file/full/full/0/default.jpg","58":"https://iiif-cloud.princeton.edu/iiif/2/d6%2F35%2F06%2Fd635063397e3470a9daedac42dbaf016%2Fintermediate_file/full/full/0/default.jpg","59":"https://iiif-cloud.princeton.edu/iiif/2/d8%2F97%2F24%2Fd897249ca5e94024a4f24945216b23fc%2Fintermediate_file/full/full/0/default.jpg"},"Princeton23":{"34":"https://iiif-cloud.princeton.edu/iiif/2/f2%2F25%2Fdb%2Ff225db485d504542b9b3de7578ec870c%2Fintermediate_file/full/full/0/default.jpg","35":"https://iiif-cloud.princeton.edu/iiif/2/96%2F29%2F98%2F962998e82db34257a72822ff01895267%2Fintermediate_file/full/full/0/default.jpg","36":"https://iiif-cloud.princeton.edu/iiif/2/d8%2F48%2Fac%2Fd848ac33c2a34e8087668ac15055415d%2Fintermediate_file/full/full/0/default.jpg","37":"https://iiif-cloud.princeton.edu/iiif/2/97%2Fd5%2Fcc%2F97d5cc8a3910442eaff5e266d87b9e60%2Fintermediate_file/full/full/0/default.jpg","38":"https://iiif-cloud.princeton.edu/iiif/2/1c%2F9b%2Fc8%2F1c9bc816d22b42b6b7c4119c2e73b4a1%2Fintermediate_file/full/full/0/default.jpg","39":"https://iiif-cloud.princeton.edu/iiif/2/84%2Fe8%2Ff4%2F84e8f410dce64197a4a8e73ebef723f4%2Fintermediate_file/full/full/0/default.jpg"}},"blocks":{"19":[[1,202],[2,203],[3,203],[4,203],[5,204],[6,204],[7,205],[8,205],[9,205],[10,206],[11,206],[12,207],[13,207],[14,207],[15,208],[16,208],[17,208],[18,208],[19,209],[20,209]],"41":[[17,172],[18,173],[15,173],[13,173],[7,174],[8,175],[2,175],[19,175],[11,176],[20,177],[12,177],[14,177],[16,178],[1,178],[10,179],[6,179],[9,180],[5,181],[3,181]],"PI":[[17,89],[7,90],[15,91],[16,92],[2,93],[11,94],[12,95],[21,97],[9,98],[10,99],[4,100],[1,101]]},"persian":{"INBA36":[1,2,3,4,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,30,31,32,34,33,38,39,40,41,42,43,44,45,46,47,48,49,52,50,51,53,54,55,56,57,58,59,60,63,64,65,66,67,68,35,79,70,71,72,73,74,75,76,77],"Columbia":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,34,33,38,39,40,41,42,43,44,45,46,47,48,49,52,50,51,53,52,54,55,56,57,58,59,60,63,64,65,66,67,35,68,79,70,71,72,73,74,75,37,58,61,32,62,36,76,77,78,80,81,82]},"hit":[7861,8307,8503,8919,8921,8930,8972,9177,9776,10475,10986,12005,12175,13099,13960,14005],"units":[[3,"opening admonition"],[3,"harm in the land"],[3,"hands raised"],[3,"feet moving"],[3,"hands from breast"],[4,"breath or speech"],[4,"detachment"],[4,"desire attributed to God"],[4,"city"],[4,"conveying"],[4,"distributing words"],[5,"holy land"],[5,"thought of harm"],[5,"guard the tongue"],[5,"taking life"],[5,"exceeding the bounds"],[5,"backbiting"],[5,"hatred at night"],[6,"traveler and poor"],[6,"garden"],[6,"fortress"],[6,"give to the poor"],[7,"abode of peace"],[7,"visit"],[7,"standing at the door"],[8,"shade of the tree"],[8,"trial"],[8,"feet on the path"],[8,"dove and senses"],[9,"not hearing"],[9,"end of counsel"]],"ordered":[[1,302,5],[2,302,6],[5,302,7],[17,302,8],[23,302,10],[27,302,11],[28,302,12],[3,302,13],[11,302,14],[19,302,15],[6,302,16],[24,302,17],[29,303,1],[30,303,3],[8,303,4],[6,303,5],[12,303,6],[13,303,7],[18,303,7],[25,303,8],[7,303,10],[14,303,11],[20,303,12],[21,303,13],[4,303,14],[15,303,14],[16,303,15],[26,303,16],[22,303,18],[31,304,1]],"ladder":[["INBA14","ابجد","ص","","","","https://www.datocms-assets.com/74307/1659038144-inba_v014.pdf#page=150"],["INBA53","الحد","ص","","","","https://www.datocms-assets.com/74307/1659040814-inba_v053.pdf#page=148"],["INBA86","الحد","ص","","","","https://www.datocms-assets.com/74307/1659041206-inba_v086.pdf#page=183"],["INBA67","الحد","ق","ر","ش","ت","https://www.datocms-assets.com/74307/1659042201-inba_v067.pdf#page=77"],["Princeton2","الحد","ق","ر","ش","ت","https://iiif-cloud.princeton.edu/iiif/2/1d%2F56%2F46%2F1d5646f2a6bc43e5baab201aaf135d77%2Fintermediate_file/full/full/0/default.jpg"],["Princeton7","الحد","ق","ر","ش","ت","https://iiif-cloud.princeton.edu/iiif/2/d3%2Fc8%2F31%2Fd3c831d6f07a43e089476cdde6fe5641%2Fintermediate_file/full/full/0/default.jpg"]]}</script>
+
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const data=JSON.parse(by('readings').textContent);
+const url='https://github.com/empyrien/wordofgod/blob/codex/reading-transitions/research/witness-additions/';
+const edition='https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/';
+const ink='https://www.datocms-assets.com/74307/';
+const pi=(work,p)=>'https://portlandiator.github.io/PI_browser/?id='+work+'&paragraph='+p+'&lang=original';
+const frame=(name,f)=>name==='INBA36'?data.frames.INBA36['']+'#page='+f:data.frames[name][f];
+const link=(href,title)=>'<a href="'+href+'" target="_blank" rel="noreferrer">'+title+' ↗</a>';
+const mark=(id,chosen)=>document.querySelectorAll('[data-'+id+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[id]===String(chosen))));
+const opts=(id,a)=>a.forEach((s,i)=>by(id).add(new Option((i+1)+' · '+s,i+1)));
+const choose=(id,fn)=>document.querySelectorAll('[data-'+id+']').forEach(b=>b.addEventListener('click',()=>fn(b.dataset[id])));
+const item=(n,what='')=>'<span class="token '+what+'">'+(n??'—')+'</span>';
+const chevron='<i aria-hidden="true">→</i>';
+const triplet=(a,sel)=>'<div class="triple">'+a.map((n,i)=>item(n,sel===i?'pick':'')).join(chevron)+'</div>';
+const fragment=(a,n)=>triplet([a[n-1],a[n],a[n+1]],1);
+const identity=(s,v,r)=>'<div class="identity"><span>'+s+'</span>'+v+r+'</div>';
+document.querySelectorAll('[data-study]').forEach(x=>x.href=new URL(x.dataset.study,url).href);
+const names='A pure heart|Justice|Creation|The love of creation|Love returned|Reunion|Self renunciation|Rest|The stronghold of love|The stronghold within|Lamp and niche|The hands of power|Inner wealth|The imperishable kingdom|Turning toward God|Fellowship|Sufficiency|What to ask|The spirit within|An abiding claim|The fruit of the tree|Rising|Permanence|Limits|Pride and poverty|Our own faults|Speaking of others|Justice in action|Attribution|A request for help|Daily reckoning|Death|Light|The Holy Spirit|Separation|Joy|A robe|Laws and love|Commandments|A journey|The Cause|Humility|Remembrance|Hearing and sight|Sacrifice|Reflection|The color of sacrifice|The sign of love|A lover and trials|Adversity|Providence|Prosperity|Poverty|Lasting riches|Gold and fire|Gold and the heart|Giving|The throne|The heart as a home|Hand and heart|Ascent|The passing of days|Mount Sinai|Eternity|Majesty|Separation and love|Mercy|One dust|Treasures|Fragrance|Writing'.split('|');
+const addressees='ʿAlī · fragrance|Khalīl|Muḥammad before ʿAlī · afflictions|Muḥammad before ʿAlī · balance|Áqá|Jaʿfar-Qulī|Muḥammad-Taqī|Riḍā|ʿAbd Allāh|ʿAlī · khāʾ alif|Muḥammad before Ṣādiq|Jibrāʾīl|Fatḥ Allāh|Jabbār|Qāsim|Ibrāhīm|Muṣṭafā|Niʿmat Allāh|Shīrzād|Muḥammad Ismāʿīl'.split('|');
+const caps=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const count=n=>Array.from({length:n},(_,i)=>i+1);
+const orders=[count(71),...['INBA36','Princeton22','Columbia'].map(k=>data.starts[k].map(t=>t[0]))];
+const groups=['Published','INBA 36','Princeton 22','Columbia'];
+const elements=['INBA 14','INBA 53','INBA 86','INBA 67','Princeton 2','Princeton 7'];
+const addressOrders=[count(20),data.blocks['41'].map(t=>t[0]),data.blocks.PI.map(t=>t[0])];
+const cOrders=[count(31),data.ordered.map(r=>r[0])];
+const state={saying:1,addr:6,cl:17,line:'1',lang:'fa',mode:'letter',sample:'0'};
+const spot=(a,n)=>a.flatMap((x,i)=>x===n?[i]:[]);
+function trace(target,rows,labels,pick,other){
+ const host=by(target),w=Math.floor(host.getBoundingClientRect().width);
+ if(w<100)return;
+ const little=w<550, left=little?90:153, right=little?8:15, gap=little?64:76;
+ const h=64+gap*(rows.length-1);
+ const each=(w-left-right)/(Math.max(...rows.map(a=>a.length))-1);
+ const x=i=>left+i*each, y=i=>32+gap*i;
+ const pos=(a,n)=>spot(a,n).map(t=>t+1).join(' & ')||'Absent';
+ const aria=labels.map((s,i)=>s+' · '+pos(rows[i],pick)).join(', ');
+ const result=['<svg width="100%" height="'+h+'" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="No. '+pick+'. '+aria+'">'];
+ const path=(r,j,k,kind='')=>{
+   const mid=(y(r)+y(r+1))/2;
+   result.push('<path class="line '+kind+'" d="M'+x(j)+' '+(y(r)+4)+' C'+x(j)+' '+mid+' '+x(k)+' '+mid+' '+x(k)+' '+(y(r+1)-4)+'"/>');
+ };
+ for(const n of [0,other,pick]){
+  if(!n&&n!==0)continue;
+  for(let i=0;i<rows.length-1;i++)rows[i].forEach((v,j)=>{
+   if(n===0?(v===pick||v===other):v!==n)return;
+   spot(rows[i+1],v).forEach(k=>path(i,j,k,n===0?'':n===pick?'chosen':'other'));
+  });
+ }
+ rows.forEach((a,i)=>{
+   result.push('<text x="0" y="'+(y(i)-3)+'" style="font-size:'+(little?11.6:14)+'px">'+labels[i]+'</text><text x="0" class="tally" y="'+(y(i)+15)+'">'+pos(a,pick)+(a.includes(pick)?' of '+a.length:'')+'</text>');
+   a.forEach((v,j)=>{
+     const width=Math.max(1.2,Math.min(3,each*.46));
+     result.push('<rect x="'+(x(j)-width/2)+'" y="'+(y(i)-5)+'" width="'+width+'" height="10" fill="var(--ink)" opacity=".52"><title>'+labels[i]+' · No. '+v+' at position '+(j+1)+'</title></rect>');
+   });
+   spot(a,other).forEach(j=>result.push('<rect x="'+(x(j)-3.5)+'" y="'+(y(i)-3.5)+'" width="7" height="7" fill="var(--ochre)"/>'));
+   spot(a,pick).forEach(j=>result.push('<circle class="spot" cx="'+x(j)+'" cy="'+y(i)+'" r="4.4"/>'));
+ });
+ host.innerHTML=result.join('')+'</svg>';
+}
+function drawSaying(n){
+ n=Number(n); state.saying=n; by('a-pick').value=n;mark('saying',n);
+ by('a-title').textContent=n+' · '+names[n-1];
+ const partner=({3:47,47:3,14:48,48:14})[n];
+ const other=partner||([66,68,69].includes(n)?null:n===71?70:n+1);
+ trace('trace',orders,groups,n,other);
+ by('trace-caption').textContent='No. '+n;
+ by('trace-partner').textContent=other?(partner?'Exchanged with ':'Published neighbor ')+'No. '+other:'';
+ by('trace-dash').hidden=!other;
+ const note=partner?'These sayings switch places between the two middle copies. The two crossed lines mark the change.':
+ [66,68,69].includes(n)?'Numbers 66, 68 and 69 are the three sayings with plural addresses in the present Arabic edition. All three are absent from these two middle runs. They occur in other sources.':
+ n===1?'No. 1 and No. 2 are side by side today. In the two middle copies they are seventeen places apart.':
+ n===2?'After justice, read 58, 60, 42 and 34 in both middle copies. The numbers are labels from today’s edition.':
+ n===44?'Both middle copies address the son of being here. Columbia and the current edition address the son of the throne.':
+ n===9||n===10?'Sayings 9 and 10 share the same image of a stronghold. They are far apart in both middle manuscripts.':
+ n===71?'The final saying keeps its place at the end in both middle copies. Its words of address differ.':
+ 'The labels follow the body of each saying. Shared labels can conceal small differences in wording.';
+ by('saying-note').textContent=note;
+ by('saying-pages').innerHTML=orders.map((a,i)=>{
+   const k=a.indexOf(n);
+   if(k<0)return identity(groups[i],'<span class="triple small">Not in this run</span>','');
+   if(!i)return identity(groups[i],fragment(a,k),link(edition+'2','Arabic edition'));
+   const name=['','INBA36','Princeton22','Columbia'][i], [,f,leaf,l]=data.starts[name][k];
+   const loc=(i===1?'p. ':'f. ')+leaf+(l?', line '+l:'');
+   return identity(groups[i],fragment(a,k),link(frame(name,f),loc));
+ }).join('');
+}
+function compare(a,b){
+ const keep=a.filter(n=>spot(a,n).length===1&&spot(b,n).length===1);
+ const x=b.filter(n=>keep.includes(n));
+ return keep.slice(1).map((n,j)=>x.indexOf(n)===x.indexOf(keep[j])+1);
+}
+function bars(){
+ const scores=[compare(data.persian.INBA36,data.persian.Columbia),compare(orders[1],orders[3])];
+ by('join-bars').innerHTML=scores.map((r,i)=>'<div class="chartrow"><span>'+(i?'Arabic':'Persian')+'</span><div class="links" aria-hidden="true">'+r.map(x=>'<i class="'+(x?'agree':'')+'"></i>').join('')+'</div><span class="score">'+r.filter(Boolean).length+' / '+r.length+'</span></div>').join('');
+}
+function contrast(lang){
+ state.lang=lang; mark('compare',lang);
+ const fa=lang==='fa', keys=['INBA36','Columbia'];
+ const out=keys.map((s,i)=>{
+   const nums=fa?data.persian[s].slice(data.persian[s].indexOf(67),data.persian[s].indexOf(67)+5):orders[i?3:1].slice(0,5);
+   const plates=fa?[393,57]:[435,7];
+   return '<div class="split">'+link(frame(s,plates[i]),i?'Columbia':'INBA 36')+'<div class="triple">'+nums.map(x=>item(x,fa?(x===35?'pick':x===68?'alt':''):(x===2?'pick':x===58?'alt':''))).join('')+'</div></div>';
+ }).join('');
+ by('contrast-body').innerHTML='<hr>'+out+'<p class="note">'+(fa?'The lamp (35) and the garment (68) trade places. This is the only pair out of 2,211 to reverse order in the reduced Persian comparison.':'The five opening sayings lead in different directions. In the reduced Arabic comparison, 591 of 2,211 pairs reverse order.')+'</p>';
+}
+function heading(n){
+ mark('line',n);state.line=n;
+ const now=edition+'3';
+ const a={'1':[['Published',36,37,now],['Columbia',75,37,frame('Columbia',59)],['Princeton 23',27,37,frame('Princeton23',35)],['Tablet BH00426',35,37,ink+'1663876254-inba_v051.pdf#page=430']],
+ '8':[['Published',19,20,now],['Princeton 23',55,20,frame('Princeton23',38)]],
+ '3':[['Published',47,48,now],['Columbia',47,48,frame('Columbia',52)],['INBA 36',47,48,frame('INBA36',390)]]}[n];
+ by('line-body').innerHTML='<p class="small">Previous saying → line reference → following saying</p>'+a.map(([k,b,c,u])=>identity(k,triplet([b,'Line '+n,c],2),link(u,'Read'))).join('')+
+  '<p class="foot">'+({'1':'The Columbia saying continues on the next leaf. In Princeton a closing passage intervenes before the added material. The last row is a quotation in another Tablet.','8':'These two copies put different sayings immediately before the line reference.','3':'This example is inconclusive on its own. Both neighbors stay in place.'})[n]+'</p>';
+}
+
+function address(n){
+ n=Number(n);state.addr=n;by('addr-pick').value=n;mark('recipient',n);
+ by('addr-title').textContent='No. '+n+' · '+addressees[n-1];
+ trace('addr-fig',addressOrders,['INBA 19 / 32','INBA 41','Inventory'],n,null);
+ by('addr-note').textContent=({4:'No. 4 is separate in INBA 41 on pp. 307–308.',6:'The address to Jaʿfar-Qulī comes sixth in both matching runs and sixteenth in INBA 41.',8:'The typed copy of INBA 32 passes over Riḍā. The name is on the page.'})[n]||'The inventory includes twelve addresses here. Its separate address to Nabīl is labeled 21.';
+ const out=addressOrders.map((order,i)=>{
+  const label=['INBA 19','INBA 41','Inventory'][i];
+  const id=['19','41','PI'][i], k=order.indexOf(n);
+  if(i===1&&n===4)return identity(label,'<span class="triple small">Separate</span>',link(ink+'1659043431-inba_v041.pdf#page=309','p. 307'));
+  if(k===-1)return identity(label,'<span class="triple small">Outside this run</span>','');
+  const p=data.blocks[id][k][1], dest=i===0?ink+'1663709923-inba_v019.pdf#page='+(Math.floor(p/2)+4):i===1?ink+'1659043431-inba_v041.pdf#page='+(p+2):pi('BH00022',p);
+  return identity(label,fragment(order,k),link(dest,(i===2?'¶':'p. ')+p));
+ });
+ out.splice(1,0,identity('INBA 32',fragment(count(20),n-1),link(ink+'1659043575-inba_v032.pdf#page='+([1,2,3,4].includes(n)?95:n<=9?96:n<=15?97:98),'Open scan')));
+ by('addr-links').innerHTML=out.join('');
+}
+function counsel(n){
+ n=Number(n);state.cl=n;mark('counsel',n);by('cl-pick').value=n;
+ const [p,tag]=data.units[n-1];
+ by('cl-title').textContent=n+' · '+caps(tag);
+ const follow=n===31?null:n+1;
+ trace('cl-fig',cOrders,['Inventory','INBA 36'],n,follow);
+ by('cl-more').textContent=follow?'No. '+follow+' follows in the inventory':'End of this selection';
+ by('cl-more').previousElementSibling.hidden=!follow;
+ let html=identity('Inventory',fragment(cOrders[0],n-1),link(pi('BH00788',p),'¶'+p));
+ const found=spot(cOrders[1],n);
+ found.forEach(i=>{
+   const [,pg,line]=data.ordered[i];
+   html+=identity('INBA 36'+(n===6?(pg===302?' · shorter':' · longer'):''),fragment(cOrders[1],i),link(frame('INBA36',pg+1),'p. '+pg+', line '+line));
+ });
+ if(!found.length)html+=identity('INBA 36','<span class="triple small">Not located</span>',link('https://bahai-library.com/bahailib/1484.pdf#page=511','In print'));
+ const cue=({6:'The statement about breath and speech appears twice in INBA 36. Both positions are shown.',17:'After the warning against backbiting, the inventory goes to hatred at night. The copy turns to entering the abode of peace.',20:'The phrase about leaving a fortress repeats across the boundary. This is one of the six intact pairs.'})[n];
+ const msg=cue||(!found.length?'We located the clause in the printed excerpt. It is missing from the manuscript run.':
+ follow?'The next clause in the inventory concerns '+data.units[follow-1][1]+'.':'The end of this group is explicitly marked in the text.');
+ by('cl-where').innerHTML=html+'<p class="aside note">'+msg+'</p>';
+}
+function elementView(mode){
+ mark('element',mode);state.mode=mode;
+ const v={'ص':90,'ق':100,'ر':200,'ش':300,'ت':400};
+ const header='<table><thead><tr><th>Witness</th><th>Fire</th><th>Air</th><th>Water</th><th>Earth</th></tr></thead><tbody>';
+ const cells=arr=>arr.map(s=>'<td '+(mode==='letter'?'lang="ar" ':'')+(s?'class="chosen-cell"':'')+'>'+(s?(mode==='letter'?s:v[s]):'—')+'</td>').join('');
+ const base=['ص','ق','ر','ش'].map(s=>'<td '+(mode==='letter'?'lang="ar"':'')+'>'+(mode==='letter'?s:v[s])+'</td>').join('');
+ by('element-table').innerHTML=header+'<tr><td>Prediction</td>'+base+'</tr>'+data.ladder.map((r,i)=>'<tr><td>'+link(r[6],elements[i])+'</td>'+cells(r.slice(2,6))+'</tr>').join('')+'</tbody></table>';
+}
+function after(id){
+ mark('window',id);state.sample=String(id);
+ const k=Number(id),start=k===1?8:0;
+ if(k===2){
+   by('hit-window').innerHTML='<hr><div class="grid"><div><div class="small">Searchable text · hit 28</div><div class="arabic aph ink" dir="rtl" lang="ar">ونوره</div><span>And its light</span></div><div><div class="small">INBA 69 · page 204</div><div class="arabic aph gold" dir="rtl" lang="ar">ونور</div><span>And light</span></div></div><p class="note">The suffix is missing. The ending of the apparent dual verb also needs checking. The eight-word reading depends on which text we use.</p>';
+   return;
+ }
+ const prior='ايجاد وجود وجود واحد واحد واحد واحد وجهه واحد وجود وجهة وجهه واحد وجود واحد واحد'.split(' ');
+ const after='الشيء المعلوم الاول ونوره اتحدا في جوهري الکريم وهو الشيء لا انما من معانيه من من'.split(' ');
+ const w=after.slice(start,start+8);
+ const gloss=k===0?'One possible reading is “The first known thing and its light united in my noble essence.” Four middle selections come from a span of just 54 source positions.':'The next eight words do not carry the sentence forward. The same rule was applied without a restart or a change of order.';
+ by('hit-window').innerHTML='<p class="small">From left to right, each column gives the hit, marker, selected word and source position.</p><div class="pairs">'+w.map((word,j)=>{
+   const i=start+j;
+   return '<div class="'+(i>=3&&i<=6?'near':'')+'"><small>Hit '+(25+i)+'</small><span class="arabic" lang="ar" dir="rtl">'+prior[i]+'</span><small>↓</small><b class="arabic" lang="ar" dir="rtl">'+word+'</b><small>'+data.hit[i].toLocaleString('en-US')+'</small></div>';
+ }).join('')+'</div><hr><p class="arabic aph" lang="ar" dir="rtl">'+w.join(' ')+'</p><p class="note">'+gloss+'</p>';
+}
+function redraw(){
+ if(!by('sayings').hidden)drawSaying(state.saying);
+ if(!by('addresses').hidden)address(state.addr);
+ if(!by('counsels').hidden)counsel(state.cl);
+}
+const tabs=Array.from(document.querySelectorAll('nav button'));
+function show(id){
+ if(!tabs.some(t=>t.dataset.pane===id))id='sayings';
+ tabs.forEach(t=>{const active=t.dataset.pane===id;t.setAttribute('aria-current',String(active));by(t.dataset.pane).hidden=!active});
+ redraw();
+}
+opts('a-pick',names);opts('addr-pick',addressees);opts('cl-pick',data.units.map(d=>caps(d[1])));
+by('a-pick').onchange=e=>drawSaying(e.target.value);
+by('addr-pick').onchange=e=>address(e.target.value);
+by('cl-pick').onchange=e=>counsel(e.target.value);
+choose('saying',drawSaying);choose('recipient',address);choose('counsel',counsel);
+choose('compare',contrast);choose('line',heading);choose('element',elementView);choose('window',after);
+choose('pane',k=>{show(k);try{history.replaceState(null,'','#'+k)}catch(e){}});
+bars();contrast('fa');heading('1');elementView('letter');after('0');
+show(location.hash.slice(1));
+window.addEventListener('resize',redraw);
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+Array.from(document.querySelectorAll('a')).forEach(a=>{a.target='_blank';a.rel='noreferrer'});
+</script>
+</body>
+</html>

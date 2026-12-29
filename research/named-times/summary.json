@@ -1,0 +1,426 @@
+{
+ "status": "candidates_need_reading",
+ "self_check": {
+  "examples": 13,
+  "failed": []
+ },
+ "calibration": {
+  "source_passages_found": [
+   [
+    "BB00461",
+    8,
+    33
+   ],
+   [
+    "BB00674",
+    1,
+    1
+   ]
+  ],
+  "thursday_then_tuesday": [
+   {
+    "id": 2508,
+    "pin": "BB00461",
+    "class": "direct.order",
+    "thursday": [
+     8,
+     36
+    ],
+    "tuesday": [
+     8,
+     52
+    ]
+   },
+   {
+    "id": 2538,
+    "pin": "BB00674",
+    "class": "direct.order",
+    "thursday": [
+     1,
+     4
+    ],
+    "tuesday": [
+     1,
+     18
+    ]
+   }
+  ]
+ },
+ "main_count": {
+  "pairs": 1,
+  "families": 1,
+  "formulas": 1,
+  "families_by_panel": {
+   "BH": 1
+  }
+ },
+ "other_texts": {
+  "direct.order": {
+   "pairs": 1,
+   "families": 1,
+   "formulas": 1,
+   "families_by_panel": {
+    "BH": 1
+   }
+  },
+  "direct.possible": {
+   "pairs": 0,
+   "families": 0,
+   "formulas": 0,
+   "families_by_panel": {}
+  },
+  "direct.stated": {
+   "pairs": 3,
+   "families": 3,
+   "formulas": 3,
+   "families_by_panel": {
+    "BB": 1,
+    "BH": 2
+   }
+  },
+  "label.pair": {
+   "pairs": 0,
+   "families": 0,
+   "formulas": 0,
+   "families_by_panel": {}
+  },
+  "date.numbered": {
+   "pairs": 1,
+   "families": 1,
+   "formulas": 1,
+   "families_by_panel": {
+    "BH": 1
+   }
+  },
+  "ritual.numbered": {
+   "pairs": 3,
+   "families": 2,
+   "formulas": 2,
+   "families_by_panel": {
+    "AB": 1,
+    "BH": 1
+   }
+  },
+  "direct.unnumbered": {
+   "pairs": 1,
+   "families": 1,
+   "formulas": 1,
+   "families_by_panel": {
+    "BB": 1
+   }
+  },
+  "label.list": {
+   "pairs": 0,
+   "families": 0,
+   "formulas": 0,
+   "families_by_panel": {}
+  },
+  "link.time": {
+   "pairs": 2,
+   "families": 2,
+   "formulas": 2,
+   "families_by_panel": {
+    "AB": 1,
+    "BB": 1
+   }
+  },
+  "ritual.list": {
+   "pairs": 90,
+   "families": 46,
+   "formulas": 58,
+   "families_by_panel": {
+    "AB": 12,
+    "BB": 13,
+    "BH": 21
+   }
+  },
+  "date.list": {
+   "pairs": 54,
+   "families": 41,
+   "formulas": 45,
+   "families_by_panel": {
+    "AB": 10,
+    "BB": 14,
+    "BH": 17
+   }
+  },
+  "day_night": {
+   "pairs": 3896,
+   "families": 2478,
+   "formulas": 1570,
+   "families_by_panel": {
+    "AB": 1068,
+    "BB": 101,
+    "BH": 1309
+   }
+  },
+  "other": {
+   "pairs": 635,
+   "families": 412,
+   "formulas": 453,
+   "families_by_panel": {
+    "AB": 196,
+    "BB": 46,
+    "BH": 170
+   }
+  }
+ },
+ "source_and_copies": {
+  "source": {
+   "pairs": 2,
+   "families": 2,
+   "formulas": 1,
+   "families_by_panel": {
+    "BB": 2
+   }
+  },
+  "copy": {
+   "pairs": 0,
+   "families": 0,
+   "formulas": 0,
+   "families_by_panel": {}
+  }
+ },
+ "thursday_and_tuesday_in_other_texts": {},
+ "texts_named_by_a_time": {
+  "AB prayer part": 2,
+  "BB prayer feast": 1,
+  "BB prayer month": 2,
+  "BB prayer part": 3,
+  "BB prayer weekday": 1,
+  "BB sermon feast": 3,
+  "BB sermon weekday": 2,
+  "BB sura feast": 1,
+  "BB sura weekday": 3,
+  "BB tablet part": 1,
+  "BB writing part": 1,
+  "BH epistle weekday": 1,
+  "BH prayer feast": 1,
+  "BH prayer part": 1,
+  "BH tablet part": 3
+ },
+ "shift_check": {
+  "records": 2054,
+  "observed_pairs": 4,
+  "observed_families": 4,
+  "shifted_pairs": [
+   0,
+   4,
+   3,
+   4,
+   5,
+   5,
+   2,
+   8,
+   6,
+   5,
+   5,
+   3,
+   5,
+   5,
+   2,
+   3,
+   4,
+   1,
+   3
+  ],
+  "shifted_families": [
+   0,
+   3,
+   3,
+   3,
+   4,
+   4,
+   2,
+   5,
+   6,
+   4,
+   5,
+   2,
+   5,
+   4,
+   2,
+   3,
+   4,
+   1,
+   3
+  ],
+  "shifts_with_at_least_as_many_pairs": 11,
+  "shifts_with_at_least_as_many_families": 9
+ },
+ "cards": {
+  "open": {
+   "direct.order": {
+    "available": 1,
+    "shown": 1
+   },
+   "direct.possible": {
+    "available": 0,
+    "shown": 0
+   },
+   "direct.stated": {
+    "available": 3,
+    "shown": 3
+   },
+   "label.pair": {
+    "available": 0,
+    "shown": 0
+   },
+   "date.numbered": {
+    "available": 1,
+    "shown": 1
+   },
+   "ritual.numbered": {
+    "available": 3,
+    "shown": 3
+   },
+   "direct.unnumbered": {
+    "available": 0,
+    "shown": 0
+   },
+   "label.list": {
+    "available": 0,
+    "shown": 0
+   },
+   "link.time": {
+    "available": 0,
+    "shown": 0
+   },
+   "ritual.list": {
+    "available": 43,
+    "shown": 20
+   },
+   "date.list": {
+    "available": 33,
+    "shown": 20
+   },
+   "day_night": {
+    "available": 1270,
+    "shown": 20
+   },
+   "other": {
+    "available": 358,
+    "shown": 20
+   }
+  },
+  "reserved_split": {
+   "direct.order": {
+    "available": 0,
+    "shown": 0
+   },
+   "direct.possible": {
+    "available": 0,
+    "shown": 0
+   },
+   "direct.stated": {
+    "available": 0,
+    "shown": 0
+   },
+   "label.pair": {
+    "available": 0,
+    "shown": 0
+   },
+   "date.numbered": {
+    "available": 0,
+    "shown": 0
+   },
+   "ritual.numbered": {
+    "available": 0,
+    "shown": 0
+   },
+   "direct.unnumbered": {
+    "available": 1,
+    "shown": 1
+   },
+   "label.list": {
+    "available": 0,
+    "shown": 0
+   },
+   "link.time": {
+    "available": 2,
+    "shown": 2
+   }
+  }
+ },
+ "coverage": {
+  "AB": {
+   "records": 10902,
+   "words": 2104133,
+   "times": {
+    "feast": 107,
+    "month": 154,
+    "numbered": 46,
+    "part": 4080,
+    "weekday": 32
+   }
+  },
+  "BB": {
+   "records": 651,
+   "words": 1639670,
+   "times": {
+    "badi": 51,
+    "feast": 116,
+    "month": 88,
+    "numbered": 156,
+    "part": 2156,
+    "weekday": 184
+   }
+  },
+  "BH": {
+   "records": 11658,
+   "words": 4516307,
+   "times": {
+    "badi": 2,
+    "feast": 48,
+    "month": 618,
+    "numbered": 129,
+    "part": 5754,
+    "weekday": 101
+   }
+  }
+ },
+ "input_checks": {
+  "empty_fields_skipped": 0,
+  "form_records_not_in_records_csv": 0,
+  "records_in_shift_check": 2054,
+  "records_without_words": 9,
+  "rows_without_words": 146
+ },
+ "settings": {
+  "seed": "times-v1",
+  "max_gap": 30,
+  "reach": 10,
+  "plain_reach": 6,
+  "near": 12,
+  "date_near": 6,
+  "label_gap": 60,
+  "link_near": 6,
+  "shifts": 19,
+  "shift_words": 620,
+  "reserved_split": "4",
+  "source": [
+   [
+    "BB00461",
+    8,
+    33
+   ],
+   [
+    "BB00674",
+    1,
+    1
+   ]
+  ]
+ },
+ "sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "times.py": "abe269281a6b75798f7edafa5e0c98e67f31413b717b2280e74b767afa90f9f3"
+ },
+ "records_tsv": {
+  "paragraph_ends_agree": 23179,
+  "totals_agree": 23211,
+  "paragraph_ends_differ": 32,
+  "record_not_in_forms": 9
+ }
+}

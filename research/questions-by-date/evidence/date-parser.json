@@ -1,0 +1,64 @@
+{
+  "checks_passed": 60,
+  "outcomes": {
+    "AB": {
+      "blank": 4275,
+      "closed": 10643,
+      "impossible": 2,
+      "unread": 1515
+    },
+    "BB": {
+      "blank": 249,
+      "closed": 228,
+      "conflict": 1,
+      "reversed": 8,
+      "unread": 200
+    },
+    "BH": {
+      "after": 10,
+      "before": 966,
+      "blank": 3119,
+      "closed": 7776,
+      "conflict": 2,
+      "unread": 34
+    }
+  },
+  "approximate": {
+    "AB": 2924,
+    "BB": 133,
+    "BH": 3500
+  },
+  "basis": {
+    "AH": 720,
+    "AH+CE": 5532,
+    "CE": 10654,
+    "hull": 2717
+  },
+  "share_of_pairs_ordered": {
+    "AB": {
+      "not_overlapping": 0.9425,
+      "well_separated": 0.8418
+    },
+    "BB": {
+      "not_overlapping": 0.5672,
+      "well_separated": 0.4152
+    },
+    "BH": {
+      "not_overlapping": 0.8489,
+      "well_separated": 0.7593
+    }
+  },
+  "families_with_several_dates": 83,
+  "families_that_clash": 23,
+  "repeated_catalogue_rows": 0,
+  "expected_unread_date_share_in_response_py": {
+    "published": 0.02666666666666667,
+    "published_firm": 0.027181688125894134
+  },
+  "rules": {
+    "ah_slack_days": 2,
+    "approximate_slack_days": 366,
+    "well_separated_days": 365
+  },
+  "catalog_sha256": "af54663527ff1cfa5efbd140981f0780556754c38e5534fecd06562807df9f35"
+}

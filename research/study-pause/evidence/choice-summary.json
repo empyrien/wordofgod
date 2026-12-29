@@ -1,0 +1,271 @@
+{
+  "answer": "TOO_FEW",
+  "self_check": "passed",
+  "pilot": {
+    "note": "Description only. Excluded from both tests.",
+    "located": true,
+    "words_in_named_paragraphs": {
+      "BH00223": {
+        "BH00475": 31,
+        "BH00653": 36
+      }
+    },
+    "hub": "BH00223",
+    "versions": [
+      {
+        "record": "BH00653",
+        "address_changes": [],
+        "stands_alone_in": {
+          "words": 0,
+          "address_words": 0,
+          "list": []
+        }
+      },
+      {
+        "record": "BH00475",
+        "address_changes": [],
+        "stands_alone_in": {
+          "words": 0,
+          "address_words": 0,
+          "list": []
+        }
+      }
+    ]
+  },
+  "tests": {
+    "across_passages": {
+      "verdict": "TOO_FEW",
+      "passages_with_change": 5,
+      "passages_without": 25,
+      "mean_with_change": -0.0562,
+      "mean_without": -0.0264,
+      "difference": -0.0298,
+      "p_higher": 0.6445,
+      "p_lower": 0.3561,
+      "difference_needed": 0.0674,
+      "strata": [
+        {
+          "with_change": 2,
+          "without": 8
+        },
+        {
+          "with_change": 0,
+          "without": 5
+        },
+        {
+          "with_change": 2,
+          "without": 3
+        },
+        {
+          "with_change": 1,
+          "without": 9
+        }
+      ]
+    },
+    "within_trios": {
+      "verdict": "TOO_FEW",
+      "trios": 0,
+      "higher": 0,
+      "lower": 0,
+      "equal": 0,
+      "p_higher": 1.0,
+      "p_lower": 1.0,
+      "median_difference": null
+    }
+  },
+  "comparison_outcomes": {
+    "note": "The first test repeated for other kinds of word. No decision rests on these.",
+    "divine": {
+      "passages_with_change": 5,
+      "passages_without": 25,
+      "mean_with_change": -0.0224,
+      "mean_without": -0.0024,
+      "difference": -0.0201,
+      "p_higher": 0.6182,
+      "p_lower": 0.3824,
+      "difference_needed": 0.0652,
+      "strata": [
+        {
+          "with_change": 2,
+          "without": 8
+        },
+        {
+          "with_change": 0,
+          "without": 5
+        },
+        {
+          "with_change": 2,
+          "without": 3
+        },
+        {
+          "with_change": 1,
+          "without": 9
+        }
+      ]
+    },
+    "small": {
+      "passages_with_change": 5,
+      "passages_without": 25,
+      "mean_with_change": 0.1332,
+      "mean_without": 0.0335,
+      "difference": 0.0998,
+      "p_higher": 0.2712,
+      "p_lower": 0.7294,
+      "difference_needed": 0.2412,
+      "strata": [
+        {
+          "with_change": 2,
+          "without": 8
+        },
+        {
+          "with_change": 0,
+          "without": 5
+        },
+        {
+          "with_change": 2,
+          "without": 3
+        },
+        {
+          "with_change": 1,
+          "without": 9
+        }
+      ]
+    }
+  },
+  "without_prayer_words": {
+    "passages_with_change": 3,
+    "passages_without": 18,
+    "mean_with_change": -0.048,
+    "mean_without": -0.0302,
+    "difference": -0.0178,
+    "p_higher": 0.6768,
+    "p_lower": 0.3288,
+    "difference_needed": 0.0966,
+    "strata": [
+      {
+        "with_change": 2,
+        "without": 6
+      },
+      {
+        "with_change": 0,
+        "without": 3
+      },
+      {
+        "with_change": 0,
+        "without": 3
+      },
+      {
+        "with_change": 1,
+        "without": 6
+      }
+    ]
+  },
+  "word_kinds": {
+    "address_changes": {
+      "passages": 5,
+      "in_one_version_only": {
+        "address": 14,
+        "negation": 2,
+        "divine": 4,
+        "small": 30,
+        "other": 34
+      },
+      "reworded": {
+        "address": 122,
+        "negation": 4,
+        "divine": 32,
+        "small": 115,
+        "other": 347
+      },
+      "survive": {
+        "address": 213,
+        "negation": 11,
+        "divine": 101,
+        "small": 324,
+        "other": 665
+      }
+    },
+    "address_same": {
+      "passages": 25,
+      "in_one_version_only": {
+        "address": 46,
+        "negation": 7,
+        "divine": 13,
+        "small": 104,
+        "other": 191
+      },
+      "reworded": {
+        "address": 88,
+        "negation": 12,
+        "divine": 45,
+        "small": 164,
+        "other": 560
+      },
+      "survive": {
+        "address": 402,
+        "negation": 93,
+        "divine": 133,
+        "small": 1001,
+        "other": 2052
+      }
+    }
+  },
+  "extra_words_near_a_change": {
+    "near": {
+      "words": 17,
+      "address": 3
+    },
+    "far": {
+      "words": 67,
+      "address": 11
+    }
+  },
+  "extra_content_words_found_elsewhere": {
+    "found": 59,
+    "of": 285
+  },
+  "places_where_one_side_has_a_negation": 23,
+  "passages_by_type_of_change": {
+    "1>2p": 1,
+    "2p>3": 1,
+    "call": 3
+  },
+  "counts": {
+    "records": 23211,
+    "families": 22933,
+    "words_used": 7487038,
+    "passages_found": 641,
+    "passages_eligible": 68,
+    "independent_passages": 30,
+    "by_author": {
+      "BB": 20,
+      "BH": 10
+    },
+    "trios_eligible": 0,
+    "independent_trios": 0
+  },
+  "input": {
+    "records_tsv_totals": {
+      "agree": 23211,
+      "not_in_forms": 9
+    },
+    "pins_not_in_records_csv": 0
+  },
+  "settings": {
+    "GRAM": 5,
+    "MAX_FAMILIES": 12,
+    "MIN_SEEDS": 8,
+    "MAX_GAP": 25,
+    "MIN_KEPT": 40,
+    "MIN_LOOSE": 5,
+    "MIN_OPEN": 3,
+    "REUSED": 0.1,
+    "NEAR": 10,
+    "MIN_CASES": 8,
+    "MIN_TRIOS": 6,
+    "MIN_ALONE": 3,
+    "ALPHA": 0.025,
+    "SHUFFLES": 9999,
+    "SEED": 19
+  }
+}

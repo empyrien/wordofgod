@@ -1,0 +1,357 @@
+{
+  "version": "arrangement-1",
+  "outcome": "candidates_need_reading",
+  "note": "Labels are search results. Only a reading of the original can show that a passage directs placement.",
+  "self_check": [
+    {
+      "example": "Arabic, name in centre and verse around",
+      "expected": "paired_places",
+      "got": "paired_places",
+      "pass": true
+    },
+    {
+      "example": "Persian, verb last",
+      "expected": "paired_places",
+      "got": "paired_places",
+      "pass": true
+    },
+    {
+      "example": "numbered lines",
+      "expected": "paired_places",
+      "got": "paired_places",
+      "pass": true
+    },
+    {
+      "example": "above and below another text",
+      "expected": "paired_places",
+      "got": "paired_places",
+      "pass": true
+    },
+    {
+      "example": "words quoted without a text noun",
+      "expected": "two_places",
+      "got": "two_places",
+      "pass": true
+    },
+    {
+      "example": "one place only",
+      "expected": "one_place",
+      "got": "one_place",
+      "pass": true
+    },
+    {
+      "example": "count of repetitions",
+      "expected": "counted_writing",
+      "got": "counted_writing",
+      "pass": true
+    },
+    {
+      "example": "tablet of the heart",
+      "expected": "plain_writing",
+      "got": "plain_writing",
+      "pass": true
+    },
+    {
+      "example": "engrave on a stone",
+      "expected": "plain_writing",
+      "got": "plain_writing",
+      "pass": true
+    },
+    {
+      "example": "places in a work",
+      "expected": "within_a_work",
+      "got": "within_a_work",
+      "pass": true
+    },
+    {
+      "example": "report of a copyist",
+      "expected": "reported_places",
+      "got": "reported_places",
+      "pass": true
+    },
+    {
+      "example": "fold the leaf",
+      "expected": "page_action",
+      "got": "page_action",
+      "pass": true
+    },
+    {
+      "example": "outward and inward",
+      "expected": null,
+      "got": null,
+      "pass": true
+    },
+    {
+      "example": "ring comparison",
+      "expected": null,
+      "got": null,
+      "pass": true
+    },
+    {
+      "example": "prescribed for you",
+      "expected": null,
+      "got": null,
+      "pass": true
+    }
+  ],
+  "calibration": {
+    "engraving_found_at_BB00105_12_to_14": true,
+    "contrast_passages_labelled_as_placement": [],
+    "known_passages": [
+      {
+        "pin": "BB00105",
+        "paragraph": 13,
+        "role": "near",
+        "note": "a sign for a red Yemeni agate",
+        "present": true,
+        "labels": [],
+        "writing_words": 1
+      },
+      {
+        "pin": "BB00032",
+        "paragraph": 65,
+        "role": "near",
+        "note": "a repeating figure and a row of letters",
+        "present": true,
+        "labels": [],
+        "writing_words": 0
+      },
+      {
+        "pin": "BB00461",
+        "paragraph": 8,
+        "role": "near",
+        "note": "a first and a second verse",
+        "present": true,
+        "labels": [],
+        "writing_words": 3
+      },
+      {
+        "pin": "BH11677",
+        "paragraph": 6,
+        "role": "near",
+        "note": "nineteen repetitions",
+        "present": true,
+        "labels": [],
+        "writing_words": 2
+      },
+      {
+        "pin": "BB00080",
+        "paragraph": 15,
+        "role": "contrast",
+        "note": "ring comparison",
+        "present": true,
+        "labels": [],
+        "writing_words": 0
+      },
+      {
+        "pin": "BB00275",
+        "paragraph": 8,
+        "role": "contrast",
+        "note": "ring comparison with a verb of turning",
+        "present": true,
+        "labels": [],
+        "writing_words": 0
+      }
+    ]
+  },
+  "labels": {
+    "AB": {
+      "paired_places": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "two_places": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "page_action": {
+        "occurrences": 7,
+        "families": 7
+      },
+      "reported_places": {
+        "occurrences": 1,
+        "families": 1
+      },
+      "within_a_work": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "one_place": {
+        "occurrences": 5,
+        "families": 4
+      },
+      "counted_writing": {
+        "occurrences": 3,
+        "families": 3
+      },
+      "plain_writing": {
+        "occurrences": 86,
+        "families": 66
+      },
+      "writing_only": {
+        "occurrences": 246,
+        "families": 216
+      }
+    },
+    "BB": {
+      "paired_places": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "two_places": {
+        "occurrences": 5,
+        "families": 1
+      },
+      "page_action": {
+        "occurrences": 4,
+        "families": 4
+      },
+      "reported_places": {
+        "occurrences": 5,
+        "families": 4
+      },
+      "within_a_work": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "one_place": {
+        "occurrences": 1,
+        "families": 1
+      },
+      "counted_writing": {
+        "occurrences": 14,
+        "families": 8
+      },
+      "plain_writing": {
+        "occurrences": 87,
+        "families": 44
+      },
+      "writing_only": {
+        "occurrences": 105,
+        "families": 57
+      }
+    },
+    "BH": {
+      "paired_places": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "two_places": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "page_action": {
+        "occurrences": 18,
+        "families": 18
+      },
+      "reported_places": {
+        "occurrences": 2,
+        "families": 2
+      },
+      "within_a_work": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "one_place": {
+        "occurrences": 0,
+        "families": 0
+      },
+      "counted_writing": {
+        "occurrences": 8,
+        "families": 8
+      },
+      "plain_writing": {
+        "occurrences": 274,
+        "families": 236
+      },
+      "writing_only": {
+        "occurrences": 710,
+        "families": 590
+      }
+    }
+  },
+  "candidate_sites_BB_BH": 2,
+  "set_aside": {
+    "AB": {
+      "first_person_form": 3
+    },
+    "BB": {
+      "first_person_form": 7
+    },
+    "BH": {
+      "first_person_form": 3
+    }
+  },
+  "two_places_near_directions": {
+    "AB_read": {
+      "directions": 290,
+      "with_two_places": 1,
+      "families": 267,
+      "families_with_two_places": 1
+    },
+    "AB_write": {
+      "directions": 340,
+      "with_two_places": 0,
+      "families": 280,
+      "families_with_two_places": 0
+    },
+    "BB_read": {
+      "directions": 141,
+      "with_two_places": 0,
+      "families": 47,
+      "families_with_two_places": 0
+    },
+    "BB_write": {
+      "directions": 211,
+      "with_two_places": 4,
+      "families": 84,
+      "families_with_two_places": 1
+    },
+    "BH_read": {
+      "directions": 573,
+      "with_two_places": 3,
+      "families": 466,
+      "families_with_two_places": 2
+    },
+    "BH_write": {
+      "directions": 992,
+      "with_two_places": 0,
+      "families": 757,
+      "families_with_two_places": 0
+    }
+  },
+  "displaced_window_test_BB_BH": {
+    "unit": "main catalogue family",
+    "families_compared": 636,
+    "both": 0,
+    "only_near_writing_direction": 1,
+    "only_in_displaced_window": 1,
+    "neither": 634,
+    "exact_two_sided_p": null,
+    "minimum_unequal_families": 6
+  },
+  "contexts": {
+    "known_near": 4,
+    "page_action": 6,
+    "reported_places": 5,
+    "two_places": 2,
+    "counted_writing": 3,
+    "known_contrast": 2,
+    "one_place": 1
+  },
+  "contexts_total": 23,
+  "input": {
+    "records_with_text": 23211,
+    "records_in_csv": 23220,
+    "text_without_csv_row": 0,
+    "words": 8260110,
+    "totals_against_records_tsv": {
+      "same_total": 23220
+    },
+    "sha256": {
+      "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+      "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+    },
+    "script_sha256": "e231351a1563832220e5b54b845a03c3072fddb1869466760dc7b463923ed87d"
+  }
+}

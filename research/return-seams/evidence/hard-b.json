@@ -1,0 +1,123 @@
+{
+  "verdict": "no habit detected",
+  "reason": "See the upper limit of share_like_known_returns.",
+  "scored": "splits 3-4 (holdout)",
+  "settings": {
+    "run": 4,
+    "merge": 3,
+    "phrase_max": 20,
+    "words_each_side": 20,
+    "gap_min": 60,
+    "gap_max": 600,
+    "content_ceiling": 0.1,
+    "distinctive_families_max": 5,
+    "readable_content_words": 3,
+    "ordinary_places": 4,
+    "case_shared_words": 2
+  },
+  "seams": {
+    "in_this_part": 1638,
+    "readable": 1551,
+    "measured": 1547,
+    "in_the_other_part_not_scored": 1875
+  },
+  "at_seams": {
+    "going_back": {
+      "families": 375,
+      "mean": 0.3229,
+      "low": -0.4079,
+      "high": 1.0536
+    },
+    "going_on": {
+      "families": 375,
+      "mean": 0.3863,
+      "low": -0.2492,
+      "high": 1.0218
+    }
+  },
+  "known_returns": {
+    "going_back": {
+      "families": 375,
+      "mean": 1.7345,
+      "low": 0.8928,
+      "high": 2.5761
+    },
+    "going_on": {
+      "families": 375,
+      "mean": -1.0834,
+      "low": -1.6055,
+      "high": -0.5614
+    }
+  },
+  "ordinary_against_ordinary": {
+    "going_back": {
+      "families": 375,
+      "mean": 0.4522,
+      "low": -0.1933,
+      "high": 1.0976
+    },
+    "going_on": {
+      "families": 375,
+      "mean": -0.1392,
+      "low": -0.679,
+      "high": 0.4006
+    }
+  },
+  "share_like_known_returns": {
+    "mean": 0.1861,
+    "low": -0.2224,
+    "high": 0.5947
+  },
+  "cases": {
+    "at_seams": {
+      "looked_at": 1551,
+      "returns": 10,
+      "loops": 11,
+      "families_with_more_returns": 8,
+      "families_with_more_loops": 6,
+      "sign_test_p": 0.7905,
+      "estimated_accidental_share": 1.0
+    },
+    "known_returns": {
+      "looked_at": 1551,
+      "returns": 28,
+      "loops": 8,
+      "families_with_more_returns": 15,
+      "families_with_more_loops": 4,
+      "sign_test_p": 0.0192,
+      "estimated_accidental_share": 0.3214
+    },
+    "ordinary_places": {
+      "looked_at": 6188,
+      "returns": 28,
+      "loops": 36,
+      "families_with_more_returns": 11,
+      "families_with_more_loops": 18,
+      "sign_test_p": 0.2649,
+      "estimated_accidental_share": 1.0
+    },
+    "at_seams_one_shared_word": {
+      "looked_at": 1551,
+      "returns": 57,
+      "loops": 61,
+      "families_with_more_returns": 33,
+      "families_with_more_loops": 34,
+      "sign_test_p": 1.0,
+      "estimated_accidental_share": 1.0
+    },
+    "at_seams_three_shared_words": {
+      "looked_at": 1551,
+      "returns": 1,
+      "loops": 2,
+      "families_with_more_returns": 1,
+      "families_with_more_loops": 2,
+      "sign_test_p": 1.0,
+      "estimated_accidental_share": 1.0
+    }
+  },
+  "packet_items": {
+    "return": 6,
+    "loop": 6,
+    "plain": 20
+  }
+}

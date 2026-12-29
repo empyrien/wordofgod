@@ -1,0 +1,105 @@
+{
+  "all_other_cards": 112,
+  "both_levels_3_or_4_cards": [
+    "4",
+    "7",
+    "13",
+    "21",
+    "24",
+    "29",
+    "35",
+    "63",
+    "85",
+    "93",
+    "101",
+    "102",
+    "108",
+    "109"
+  ],
+  "by_label": {
+    "joined_pair": 13,
+    "letters": 8,
+    "listed_pair": 30,
+    "negated": 2,
+    "ordered_pair": 11,
+    "range_citation": 12,
+    "range_direction": 7,
+    "single_join": 20,
+    "statement": 12
+  },
+  "cards": 115,
+  "groups": {
+    "main": {
+      "both_levels_3_or_4": 9,
+      "both_levels_3_or_4_and_different": 3,
+      "cards": 24,
+      "no_consensus_different_pair": 21
+    },
+    "other_labels": {
+      "both_levels_3_or_4": 5,
+      "both_levels_3_or_4_and_different": 0,
+      "cards": 91,
+      "no_consensus_different_pair": 91
+    }
+  },
+  "level_pairs": {
+    "0/0": 37,
+    "0/1": 5,
+    "0/2": 1,
+    "1/0": 1,
+    "1/1": 37,
+    "1/2": 4,
+    "2/0": 1,
+    "2/2": 9,
+    "3/2": 5,
+    "3/3": 7,
+    "3/4": 1,
+    "4/2": 1,
+    "4/3": 1,
+    "4/4": 5
+  },
+  "main_reader_hits_also_machine_different": 2,
+  "reader_hit_families": 2,
+  "reader_hit_passages": 3,
+  "reader_hits": [
+    {
+      "family": "BB00289",
+      "group": "main",
+      "levels": [
+        4,
+        4
+      ],
+      "machine_different": true,
+      "number": "13",
+      "paragraph": 12,
+      "passage": "129",
+      "pin": "BB00289"
+    },
+    {
+      "family": "BH03116",
+      "group": "main",
+      "levels": [
+        3,
+        4
+      ],
+      "machine_different": true,
+      "number": "29",
+      "paragraph": 2,
+      "passage": "229",
+      "pin": "BH03116"
+    },
+    {
+      "family": "BB00289",
+      "group": "main",
+      "levels": [
+        4,
+        4
+      ],
+      "machine_different": false,
+      "number": "109",
+      "paragraph": 11,
+      "passage": "128",
+      "pin": "BB00289"
+    }
+  ]
+}

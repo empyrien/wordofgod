@@ -2,11 +2,11 @@
 
 [Shortlist](README.md) · [Findings by series](map.md) · [Register](../test-register.md)
 
-871 Markdown files under research have **plan** or **protocol** as a separate part of the filename. Other research notes link directly to 716 of them. These are documents, not a count of experiments. One test can have several plans, or a plan can contain several questions.
+1453 Markdown files under research have **plan** or **protocol** as a separate part of the filename. Other research notes link directly to 1177 of them. These are documents, not a count of experiments. One test can have several plans, or a plan can contain several questions.
 
 The middle column shows explicit local links from other Markdown documents, excluding plans and generated ledgers. Numbers in the last column link to register series whose evidence or prior source cites that plan or a document in the middle column. This checks paths, including paths from earlier revisions. It does not establish that the particular question is covered. The last column also lists files sharing the plan’s base name. A dash means no link of that kind was found. Read the evidence before treating a test as completed, omitted or replicated.
 
-[a-line-across-the-page (1)](#a-line-across-the-page) · [abjad-weights (2)](#abjad-weights) · [acrostics (1)](#acrostics) · [alifs-in-eight (1)](#alifs-in-eight) · [alignments (68)](#alignments) · [all-records (1)](#all-records) · [alphabet-ladder (1)](#alphabet-ladder) · [aminah (5)](#aminah) · [answerer (2)](#answerer) · [aqdas (1)](#aqdas) · [aqdas-question-links (1)](#aqdas-question-links) · [article-rule (1)](#article-rule) · [asked-sentences (1)](#asked-sentences) · [attestations (1)](#attestations) · [attribute-pointers (1)](#attribute-pointers) · [bab-answers (1)](#bab-answers) · [bab-clue (1)](#bab-clue) · [bab-quoted (1)](#bab-quoted) · [bab-sequences (1)](#bab-sequences) · [bab-structure (2)](#bab-structure) · [badi-print (1)](#badi-print) · [baha-modes-rhyme (1)](#baha-modes-rhyme) · [bayan-gate-retrieval (1)](#bayan-gate-retrieval) · [bayan-reply (1)](#bayan-reply) · [before-and-after-seven (1)](#before-and-after-seven) · [before-the-quotation (2)](#before-the-quotation) · [beside-the-star (1)](#beside-the-star) · [bilingual (1)](#bilingual) · [blind (1)](#blind) · [book-pointers (1)](#book-pointers) · [calendar-poem (1)](#calendar-poem) · [calendar-turn (3)](#calendar-turn) · [changed-word-reading (1)](#changed-word-reading) · [changed-words (1)](#changed-words) · [choice (1)](#choice) · [constraints (4)](#constraints) · [continuation (2)](#continuation) · [copy-orders (4)](#copy-orders) · [counted-words (1)](#counted-words) · [day-letters (1)](#day-letters) · [day-register (1)](#day-register) · [disputed-runs/chapter-57 (1)](#disputed-runschapter-57) · [disputed-runs (1)](#disputed-runs) · [dotted-verse (1)](#dotted-verse) · [doubled-letters (1)](#doubled-letters) · [eight-bearers (3)](#eight-bearers) · [equal-names (1)](#equal-names) · [every-mountain (1)](#every-mountain) · [explanations (2)](#explanations) · [extra-words (1)](#extra-words) · [first-and-last (2)](#first-and-last) · [five-modes-rhyme (1)](#five-modes-rhyme) · [forty-and-eight (2)](#forty-and-eight) · [forty-eight (1)](#forty-eight) · [forty-two-verses (1)](#forty-two-verses) · [four-amounts (4)](#four-amounts) · [four-realms (5)](#four-realms) · [fourteen (6)](#fourteen) · [fragments (1)](#fragments) · [from-alif-to-ha (2)](#from-alif-to-ha) · [geometry (1)](#geometry) · [groups-of-ten (1)](#groups-of-ten) · [hidden-claims (1)](#hidden-claims) · [hidden-words-order (1)](#hidden-words-order) · [imagery (1)](#imagery) · [joseph-name (1)](#joseph-name) · [land-and-lord (2)](#land-and-lord) · [letter-instructions (1)](#letter-instructions) · [letter-meanings (1)](#letter-meanings) · [letter-objects (2)](#letter-objects) · [letter-openings (1)](#letter-openings) · [letter-points (2)](#letter-points) · [letter-rank (1)](#letter-rank) · [letter-recipes (1)](#letter-recipes) · [letter-streams (6)](#letter-streams) · [line-acrostics (1)](#line-acrostics) · [loose-paraphrase (1)](#loose-paraphrase) · [lost-words (1)](#lost-words) · [machine (19)](#machine) · [marked-quotes (1)](#marked-quotes) · [maryam (1)](#maryam) · [masud (1)](#masud) · [measure-of-rising (1)](#measure-of-rising) · [middle-zero (1)](#middle-zero) · [mirrors (1)](#mirrors) · [missing-days (1)](#missing-days) · [name-acrostics (1)](#name-acrostics) · [name-code (1)](#name-code) · [name-fragments (1)](#name-fragments) · [names-modes-rhyme (1)](#names-modes-rhyme) · [names-photographs (1)](#names-photographs) · [names-transfer (1)](#names-transfer) · [nine-subtotals (4)](#nine-subtotals) · [nineteen (9)](#nineteen) · [nineteen-positions (1)](#nineteen-positions) · [number-objects (1)](#number-objects) · [number-readings (58)](#number-readings) · [number-riddles (1)](#number-riddles) · [one-more-ali (2)](#one-more-ali) · [opening-pointers (1)](#opening-pointers) · [order (4)](#order) · [order-clues (200)](#order-clues) · [orders-of-being (1)](#orders-of-being) · [paired-invocations (4)](#paired-invocations) · [paired-petitions (2)](#paired-petitions) · [paired-tens (2)](#paired-tens) · [panj-forms (3)](#panj-forms) · [parallel-clause (1)](#parallel-clause) · [parallel-composition (1)](#parallel-composition) · [parallel-gaps (1)](#parallel-gaps) · [parallel-tablets (5)](#parallel-tablets) · [persian-modes-rhyme (1)](#persian-modes-rhyme) · [petition-words (6)](#petition-words) · [place-letters (1)](#place-letters) · [plaintext (2)](#plaintext) · [points-and-direction (68)](#points-and-direction) · [products (1)](#products) · [quotation-copies (1)](#quotation-copies) · [quotation-windows (1)](#quotation-windows) · [reading-checks (16)](#reading-checks) · [reading-the-signs (1)](#reading-the-signs) · [recipient-clues (1)](#recipient-clues) · [recipient-names (1)](#recipient-names) · [refrain-endings (2)](#refrain-endings) · [reordered-sets (2)](#reordered-sets) · [restored-runs (1)](#restored-runs) · [ruby-and-certainty (1)](#ruby-and-certainty) · [sea-and-pearls (13)](#sea-and-pearls) · [second-alphabet (1)](#second-alphabet) · [semantics (1)](#semantics) · [sequence-echo (1)](#sequence-echo) · [seven-four-eight (1)](#seven-four-eight) · [seven-gates (1)](#seven-gates) · [seven-meets-eight (1)](#seven-meets-eight) · [seven-paradises (3)](#seven-paradises) · [seven-signs (1)](#seven-signs) · [shadow-words (1)](#shadow-words) · [short-quotes (1)](#short-quotes) · [switches (1)](#switches) · [tablet-order (40)](#tablet-order) · [text-families (7)](#text-families) · [the-four-birds (1)](#the-four-birds) · [the-last-two (2)](#the-last-two) · [the-middle-number (1)](#the-middle-number) · [the-third-clause (1)](#the-third-clause) · [the-two-bows (1)](#the-two-bows) · [third-letter (1)](#third-letter) · [third-word (2)](#third-word) · [thirty-names (1)](#thirty-names) · [three-neighbors (2)](#three-neighbors) · [three-sources (1)](#three-sources) · [triangle-and-fish (5)](#triangle-and-fish) · [twelve-letters (1)](#twelve-letters) · [twenty-eight-relations (97)](#twenty-eight-relations) · [two-addresses (1)](#two-addresses) · [two-counts (1)](#two-counts) · [two-lights-and-fires (1)](#two-lights-and-fires) · [two-men (1)](#two-men) · [two-names (1)](#two-names) · [two-oceans (1)](#two-oceans) · [unfinished-verses (2)](#unfinished-verses) · [value-pointers (1)](#value-pointers) · [verse-acrostics (1)](#verse-acrostics) · [verse-spans (1)](#verse-spans) · [voice-and-mountain (1)](#voice-and-mountain) · [voice-order (7)](#voice-order) · [weekday (1)](#weekday) · [when-four-hundred (19)](#when-four-hundred) · [when-four-hundred/records (8)](#when-four-hundredrecords) · [when-four-hundred/requests (2)](#when-four-hundredrequests) · [when-four-hundred/specificity (1)](#when-four-hundredspecificity) · [word-bags (1)](#word-bags) · [word-chains (1)](#word-chains) · [word-endings (1)](#word-endings) · [word-steps (1)](#word-steps) · [year-words (1)](#year-words)
+[a-line-across-the-page (1)](#a-line-across-the-page) · [abjad-weights (2)](#abjad-weights) · [acrostics (1)](#acrostics) · [after-nineteen (3)](#after-nineteen) · [after-rhyme (1)](#after-rhyme) · [alifs-in-eight (1)](#alifs-in-eight) · [alignments (68)](#alignments) · [all-records (1)](#all-records) · [alphabet-ladder (1)](#alphabet-ladder) · [alternating-voices (1)](#alternating-voices) · [aminah (5)](#aminah) · [answerer (2)](#answerer) · [aqdas (1)](#aqdas) · [aqdas-question-links (1)](#aqdas-question-links) · [article-rule (1)](#article-rule) · [asked-sentences (1)](#asked-sentences) · [attached-pronouns (1)](#attached-pronouns) · [attestations (1)](#attestations) · [attribute-pointers (1)](#attribute-pointers) · [bab-answers (1)](#bab-answers) · [bab-clue (1)](#bab-clue) · [bab-quoted (1)](#bab-quoted) · [bab-sequences (1)](#bab-sequences) · [bab-structure (2)](#bab-structure) · [badi-print (1)](#badi-print) · [baha-modes-rhyme (1)](#baha-modes-rhyme) · [bayan-gate-retrieval (1)](#bayan-gate-retrieval) · [bayan-reply (1)](#bayan-reply) · [before-and-after-seven (1)](#before-and-after-seven) · [before-the-quotation (2)](#before-the-quotation) · [beside-the-star (1)](#beside-the-star) · [bilingual (1)](#bilingual) · [blind (1)](#blind) · [book-pointers (1)](#book-pointers) · [calendar-poem (1)](#calendar-poem) · [calendar-turn (3)](#calendar-turn) · [changed-word-reading (1)](#changed-word-reading) · [changed-words (1)](#changed-words) · [choice (1)](#choice) · [column-order (1)](#column-order) · [complete-quotations (1)](#complete-quotations) · [constraints (4)](#constraints) · [continuation (2)](#continuation) · [copy-orders (4)](#copy-orders) · [counted-words (1)](#counted-words) · [day-letters (1)](#day-letters) · [day-register (1)](#day-register) · [dialogue-slots (1)](#dialogue-slots) · [disputed-runs/chapter-57 (1)](#disputed-runschapter-57) · [disputed-runs (1)](#disputed-runs) · [distant-grammar (1)](#distant-grammar) · [dotted-verse (1)](#dotted-verse) · [doubled-letters (1)](#doubled-letters) · [doublet-gaps (1)](#doublet-gaps) · [eight-bearers (3)](#eight-bearers) · [end-to-start (1)](#end-to-start) · [epistle-context (1)](#epistle-context) · [equal-names (1)](#equal-names) · [every-mountain (1)](#every-mountain) · [explanations (2)](#explanations) · [extra-words (1)](#extra-words) · [first-and-last (2)](#first-and-last) · [first-incidence (1)](#first-incidence) · [five-modes-rhyme (1)](#five-modes-rhyme) · [formula-readings (274)](#formula-readings) · [forty-and-eight (2)](#forty-and-eight) · [forty-eight (1)](#forty-eight) · [forty-two-verses (1)](#forty-two-verses) · [four-amounts (4)](#four-amounts) · [four-realms (5)](#four-realms) · [fourteen (6)](#fourteen) · [fragments (1)](#fragments) · [from-alif-to-ha (2)](#from-alif-to-ha) · [gate-endings (1)](#gate-endings) · [geometry (1)](#geometry) · [groups-of-ten (1)](#groups-of-ten) · [hidden-claims (1)](#hidden-claims) · [hidden-words-order (1)](#hidden-words-order) · [imagery (1)](#imagery) · [inscription-strips (1)](#inscription-strips) · [inserted-words (4)](#inserted-words) · [joined-waw (1)](#joined-waw) · [joseph-name (1)](#joseph-name) · [land-and-lord (2)](#land-and-lord) · [letter-instructions (1)](#letter-instructions) · [letter-meanings (1)](#letter-meanings) · [letter-objects (2)](#letter-objects) · [letter-openings (1)](#letter-openings) · [letter-packet (2)](#letter-packet) · [letter-points (2)](#letter-points) · [letter-rank (1)](#letter-rank) · [letter-recipes (1)](#letter-recipes) · [letter-streams (6)](#letter-streams) · [line-acrostics (1)](#line-acrostics) · [litany-slots (1)](#litany-slots) · [local-followers (5)](#local-followers) · [long-additions (2)](#long-additions) · [long-opening (2)](#long-opening) · [loose-paraphrase (1)](#loose-paraphrase) · [lost-words (1)](#lost-words) · [machine (19)](#machine) · [manuscript-extension (2)](#manuscript-extension) · [manuscript-units (1)](#manuscript-units) · [marked-quotes (1)](#marked-quotes) · [maryam (1)](#maryam) · [masud (1)](#masud) · [measure-of-rising (1)](#measure-of-rising) · [middle-zero (1)](#middle-zero) · [mirrors (1)](#mirrors) · [missing-days (1)](#missing-days) · [name-acrostics (1)](#name-acrostics) · [name-code (1)](#name-code) · [name-fragments (1)](#name-fragments) · [names-in-speech (9)](#names-in-speech) · [names-modes-rhyme (1)](#names-modes-rhyme) · [names-photographs (1)](#names-photographs) · [names-transfer (1)](#names-transfer) · [next-marker (8)](#next-marker) · [nine-subtotals (4)](#nine-subtotals) · [nineteen (9)](#nineteen) · [nineteen-columns (1)](#nineteen-columns) · [nineteen-positions (1)](#nineteen-positions) · [nineteen-rivers (79)](#nineteen-rivers) · [notice-order (2)](#notice-order) · [notice-replies (6)](#notice-replies) · [number-objects (1)](#number-objects) · [number-readings (58)](#number-readings) · [number-riddles (1)](#number-riddles) · [numbered-copies (4)](#numbered-copies) · [one-more-ali (2)](#one-more-ali) · [one-volume (2)](#one-volume) · [open-passages (6)](#open-passages) · [open-petition (4)](#open-petition) · [opening-pointers (1)](#opening-pointers) · [order (4)](#order) · [order-clues (200)](#order-clues) · [order-of-undotted (1)](#order-of-undotted) · [order-recovery (1)](#order-recovery) · [ordered-followers (13)](#ordered-followers) · [orders-of-being (1)](#orders-of-being) · [paired-invocations (4)](#paired-invocations) · [paired-leaves (3)](#paired-leaves) · [paired-petitions (2)](#paired-petitions) · [paired-tens (2)](#paired-tens) · [panj-forms (3)](#panj-forms) · [parallel-clause (1)](#parallel-clause) · [parallel-composition (1)](#parallel-composition) · [parallel-gaps (1)](#parallel-gaps) · [parallel-members (6)](#parallel-members) · [parallel-tablets (5)](#parallel-tablets) · [persian-modes-rhyme (1)](#persian-modes-rhyme) · [petition-letter (1)](#petition-letter) · [petition-words (6)](#petition-words) · [phrase-joins (3)](#phrase-joins) · [place-letters (1)](#place-letters) · [plaintext (2)](#plaintext) · [points-and-direction (68)](#points-and-direction) · [products (1)](#products) · [quotation-copies (1)](#quotation-copies) · [quotation-windows (1)](#quotation-windows) · [reading-calibration (1)](#reading-calibration) · [reading-checks (16)](#reading-checks) · [reading-the-signs (1)](#reading-the-signs) · [recipient-clues (1)](#recipient-clues) · [recipient-names (1)](#recipient-names) · [refrain-endings (2)](#refrain-endings) · [reordered-sets (2)](#reordered-sets) · [restored-runs (1)](#restored-runs) · [return-of-titles (2)](#return-of-titles) · [roles-and-values (3)](#roles-and-values) · [ruby-and-certainty (1)](#ruby-and-certainty) · [sea-and-pearls (13)](#sea-and-pearls) · [second-alphabet (1)](#second-alphabet) · [sector-initials (2)](#sector-initials) · [selection-patterns (31)](#selection-patterns) · [semantics (1)](#semantics) · [sequence-echo (1)](#sequence-echo) · [seven-four-eight (1)](#seven-four-eight) · [seven-gates (1)](#seven-gates) · [seven-meets-eight (1)](#seven-meets-eight) · [seven-paradises (3)](#seven-paradises) · [seven-signs (1)](#seven-signs) · [shadow-words (1)](#shadow-words) · [shared-speech (1)](#shared-speech) · [short-quotes (1)](#short-quotes) · [short-reach (1)](#short-reach) · [short-readings (7)](#short-readings) · [stated-lists (1)](#stated-lists) · [step-diversity (1)](#step-diversity) · [switches (1)](#switches) · [tablet-order (40)](#tablet-order) · [text-families (7)](#text-families) · [the-four-birds (1)](#the-four-birds) · [the-last-two (2)](#the-last-two) · [the-middle-number (1)](#the-middle-number) · [the-third-clause (1)](#the-third-clause) · [the-two-bows (1)](#the-two-bows) · [third-letter (1)](#third-letter) · [third-word (2)](#third-word) · [thirty-names (1)](#thirty-names) · [three-neighbors (2)](#three-neighbors) · [three-sources (1)](#three-sources) · [three-tablets (8)](#three-tablets) · [triangle-and-fish (5)](#triangle-and-fish) · [twelve-letters (1)](#twelve-letters) · [twenty-eight-relations (97)](#twenty-eight-relations) · [two-addresses (1)](#two-addresses) · [two-counts (1)](#two-counts) · [two-lights-and-fires (1)](#two-lights-and-fires) · [two-men (1)](#two-men) · [two-names (1)](#two-names) · [two-oceans (1)](#two-oceans) · [two-openings (10)](#two-openings) · [two-verses (2)](#two-verses) · [unbroken-steps (2)](#unbroken-steps) · [unfinished-verses (2)](#unfinished-verses) · [unnamed-role (1)](#unnamed-role) · [unseen-joins (1)](#unseen-joins) · [value-followers (4)](#value-followers) · [value-pointers (1)](#value-pointers) · [verse-acrostics (1)](#verse-acrostics) · [verse-spans (1)](#verse-spans) · [voice-and-mountain (1)](#voice-and-mountain) · [voice-order (7)](#voice-order) · [voices-in-letters (5)](#voices-in-letters) · [waiting-word (1)](#waiting-word) · [weekday (1)](#weekday) · [when-four-hundred (19)](#when-four-hundred) · [when-four-hundred/records (8)](#when-four-hundredrecords) · [when-four-hundred/requests (2)](#when-four-hundredrequests) · [when-four-hundred/specificity (1)](#when-four-hundredspecificity) · [whole-letter-forms (1)](#whole-letter-forms) · [witness-additions (36)](#witness-additions) · [word-bags (1)](#word-bags) · [word-chains (1)](#word-chains) · [word-endings (1)](#word-endings) · [word-steps (1)](#word-steps) · [written-numbers (2)](#written-numbers) · [year-words (1)](#year-words)
 
 ## a-line-across-the-page
 
@@ -26,6 +26,20 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Protocol: is there readable language in the first or last letters of any text?](../acrostics/protocol.md) | [README.md](../README.md) · [README.md](../acrostics/README.md) | [110](../test-register.md#acrostics-in-all-texts) |
+
+## after-nineteen
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Take the word after every whole-word value of 19](../after-nineteen/plan.md) | [README.md](../after-nineteen/README.md) | [300](../test-register.md#read-the-word-immediately-after-a-value-of-nineteen) |
+| [Read before identifying the number](../after-nineteen/reading-plan.md) | [README.md](../after-nineteen/README.md) | [300](../test-register.md#read-the-word-immediately-after-a-value-of-nineteen) |
+| [A direct reading of every sufficiently long 19 sequence](../after-nineteen/sweep-plan.md) | [README.md](../after-nineteen/README.md) | [300](../test-register.md#read-the-word-immediately-after-a-value-of-nineteen) · [sweep.py](../after-nineteen/sweep.py) |
+
+## after-rhyme
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [End rhythm: do the onsets after rhyme stops carry a thread?](../after-rhyme/plan.md) | [reading.md](../shared-speech/reading.md) | — |
 
 ## alifs-in-eight
 
@@ -118,6 +132,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: the letters for the elements in BB00029 ¶69](../alphabet-ladder/protocol.md) | [README.md](../alphabet-ladder/README.md) | [129](../test-register.md#the-letters-for-the-four-elements-in-bb00029-69-in-four-typed-texts) |
 
+## alternating-voices
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can one of two alternating voices be read by itself?](../alternating-voices/plan.md) | [reading.md](../shared-speech/reading.md) | — |
+
 ## aminah
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -158,6 +178,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Protocol: sentences that were asked about](../asked-sentences/protocol.md) | [README.md](../README.md) · [README.md](../asked-sentences/README.md) | [101](../test-register.md#sentences-that-believers-asked-about) |
+
+## attached-pronouns
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does the attached pronoun mark where an independent fragment begins and which way it reads?](../attached-pronouns/plan.md) | — | — |
 
 ## attestations
 
@@ -218,7 +244,7 @@ The middle column shows explicit local links from other Markdown documents, excl
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
-| [Retrieving an Arabic Bayán gate from Persian commentary](../bayan-gate-retrieval/protocol.md) | [README.md](../bayan-gate-retrieval/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
+| [Retrieving an Arabic Bayán gate from Persian commentary](../bayan-gate-retrieval/protocol.md) | [README.md](../bayan-gate-retrieval/README.md) · [gates-map.md](../formula-readings/gates-map.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
 
 ## bayan-reply
 
@@ -295,6 +321,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Advance plan for paired word restoration](../choice/protocol.md) | [README.md](../choice/README.md) | [16](../test-register.md#letter-prayers-distance-and-word-choice) |
 
+## column-order
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Are the names at XII.5 and XII.6 out of order, or only the و?](../column-order/protocol-waw.md) | — | — |
+
+## complete-quotations
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Every marked placement, including short inline quotations](../complete-quotations/plan.md) | [README.md](../complete-quotations/README.md) | [299](../test-register.md#counting-quotations-that-start-in-the-middle-of-the-paragraph) |
+
 ## constraints
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -338,6 +376,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: does the Báb’s register for each day describe the text of that day?](../day-register/protocol.md) | [README.md](../README.md) · [README.md](../day-register/README.md) | [92](../test-register.md#the-bábs-daily-register-and-the-book-of-five-modes) |
 
+## dialogue-slots
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Reading a connected thought across separated response slots](../dialogue-slots/protocol.md) | — | — |
+
 ## disputed-runs/chapter-57
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -349,6 +393,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Protocol: what INBA 3 has where the two typed texts of the commentary disagree](../disputed-runs/protocol.md) | [README.md](../disputed-runs/README.md) | [123](../test-register.md#typed-restorations-of-the-qurán-where-the-two-texts-of-the-commentary-on-joseph-disagree) |
+
+## distant-grammar
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Plan: a non-local coherence measure for the 9,257 paths](../distant-grammar/plan.md) | [scope.md](../distant-grammar/scope.md) | — |
 
 ## dotted-verse
 
@@ -362,6 +412,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: is a doubled letter counted once or twice?](../doubled-letters/protocol.md) | [README.md](../README.md) · [README.md](../doubled-letters/README.md) | [125](../test-register.md#doubled-letters-in-stated-numbers) |
 
+## doublet-gaps
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does a doublet of the Báb specify what Bahá’u’lláh puts between its words?](../doublet-gaps/plan.md) | — | — |
+
 ## eight-bearers
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -369,6 +425,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Could the eight instead be a number of things written?](../eight-bearers/closing-plan.md) | [README.md](../eight-bearers/README.md) | [268](../test-register.md#eight-bearers-and-the-number-of-bahá) |
 | [What carries the throne in the Tablet to Khalíl?](../eight-bearers/plan.md) | [README.md](../eight-bearers/README.md) · [tests.md](../seven-signs/tests.md) | [245](../test-register.md#seven-signs-three-scriptures-and-twelve-names) · [268](../test-register.md#eight-bearers-and-the-number-of-bahá) |
 | [What are the “upright ones”?](../eight-bearers/uprights-plan.md) | [README.md](../eight-bearers/README.md) | [268](../test-register.md#eight-bearers-and-the-number-of-bahá) |
+
+## end-to-start
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does an ending-to-beginning letter chain hide a reading in short texts?](../end-to-start/plan.md) | — | — |
+
+## epistle-context
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Which earlier prayers would a reader have known?](../epistle-context/plan.md) | [README.md](../epistle-context/README.md) · [nephew.md](../epistle-context/nephew.md) | [290](../test-register.md#what-can-two-epistles-in-one-volume-tell-us) |
 
 ## equal-names
 
@@ -402,11 +470,296 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [How far does a matching pair continue?](../first-and-last/continuation-plan.md) | [README.md](../first-and-last/README.md) | [233](../test-register.md#firstness-and-lastness-in-two-prayers) · [continuation.md](../first-and-last/continuation.md) · [continuation.py](../first-and-last/continuation.py) |
 | [Does the pair survive when its order changes?](../first-and-last/plan.md) | [README.md](../first-and-last/README.md) | [233](../test-register.md#firstness-and-lastness-in-two-prayers) |
 
+## first-incidence
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Each letter once](../first-incidence/plan.md) | — | — |
+
 ## five-modes-rhyme
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Protocol: rhyme at paragraph ends across the five modes](../five-modes-rhyme/protocol.md) | [README.md](../five-modes-rhyme/README.md) | [130](../test-register.md#rhyme-at-paragraph-ends-across-the-five-modes-of-the-book-of-five-modes) |
+
+## formula-readings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does “after A and before C” point back to something in the middle?](../formula-readings/abd-plan.md) | [abd.md](../formula-readings/abd.md) | [abd.py](../formula-readings/abd.py) |
+| [Can the change of addressee predict precisely which words change?](../formula-readings/address-plan.md) | — | — |
+| [Can the stated interpretation of a letter tell us what follows?](../formula-readings/affiliations-plan.md) | — | — |
+| [What should follow “God witnesses”?](../formula-readings/after-beloved-plan.md) | [after-beloved.md](../formula-readings/after-beloved.md) | — |
+| [Does the petition pick up the exchanges in their new order?](../formula-readings/after-the-exchange-plan.md) | [december-pause.md](../formula-readings/december-pause.md) | — |
+| [What follows the Ring?](../formula-readings/after-the-ring-plan.md) | — | — |
+| [Read on after the quotation](../formula-readings/after-unity-plan.md) | [after-unity.md](../formula-readings/after-unity.md) | — |
+| [How far does a list of possessives tell us what comes next?](../formula-readings/another-voice-plan.md) | [december-pause.md](../formula-readings/december-pause.md) | — |
+| [Printed gaps before comparing the other reading](../formula-readings/answers-plan.md) | — | — |
+| [Hide the other nineteen orders](../formula-readings/apart-plan.md) | [stage-pairs.md](../formula-readings/stage-pairs.md) | [apart.py](../formula-readings/apart.py) |
+| [How often could editorial matter move the reading?](../formula-readings/apparatus-plan.md) | — | [apparatus.py](../formula-readings/apparatus.py) |
+| [A manuscript test of 34 places in the prayer for ʿArafa](../formula-readings/arafa-copy-plan.md) | [arafa.md](../formula-readings/arafa.md) | — |
+| [Which parts of the verses go with the declaration?](../formula-readings/arafa-edges-plan.md) | [arafa.md](../formula-readings/arafa.md) | — |
+| [Does a reader see anything in the strongest unsuccessful cases?](../formula-readings/asked-blind-plan.md) | [asked.md](../formula-readings/asked.md) | — |
+| [When one uncommon written sign excludes most letters](../formula-readings/asked-high-plan.md) | [asked.md](../formula-readings/asked.md) | — |
+| [Do the words read across the gaps?](../formula-readings/asked-order-plan.md) | [asked.md](../formula-readings/asked.md) | — |
+| [Can a numerical difference turn the words of a question into a pointer?](../formula-readings/asked-shift-plan.md) | [asked.md](../formula-readings/asked.md) | — |
+| [A repeated value selects all its occurrences at once](../formula-readings/asked-tied-plan.md) | [asked.md](../formula-readings/asked.md) | — |
+| [Readability of the unedited streams](../formula-readings/asr-order-plan.md) | — | — |
+| [Does a named predecessor supply the words?](../formula-readings/asr-plan.md) | [asr-second.md](../formula-readings/asr-second.md) | — |
+| [Letter by letter, into the Tablets](../formula-readings/asr-tablets-plan.md) | — | — |
+| [When two different numbers leave the same empty gap](../formula-readings/bare-figures-plan.md) | [bare.md](../formula-readings/bare.md) | — |
+| [Do the missing numbers survive on the manuscript pages?](../formula-readings/bare-follow-plan.md) | [bare.md](../formula-readings/bare.md) | — |
+| [Remaining differences between copies](../formula-readings/bare-last-plan.md) | — | — |
+| [What follows the closing prayer?](../formula-readings/berlin-tail-plan.md) | [dawn-question.md](../formula-readings/dawn-question.md) · [dawn-tests.md](../formula-readings/dawn-tests.md) | — |
+| [Does the writing between echoes of Joseph form a second thread?](../formula-readings/between-echoes-plan.md) | [between-echoes.md](../formula-readings/between-echoes.md) | — |
+| [How far does the sentence actually go?](../formula-readings/between-readers-plan.md) | [between-echoes.md](../formula-readings/between-echoes.md) | — |
+| [Do two reading directions account for the change?](../formula-readings/blocks-plan.md) | [spirit.md](../formula-readings/spirit.md) | — |
+| [Can neighboring Tablets tell us which words to keep?](../formula-readings/bound-plan.md) | [bound.md](../formula-readings/bound.md) | [bound.py](../formula-readings/bound.py) |
+| [Is there any independent reason to count “ranks”?](../formula-readings/boundary-plan.md) | [whole-phrase.md](../formula-readings/whole-phrase.md) | — |
+| [Could whole words cross the joins between short pieces?](../formula-readings/breaks-plan.md) | [breaks.md](../formula-readings/breaks.md) | [breaks.py](../formula-readings/breaks.py) |
+| [Can two other passages supply four new words in order?](../formula-readings/bridge-plan.md) | [bridge.md](../formula-readings/bridge.md) | — |
+| [Does the first call tell us how the last will be worded?](../formula-readings/call-plan.md) | [call.md](../formula-readings/call.md) | [call.py](../formula-readings/call.py) |
+| [Are these directions for the same kind of object?](../formula-readings/cells-copy-plan.md) | [cells.md](../formula-readings/cells.md) | — |
+| [Does the instruction to fill a square vary the contents?](../formula-readings/cells-plan.md) | [cells.md](../formula-readings/cells.md) | [cells.py](../formula-readings/cells.py) |
+| [Do differing words make a second line?](../formula-readings/changes-plan.md) | [changes.md](../formula-readings/changes.md) · [closing.md](../formula-readings/closing.md) | [changes.py](../formula-readings/changes.py) |
+| [Can the surrounding sentence decide whether to read “rising” or “setting” first?](../formula-readings/cities-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) · [closing.md](../formula-readings/closing.md) | — |
+| [Would anything alert us to the short version if the other copies were lost?](../formula-readings/clause-reader-plan.md) | [readers.md](../formula-readings/readers.md) | — |
+| [Can a change in a quotation close a clause?](../formula-readings/closing-plan.md) | [closing-reader.md](../formula-readings/closing-reader.md) · [closing.md](../formula-readings/closing.md) · [other-cues.md](../formula-readings/other-cues.md) | [closing.py](../formula-readings/closing.py) |
+| [The same false alarm from two readers](../formula-readings/common-flag-plan.md) | [readers.md](../formula-readings/readers.md) | — |
+| [Do the two condensations of the Bayān continue into the other Tablets?](../formula-readings/condensations-plan.md) | — | — |
+| [A real passage that a reader called broken](../formula-readings/context-hand-plan.md) | [eye.md](../formula-readings/eye.md) · [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [Does the extra witness actually preserve the earlier three phrases?](../formula-readings/crossing-plan.md) | — | — |
+| [Will a paragraph ending “say” locate a particular prayer in two copies?](../formula-readings/cue-plan.md) | [prompts.md](../formula-readings/prompts.md) | [cue.py](../formula-readings/cue.py) |
+| [A single eligible case needs rivals](../formula-readings/cue-rivals-plan.md) | [prompts.md](../formula-readings/prompts.md) | — |
+| [Which word comes before ممتنع منيع?](../formula-readings/cup-plan.md) | [cup.md](../formula-readings/cup.md) | [cup.py](../formula-readings/cup.py) |
+| [Can a date fix the order that a pair of names cannot?](../formula-readings/dated-order-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | — |
+| [Which name is written beside ‘Aẓím?](../formula-readings/day-nine-plan.md) | [day-nine.md](../formula-readings/day-nine.md) | — |
+| [Does a diameter pick out the ten changes of person?](../formula-readings/diameter-plan.md) | [diameter.md](../formula-readings/diameter.md) · [ring-cutoff.md](../formula-readings/ring-cutoff.md) | [diameter.py](../formula-readings/diameter.py) |
+| [Additional prospective readings from the second panel](../formula-readings/dispatch-clauses-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | — |
+| [Locating the lists across books](../formula-readings/dispatch-pair-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | — |
+| [Do explicit numbers in a letter identify the order of remote addresses?](../formula-readings/dispatch-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | [dispatch.py](../formula-readings/dispatch.py) |
+| [Second reader’s registered calls](../formula-readings/dispatch-second-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | — |
+| [Does one of the six lists identify both separated pieces?](../formula-readings/dispatch-two-plan.md) | [dispatch.md](../formula-readings/dispatch.md) · [enclosures.md](../formula-readings/enclosures.md) | — |
+| [One risky continuation from the sealed excerpts](../formula-readings/dispatch-word-plan.md) | [dispatch.md](../formula-readings/dispatch.md) | — |
+| [Will the author give both sequences?](../formula-readings/double-order-plan.md) | [double-order.md](../formula-readings/double-order.md) | — |
+| [Does the quantity fix the order of assignment?](../formula-readings/draw-plan.md) | [unnamed.md](../formula-readings/unnamed.md) | [draw.py](../formula-readings/draw.py) |
+| [The most discriminating two positions](../formula-readings/early-prayers-plan.md) | — | — |
+| [What follows the lists?](../formula-readings/echo-plan.md) | [columns.md](../formula-readings/columns.md) | [echo.py](../formula-readings/echo.py) |
+| [Between two letters](../formula-readings/enclosed-plan.md) | [enclosed.md](../formula-readings/enclosed.md) | [enclosed.py](../formula-readings/enclosed.py) |
+| [Does a predictable passage survive on its own?](../formula-readings/enclosures-plan.md) | [enclosures.md](../formula-readings/enclosures.md) | [enclosures.py](../formula-readings/enclosures.py) |
+| [Which parts of the commentary on the Seven Proofs are independently visible?](../formula-readings/endpoints-plan.md) | [endpoints.md](../formula-readings/endpoints.md) | — |
+| [When a commentary points to the far end of the verse](../formula-readings/ends-plan.md) | [ends.md](../formula-readings/ends.md) | [ends.py](../formula-readings/ends.py) |
+| [A result strong enough to supply a whole missing clause?](../formula-readings/entire-clause-plan.md) | — | — |
+| [Does a final yāʾ really mean “my”?](../formula-readings/entire-clause-y-plan.md) | — | — |
+| [Does a balanced line recur on a different page?](../formula-readings/equal-arcs-plan.md) | [diameter.md](../formula-readings/diameter.md) | — |
+| [When “and” gets its own space](../formula-readings/exchange-connectors-plan.md) | — | — |
+| [When a prayer asks for an exchange](../formula-readings/exchange-plan.md) | — | [exchange.py](../formula-readings/exchange.py) |
+| [Which of two changes restores a connected reading?](../formula-readings/eye-repair-plan.md) | [eye.md](../formula-readings/eye.md) | — |
+| [Can two readers point to the same place?](../formula-readings/eye-second-plan.md) | [eye-transfer.md](../formula-readings/eye-transfer.md) | — |
+| [Can a reader point to missing text in other prayers?](../formula-readings/eye-transfer-plan.md) | [eye-images.md](../formula-readings/eye-images.md) · [eye-transfer.md](../formula-readings/eye-transfer.md) · [veil.md](../formula-readings/veil.md) | — |
+| [Is 52 independently distinct here?](../formula-readings/fifty-two-plan.md) | — | — |
+| [Does the sequence of five negatives travel with the life and death formula?](../formula-readings/five-negatives-plan.md) | — | — |
+| [What word weighs five?](../formula-readings/five-plan.md) | [five.md](../formula-readings/five.md) | [five.py](../formula-readings/five.py) |
+| [Which words does the author pick when a list and a quotation disagree?](../formula-readings/food-plan.md) | [food.md](../formula-readings/food.md) | [food.py](../formula-readings/food.py) |
+| [Are there really four forms side by side?](../formula-readings/four-forms-plan.md) | [double-order.md](../formula-readings/double-order.md) | — |
+| [Which three are withheld?](../formula-readings/four-given-plan.md) | — | — |
+| [Is a fourth operation recoverable from the written instructions?](../formula-readings/four-operations-plan.md) | [two-letters.md](../formula-readings/two-letters.md) | — |
+| [Does a stated precedence among four praises predict an actual sequence?](../formula-readings/four-praises-plan.md) | [four-praises.md](../formula-readings/four-praises.md) | — |
+| [Does the end of IX.4 give directions for the next names?](../formula-readings/four-qualities-plan.md) | [columns.md](../formula-readings/columns.md) | — |
+| [Can another author select the words by number alone?](../formula-readings/four-values-plan.md) | [four-values.md](../formula-readings/four-values.md) | — |
+| [A second table to check against the historical sources](../formula-readings/fourteen-table-plan.md) | [seven-pairs.md](../formula-readings/seven-pairs.md) | — |
+| [A disputed letter in the fourteenth position](../formula-readings/fourteenth-plan.md) | — | — |
+| [A fourth series, one word before the face](../formula-readings/fourth-at-hand-plan.md) | — | — |
+| [A fourth copy and a proposed change of verb](../formula-readings/fourth-copy-plan.md) | [nineteen.md](../formula-readings/nineteen.md) · [opening-pair.md](../formula-readings/opening-pair.md) | — |
+| [Three interlocking comparisons, and a check against the very next page](../formula-readings/fourth-noun-plan.md) | — | — |
+| [A concrete check in the Treatise on the Four Pillars](../formula-readings/fourth-testimony-plan.md) | — | — |
+| [Can a set of names check another fourth word?](../formula-readings/fourth-transfer-plan.md) | — | — |
+| [Can verbatim copying account for the order?](../formula-readings/frame-copy-plan.md) | — | — |
+| [How much comes from the address itself?](../formula-readings/frame-edge-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) | — |
+| [What happens if the wrong reply follows?](../formula-readings/frame-exchange-plan.md) | — | — |
+| [Will a letter return to its opening in order?](../formula-readings/frame-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) | [frame.py](../formula-readings/frame.py) |
+| [Did the gate about printing move?](../formula-readings/gate-shift-plan.md) | [gate-shift.md](../formula-readings/gate-shift.md) | — |
+| [Can a chapter address predict a single word in a second work?](../formula-readings/gate-word-plan.md) | [gate-words.md](../formula-readings/gate-words.md) | — |
+| [A second clue to a verse with “gate”?](../formula-readings/gates-plan.md) | [gates.md](../formula-readings/gates.md) | [gates.py](../formula-readings/gates.py) |
+| [Are the forms of a verb forced by the seven terms?](../formula-readings/grammar-plan.md) | [grammar.md](../formula-readings/grammar.md) | [grammar.py](../formula-readings/grammar.py) |
+| [Is “make all the letters hāʾ” a repeatable reading operation?](../formula-readings/ha-reading-plan.md) | [abd.md](../formula-readings/abd.md) | — |
+| [Does an expanded line preserve an earlier poem?](../formula-readings/halves-plan.md) | [halves.md](../formula-readings/halves.md) | [halves.py](../formula-readings/halves.py) |
+| [Can arithmetic distinguish two readings of a raised word?](../formula-readings/hand-four-plan.md) | — | — |
+| [Four lines or one row at the head of the Book of Resurrection?](../formula-readings/header-plan.md) | [four-praises.md](../formula-readings/four-praises.md) · [page105.md](../formula-readings/page105.md) | — |
+| [Which side of the number?](../formula-readings/heading-end-plan.md) | [enclosures.md](../formula-readings/enclosures.md) · [heading.md](../formula-readings/heading.md) | — |
+| [Does the placement of ۱۵۲ tell us which voice to expect?](../formula-readings/heading-plan.md) | [heading.md](../formula-readings/heading.md) | [heading.py](../formula-readings/heading.py) |
+| [Independent check using manuscript headings and a different text record for the answer](../formula-readings/heading-replication-plan.md) | [heading.md](../formula-readings/heading.md) | — |
+| [The highest letter in a chapter](../formula-readings/highest-plan.md) | [highest.md](../formula-readings/highest.md) · [tens.md](../formula-readings/tens.md) | [highest.py](../formula-readings/highest.py) |
+| [Does the Arabic in a mixed-language Tablet read as one continuous address?](../formula-readings/in-arabic-plan.md) | [in-arabic.md](../formula-readings/in-arabic.md) | — |
+| [When is the whole counted separately?](../formula-readings/inclusive-form-plan.md) | [inclusive-calls.md](../formula-readings/inclusive-calls.md) | — |
+| [Does an address stay with the first or the second piece in a different collection?](../formula-readings/inlaid-address-plan.md) | [inlaid.md](../formula-readings/inlaid.md) | — |
+| [How to identify the parallel text](../formula-readings/inlaid-parallel-plan.md) | [inlaid.md](../formula-readings/inlaid.md) | — |
+| [Are two readings woven through a single line?](../formula-readings/inlaid-plan.md) | [inlaid.md](../formula-readings/inlaid.md) | [inlaid.py](../formula-readings/inlaid.py) |
+| [Controls at the actual insertion lengths](../formula-readings/insertion-controls-plan.md) | — | — |
+| [Do the words prefer a volume, a neighborhood, or a direction?](../formula-readings/insertion-order-plan.md) | — | — |
+| [Is there a link beyond shared subject matter?](../formula-readings/insertion-within-plan.md) | — | — |
+| [Do the middles of parallel passages connect?](../formula-readings/insertions-plan.md) | — | [insertions.py](../formula-readings/insertions.py) |
+| [When the verbs supply a missing word](../formula-readings/invocation-verbs-plan.md) | [first-fast.md](../formula-readings/first-fast.md) | — |
+| [Widen the grammar, keep what is hidden fixed](../formula-readings/invocation-wider-plan.md) | [first-fast.md](../formula-readings/first-fast.md) | — |
+| [Could the changing parts carry a new reading, without a known target?](../formula-readings/joins-plan.md) | [joins.md](../formula-readings/joins.md) | [joins.py](../formula-readings/joins.py) |
+| [How reliably can we identify a letter remembered out of order?](../formula-readings/jud-memory-plan.md) | [jud.md](../formula-readings/jud.md) | — |
+| [Two possible ways to describe fourteen unnamed Tablets](../formula-readings/jud-plan.md) | [jud.md](../formula-readings/jud.md) | [jud.py](../formula-readings/jud.py) |
+| [Does the adjacent letter to Júd give the missing account?](../formula-readings/jud-route-plan.md) | [jud.md](../formula-readings/jud.md) | — |
+| [New physical test · Khāvar Sulṭān](../formula-readings/khavar-plan.md) | [khavar-forecast.md](../formula-readings/khavar-forecast.md) · [khavar.md](../formula-readings/khavar.md) | — |
+| [Does the length give a different word?](../formula-readings/kingdom-name-plan.md) | [kingdom.md](../formula-readings/kingdom.md) | — |
+| [How long is the answer?](../formula-readings/kingdom-plan.md) | [after-unity.md](../formula-readings/after-unity.md) · [highest.md](../formula-readings/highest.md) · [kingdom.md](../formula-readings/kingdom.md) | [kingdom.py](../formula-readings/kingdom.py) |
+| [Before reading the other entry](../formula-readings/label-plan.md) | [enclosures.md](../formula-readings/enclosures.md) | — |
+| [Where would the repeated page belong?](../formula-readings/leaf-plan.md) | — | — |
+| [Can a letter lead us to a phrase without being told what that phrase is?](../formula-readings/letters-pairs-plan.md) | [abd.md](../formula-readings/abd.md) | — |
+| [Hidden meanings from its letters](../formula-readings/letters-pearls-plan.md) | — | — |
+| [A second reading of the dawn prayer](../formula-readings/letters-plan.md) | [night.md](../formula-readings/night.md) | — |
+| [Two different gaps in the same ordered sequence](../formula-readings/light-plan.md) | [night.md](../formula-readings/night.md) | — |
+| [Test a physical reading of “the first line”](../formula-readings/lines-plan.md) | — | — |
+| [Do the Báb's litany verbs supply an order?](../formula-readings/litany-plan.md) | [first-fast.md](../formula-readings/first-fast.md) · [thirty.md](../formula-readings/thirty.md) | — |
+| [Can the next call resolve a number, without the catalogue or a list of names?](../formula-readings/local-answer-plan.md) | [local-answer.md](../formula-readings/local-answer.md) | — |
+| [Can a single short passage be identified?](../formula-readings/local-sura-plan.md) | — | — |
+| [Can an anonymous reader find the place without a mark?](../formula-readings/locate-reader-plan.md) | [readers.md](../formula-readings/readers.md) | — |
+| [How sensitive is a test of every possible break?](../formula-readings/longer-plan.md) | — | [longer.py](../formula-readings/longer.py) |
+| [Can the reader detect continuity across a sentence?](../formula-readings/longrange-plan.md) | — | [longrange.py](../formula-readings/longrange.py) |
+| [When sending and “the Will” occur together](../formula-readings/mail-echo-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) | — |
+| [A Tablet already revealed but still awaiting dispatch](../formula-readings/mail-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) · [grammar.md](../formula-readings/grammar.md) · [unnamed.md](../formula-readings/unnamed.md) | [mail.py](../formula-readings/mail.py) |
+| [Is knowledge the next idea even when the name is different?](../formula-readings/mercy-plan.md) | [mercy-words.md](../formula-readings/mercy-words.md) · [rhyme.md](../formula-readings/rhyme.md) | [mercy.py](../formula-readings/mercy.py) |
+| [Can two different passages identify a missing word?](../formula-readings/missing-plan.md) | [wide.md](../formula-readings/wide.md) | [missing.py](../formula-readings/missing.py) |
+| [A proposed way to name the year](../formula-readings/moon-era-plan.md) | — | — |
+| [Try to disprove an attractive opening](../formula-readings/moon-limits-plan.md) | — | — |
+| [Does the reply to Mullá ʿAbdu’r-Raḥím identify a number?](../formula-readings/moon-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) · [moon-controls.md](../formula-readings/moon-controls.md) | [moon.py](../formula-readings/moon.py) |
+| [Can the page itself give us another test?](../formula-readings/more-rings-plan.md) | [ring-cutoff.md](../formula-readings/ring-cutoff.md) | — |
+| [Do the passages that move in the commentary on Joseph connect?](../formula-readings/moved-joseph-plan.md) | [moved-joseph.md](../formula-readings/moved-joseph.md) | — |
+| [Can the passages that change places across copies be read together?](../formula-readings/moved-plan.md) | [moved-other.md](../formula-readings/moved-other.md) · [moved.md](../formula-readings/moved.md) | [moved.py](../formula-readings/moved.py) |
+| [Can the Báb’s other works distinguish the readings?](../formula-readings/name-variants-plan.md) | [nineteen.md](../formula-readings/nineteen.md) | — |
+| [What would a gap teach us about the method?](../formula-readings/narrow-plan.md) | — | — |
+| [What is at the cited location instead?](../formula-readings/neighbours-plan.md) | — | [neighbours.py](../formula-readings/neighbours.py) |
+| [The next prayer, and three positions to test](../formula-readings/next-prayer-plan.md) | — | — |
+| [The start of each night and its dawn](../formula-readings/night-plan.md) | [night.md](../formula-readings/night.md) | [night.py](../formula-readings/night.py) |
+| [Same distance, different name](../formula-readings/nine-apart-plan.md) | [double-order.md](../formula-readings/double-order.md) | — |
+| [Can the page shapes find their own boundaries?](../formula-readings/no-labels-plan.md) | [spirit.md](../formula-readings/spirit.md) | — |
+| [One attempt at completing a clause using its nouns alone](../formula-readings/noun-only-plan.md) | — | — |
+| [When does a question about a number call for arithmetic?](../formula-readings/number-setting-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) | — |
+| [Reading past a number in a heading](../formula-readings/numbered-body-plan.md) | [raised.md](../formula-readings/raised.md) | — |
+| [Which other values use that convention?](../formula-readings/numbered-extension-plan.md) | [numbered.md](../formula-readings/numbered.md) | — |
+| [Test a written number against the words in an actual parallel](../formula-readings/numbered-names-plan.md) | [numbered-forecast.md](../formula-readings/numbered-forecast.md) · [numbered.md](../formula-readings/numbered.md) | — |
+| [A separate reader’s proposals](../formula-readings/numbered-second-plan.md) | [numbered.md](../formula-readings/numbered.md) | — |
+| [When does “one” do the work of “nineteen”?](../formula-readings/one-frame-plan.md) | [cells.md](../formula-readings/cells.md) | — |
+| [Why interrupt a list of names to ask forgiveness?](../formula-readings/one-name-plan.md) | [one-name.md](../formula-readings/one-name.md) | — |
+| [Can an opening pair identify which passage is recalled?](../formula-readings/opening-pair-plan.md) | [opening-pair.md](../formula-readings/opening-pair.md) | — |
+| [Does a second score see the order of whole words?](../formula-readings/order-plan.md) | [order.md](../formula-readings/order.md) | — |
+| [Numbers in the other form of “its count”](../formula-readings/other-counts-plan.md) | — | — |
+| [Will another introduction point to the same four words?](../formula-readings/other-cues-plan.md) | [other-cues.md](../formula-readings/other-cues.md) | — |
+| [Are other apparent passages actually lists on the page?](../formula-readings/other-headings-plan.md) | [page105.md](../formula-readings/page105.md) | — |
+| [What happens to the other ruby?](../formula-readings/other-ruby-plan.md) | — | — |
+| [Out-of-sample extension of the visual reading test](../formula-readings/other-volumes-plan.md) | [december-pause.md](../formula-readings/december-pause.md) | — |
+| [Can we supply a missing clause with all its words in order?](../formula-readings/page-clause-plan.md) | [readers.md](../formula-readings/readers.md) | — |
+| [Six apparent omissions in two known pairs of volumes](../formula-readings/page-hidden-plan.md) | [pages.md](../formula-readings/pages.md) | — |
+| [Can the language recover where a displaced leaf belongs?](../formula-readings/page-order-plan.md) | [moved.md](../formula-readings/moved.md) | — |
+| [Can page numbers locate shared stretches of Tablets?](../formula-readings/page-plan.md) | [pages.md](../formula-readings/pages.md) | — |
+| [At the first break, is a whole Tablet really gone?](../formula-readings/page-shift-plan.md) | [pages.md](../formula-readings/pages.md) | — |
+| [What if we measure between every fourth opening?](../formula-readings/page-three-plan.md) | [pages.md](../formula-readings/pages.md) | — |
+| [Two numbers in one designation](../formula-readings/paired-digits-plan.md) | [raised.md](../formula-readings/raised.md) | — |
+| [Do we get the introduction as well as the saying?](../formula-readings/paired-prelude-plan.md) | [prelude-readings.md](../formula-readings/prelude-readings.md) | — |
+| [A reader with no repeated cue word](../formula-readings/parallel-plan.md) | [parallel.md](../formula-readings/parallel.md) | — |
+| [Why do two sequences have 26 initials and the third 25?](../formula-readings/parallel-variant-plan.md) | [parallel.md](../formula-readings/parallel.md) | — |
+| [If an introductory word failed in one real example](../formula-readings/pen-plan.md) | [pen.md](../formula-readings/pen.md) | [pen.py](../formula-readings/pen.py) |
+| [Can a reader find the join without either parallel?](../formula-readings/physician-cut-plan.md) | [physician.md](../formula-readings/physician.md) | — |
+| [The next day](../formula-readings/physician-day-plan.md) | [physician.md](../formula-readings/physician.md) | — |
+| [“So you can send the two together”](../formula-readings/physician-plan.md) | [physician-date.md](../formula-readings/physician-date.md) · [physician-votes.md](../formula-readings/physician-votes.md) · [physician.md](../formula-readings/physician.md) | [physician.py](../formula-readings/physician.py) |
+| [How to blind the comparison with the physician’s letter](../formula-readings/physician-reading-plan.md) | [physician.md](../formula-readings/physician.md) | — |
+| [Can consecutive quantities supply a new line?](../formula-readings/place-line-plan.md) | [place-line-calls.md](../formula-readings/place-line-calls.md) · [two-letters.md](../formula-readings/two-letters.md) | — |
+| [Can two kinds of numeral be distinguished on the page?](../formula-readings/place-values-plan.md) | [numbered.md](../formula-readings/numbered.md) | — |
+| [Can repeated introductions lead through a second passage?](../formula-readings/plan.md) | [README.md](../formula-readings/README.md) | — |
+| [A point, the books and the human talisman](../formula-readings/point-plan.md) | — | [point.py](../formula-readings/point.py) |
+| [What does the second line of the first talisman count?](../formula-readings/points-second-plan.md) | [endpoints-print.md](../formula-readings/endpoints-print.md) · [points-second.md](../formula-readings/points-second.md) | — |
+| [Which written units did the letter say to copy and send?](../formula-readings/postal-plan.md) | [postal.md](../formula-readings/postal.md) | [postal.py](../formula-readings/postal.py) |
+| [Can a calendar restore the neighbors of one visible subject?](../formula-readings/prayer-ten-plan.md) | — | — |
+| [Prayer 13, before reading either side of the repeated clause](../formula-readings/prayer-thirteen-plan.md) | — | — |
+| [Can the heads return even where the construction changes?](../formula-readings/prayer-twelve-plan.md) | — | — |
+| [Does one three-letter address identify the other Tablet?](../formula-readings/qaf-plan.md) | [qaf.md](../formula-readings/qaf.md) | [qaf.py](../formula-readings/qaf.py) |
+| [Distinguish a title and a person](../formula-readings/raised-follow-plan.md) | [raised.md](../formula-readings/raised.md) | — |
+| [What does the raised number signify?](../formula-readings/raised-number-plan.md) | [raised.md](../formula-readings/raised.md) | — |
+| [How often does the test miss real Arabic and Persian?](../formula-readings/real-plan.md) | [joins.md](../formula-readings/joins.md) | — |
+| [Count the red headings separately](../formula-readings/red-plan.md) | [spirit.md](../formula-readings/spirit.md) | [red.py](../formula-readings/red.py) |
+| [Exact relay sensitivity accounting](../formula-readings/relay-control-plan.md) | — | — |
+| [Can a word call up its numerical equal in a later paragraph?](../formula-readings/relay-plan.md) | — | [relay.py](../formula-readings/relay.py) |
+| [A stronger placement question](../formula-readings/relay-swaps-plan.md) | — | — |
+| [Does the last line locate words in Bahá’u’lláh?](../formula-readings/return-words-plan.md) | — | — |
+| [Does a quotation resume after an interruption?](../formula-readings/returns-plan.md) | [returns.md](../formula-readings/returns.md) | [returns.py](../formula-readings/returns.py) |
+| [Reversed titles and the first royal attribute](../formula-readings/reversed-titles-plan.md) | [nineteen.md](../formula-readings/nineteen.md) | — |
+| [Do the two successful name choices still work in a stricter setting?](../formula-readings/rhyme-check-plan.md) | [rhyme.md](../formula-readings/rhyme.md) | — |
+| [Does sound break a tie with the previous word held fixed?](../formula-readings/rhyme-plan.md) | [rhyme.md](../formula-readings/rhyme.md) | [rhyme.py](../formula-readings/rhyme.py) |
+| [A row or a place?](../formula-readings/row-or-place-plan.md) | — | — |
+| [Where do the other rubies belong?](../formula-readings/ruby-images-plan.md) | — | — |
+| [Recheck without giving the answer away in the list](../formula-readings/same-list-plan.md) | [unquoted.md](../formula-readings/unquoted.md) | — |
+| [Must it be these words, or these words in this order?](../formula-readings/same-order-plan.md) | — | — |
+| [One dot above or below the line?](../formula-readings/sea-name-plan.md) | — | — |
+| [A hidden sea and a stored book](../formula-readings/sea-plan.md) | — | — |
+| [Does the second column of the dawn prayer give a different list?](../formula-readings/second-column-plan.md) | [columns.md](../formula-readings/columns.md) | — |
+| [Can a changed phrase point to a second source?](../formula-readings/second-source-plan.md) | — | — |
+| [Does the pronoun follow the Point, the letter or the attribute?](../formula-readings/shade-plan.md) | [night.md](../formula-readings/night.md) | [shade.py](../formula-readings/shade.py) |
+| [Does Claude’s phrase test repeat in other works?](../formula-readings/shape-other-plan.md) | [shape.md](../formula-readings/shape.md) | — |
+| [Can separate phrases shaped like باب be read as connected prose?](../formula-readings/shape-plan.md) | [shape.md](../formula-readings/shape.md) | — |
+| [When a single source looks like two](../formula-readings/shift-check-plan.md) | [source-shift.md](../formula-readings/source-shift.md) | — |
+| [Does the rare longer profession carry language from either Bayān?](../formula-readings/single-longer-plan.md) | [nineteen.md](../formula-readings/nineteen.md) · [single-longer.md](../formula-readings/single-longer.md) | — |
+| [Do six titles recast six preceding verbs?](../formula-readings/six-endings-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) · [kingdom.md](../formula-readings/kingdom.md) | — |
+| [Beyond the first six words](../formula-readings/six-more-plan.md) | [supplying-name.md](../formula-readings/supplying-name.md) | — |
+| [Can an established expression overpower the sound cue?](../formula-readings/sound-controls-plan.md) | [rhyme.md](../formula-readings/rhyme.md) | — |
+| [Can two parallels put the boundary in the right place?](../formula-readings/source-shift-plan.md) | [source-shift.md](../formula-readings/source-shift.md) | — |
+| [Five failures, three apparent new references](../formula-readings/speech-audit-plan.md) | — | — |
+| [Do the words after a spoken instruction travel together?](../formula-readings/speech-plan.md) | — | [speech.py](../formula-readings/speech.py) |
+| [Which “first line” goes with seven, four and three?](../formula-readings/spirit-plan.md) | [spirit.md](../formula-readings/spirit.md) | [spirit.py](../formula-readings/spirit.py) |
+| [Can we tell a continuation from a reordered one?](../formula-readings/stage-ending-plan.md) | [stage-pairs.md](../formula-readings/stage-pairs.md) | — |
+| [What if the two columns tell us how to read across?](../formula-readings/stage-pairs-plan.md) | [stage-pairs.md](../formula-readings/stage-pairs.md) | — |
+| [Does the subject of a letter decide which of two words follows?](../formula-readings/station-plan.md) | [checkpoint.md](../formula-readings/checkpoint.md) · [closing.md](../formula-readings/closing.md) | [station.py](../formula-readings/station.py) |
+| [Can the context supply a name where a manuscript has none?](../formula-readings/supplying-name-plan.md) | [supplying-name.md](../formula-readings/supplying-name.md) | — |
+| [Verse counts as external positions](../formula-readings/sura-plan.md) | — | — |
+| [Does the next fragment complete an Arabic construction?](../formula-readings/syntax-plan.md) | — | [syntax.py](../formula-readings/syntax.py) |
+| [What does the Báb point to immediately after naming Unity?](../formula-readings/tens-plan.md) | [tens.md](../formula-readings/tens.md) · [whole-phrase.md](../formula-readings/whole-phrase.md) | [tens.py](../formula-readings/tens.py) |
+| [Does “third before second” supply an order for two names?](../formula-readings/third-before-second-plan.md) | [third-before-second.md](../formula-readings/third-before-second.md) | — |
+| [Does the fourth talisman identify a numbered work?](../formula-readings/third-plan.md) | — | [third.py](../formula-readings/third.py) |
+| [Could a copyist's difference have hidden a longer sequence?](../formula-readings/thirty-near-plan.md) | [thirty-near.md](../formula-readings/thirty-near.md) · [thirty.md](../formula-readings/thirty.md) | — |
+| [Does the ordered trio belong to a recognized litany?](../formula-readings/thirty-plan.md) | [thirty-search.md](../formula-readings/thirty-search.md) · [thirty.md](../formula-readings/thirty.md) | [thirty.py](../formula-readings/thirty.py) |
+| [Does the first name call for two more?](../formula-readings/three-next-plan.md) | [first-fast.md](../formula-readings/first-fast.md) · [prelude-readings.md](../formula-readings/prelude-readings.md) | — |
+| [Can two more of the Friday directions be located?](../formula-readings/three-prayers-plan.md) | — | — |
+| [Three candidates from two collections](../formula-readings/three-words-plan.md) | [which-word.md](../formula-readings/which-word.md) | — |
+| [Are the two ways of saying “first point” specific?](../formula-readings/titles-plan.md) | — | [titles.py](../formula-readings/titles.py) |
+| [Can a sequence introduced by the word “letter” spell an opening?](../formula-readings/transfer-plan.md) | [night.md](../formula-readings/night.md) | — |
+| [Is the letter worth twenty actually written in the next line?](../formula-readings/twenty-in-ink-plan.md) | [two-letters.md](../formula-readings/two-letters.md) | — |
+| [Does 22 denote the same word again?](../formula-readings/twenty-two-plan.md) | [numbered.md](../formula-readings/numbered.md) · [raised.md](../formula-readings/raised.md) | — |
+| [What changes when the same series is carried into the next section?](../formula-readings/two-columns-plan.md) | [boundaries.md](../formula-readings/boundaries.md) · [columns.md](../formula-readings/columns.md) | — |
+| [Which letter stands between the alif and the two bāʾs here?](../formula-readings/two-gates-plan.md) | [gates.md](../formula-readings/gates.md) | — |
+| [Can the two numeric limits select words without the title or the command?](../formula-readings/two-limits-plan.md) | [two-limits.md](../formula-readings/two-limits.md) | — |
+| [Can two earlier passages supply the missing words of a third?](../formula-readings/two-lists-plan.md) | [two-lists-transfer.md](../formula-readings/two-lists-transfer.md) · [two-lists.md](../formula-readings/two-lists.md) | — |
+| [Can two versions of the same order occur in one prayer?](../formula-readings/two-orders-plan.md) | [december-pause.md](../formula-readings/december-pause.md) | — |
+| [Predict the writing in two five-pointed figures](../formula-readings/two-stars-plan.md) | — | — |
+| [Can the surrounding words expose a convincing rearrangement?](../formula-readings/two-tracks-context-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [Test the order inside the proposed sentence](../formula-readings/two-tracks-middle-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [How much does a pair of adjacent words buy?](../formula-readings/two-tracks-pairs-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [Can two independent passages be read along a single line?](../formula-readings/two-tracks-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [Do longer fragments distinguish word order in a different book?](../formula-readings/two-tracks-transfer-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [What if the rule always hands us groups of three words?](../formula-readings/two-tracks-triples-plan.md) | [two-tracks.md](../formula-readings/two-tracks.md) | — |
+| [What is actually present between two neighbouring Tablets?](../formula-readings/two-voices-plan.md) | [prompts.md](../formula-readings/prompts.md) | — |
+| [Can we recover an interleaved passage with the ink colors taken away?](../formula-readings/uncolored-plan.md) | [fixed.md](../vertical-text/fixed.md) | — |
+| [“Some without a name”](../formula-readings/unnamed-plan.md) | [unnamed.md](../formula-readings/unnamed.md) | [unnamed.py](../formula-readings/unnamed.py) |
+| [When the quotation skips a verse, is the middle idea still present?](../formula-readings/unquoted-plan.md) | [returns.md](../formula-readings/returns.md) · [unquoted.md](../formula-readings/unquoted.md) | [unquoted.py](../formula-readings/unquoted.py) |
+| [Can a series of letters be read when no one has seen the sentence?](../formula-readings/unspaced-plan.md) | [unspaced.md](../formula-readings/unspaced.md) | [unspaced.py](../formula-readings/unspaced.py) |
+| [Is the space after “as ʿAlī said” exceptional in this copy?](../formula-readings/veil-plan.md) | [veil.md](../formula-readings/veil.md) | — |
+| [Exploratory BH hidden-middle test — second frozen plan (before BH extraction)](../formula-readings/verse-interval-plan.md) | [verse-interval-calls.md](../formula-readings/verse-interval-calls.md) | — |
+| [Would our earlier unspaced reader recognize the known second texts?](../formula-readings/vertical-language-plan.md) | [vertical.md](../formula-readings/vertical.md) | — |
+| [Do the cut edges explain the misses?](../formula-readings/vertical-margins-plan.md) | [vertical.md](../formula-readings/vertical.md) | — |
+| [Can we detect and read four texts written through a fifth?](../formula-readings/vertical-plan.md) | [vertical-screen.md](../formula-readings/vertical-screen.md) · [vertical.md](../formula-readings/vertical.md) | [vertical.py](../formula-readings/vertical.py) |
+| [Does the association appear in other passages?](../formula-readings/wall-plan.md) | [tens.md](../formula-readings/tens.md) | [wall.py](../formula-readings/wall.py) |
+| [Which name belongs with the ruby?](../formula-readings/which-name-plan.md) | — | — |
+| [How much does each clue buy?](../formula-readings/which-word-plan.md) | [which-word.md](../formula-readings/which-word.md) · [whole-phrase.md](../formula-readings/whole-phrase.md) | — |
+| [A written calculation beside an instruction to ask](../formula-readings/who-plan.md) | [who.md](../formula-readings/who.md) | [who.py](../formula-readings/who.py) |
+| [Does the word “before” survive between written numbers elsewhere?](../formula-readings/who-transfer-plan.md) | [who.md](../formula-readings/who.md) | — |
+| [A reading suggested by Claude Code, with a target already visible](../formula-readings/whole-phrase-plan.md) | [whole-phrase.md](../formula-readings/whole-phrase.md) | — |
+| [One position, all the words in the work](../formula-readings/wide-plan.md) | [four-values.md](../formula-readings/four-values.md) · [wide.md](../formula-readings/wide.md) | [wide.py](../formula-readings/wide.py) |
+| [When the Báb says “consider its number”, does the article count?](../formula-readings/witness-number-plan.md) | — | — |
+| [Does “write its spirit” specify a second line?](../formula-readings/write-its-spirit-plan.md) | — | — |
+| [Can letters govern whole areas of a work?](../formula-readings/zones-plan.md) | [columns.md](../formula-readings/columns.md) · [night.md](../formula-readings/night.md) | [zones.py](../formula-readings/zones.py) |
 
 ## forty-and-eight
 
@@ -470,6 +823,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [When does “repeat” stop meaning twice?](../from-alif-to-ha/middle-plan.md) | [search.md](../from-alif-to-ha/search.md) | [261](../test-register.md#a-letter-worth-two-and-a-rule-for-placing-forty) |
 | [What stands between alif and dāl?](../from-alif-to-ha/plan.md) | [search.md](../from-alif-to-ha/search.md) | [261](../test-register.md#a-letter-worth-two-and-a-rule-for-placing-forty) |
 
+## gate-endings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does ان كان at gates 3 and 11 reach beyond the Summary?](../gate-endings/protocol.md) | — | — |
+
 ## geometry
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -499,6 +858,27 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [A blind test of imagery, vocabulary and order](../imagery/protocol.md) | [README.md](../imagery/README.md) · [reproduce.md](../imagery/reproduce.md) · [second.md](../imagery/second.md) · [selected.md](../imagery/selected.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) |
+
+## inscription-strips
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Read only the displayed letters](../inscription-strips/plan.md) | [README.md](../unbroken-steps/README.md) | [284](../test-register.md#every-opening-with-room-for-six-more-words) |
+
+## inserted-words
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Could the fourth break be missing because of an editorial choice?](../inserted-words/coverage-plan.md) | [README.md](../inserted-words/README.md) | [282](../test-register.md#do-separated-additions-make-a-second-reading) · [coverage.py](../inserted-words/coverage.py) |
+| [Is there an actual grammatical relation at both breaks?](../inserted-words/joins-plan.md) | [README.md](../inserted-words/README.md) | [282](../test-register.md#do-separated-additions-make-a-second-reading) |
+| [Do the words between parts of a quotation say something together?](../inserted-words/plan.md) | [README.md](../inserted-words/README.md) | [282](../test-register.md#do-separated-additions-make-a-second-reading) |
+| [What changes at the joins?](../inserted-words/witness-plan.md) | [README.md](../inserted-words/README.md) | [282](../test-register.md#do-separated-additions-make-a-second-reading) |
+
+## joined-waw
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does counting a detached waw as its own word decide the result?](../joined-waw/protocol.md) | — | — |
 
 ## joseph-name
 
@@ -538,6 +918,13 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: the multiples of 171 on openings that were not used to find them](../letter-openings/protocol.md) | [README.md](../README.md) · [README.md](../letter-openings/README.md) | [89](../test-register.md#chapter-openings-and-the-number-171-in-two-manuscripts) |
 
+## letter-packet
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Do the extra Tablets have a place of their own?](../letter-packet/plan.md) | [README.md](../letter-packet/README.md) | [293](../test-register.md#a-correspondence-in-two-arrangements) |
+| [A letter that lists five requests](../letter-packet/request-plan.md) | [README.md](../letter-packet/README.md) | [293](../test-register.md#a-correspondence-in-two-arrangements) |
+
 ## letter-points
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -574,6 +961,36 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: do the first or last letters of manuscript lines spell anything?](../line-acrostics/protocol.md) | [README.md](../README.md) · [README.md](../line-acrostics/README.md) | [112](../test-register.md#acrostics-in-the-lines-and-pages-of-manuscripts) |
 
+## litany-slots
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [What varies inside a repeated formula?](../litany-slots/protocol.md) | [read.md](../litany-columns/read.md) | — |
+
+## local-followers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [What happens if we do not count the high hamza?](../local-followers/marks-plan.md) | [README.md](../local-followers/README.md) · [sarraj.md](../local-followers/sarraj.md) | [marks.py](../local-followers/marks.py) |
+| [Which reader is primary?](../local-followers/model-plan.md) | [README.md](../local-followers/README.md) | — |
+| [Blind panels for the local test](../local-followers/panels-plan.md) | [README.md](../local-followers/README.md) | [panels.py](../local-followers/panels.py) |
+| [Can a longer view detect genuine prose among thousands of alternatives?](../local-followers/sequence-plan.md) | [sequence.md](../local-followers/sequence.md) | [sequence.py](../local-followers/sequence.py) |
+| [A fair contest for one local reading](../local-followers/window-plan.md) | [README.md](../local-followers/README.md) | — |
+
+## long-additions
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [What should be at the break on p. 43?](../long-additions/amin-plan.md) | [amin.md](../long-additions/amin.md) | [291](../test-register.md#finding-differences-between-copies-without-assuming-an-ending) |
+| [Are there words in a copy that the electronic record skips?](../long-additions/plan.md) | [README.md](../long-additions/README.md) · [further.md](../return-of-titles/further.md) | [291](../test-register.md#finding-differences-between-copies-without-assuming-an-ending) |
+
+## long-opening
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can an ordinary opening, read as plain cumulative advances, reach into a whole long work?](../long-opening/plan.md) | [design.md](../long-opening/design.md) | — |
+| [Read the complete display](../long-opening/read-plan.md) | [design.md](../long-opening/design.md) | — |
+
 ## loose-paraphrase
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -609,6 +1026,19 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [How far does a doubled consonant travel?](../machine/switch-audit-plan.md) | [switches.md](../machine/switches.md) | [46](../test-register.md#which-instructions-change-how-all-things-are-counted) · [switch-audit.json](../machine/switch-audit.json) |
 | [Does the ordinary written count survive a broader check?](../machine/switch-benchmark-plan.md) | [switches.md](../machine/switches.md) | [46](../test-register.md#which-instructions-change-how-all-things-are-counted) · [switch-benchmark.json](../machine/switch-benchmark.json) |
 | [What actually changes a count?](../machine/switch-plan.md) | — | — |
+
+## manuscript-extension
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Is the length of the continuation stable?](../manuscript-extension/count-plan.md) | [counts.md](../manuscript-extension/counts.md) | [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) · [count.py](../manuscript-extension/count.py) |
+| [Does the reading carry over to other collections?](../manuscript-extension/plan.md) | [README.md](../manuscript-extension/README.md) | [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) |
+
+## manuscript-units
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Do the reporting words predict the edges of a separate Tablet?](../manuscript-units/plan.md) | [README.md](../manuscript-units/README.md) | [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) |
 
 ## marked-quotes
 
@@ -670,6 +1100,20 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Can a divine name select a fragment?](../name-fragments/protocol.md) | [README.md](../name-fragments/README.md) · [reproduce.md](../name-fragments/reproduce.md) · [wide.md](../name-fragments/wide.md) | [14](../test-register.md#names-total-values-and-permitted-letters) |
 
+## names-in-speech
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does ordinary use at a paragraph ending account for the fourth name?](../names-in-speech/closing-plan.md) | [README.md](../names-in-speech/README.md) · [README.md](../numbered-copies/README.md) | [closing.py](../names-in-speech/closing.py) |
+| [Repeat the whole selection, then ask where it ends](../names-in-speech/edge-null-plan.md) | [README.md](../names-in-speech/README.md) | — |
+| [Could one familiar pair make the list look predictive?](../names-in-speech/isolation-plan.md) | [README.md](../names-in-speech/README.md) | — |
+| [The fourth name is at the edge](../names-in-speech/last-plan.md) | — | [last.py](../names-in-speech/last.py) |
+| [Does a near pair continue in its own direction?](../names-in-speech/mirror-plan.md) | [README.md](../names-in-speech/README.md) | [mirror.py](../names-in-speech/mirror.py) |
+| [Ordinary pairs and the words around them](../names-in-speech/neighbour-plan.md) | [README.md](../names-in-speech/README.md) | — |
+| [Local order and older turns of phrase](../names-in-speech/pairs-plan.md) | [README.md](../names-in-speech/README.md) | — |
+| [Does the order of the Báb’s names mark a passage of speech?](../names-in-speech/plan.md) | [README.md](../names-in-speech/README.md) | — |
+| [What is the adjective about?](../names-in-speech/referent-plan.md) | [README.md](../names-in-speech/README.md) | — |
+
 ## names-modes-rhyme
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -687,6 +1131,19 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Does the Báb’s three-word sequence recur in Bahá’u’lláh?](../names-transfer/protocol.md) | [README.md](../names-transfer/README.md) · [comparisons.md](../partial-inventory/comparisons.md) | [1](../test-register.md#original-language-and-manuscript-tests) · [7](../test-register.md#partial-inventory-original-language-comparisons) |
+
+## next-marker
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Is there a difference between following a number and following “and”?](../next-marker/conjunction-plan.md) | — | [conjunction.py](../next-marker/conjunction.py) |
+| [Does the word just read determine which value to seek next?](../next-marker/plan.md) | [README.md](../next-marker/README.md) | — |
+| [Where does the known text get lost?](../next-marker/recovery-plan.md) | [README.md](../next-marker/README.md) | — |
+| [Can a single repeated marker carry a line in one work?](../next-marker/refrain-plan.md) | — | [refrain.py](../next-marker/refrain.py) |
+| [Two opportunities for the aggregate order effect to fail](../next-marker/replication-plan.md) | — | — |
+| [A check with the last eight positions removed from selection](../next-marker/reserved-plan.md) | — | [reserved.py](../next-marker/reserved.py) |
+| [Did the real abjad table or the immediate position matter?](../next-marker/specific-plan.md) | — | [specific.py](../next-marker/specific.py) |
+| [Three states that can actually change the next marker](../next-marker/steered-plan.md) | — | [steered.py](../next-marker/steered.py) |
 
 ## nine-subtotals
 
@@ -711,11 +1168,119 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Do the bodies of nineteen prayers preserve the named letters?](../nineteen/protocol.md) | [other.md](../nineteen/other.md) · [reproduce.md](../nineteen/reproduce.md) | [16](../test-register.md#letter-prayers-distance-and-word-choice) |
 | [A test of the structure found in BB00116](../nineteen/square-plan.md) | [reproduce.md](../nineteen/reproduce.md) | [17](../test-register.md#nineteen-pairs-and-the-long-healing-prayer) · [square.json](../nineteen/square.json) · [square.py](../nineteen/square.py) |
 
+## nineteen-columns
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Was one block of nineteen rows used nineteen times?](../nineteen-columns/plan.md) | — | — |
+
 ## nineteen-positions
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Predicting the points on positions 12, 17 and 18](../nineteen-positions/plan.md) | [pages.md](../nineteen-positions/pages.md) | [262](../test-register.md#the-nineteen-letter-labels-against-handwritten-pointing) |
+
+## nineteen-rivers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does a repeated phrase tell us which *different* word will come next?](../nineteen-rivers/added-plan.md) | — | [added.py](../nineteen-rivers/added.py) |
+| [Is “another” a cue to change the sound?](../nineteen-rivers/another-plan.md) | [ha.md](../nineteen-rivers/ha.md) | [another.py](../nineteen-rivers/another.py) |
+| [Two possible dates exactly ten weeks apart](../nineteen-rivers/april-june-plan.md) | [dates.md](../nineteen-rivers/dates.md) | — |
+| [A passage each of the earlier tests led to separately](../nineteen-rivers/bird-actions-plan.md) | — | — |
+| [Can the subjects tell us the missing words?](../nineteen-rivers/bird-words-plan.md) | [birds.md](../nineteen-rivers/birds.md) | — |
+| [Is there room for the thirteenth word?](../nineteen-rivers/blank-plan.md) | [short.md](../nineteen-rivers/short.md) | [blank.py](../nineteen-rivers/blank.py) |
+| [Is there a Persian booklet to check?](../nineteen-rivers/booklet-plan.md) | [booklet.md](../nineteen-rivers/booklet.md) | [booklet.py](../nineteen-rivers/booklet.py) |
+| [When the Peacock cries at the rising of Cancer](../nineteen-rivers/cancer-plan.md) | [horizon.md](../nineteen-rivers/horizon.md) | — |
+| [Eight sayings as a check independent of our filing decisions](../nineteen-rivers/centenary-plan.md) | [centenary.md](../nineteen-rivers/centenary.md) | [centenary.py](../nineteen-rivers/centenary.py) |
+| [Could a succession of nineteen letters carry language?](../nineteen-rivers/channels-plan.md) | [channels.md](../nineteen-rivers/channels.md) | — |
+| [Does the Persian quotation omit a word?](../nineteen-rivers/complete-plan.md) | [centenary.md](../nineteen-rivers/centenary.md) · [complete.md](../nineteen-rivers/complete.md) | — |
+| [How much can be predicted by the cry alone?](../nineteen-rivers/cry-plan.md) | [wings.md](../nineteen-rivers/wings.md) | [cry.py](../nineteen-rivers/cry.py) |
+| [What could discriminate between the daily log and the Summary?](../nineteen-rivers/daily-cross-plan.md) | [addresses.md](../nineteen-rivers/addresses.md) · [daily.md](../nineteen-rivers/daily.md) | — |
+| [What does “draw from every name” ask someone to do?](../nineteen-rivers/derive-plan.md) | [derive.md](../nineteen-rivers/derive.md) | [derive.py](../nineteen-rivers/derive.py) |
+| [What travels with a missing name?](../nineteen-rivers/displacement-plan.md) | [daily.md](../nineteen-rivers/daily.md) | — |
+| [Does the point decide the word in Paris?](../nineteen-rivers/dot-plan.md) | [rivers.md](../nineteen-rivers/rivers.md) | — |
+| [Why does the control also have fifteen?](../nineteen-rivers/echo-bab-plan.md) | [inside.md](../nineteen-rivers/inside.md) | — |
+| [Can a heading signal what happens next?](../nineteen-rivers/echo-plan.md) | [echo.md](../nineteen-rivers/echo.md) | [echo.py](../nineteen-rivers/echo.py) |
+| [Where do the words at the turns come from?](../nineteen-rivers/echo-source-plan.md) | — | — |
+| [A new neighboring weekday at the start of the commentary](../nineteen-rivers/first-jab-plan.md) | — | — |
+| [The plural changes the test](../nineteen-rivers/fruit-plural-plan.md) | [complete.md](../nineteen-rivers/complete.md) | — |
+| [Can a different list supply missing words?](../nineteen-rivers/gaps-plan.md) | — | — |
+| [Can the first two references find the same idea in another spelling?](../nineteen-rivers/gestation-plan.md) | [two-times.md](../nineteen-rivers/two-times.md) | [gestation.py](../nineteen-rivers/gestation.py) |
+| [Two groves seen, one forecast](../nineteen-rivers/grove-plan.md) | — | — |
+| [When the name is Há’, which sound ends the line?](../nineteen-rivers/ha-plan.md) | [ha.md](../nineteen-rivers/ha.md) | [ha.py](../nineteen-rivers/ha.py) |
+| [Does the same letter survive three other copies?](../nineteen-rivers/hands-plan.md) | [rivers.md](../nineteen-rivers/rivers.md) | — |
+| [Is there a seventh step?](../nineteen-rivers/intellect-plan.md) | [six-prophets.md](../nineteen-rivers/six-prophets.md) | [intellect.py](../nineteen-rivers/intellect.py) |
+| [What fills the space between successive stages?](../nineteen-rivers/intervening-plan.md) | [six-prophets.md](../nineteen-rivers/six-prophets.md) · [stages.md](../nineteen-rivers/stages.md) | — |
+| [Can one quotation identify the previous Tablet?](../nineteen-rivers/jim-plan.md) | [jim.md](../nineteen-rivers/jim.md) · [readings.md](../voices-in-letters/readings.md) | [jim.py](../nineteen-rivers/jim.py) |
+| [A more specific injunction in the seven-gate run](../nineteen-rivers/kawn-plan.md) | [kawn.md](../nineteen-rivers/kawn.md) | — |
+| [Beyond the 100-word test](../nineteen-rivers/kawthar-plan.md) | — | — |
+| [A displacement that lasts nineteen places](../nineteen-rivers/lag-plan.md) | [lag.md](../nineteen-rivers/lag.md) | — |
+| [Do the later pages of the daily register use the short list?](../nineteen-rivers/late-register-plan.md) | [daily.md](../nineteen-rivers/daily.md) | — |
+| [Can the offset find an address?](../nineteen-rivers/later-recipients-plan.md) | [addresses.md](../nineteen-rivers/addresses.md) | — |
+| [A prayer immediately after a long litany](../nineteen-rivers/list-plan.md) | [list.md](../nineteen-rivers/list.md) | — |
+| [Returning to the world](../nineteen-rivers/motion-next-plan.md) | [echo.md](../nineteen-rivers/echo.md) · [motion.md](../nineteen-rivers/motion.md) | — |
+| [A pair about the pen, a pair about the world](../nineteen-rivers/motion-plan.md) | [motion.md](../nineteen-rivers/motion.md) | [motion.py](../nineteen-rivers/motion.py) |
+| [The same expression in the Book of Names](../nineteen-rivers/names-plan.md) | — | — |
+| [Can the beginning identify the letter?](../nineteen-rivers/opening-plan.md) | [opening.md](../nineteen-rivers/opening.md) | [opening.py](../nineteen-rivers/opening.py) |
+| [Two long lists with similar names](../nineteen-rivers/order-plan.md) | [list.md](../nineteen-rivers/list.md) · [pair.md](../nineteen-rivers/pair.md) | [order.py](../nineteen-rivers/order.py) |
+| [After the first five paragraphs of BH00327](../nineteen-rivers/other-sun-plan.md) | — | — |
+| [The turn to a voice](../nineteen-rivers/other-turn-plan.md) | — | — |
+| [Can we account for the single remaining inversion?](../nineteen-rivers/pair-plan.md) | [pair.md](../nineteen-rivers/pair.md) | [pair.py](../nineteen-rivers/pair.py) |
+| [Read the two weekday lists before the six conclusions](../nineteen-rivers/parallel-days-plan.md) | — | — |
+| [A fourth photograph to decide among competing readings](../nineteen-rivers/paris-plan.md) | [list.md](../nineteen-rivers/list.md) · [pair.md](../nineteen-rivers/pair.md) | [paris.py](../nineteen-rivers/paris.py) |
+| [What could “nineteen rivers” mean in this particular Tablet?](../nineteen-rivers/plan.md) | [ha.md](../nineteen-rivers/ha.md) | — |
+| [What did the Báb write in the promise addressed to ‘Aẓím?](../nineteen-rivers/promise-copy-plan.md) | [short-promise.md](../nineteen-rivers/short-promise.md) · [two-times.md](../nineteen-rivers/two-times.md) | — |
+| [Does the first Princeton text repeatedly follow the same predecessor?](../nineteen-rivers/quotation-map-plan.md) | [six-prophets.md](../nineteen-rivers/six-prophets.md) | — |
+| [Two earlier scholarly checks](../nineteen-rivers/recipient-plan.md) | [horizon.md](../nineteen-rivers/horizon.md) · [jim.md](../nineteen-rivers/jim.md) | — |
+| [Does a repeated construction also tell us the order of a return?](../nineteen-rivers/resumption-plan.md) | [echo.md](../nineteen-rivers/echo.md) | [resumption.py](../nineteen-rivers/resumption.py) |
+| [A different pairing in the companion text](../nineteen-rivers/role-versions-plan.md) | [roles.md](../nineteen-rivers/roles.md) | — |
+| [Learning when two verbs can trade places](../nineteen-rivers/roles-plan.md) | [roles.md](../nineteen-rivers/roles.md) | [roles.py](../nineteen-rivers/roles.py) |
+| [Why do the names appear to change a second time?](../nineteen-rivers/second-reading-plan.md) | [return.md](../nineteen-rivers/return.md) | — |
+| [A second exposure check](../nineteen-rivers/second-sixth-plan.md) | [sixth.md](../nineteen-rivers/sixth.md) | — |
+| [Does the rising passage supply missing words in the setting passage?](../nineteen-rivers/setting-plan.md) | [horizon.md](../nineteen-rivers/horizon.md) | — |
+| [Does the four-form list stop halfway through a longer series?](../nineteen-rivers/seven-plan.md) | [seven.md](../nineteen-rivers/seven.md) | [seven.py](../nineteen-rivers/seven.py) |
+| [A fourth column in an earlier lesson](../nineteen-rivers/seventh-stage-plan.md) | — | — |
+| [When labels disagree, can the invocation tell us what to look for?](../nineteen-rivers/shape-plan.md) | [host.md](../nineteen-rivers/host.md) | — |
+| [A 28-word extract with two different continuations](../nineteen-rivers/short-promise-plan.md) | [short-promise.md](../nineteen-rivers/short-promise.md) | — |
+| [Is the sixfold parallel new to this text?](../nineteen-rivers/six-prophets-plan.md) | [six-prophets.md](../nineteen-rivers/six-prophets.md) | — |
+| [Take the absent stretch to a numbered copy](../nineteen-rivers/sixth-plan.md) | [sixth.md](../nineteen-rivers/sixth.md) | [sixth.py](../nineteen-rivers/sixth.py) |
+| [At the end of the changes, does someone speak?](../nineteen-rivers/spoken-plan.md) | — | — |
+| [Do the same stages carry an argument in two different Tablets?](../nineteen-rivers/stages-plan.md) | [stages.md](../nineteen-rivers/stages.md) | [stages.py](../nineteen-rivers/stages.py) |
+| [A separate short list and five concrete disagreements](../nineteen-rivers/third-plan.md) | [short.md](../nineteen-rivers/short.md) | [third.py](../nineteen-rivers/third.py) |
+| [Is this another rising, or a setting?](../nineteen-rivers/third-sky-plan.md) | [horizon.md](../nineteen-rivers/horizon.md) | — |
+| [A trio in the last four members](../nineteen-rivers/three-names-plan.md) | [three-names.md](../nineteen-rivers/three-names.md) | — |
+| [One repeated phrase after a forecast of zero out of six](../nineteen-rivers/throne-plan.md) | [birds.md](../nineteen-rivers/birds.md) | — |
+| [The words after “the order is the reverse of descent”](../nineteen-rivers/twenty-plan.md) | — | — |
+| [First in existence, last to appear?](../nineteen-rivers/two-arcs-plan.md) | — | — |
+| [Is a little Persian note giving a day of the year?](../nineteen-rivers/two-dates-plan.md) | [dates.md](../nineteen-rivers/dates.md) | — |
+| [Do the two peacocks do the same thing?](../nineteen-rivers/two-peacocks-plan.md) | [birds.md](../nineteen-rivers/birds.md) | — |
+| [Does a second dot difference explain the first gap?](../nineteen-rivers/two-spellings-plan.md) | [kathir.md](../nineteen-rivers/kathir.md) | — |
+| [A numeral, a month or a sign?](../nineteen-rivers/two-times-plan.md) | [two-times.md](../nineteen-rivers/two-times.md) | — |
+| [Is there an explicit bridge in Bahá’u’lláh’s own prose?](../nineteen-rivers/two-uses-plan.md) | [two-times.md](../nineteen-rivers/two-times.md) | — |
+| [A test with two independent labels for a weekday](../nineteen-rivers/two-weekdays-plan.md) | [dates.md](../nineteen-rivers/dates.md) | — |
+| [Who sings, who calls?](../nineteen-rivers/voices-change-plan.md) | [horizon.md](../nineteen-rivers/horizon.md) · [roles.md](../nineteen-rivers/roles.md) | — |
+| [Which columns occur together outside one lesson?](../nineteen-rivers/water-plan.md) | — | [water.py](../nineteen-rivers/water.py) |
+| [Does the illustrative date fall on the stated day of the week?](../nineteen-rivers/weekday-plan.md) | [dates.md](../nineteen-rivers/dates.md) | — |
+| [Can the vocabulary itself link works in different languages?](../nineteen-rivers/wings-plan.md) | [wings.md](../nineteen-rivers/wings.md) | [wings.py](../nineteen-rivers/wings.py) |
+
+## notice-order
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does an ordered group say something across its boundaries?](../notice-order/joins-plan.md) | [README.md](../notice-order/README.md) | [298](../test-register.md#putting-replies-back-beside-their-introductions) |
+| [When the order of notices is known and the replies are shuffled](../notice-order/plan.md) | [README.md](../notice-order/README.md) | [298](../test-register.md#putting-replies-back-beside-their-introductions) |
+
+## notice-replies
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does “for each” predict the number and order of the addresses?](../notice-replies/each-plan.md) | [README.md](../notice-replies/README.md) | [297](../test-register.md#a-tablet-for-each-person-named-in-a-short-report) · [each.py](../notice-replies/each.py) |
+| [Which of the plausible joins are on the page?](../notice-replies/joins-plan.md) | [readings.md](../notice-replies/readings.md) | [296](../test-register.md#recognizing-a-real-continuation-among-plausible-alternatives) · [joins.py](../notice-replies/joins.py) |
+| [Can the description of a letter lead back to its words?](../notice-replies/plan.md) | [grammar.md](../notice-replies/grammar.md) · [readings.md](../notice-replies/readings.md) | [296](../test-register.md#recognizing-a-real-continuation-among-plausible-alternatives) |
+| [Do ordinary readers see a connection the vocabulary tests miss?](../notice-replies/reading-plan.md) | [readings.md](../notice-replies/readings.md) | [296](../test-register.md#recognizing-a-real-continuation-among-plausible-alternatives) · [reading.py](../notice-replies/reading.py) |
+| [The one short window that failed](../notice-replies/relatives-plan.md) | [relatives.md](../notice-replies/relatives.md) | [297](../test-register.md#a-tablet-for-each-person-named-in-a-short-report) · [relatives.py](../notice-replies/relatives.py) |
+| [Follow the misses without changing the test](../notice-replies/stress-plan.md) | [README.md](../notice-replies/README.md) | [297](../test-register.md#a-tablet-for-each-person-named-in-a-short-report) · [stress.py](../notice-replies/stress.py) |
 
 ## number-objects
 
@@ -792,12 +1357,48 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: the Báb’s number riddles](../number-riddles/protocol.md) | [README.md](../README.md) · [README.md](../number-riddles/README.md) | [97](../test-register.md#the-bábs-number-riddles) |
 
+## numbered-copies
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Do the marginal numbers identify the same passages?](../numbered-copies/part-one-plan.md) | [part-one.md](../numbered-copies/part-one.md) | — |
+| [Numbered collections of Tablets](../numbered-copies/plan.md) | [README.md](../numbered-copies/README.md) | — |
+| [Does the third passage carry its neighbours with it?](../numbered-copies/third-context-plan.md) | [third-context.md](../numbered-copies/third-context.md) | — |
+| [Can a single number identify three separate texts in order?](../numbered-copies/three-plan.md) | [three.md](../numbered-copies/three.md) | — |
+
 ## one-more-ali
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [The same six can recommend opposite edits](../one-more-ali/fifteen-plan.md) | — | — |
 | [Is the same name absent again?](../one-more-ali/plan.md) | [junctions.md](../three-neighbors/junctions.md) | [247](../test-register.md#three-names-gathered-into-one-word) |
+
+## one-volume
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Could another Tablet answer the same question?](../one-volume/meaning-plan.md) | [README.md](../one-volume/README.md) | [287](../test-register.md#which-two-epistles-should-be-gathered-together) |
+| [Which two epistles were to be collected?](../one-volume/plan.md) | [context.md](../address-evidence/context.md) · [book.md](../bound-copies/book.md) · [rubric.md](../epistle-labels/rubric.md) · [resolve.md](../explicit-reference/resolve.md) · [itinerary.md](../itinerary/itinerary.md) · [README.md](../one-volume/README.md) · [findings.md](../ordered-pieces/findings.md) · [twins.md](../readdressed/twins.md) · [delivery.md](../transmission/delivery.md) · [shelf.md](../witness-order/shelf.md) | [287](../test-register.md#which-two-epistles-should-be-gathered-together) |
+
+## open-passages
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [When the object acts next](../open-passages/arabic-plan.md) | [README.md](../open-passages/README.md) · [actions-filter.md](../open-passages/actions-filter.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) |
+| [Can the readers handle continuous prose of this length?](../open-passages/continuity-plan.md) | [README.md](../open-passages/README.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) · [continuity.py](../open-passages/continuity.py) |
+| [Can a Persian thought continue across two object markers?](../open-passages/persian-plan.md) | [README.md](../open-passages/README.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) · [persian.py](../open-passages/persian.py) |
+| [Five words at the start of each nineteen](../open-passages/plan.md) | [README.md](../open-passages/README.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) |
+| [Continue at the same word nineteen places later](../open-passages/repeat-plan.md) | [README.md](../open-passages/README.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) |
+| [Follow-up on the only jointly clear primary opening](../open-passages/spacing-plan.md) | [README.md](../open-passages/README.md) | [307](../test-register.md#does-the-next-passage-still-make-sense) · [spacing.py](../open-passages/spacing.py) |
+
+## open-petition
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Two checks before opening the second part](../open-petition/diagnostic-plan.md) | — | — |
+| [Does an unrepeated verb keep a prayer's request open?](../open-petition/plan.md) | — | — |
+| [After "and by Thy…", how much longer is the wait?](../open-petition/protocol.md) | — | — |
+| [Can readers tell which request belongs here?](../open-petition/reader-plan.md) | — | — |
 
 ## opening-pointers
 
@@ -956,7 +1557,7 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Can the two roots for high and low predict the actual words in an explanation of reversal?](../order-clues/reversal-sign-plan.md) | — | [reversal-sign.json](../order-clues/reversal-sign.json) |
 | [Can we turn a clause around without knowing what comes next?](../order-clues/reversed-clauses-plan.md) | — | [reversed-clauses.json](../order-clues/reversed-clauses.json) |
 | [Will the previous ending choose which of the two names is actually written?](../order-clues/rhyme-plan.md) | [cadence.md](../order-clues/cadence.md) · [reproduction.md](../order-clues/reproduction.md) · [rhyme-transfer.md](../order-clues/rhyme-transfer.md) | [38](../test-register.md#selecting-letters-equal-values-and-the-written-ending-before-a-prayer-formula) |
-| [Does the first ring have its own check digit?](../order-clues/rings-plan.md) | — | [rings.json](../order-clues/rings.json) · [rings.py](../order-clues/rings.py) |
+| [Does the first ring have its own check digit?](../order-clues/rings-plan.md) | [findings.md](../page-directions/findings.md) | [rings.json](../order-clues/rings.json) · [rings.py](../order-clues/rings.py) |
 | [Prospective controls for the seven letters and thāʾ](../order-clues/rivals-plan.md) | [geometry.md](../order-clues/geometry.md) · [letters.md](../order-clues/letters.md) · [reproduction.md](../order-clues/reproduction.md) | [38](../test-register.md#selecting-letters-equal-values-and-the-written-ending-before-a-prayer-formula) |
 | [Can the spaces between four named terms identify the words?](../order-clues/river-words-plan.md) | — | — |
 | [Is there an explicit key to reversing the four rivers?](../order-clues/rivers-plan.md) | [prayer.md](../reading-checks/prayer.md) | [139](../test-register.md#a-prayer-on-the-opening-formula-and-three-lists-of-four) · [rivers.json](../order-clues/rivers.json) · [rivers.py](../order-clues/rivers.py) |
@@ -1019,6 +1620,36 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Does the short Persian reading survive its boundaries?](../order-clues/world-plan.md) | [world.md](../order-clues/world.md) | — |
 | [One one-letter case among 1,389 calls in Bahá’u’lláh](../order-clues/zuhur-plan.md) | — | — |
 
+## order-of-undotted
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Do undotted words hold together across the gaps?](../order-of-undotted/plan.md) | — | — |
+
+## order-recovery
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can the order of materials locate an absent block?](../order-recovery/plan.md) | [README.md](../order-recovery/README.md) | [289](../test-register.md#how-much-of-the-tablet-belongs-with-the-letter) |
+
+## ordered-followers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Is it the number, an early position or an ordinary word?](../ordered-followers/bases-plan.md) | [copies.md](../ordered-followers/copies.md) | [bases.py](../ordered-followers/bases.py) |
+| [Does the same pair agree elsewhere?](../ordered-followers/branches-plan.md) | [branches.md](../ordered-followers/branches.md) | [branches.py](../ordered-followers/branches.py) |
+| [Is one phase of the joins much weaker?](../ordered-followers/call-blocks-plan.md) | [call.md](../ordered-followers/call.md) | — |
+| [Does making the reader finish a passage help?](../ordered-followers/call-length-plan.md) | [call.md](../ordered-followers/call.md) | — |
+| [Does a single missing word make the next one unrecoverable?](../ordered-followers/call-loss-plan.md) | [call.md](../ordered-followers/call.md) | — |
+| [Can the reading survive a change of phrase order?](../ordered-followers/call-pairs-plan.md) | [call.md](../ordered-followers/call.md) | — |
+| [Can the **form** of a word choose the next number?](../ordered-followers/call-plan.md) | [call.md](../ordered-followers/call.md) | [call.py](../ordered-followers/call.py) |
+| [A fresh test of the four-state reading](../ordered-followers/confirm-call-plan.md) | [call.md](../ordered-followers/call.md) | — |
+| [Would another copy select the same word?](../ordered-followers/copies-plan.md) | [copies.md](../ordered-followers/copies.md) | [copies.py](../ordered-followers/copies.py) |
+| [Do two of the references point to a different Tablet?](../ordered-followers/identity-plan.md) | [identity.md](../ordered-followers/identity.md) | [identity.py](../ordered-followers/identity.py) |
+| [Could a short reading escape a collection-wide test?](../ordered-followers/local-plan.md) | [README.md](../ordered-followers/README.md) | [local.py](../ordered-followers/local.py) |
+| [Can an outside copy settle any of the disagreements?](../ordered-followers/outside-plan.md) | [identity.md](../ordered-followers/identity.md) · [outside.md](../ordered-followers/outside.md) | [outside.py](../ordered-followers/outside.py) |
+| [Can a manuscript order join words that share a grammatical setting?](../ordered-followers/plan.md) | [bound.md](../formula-readings/bound.md) · [README.md](../ordered-followers/README.md) | — |
+
 ## orders-of-being
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1033,6 +1664,14 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Alternative orders for a litany in the Báb’s writings](../paired-invocations/plan.md) | [log.md](../continuation/log.md) · [README.md](../paired-invocations/README.md) | [20](../test-register.md#orders-of-divine-attributes-and-the-stages-of-creation) |
 | [Does one ordered list open onto a second?](../paired-invocations/splice-plan.md) | [log.md](../continuation/log.md) · [README.md](../paired-invocations/README.md) · [witnesses.md](../paired-invocations/witnesses.md) | [20](../test-register.md#orders-of-divine-attributes-and-the-stages-of-creation) · [splice.json](../paired-invocations/splice.json) · [splice.py](../paired-invocations/splice.py) |
 | [Forty-seven runs of at least seven names](../paired-invocations/tail-plan.md) | [log.md](../continuation/log.md) · [README.md](../paired-invocations/README.md) | [20](../test-register.md#orders-of-divine-attributes-and-the-stages-of-creation) |
+
+## paired-leaves
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Is there more than a recurring grammatical frame?](../paired-leaves/diagnostic-plan.md) | — | [diagnostic.py](../paired-leaves/diagnostic.py) |
+| [Can one side of a paired text be read by itself?](../paired-leaves/plan.md) | [README.md](../paired-leaves/README.md) | [283](../test-register.md#can-alternate-clauses-be-read-on-their-own) |
+| [What holds a row together once its name is hidden?](../paired-leaves/protocol.md) | — | — |
 
 ## paired-petitions
 
@@ -1074,6 +1713,17 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Supplying an unknown number of words from parallel passages](../parallel-gaps/plan.md) | [README.md](../parallel-gaps/README.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
 
+## parallel-members
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Match the first phrase to the first and the second to the second](../parallel-members/cross-plan.md) | [cross.md](../parallel-members/cross.md) | — |
+| [A reported marginal note and a second Tablet in the same source](../parallel-members/margin-plan.md) | — | — |
+| [Reading across three parallel expressions](../parallel-members/plan.md) | [README.md](../parallel-members/README.md) | — |
+| [Does the third use follow either construction?](../parallel-members/third-plan.md) | — | [third.py](../parallel-members/third.py) |
+| [The song and the wine](../parallel-members/wine-plan.md) | — | [wine.py](../parallel-members/wine.py) |
+| [A second point of contact far from the pair](../parallel-members/wine-verse-plan.md) | — | — |
+
 ## parallel-tablets
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1090,6 +1740,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: do Bahá’u’lláh’s Persian prayers and tablets end in letters of their own?](../persian-modes-rhyme/protocol.md) | [README.md](../persian-modes-rhyme/README.md) | [133](../test-register.md#do-baháulláhs-persian-prayers-and-tablets-end-in-letters-of-their-own) |
 
+## petition-letter
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [A positive benchmark for one author letter-operation](../petition-letter/protocol.md) | — | — |
+
 ## petition-words
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1100,6 +1756,14 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [How unusual is a long partial match?](../petition-words/repeat-plan.md) | [README.md](../petition-words/README.md) | [232](../test-register.md#petition-attributes-and-exchanges-of-their-images) |
 | [Are the two attributes always sun and moon?](../petition-words/sky-plan.md) | [README.md](../petition-words/README.md) | [232](../test-register.md#petition-attributes-and-exchanges-of-their-images) · [sky.json](../petition-words/sky.json) · [sky.py](../petition-words/sky.py) |
 | [Which comes first, Qayyúm or Quddús?](../petition-words/two-names-plan.md) | [README.md](../petition-words/README.md) · [two-names.md](../petition-words/two-names.md) | [232](../test-register.md#petition-attributes-and-exchanges-of-their-images) |
+
+## phrase-joins
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does the address to the Book continue?](../phrase-joins/extension-plan.md) | [README.md](../phrase-joins/README.md) · [design.md](../phrase-joins/design.md) | [288](../test-register.md#when-an-opening-sounds-right) |
+| [Can readers tell passages apart when short expressions are equally familiar?](../phrase-joins/five-plan.md) | [README.md](../phrase-joins/README.md) | [288](../test-register.md#when-an-opening-sounds-right) · [five.py](../phrase-joins/five.py) |
+| [Can phrases drawn from different works form a connected passage?](../phrase-joins/protocol.md) | [README.md](../phrase-joins/README.md) · [design.md](../phrase-joins/design.md) | [288](../test-register.md#when-an-opening-sounds-right) |
 
 ## place-letters
 
@@ -1205,6 +1869,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Before testing the words around a Qur’ánic quotation](../quotation-windows/plan.md) | [README.md](../quotation-windows/README.md) · [rules.md](../quotation-windows/rules.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
 
+## reading-calibration
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Calibrating the reading prompts on known prose](../reading-calibration/plan.md) | [judgment.md](../reading-calibration/judgment.md) · [README.md](../unbroken-steps/README.md) | [284](../test-register.md#every-opening-with-room-for-six-more-words) |
+
 ## reading-checks
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1264,6 +1934,21 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: does the typed INBA 3 restore the Qur’án where both typed texts agree?](../restored-runs/protocol.md) | [README.md](../restored-runs/README.md) | [122](../test-register.md#typed-restorations-of-the-qurán-where-both-texts-of-the-commentary-on-joseph-agree) |
 
+## return-of-titles
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Which letter does this discussion belong to?](../return-of-titles/asr-plan.md) | [asr-copies.md](../return-of-titles/asr-copies.md) · [asr.md](../return-of-titles/asr.md) | [292](../test-register.md#a-recurring-passage-in-the-bábs-commentary-on-aṣr) · [asr.py](../return-of-titles/asr.py) |
+| [Can repeated endings predict a different reading in a copy?](../return-of-titles/plan.md) | [README.md](../return-of-titles/README.md) | [291](../test-register.md#finding-differences-between-copies-without-assuming-an-ending) · [292](../test-register.md#a-recurring-passage-in-the-bábs-commentary-on-aṣr) |
+
+## roles-and-values
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [A language check using positions within devotional prose](../roles-and-values/context-plan.md) | [README.md](../roles-and-values/README.md) | [301](../test-register.md#does-the-preceding-word-value-anticipate-the-needed-grammatical-role) · [context.py](../roles-and-values/context.py) |
+| [Can a grammatical need point to a number?](../roles-and-values/plan.md) | [README.md](../roles-and-values/README.md) | [301](../test-register.md#does-the-preceding-word-value-anticipate-the-needed-grammatical-role) |
+| [Read the words in order](../roles-and-values/walk-plan.md) | [README.md](../roles-and-values/README.md) | [301](../test-register.md#does-the-preceding-word-value-anticipate-the-needed-grammatical-role) · [walk.py](../roles-and-values/walk.py) |
+
 ## ruby-and-certainty
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1293,6 +1978,49 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Restoring complete attributes in two different alphabetical orders](../second-alphabet/plan.md) | [README.md](../second-alphabet/README.md) | [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) |
+
+## sector-initials
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Could bad sector boundaries hide a run?](../sector-initials/bounds-plan.md) | [README.md](../sector-initials/README.md) · [proof.md](../sector-initials/proof.md) | [285](../test-register.md#do-radial-letters-select-the-outer-prayer) · [bounds.json](../sector-initials/bounds.json) · [bounds.py](../sector-initials/bounds.py) |
+| [Controls from the Cambridge drawing](../sector-initials/checks-plan.md) | [README.md](../sector-initials/README.md) | [285](../test-register.md#do-radial-letters-select-the-outer-prayer) · [checks.json](../sector-initials/checks.json) · [checks.py](../sector-initials/checks.py) |
+
+## selection-patterns
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Are there ordinary parallels for the two hard joins?](../selection-patterns/address-grammar-plan.md) | [grammar.md](../selection-patterns/grammar.md) | — |
+| [Would one site chosen at random miss a good continuation?](../selection-patterns/all-sites-plan.md) | [openings.md](../selection-patterns/openings.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Does the shared relative expression give us a starting point?](../selection-patterns/anchored-plan.md) | [anchored.md](../selection-patterns/anchored.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [anchored.py](../selection-patterns/anchored.py) |
+| [Does the song of the birds still make sense?](../selection-patterns/birds-plan.md) | [numbers.md](../selection-patterns/numbers.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [birds.md](../selection-patterns/birds.md) |
+| [Can one stated numerical convention describe an entire reading?](../selection-patterns/columns-plan.md) | [openings.md](../selection-patterns/openings.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [columns.py](../selection-patterns/columns.py) |
+| [Distinguish the choice of words from the choice of numbers](../selection-patterns/comparison-plan.md) | [README.md](../selection-patterns/README.md) · [openings.md](../selection-patterns/openings.md) · [seven.md](../selection-patterns/seven.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Would other assignments of the same nine distances work as well?](../selection-patterns/distances-plan.md) | [distances.md](../selection-patterns/distances.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [distances.py](../selection-patterns/distances.py) |
+| [What about the original fifty edits of the Most Holy Book?](../selection-patterns/earlier-plan.md) | [routes.md](../selection-patterns/routes.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [earlier.py](../selection-patterns/earlier.py) |
+| [Can the outer letters supply the editor's exact jumps?](../selection-patterns/edges-plan.md) | [routes.md](../selection-patterns/routes.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [edges.py](../selection-patterns/edges.py) |
+| [Can a word supply both a division and a span?](../selection-patterns/editor-plan.md) | [README.md](../selection-patterns/README.md) · [openings.md](../selection-patterns/openings.md) · [persian.md](../selection-patterns/persian.md) · [seven.md](../selection-patterns/seven.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Fold a paragraph at its center](../selection-patterns/fold-plan.md) | [persian.md](../selection-patterns/persian.md) · [routes.md](../selection-patterns/routes.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [fold.py](../selection-patterns/fold.py) |
+| [The fourth cut across a printed boundary](../selection-patterns/fourth-plan.md) | [birds.md](../selection-patterns/birds.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [fourth.py](../selection-patterns/fourth.py) |
+| [Will the omitted pieces finish the thought?](../selection-patterns/fragments-plan.md) | [pieces.md](../selection-patterns/pieces.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [fragments.py](../selection-patterns/fragments.py) |
+| [The preposition before Jacob](../selection-patterns/jacob-plan.md) | [rearranged.md](../selection-patterns/rearranged.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [jacob.py](../selection-patterns/jacob.py) |
+| [How many decisions would be distinctive?](../selection-patterns/length-plan.md) | [openings.md](../selection-patterns/openings.md) · [rearranged.md](../selection-patterns/rearranged.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [What about the longest readings the numbers allow?](../selection-patterns/long-pieces-plan.md) | [pieces.md](../selection-patterns/pieces.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Does the shorter passage actually say something different?](../selection-patterns/meaning-plan.md) | [meaning.md](../selection-patterns/meaning.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [meaning.py](../selection-patterns/meaning.py) |
+| [Check what a session could see](../selection-patterns/neutral-plan.md) | [rearranged.md](../selection-patterns/rearranged.md) · [replay.md](../selection-patterns/replay.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [neutral.py](../selection-patterns/neutral.py) |
+| [Can the same list select a second passage without an editor?](../selection-patterns/next-persian-plan.md) | [seven.md](../selection-patterns/seven.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [If two cuts supply a unit, does the third complete nineteen?](../selection-patterns/nineteen-plan.md) | [numbers.md](../selection-patterns/numbers.md) · [pieces.md](../selection-patterns/pieces.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [nineteen.py](../selection-patterns/nineteen.py) |
+| [What do the removed words say together?](../selection-patterns/omissions-plan.md) | [pieces.md](../selection-patterns/pieces.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [omissions.py](../selection-patterns/omissions.py) |
+| [What does an exact numerical match tell us about order?](../selection-patterns/pair-audit-plan.md) | [pair-audit.md](../selection-patterns/pair-audit.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Do two words measure the gap to the next two?](../selection-patterns/pair-plan.md) | [persian.md](../selection-patterns/persian.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Is the four-block pattern unusual if we move the starting point?](../selection-patterns/phase-plan.md) | [numbers.md](../selection-patterns/numbers.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [phase.py](../selection-patterns/phase.py) |
+| [Holding the length fixed, does the number choose the join?](../selection-patterns/placements-plan.md) | [placements.md](../selection-patterns/placements.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [placements.py](../selection-patterns/placements.py) |
+| [Follow the fourth instruction without claiming a fifth](../selection-patterns/prefix-plan.md) | [prefix.md](../selection-patterns/prefix.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [prefix.py](../selection-patterns/prefix.py) |
+| [When the numbers choose the order](../selection-patterns/rearranged-plan.md) | [rearranged.md](../selection-patterns/rearranged.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [rearranged.py](../selection-patterns/rearranged.py) |
+| [Would a readable shortening preserve the numerical remainder?](../selection-patterns/residue-plan.md) | [birds.md](../selection-patterns/birds.md) · [numbers.md](../selection-patterns/numbers.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [residue.py](../selection-patterns/residue.py) |
+| [Eight words of seven letters](../selection-patterns/seven-plan.md) | [seven.md](../selection-patterns/seven.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) · [seven.py](../selection-patterns/seven.py) |
+| [Can we infer the rule from the cuts themselves?](../selection-patterns/switch-table-plan.md) | [routes.md](../selection-patterns/routes.md) | [310](../test-register.md#can-numbers-distinguish-a-readable-edit-from-other-orders) |
+| [Will other spellings leave the same three cuts?](../selection-patterns/variants-plan.md) | [copies.md](../selection-patterns/copies.md) | [variants.py](../selection-patterns/variants.py) |
 
 ## semantics
 
@@ -1344,11 +2072,47 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Predict a word the Báb leaves unnamed](../shadow-words/plan.md) | [README.md](../shadow-words/README.md) | [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) |
 
+## shared-speech
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Where two voices part](../shared-speech/plan.md) | [reading.md](../shared-speech/reading.md) | — |
+
 ## short-quotes
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Protocol: short quotations of the Báb in Bahá’u’lláh’s texts](../short-quotes/protocol.md) | [README.md](../README.md) · [README.md](../short-quotes/README.md) | [116](../test-register.md#short-quotations-of-the-báb-in-baháulláhs-texts) |
+
+## short-reach
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Which natural whole-word sequences can reach inside a short passage?](../short-reach/short-reach-plan.md) | — | — |
+
+## short-readings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [What the marks denote](../short-readings/context-plan.md) | [README.md](../short-readings/README.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) |
+| [Does the actual order help across the whole screen?](../short-readings/difference-plan.md) | [README.md](../short-readings/README.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [difference.py](../short-readings/difference.py) |
+| [A check on the four reserved pieces in all eight families](../short-readings/last-plan.md) | [README.md](../short-readings/README.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [last.py](../short-readings/last.py) |
+| [Do short passages connect after three kinds of written marks?](../short-readings/marks-plan.md) | [sources.md](../short-readings/sources.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [marks.py](../short-readings/marks.py) |
+| [Before one Arabic quotation, after the next](../short-readings/quotations-plan.md) | [sources.md](../short-readings/sources.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [quotations.py](../short-readings/quotations.py) |
+| [Short clauses in twelve addresses](../short-readings/temple-plan.md) | [sources.md](../short-readings/sources.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [temple.py](../short-readings/temple.py) |
+| [Eight independent ways to mark a place, one test of what follows](../short-readings/trails-plan.md) | [README.md](../short-readings/README.md) | [309](../test-register.md#do-short-selections-carry-through-the-next-four-joins) · [trails.py](../short-readings/trails.py) |
+
+## stated-lists
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Are there enough numbered lists to test?](../stated-lists/plan.md) | [README.md](../witness-additions/README.md) · [ordinals.md](../witness-additions/ordinals.md) | [306](../test-register.md#when-the-count-promises-another-item) |
+
+## step-diversity
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [How many different instructions stand behind 9,257 paths?](../step-diversity/diversity-plan.md) | — | — |
 
 ## switches
 
@@ -1476,6 +2240,19 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Three passages and one proposed reading](../three-sources/protocol.md) | [README.md](../three-sources/README.md) · [later.md](../three-sources/later.md) · [recheck.md](../three-sources/recheck.md) · [reproduce.md](../three-sources/reproduce.md) | [15](../test-register.md#a-value-three-initials-and-a-reading-location) |
 
+## three-tablets
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can we recognize a specific earlier work or an enclosure from a description?](../three-tablets/enclosure-plan.md) | [README.md](../three-tablets/README.md) | — |
+| [Blind to the catalogue, can an earlier Tablet be found by its words?](../three-tablets/parallel-plan.md) | [README.md](../three-tablets/README.md) | [parallel.py](../three-tablets/parallel.py) |
+| [The hill, the bridge and the next detail](../three-tablets/path-plan.md) | [README.md](../three-tablets/README.md) | [path.py](../three-tablets/path.py) |
+| [Which three Tablets, and can one language recover words in the other?](../three-tablets/plan.md) | [README.md](../three-tablets/README.md) | — |
+| [Does the letter writer have independent access to the words?](../three-tablets/qazvin-plan.md) | [README.md](../three-tablets/README.md) | — |
+| [A second pair of passages known before the name search](../three-tablets/two-witnesses-plan.md) | [README.md](../three-tablets/README.md) | — |
+| [The other warning in the letter to Samandar](../three-tablets/wolves-plan.md) | [README.md](../three-tablets/README.md) | [wolves.py](../three-tablets/wolves.py) |
+| [A dated quotation as a test of linking two Tablets](../three-tablets/year-plan.md) | [README.md](../three-tablets/README.md) | [year.py](../three-tablets/year.py) |
+
 ## triangle-and-fish
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1549,7 +2326,7 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [An apparent hit and two historical witnesses](../twenty-eight-relations/pen-context-plan.md) | [pen-test.md](../twenty-eight-relations/pen-test.md) | [166](../test-register.md#predicting-a-letter-and-predicting-a-divine-name) |
 | [Can the construction itself recover the three positions?](../twenty-eight-relations/pen-grammar-plan.md) | [pen-test.md](../twenty-eight-relations/pen-test.md) | [166](../test-register.md#predicting-a-letter-and-predicting-a-divine-name) |
 | [Can this later commentary predict a continuation in the original texts?](../twenty-eight-relations/pen-names-plan.md) | [pen-test.md](../twenty-eight-relations/pen-test.md) · [second-rank.md](../twenty-eight-relations/second-rank.md) | [165](../test-register.md#moving-a-digit-to-a-named-place) · [166](../test-register.md#predicting-a-letter-and-predicting-a-divine-name) · [pen-names.csv](../twenty-eight-relations/pen-names.csv) |
-| [A commentary on the Pen as an external calibration](../twenty-eight-relations/pen-plan.md) | [pen.md](../twenty-eight-relations/pen.md) | [166](../test-register.md#predicting-a-letter-and-predicting-a-divine-name) · [pen.json](../twenty-eight-relations/pen.json) · [pen.py](../twenty-eight-relations/pen.py) |
+| [A commentary on the Pen as an external calibration](../twenty-eight-relations/pen-plan.md) | [place-line-calls.md](../formula-readings/place-line-calls.md) · [pen.md](../twenty-eight-relations/pen.md) | [166](../test-register.md#predicting-a-letter-and-predicting-a-divine-name) · [pen.json](../twenty-eight-relations/pen.json) · [pen.py](../twenty-eight-relations/pen.py) |
 | [Is there a longer series behind the four named elements?](../twenty-eight-relations/plan.md) | [ranks.md](../twenty-eight-relations/ranks.md) | [164](../test-register.md#a-journey-and-an-alphabet-of-twenty-eight) |
 | [Do the seven planets fix a second list in the Tablet?](../twenty-eight-relations/planets-plan.md) | [ranks.md](../twenty-eight-relations/ranks.md) | [164](../test-register.md#a-journey-and-an-alphabet-of-twenty-eight) |
 | [Does the Point fix the sides and the order in a second work?](../twenty-eight-relations/point-corners-plan.md) | — | [point-corners.md](../twenty-eight-relations/point-corners.md) |
@@ -1616,7 +2393,7 @@ The middle column shows explicit local links from other Markdown documents, excl
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
-| [Protocol: the parable of the two men and the letter Wáw](../two-men/protocol.md) | [README.md](../README.md) · [README.md](../two-men/README.md) · [addendum.md](../two-men/addendum.md) | [108](../test-register.md#the-parable-of-the-two-men) |
+| [Protocol: the parable of the two men and the letter Wáw](../two-men/protocol.md) | [README.md](../README.md) · [enclosed.md](../formula-readings/enclosed.md) · [README.md](../two-men/README.md) · [addendum.md](../two-men/addendum.md) | [108](../test-register.md#the-parable-of-the-two-men) |
 
 ## two-names
 
@@ -1630,12 +2407,62 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Protocol: does the Báb’s rule of two oceans predict how Bahá’u’lláh explains a word?](../two-oceans/protocol.md) | [README.md](../README.md) · [README.md](../two-oceans/README.md) | [94](../test-register.md#the-rule-of-two-oceans-and-baháulláhs-explanations) |
 
+## two-openings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Does any later block merit a full reading?](../two-openings/all-blocks-plan.md) | [README.md](../two-openings/README.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) |
+| [Keep the complete Arabic reads after the comparison failed](../two-openings/available-plan.md) | [README.md](../two-openings/README.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [available.py](../two-openings/available.py) |
+| [How much did the Arabic rules decide?](../two-openings/echo-plan.md) | [README.md](../two-openings/README.md) · [arabic.md](../two-openings/arabic.md) · [replay.md](../two-openings/replay.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [echo.py](../two-openings/echo.py) |
+| [What can “although” connect?](../two-openings/exchange-plan.md) | [persian.md](../two-openings/persian.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [exchange.py](../two-openings/exchange.py) |
+| [One change of author when a reading stops](../two-openings/handoff-plan.md) | [README.md](../two-openings/README.md) · [arabic.md](../two-openings/arabic.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [handoff.py](../two-openings/handoff.py) |
+| [Two Arabic readings across works](../two-openings/links-plan.md) | [README.md](../two-openings/README.md) · [arabic.md](../two-openings/arabic.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [links.py](../two-openings/links.py) |
+| [Three short searches for an unfamiliar passage](../two-openings/parallel-plan.md) | [README.md](../two-openings/README.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) |
+| [Does a Persian reference carry forward?](../two-openings/persian-plan.md) | [persian.md](../two-openings/persian.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) |
+| [Two ways to mark a word exactly by weight](../two-openings/scales-plan.md) | [README.md](../two-openings/README.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) · [scales.py](../two-openings/scales.py) |
+| [How much can a variant repair?](../two-openings/witness-plan.md) | [witnesses.md](../two-openings/witnesses.md) | [308](../test-register.md#which-joins-change-what-a-passage-says) |
+
+## two-verses
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can we dispense with the exact chunks?](../two-verses/fuller-plan.md) | [README.md](../two-verses/README.md) | [286](../test-register.md#two-separated-verses-appear-together-on-one-page) |
+| [Which two verses does the instruction mean?](../two-verses/plan.md) | [material.md](../page-directions/material.md) · [README.md](../two-verses/README.md) · [assignment.md](../two-verses/placement/assignment.md) | [286](../test-register.md#two-separated-verses-appear-together-on-one-page) |
+
+## unbroken-steps
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Read the openings without a language ranking](../unbroken-steps/plan.md) | [alternatives.md](../sector-initials/alternatives.md) · [README.md](../unbroken-steps/README.md) | [284](../test-register.md#every-opening-with-room-for-six-more-words) |
+| [Second reading and continuation rules](../unbroken-steps/second-plan.md) | [README.md](../unbroken-steps/README.md) | [284](../test-register.md#every-opening-with-room-for-six-more-words) · [second.py](../unbroken-steps/second.py) |
+
 ## unfinished-verses
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Looking beyond the quotation marks](../unfinished-verses/garden-plan.md) | [README.md](../unfinished-verses/README.md) | [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) · [garden.json](../unfinished-verses/garden.json) · [garden.py](../unfinished-verses/garden.py) |
 | [Does the continuation of a broken-off quotation supply specific words later?](../unfinished-verses/plan.md) | [README.md](../unfinished-verses/README.md) · [rules.md](../unfinished-verses/rules.md) | [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) |
+
+## unnamed-role
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Who or what is left unnamed?](../unnamed-role/plan.md) | — | — |
+
+## unseen-joins
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Would we recognize a sentence if none of its joins were familiar?](../unseen-joins/protocol.md) | — | — |
+
+## value-followers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [If two different markers have the same number, can we read across them?](../value-followers/coverage-plan.md) | [README.md](../value-followers/README.md) · [long.md](../value-followers/long.md) | [coverage.py](../value-followers/coverage.py) |
+| [Is there a preferred direction to the new joins?](../value-followers/direction-plan.md) | [README.md](../value-followers/README.md) · [coverage-sensitivity.md](../value-followers/coverage-sensitivity.md) | [direction.py](../value-followers/direction.py) |
+| [Can a reading survive the next three words?](../value-followers/long-plan.md) | [README.md](../value-followers/README.md) · [long.md](../value-followers/long.md) | [long.py](../value-followers/long.py) |
+| [Second score, same choices](../value-followers/replicate-plan.md) | [README.md](../value-followers/README.md) | — |
 
 ## value-pointers
 
@@ -1672,6 +2499,22 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Do the word endings work away from an explicit address?](../voice-order/transfer-plan.md) | [README.md](../voice-order/README.md) | [136](../test-register.md#word-endings-and-the-four-literary-modes) · [transfer.json](../voice-order/transfer.json) · [transfer.py](../voice-order/transfer.py) |
 | [Can paragraph endings locate the onset of an address to God inside one Tablet?](../voice-order/transition-plan.md) | [README.md](../voice-order/README.md) | [136](../test-register.md#word-endings-and-the-four-literary-modes) · [transition.py](../voice-order/transition.py) |
 | [Does the last pair separate without the supplied break?](../voice-order/unbroken-plan.md) | [README.md](../voice-order/README.md) | [136](../test-register.md#word-endings-and-the-four-literary-modes) · [unbroken.json](../voice-order/unbroken.json) · [unbroken.py](../voice-order/unbroken.py) |
+
+## voices-in-letters
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Read the whole statement](../voices-in-letters/dependency-plan.md) | [README.md](../voices-in-letters/README.md) | [dependency.py](../voices-in-letters/dependency.py) |
+| [Can an apparent join be read in a second place?](../voices-in-letters/echo-plan.md) | [README.md](../voices-in-letters/README.md) | — |
+| [Do words left out of two quotations meet in a third work?](../voices-in-letters/omissions-plan.md) | [readings.md](../voices-in-letters/readings.md) | [omissions.py](../voices-in-letters/omissions.py) |
+| [After the quotation ends, does it pick up in the next quotation?](../voices-in-letters/plan.md) | [README.md](../voices-in-letters/README.md) | — |
+| [Reading the shuffled lists](../voices-in-letters/scoring-plan.md) | [README.md](../voices-in-letters/README.md) | — |
+
+## waiting-word
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Can a word upstream be answered across a gap?](../waiting-word/protocol.md) | — | — |
 
 ## weekday
 
@@ -1729,6 +2572,53 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [How specific is 888 to these passages?](../when-four-hundred/specificity/plan.md) | — | — |
 
+## whole-letter-forms
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Reading undotted words in order: final plan](../whole-letter-forms/final-plan.md) | [design.md](../whole-letter-forms/design.md) · [intake.md](../whole-letter-forms/intake.md) | [final.py](../whole-letter-forms/final.py) |
+
+## witness-additions
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [What comes immediately before the eleven-line directions?](../witness-additions/before-table-plan.md) | [before-table.md](../witness-additions/before-table.md) | [305](../test-register.md#checking-the-words-on-the-page) |
+| [Can the ending of one saying follow another?](../witness-additions/boundary-plan.md) | [boundary.md](../witness-additions/boundary.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [Do the joins that survive behave differently from the ones that move?](../witness-additions/counsel-pairs-plan.md) | [counsel.md](../witness-additions/counsel.md) | [303](../test-register.md#short-tablets-and-moving-counsels) |
+| [Can an apparent long addition be an entire second order of the same counsel?](../witness-additions/counsel-plan.md) | [counsel.md](../witness-additions/counsel.md) | [303](../test-register.md#short-tablets-and-moving-counsels) · [counsel.py](../witness-additions/counsel.py) |
+| [Comparing the clause orders](../witness-additions/counsel-score-plan.md) | [counsel.md](../witness-additions/counsel.md) | [303](../test-register.md#short-tablets-and-moving-counsels) |
+| [A second sequence for the Daystar](../witness-additions/daystar-order-plan.md) | [daystar-followup.md](../witness-additions/daystar-followup.md) · [dervish.md](../witness-additions/dervish.md) | [304](../test-register.md#reading-between-recurring-lines) |
+| [Can a note at the edge be put back in the right sentence?](../witness-additions/dervish-plan.md) | [dervish.md](../witness-additions/dervish.md) | [304](../test-register.md#reading-between-recurring-lines) · [dervish.py](../witness-additions/dervish.py) |
+| [Score new wording without requiring it to occur anywhere else](../witness-additions/fluency-plan.md) | [words-in-order.md](../witness-additions/words-in-order.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) · [fluency.py](../witness-additions/fluency.py) |
+| [Can the two further quoted openings travel together?](../witness-additions/four-plan.md) | [quotations.md](../witness-additions/quotations.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) · [four.py](../witness-additions/four.py) |
+| [Are the large Arabic Hidden Words gaps a change of order?](../witness-additions/hidden-plan.md) | [hidden-words.md](../witness-additions/hidden-words.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) · [hidden.py](../witness-additions/hidden.py) |
+| [A prediction of the entire middle of another copy](../witness-additions/interior-plan.md) | — | — |
+| [The unfilled ranks in the Báb's commentary on há](../witness-additions/ladder-plan.md) | — | [ladder.md](../witness-additions/ladder.md) |
+| [An end because the outpouring never runs out?](../witness-additions/limits-plan.md) | [limits.md](../witness-additions/limits.md) | [305](../test-register.md#checking-the-words-on-the-page) · [limits.py](../witness-additions/limits.py) |
+| [Check the enumerations before moving on](../witness-additions/lists-plan.md) | [lists.md](../witness-additions/lists.md) | [306](../test-register.md#when-the-count-promises-another-item) |
+| [Is the apparently extra light already in the body?](../witness-additions/margin-plan.md) | [margin.md](../witness-additions/margin.md) | [305](../test-register.md#checking-the-words-on-the-page) |
+| [Does a second pure-heart opening imply the standard order?](../witness-additions/michigan-plan.md) | [hidden-words.md](../witness-additions/hidden-words.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [Does one cluster account for the word result?](../witness-additions/neighbors-plan.md) | [words-in-order.md](../witness-additions/words-in-order.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) · [neighbors.py](../witness-additions/neighbors.py) |
+| [Does the unseen alif enter the count?](../witness-additions/number-plan.md) | [series.md](../witness-additions/series.md) | [306](../test-register.md#when-the-count-promises-another-item) |
+| [What do the Persian line numbers actually introduce?](../witness-additions/numbered-lines-plan.md) | [persian.md](../witness-additions/persian.md) · [quotations.md](../witness-additions/quotations.md) · [words-in-order.md](../witness-additions/words-in-order.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [Which short addresses travel together?](../witness-additions/packet-plan.md) | [covenant.md](../witness-additions/covenant.md) · [packet.md](../witness-additions/packet.md) | [303](../test-register.md#short-tablets-and-moving-counsels) · [packet.py](../witness-additions/packet.py) |
+| [Does the order change on the Persian side too?](../witness-additions/persian-order-plan.md) | [persian.md](../witness-additions/persian.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [When two copies differ at both edges of a passage](../witness-additions/plan.md) | [README.md](../witness-additions/README.md) | — |
+| [When the last couplet moves](../witness-additions/poem-plan.md) | [poems.md](../witness-additions/poems.md) | [304](../test-register.md#reading-between-recurring-lines) |
+| [Locate what is absent from one of two texts without a third text](../witness-additions/refrain-plan.md) | [copyweights.md](../witness-additions/copyweights.md) · [refrains.md](../witness-additions/refrains.md) | [304](../test-register.md#reading-between-recurring-lines) |
+| [Can a copying skip explain a short reading exactly?](../witness-additions/repeated-ends-plan.md) | [short-copies.md](../witness-additions/short-copies.md) | [305](../test-register.md#checking-the-words-on-the-page) |
+| [When another Tablet actually names the book](../witness-additions/return-plan.md) | [quotations.md](../witness-additions/quotations.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [Triage of the 104 locations](../witness-additions/review-plan.md) | [README.md](../witness-additions/README.md) · [physical.md](../witness-additions/physical.md) | [305](../test-register.md#checking-the-words-on-the-page) · [review.csv](../witness-additions/review.csv) |
+| [Can the second place predict the sense?](../witness-additions/river-test-plan.md) | [rivers.md](../witness-additions/rivers.md) | [306](../test-register.md#when-the-count-promises-another-item) |
+| [Testing the short additions against the images](../witness-additions/short-copies-plan.md) | [README.md](../witness-additions/README.md) · [short-copies.md](../witness-additions/short-copies.md) | [305](../test-register.md#checking-the-words-on-the-page) |
+| [Do shorter sequences expose whole passages?](../witness-additions/short-refrains-plan.md) | [short-refrains.md](../witness-additions/short-refrains.md) | — |
+| [Which words does the alternative sequence contain?](../witness-additions/singular-plan.md) | — | — |
+| [Is the third seam real?](../witness-additions/third-gap-plan.md) | [hamd.md](../witness-additions/hamd.md) | [305](../test-register.md#checking-the-words-on-the-page) |
+| [Why did a catalogued Persian copy disappear?](../witness-additions/twice-plan.md) | [bare.md](../formula-readings/bare.md) · [persian.md](../witness-additions/persian.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) · [twice.py](../witness-additions/twice.py) |
+| [A different check on the eight](../witness-additions/two-lists-plan.md) | [series.md](../witness-additions/series.md) | [306](../test-register.md#when-the-count-promises-another-item) |
+| [Can a second quotation predict the words of address?](../witness-additions/vocatives-plan.md) | [persian.md](../witness-additions/persian.md) | [302](../test-register.md#the-two-languages-of-the-hidden-words) |
+| [Could the values simply be robust to spelling differences?](../witness-additions/weights-in-copies-plan.md) | [copyweights.md](../witness-additions/copyweights.md) · [refrains.md](../witness-additions/refrains.md) | [304](../test-register.md#reading-between-recurring-lines) |
+
 ## word-bags
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -1752,6 +2642,13 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Does the word just read point to the next word?](../word-steps/protocol.md) | [README.md](../word-steps/README.md) · [reproduce.md](../word-steps/reproduce.md) | [13](../test-register.md#using-the-current-word-to-choose-the-next-word) |
+
+## written-numbers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Read the number words from the actual tokens](../written-numbers/original-plan.md) | — | [original.py](../written-numbers/original.py) |
+| [Does the author's own written number choose the reading, read as a number?](../written-numbers/plan.md) | [reading.md](../shared-speech/reading.md) | — |
 
 ## year-words
 

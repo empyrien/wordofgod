@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>The words between · Empyrien research</title>
+<style>
+:root{--paper:#f6f4ee;--white:#fffefb;--ink:#172c2c;--quiet:#5b6563;--line:#d3d6cc;--accent:#105850;--fill:#d9eae0;--rust:#8c451d;--rf:#f8e6cd;--active:#f7fff8}
+*{box-sizing:border-box}
+body{font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);margin:0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+main{max-width:1060px;padding:0 clamp(16px,4vw,48px) 38px;margin:auto}
+header,footer,.lineup,.fields,.gradebar,nav,.stepbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+header,footer,.lineup{justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:9px;align-items:center}
+.brand svg{height:32px;width:32px;color:var(--accent)}
+.eyebrow,h3{margin:0;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600;color:var(--quiet)}
+h1,h2,.large{font:400 1.8rem/1.1 Georgia,serif;margin:0;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,7vw,4rem);margin:34px 0 10px}
+h2{font-size:clamp(1.55rem,4vw,2.1rem);margin:10px 0}
+p{margin:7px 0}
+p.intro{font:1.23rem/1.5 Georgia,serif;margin-bottom:25px;max-width:66ch}
+a{color:var(--accent);text-underline-offset:.22em}
+#two nav{margin:15px 0 20px}#meaning{margin:14px 0}#variant{max-width:480px}.fields{align-items:flex-end;gap:14px;margin:10px 0 17px}
+.fields label{display:grid;gap:5px;flex:1 1 220px;min-width:0}
+.fields select{width:100%;min-width:0;max-width:100%}
+button,select{font:inherit;font-weight:500;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:7px;padding:9px 13px;min-height:44px;cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+button[aria-pressed=true]{background:var(--accent);color:var(--active);border-color:var(--accent)}
+button:hover,select:hover{border-color:var(--accent)}
+nav,.stepbar{gap:6px}
+section{margin:24px 0}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3.45vw,32px);margin:17px 0}
+[dir=rtl]{font-family:"Noto Naskh Arabic",Geeza Pro,Amiri,serif;letter-spacing:normal}
+.quote{font-size:clamp(1.36rem,3vw,1.85rem);line-height:1.98;padding:12px 0;word-spacing:.1em}
+.excerpt{font-size:1.34rem;line-height:1.95;margin-top:16px}.fresh{color:var(--rust);text-decoration:underline;text-underline-offset:.32em;text-decoration-thickness:1px}
+.small,footer,.gradebar{font-size:.88rem;color:var(--quiet);line-height:1.55}
+.gradebar{border-top:1px solid var(--line);padding-top:14px;justify-content:space-between}
+.grade{font-weight:600;color:var(--ink)}
+.mono,td, .grade{font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+details{border-top:1px solid var(--line);padding:13px 0 0;margin-top:8px}
+summary{cursor:pointer;font-weight:500}
+.corpus{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.word{display:grid;align-content:center;text-align:center;gap:2px;min-width:38px;padding:4px 8px 7px;font-size:1.35rem;border-radius:7px;line-height:1.4;color:var(--quiet)}
+.word small{font:11px/1.1 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.kept{background:var(--fill);color:var(--accent)}
+.extra,.removed{background:var(--rf);color:var(--rust)}
+.legend{display:flex;align-items:center;gap:9px 18px;flex-wrap:wrap;font-size:.86rem;margin:12px 0 7px}
+.legend i{display:inline-block;width:.86rem;height:.86rem;margin-right:6px;vertical-align:-1px;border-radius:3px}
+.table{width:100%;border-collapse:collapse;text-align:left;font-size:.96rem;table-layout:fixed}
+.table th{color:var(--quiet);font-size:.81rem;font-weight:500}
+th,td{border-bottom:1px solid var(--line);padding:9px 4px}
+.table td[dir=rtl]{font-size:1.34rem}
+.table td:last-child,.table th:last-child{text-align:right;width:31%}
+.table th:first-child{width:21%}
+.table tr.highlight{color:var(--rust)}
+#where{padding-top:11px}
+#where label{display:flex;gap:5px 13px;flex-wrap:wrap;align-items:center}
+#where select{max-width:100%}
+#where a{margin-left:auto}
+.blockrow{display:grid;grid-template-columns:76px 1fr 124px;gap:9px;align-items:center;margin:16px 0}
+.wing{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:4px;height:24px;align-items:center}
+.tracks{display:grid;gap:4px}
+.wing span{height:9px;background:var(--line);border-radius:3px}
+.wing span.inner{height:13px;background:var(--quiet);opacity:.48}
+.wing span.caught{height:22px;background:var(--accent)}
+.wing span.tie{height:16px;background:var(--rust)}
+#cutWords span{margin-left:13px}
+#cutWords{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#cutWords span{font-size:1.4rem}
+footer{border-top:1px solid var(--line);margin-top:35px;padding-top:20px}
+@media(max-width:610px){header{align-items:flex-start;gap:17px}.grid{grid-template-columns:1fr}.blockrow{grid-template-columns:48px 1fr 79px;font-size:.83rem}.wing{gap:2px}th,td{padding:6px 1px}.table td{font-size:.85rem}.table td[dir=rtl]{font-size:1.13rem}.table th{font-size:.74rem}.fields{gap:8px}.stepbar button{font-size:.88rem}#where a{margin-left:0}.word{padding:4px}.corpus{gap:5px}}
+@media(prefers-color-scheme:dark){:root{--ink:#f1ede1;--quiet:#bbbfbb;--paper:#142020;--white:#1b2a29;--line:#405252;--accent:#a8ded1;--fill:#244538;--rust:#f5c495;--rf:#453327;--active:#10231f}}
+@media print{.stepbar,nav,button{display:none}.panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand eyebrow"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="18" cy="18" r="17"/><path d="M18 3 27 31 3 14 33 14 9 31Z"/><circle cx="18" cy="18" r="3"/></svg>Empyrien · Research</div>
+<nav aria-label="Experiments"><button type="button" id="book">Two texts</button><button type="button" id="flight">Birds of Paradise</button></nav>
+</header>
+<h1>The words between</h1>
+<p class="intro" id="intro"></p>
+<p class="small">Experimental selections · These readings are edits. The paired grades come from separate Claude calls. They still need human review.</p>
+<div id="two">
+<nav aria-label="Worked examples"><span class="eyebrow">Start here</span><button type="button" id="persian">The seven-letter run</button><button type="button" id="arabic">An Arabic greeting</button><button type="button" id="jac">The name Jacob</button></nav>
+<div class="fields">
+<label><b class="eyebrow">Experiment</b><select id="group"><option value="opening">Three spans · 191 edits</option><option value="five">Five spans · 64 edits</option><option value="rearranged">Five spans · 90 other orders</option></select></label>
+<label><b class="eyebrow">Passage</b><select id="item"></select></label>
+</div>
+<div class="stepbar" id="actions" aria-label="Length and comparison"></div>
+<p class="small">“3 more” and “6 more” add groups of words to the opening. A pass requires two grades of 3.</p>
+</div>
+<div id="one" hidden>
+<div id="rows" class="mono"></div>
+<div class="stepbar" id="extent" aria-label="Blocks to read"></div>
+</div>
+<section class="panel">
+<div class="lineup"><h3 id="label"></h3><a class="small mono" id="target" target="_blank" rel="noreferrer"></a></div>
+<div aria-live="polite" aria-atomic="true"><div class="quote" dir="rtl" id="passage"></div>
+<div class="gradebar"><span class="grade" id="verdict"></span><span id="readingid" class="mono"></span></div></div>
+<p class="small" id="why"></p>
+<p id="repeat" class="small" hidden></p>
+<p id="meaning"></p>
+<details id="original" open><summary>Word positions in the original</summary>
+<div id="legend" class="legend"></div><div id="stream" class="corpus" dir="rtl"></div></details>
+</section>
+<div id="address">
+<h2 id="match"></h2><p id="counter"></p>
+<div id="where"><label><span class="small">Source in the Báb’s Writings</span><select id="site"></select><a target="_blank" rel="noreferrer" id="source">Open record ↗</a></label></div>
+<section class="panel"><table class="table" aria-label="Numbers required for each phrase"><thead><tr>
+<th>Word</th><th>Abjad</th><th>Skip</th><th>Keep</th><th>Positions</th></tr></thead><tbody id="math"></tbody></table>
+<p class="small" id="arithmetic"></p>
+<details id="pairproof">
+<summary>How often would this opening match?</summary>
+<p>Keep each pair of neighboring words in the Báb’s text equally frequent. For every occurrence of the same middle word in a work, exchange only the neighbors on its right. We count three-word windows and never require the exchanges to form a readable book.</p>
+<p id="chancefact" aria-live="polite"></p>
+<p class="small" id="pairother"></p><a class="small" id="pairlink" target="_blank" rel="noreferrer"></a>
+<p class="small">This concerns the first three instructions only. It does not measure the chance of finding a hidden message. Of 63 readable edits that matched, 39 had to match under this particular comparison.</p>
+</details></section>
+<section id="jacob" hidden>
+<h2>What happened to the word “to”?</h2>
+<p>In the original, the “to” is joined to Abraham’s name. The selection leaves out that word and the name Isaac, then goes straight from “I appeared” to “Jacob.” Both first readings supplied “to” in English. A familiar story can help a reader bridge a gap.</p>
+<div class="fields">
+<label><b class="eyebrow">Compare both editions</b><select id="comparejac"><option value="main">Numerical selection</option><option value="prose">Unbroken prose</option></select></label>
+<label><b class="eyebrow">Length</b><select id="jacsize"><option value="5">24 words</option><option value="8">42 words</option><option value="11">54 words</option></select></label>
+</div>
+<div class="grid" aria-live="polite">
+<section class="panel"><h3>Inventory</h3><div id="inv" dir="rtl" lang="ar" class="excerpt"></div><p class="small" id="invscores"></p></section>
+<section class="panel"><h3>Reference Library</h3><div id="brl" dir="rtl" lang="ar" class="excerpt"></div><p class="small" id="brlscores"></p></section>
+</div>
+<p id="jacnote"></p>
+<p><strong>A check on the readers.</strong> The stricter test accepted only one of six unbroken excerpts. Switch to “Unbroken prose” at 54 words. Two objections, to <bdi dir="rtl" lang="ar">کنت وحده</bdi> and <bdi dir="rtl" lang="ar">فلم عرّفت</bdi>, concern words that already stand together in the original.</p>
+<p>The seventh step skips words 63–69. In both editions those words include <bdi dir="rtl" lang="ar">رمز جمالی</bdi>. Stephen Lambden uses “cipher” in translating this passage about a concealed Name. Our selection passes right over the phrase.</p>
+<p class="small"><a href="https://hurqalya.ucmerced.edu/node/465/" target="_blank" rel="noreferrer">Lambden’s translation ↗</a> · <a href="https://www.h-net.org/~bahai/diglib/Periodicals/BahaiStudiesBulletin/BSB.pdf#page=597" target="_blank" rel="noreferrer">Handwritten page 48 ↗</a> · <a href="https://bahainafeza.wordpress.com/wp-content/uploads/2010/06/maedat-asmae-4.pdf#page=41" target="_blank" rel="noreferrer">Printed page 41 ↗</a></p>
+<p class="small">These additional readings asked whether each verb has what it needs. See the <a href="https://www.bahai.org/r/998154401" target="_blank" rel="noreferrer">Library edition ↗</a> and <a href="https://www.biblegateway.com/passage/?search=Exodus%206%3A2-3&amp;version=KJV" target="_blank" rel="noreferrer">Exodus 6 ↗</a>.</p>
+</section>
+<section id="seven" hidden>
+<h2>Does the order matter?</h2>
+<p>After the opening, each source word keeps seven words. Only the number skipped changes. In a second reading we kept the two endpoints fixed and tried every order of skips inside each group of three.</p>
+<div class="fields"><label><span class="eyebrow">Skips after the opening</span><select id="variant"></select></label></div>
+<div class="panel" aria-live="polite" aria-atomic="true">
+<div class="quote" id="example" dir="rtl" lang="fa"></div>
+<div class="gradebar"><span id="ordergrade" class="grade"></span><span id="changes"></span></div>
+</div>
+<p>The two Claude assessments gave top marks to all three short versions. None of the eighteen longer versions earned two top marks. Simply keeping the next 42 consecutive words after the opening passed.</p>
+<h2>Where the sense changes</h2>
+<div class="grid">
+<section class="panel"><h3>Original · words 61–68</h3>
+<div id="clause" class="quote" dir="rtl" lang="fa"></div>
+<p>Strife and contention have never been, and will never be, approved.</p></section>
+<section class="panel"><h3>Selected · words 61 and 68</h3>
+<div id="broken" class="quote" dir="rtl" lang="fa"></div>
+<p>“There was strife.” The words that reject it are gone.</p></section>
+</div>
+<p class="small">Working glosses. See the full <a target="_blank" rel="noreferrer" href="https://www.bahai.org/r/443861267">Library passage ↗</a>.</p>
+<details>
+<summary>Try the identical skips in four other paragraphs</summary>
+<p>Compare the same number of words in the same paragraph, beginning in the same place. The selection was graded separately from the continuous passage.</p>
+<div class="fields">
+<label><span class="eyebrow">BH00199</span><select id="transferline"></select></label>
+<label><span class="eyebrow">Length</span><select id="transfersize"><option value="short">38 words</option><option value="long">59 words</option></select></label>
+</div>
+<div class="grid" aria-live="polite" aria-atomic="true">
+<section class="panel"><h3>Numerical selection</h3><div id="selection" class="excerpt" dir="rtl" lang="fa"></div><p id="selscore" class="small"></p></section>
+<section class="panel"><h3>Consecutive prose</h3><div id="reference" class="excerpt" dir="rtl" lang="fa"></div><p id="proscore" class="small"></p></section>
+</div><a id="trsource" target="_blank" rel="noreferrer">Read the whole paragraph ↗</a>
+</details>
+</section>
+</div>
+<div id="notes" hidden>
+<h2>What did we take out?</h2>
+<div id="cutWords" dir="rtl" lang="ar"></div>
+<p id="boundary"></p>
+<p class="small">The published Library text runs across a paragraph break in the inventory. The fourth row depends on counting across it. Another electronic edition changes the word boundaries and loses the unique cut in block three.</p>
+<p><a href="https://www.bahai.org/r/409395414" target="_blank" rel="noreferrer">Read the original</a> · <a href="https://oceanoflights.org/bahaullah-st-105-ar/" target="_blank" rel="noreferrer">Compare the other division</a></p>
+<section>
+<h2>What if we move just one cut?</h2>
+<p>Keep the first two cuts where they are. For the birds, five positions are possible in the third group of nineteen. Compare each one with the same passage before that cut. Four remain readable. Three change a grammatical relationship.</p>
+<div class="fields">
+<label><b class="eyebrow">Passage</b><select id="place"></select></label>
+<label><b class="eyebrow">First word removed in group 3</b><select id="cut"></select></label>
+</div>
+<div class="panel" aria-live="polite">
+<div class="lineup"><h3 id="cuttype"></h3><a id="cutlink" class="small" target="_blank" rel="noreferrer"></a></div>
+<div class="excerpt" dir="rtl" id="localized"></div>
+<p id="cutdescription"></p>
+<div class="excerpt" dir="rtl" id="shifted"></div>
+<p class="gradebar" id="newrelationship"></p>
+</div>
+<details><summary>Read the whole selection with this cut</summary><div id="shiftedall" class="excerpt" dir="rtl"></div></details>
+<p class="small">The first line highlights what gets removed. Both lines show the same part of the same paragraph. Two calls assessed readability and two others separately checked meaning. The five examples had already passed a reading test before this comparison.</p>
+</section>
+</div>
+<details id="fold">
+<summary>How can a scrambled reading also make sense?</summary>
+<h2>Across the page</h2>
+<p>In a separate test Claude chose three Arabic words from the first half of a paragraph of the Lawḥ-i-Burhán. We took the words at exactly the same positions in the second half. The two halves exclude five words at each edge and any lone middle word.</p>
+<div class="fields">
+<label><b class="eyebrow">Paragraph</b><select id="folditem"></select></label>
+<label><b class="eyebrow">Order</b><select id="foldmode">
+<option value="main">Same positions</option><option value="random">Same six words scrambled</option>
+<option value="other">Reflected positions</option><option value="minus">One place earlier</option><option value="plus">One place later</option><option value="prose">Unbroken prose</option>
+</select></label>
+</div>
+<p class="small" id="foldexample">In paragraph 5, switch between the parallel and scrambled orders. Both pairs of readers accepted a short thought about casting something behind oneself. They disagree on how the words relate.</p>
+<div class="panel" aria-live="polite">
+<div class="lineup"><h3>Six words</h3><a id="foldlink" target="_blank" rel="noreferrer"></a></div>
+<div class="quote" id="foldtext" dir="rtl" lang="ar"></div>
+<div class="gradebar"><span id="folddetail" class="mono"></span><span id="foldgrades" class="grade"></span></div>
+<div id="foldextend"><hr>
+<h3>Extended reading</h3><div class="quote" id="foldnext" dir="rtl" lang="ar"></div><span id="foldmore" class="small"></span>
+</div>
+</div>
+<p class="small">The extension adds six words from the next eligible paragraph in the same order. The unbroken comparison continues where its first six ended. No new wording was supplied.</p>
+</details>
+<details><summary>Reading standard and sources</summary>
+<p>This local guide shows public Arabic and Persian excerpts from the Partial Inventory. The Arabic and Persian labels are automated estimates. The guide shows every opening in the two-text studies, selected continuations and three detailed comparisons. The selections are experimental edits. Do not quote them as scripture.</p>
+<p>Each pair of ratings came from two masked calls of the same Claude model. Three means a defensible reading throughout. Two means a promising stretch with an unresolved join. One means fragments or a formula. Zero means no connected reading. Both calls reported the same model. The CLI also warned that the model name was unrecognized. Earlier calls could see a task label in their working directory. The 90 supported orders and their controls were repeated in neutral folders. No model score is independent human verification.</p>
+<p>Even agreement on a coherent reading leaves the question of meaning open. Compare the complete original and the altered references. Seek independent human judgments before interpreting a discovery.</p>
+</details>
+<footer><span>Word of God · Position studies · Local reading copy</span><a href="https://github.com/empyrien/wordofgod/pull/20" target="_blank" rel="noreferrer">Methods and data ↗</a></footer>
+</main>
+<script type="application/json" id="archive">DATA_GOES_HERE</script>
+<script>
+"use strict";
+const by = (id) => document.getElementById(id);
+const data = JSON.parse(by("archive").textContent);
+const put = (id, v) => {
+  by(id).textContent = v;
+};
+function element(name, value, cls) {
+  const el = document.createElement(name);
+  if (value !== undefined) el.textContent = value;
+  if (cls) el.className = cls;
+  return el;
+}
+function sourceURL(pin, j) {
+  return "https://portlandiator.github.io/PI_browser/?id=" + pin + "&paragraph=" + j + "&lang=original";
+}
+function pick(id, entries, v, action) {
+  const host = by(id);
+  host.replaceChildren();
+  for (const [x, label] of entries) {
+    const b = element("button", label);
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(x === v));
+    b.onclick = () => {
+      action(x);
+      host.children[entries.findIndex((z) => z[0] === x)]?.focus({ preventScroll: true });
+    };
+    host.append(b);
+  }
+}
+function option(id, label, value) {
+  const o = element("option", label);
+  o.value = value;
+  by(id).append(o);
+}
+const names = { opening: "Opening", short: "3 more", long: "6 more", other: "Other order" };
+let group = "opening",
+  id = "T01-2",
+  mode = "opening",
+  bird = false,
+  limit = 3,
+  rec,
+  shown;
+function evidence(words, indices, grade, language, early, stop, kind) {
+  const text = by("passage"),
+    context = by("stream"),
+    legend = by("legend");
+  text.replaceChildren();
+  context.replaceChildren();
+  legend.replaceChildren();
+  text.lang = language;
+  context.lang = language;
+  const selected = new Set(indices);
+  words.slice(0, stop).forEach((word, i) => {
+    const k = i + 1,
+      include = selected.has(k),
+      late = k > early;
+    const w = element(
+      "span",
+      undefined,
+      "word " + (kind === "cut" ? (include ? "" : "removed") : include ? (late ? "extra" : "kept") : ""),
+    );
+    const number = element("small", k);
+    number.dir = "ltr";
+    w.append(number, element("span", word));
+    context.append(w);
+    if (include) text.append(element("span", word + " ", late ? "fresh" : ""));
+  });
+  const labels =
+    kind === "cut"
+      ? [["removed", "Words removed"]]
+      : [
+          ["kept", "Opening"],
+          ["extra", "Newly selected words"],
+        ];
+  for (const [style, label] of labels) {
+    if (style === "extra" && !indices.some((n) => n > early)) continue;
+    const item = element("span");
+    item.append(element("i", undefined, style), label);
+    legend.append(item);
+  }
+  put(
+    "verdict",
+    grade ? "Claude grades   " + grade[0] + "/3  ·  " + grade[1] + "/3" : "Assessment pending",
+  );
+  put("readingid", indices.length + " retained words" + (grade ? "   ·   " + grade[2] : ""));
+}
+function numericTable() {
+  const ix = Number(by("site").value) || 0,
+    entry = shown.addresses[ix],
+    table = by("math");
+  table.replaceChildren();
+  let count = 0;
+  if (entry) by("source").href = sourceURL(entry[0], entry[1]);
+  shown.steps.forEach(([gap, n], j) => {
+    const part = entry && entry[3][j];
+    const row = element("tr", undefined, j >= rec.rows[0].steps.length ? "highlight" : "");
+    const lo = count + gap + 1;
+    count = lo + n - 1;
+    const fields = [
+      part ? part[0] : "–",
+      part ? part[1].toLocaleString("en-US") : "–",
+      gap,
+      n,
+      n === 1 ? String(lo) : lo + "–" + count,
+    ];
+    fields.forEach((value, z) => {
+      const cell = element("td", value);
+      if (z === 0) {
+        cell.dir = "rtl";
+        cell.lang = "ar";
+      }
+      row.append(cell);
+    });
+    table.append(row);
+  });
+  put(
+    "arithmetic",
+    entry
+      ? "Add a word’s written abjad values. Sum the digits repeatedly until one digit remains. Skip that many words. Keep one word for each normalized letter. Begin the next count where the last one ended."
+      : "The required skips and lengths are exact. No source supplied all of them in this order.",
+  );
+}
+function compareTransfer() {
+  const i = by("transferline").value,
+    x = data.transfer[i];
+  by("trsource").href = sourceURL("BH00199", i);
+  for (const [mode, target, grade] of [
+    ["main", "selection", "selscore"],
+    ["prose", "reference", "proscore"],
+  ]) {
+    const r = x.rows[by("transfersize").value + mode];
+    put(target, r.indices.map((n) => x.words[n - 1]).join(" "));
+    put(grade, "Claude grades   " + r.grade[0] + "/3  ·  " + r.grade[1] + "/3   (" + r.grade[2] + ")");
+  }
+}
+for (const n of [27, 28, 29, 18, 21])
+  option("transferline", "Paragraph " + n + (n === 27 ? " · original test" : ""), String(n));
+by("transferline").value = "27";
+by("transfersize").value = "short";
+by("transferline").onchange = compareTransfer;
+by("transfersize").onchange = compareTransfer;
+compareTransfer();
+const clause = data.library.T23.words.slice(60, 68);
+put("clause", clause.join(" "));
+put("broken", clause[0] + " " + clause[7]);
+function orderView() {
+  const chosen = data.orders[Number(by("variant").value)];
+  const original = data.orders.find((x) => x.section === chosen.section && x.natural);
+  const words = data.library.T23.words;
+  const from = new Set(original.indices),
+    content = by("example");
+  content.replaceChildren();
+  let different = 0;
+  for (const n of chosen.indices) {
+    if (!from.has(n)) different++;
+    content.append(element("span", words[n - 1] + " ", from.has(n) ? "" : "fresh"));
+  }
+  const g = chosen.grade;
+  put("ordergrade", g ? "Claude grades   " + g[0] + "/3  ·  " + g[1] + "/3" : "Assessment pending");
+  put("changes", chosen.natural ? "Original order" : different + " replacements underlined");
+}
+data.orders.forEach((r, k) =>
+  option(
+    "variant",
+    (r.section === "sevenopen" ? "38 words" : "59 words") +
+      "  ·  " +
+      r.gaps.slice(0, 3).join(" ") +
+      (r.gaps.length === 6 ? " / " + r.gaps.slice(3).join(" ") : "") +
+      (r.natural ? "  ·  source" : ""),
+    k,
+  ),
+);
+by("variant").onchange = orderView;
+const headlines = {
+  BH00084: "Birds of Paradise",
+  BH00941: "The Command",
+  AB05622: "A friend’s joy",
+  AB12111: "Shelter",
+  AB12800: "The shop",
+};
+const placedReadings = {
+  BH00084: {
+    6: "The references to heaven and earth drop out. The two readings differ on how much the sense changes.",
+    7: "Originally the assembly rejoices in the bounty. With these five words gone, it can rejoice in the people whom the bounty encompasses.",
+    8: "Two prepositions are left next to each other. Neither assessment accepted this reading.",
+    9: "The heavenly assembly can now explain who is in the heavens. The verb of rejoicing has disappeared.",
+    10: "The assembly can become another place reached by the bounty. This reading also loses the verb of rejoicing.",
+  },
+  BH00941: {
+    8: "The command is now that of the one to whom the matter returns.",
+    10: "The Command can be read as a further object of creation. Originally it returns to God. A clause with no explicit verb is also possible.",
+    12: "The Day of Reckoning itself now belongs to Him.",
+  },
+  AB05622: { 12: "The friend who gives comfort can now also be the one who feels the joy." },
+  AB12111: { 8: "A divine attribute has become the predicate, as if to say “Thou art Beneficence.”" },
+  AB12800: {
+    9: "The partners seem to gather up the shop itself. The original says they pooled copper in that shop. A grammatical relationship can still make little practical sense.",
+  },
+};
+function showPlace() {
+  const pin = by("place").value,
+    story = data.placement[pin];
+  const r = story.cases.find((x) => x.start === Number(by("cut").value));
+  const lang = pin === "AB05622" || pin === "AB12800" ? "fa" : "ar";
+  const n = r.pos,
+    end = n + r.width;
+  const first = n - (r.start - 1),
+    last = first + 19;
+  const part = story.words,
+    all = part.slice(0, n).concat(part.slice(end));
+  const host = by("localized");
+  host.replaceChildren();
+  for (const [k, w] of part.entries()) {
+    if (k < first || k >= last) continue;
+    const node = element(
+      k >= n && k < end ? "mark" : "span",
+      w + " ",
+      k >= n && k < end ? "removed" : "",
+    );
+    host.append(node);
+  }
+  for (const k of ["localized", "shifted", "shiftedall"]) by(k).lang = lang;
+  put("shifted", all.slice(first, last - r.width).join(" "));
+  put("shiftedall", all.join(" "));
+  put(
+    "cuttype",
+    (r.chosen ? "Numerical choice" : "Comparison") +
+      " · " +
+      r.width +
+      " words · sum " +
+      r.amount.toLocaleString("en-US"),
+  );
+  by("cutlink").href = sourceURL(pin, story.paragraph);
+  put("cutlink", pin + " ¶" + story.paragraph + " ↗");
+  const [a, b, c, d] = r.grades,
+    number = story.cases.filter((x) => x.passed).length;
+  const senses = ["a break", "the same relationship", "a change in scope", "a new relationship"];
+  const verdict =
+    c === d
+      ? "Both heard " + senses[c] + "."
+      : "The readings differ between " + senses[c] + " and " + senses[d] + ".";
+  put("cutdescription", placedReadings[pin][r.start] || verdict);
+  put(
+    "newrelationship",
+    "Readability " +
+      a +
+      "/3 and " +
+      b +
+      "/3 · " +
+      (c === 3 && d === 3 ? "Both reported a new relationship." : "No agreement on a new relationship.") +
+      " " +
+      number +
+      " of " +
+      story.cases.length +
+      " placements passed both tests.",
+  );
+}
+function listPlaces() {
+  const story = data.placement[by("place").value];
+  by("cut").replaceChildren();
+  for (const row of story.cases)
+    option("cut", "Word " + row.start + (row.chosen ? " · numerical choice" : ""), String(row.start));
+  by("cut").value = String(story.cases.find((r) => r.chosen).start);
+  showPlace();
+}
+for (const k of Object.keys(headlines)) option("place", headlines[k] + " · " + k, k);
+by("place").value = "BH00084";
+by("place").onchange = listPlaces;
+by("cut").onchange = showPlace;
+listPlaces();
+function showJacob() {
+  const length = by("jacsize").value,
+    how = by("comparejac").value;
+  const texts = data.jacob[length + how];
+  for (const [k, m] of [
+    ["inv", "inventory"],
+    ["brl", "library"],
+  ]) {
+    const { scores, words, positions } = texts[m],
+      field = by(k);
+    field.replaceChildren();
+    for (const [j, w] of words.entries()) {
+      const n = positions[j],
+        shade =
+          how === "main"
+            ? [30, 35, 46].includes(n)
+            : [8, 9, 31, 35, 40, 41, ...(m === "brl" ? [45, 46] : [46, 47])].includes(n);
+      field.append(element(shade ? "mark" : "span", w + " ", shade ? "kept" : ""));
+    }
+    put(
+      k + "scores",
+      scores.length ? "Closer reading   " + scores.join("/3  ·  ") + "/3" : "Awaiting comparison",
+    );
+  }
+  put(
+    "jacnote",
+    how === "main"
+      ? "The Library prints two words together at 40. The negation is now word 45. Our last opening span begins at 46 in both editions, so only the inventory keeps it."
+      : length === "5"
+        ? "Each excerpt starts at word 3. Both contain the same change of person. The names occur a few words beyond this length."
+        : "In the continuous text Abraham’s name carries the preposition that also governs Isaac and Jacob.",
+  );
+}
+by("comparejac").onchange = showJacob;
+by("jacsize").onchange = showJacob;
+
+function view() {
+  rec = data.stories.find((x) => x.item === id);
+  const book = data.library[rec.book],
+    steps = rec.rows[0].steps;
+  const buttons = rec.rows
+    .slice()
+    .sort((a, b) => Object.keys(names).indexOf(a.mode) - Object.keys(names).indexOf(b.mode));
+  shown = rec.rows.find((x) => x.mode === mode) || rec.rows[0];
+  mode = shown.mode;
+  pick(
+    "actions",
+    buttons.map((r) => [r.mode, names[r.mode]]),
+    mode,
+    (m) => {
+      mode = m;
+      view();
+    },
+  );
+  const extension = ["long", "short"].includes(mode);
+  let n = 0,
+    indices = [];
+  for (const [skip, take] of shown.steps) {
+    n += skip;
+    for (let j = 0; j < take; j++) indices.push(++n);
+  }
+  const last = steps.reduce((v, z) => v + z[0] + z[1], 0);
+  evidence(book.words, indices, shown.grade, book.language, last, Math.max(book.visible, n), "route");
+  by("target").href = sourceURL(book.pin, book.paragraph);
+  put("target", book.pin + " ¶" + book.paragraph + " ↗");
+  put(
+    "label",
+    mode === "other"
+      ? "Comparison order"
+      : extension
+        ? "Reading continued by numbers"
+        : rec.parent
+          ? "Order selected by numbers"
+          : "Edited opening",
+  );
+  const available = rec.rows.length > 2;
+  const reason = rec.chosen
+    ? available
+      ? "The continuation uses the address chosen before reading."
+      : "The chosen source paragraph ran out before the next three instructions."
+    : "No continuation was selected under the study rules.";
+  const note = extension
+    ? indices.filter((x) => x > book.visible).length +
+      " selected words fall beyond the " +
+      book.visible +
+      " originally shown to the editor. Underlining marks every word added after the opening."
+    : mode === "other"
+      ? "A different order of the same gap lengths and span lengths reaches the same endpoint."
+      : rec.parent
+        ? "These five gaps and five lengths came from " +
+          rec.parent +
+          ". Their order comes from the Báb’s text. " +
+          reason
+        : reason;
+  put("why", note);
+  const again = shown.grade && data.repeated[shown.grade[2]];
+  by("repeat").hidden = !again;
+  if (again)
+    put(
+      "repeat",
+      "Fresh readings in neutral directories   " +
+        again.join("/3  ·  ") +
+        "/3. The first grades above determine continuation.",
+    );
+  const featured = id === "T23-1";
+  const jac = id === "R05-03";
+  by("jac").setAttribute("aria-pressed", String(jac));
+  by("jacob").hidden = !jac || mode === "other";
+  if (jac) {
+    by("jacsize").value = String(shown.steps.length);
+    by("comparejac").value = "main";
+    showJacob();
+  }
+  by("seven").hidden = !featured;
+  by("persian").setAttribute("aria-pressed", String(featured));
+  by("arabic").setAttribute("aria-pressed", String(id === "T01-2"));
+  let gloss = "";
+  if (featured) {
+    if (mode === "opening")
+      gloss =
+        "In outline, they should see everything as passing and God as abiding. The editor chose these 17 words, joining “all” to an object marker. In the original all see themselves as passing. The next steps come from a run of words in the Báb’s Arabic text.";
+    if (mode === "short")
+      gloss =
+        "The reading moves from seeing the transience of things to service and guiding others. These ideas already occur in the source. The last word means “strife.” Select “6 more” to see what becomes of it.";
+    if (mode === "long")
+      gloss =
+        "After “strife” the rule drops words 62–67, including the rejection of contention. It leaves a broken condition later on. Read the unselected words below to see what changed.";
+    if (mode === "other")
+      gloss =
+        "This comparison changes the opening itself. Further down you can hold it fixed and vary only what comes after it.";
+    by("variant").value = String(
+      data.orders.findIndex(
+        (x) => x.natural && x.section === (mode === "long" ? "sevenfull" : "sevenopen"),
+      ),
+    );
+    orderView();
+  } else if (jac) {
+    gloss = {
+      opening:
+        "A numerical match kept the five lengths and gaps of an earlier edit. It changed their order. Jacob remains, but the preposition before the names is gone.",
+      short:
+        "The first two calls accepted 42 words, including two consecutive conjunctions. Compare the editions below. The next step tests whether the reading lasts.",
+      long: "Both assessments found a break after extending the same reading to 54 words. Notice the repeated conjunctions and the final phrase.",
+      other:
+        "This alternative shares the same number of positions and new joins with the original edit. It has no numerical source.",
+    }[mode];
+  } else if (id === "T01-2" && mode === "opening") {
+    gloss =
+      "Four locations give the exact skips and lengths of this greeting. All 35 other orders also have matches. The numbers alone would never single out the editor’s choice.";
+  }
+  put("meaning", gloss);
+  by("meaning").hidden = !gloss;
+  const amount = shown.addresses.length;
+  put(
+    "match",
+    extension
+      ? "Following the selected address"
+      : amount
+        ? amount + " exact source " + (amount === 1 ? "location" : "locations")
+        : "No exact source location",
+  );
+  put(
+    "counter",
+    mode === "other"
+      ? "This is the comparison fixed for this reading."
+      : extension
+        ? "The new rows follow consecutive source words in their original order. No new choices were offered to the editor."
+        : rec.others.toLocaleString("en-US") +
+          " of " +
+          rec.possible.toLocaleString("en-US") +
+          " other orders of these amounts also occur. " +
+          (rec.chosen ? "The first location below was selected by a fixed draw." : ""),
+  );
+  showPair();
+  by("where").hidden = !amount;
+  by("site").replaceChildren();
+  shown.addresses.forEach(([pin, p, start], k) => option("site", pin + " ¶" + p + " · word " + start, k));
+  if (amount) by("site").value = "0";
+  numericTable();
+}
+function showPair() {
+  const stat = data.opportunities[id + (mode === "other" ? "-alt" : "")];
+  by("pairproof").hidden = !stat;
+  if (!stat) return;
+  const prob =
+    stat.chance === 0
+      ? "0%"
+      : stat.chance < 0.0001
+        ? "less than 0.01%"
+        : stat.chance > 0.99999
+          ? "over 99.999%"
+          : (stat.chance * 100).toFixed(3) + "%";
+  by("pairlink").hidden = !stat.forced;
+  if (stat.forced) {
+    const claim =
+      stat.n === 1
+        ? "The middle word appears only once in an eligible window of this work. Its neighbors cannot move."
+        : "Among " +
+          stat.n +
+          " such windows in one work, " +
+          stat.left +
+          " have the required left value and " +
+          stat.right +
+          " have the required right value. The two sets have to overlap.";
+    put("chancefact", "A match is guaranteed somewhere under these exchanges. " + claim);
+    put("pairlink", "See why at " + stat.pin + " ¶" + stat.paragraph + " · word " + stat.start + " ↗");
+    by("pairlink").href = sourceURL(stat.pin, stat.paragraph);
+  } else {
+    put(
+      "chancefact",
+      "Under these exchanges, the chance that this order occurs somewhere is " +
+        prob +
+        "." +
+        (stat.hits ? " It occurs in the actual text." : " It has no match in the actual text."),
+    );
+  }
+  put(
+    "pairother",
+    stat.forced_others +
+      " of " +
+      stat.others +
+      " other orders are guaranteed to occur somewhere. A guaranteed match can be at a different location from the drawn one.",
+  );
+}
+function list(prefer) {
+  const entries = data.stories.filter((r) => r.group === group);
+  by("item").replaceChildren();
+  for (const x of entries) {
+    const book = data.library[x.book];
+    option(
+      "item",
+      x.item +
+        " · " +
+        (book.language === "fa" ? "Persian" : "Arabic") +
+        " · " +
+        book.pin +
+        (x.chosen ? " · drawn" : ""),
+      x.item,
+    );
+  }
+  id = entries.some((x) => x.item === prefer) ? prefer : entries[0].item;
+  by("item").value = id;
+  mode = "opening";
+  view();
+}
+function birds() {
+  const host = by("rows"),
+    parts = by("cutWords");
+  host.replaceChildren();
+  parts.replaceChildren();
+  const all = [],
+    pos = [];
+  for (const [j, block] of data.blocks.entries()) {
+    const row = element("div", undefined, "blockrow");
+    row.append(element("span", block.start + 1 + "–" + (block.start + 19)));
+    const tracks = element("div", undefined, "tracks");
+    for (const [a, b, v] of block.choices) {
+      const lane = element("div", undefined, "wing");
+      for (let k = 0; k < 19; k++)
+        lane.append(
+          element(
+            "span",
+            undefined,
+            k >= a && k < b ? (j === 4 ? "tie" : "caught") : k >= 5 && k < 14 ? "inner" : "",
+          ),
+        );
+      lane.setAttribute("role", "img");
+      lane.setAttribute(
+        "aria-label",
+        "Cut " + (block.start + a + 1) + " to " + (block.start + b) + ", sum " + v,
+      );
+      tracks.append(lane);
+    }
+    const [from, to, v] = block.choices[0];
+    row.append(
+      tracks,
+      element("span", j === 4 ? "Two cuts" : v.toLocaleString("en-US") + " · " + v / 209 + " units"),
+    );
+    host.append(row);
+    if (j >= limit) continue;
+    all.push(...block.words);
+    for (let k = 0; k < 19; k++) if (k < from || k >= to) pos.push(1 + block.start + k);
+    parts.append(element("span", block.words.slice(from, to).join(" "), "removed"));
+  }
+  pick(
+    "extent",
+    [
+      [2, "First 38 words"],
+      [3, "First 57"],
+      [4, "Across the break"],
+    ],
+    limit,
+    (x) => {
+      limit = x;
+      birds();
+    },
+  );
+  evidence(all, pos, data.birds[limit - 2], "ar", 95, all.length, "cut");
+  put("target", "BH00084 ¶23 ↗");
+  by("target").href = sourceURL("BH00084", 23);
+  put("label", "Experimental reading");
+  put(
+    "why",
+    limit === 4
+      ? "Both assessments question the bare vocative before the command to rejoice."
+      : limit === 3
+        ? "The heavenly assembly now appears to rejoice in the people reached by the bounty. In the original it rejoices in the bounty itself."
+        : "The second cut leaves the hearts acting like persons. Both calls accepted that reading.",
+  );
+  put(
+    "boundary",
+    limit === 4
+      ? "The fourth cut also divides by 209. It takes away the words addressing the people of the earth. The fifth block then offers two cuts worth 1,444 each. Neither divides by 209."
+      : limit === 3
+        ? "Together the first three cuts total 19 units of 209. We noticed this relationship after selecting the example."
+        : "The first two sums have a greatest common divisor of 209. That common unit was noticed after selection.",
+  );
+}
+function switchPage(state) {
+  bird = state;
+  by("two").hidden = bird;
+  by("address").hidden = bird;
+  by("one").hidden = !bird;
+  by("notes").hidden = !bird;
+  by("book").setAttribute("aria-pressed", String(!bird));
+  by("flight").setAttribute("aria-pressed", String(bird));
+  put(
+    "intro",
+    bird
+      ? "In each line of 19 words, search the middle nine. Remove a continuous stretch only when exactly one has an abjad sum divisible by 19. A shared unit of 209 appears in the first four rows."
+      : "Can consecutive words in one text give us a readable passage in another? Look for exact matches to the words an editor kept. Then let the numbers alone continue the reading.",
+  );
+  if (bird) {
+    by("meaning").hidden = true;
+    by("repeat").hidden = true;
+    birds();
+  } else view();
+}
+function showFold() {
+  const example = data.folds[by("folditem").value],
+    arm = by("foldmode").value;
+  const pair = example.modes[arm],
+    first = pair.foldshort,
+    next = pair.foldlong;
+  const stamp = (r) =>
+    r.grade
+      ? "Grades  " + r.grade[0] + "/3 · " + r.grade[1] + "/3   (" + r.grade[2] + ")"
+      : "Assessment pending";
+  put("foldlink", "BH00336 ¶" + example.paragraph + " ↗");
+  by("foldlink").href = sourceURL("BH00336", example.paragraph);
+  put("foldtext", first.words.join(" "));
+  put("folddetail", "Word positions   " + first.positions.join(" · "));
+  put("foldgrades", stamp(first));
+  by("foldextend").hidden = !next;
+  if (next) {
+    put("foldnext", next.words.join(" "));
+    put("foldmore", stamp(next));
+  }
+  by("foldexample").hidden = example.paragraph !== 5;
+}
+for (const k of Object.keys(data.folds).sort())
+  option("folditem", "BH00336 · " + data.folds[k].paragraph, k);
+by("folditem").value = "B05";
+by("foldmode").value = "main";
+by("folditem").onchange = showFold;
+by("foldmode").onchange = showFold;
+showFold();
+by("book").onclick = () => switchPage(false);
+by("flight").onclick = () => switchPage(true);
+by("group").onchange = () => {
+  group = by("group").value;
+  list(group === "opening" ? "T01-2" : null);
+};
+by("item").onchange = () => {
+  id = by("item").value;
+  mode = "opening";
+  view();
+};
+by("site").onchange = numericTable;
+function example(name, step) {
+  group = name.startsWith("R") ? "rearranged" : "opening";
+  by("group").value = group;
+  list(name);
+  mode = step;
+  view();
+}
+by("persian").onclick = () => example("T23-1", "short");
+by("arabic").onclick = () => example("T01-2", "opening");
+by("jac").onclick = () => example("R05-03", "short");
+const landing = globalThis.location?.hash;
+example(landing === "#the-name-jacob" ? "R05-03" : "T23-1", "short");
+switchPage(landing === "#the-birds");
+</script>
+</body>
+</html>

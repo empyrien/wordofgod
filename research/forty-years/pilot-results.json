@@ -1,0 +1,917 @@
+{
+  "decision": "too_few_dated_letters",
+  "meaning": "There are too few independent dated examples to decide.",
+  "bh00383_years": null,
+  "conditional_bracket": {
+    "from": "1878-05",
+    "to": "1892-05",
+    "assumes": "the count starts between 1844 and 1853 and forty means at least 35",
+    "contradicted_by_early_forty": false
+  },
+  "self_check_problems": [],
+  "target": {
+    "wording_found": true,
+    "context_recognised": true,
+    "places": [
+      {
+        "pin": "BH00383",
+        "paragraph": "4",
+        "word": 64,
+        "wording": "nearly",
+        "subject": "violence",
+        "use": "since"
+      },
+      {
+        "pin": "BH00383",
+        "paragraph": "13",
+        "word": 1,
+        "wording": "bare",
+        "subject": "king",
+        "use": "since"
+      }
+    ],
+    "catalogue_date": "",
+    "letters_repeating_its_sentence": [],
+    "other_dated_letters_with_same_recipient_field": {
+      "n": 1,
+      "first": 1888,
+      "last": 1888
+    }
+  },
+  "early_forty_units": 1,
+  "repeated_sentence_groups": [],
+  "year_written_in_text_against_catalogue": {
+    "no_year_written": 10
+  },
+  "comparisons": [
+    {
+      "scope": "subject",
+      "dates": "main",
+      "calendar": "lunar",
+      "units": 10,
+      "families": 10,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 5
+      },
+      "enough": false,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 10,
+        "median": 2.2,
+        "p80": 3.2,
+        "largest": 18.5
+      },
+      "constant_date": {
+        "n": 10,
+        "median": 3.3,
+        "p80": 5.7,
+        "largest": 11.5
+      },
+      "event_chosen_from_list": {
+        "n": 10,
+        "median": 2.2,
+        "p80": 2.9,
+        "largest": 17.9
+      },
+      "events_chosen": {
+        "arrival_baghdad": 5,
+        "attempt_on_shah": 5
+      },
+      "clock_closer": 5,
+      "constant_closer": 5,
+      "shuffle_p": 0.0224,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 6,
+          "median": -1.7
+        },
+        "over": {
+          "n": 4,
+          "median": 2.7
+        }
+      },
+      "clock_by_split": {
+        "n": 10,
+        "median": 1.9,
+        "p80": 2.7,
+        "largest": 18.5
+      },
+      "forty_only": {
+        "n": 5,
+        "median": 1.6,
+        "p80": 2.1,
+        "largest": 16.8
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "subject",
+      "dates": "main",
+      "calendar": "solar",
+      "units": 10,
+      "families": 10,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 5
+      },
+      "enough": false,
+      "estimated_start_year": 1851,
+      "clock": {
+        "n": 10,
+        "median": 2.4,
+        "p80": 3.5,
+        "largest": 18.8
+      },
+      "constant_date": {
+        "n": 10,
+        "median": 3.3,
+        "p80": 5.7,
+        "largest": 11.5
+      },
+      "event_chosen_from_list": {
+        "n": 10,
+        "median": 1.8,
+        "p80": 3.1,
+        "largest": 19.8
+      },
+      "events_chosen": {
+        "arrival_baghdad": 10
+      },
+      "clock_closer": 5,
+      "constant_closer": 5,
+      "shuffle_p": 0.0224,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 6,
+          "median": -2.0
+        },
+        "over": {
+          "n": 4,
+          "median": 3.0
+        }
+      },
+      "clock_by_split": {
+        "n": 10,
+        "median": 2.0,
+        "p80": 2.7,
+        "largest": 18.8
+      },
+      "forty_only": {
+        "n": 5,
+        "median": 1.6,
+        "p80": 2.1,
+        "largest": 16.8
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "subject",
+      "dates": "strict",
+      "calendar": "lunar",
+      "units": 8,
+      "families": 8,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 3
+      },
+      "enough": false,
+      "estimated_start_year": 1853,
+      "clock": {
+        "n": 8,
+        "median": 1.8,
+        "p80": 2.7,
+        "largest": 3.5
+      },
+      "constant_date": {
+        "n": 8,
+        "median": 1.7,
+        "p80": 5.7,
+        "largest": 6.8
+      },
+      "event_chosen_from_list": {
+        "n": 8,
+        "median": 2.1,
+        "p80": 2.9,
+        "largest": 3.2
+      },
+      "events_chosen": {
+        "arrival_baghdad": 4,
+        "attempt_on_shah": 4
+      },
+      "clock_closer": 5,
+      "constant_closer": 3,
+      "shuffle_p": 0.0112,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 4,
+          "median": -1.2
+        },
+        "over": {
+          "n": 4,
+          "median": 2.1
+        }
+      },
+      "clock_by_split": {
+        "n": 8,
+        "median": 1.8,
+        "p80": 2.6,
+        "largest": 3.4
+      },
+      "forty_only": {
+        "n": 3,
+        "median": 2.0,
+        "p80": 2.3,
+        "largest": 2.3
+      },
+      "forty_years_seen": [
+        1888,
+        1891
+      ]
+    },
+    {
+      "scope": "subject",
+      "dates": "strict",
+      "calendar": "solar",
+      "units": 8,
+      "families": 8,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 3
+      },
+      "enough": false,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 8,
+        "median": 2.0,
+        "p80": 2.7,
+        "largest": 3.7
+      },
+      "constant_date": {
+        "n": 8,
+        "median": 1.7,
+        "p80": 5.7,
+        "largest": 6.8
+      },
+      "event_chosen_from_list": {
+        "n": 8,
+        "median": 1.8,
+        "p80": 2.9,
+        "largest": 4.6
+      },
+      "events_chosen": {
+        "arrival_baghdad": 7,
+        "attempt_on_shah": 1
+      },
+      "clock_closer": 5,
+      "constant_closer": 3,
+      "shuffle_p": 0.0112,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 4,
+          "median": -1.5
+        },
+        "over": {
+          "n": 4,
+          "median": 2.1
+        }
+      },
+      "clock_by_split": {
+        "n": 8,
+        "median": 1.9,
+        "p80": 2.6,
+        "largest": 3.7
+      },
+      "forty_only": {
+        "n": 3,
+        "median": 2.0,
+        "p80": 2.3,
+        "largest": 2.3
+      },
+      "forty_years_seen": [
+        1888,
+        1891
+      ]
+    },
+    {
+      "scope": "subject",
+      "dates": "loose",
+      "calendar": "lunar",
+      "units": 10,
+      "families": 10,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 5
+      },
+      "enough": false,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 10,
+        "median": 2.2,
+        "p80": 3.2,
+        "largest": 18.5
+      },
+      "constant_date": {
+        "n": 10,
+        "median": 3.3,
+        "p80": 5.7,
+        "largest": 11.5
+      },
+      "event_chosen_from_list": {
+        "n": 10,
+        "median": 2.2,
+        "p80": 2.9,
+        "largest": 17.9
+      },
+      "events_chosen": {
+        "arrival_baghdad": 5,
+        "attempt_on_shah": 5
+      },
+      "clock_closer": 5,
+      "constant_closer": 5,
+      "shuffle_p": 0.0224,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 6,
+          "median": -1.7
+        },
+        "over": {
+          "n": 4,
+          "median": 2.7
+        }
+      },
+      "clock_by_split": {
+        "n": 10,
+        "median": 1.9,
+        "p80": 2.7,
+        "largest": 18.5
+      },
+      "forty_only": {
+        "n": 5,
+        "median": 1.6,
+        "p80": 2.1,
+        "largest": 16.8
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "subject",
+      "dates": "loose",
+      "calendar": "solar",
+      "units": 10,
+      "families": 10,
+      "numbers": {
+        "30": 4,
+        "32": 1,
+        "40": 5
+      },
+      "enough": false,
+      "estimated_start_year": 1851,
+      "clock": {
+        "n": 10,
+        "median": 2.4,
+        "p80": 3.5,
+        "largest": 18.8
+      },
+      "constant_date": {
+        "n": 10,
+        "median": 3.3,
+        "p80": 5.7,
+        "largest": 11.5
+      },
+      "event_chosen_from_list": {
+        "n": 10,
+        "median": 1.8,
+        "p80": 3.1,
+        "largest": 19.8
+      },
+      "events_chosen": {
+        "arrival_baghdad": 10
+      },
+      "clock_closer": 5,
+      "constant_closer": 5,
+      "shuffle_p": 0.0224,
+      "signed_clock_error_by_wording": {
+        "nearly": {
+          "n": 6,
+          "median": -2.0
+        },
+        "over": {
+          "n": 4,
+          "median": 3.0
+        }
+      },
+      "clock_by_split": {
+        "n": 10,
+        "median": 2.0,
+        "p80": 2.7,
+        "largest": 18.8
+      },
+      "forty_only": {
+        "n": 5,
+        "median": 1.6,
+        "p80": 2.1,
+        "largest": 16.8
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "main",
+      "calendar": "lunar",
+      "units": 33,
+      "families": 33,
+      "numbers": {
+        "11": 1,
+        "12": 2,
+        "18": 1,
+        "19": 1,
+        "20": 4,
+        "25": 1,
+        "30": 7,
+        "32": 1,
+        "40": 14,
+        "50": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1853,
+      "clock": {
+        "n": 33,
+        "median": 2.3,
+        "p80": 14.3,
+        "largest": 19.0
+      },
+      "constant_date": {
+        "n": 33,
+        "median": 3.7,
+        "p80": 5.5,
+        "largest": 14.3
+      },
+      "event_chosen_from_list": {
+        "n": 33,
+        "median": 2.2,
+        "p80": 13.9,
+        "largest": 18.8
+      },
+      "events_chosen": {
+        "arrival_baghdad": 33
+      },
+      "clock_closer": 19,
+      "constant_closer": 14,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 13,
+          "median": 1.9
+        },
+        "nearly": {
+          "n": 12,
+          "median": -1.2
+        },
+        "over": {
+          "n": 8,
+          "median": 1.5
+        }
+      },
+      "clock_by_split": {
+        "n": 33,
+        "median": 2.4,
+        "p80": 14.7,
+        "largest": 19.0
+      },
+      "forty_only": {
+        "n": 14,
+        "median": 1.0,
+        "p80": 1.7,
+        "largest": 17.3
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "main",
+      "calendar": "solar",
+      "units": 33,
+      "families": 33,
+      "numbers": {
+        "11": 1,
+        "12": 2,
+        "18": 1,
+        "19": 1,
+        "20": 4,
+        "25": 1,
+        "30": 7,
+        "32": 1,
+        "40": 14,
+        "50": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 33,
+        "median": 2.5,
+        "p80": 15.0,
+        "largest": 19.4
+      },
+      "constant_date": {
+        "n": 33,
+        "median": 3.7,
+        "p80": 5.5,
+        "largest": 14.3
+      },
+      "event_chosen_from_list": {
+        "n": 33,
+        "median": 2.2,
+        "p80": 14.7,
+        "largest": 19.1
+      },
+      "events_chosen": {
+        "attempt_on_shah": 33
+      },
+      "clock_closer": 18,
+      "constant_closer": 15,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 13,
+          "median": 2.2
+        },
+        "nearly": {
+          "n": 12,
+          "median": -1.6
+        },
+        "over": {
+          "n": 8,
+          "median": 1.5
+        }
+      },
+      "clock_by_split": {
+        "n": 33,
+        "median": 2.7,
+        "p80": 15.4,
+        "largest": 19.4
+      },
+      "forty_only": {
+        "n": 14,
+        "median": 1.0,
+        "p80": 1.7,
+        "largest": 17.3
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "strict",
+      "calendar": "lunar",
+      "units": 30,
+      "families": 30,
+      "numbers": {
+        "11": 1,
+        "12": 2,
+        "18": 1,
+        "19": 1,
+        "20": 3,
+        "25": 1,
+        "30": 7,
+        "32": 1,
+        "40": 12,
+        "50": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1853,
+      "clock": {
+        "n": 30,
+        "median": 2.4,
+        "p80": 13.7,
+        "largest": 18.7
+      },
+      "constant_date": {
+        "n": 30,
+        "median": 3.5,
+        "p80": 5.2,
+        "largest": 14.3
+      },
+      "event_chosen_from_list": {
+        "n": 30,
+        "median": 2.2,
+        "p80": 13.8,
+        "largest": 18.8
+      },
+      "events_chosen": {
+        "arrival_baghdad": 30
+      },
+      "clock_closer": 16,
+      "constant_closer": 14,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 12,
+          "median": 3.7
+        },
+        "nearly": {
+          "n": 10,
+          "median": -1.7
+        },
+        "over": {
+          "n": 8,
+          "median": 1.4
+        }
+      },
+      "clock_by_split": {
+        "n": 30,
+        "median": 2.6,
+        "p80": 14.0,
+        "largest": 17.9
+      },
+      "forty_only": {
+        "n": 12,
+        "median": 0.7,
+        "p80": 1.8,
+        "largest": 2.5
+      },
+      "forty_years_seen": [
+        1888,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "strict",
+      "calendar": "solar",
+      "units": 30,
+      "families": 30,
+      "numbers": {
+        "11": 1,
+        "12": 2,
+        "18": 1,
+        "19": 1,
+        "20": 3,
+        "25": 1,
+        "30": 7,
+        "32": 1,
+        "40": 12,
+        "50": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 30,
+        "median": 2.6,
+        "p80": 14.3,
+        "largest": 19.3
+      },
+      "constant_date": {
+        "n": 30,
+        "median": 3.5,
+        "p80": 5.2,
+        "largest": 14.3
+      },
+      "event_chosen_from_list": {
+        "n": 30,
+        "median": 2.3,
+        "p80": 14.1,
+        "largest": 19.1
+      },
+      "events_chosen": {
+        "attempt_on_shah": 29,
+        "arrival_baghdad": 1
+      },
+      "clock_closer": 16,
+      "constant_closer": 14,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 12,
+          "median": 3.9
+        },
+        "nearly": {
+          "n": 10,
+          "median": -2.0
+        },
+        "over": {
+          "n": 8,
+          "median": 1.5
+        }
+      },
+      "clock_by_split": {
+        "n": 30,
+        "median": 2.8,
+        "p80": 14.3,
+        "largest": 18.7
+      },
+      "forty_only": {
+        "n": 12,
+        "median": 0.7,
+        "p80": 1.8,
+        "largest": 2.5
+      },
+      "forty_years_seen": [
+        1888,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "loose",
+      "calendar": "lunar",
+      "units": 37,
+      "families": 37,
+      "numbers": {
+        "11": 1,
+        "12": 3,
+        "18": 1,
+        "19": 1,
+        "20": 4,
+        "25": 1,
+        "30": 8,
+        "32": 1,
+        "40": 14,
+        "50": 2,
+        "60": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1853,
+      "clock": {
+        "n": 37,
+        "median": 2.6,
+        "p80": 16.7,
+        "largest": 28.5
+      },
+      "constant_date": {
+        "n": 37,
+        "median": 4.5,
+        "p80": 5.5,
+        "largest": 15.0
+      },
+      "event_chosen_from_list": {
+        "n": 37,
+        "median": 2.3,
+        "p80": 16.4,
+        "largest": 28.5
+      },
+      "events_chosen": {
+        "arrival_baghdad": 37
+      },
+      "clock_closer": 21,
+      "constant_closer": 16,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 17,
+          "median": 1.1
+        },
+        "nearly": {
+          "n": 12,
+          "median": -0.8
+        },
+        "over": {
+          "n": 8,
+          "median": 1.8
+        }
+      },
+      "clock_by_split": {
+        "n": 37,
+        "median": 2.7,
+        "p80": 16.4,
+        "largest": 29.0
+      },
+      "forty_only": {
+        "n": 14,
+        "median": 1.0,
+        "p80": 1.7,
+        "largest": 17.3
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    },
+    {
+      "scope": "all",
+      "dates": "loose",
+      "calendar": "solar",
+      "units": 37,
+      "families": 37,
+      "numbers": {
+        "11": 1,
+        "12": 3,
+        "18": 1,
+        "19": 1,
+        "20": 4,
+        "25": 1,
+        "30": 8,
+        "32": 1,
+        "40": 14,
+        "50": 2,
+        "60": 1
+      },
+      "enough": true,
+      "estimated_start_year": 1852,
+      "clock": {
+        "n": 37,
+        "median": 2.8,
+        "p80": 17.2,
+        "largest": 29.4
+      },
+      "constant_date": {
+        "n": 37,
+        "median": 4.5,
+        "p80": 5.5,
+        "largest": 15.0
+      },
+      "event_chosen_from_list": {
+        "n": 37,
+        "median": 2.5,
+        "p80": 16.5,
+        "largest": 29.7
+      },
+      "events_chosen": {
+        "attempt_on_shah": 37
+      },
+      "clock_closer": 21,
+      "constant_closer": 16,
+      "shuffle_p": 0.0002,
+      "signed_clock_error_by_wording": {
+        "bare": {
+          "n": 17,
+          "median": 1.6
+        },
+        "nearly": {
+          "n": 12,
+          "median": -1.0
+        },
+        "over": {
+          "n": 8,
+          "median": 2.0
+        }
+      },
+      "clock_by_split": {
+        "n": 37,
+        "median": 2.9,
+        "p80": 16.8,
+        "largest": 30.0
+      },
+      "forty_only": {
+        "n": 14,
+        "median": 1.0,
+        "p80": 1.7,
+        "largest": 17.3
+      },
+      "forty_years_seen": [
+        1873,
+        1891
+      ]
+    }
+  ],
+  "counts": {
+    "bh_catalogue_rows": 11907,
+    "bh_records_listed": 11661,
+    "bh_records_read": 11658,
+    "records_in_separate_pieces": 0,
+    "families_missing_from_catalogue": 2,
+    "statements": 117,
+    "statements_by_use": {
+      "since": 113,
+      "age": 4
+    },
+    "statements_by_subject": {
+      "violence": 18,
+      "king": 2,
+      "none": 97
+    },
+    "date_kinds": {
+      "month": 4185,
+      "approx": 3467,
+      "blank": 3119,
+      "range": 118,
+      "year": 975,
+      "one_sided": 39,
+      "day": 1,
+      "unparsed": 2,
+      "unclear": 1
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Does the last line locate words in Bahá’u’lláh?
+
+The [Berlin note](dawn-tests.md) ends **سرّ المبدء والمآب** by our reading. A broad search for secret followed by beginning or return found three spans among the 11,661 BH records. One is a Persian false division (cold weather, BH00069 ¶102). Here is **all** the content of the other two that has been seen on this pass, preserving the inventory divisions. No prior discussion by PIN was found in our Markdown search. The two records have already been processed by machine in earlier work.
+
+* [BH00963 ¶2](https://portlandiator.github.io/PI_browser/?id=BH00963&paragraph=2&lang=original) · الحمد للّه الّذی اسمعنا فصل الخطاب و انزل علینا الکتاب و اظهر لنا سرّ المبدأ و المآب و هدانا الی سوآء الصّراط اصلّی و اسلّم و اکبّر علی
+* [BH00539 ¶2](https://portlandiator.github.io/PI_browser/?id=BH00539&paragraph=2&lang=original) · النّاس بالیوم المشهود و بشّرهم بظهور الوقت الموعود فلمّا خرق الحجاب و ظهر سرّ المآب و کشف برقع السّترعن وجه اسرار البدء فی یوم الایاب و نزلت حقائق
+
+This is a **selected** test. We know a plausible explanation before opening the rest. In the two Qurʾān transcriptions we just checked, the narrow stems for return (مآب or إياب) occur with حساب in consecutive verses in three places. Two in Q 38 (25–26 and 39–40) and one at the end of Q 88 (25–26). The first exposed line has **فصل الخطاب** from 38:20, David. The second has **الإياب** itself, and the witnessed and promised day can be compared with 85:2–3, the other chapter in the Friday letter. Q 11:103 is a serious rival for the witnessed day, and rhymed prose is a plausible independent source of this pairing. The two lines have notably different ordering of beginning and return. We have not established whose speech these are, nor whether the text before the salutation in either case is editorial.
+
+A second clue noticed after recording the forecasts and before opening the rest is **وهدانا إلى سواء الصراط**, very close to the request in 38:22. It strengthens the case for **influence of 38 in the known words**, but would place the sequence of source verses out of order. No new endpoint is being added.
+
+## Fixed check
+
+The **primary verbal prediction** is **حساب** following the exposed return in each text. Test the next 100 original normalized words after the exposed window, without skipping salutations or moving the start. Allow a preceding article, attached preposition, conjunction, and a possessive ending. Count the written noun, not an unrelated sequence like بحسب. Then report the full work separately as a sensitivity check. Require the exposed words and the continuation to be in the same speaker's voice.
+
+* For the first expect a distinct link to David, **داود** or **داوود**, or the command **فاحكم بين الناس بالحق** from Q 38:26 in the remainder. For the second check Q 85 by **البروج**, **الأخدود** or **بطش**, versus Q 11 by **أجل معدود** or **مجموع له الناس**. These secondary links are diagnostic, cannot substitute for حساب, and could be quite distant. Report explicit source names, headings, word counts, sequence and authorship on an external witness if available. Record evidence against both.
+* Compare both short markers to other BH uses of return, including frequencies within the same opening position and any prior known liturgical language. A word in the already seen material or in another Tablet does not fulfil the forecast. Do not infer hidden wording from a citation. No fresh variants after inspection count toward the tests.

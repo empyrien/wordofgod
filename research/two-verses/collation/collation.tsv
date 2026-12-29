@@ -1,0 +1,35 @@
+item	step	where	record	entry	folio_line	certainty	note	codes
+W1	image	codex	Full shelfmark, folio and side					free text
+W2	image	image	Image identifier and supplier					free text
+W3	image	image	Extent of the photograph					FULL / CROPPED
+W4	image	leaf	Written lines on this side					number
+W5	image	leaf	Words per line, counted on three full lines					three numbers
+W6	read	reader	Initials and date of reading					free text
+W7	read	reader	Already knew the wording of BB00675					Y / N
+L1	read	locator start	Ten words before it					as written / NV
+L2	read	locator start	First ten words					as written / NV
+L3	read	locator end	Last ten words					as written / NV
+L4	read	locator end	Ten words after it					as written / NV
+S1	read	instruction	Instruction on a first and second verse					ALL / PART / ABS / NV
+S2	read	instruction start	Item directly before					VERSE / BASMALA / HEADING / PROSE / BLANK / NV / NA
+S3	read	instruction start	Item before that					VERSE / BASMALA / HEADING / PROSE / BLANK / NV / NA
+S4	read	instruction end	Item directly after					VERSE / BASMALA / HEADING / PROSE / BLANK / NV / NA
+S5	read	verse and instruction	Break between them					NONE / SPACE / RULE / SIGN / HEADING / BASMALA / NV / NA
+S6	read	verse and instruction	Hand and ink compared					SAME / DIFFERENT / UNSURE / NA
+S7	read	margins	Verses, notes or signs, and any mark tying them to the text					free text / ABS / NV
+V1	read	verses	Number of verse rows					number / ABS / NV
+V2	read	verses	First row					as written / ABS / NV
+V3	read	verses	Second row					as written / ABS / NV
+V4	read	verses	Further rows, or a poem or book named					as written / ABS / NV
+R1	read	instruction	Word for silk					as written / ABS / NV
+R2	read	instruction	Word after عشر					as written / ABS / NV
+R3	read	instruction	Verb of giving					as written / ABS / NV
+R4	read	instruction	Word directly before the phrase for Tuesday					as written / ABS / NV
+R5	read	instruction	Days named, in order					as written / ABS / NV
+R6	read	instruction	Signs drawn, with number and shape					free text / ABS / NV
+C1	read	codex	Date, colophon or scribe					free text / ABS / NV
+C2	read	neighbouring items	Kind of item before and after					LETTER / PRAYER / RECIPE / VERSE / OTHER / NV
+C3	read	this item	Heading or attribution					as written / ABS / NV
+D1	compare	verses	Compared with BB00675					SAME PAIR / ONE LINE / OTHER VERSE / ABS / NV
+D2	compare	instruction	Text form from R1 to R4					BB00674 / BB00461 / MIXED / NV
+D3	compare	leaf	Outcome codes from dossier.md					A / B / C / D / E / F / G / H / N

@@ -1,0 +1,8 @@
+# What accounts for the apparent word-length result?
+
+The [order screen](daystar-order-plan.md) has run. I saw the metrics for each pair. The only small family-adjusted probability was the raw count of cross-unit pairs of different words of equal length, 1,087 versus a mean of 1,002.6 (p = .0486 with six diagnostics). This invites an obvious check. Long units simply offer more comparisons. Also, both directed joins have three shared words. Earlier work on [preserved joins](retained.py) makes this worth a cross-check.
+
+* With exactly the same shuffles and filters, measure the number of available pairs of **different** word types, the fraction with equal letter lengths and the mean of those fractions per neighbor. If availability is high but agreement per opportunity is ordinary, stop treating length as a promising selector. Count the benefit to the 24 possible next-unit decisions against the other unvisited units in the translation order, with no endpoint forced. The already seen units, including the present one, cannot come next. Rank by equal length fraction. Give every tied candidate an equal share.
+* Compute the one-sided tail of the six shared words on the two common forward joins under uniform choice of two joins. Repeat conditionally, dropping shuffles that do not contain exactly two of the 24 links. Reference the existing five measures on a body starting below the whole heading with the blessing formula removed. Report the earlier checks separately, not as fresh validations. If the evidence depends on the three-letter words, or an Arabic article, or the divine name, say so. Retain the original scores.
+
+These are after-the-fact checks about arrangements of known text. No new message is inferred from shared words or lengths.

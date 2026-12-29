@@ -1,0 +1,75 @@
+{
+ "note": "Counts only. No reading or grammatical judgment. See breath.md.",
+ "settings": {
+  "salt": "breath/vocative-anchor/v1",
+  "panels": [
+   "BB",
+   "BH"
+  ],
+  "languages": [
+   "ar",
+   "fa"
+  ],
+  "reserved_split": "4",
+  "excluded_family": "BH00001",
+  "calls": 6,
+  "opening_phrases": 4,
+  "held_back": 2,
+  "words_after_addressed_word": [
+   2,
+   3
+  ],
+  "control_words_before_particle": [
+   -2,
+   -1
+  ],
+  "least_particle_gap": 6,
+  "shortlist_bound": 600,
+  "max_items": 24,
+  "min_items": 12
+ },
+ "inputs_sha256": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+ },
+ "counts": {
+  "candidates_with_written_forms": 318,
+  "eligible_works": 6691,
+  "excluded_aqdas": 1,
+  "particle_ids_ar": 1,
+  "particle_ids_fa": 1,
+  "records_malformed": 8,
+  "records_read": 23220,
+  "reserved_works": 1734,
+  "works_with_six_calls": 318
+ },
+ "paired_items": 24,
+ "enough_for_a_comparison": true,
+ "prose_cards": 6,
+ "items_by_language": {
+  "ar": 24
+ },
+ "items_by_panel": {
+  "BB": 7,
+  "BH": 17
+ },
+ "spacing": {
+  "median_first_call_word_position": 86.0,
+  "median_words_between_opening_calls": 95.5,
+  "median_opening_call_span": 338.0
+ },
+ "wins_needed_by_losses": {
+  "0": 6,
+  "1": 8,
+  "2": 10,
+  "3": 12
+ },
+ "illustration_chance_to_detect_if_control_passes_1_in_16": {
+  "0.2": 0.1229,
+  "0.3": 0.408,
+  "0.4": 0.7127,
+  "0.5": 0.904
+ }
+}

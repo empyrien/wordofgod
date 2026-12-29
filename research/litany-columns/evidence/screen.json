@@ -1,0 +1,32 @@
+{
+  "study": "litany-spine-attested-adjacency",
+  "outcome": "NOT_SHOWN",
+  "self_check": {
+    "synthetic_failures": [],
+    "ok": true,
+    "planting": {
+      "cases": 15,
+      "separated": 11,
+      "ok": true
+    }
+  },
+  "corpus": {
+    "records": 23212,
+    "malformed_records": 8,
+    "tokens": 8260110,
+    "types": 171620,
+    "content_cap_count": 8260.11,
+    "content_types": 171522,
+    "candidates": 114
+  },
+  "published_pass_counts": {
+    "splits_0_to_3": {
+      "pass": 7,
+      "total": 88
+    },
+    "split_4": {
+      "pass": 0,
+      "total": 26
+    }
+  }
+}

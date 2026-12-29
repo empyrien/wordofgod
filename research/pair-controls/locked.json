@@ -1,0 +1,180 @@
+{
+ "settings": {
+  "salt": "two-word-units/2026/",
+  "splits": [
+   1,
+   3
+  ],
+  "min_words": 500,
+  "starts": 40,
+  "shortlist": 100,
+  "donors": 600,
+  "keep": 15,
+  "gap": 50,
+  "caliper": 1.0
+ },
+ "inputs": {
+  "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+  "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0",
+  "forms-index.tsv": "d478db1865cf2487ab338ea490c4dc0f12c21919a032b38d723e7366c51e46bb",
+  "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+ },
+ "records": 23220,
+ "families": 22942,
+ "words": 8260110,
+ "words_not_in_index": 0,
+ "records_csv_missing_or_different": 0,
+ "records_with_matching_written_words": 23220,
+ "tier_cuts_log2_families": {
+  "BH-ar": {
+   "starts": 6413,
+   "rare_at_most": 7.112,
+   "familiar_at_least": 9.174
+  },
+  "BB-ar": {
+   "starts": 4328,
+   "rare_at_most": 5.485,
+   "familiar_at_least": 8.076
+  },
+  "BH-fa": {
+   "starts": 2625,
+   "rare_at_most": 7.324,
+   "familiar_at_least": 9.295
+  }
+ },
+ "groups": [
+  {
+   "author": "BH",
+   "lang": "ar",
+   "tier": "rare",
+   "split": 1,
+   "starts": 841,
+   "wording_at_one_place": 182,
+   "shortlisted": 100,
+   "with_placebo": 56,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "ar",
+   "tier": "rare",
+   "split": 3,
+   "starts": 763,
+   "wording_at_one_place": 137,
+   "shortlisted": 100,
+   "with_placebo": 51,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "ar",
+   "tier": "familiar",
+   "split": 1,
+   "starts": 775,
+   "wording_at_one_place": 3,
+   "shortlisted": 3,
+   "with_placebo": 2,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "ar",
+   "tier": "familiar",
+   "split": 3,
+   "starts": 829,
+   "wording_at_one_place": 1,
+   "shortlisted": 1,
+   "with_placebo": 1,
+   "used": 1
+  },
+  {
+   "author": "BB",
+   "lang": "ar",
+   "tier": "rare",
+   "split": 1,
+   "starts": 566,
+   "wording_at_one_place": 218,
+   "shortlisted": 100,
+   "with_placebo": 69,
+   "used": 2
+  },
+  {
+   "author": "BB",
+   "lang": "ar",
+   "tier": "rare",
+   "split": 3,
+   "starts": 517,
+   "wording_at_one_place": 201,
+   "shortlisted": 100,
+   "with_placebo": 58,
+   "used": 2
+  },
+  {
+   "author": "BB",
+   "lang": "ar",
+   "tier": "familiar",
+   "split": 1,
+   "starts": 498,
+   "wording_at_one_place": 16,
+   "shortlisted": 16,
+   "with_placebo": 8,
+   "used": 2
+  },
+  {
+   "author": "BB",
+   "lang": "ar",
+   "tier": "familiar",
+   "split": 3,
+   "starts": 584,
+   "wording_at_one_place": 20,
+   "shortlisted": 20,
+   "with_placebo": 8,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "fa",
+   "tier": "rare",
+   "split": 1,
+   "starts": 302,
+   "wording_at_one_place": 80,
+   "shortlisted": 80,
+   "with_placebo": 51,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "fa",
+   "tier": "rare",
+   "split": 3,
+   "starts": 355,
+   "wording_at_one_place": 96,
+   "shortlisted": 96,
+   "with_placebo": 58,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "fa",
+   "tier": "familiar",
+   "split": 1,
+   "starts": 326,
+   "wording_at_one_place": 6,
+   "shortlisted": 6,
+   "with_placebo": 5,
+   "used": 2
+  },
+  {
+   "author": "BH",
+   "lang": "fa",
+   "tier": "familiar",
+   "split": 3,
+   "starts": 331,
+   "wording_at_one_place": 3,
+   "shortlisted": 3,
+   "with_placebo": 2,
+   "used": 2
+  }
+ ],
+ "complete": false
+}

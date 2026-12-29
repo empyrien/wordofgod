@@ -1,0 +1,170 @@
+{
+  "counts": {
+    "all": {
+      "records_with_markers": 269,
+      "pairs": 3363,
+      "tested_pins": 187,
+      "coverage": 94,
+      "ordered": 89,
+      "inverted": 5,
+      "ordered_pins": 58,
+      "ordered_families": 57,
+      "shuffled": 0,
+      "masked_pairs": 87,
+      "masked_pins": 58,
+      "masked_families": 57,
+      "restored_units": 148,
+      "extras": 0,
+      "strict": 74,
+      "complementary": 1,
+      "record_only": 18,
+      "companion_only": 4,
+      "adjacent_in_source": 22
+    },
+    "BH": {
+      "records_with_markers": 63,
+      "pairs": 839,
+      "tested_pins": 57,
+      "coverage": 59,
+      "ordered": 57,
+      "inverted": 2,
+      "ordered_pins": 35,
+      "ordered_families": 34,
+      "shuffled": 0,
+      "masked_pairs": 56,
+      "masked_pins": 35,
+      "masked_families": 34,
+      "restored_units": 96,
+      "extras": 0,
+      "strict": 48,
+      "complementary": 1,
+      "record_only": 12,
+      "companion_only": 4,
+      "adjacent_in_source": 16
+    },
+    "BB": {
+      "records_with_markers": 146,
+      "pairs": 2268,
+      "tested_pins": 101,
+      "coverage": 32,
+      "ordered": 30,
+      "inverted": 2,
+      "ordered_pins": 21,
+      "ordered_families": 21,
+      "shuffled": 0,
+      "masked_pairs": 29,
+      "masked_pins": 21,
+      "masked_families": 21,
+      "restored_units": 50,
+      "extras": 0,
+      "strict": 25,
+      "complementary": 0,
+      "record_only": 6,
+      "companion_only": 0,
+      "adjacent_in_source": 6
+    },
+    "AB": {
+      "records_with_markers": 60,
+      "pairs": 256,
+      "tested_pins": 29,
+      "coverage": 3,
+      "ordered": 2,
+      "inverted": 1,
+      "ordered_pins": 2,
+      "ordered_families": 2,
+      "shuffled": 0,
+      "masked_pairs": 2,
+      "masked_pins": 2,
+      "masked_families": 2,
+      "restored_units": 2,
+      "extras": 0,
+      "strict": 1,
+      "complementary": 0,
+      "record_only": 0,
+      "companion_only": 0,
+      "adjacent_in_source": 0
+    }
+  },
+  "weight_tests": {
+    "BH+BB": {
+      "records": 46,
+      "families": 45,
+      "intervals": 507,
+      "length": 0.6392237178055368,
+      "value": 0.7472554402396583,
+      "length_then_value": 0.7102520272295499,
+      "mean_permuted": [
+        0.6707873405649589,
+        0.6982837677419836
+      ],
+      "raw_p": [
+        0.032,
+        0.129
+      ],
+      "holm": [
+        0.064,
+        0.129
+      ]
+    },
+    "BH": {
+      "records": 34,
+      "families": 33,
+      "intervals": 340,
+      "length": 0.6234910753404515,
+      "value": 0.7130279108888733,
+      "length_then_value": 0.6880183294621798,
+      "mean_permuted": [
+        0.6556214527991117,
+        0.6801829508256524
+      ],
+      "raw_p": [
+        0.057,
+        0.156
+      ],
+      "holm": [
+        0.114,
+        0.156
+      ]
+    },
+    "BB": {
+      "records": 12,
+      "families": 12,
+      "intervals": 167,
+      "length": 0.682488484584521,
+      "value": 0.8413811459543168,
+      "length_then_value": 0.7713946960898181,
+      "mean_permuted": [
+        0.7124935319210387,
+        0.748061014261895
+      ],
+      "raw_p": [
+        0.043,
+        0.202
+      ],
+      "holm": [
+        0.086,
+        0.202
+      ]
+    },
+    "AB": {
+      "records": 2,
+      "families": 2,
+      "intervals": 12,
+      "length": 0.625,
+      "value": 0.4375,
+      "length_then_value": 0.625,
+      "mean_permuted": [
+        0.5924049049049049,
+        0.625
+      ],
+      "raw_p": [
+        0.955,
+        1.0
+      ],
+      "holm": [
+        1,
+        1
+      ]
+    }
+  }
+}

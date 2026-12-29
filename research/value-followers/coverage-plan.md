@@ -1,0 +1,16 @@
+# If two different markers have the same number, can we read across them?
+
+Claude Code suggested testing a particular consequence of the proposed rule. **If a stream made by taking followers of the same number contains language, can we tell in which direction it runs?** Topic, repetition and the familiarity of the individual words can all favor a list of words, even when we reverse it. A word-order test can require something further. It should detect a change in how the same two words fit together when we reverse them.
+
+The [nineteen experiment](../after-nineteen/README.md) used one marker value within a work. The [manuscript test](../ordered-followers/README.md) used one occurrence in each successive Tablet. Here each link stays inside a work. The Báb’s writings are used to propose **one value**, and the challenge for that number is in Bahá’u’lláh’s writings. We will also ask whether it works within the Persian catalogue grouping. The folders have been used before. The question is new.
+
+### Check how much text exists before scoring any language
+
+Use the original-language family representatives and alphabet from [the exact nineteen reader](../after-nineteen/stream.py). Keep one longest text per family after removing families shared between attributions. Break ties at the earliest inventory ID. Use strictly the Arabic and Persian catalogue labels, which can cover mixed-language works. For Arabic consider BB and BH separately. There are only 19,748 positions in the 23 BB texts labeled Persian before excluding mixed families. For Persian split BH by an even versus odd final hex digit of SHA256 of the family ID. Reserve AB, in each language, for studying ordinary syntax.
+
+1. Every written word of value 1 through 361 is a possible marker. For any one value, pair each occurrence in a work with the next occurrence of the **same value**. No crossing works, changing values, jumping over a failed link or choice of best paragraph. Require separation of at least ten positions. The follower must be in the same paragraph as its marker.
+2. Require **different marker spellings**, different sorted letter lists and at most two letters in common with multiplicity. The last is a conservative proxy against ordinary derivatives. It does not determine a root.
+3. Do not score a site if the marker or its follower occurs inside any repeated four-word sequence. Count repetitions within a work too. Count four-word sequences only inside paragraphs, across the above selected catalogued texts including AB. Require each marker spelling also to have eligible comparison occurrences in at least one other work on the same side.
+4. Count opportunities by value, work, spelling and ordered spelling pair. A value needs twenty different ordered marker pairs in **each** half, with five different works and no one spelling appearing in more than half its pairs. Tabulate the five prior values 5, 9, 19, 95 and 361 even if they do not reach this minimum. A value without enough material cannot fail a language test.
+
+This first check examines coverage only. It gives no direction score. It precedes any choice of group, reference assignments, thresholds or positive controls for a reading test. If coverage is inadequate, report that first. Do not infer a failed reading from a scarcity of markers.

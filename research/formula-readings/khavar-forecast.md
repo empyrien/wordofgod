@@ -1,0 +1,7 @@
+# Forecast before opening the photograph
+
+An independent search by a second reader, using the recipient's name, identifies [BH00234 ¶72](https://portlandiator.github.io/PI_browser/?id=BH00234&paragraph=72&lang=original). This is inside a compilation. I take as the primary test the complete short section from the unique immediately preceding heading (¶71) through the explicit closing marker at the end of ¶73. A [published reading](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/tablets-bahaullah/18) gives the address and blessing together without that heading. There is no guarantee the photograph contains all these words.
+
+From **text only**, Claude Code review 1560's rule predicts **هر یک را بابدع بیان** as the first five words on the inside, beginning at word 93 after 369 letters. The rule already misses all four training circles when one is left out at a time, by 26, 11, 12, and 10 words. It deserves a recorded test, with very low confidence. The story is already quite different from the four prayers. Neither petition in the [preregistered test](khavar-plan.md) appears in the running edition.
+
+[Machine record](data/capacity-forecast.csv) includes all six choices of extent. Only the first can pass. The others are checks on the heading, closing marker and the suggestion that only ¶72 is present. Freeze before opening any reader's report on the physical layout or inspecting the image. An inset or a separate inscription is not a continuous join.

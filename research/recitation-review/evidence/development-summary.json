@@ -1,0 +1,110 @@
+{
+  "part_examined_after_the_command": "dev",
+  "selfcheck_failures": [],
+  "input": {
+    "unknown_word_ids": 0,
+    "written_paragraphs_wanted": 772,
+    "written_paragraphs_not_aligned": 0,
+    "records": 23220,
+    "tokens": 8260110
+  },
+  "places": {
+    "dev again far": 1,
+    "dev counted far": 1,
+    "dev counted near": 4,
+    "dev often far": 1,
+    "dev often near": 20,
+    "dev other near": 4313,
+    "dev plain far": 33,
+    "dev plain near": 398,
+    "holdout again far": 1,
+    "holdout again near": 2,
+    "holdout counted far": 1,
+    "holdout often near": 6,
+    "holdout other near": 3117,
+    "holdout plain far": 17,
+    "holdout plain near": 280,
+    "known again near": 1,
+    "known other near": 7,
+    "known plain near": 1
+  },
+  "again_by_author": {
+    "BB": 1,
+    "BH": 4
+  },
+  "doubts_about_again": {
+    "marker_far": 1
+  },
+  "clear_again_commands": {
+    "holdout": 2,
+    "known": 1
+  },
+  "possible_commands_missed": {
+    "marker": 2,
+    "polite_persian": 4
+  },
+  "earlier_text_hit_by_position_alone": {
+    "commands": 1,
+    "median_share": 0.8950276243093923,
+    "half_or_more": 1
+  },
+  "edge_words": {
+    "families": {
+      "again": {
+        "number": 0,
+        "opening_word_within_6": 0,
+        "closing_expression_within_100": 0
+      },
+      "counted": {
+        "number": 2,
+        "opening_word_within_6": 1,
+        "closing_expression_within_100": 0
+      },
+      "plain": {
+        "number": 130,
+        "opening_word_within_6": 12,
+        "closing_expression_within_100": 9
+      },
+      "other": {
+        "number": 976,
+        "opening_word_within_6": 62,
+        "closing_expression_within_100": 61
+      }
+    },
+    "opening_more_after_again_than_plain": {
+      "again_families": 0,
+      "comparison_families": 0,
+      "p": null
+    },
+    "opening_more_after_again_than_other": {
+      "again_families": 0,
+      "comparison_families": 0,
+      "p": null
+    },
+    "closing_more_after_again_than_plain": {
+      "again_families": 0,
+      "comparison_families": 0,
+      "p": null
+    },
+    "closing_more_after_again_than_other": {
+      "again_families": 0,
+      "comparison_families": 0,
+      "p": null
+    }
+  },
+  "edges_of_exact_reuse": {
+    "commands": 0
+  },
+  "known_example": {
+    "commands_there": [
+      {
+        "id": "BH00653:786",
+        "group": "again",
+        "near": true,
+        "doubts": []
+      }
+    ],
+    "exact_runs_of_8_or_more": 5,
+    "longest": 83
+  }
+}

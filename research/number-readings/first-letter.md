@@ -25,7 +25,7 @@ The [corresponding line in the inventory](https://portlandiator.github.io/PI_bro
 
 ## How much of the match is surprising?
 
-[All 73 names](first-named/names.csv) follow the letters of that sūra. The alif between 68 and 70 is named in ¶140. Its place is inferred from the sequence because the usual ordinal formula is absent. The other 72 headings have numbers. Our own count of 72 proposals was set by the number requested per sample.
+[All 73 names](first-named/names.csv) follow the letters of that sūra. **Correction from the full collation.** All 73 headings have numbers. We originally took the alif near the beginning of ¶140 and thought the 69th ordinal was missing. As the [comparison of copies](../return-of-titles/asr.md) also observed, the numbered alif begins **inside [¶139](https://portlandiator.github.io/PI_browser/?id=BB00010&paragraph=139&lang=original)**, at word 63. Using the correct heading changes its coordinates and the local sequence of values. Rerunning the lookup changes neither the hits nor their denominators. Our own count of 72 proposals was set by the number requested per sample.
 
 | Ordinal | Name and next word | First four values | Next two |
 |---|---|---|---|

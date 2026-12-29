@@ -1,0 +1,422 @@
+{
+ "rule": "keep a word when it brings a letter not yet counted",
+ "worked_example": {
+  "groups": 30,
+  "kept": [
+   "الم",
+   "المص",
+   "الر",
+   "كهيعص",
+   "طه",
+   "طسم",
+   "حم",
+   "عسق",
+   "ن"
+  ],
+  "letters": "اهحطيكلمنسعصقر",
+  "sum": 693,
+  "name": 693,
+  "sum_of_all_28": 5995
+ },
+ "settings": {
+  "reference": [
+   "0",
+   "1",
+   "2"
+  ],
+  "first": "3",
+  "held": "4",
+  "min_words": 200,
+  "same_opening": 12,
+  "runs": 199,
+  "min_texts": 30,
+  "level": 0.05,
+  "item": 8,
+  "per_panel": 20,
+  "seed": "each letter once"
+ },
+ "input": {
+  "records_in_catalogue": 23220,
+  "chosen_but_absent": 0,
+  "word_types": 105789,
+  "values": {
+   "words": 105789,
+   "same": 102171,
+   "not_in_index": 0,
+   "differences": [
+    [
+     "البهاء",
+     "40",
+     39
+    ],
+    [
+     "اوارهٴ",
+     "214",
+     213
+    ],
+    [
+     "جاهليهٴ",
+     "55",
+     54
+    ],
+    [
+     "گلهٴ",
+     "56",
+     55
+    ],
+    [
+     "مقدسهٴ",
+     "210",
+     209
+    ],
+    [
+     "عرصهٴ",
+     "366",
+     365
+    ],
+    [
+     "غبطهٴ",
+     "1017",
+     1016
+    ],
+    [
+     "دائرهٴ",
+     "221",
+     220
+    ],
+    [
+     "خيمهٴ",
+     "656",
+     655
+    ],
+    [
+     "عبدالبهاء",
+     "116",
+     115
+    ],
+    [
+     "خطهٴ",
+     "615",
+     614
+    ],
+    [
+     "زلزلهٴ",
+     "80",
+     79
+    ],
+    [
+     "چشمهٴ",
+     "349",
+     348
+    ],
+    [
+     "بادهٴ",
+     "13",
+     12
+    ],
+    [
+     "الفداء",
+     "117",
+     116
+    ],
+    [
+     "شجرهٴ",
+     "509",
+     508
+    ],
+    [
+     "اماء",
+     "43",
+     42
+    ],
+    [
+     "مسئلهء",
+     "146",
+     145
+    ],
+    [
+     "فلاسفهء",
+     "257",
+     256
+    ],
+    [
+     "وجوديهء",
+     "35",
+     34
+    ]
+   ]
+  },
+  "reference": {
+   "records": 13851,
+   "words": 4628231,
+   "pairs": 1103979
+  }
+ },
+ "held_words": {
+  "texts": 1004,
+  "written": 1004,
+  "not_aligned": []
+ },
+ "texts_in_sheets": {
+  "BB": 20,
+  "BH": 20
+ },
+ "coverage": [
+  {
+   "split": "3",
+   "panel": "AB",
+   "families": 2140,
+   "same_opening": 2,
+   "short_on_reading": 0,
+   "texts": 580,
+   "words": 253528,
+   "kept_words": 10891,
+   "median_kept": 19.0,
+   "all_28_letters": 438,
+   "median_word_of_last_letter": 166.0,
+   "joins_beside": 4496,
+   "joins_skipping": 5815,
+   "kept_also_with_borrowed_letters": 0.5097
+  },
+  {
+   "split": "3",
+   "panel": "BB",
+   "families": 119,
+   "same_opening": 2,
+   "short_on_reading": 0,
+   "texts": 95,
+   "words": 571014,
+   "kept_words": 1838,
+   "median_kept": 19,
+   "all_28_letters": 89,
+   "median_word_of_last_letter": 206,
+   "joins_beside": 654,
+   "joins_skipping": 1089,
+   "kept_also_with_borrowed_letters": 0.4673
+  },
+  {
+   "split": "3",
+   "panel": "BH",
+   "families": 2279,
+   "same_opening": 6,
+   "short_on_reading": 0,
+   "texts": 908,
+   "words": 739114,
+   "kept_words": 16898,
+   "median_kept": 19.0,
+   "all_28_letters": 823,
+   "median_word_of_last_letter": 156,
+   "joins_beside": 6462,
+   "joins_skipping": 9528,
+   "kept_also_with_borrowed_letters": 0.4867
+  },
+  {
+   "split": "4",
+   "panel": "AB",
+   "families": 2260,
+   "same_opening": 0,
+   "short_on_reading": 0,
+   "texts": 578,
+   "words": 331424,
+   "kept_words": 10896,
+   "median_kept": 19.0,
+   "all_28_letters": 455,
+   "median_word_of_last_letter": 167,
+   "joins_beside": 4394,
+   "joins_skipping": 5924,
+   "kept_also_with_borrowed_letters": 0.5135
+  },
+  {
+   "split": "4",
+   "panel": "BB",
+   "families": 128,
+   "same_opening": 4,
+   "short_on_reading": 0,
+   "texts": 102,
+   "words": 301928,
+   "kept_words": 1978,
+   "median_kept": 20.0,
+   "all_28_letters": 96,
+   "median_word_of_last_letter": 266.5,
+   "joins_beside": 672,
+   "joins_skipping": 1204,
+   "kept_also_with_borrowed_letters": 0.4467
+  },
+  {
+   "split": "4",
+   "panel": "BH",
+   "families": 2317,
+   "same_opening": 11,
+   "short_on_reading": 0,
+   "texts": 902,
+   "words": 714828,
+   "kept_words": 16798,
+   "median_kept": 19.0,
+   "all_28_letters": 799,
+   "median_word_of_last_letter": 157,
+   "joins_beside": 6378,
+   "joins_skipping": 9518,
+   "kept_also_with_borrowed_letters": 0.4883
+  }
+ ],
+ "signals": [
+  {
+   "split": "3",
+   "panel": "AB",
+   "texts": 580,
+   "rule": 0.15945,
+   "letters_mean": 0.15243,
+   "letters_highest": 0.18427,
+   "letters_p": 0.29,
+   "positions_mean": 0.40333,
+   "positions_highest": 0.42191,
+   "positions_p": 1.0,
+   "order_mean": 0.178,
+   "order_highest": 0.18574,
+   "order_p": 1.0,
+   "p": 1.0,
+   "planted_0.1": 0.21897,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.29017,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.41814,
+   "planted_0.5_p": 0.02,
+   "planted_1.0": 0.67515,
+   "planted_1.0_p": 0.005
+  },
+  {
+   "split": "3",
+   "panel": "BB",
+   "texts": 95,
+   "rule": 0.15322,
+   "letters_mean": 0.14427,
+   "letters_highest": 0.21825,
+   "letters_p": 0.335,
+   "positions_mean": 0.39657,
+   "positions_highest": 0.44121,
+   "positions_p": 1.0,
+   "order_mean": 0.15633,
+   "order_highest": 0.17831,
+   "order_p": 0.655,
+   "p": 1.0,
+   "planted_0.1": 0.22781,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.30067,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.41172,
+   "planted_0.5_p": 0.205,
+   "planted_1.0": 0.71611,
+   "planted_1.0_p": 0.005
+  },
+  {
+   "split": "3",
+   "panel": "BH",
+   "texts": 908,
+   "rule": 0.17986,
+   "letters_mean": 0.17611,
+   "letters_highest": 0.20287,
+   "letters_p": 0.335,
+   "positions_mean": 0.43829,
+   "positions_highest": 0.45113,
+   "positions_p": 1.0,
+   "order_mean": 0.18512,
+   "order_highest": 0.19151,
+   "order_p": 0.99,
+   "p": 1.0,
+   "planted_0.1": 0.24681,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.34293,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.49835,
+   "planted_0.5_p": 0.005,
+   "planted_1.0": 0.82909,
+   "planted_1.0_p": 0.005
+  },
+  {
+   "split": "4",
+   "panel": "AB",
+   "texts": 578,
+   "rule": 0.15365,
+   "letters_mean": 0.14717,
+   "letters_highest": 0.17857,
+   "letters_p": 0.29,
+   "positions_mean": 0.39885,
+   "positions_highest": 0.42259,
+   "positions_p": 1.0,
+   "order_mean": 0.17181,
+   "order_highest": 0.17856,
+   "order_p": 1.0,
+   "p": 1.0,
+   "planted_0.1": 0.21438,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.28695,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.41119,
+   "planted_0.5_p": 0.065,
+   "planted_1.0": 0.67477,
+   "planted_1.0_p": 0.005
+  },
+  {
+   "split": "4",
+   "panel": "BB",
+   "texts": 102,
+   "rule": 0.15081,
+   "letters_mean": 0.15238,
+   "letters_highest": 0.20432,
+   "letters_p": 0.515,
+   "positions_mean": 0.41346,
+   "positions_highest": 0.45227,
+   "positions_p": 1.0,
+   "order_mean": 0.15634,
+   "order_highest": 0.17463,
+   "order_p": 0.8,
+   "p": 1.0,
+   "planted_0.1": 0.2079,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.28354,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.43257,
+   "planted_0.5_p": 0.11,
+   "planted_1.0": 0.72523,
+   "planted_1.0_p": 0.005
+  },
+  {
+   "split": "4",
+   "panel": "BH",
+   "texts": 902,
+   "rule": 0.17005,
+   "letters_mean": 0.17048,
+   "letters_highest": 0.19224,
+   "letters_p": 0.495,
+   "positions_mean": 0.43596,
+   "positions_highest": 0.45231,
+   "positions_p": 1.0,
+   "order_mean": 0.18045,
+   "order_highest": 0.18755,
+   "order_p": 1.0,
+   "p": 1.0,
+   "planted_0.1": 0.23389,
+   "planted_0.1_p": 1.0,
+   "planted_0.25": 0.3398,
+   "planted_0.25_p": 1.0,
+   "planted_0.5": 0.49144,
+   "planted_0.5_p": 0.005,
+   "planted_1.0": 0.82287,
+   "planted_1.0_p": 0.005
+  }
+ ],
+ "decisions": {
+  "BB": {
+   "texts": 102,
+   "p": 1.0,
+   "holm": 1.0,
+   "decision": "no advantage shown"
+  },
+  "BH": {
+   "texts": 902,
+   "p": 1.0,
+   "holm": 1.0,
+   "decision": "no advantage shown"
+  }
+ }
+}

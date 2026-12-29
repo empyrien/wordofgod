@@ -1,0 +1,274 @@
+{
+  "settings": {
+    "numbers": [
+      3,
+      19
+    ],
+    "number_to_label": 60,
+    "label_to_label": 250,
+    "look_ahead_paragraphs": 3,
+    "largest_scored_gap": 3,
+    "flank": 40,
+    "run": 6,
+    "copy_run": 8,
+    "margin": 1,
+    "reserved_split": "4",
+    "per_family": 2,
+    "per_status": 20,
+    "seed": "numbered-lists-1"
+  },
+  "sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0",
+    "records.tsv": "e1141bb374f0a9eb302bfa351c832d3c75b15e62f1cddd8c172ecc3289d5ffc0"
+  },
+  "script_sha256": "b2a6c31a981b002535ad855e6161b14385a8b501f8813070588ae35cf131d15b",
+  "input_notes": {
+    "rows without words, ignored": 154
+  },
+  "layout_check": {
+    "agrees": 23211,
+    "no words in forms.tsv": 9
+  },
+  "words_not_used": {
+    "nuh (nine, or not)": 7279,
+    "ordinal in a heading, date or title": 1155,
+    "basta (closed, or by six)": 189,
+    "dah (ten, village, or give)": 894,
+    "ashr alone (ten, or a tenth)": 201,
+    "thulth (a third, or three)": 140,
+    "sitt (six, or a form of 'is')": 27
+  },
+  "excluded_passages": [
+    [
+      "BB00001",
+      341,
+      341
+    ],
+    [
+      "BH00164",
+      15,
+      16
+    ],
+    [
+      "BH00415",
+      19,
+      19
+    ],
+    [
+      "BH01252",
+      4,
+      5
+    ],
+    [
+      "BH00051",
+      52,
+      52
+    ],
+    [
+      "BH00020",
+      22,
+      27
+    ],
+    [
+      "BH00132",
+      7,
+      37
+    ],
+    [
+      "BH00001",
+      30,
+      30
+    ],
+    [
+      "BB00014",
+      190,
+      191
+    ],
+    [
+      "BB00038",
+      76,
+      77
+    ],
+    [
+      "BB00012",
+      186,
+      187
+    ]
+  ],
+  "excluded_passages_not_found_in_raw": [],
+  "exclusions_without_coordinates": [],
+  "excluded_places_by_reason": {
+    "named passage": 2
+  },
+  "funnel": {
+    "Records in the catalogue table": {
+      "BB": 651,
+      "BH": 11661,
+      "AB": 10908,
+      "other": 0,
+      "BB and BH": 12312
+    },
+    "Records with original words": {
+      "BB": 651,
+      "BH": 11658,
+      "AB": 10902,
+      "other": 0,
+      "BB and BH": 12309
+    },
+    "Paragraphs with words": {
+      "BB": 28094,
+      "BH": 78882,
+      "AB": 41578,
+      "other": 0,
+      "BB and BH": 106976
+    },
+    "Words": {
+      "BB": 1639670,
+      "BH": 4516307,
+      "AB": 2104133,
+      "other": 0,
+      "BB and BH": 6155977
+    },
+    "Stated numbers from 3 to 19": {
+      "BB": 2622,
+      "BH": 960,
+      "AB": 1002,
+      "other": 0,
+      "BB and BH": 3582
+    },
+    "Paragraphs with such a number": {
+      "BB": 1719,
+      "BH": 730,
+      "AB": 700,
+      "other": 0,
+      "BB and BH": 2449
+    },
+    "Those that also have two different ordinals": {
+      "BB": 151,
+      "BH": 30,
+      "AB": 42,
+      "other": 0,
+      "BB and BH": 181
+    },
+    "Numbered lists found by the rule": {
+      "BB": 73,
+      "BH": 15,
+      "AB": 15,
+      "other": 0,
+      "BB and BH": 88
+    },
+    "Lists set aside because of the assessment": {
+      "BB": 0,
+      "BH": 2,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 2
+    },
+    "Distinct passages left after merging versions": {
+      "BB": 67,
+      "BH": 12,
+      "AB": 15,
+      "other": 0,
+      "BB and BH": 79
+    },
+    "Passages: every ordinal present": {
+      "BB": 35,
+      "BH": 6,
+      "AB": 10,
+      "other": 0,
+      "BB and BH": 41
+    },
+    "Passages: one to three ordinals absent": {
+      "BB": 8,
+      "BH": 3,
+      "AB": 1,
+      "other": 0,
+      "BB and BH": 11
+    },
+    "Short: a later ordinal is present": {
+      "BB": 5,
+      "BH": 1,
+      "AB": 1,
+      "other": 0,
+      "BB and BH": 6
+    },
+    "Short: the last ordinals are absent": {
+      "BB": 3,
+      "BH": 2,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 5
+    },
+    "Passages: more than three absent, not scored": {
+      "BB": 11,
+      "BH": 1,
+      "AB": 3,
+      "other": 0,
+      "BB and BH": 12
+    },
+    "Passages: more ordinals than stated": {
+      "BB": 3,
+      "BH": 0,
+      "AB": 1,
+      "other": 0,
+      "BB and BH": 3
+    },
+    "Passages: absent ordinal occurs elsewhere nearby": {
+      "BB": 10,
+      "BH": 2,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 12
+    },
+    "Short, at most two from a family": {
+      "BB": 6,
+      "BH": 3,
+      "AB": 1,
+      "other": 0,
+      "BB and BH": 9
+    },
+    "Short, family has another record": {
+      "BB": 1,
+      "BH": 1,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 2
+    },
+    "Short, another version matches on both sides": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 0
+    },
+    "Short with a version, at most two from a family": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 0
+    },
+    "The same, outside the reserved families": {
+      "BB": 0,
+      "BH": 0,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 0
+    },
+    "Shortlisted: short": {
+      "BB": 3,
+      "BH": 3,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 6
+    },
+    "Shortlisted: complete": {
+      "BB": 17,
+      "BH": 3,
+      "AB": 0,
+      "other": 0,
+      "BB and BH": 20
+    }
+  }
+}

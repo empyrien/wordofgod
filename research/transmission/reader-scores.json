@@ -1,0 +1,159 @@
+{
+  "census": {
+    "n": 30,
+    "first_levels": {
+      "1": 9,
+      "2": 10,
+      "3": 8,
+      "4": 3
+    },
+    "second_levels": {
+      "1": 7,
+      "2": 12,
+      "3": 8,
+      "4": 3
+    },
+    "agreement": 23,
+    "both_report": [
+      "2",
+      "6",
+      "9",
+      "10",
+      "12",
+      "15",
+      "20",
+      "29",
+      "41",
+      "42"
+    ],
+    "both_level2_or_more": [
+      "1",
+      "2",
+      "6",
+      "8",
+      "9",
+      "10",
+      "12",
+      "15",
+      "17",
+      "20",
+      "22",
+      "28",
+      "29",
+      "33",
+      "34",
+      "37",
+      "39",
+      "41",
+      "42"
+    ],
+    "disagreement": [
+      [
+        "4",
+        1,
+        2
+      ],
+      [
+        "5",
+        1,
+        2
+      ],
+      [
+        "18",
+        1,
+        2
+      ],
+      [
+        "19",
+        2,
+        1
+      ],
+      [
+        "21",
+        3,
+        1
+      ],
+      [
+        "23",
+        1,
+        2
+      ],
+      [
+        "33",
+        2,
+        3
+      ]
+    ],
+    "volume_yes_either": [
+      "41"
+    ],
+    "volume_disagreement": [
+      [
+        "41",
+        "N",
+        "Y"
+      ]
+    ]
+  },
+  "comparison": {
+    "n": 10,
+    "first_levels": {
+      "0": 6,
+      "1": 2,
+      "3": 2
+    },
+    "second_levels": {
+      "0": 6,
+      "1": 1,
+      "3": 3
+    },
+    "agreement": 9,
+    "both_report": [
+      "35",
+      "44"
+    ],
+    "both_level2_or_more": [
+      "35",
+      "44"
+    ],
+    "disagreement": [
+      [
+        "16",
+        1,
+        3
+      ]
+    ],
+    "volume_yes_either": [],
+    "volume_disagreement": []
+  },
+  "follow_up": {
+    "n": 4,
+    "first_levels": {
+      "1": 1,
+      "2": 1,
+      "4": 2
+    },
+    "second_levels": {
+      "1": 1,
+      "2": 1,
+      "4": 2
+    },
+    "agreement": 4,
+    "both_report": [
+      "7",
+      "40"
+    ],
+    "both_level2_or_more": [
+      "7",
+      "30",
+      "40"
+    ],
+    "disagreement": [],
+    "volume_yes_either": [
+      "7",
+      "30"
+    ],
+    "volume_disagreement": []
+  },
+  "comparison_threshold_exceeded": false
+}

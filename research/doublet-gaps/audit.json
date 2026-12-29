@@ -1,0 +1,306 @@
+{
+ "links": {
+  "P5": {
+   "as_run": {
+    "difference": 0.005946,
+    "p": 0.3838,
+    "strata": 24,
+    "n_true": 216,
+    "n_control": 2929,
+    "adjacent": {
+     "pair_types": 216,
+     "sites": 743,
+     "hits": 116,
+     "works_with_hits": 106,
+     "largest_work_share_of_hits": 0.017241
+    },
+    "control": {
+     "pair_types": 2987,
+     "sites": 5331,
+     "hits": 999,
+     "works_with_hits": 736,
+     "largest_work_share_of_hits": 0.015015
+    },
+    "interval_95_resampling_works": [
+     -0.017157,
+     0.02802
+    ]
+   },
+   "control_clean": {
+    "difference": 0.006605,
+    "p": 0.3838,
+    "strata": 24,
+    "n_true": 216,
+    "n_control": 2899,
+    "adjacent": {
+     "pair_types": 216,
+     "sites": 743,
+     "hits": 116,
+     "works_with_hits": 106,
+     "largest_work_share_of_hits": 0.017241
+    },
+    "control": {
+     "pair_types": 2955,
+     "sites": 5217,
+     "hits": 974,
+     "works_with_hits": 717,
+     "largest_work_share_of_hits": 0.0154
+    }
+   },
+   "particles_ignored": {
+    "difference": 0.02601,
+    "p": 0.1128,
+    "strata": 25,
+    "n_true": 248,
+    "n_control": 2923,
+    "adjacent": {
+     "pair_types": 248,
+     "sites": 857,
+     "hits": 141,
+     "works_with_hits": 125,
+     "largest_work_share_of_hits": 0.021277
+    },
+    "control": {
+     "pair_types": 2955,
+     "sites": 5217,
+     "hits": 974,
+     "works_with_hits": 717,
+     "largest_work_share_of_hits": 0.0154
+    }
+   },
+   "strict": {
+    "difference": 0.001603,
+    "p": 0.4544,
+    "strata": 23,
+    "n_true": 195,
+    "n_control": 2808,
+    "adjacent": {
+     "pair_types": 195,
+     "sites": 587,
+     "hits": 61,
+     "works_with_hits": 60,
+     "largest_work_share_of_hits": 0.032787
+    },
+    "control": {
+     "pair_types": 2870,
+     "sites": 4961,
+     "hits": 924,
+     "works_with_hits": 694,
+     "largest_work_share_of_hits": 0.015152
+    },
+    "interval_95_resampling_works": [
+     -0.028161,
+     0.019603
+    ]
+   },
+   "strict_content": {
+    "difference": 0.053245,
+    "p": 0.0122,
+    "strata": 14,
+    "n_true": 124,
+    "n_control": 426,
+    "adjacent": {
+     "pair_types": 127,
+     "sites": 435,
+     "hits": 37,
+     "works_with_hits": 36,
+     "largest_work_share_of_hits": 0.054054
+    },
+    "control": {
+     "pair_types": 433,
+     "sites": 1021,
+     "hits": 99,
+     "works_with_hits": 93,
+     "largest_work_share_of_hits": 0.020202
+    }
+   },
+   "counts": {
+    "best link differs from study.py": 0,
+    "control: sites in paragraphs too short for the copy test": 156,
+    "control: sites copied from Bab texts without the Arabic label": 2,
+    "control: hits made only of the Bab's 150 commonest words": 884,
+    "adjacent: sites in paragraphs too short for the copy test": 93,
+    "adjacent: sites copied from Bab texts without the Arabic label": 0,
+    "adjacent: hits made only of the Bab's 150 commonest words": 28,
+    "control pair types with wording of this length in the Bab, any particle or label": 45,
+    "adjacent pair types with wording of this length in the Bab, any particle or label": 10,
+    "control pair types adjacent in the Bab apart from a particle": 32
+   },
+   "reproduces_summary": {
+    "difference": [
+     0.005946,
+     0.005946,
+     true
+    ],
+    "n_true": [
+     216,
+     216,
+     true
+    ],
+    "n_control": [
+     2929,
+     2929,
+     true
+    ]
+   }
+  },
+  "P6": {
+   "as_run": {
+    "difference": -0.000551,
+    "p": 0.4878,
+    "strata": 12,
+    "n_true": 262,
+    "n_control": 2801,
+    "adjacent": {
+     "pair_types": 262,
+     "sites": 694,
+     "hits": 9,
+     "works_with_hits": 9,
+     "largest_work_share_of_hits": 0.111111
+    },
+    "control": {
+     "pair_types": 2989,
+     "sites": 4629,
+     "hits": 105,
+     "works_with_hits": 100,
+     "largest_work_share_of_hits": 0.028571
+    },
+    "interval_95_resampling_works": [
+     -0.009899,
+     0.007717
+    ]
+   },
+   "control_clean": {
+    "difference": -0.000674,
+    "p": 0.5236,
+    "strata": 12,
+    "n_true": 262,
+    "n_control": 2784,
+    "adjacent": {
+     "pair_types": 262,
+     "sites": 694,
+     "hits": 9,
+     "works_with_hits": 9,
+     "largest_work_share_of_hits": 0.111111
+    },
+    "control": {
+     "pair_types": 2972,
+     "sites": 4602,
+     "hits": 105,
+     "works_with_hits": 100,
+     "largest_work_share_of_hits": 0.028571
+    }
+   },
+   "particles_ignored": {
+    "difference": -0.001684,
+    "p": 0.5648,
+    "strata": 12,
+    "n_true": 279,
+    "n_control": 2784,
+    "adjacent": {
+     "pair_types": 279,
+     "sites": 721,
+     "hits": 9,
+     "works_with_hits": 9,
+     "largest_work_share_of_hits": 0.111111
+    },
+    "control": {
+     "pair_types": 2972,
+     "sites": 4602,
+     "hits": 105,
+     "works_with_hits": 100,
+     "largest_work_share_of_hits": 0.028571
+    }
+   },
+   "strict": {
+    "difference": -0.004174,
+    "p": 0.7182,
+    "strata": 12,
+    "n_true": 252,
+    "n_control": 2711,
+    "adjacent": {
+     "pair_types": 252,
+     "sites": 630,
+     "hits": 3,
+     "works_with_hits": 3,
+     "largest_work_share_of_hits": 0.333333
+    },
+    "control": {
+     "pair_types": 2897,
+     "sites": 4451,
+     "hits": 105,
+     "works_with_hits": 100,
+     "largest_work_share_of_hits": 0.028571
+    },
+    "interval_95_resampling_works": [
+     -0.014831,
+     0.002909
+    ]
+   },
+   "strict_content": {
+    "difference": -0.000915,
+    "p": 0.5308,
+    "strata": 12,
+    "n_true": 201,
+    "n_control": 1745,
+    "adjacent": {
+     "pair_types": 201,
+     "sites": 541,
+     "hits": 2,
+     "works_with_hits": 2,
+     "largest_work_share_of_hits": 0.5
+    },
+    "control": {
+     "pair_types": 1875,
+     "sites": 2793,
+     "hits": 36,
+     "works_with_hits": 35,
+     "largest_work_share_of_hits": 0.055556
+    }
+   },
+   "counts": {
+    "best link differs from study.py": 0,
+    "control: sites in paragraphs too short for the copy test": 74,
+    "control: sites copied from Bab texts without the Arabic label": 0,
+    "adjacent: sites in paragraphs too short for the copy test": 42,
+    "adjacent: sites copied from Bab texts without the Arabic label": 0,
+    "control: hits made only of the Bab's 150 commonest words": 69,
+    "adjacent: hits made only of the Bab's 150 commonest words": 1,
+    "control pair types with wording of this length in the Bab, any particle or label": 40,
+    "control pair types adjacent in the Bab apart from a particle": 17,
+    "adjacent pair types with wording of this length in the Bab, any particle or label": 5
+   },
+   "reproduces_summary": {
+    "difference": [
+     -0.000551,
+     -0.000551,
+     true
+    ],
+    "n_true": [
+     262,
+     262,
+     true
+    ],
+    "n_control": [
+     2801,
+     2801,
+     true
+    ]
+   }
+  }
+ },
+ "reserve": {
+  "families_in_reserve": 4577,
+  "families_in_reserve_and_another_split": 0,
+  "records_without_family": 0,
+  "arabic_BH_reserve_records_of_20_words_or_more": 1296,
+  "of_those_sharing_such_a_run_with_unreserved_BH": 9,
+  "cards_from_reserve": 0,
+  "known_root_sites_scored_by_recovery": {
+   "gap_2_12: other splits": 98,
+   "gap_2_12: reserve": 22,
+   "gap_1: other splits": 17,
+   "gap_1: reserve": 3
+  }
+ }
+}

@@ -1,0 +1,280 @@
+{
+  "status": "ready, cards pilot only",
+  "outside_words_choose_the_second_half": "not supported",
+  "results": {
+    "summary": {
+      "units": 171,
+      "neighbours": {
+        "BB00016": {
+          "compared": 171,
+          "same_outside_words_first_half": 166,
+          "same_outside_words_second_half": 113
+        }
+      },
+      "pair": {
+        "right": 0,
+        "wrong": 1,
+        "silent": 170,
+        "p": 1.0,
+        "planted": [
+          {
+            "right": 69,
+            "wrong": 6,
+            "silent": 96,
+            "p": 0.0
+          },
+          {
+            "right": 66,
+            "wrong": 4,
+            "silent": 101,
+            "p": 0.0
+          },
+          {
+            "right": 64,
+            "wrong": 3,
+            "silent": 104,
+            "p": 0.0
+          },
+          {
+            "right": 74,
+            "wrong": 6,
+            "silent": 91,
+            "p": 0.0
+          },
+          {
+            "right": 56,
+            "wrong": 5,
+            "silent": 110,
+            "p": 0.0
+          }
+        ],
+        "finding": "no link found"
+      },
+      "next": {
+        "right": 38,
+        "wrong": 14,
+        "silent": 119,
+        "p": 0.000598,
+        "planted": [
+          {
+            "right": 111,
+            "wrong": 18,
+            "silent": 42,
+            "p": 0.0
+          },
+          {
+            "right": 86,
+            "wrong": 43,
+            "silent": 42,
+            "p": 9.6e-05
+          },
+          {
+            "right": 88,
+            "wrong": 42,
+            "silent": 41,
+            "p": 3.4e-05
+          },
+          {
+            "right": 96,
+            "wrong": 31,
+            "silent": 44,
+            "p": 0.0
+          },
+          {
+            "right": 91,
+            "wrong": 33,
+            "silent": 47,
+            "p": 0.0
+          }
+        ],
+        "finding": "link"
+      }
+    },
+    "prayers": {
+      "units": 14,
+      "neighbours": {
+        "BB00181": {
+          "compared": 14,
+          "same_outside_words_first_half": 6,
+          "same_outside_words_second_half": 8
+        },
+        "BB00254": {
+          "compared": 14,
+          "same_outside_words_first_half": 1,
+          "same_outside_words_second_half": 7
+        },
+        "BB00212": {
+          "compared": 13,
+          "same_outside_words_first_half": 2,
+          "same_outside_words_second_half": 7
+        }
+      },
+      "pair": {
+        "right": 1,
+        "wrong": 0,
+        "silent": 13,
+        "p": 0.5,
+        "planted": [
+          {
+            "right": 9,
+            "wrong": 0,
+            "silent": 5,
+            "p": 0.001953
+          },
+          {
+            "right": 10,
+            "wrong": 0,
+            "silent": 4,
+            "p": 0.000977
+          },
+          {
+            "right": 10,
+            "wrong": 0,
+            "silent": 4,
+            "p": 0.000977
+          },
+          {
+            "right": 6,
+            "wrong": 1,
+            "silent": 7,
+            "p": 0.0625
+          },
+          {
+            "right": 10,
+            "wrong": 0,
+            "silent": 4,
+            "p": 0.000977
+          }
+        ],
+        "finding": "no link found"
+      },
+      "next": {
+        "right": 4,
+        "wrong": 2,
+        "silent": 8,
+        "p": 0.34375,
+        "planted": [
+          {
+            "right": 10,
+            "wrong": 0,
+            "silent": 4,
+            "p": 0.000977
+          },
+          {
+            "right": 10,
+            "wrong": 1,
+            "silent": 3,
+            "p": 0.005859
+          },
+          {
+            "right": 11,
+            "wrong": 0,
+            "silent": 3,
+            "p": 0.000488
+          },
+          {
+            "right": 11,
+            "wrong": 0,
+            "silent": 3,
+            "p": 0.000488
+          },
+          {
+            "right": 9,
+            "wrong": 2,
+            "silent": 3,
+            "p": 0.032715
+          }
+        ],
+        "finding": "no link found"
+      },
+      "same_name_in_another_prayer": {
+        "right": 5,
+        "wrong": 0,
+        "silent": 9,
+        "p": 0.03125
+      },
+      "names_at_same_paragraph": {
+        "BB00181 and BB00212": {
+          "compared": 27,
+          "alike": 19
+        },
+        "BB00181 and BB00254": {
+          "compared": 28,
+          "alike": 22
+        },
+        "BB00212 and BB00254": {
+          "compared": 27,
+          "alike": 17
+        }
+      }
+    }
+  },
+  "rows": {
+    "BB00016": 361,
+    "BB00181": 28,
+    "BB00212": 27,
+    "BB00254": 28
+  },
+  "paragraphs_skipped": {
+    "BB00016": {
+      "neither marker": 18
+    },
+    "BB00181": {},
+    "BB00212": {
+      "a marker is missing or repeated": 1
+    },
+    "BB00254": {}
+  },
+  "disagreements_with_eligible_csv": {
+    "BB00016": [],
+    "BB00181": [],
+    "BB00212": [],
+    "BB00254": []
+  },
+  "repeated_paragraph_numbers": [],
+  "red_prayer_BB00227": "in split 4, text not opened",
+  "passages_for_readers": 11,
+  "passages_by_work": {
+    "BB00181": 2,
+    "BB00212": 1,
+    "BB00254": 5,
+    "BB00016": 3
+  },
+  "cards_by_kind": {
+    "outside": {
+      "cards": 11,
+      "needed_correct": 9
+    },
+    "name": {
+      "cards": 11,
+      "needed_correct": 9
+    },
+    "next": {
+      "cards": 9,
+      "needed_correct": 8
+    }
+  },
+  "input_sha256": {
+    "records.csv": "8352c1351d4e5477949c11eb08979c8c97472970f33ca001f19da7402606bfd9",
+    "forms.tsv": "b6629eee412452b48af66984b2614ed89eeb96bb9cf98182b3f5d6499ba1e4d0"
+  },
+  "same_input_as_earlier_summary": true,
+  "script_sha256": {
+    "test.py": "1c1ead7cbe96e49b6756fba6c46f92c62eb025dff3113ebfcb2d2a19458fa721",
+    "study.py": "ea7daba0087a149d012d9eef464d335e9bd7411c79a39e9984ba327535f7e549",
+    "protocol.md": "1d134c63692035c6b2de0d12388aa3dd7a385406fa779a03c6c0608e02d52f9a",
+    "eligible.csv": "92554662fcba0ea41abd494d1328de5aba4648e168223980bbb9591bd0c4c158"
+  },
+  "output_sha256": {
+    "cards/deck1.md": "f14c42babefff7eb781b1495acef89fa7b28d0f4e4227453c75bfb064167743f",
+    "cards/deck2.md": "3bab55642ba82bb9e56aa2f1c7e0d97501e94939d2c7cfd5907ff03326489db1",
+    "cards/deck3.md": "aa5ab0ba9c3ba2493b5192ff1ddf9eac2ef0dca0b8adbc2263ac51101c2c4d7f",
+    "coordinates.csv": "07ff6051eb0ea440b4ebd52c2e88e3058ef92c02547d2716aac7c358019a73d8",
+    "private/key.json": "a1fa4bbf4f20a079057b383cf25a23125c253e84e8cf69e0fc633d480550bde9",
+    "private/links.csv": "e04e54a4655326034cc1e905d6a5cfecc7e6040d7a896becf34f69519f471c15",
+    "units.csv": "6f80959b98bec9f1848e3a40a57510d8b33ed97c8522a2604364bdeda6428759",
+    "withheld/deck1.md": "854c11c6f3a7c2b75e1fbf5d394d614c01dcf5ff7bf86732ed164bf33a426c1a",
+    "withheld/deck2.md": "d69d8fa5d55ae48cc7e8a6c7ae2a8962c5d86ac40d955db81db86d558dd7a60e",
+    "withheld/deck3.md": "9bdfb59d636791ae1cb74e697c3baa6e3ec3b5d6acd887b6682d94a383791662"
+  }
+}
