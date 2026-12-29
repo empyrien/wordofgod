@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 337 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 348 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 10 | 3 | 0 | 0 | 2 |
+| Numerical word positions and shared openings | 1 | 11 | 3 | 0 | 0 | 2 |
 | Recovering words and word order from abjad values | 4 | 16 | 4 | 0 | 0 | 13 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 16 |
-| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
+| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 17 |
+| Abjad totals, divisibility and periodicity | 1 | 7 | 2 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 7 | 9 | 5 | 3 | 0 | 14 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 21 | 20 | 11 | 0 | 0 | 36 |
-| Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 6 | 1 | 4 | 1 | 0 | 10 |
+| Quotation, vocabulary and passage retrieval | 22 | 20 | 12 | 0 | 0 | 40 |
+| Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 3 |
+| Author-stated numbers, names and units | 7 | 1 | 4 | 1 | 0 | 10 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -55,6 +55,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does selecting the start and divisor predict a later stretch of the same work?](word-steps/README.md) No corrected advantage in 80 BH and 68 BB interiors. After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections. Gap reshuffling with family correction. BH p = .0118 and BB p = .2240 with threshold .00179.
 
 - **No reliable support.** [Do more references give exact instructions to look up a word relative to a Qurʾānic phrase?](index-table/results.md) No new exact instruction in the narrow screen. A marker and a nearby book name occur with temporal expressions and common formulas. Descriptive search across 12,312 documents. None of eight strict cases in uncorrected text. The damaged control returns only after restoration.
+
+- **No reliable support.** [Do the Báb’s single changed words, read in manuscript order, form a statement in 54 unread chapters?](changed-word-reading/README.md) 28 words, no more connected than shuffles. Three of 27 neighbouring pairs stand side by side somewhere in the Qur’án or the commentary. Shuffled orders average 4.0. Three model readers did not pick the true order from five unlabelled lists. p = .86 against a threshold of .01 fixed in advance. 9,999 shuffles. All 99 one-word changes gave 29 of 98 pairs against a mean of 30.2, p = .71.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -316,6 +318,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do the headings in the Báb’s letter use all ordered pairs of four expressions?](weekday/README.md) Sixteen combinations in print. The print and Princeton 13 supply the damaged heading. The final six change order across witnesses. The five middle lists do not total the predicted 64.
 
+- **Observed.** [How closely do the typed verse marks follow the marks in the manuscript?](forty-two-verses/README.md) 339 of 352 places. All 13 differences are typed marks that a second reader also did not find in the ink. Seven are inside the text, three follow the invocation and three close a chapter.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -337,6 +341,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Can prayer bodies identify their letters after removing the opening?](nineteen/other.md) Neither primary measure met the .025 threshold. Five of thirteen repeated-label prayers had a nearest neighbor with their own label. Local label permutation. Joint similarity p = .04730 and own-letter share p = .64518.
 
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
+
+- **Inconclusive.** [Do the chapter openings divisible by 171 survive a second text and a check of the photographs?](changed-word-reading/README.md) Three strings in each. The strings are المق, الميص and المعرا in every version. In the second text chapter 17 drops out.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
@@ -512,6 +518,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the familiar saying restore the Báb’s last word at the same three pronoun pairs?](weekday/voices.md) A different word completes the sentence. Word after the final conjunction and first-person pronoun in BB00002 paragraph 1890.
 
+- **Exact prediction missed.** [Does Bahá’u’lláh reuse any of the 55 Qur’ánic phrases that the commentary on Joseph changes by one word?](changed-word-reading/README.md) None of 55 in 11,661 texts. For the 55 qualifying one-word changes in the typed transcription of INBA 3, no changed five-word phrase occurs in the 11,661 eligible original-language texts of Bahá’u’lláh in the Partial Inventory collection at commit c6ce6b9.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -573,6 +581,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Can the six anniversaries in the Book of Names be tied to specific nights and witnesses?](copy-orders/road.md) Two copies agree on the sequence of places. The pilgrimage, Isfahan and the two mountain prisons fit the proposed order. The sources do not supply a dated list of those present.
 
 - **Inconclusive.** [Does alternating grammatical person predict a further pair of testimony clauses?](weekday/voices.md) One more opening pair works but the continuation fails. The Sūriy-i-Ḥusayn changes to calling. The reply reverses three prepositions after an additional one. A second text with the same three prepositions concerns recitation.
+
+- **Inconclusive.** [Do Bahá’u’lláh’s and ‘Abdu’l-Bahá’s quotations of the commentary on Joseph follow INBA 3 or another text?](changed-word-reading/README.md) Second text agrees at 11 of 16 differences. Thirty quoting passages were collated. Twenty have no difference from INBA 3. Photographs confirm the typed wording of INBA 3 at 14 of the 16 places.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -646,6 +656,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Can the two separately introduced ring sayings be located without their shared ring phrase?](products/readings.md) Two distinct longer contexts. An independent comparison selects the First for one and the Last for the other. The literal forecast of the ending fails.
 
+- **Observed.** [How much of the commentary on Joseph repeats the Qur’án word for word?](changed-word-reading/README.md) 1,873 runs covering 11.4% of the words. Of the runs of four or more equal words, 1,683 match the Qur’án exactly, 171 differ in one word and 19 in two. They hold 11,178 of 97,999 words.
+
+- **Observed.** [Where do Bahá’u’lláh’s writings repeat the commentary on Joseph word for word?](changed-word-reading/README.md) 24 long runs in ten texts, from eight chapters. Runs of ten or more words with a non-Qur’ánic word form come from chapters 4, 24, 28, 29, 54, 57, 58 and 93. The Lawḥ-i-Sarráj holds seven runs and the Kitáb-i-Badí‘ four.
+
+- **Observed.** [Which verse do the two Tablets catalogued as commentaries on a verse of the Qayyúmu’l-Asmá’ explain?](changed-word-reading/README.md) Chapter 4, typed verses 37 and 38, in both. Paragraph 2 of BH00135 shares runs of 21, 27 and 28 words with those verses in INBA 3. AB00017 quotes the same verses phrase by phrase.
+
+- **Observed.** [Do two texts of the commentary on Joseph have the same changed Qur’ánic words?](changed-word-reading/README.md) Same word at 54 of 55 places. The other place differs from the Qur’án in both texts. INBA 3 also has the Qur’án’s plain wording at 55 runs where the second text differs by a word or more.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -659,6 +677,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does “before” reveal a compound given name?](blind/README.md) Name order matched ten times. Three distinct names matched the authorized English. In two separate tablets, ‘Alí before Akbar referred to two different people.
 
 - **Observed.** [Which two letters are spoken in Persian Hidden Word 77?](hidden-word-clues.md) Known name identified. The account releases two letters of a name before a voice calls a halt. ‘Abdu’l‑Bahá identifies them as B and H of Bahá.
+
+- **Observed.** [Does the typed transcription of INBA 3 have what the scribe wrote where two texts disagree?](changed-word-reading/README.md) As typed at 45 of 56 places. At three places the typist restored the Qur’án’s wording where the scribe wrote a changed word. Four groups of detached letters also need correcting.
 
 ## Author-stated numbers, names and units
 
@@ -675,6 +695,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does a run from al-qidam to al-mustaqdim give the value of the opening name?](bell/counts.md) Neither count fits the written series. Nearest start within 300 words in all BB and BH originals under the singular word filter. No ruling on devotional practice.
 
 - **Exact prediction missed.** [Does the general visitation prescribe nineteen repetitions at each of the five gates?](products/five.md) Nineteen across the five. BB00207 paragraph 7, checked against MKI 4494 leaf 56.
+
+- **Exact prediction missed.** [Do the manuscript’s verse marks give each chapter of the commentary on Joseph its stated forty-two verses?](forty-two-verses/README.md) Two of six sampled chapters. Divider marks in chapters 12, 29, 30, 32, 67 and 70 of INBA 3, as two language-model readers recorded them, counting the invocation, the verse of Joseph and the detached letters as units.
 
 - **No reliable support.** [Does the four-four-four-four-three division independently predict the five invocations elsewhere?](products/five.md) No second qualifying sequence. The five pairs recur without these counts. The recognized repetition sequence returns the starting example only. Spelled-number screen. One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.
 

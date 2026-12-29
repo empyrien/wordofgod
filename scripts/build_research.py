@@ -20,6 +20,17 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "forty-two-verses/README.md": "Count the verse marks of the Báb’s commentary on Joseph in the typed transcription and in photographs of the manuscript.",
+    "forty-two-verses/protocol.md": "The sample, the reading and the two predictions fixed before the manuscript readings came back.",
+    "forty-two-verses/reader-instructions.md": "The instructions given to each reader of the manuscript’s verse marks.",
+    "forty-two-verses/second-reader-instructions.md": "The instructions given to each second reader of disputed places.",
+    "changed-word-reading/README.md": "Read the Báb’s single changed words across all 111 chapters of the commentary on Joseph, and see where Bahá’u’lláh quotes it.",
+    "changed-word-reading/protocol.md": "The spelling, alignment, span and scoring rules fixed before the held-out chapters were aligned.",
+    "changed-word-reading/readers.md": "Answers of three model readers to five unlabelled word lists.",
+    "changed-word-reading/manuscript-check/wording-instructions-1.md": "The instructions for reading the first fifteen disputed wordings in photographs of INBA 3.",
+    "changed-word-reading/manuscript-check/wording-instructions-2.md": "The instructions for reading eighteen further disputed wordings in photographs of INBA 3.",
+    "changed-word-reading/manuscript-check/letters-instructions.md": "The instructions for reading the detached letters of 24 chapters in photographs of INBA 3.",
+    "changed-word-reading/manuscript-check/rescan-instructions.md": "The instructions for three places read in the library’s rescan of INBA 3.",
     "two-names/README.md": "Compare the two highest values in the Báb’s summary of 361 names and test word order in Bahá’u’lláh’s Writings.",
     "two-names/protocol.md": "Prediction rules, catalogue exclusions and controls for the initial ordered-pair test.",
     "two-names/reserve.md": "Predictions for a reserved group of passages using the preceding words alone.",
@@ -432,9 +443,57 @@ mirrors/README.md mirrors/protocol.md mirrors/check.py mirrors/results.json
 switches/README.md switches/protocol.md switches/compare.py switches/results.json
 blind/README.md blind/protocol.md blind/predict.py blind/predictions.json blind/reader-guesses.md
 blind/reserve.py blind/holdout.json blind/adjudication.json
+changed-word-reading/README.md changed-word-reading/protocol.md changed-word-reading/readers.md
+changed-word-reading/text.py changed-word-reading/align.py changed-word-reading/extract.py changed-word-reading/score.py
+changed-word-reading/tables.py changed-word-reading/transfer.py changed-word-reading/quotes.py
+changed-word-reading/frozen.sha256 changed-word-reading/reader-lists.txt changed-word-reading/reader-key.json
+changed-word-reading/concordance.csv changed-word-reading/changed-words.csv changed-word-reading/summary.json
+changed-word-reading/held-out-score.json changed-word-reading/transfer.json
+changed-word-reading/quotations.csv changed-word-reading/quotations.json
+changed-word-reading/collate.py changed-word-reading/quotation-variants.csv changed-word-reading/quotation-variants.json
+changed-word-reading/second_text.py changed-word-reading/second-text.json changed-word-reading/second-text-letters.csv
+changed-word-reading/second-text-runs.csv changed-word-reading/second-text-changed-words.csv changed-word-reading/second-text-quotations.csv
+changed-word-reading/opening_letters.py changed-word-reading/opening-letters.json
+changed-word-reading/manuscript-check/wording-instructions-1.md changed-word-reading/manuscript-check/wording-instructions-2.md
+changed-word-reading/manuscript-check/letters-instructions.md changed-word-reading/manuscript-check/rescan-instructions.md
+changed-word-reading/manuscript-check/check.py changed-word-reading/manuscript-check/key.json changed-word-reading/manuscript-check/readings.json
+changed-word-reading/manuscript-check/results.csv changed-word-reading/manuscript-check/results.json
+forty-two-verses/README.md forty-two-verses/protocol.md forty-two-verses/reader-instructions.md forty-two-verses/second-reader-instructions.md
+forty-two-verses/qa_parse.py forty-two-verses/census.py forty-two-verses/kit.py forty-two-verses/count.py
+forty-two-verses/crop_pages.sh forty-two-verses/render.swift
+forty-two-verses/typed-counts.csv forty-two-verses/typed-summary.json
+forty-two-verses/readings.json forty-two-verses/second-readings.json forty-two-verses/places.csv forty-two-verses/results.json
+forty-two-verses/kits/ch001.txt forty-two-verses/kits/ch012.txt forty-two-verses/kits/ch029.txt forty-two-verses/kits/ch030.txt
+forty-two-verses/kits/ch032.txt forty-two-verses/kits/ch067.txt forty-two-verses/kits/ch070.txt
 """.split()
 
 DATASETS = {
+    "forty-two-verses/typed-counts.csv": ("Typed verse marks in each of the 111 chapters of the commentary on Joseph", "forty-two-verses/README.md"),
+    "forty-two-verses/typed-summary.json": ("How many chapters carry each number of typed verse marks", "forty-two-verses/README.md"),
+    "forty-two-verses/readings.json": ("First readers’ answers at every numbered place in seven chapters", "forty-two-verses/README.md"),
+    "forty-two-verses/second-readings.json": ("Second readers’ answers at the disputed and control places", "forty-two-verses/README.md"),
+    "forty-two-verses/places.csv": ("Every numbered place with the typed mark, both readings and the settled mark", "forty-two-verses/README.md"),
+    "forty-two-verses/results.json": ("Verse-mark counts for the calibration chapter and six sampled chapters", "forty-two-verses/README.md"),
+    "changed-word-reading/quotation-variants.csv": ("Word-by-word differences between the commentary and the passages that quote it", "changed-word-reading/README.md"),
+    "changed-word-reading/quotation-variants.json": ("Totals for the 30 quoting passages", "changed-word-reading/README.md"),
+    "changed-word-reading/second-text.json": ("Totals for INBA 3 against a second text, in all 111 chapters", "changed-word-reading/README.md"),
+    "changed-word-reading/second-text-letters.csv": ("Detached letters of each chapter in two texts", "changed-word-reading/README.md"),
+    "changed-word-reading/second-text-runs.csv": ("Qur’ánic runs of INBA 3 that the second text words differently", "changed-word-reading/README.md"),
+    "changed-word-reading/second-text-changed-words.csv": ("The 171 changed words of INBA 3 looked up in the second text", "changed-word-reading/README.md"),
+    "changed-word-reading/second-text-quotations.csv": ("Sixteen differences between quotations and INBA 3 looked up in the second text", "changed-word-reading/README.md"),
+    "changed-word-reading/opening-letters.json": ("Openings that sum to multiples of 171 in three sets of letters", "changed-word-reading/README.md"),
+    "changed-word-reading/manuscript-check/key.json": ("Which text each labelled wording came from", "changed-word-reading/README.md"),
+    "changed-word-reading/manuscript-check/readings.json": ("The readers’ answers for disputed wordings and letters", "changed-word-reading/README.md"),
+    "changed-word-reading/manuscript-check/results.csv": ("Both readings and the verdict at each disputed place", "changed-word-reading/README.md"),
+    "changed-word-reading/manuscript-check/results.json": ("Totals of the photograph check", "changed-word-reading/README.md"),
+    "changed-word-reading/concordance.csv": ("All 1,873 runs of four or more Qur’ánic words in the commentary on Joseph", "changed-word-reading/README.md"),
+    "changed-word-reading/changed-words.csv": ("All 171 Qur’ánic runs with one changed word, and why each was kept or set aside", "changed-word-reading/protocol.md"),
+    "changed-word-reading/summary.json": ("Alignment totals and the leading sura of each chapter", "changed-word-reading/README.md"),
+    "changed-word-reading/held-out-score.json": ("Adjacency scores and shuffles for the held-out word sequences", "changed-word-reading/protocol.md"),
+    "changed-word-reading/reader-key.json": ("Which unlabelled list held the true order", "changed-word-reading/readers.md"),
+    "changed-word-reading/transfer.json": ("55 changed phrases and their Qur’ánic originals searched in three authors’ texts", "changed-word-reading/protocol.md"),
+    "changed-word-reading/quotations.csv": ("Runs of seven or more words shared by the commentary and Bahá’u’lláh or ‘Abdu’l-Bahá", "changed-word-reading/README.md"),
+    "changed-word-reading/quotations.json": ("Every shared run in three authors’ texts, with totals", "changed-word-reading/README.md"),
     "two-names/names.csv": ("The 361 entries of BB00016 in five grammatical positions", "two-names/README.md"),
     "two-names/predictions.json": ("Word order forecasts from numerical differences, order and masked values", "two-names/protocol.md"),
     "two-names/outcome.json": ("Word order scores and reverse-order controls", "two-names/README.md"),
