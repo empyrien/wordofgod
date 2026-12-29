@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/forty-two-verses/second-reader-instructions/">
+<meta name="description" content="The instructions given to each second reader of disputed places.">
+<title>Second reading: named places in one chapter of an Arabic manuscript · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Second reading: named places in one chapter of an Arabic manuscript</h1>
+<p><em>The readers received this text with absolute folder paths where relative ones are shown here. Nothing else was changed.</em></p>
+<p>You are an independent second reader. Another reader has already gone through this chapter. You are given a short list of numbered places in it and asked to look at each one closely, on your own tight crops of the manuscript photographs, and to record whether the scribe wrote a verse-divider mark there. You are not told what the first reader or any printed edition has at these places, and the list mixes places of different kinds on purpose. Report only what you see on the page. A careful &quot;no mark&quot; or &quot;cannot tell&quot; is as useful as a &quot;mark&quot;.</p>
+<h2>The manuscript and the mark</h2>
+<ul>
+<li>The manuscript is a clear naskh hand, about 22 lines to a page, written right to left. The text is rhymed Arabic prose: most verses end in a word with the accusative ending -an (for example عليماً, مسطوراً).</li>
+<li>The scribe ends a verse with a small divider mark written straight after the verse&#39;s last word. It usually looks like a small isolated letter hā&#39; or a tiny ring: «ه». On some pages it is a small bold hook or blob instead. When a verse ends at the left end of a line and there is no room, the mark is written above the last word. The divider is not part of the word and should not be confused with the final letter of words that really end in ه/ة, with a sukūn sign above a letter, with the two strokes of a tanwīn, or with dots.</li>
+<li>Many words ending in -an stand in the middle of a verse and have no divider after them. So a rhyme-looking word is not evidence of a divider. Look at the ink.</li>
+</ul>
+<h2>Your materials</h2>
+<ul>
+<li>The kit (absolute path in your assignment): the chapter&#39;s text from a typed transcription with every candidate place numbered <code>[1]</code>, <code>[2]</code>, … The typed text is only a crib to help you find your place; the manuscript may differ from it by a word here and there. The kit does not say where the typed edition puts verse ends.</li>
+<li>Lines <code>===== written page P (PDF page Q) =====</code> in the kit say roughly where the typed edition changes page. They can be off by a few lines.</li>
+<li>Pre-rendered overview crops of each manuscript page, six per page, in <code>crops/</code>: <code>p&lt;P&gt;_b&lt;1|2|3&gt;_&lt;right|left&gt;.png</code> (P = written page number; b1/b2/b3 = top, middle, bottom band; Arabic lines start at the right, so read <code>right</code> before <code>left</code>). Use them to find each place.</li>
+<li>For every place on your list make your own tight crop (two or three lines high, at scale 45–60) and decide from that. The command, on one line:
+<code>./render inba3-facsimile.pdf &lt;PDF page&gt; &lt;out.png&gt; &lt;scale&gt; &lt;x0&gt; &lt;y0&gt; &lt;x1&gt; &lt;y1&gt;</code>
+where x0 y0 x1 y1 are fractions of the page from its top-left corner. PDF page = written page + 4, except written pages 56–61 are PDF pages 62–67 and written pages 62–63 are PDF pages 60–61. On even PDF pages the text block is on the right half of the photograph (x about 0.40–0.87), on odd PDF pages on the left (x about 0.12–0.68). Write your crops under the zoom folder named in your assignment (create it if needed).</li>
+<li>Use the Read tool to look at images.</li>
+</ul>
+<h2>What to record</h2>
+<p>For every place number on your list decide:</p>
+<ul>
+<li><code>D</code>: a divider mark is written right after this word (or above it at a line end);</li>
+<li><code>N</code>: the word is there and no divider follows it;</li>
+<li><code>U</code>: you cannot tell even on a tight crop, or you could not find the word.</li>
+</ul>
+<p>Decide from the ink, not from the meaning of the text or from what number of verses anyone might expect. If the chapter heading states a number, ignore it. Do not look at any file other than these instructions, your kit and manuscript images: other files in that work folder hold other readers&#39; answers, and looking at them would spoil the study.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path given in your assignment, in this form, and nothing else in that file:</p>
+<pre><code class="language-json">{
+  &quot;chapter&quot;: 0,
+  &quot;reader&quot;: &quot;your reader label&quot;,
+  &quot;marks&quot;: [
+    {&quot;k&quot;: 3, &quot;mark&quot;: &quot;D&quot;, &quot;where&quot;: &quot;written page 20, line 4, left end&quot;, &quot;what_i_see&quot;: &quot;a small ring after the word, then a gap&quot;, &quot;confidence&quot;: &quot;high&quot;}
+  ],
+  &quot;notes&quot;: &quot;anything unusual&quot;
+}
+</code></pre>
+<p><code>marks</code> must contain every place number on your list exactly once. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Then reply with a short plain-text summary: your mark for each place and which ones were hardest.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

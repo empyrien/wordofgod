@@ -2101,3 +2101,1427 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Two of 178 exact, two reversed.** The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases.
 - **Statistical significance** · Descriptive comparison. The two successful phrases already occur in training texts.
 - **Previously known?** Phrases previously attested. The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness.
+
+## Changed words, two texts and forty-two verses in the commentary on Joseph
+
+### [How much of the commentary on Joseph repeats the Qur’án word for word?](changed-word-reading/README.md)
+
+- **1,873 runs covering 11.4% of the words.** Of the runs of four or more equal words, 1,683 match the Qur’án exactly, 171 differ in one word and 19 in two. They hold 11,178 of 97,999 words.
+- **Statistical significance** · Descriptive census. All 111 chapters of INBA 3 were aligned with all 6,236 verses under a spelling rule fixed on 57 chapters.
+- **Previously known?** Practice known; full concordance compiled here. Lawson describes the commentary’s reworking of the Qur’án. The earlier chapter map used only anchors unique to one verse.
+
+### [Do the Báb’s single changed words, read in manuscript order, form a statement in 54 unread chapters?](changed-word-reading/README.md)
+
+- **28 words, no more connected than shuffles.** Three of 27 neighbouring pairs stand side by side somewhere in the Qur’án or the commentary. Shuffled orders average 4.0. Three model readers did not pick the true order from five unlabelled lists.
+- **Statistical significance** · p = .86 against a threshold of .01 fixed in advance. 9,999 shuffles. All 99 one-word changes gave 29 of 98 pairs against a mean of 30.2, p = .71.
+- **Previously known?** Rule proposed in Frontier 5. The rule, spelling and scores were fixed on 57 chapters before the other 54 were aligned. A test with people who read Arabic remains open.
+
+### [Does Bahá’u’lláh reuse any of the 55 Qur’ánic phrases that the commentary on Joseph changes by one word?](changed-word-reading/README.md)
+
+- **None of 55 in 11,661 texts.** His texts contain four of the Qur’ánic originals and no changed phrase. The Báb’s Kitáb al-Rúḥ repeats one changed phrase, so the search does find reuse.
+- **Statistical significance** · Exact five-word search. The 10,908 texts of ‘Abdu’l-Bahá also contain none of the 55. The second text has the same changed word at 54 of the 55 places.
+- **Previously known?** Extends the six-parallel test. The earlier test covered six parallels and 875 entries.
+
+### [Where do Bahá’u’lláh’s writings repeat the commentary on Joseph word for word?](changed-word-reading/README.md)
+
+- **24 long runs in ten texts, from eight chapters.** Runs of ten or more words with a non-Qur’ánic word form come from chapters 4, 24, 28, 29, 54, 57, 58 and 93. The Lawḥ-i-Sarráj holds seven runs and the Kitáb-i-Badí‘ four.
+- **Statistical significance** · Descriptive census. 158 runs of seven or more non-Qur’ánic words stand in 111 of 11,661 texts. Most of the short ones are formulas of praise.
+- **Previously known?** Links from chapters 4, 28, 57 and 58 partly listed before. The text-families comparison had found exact stretches of 21 words or more. The passages from chapters 24, 29, 30, 54 and 93 are added here.
+
+### [Which verse do the two Tablets catalogued as commentaries on a verse of the Qayyúmu’l-Asmá’ explain?](changed-word-reading/README.md)
+
+- **Chapter 4, typed verses 37 and 38, in both.** Paragraph 2 of BH00135 shares runs of 21, 27 and 28 words with those verses in INBA 3. AB00017 quotes the same verses phrase by phrase.
+- **Statistical significance** · Longest runs shared with any chapter. No other chapter shares seven consecutive words with BH00135.
+- **Previously known?** BH00135 already matched to the second text; chapter reference and AB00017 added here. The catalogue lists both Tablets without the chapter. The match rests on one typed transcription.
+
+### [Do two texts of the commentary on Joseph have the same changed Qur’ánic words?](changed-word-reading/README.md)
+
+- **Same word at 54 of 55 places.** The other place differs from the Qur’án in both texts. INBA 3 also has the Qur’án’s plain wording at 55 runs where the second text differs by a word or more.
+- **Statistical significance** · Descriptive collation. In all, 93.5% of the words of INBA 3 stand at the same place in the second text.
+- **Previously known?** Differences at single places and large doublings known. The second text is BB00002, whose base manuscript is not stated.
+
+### [Does the typed transcription of INBA 3 have what the scribe wrote where two texts disagree?](changed-word-reading/README.md)
+
+- **As typed at 45 of 56 places.** At three places the typist restored the Qur’án’s wording where the scribe wrote a changed word. Four groups of detached letters also need correcting.
+- **Statistical significance** · Two blind model readers per place. The two readers chose the same answer at 55 of 56 places. The places were chosen for disagreement, so this is not an error rate.
+- **Previously known?** Chapter 4 differences known. Adding the corrections leaves the 28 held-out words and their score unchanged.
+
+### [Do Bahá’u’lláh’s and ‘Abdu’l-Bahá’s quotations of the commentary on Joseph follow INBA 3 or another text?](changed-word-reading/README.md)
+
+- **Second text agrees at 11 of 16 differences.** Thirty quoting passages were collated. Twenty have no difference from INBA 3. Photographs confirm the typed wording of INBA 3 at 14 of the 16 places.
+- **Statistical significance** · Few and dependent places; no test. The second text agrees with INBA 3 at four places and with neither at one.
+- **Previously known?** First difference noted in chapter 4. Princeton 41 and the Bayanic scan have not been read at these places.
+
+### [Do the chapter openings divisible by 171 survive a second text and a check of the photographs?](changed-word-reading/README.md)
+
+- **Three strings in each.** The strings are المق, الميص and المعرا in every version. In the second text chapter 17 drops out.
+- **Statistical significance** · p = .052 to .057 for strings with alif–lām–mīm and a suffix. Among all distinct strings, 3 of 52, 3 of 56 and 3 of 53, p = .012 to .015. The versions share most of their letters.
+- **Previously known?** Repeats an earlier count. Only the 24 openings on which the two texts differ were read in the photographs.
+
+### [Do the manuscript’s verse marks give each chapter of the commentary on Joseph its stated forty-two verses?](forty-two-verses/README.md)
+
+- **Two of six sampled chapters.** Chapters 12, 29, 30, 32, 67 and 70 have 42, 44, 42, 33, 46 and 41 marked units. One mark in chapter 30 is probably a vowel sign, which would leave 41.
+- **Statistical significance** · All six were required. In the typed transcription 26 of 111 chapters have forty-two units. Every heading states forty-two.
+- **Previously known?** Heading known; chapter 1 count tried before. The marks may omit verses, so this does not show that the stated number is wrong.
+
+### [How closely do the typed verse marks follow the marks in the manuscript?](forty-two-verses/README.md)
+
+- **339 of 352 places.** All 13 differences are typed marks that a second reader also did not find in the ink. Seven are inside the text, three follow the invocation and three close a chapter.
+- **Statistical significance** · 96.3% agreement. The two readers agreed at 36 of 36 control places.
+- **Previously known?** Single places compared before. Two model readers. No person has checked the readings.
+
+## Which copy of the commentary on Joseph the quotations follow
+
+### [Do the quotations of the commentary on Joseph side with a second text when agreements with INBA 3 are counted too?](quotation-copies/README.md)
+
+- **Nine places against three.** The quotation and the second text agree against INBA 3 at nine places. The quotation and INBA 3 agree against the second text at three.
+- **Statistical significance** · Both fixed conditions met, with few places. The first class had to be twice the second and larger in over half of the chapters. It is larger in three of five.
+- **Previously known?** Earlier count left out agreements with INBA 3. Agreement against one copy can come from a slip in that copy and does not show kinship.
+
+### [Do Princeton 41 and the Bayanic scan have the quotation’s wording at the eleven places where the second text does?](quotation-copies/README.md)
+
+- **Eleven of eleven in both.** INBA 3 stands alone at every one of these places in chapters 4, 28, 30, 54, 57 and 58.
+- **Statistical significance** · Predicted in writing before the photographs were read. Two blind readers for each copy chose the same wording at all 19 places shown.
+- **Previously known?** Predicted in Frontier 5. The Bayanic copy looks recent and may not be independent. No person has checked the readings.
+
+### [Is every wording found only in the quotation absent from the two photographed copies?](quotation-copies/README.md)
+
+- **One of four is present in both.** In chapter 57 both copies have رمزا, as the Kitáb-i-Badí‘ quotes it. INBA 3 and the second text have زمرا.
+- **Statistical significance** · All four had to be absent. The other three, لنفس, ما فوق and فسوف, are in neither copy.
+- **Previously known?** None known. The two words differ only in the place of one dot.
+
+### [Do both photographed copies share with the second text wordings that the quotations lack?](quotation-copies/README.md)
+
+- **One place, where two were needed.** Both have شيء in chapter 58 where the quotation and INBA 3 have بشيء. In chapter 4 the copies split at one place, and neither has the second text’s word at another.
+- **Statistical significance** · Rejection rule not met. One of three eligible places. A fourth place in chapter 4 is similar but was noticed afterwards.
+- **Previously known?** None known. Three places are too few to accept a common family.
+
+### [Does Princeton 41 differ from the quotations at no more than half as many places as INBA 3?](quotation-copies/README.md)
+
+- **Eleven places against fourteen.** Princeton 41 has five wordings of its own in the quoted passages, in chapters 4, 24, 28 and 29.
+- **Statistical significance** · At most seven were allowed. After two corrections from the photographs and the passage edges, 12 against 15. The second text differs at nine.
+- **Previously known?** None known. Both transcribers misread the same word once, so their agreement is not proof.
+
+## Chapter openings and the number 171 in two manuscripts
+
+### [Do new openings in the Báb’s other works that begin with alif–lām–mīm add up to multiples of 171 more often than chance?](letter-openings/README.md)
+
+- **One new string, where ten were needed.** In 650 texts, 612 invocations are followed by 19 different groups of detached letters. Nine also open chapters of the commentary on Joseph. A wider search of every paragraph by both authors added none.
+- **Statistical significance** · No test possible on this collection. The minimum of ten new strings was fixed in advance. Two readers agreed on all 81 words sorted.
+- **Previously known?** Closes the transfer test planned on 6 December. The search used typed texts. The groups were not checked against manuscripts.
+
+### [Is any of the ten new openings in the Báb’s other works a multiple of 171?](letter-openings/README.md)
+
+- **None of ten, with 0.05 expected.** The sample is so small that a miss was almost certain either way.
+- **Statistical significance** · No, p = 1. Exact null with each length kept and letters drawn from the pool. Second test of two. The first could not be run.
+- **Previously known?** Follows the earlier count in INBA 3. None of all 19 groups is a multiple of 171. That was noticed afterwards.
+
+### [Do two blind readers of INBA 3 find the typed letters at 80 or more of the 87 openings not read before?](letter-openings/README.md)
+
+- **Seventy-seven of 87.** Both gave other letters at seven and differed at three. A second look, not blind, traced four of the seven to a form of final mīm and left 83 typed openings standing.
+- **Statistical significance** · Prediction missed as counted. At least 80 was fixed in advance. Corrections accepted in chapters 21, 81 and 95, with chapter 28 open.
+- **Previously known?** Completes a reading of 24 openings in an earlier study. All readers were the same language model. No person has checked them.
+
+### [How many openings of INBA 3 are multiples of 171 when all 111 are read in the photographs?](letter-openings/README.md)
+
+- **Two strings, not three.** Chapter 21 has الميس (141) where the typed texts have الميص (171). المق and المعرا remain.
+- **Statistical significance** · No, p = .19 for strings with alif–lām–mīm and more letters. 2 of 25 where both readers agree, against 3 of 25 and p = .052 as typed. Among all strings 2 of 54, p = .083.
+- **Previously known?** Corrects the earlier count. A correction of an exploratory count and not a new test.
+
+### [Does Princeton 41 have all three of the openings that are multiples of 171?](letter-openings/README.md)
+
+- **Two of three.** It has المق in chapters 16, 27 and 65 and الميص in 21. It has المعر (341) in chapters 17 and 105, without the final alif. Only المق is in both manuscripts.
+- **Statistical significance** · Fixed condition not met. Two readers agreed at all 12 places, six of them fillers. A chance of about one half for at least one multiple among 25 such strings.
+- **Previously known?** New manuscript for an earlier lead. Read online by two language-model readers. Three places were checked by the author of the study.
+
+## The recipient’s name in the letters, values and opening words of a text
+
+### [Is the recipient’s name spelled by the first letters of successive paragraphs?](recipient-names/README.md)
+
+- **No text.** In 6,869 texts. Chance gives a score of 1.1. Planted names are detected in as few as two texts.
+- **Statistical significance** · No, p = 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. An earlier search of letter streams could not see short names.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Is the recipient’s name spelled by the last letters of successive paragraphs?](recipient-names/README.md)
+
+- **Two texts.** In 6,869 texts. Score 15.6 against 5.4 by chance.
+- **Statistical significance** · No, p = .13, adjusted .89. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. An earlier search of letter streams could not see short names.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Is the recipient’s name spelled by the first letters of successive words?](recipient-names/README.md)
+
+- **54 texts, no more than by chance.** In 6,869 texts. Score 222.8 against 218.6 by chance. Fourteen planted texts would have been enough.
+- **Statistical significance** · No, p = .43, adjusted 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. An earlier search of letter streams could not see short names.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Is the recipient’s name spelled by the last letters of successive words?](recipient-names/README.md)
+
+- **83 texts, no reliable excess.** In 6,869 texts. Score 294.6 against 268.3 by chance. Fourteen planted texts would have been enough.
+- **Statistical significance** · No, p = .18, adjusted 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. An earlier search of letter streams could not see short names.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Is the recipient’s name spelled by the word initials that start at the first word of the text or of its second paragraph?](recipient-names/README.md)
+
+- **No text.** In 6,869 texts. Chance gives a score of 0.4.
+- **Statistical significance** · No, p = 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. An earlier search of letter streams could not see short names.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Does a word in Bahá’u’lláh’s opening have the same number value as the recipient’s name?](recipient-names/README.md)
+
+- **41 texts, fewer than by chance.** Score 162.5 against 177.9 by chance, in 5,763 texts with a short opening.
+- **Statistical significance** · No, p = .71, adjusted 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** An earlier test compared the addressed word with the invocation and found nothing.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Does a word in the Báb’s opening have the same number value as the recipient’s name?](recipient-names/README.md)
+
+- **Three texts, all of them play on the recipient’s root.** Score 24.4 against 11.8 by chance. «الأجود» to Javád twice and «أدين» to Dayyán.
+- **Statistical significance** · No, p = .07, adjusted .55. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** An earlier test compared the addressed word with the invocation and found nothing.. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Do two of the recipient’s names stand together, six letters or more, in any of four letter streams?](recipient-names/README.md)
+
+- **No text.** None in the first or last letters of words or paragraphs of 6,869 texts.
+- **Statistical significance** · No, p = 1. One of eight tests with Holm correction. 9,999 deals of recipients among texts of the same author, language, length group and sex.
+- **Previously known?** New comparison with catalogued recipients. Typed texts and catalogue recipients. The stopping rule was changed after a control failed and before this test was scored.
+
+### [Is the recipient’s name spelled by letters written apart or named?](recipient-names/README.md)
+
+- **Two texts with the corrected detector, one before.** This was planned as a control and failed. Only 477 of 6,869 texts have three or more such letters. The known case BH03402 has no catalogued recipient.
+- **Statistical significance** · No, p = .12, and p = .61 before the correction. 9,999 deals of recipients. The detector was corrected once, on the known case.
+- **Previously known?** BH03402 was already known to spell Mihdí. A failed control, reported with the change it led to.
+
+### [Do openings by Bahá’u’lláh use a word from the root of the recipient’s name?](recipient-names/README.md)
+
+- **425 of 5,185 texts, score 331.6 against 218.6.** Examples are «الهادي» to Hádí and «الصادق» to Ṣádiq. On invocations without ‘Alí and Amín, 33 of 3,454 texts remain. The common formula with «العلي» shows no excess.
+- **Statistical significance** · Yes, adjusted p = .0002. One of two tests with Holm correction. 9,999 deals of names among recipients, one vote for each. Rule fixed after three examples had been seen, which were left out.
+- **Previously known?** Play on names is familiar. The count with a control is new.. A visible habit and not a cipher. Photographs confirm six of seven openings looked up. BH10653 has no such opening in INBA 38.
+
+### [Do openings by the Báb use a word from the root of the recipient’s name?](recipient-names/README.md)
+
+- **26 of 158 texts, score 55.9 against 16.6.** Some matches are address lines that name the person. The invocations that remain concern about four people, chiefly ‘Aẓím and ‘Abdu’l-Karím.
+- **Statistical significance** · Yes, adjusted p = .0002. One of two tests with Holm correction. 9,999 deals of names among recipients, one vote for each. Rule fixed after three examples had been seen, which were left out.
+- **Previously known?** Play on names is familiar. The count with a control is new.. The rule passed, but the catalogue may have inferred recipients from openings, and one person can be listed several times. A lead.
+
+## The Báb’s daily register and the Book of Five Modes
+
+### [Is the figure that the Báb’s register gives for a day named in that day’s text?](day-register/README.md)
+
+- **Only Fáṭimah is most frequent in her own group.** Seven predictions, score 0.79 against 0.50 by chance. The book says “that Letter” instead.
+- **Statistical significance** · No, p = .18, adjusted .71. One of five tests with Holm correction. 99,999 deals of the predictions among the twelve groups.
+- **Previously known?** New comparison. MacEoin describes the register.. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Do the texts of days 11, 12 and 14 name the Imáms that the order of the register implies?](day-register/README.md)
+
+- **None of three.** Score 0.21 against 0.17 by chance.
+- **Statistical significance** · No, p = .31, adjusted .92. One of five tests with Holm correction. 99,999 deals of the predictions among the twelve groups.
+- **Previously known?** New comparison. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Is the recipient in the register named more often in that day’s text?](day-register/README.md)
+
+- **Two of six are most frequent in their own group.** Score 1.23 against 0.50 by chance. Two of eight recipients were left out because the readers did not confirm the word.
+- **Statistical significance** · No, p = .013, adjusted .063. One of five tests with Holm correction. 99,999 deals of the predictions among the twelve groups.
+- **Previously known?** Lambden’s working list already names most recipients. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Do first letters of words spell the day’s figure or recipient in that day’s text?](day-register/README.md)
+
+- **None in its own group.** Planted names, one for each day, were found in 100 of 100 trials.
+- **Statistical significance** · No, p = 1. One of five tests with Holm correction. 99,999 deals of the predictions among the twelve groups.
+- **Previously known?** New comparison. The earlier recipient study left this book out.. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Do last letters of words spell the day’s figure or recipient in that day’s text?](day-register/README.md)
+
+- **None in its own group.** Planted names, one for each day, were found in 100 of 100 trials.
+- **Statistical significance** · No, p = 1. One of five tests with Holm correction. 99,999 deals of the predictions among the twelve groups.
+- **Previously known?** New comparison. The earlier recipient study left this book out.. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Is the stone that the register names for days 1, 3 and 4 most frequent in that day’s text?](day-register/README.md)
+
+- **No reliable excess.** Score 0.43 against 0.33 by chance. The count includes a common formula with the word for ruby. Among the fines themselves, only day 3 has the stone named for it alone.
+- **Statistical significance** · No, p = .27. All 504 deals among nine groups. A sixth test, fixed after the first five and after days 5 to 7 had been seen.
+- **Previously known?** New comparison. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Does the Book of Five Modes repeat the register’s rule for each day?](day-register/README.md)
+
+- **Yes on days 5 to 7 in every detail, with differences on days 1 to 4.** The figure is called “that Letter” and is to be mentioned five times each night and day. Days 5, 6 and 7 have the same stones and numbers as the register. Day 3 has another number and day 4 another stone.
+- **Statistical significance** · Not tested. Noticed after the tests. Descriptive. Twelve groups read for the rule and the fine.
+- **Previously known?** No earlier comparison found in the sources checked. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+### [Does a separate letter by the Báb give the same recipients as the register and index?](day-register/README.md)
+
+- **Yes for seven days, with one divine name that differs.** BB00334, to ‘Abdu’l-Karím of Qazvín, pairs names with recipients for days 3 to 9. It has «الجليل» where the register has «الأجمل» for ‘Aẓím.
+- **Statistical significance** · Not tested. Noticed after the tests. Descriptive. The register could not be read for the recipients of days 3 and 7, where the index was used.
+- **Previously known?** Lambden’s list has most of the recipients. No earlier use of this letter found in the sources checked. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers. The letter was read as a typed text only.
+
+### [Who is addressed in the text of day 17, which the lists leave without a recipient?](day-register/README.md)
+
+- **Dayyán, in the commentary.** BB00005 ¶1533 says «یا اسم الدیان». Bahá’u’lláh quotes the sentence in three works as revealed for Asadu’lláh Dayyán. He also quotes two addresses from day 3 as spoken to him.
+- **Statistical significance** · Not tested. Descriptive. Every address «ان یا …» in the book was listed.
+- **Previously known?** The quotations are well known. No list checked connects them with day 17.. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers. Print checked on p. 436.
+
+### [Who is the “namesake of that Letter” in the text of day 11?](day-register/README.md)
+
+- **A Ḥusayn, if the register is followed.** BB00005 ¶980 gives no name. The Persian piece of the same day names Ḥusayn son of ‘Alí as the light it speaks of. The register says the text went to «حسین وهابی».
+- **Statistical significance** · Not tested. A single case read afterwards. Descriptive
+- **Previously known?** No earlier explanation found in the sources checked. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers. Print checked on p. 294.
+
+### [Does the divine name of a day have the same number value as its recipient’s name?](day-register/README.md)
+
+- **None of nine days.** Each day’s name was compared with and without the article and in its simple form.
+- **Statistical significance** · No. Descriptive count of nine days. Looked up after the tests.
+- **Previously known?** Lambden’s working list reports the idea. The equality of Dayyán and Asad, 65, joins two names of one man.. Book of Five Modes, BB00005 and printed edition. Register read from photographs by two blind model readers.
+
+## The missing days of the Book of Five Modes and the rule of two oceans
+
+### [Does any other text by the Báb open with the name of a day missing from the Book of Five Modes?](missing-days/README.md)
+
+- **One candidate, for day 10.** No text opens with the names of days 8, 13, 15 or 16, apart from one section of a visitation. Fifteen texts have the name of day 10, and only BB00654 has the length of a piece.
+- **Statistical significance** · Not tested. Search of 651 texts and fourteen typed volumes. The fixed phrases of the five modes find 41 of 59 known pieces.
+- **Previously known?** New search. The edition’s editor reports that he had no copy of these days.. Typed texts of the Partial Inventory collection. A text catalogued without its opening name could have been missed.
+
+### [Is BB00654 the missing commentary of day 10?](missing-days/README.md)
+
+- **It is unlike the known commentaries.** Its score of 0.083 on the commentary measure is below all twelve known commentaries, the lowest of which has 0.101. The planned rule had no power for commentaries, as was found afterwards.
+- **Statistical significance** · No, p = .61 as planned. p = .29 on the commentary score alone, chosen afterwards. Cosine likeness of letter groups, against 261 other texts. Holm correction over three candidates. All twelve known commentaries exceed 95% of other texts.
+- **Previously known?** New comparison. Typed texts of the Partial Inventory collection. The text repeats the words of one surah, which may lower its score. It is not excluded.
+
+### [Are the letters BB00243 and BB00264 pieces of day 10?](missing-days/README.md)
+
+- **Neither passes.** Both open with the divine name of day 10.
+- **Statistical significance** · No, adjusted p = .65 and .22. Cosine likeness of letter groups, best of four modes, against 261 other texts. Holm correction over three candidates.
+- **Previously known?** New comparison. Typed texts of the Partial Inventory collection. 
+
+### [Do the three candidates have the rule about “that Letter”?](missing-days/README.md)
+
+- **None of the three.** Four of the twelve known commentaries have it, and 18 of 261 other texts use the words.
+- **Statistical significance** · Not tested. Absence was not to count against a candidate. Descriptive count fixed in the protocol.
+- **Previously known?** The rule was described in the study of the register. Typed texts of the Partial Inventory collection. 
+
+### [Does the Báb state a general rule for reading a sacred text?](missing-days/README.md)
+
+- **Yes, in BB00654 and other late texts.** Words about God in the “ocean of names” are read in the “ocean of creation” as words about the Manifestation of the age. He works this out on the first surah for each age and says that the meaning of all books is like this.
+- **Statistical significance** · Not tested. Noticed after the tests. Descriptive. 67 uses of the ocean of names and 35 of the ocean of creation in 651 texts. Nine places give both readings.
+- **Previously known?** The teaching is well known. No earlier discussion of this text was found in one web search.. BB00654 is a typed text without a photograph. BB00027 ¶¶45 and 48 were checked in a scan. An open rule of interpretation and not a cipher.
+
+### [Does Bahá’u’lláh use the pair of the two oceans?](missing-days/README.md)
+
+- **No.** He has the ocean of names 32 times in 31 texts and the ocean of creation never.
+- **Statistical significance** · Not tested. Descriptive. Exact words in 11,661 texts.
+- **Previously known?** New count. Typed texts of the Partial Inventory collection. Other wording for the same idea was not searched.
+
+### [Which texts by the Báb put David before Moses, as Bahá’u’lláh was asked about?](missing-days/README.md)
+
+- **Eight texts.** BH00018 ¶28 reports the question and answers it. BB00118 and BB00680 give 500 years from David to Moses and 500 from Moses to Jesus. BB00005 has the other order in two places.
+- **Statistical significance** · Not tested. Noticed after the tests. Descriptive. Every paragraph that names both within 160 letters was read.
+- **Previously known?** ‘Abdu’l-Bahá explained that there were two Davids. Neither he nor Bahá’u’lláh names the text of the Báb.. Typed texts. The print of BB00005 ¶1054 was checked.
+
+### [Is the Isfahan date that the catalogue gives to BB00654 right?](missing-days/README.md)
+
+- **Probably not. It looks later.** It has all five late expressions that were counted. The only other text with all five is the Book of Five Modes of 1850.
+- **Statistical significance** · Not tested. Descriptive count of five expressions in 651 texts by catalogue period. Chosen after reading the text.
+- **Previously known?** New observation. Typed texts of the Partial Inventory collection. No dated manuscript was seen.
+
+## The rule of two oceans and Bahá’u’lláh’s explanations
+
+### [Does the Báb’s rule of two oceans predict the meanings that Bahá’u’lláh gives to words better than a plain reading does?](two-oceans/README.md)
+
+- **No. Each alone is right in three places.** In 95 places the rule and the plain reading are each right 35 times. They differ only for words about God and the Last Day.
+- **Statistical significance** · No, p = .66, adjusted .66. One-sided sign test, one of two with Holm correction. Both were needed for a hit.
+- **Previously known?** First test of a rule proposed in the study of the missing days. Typed texts of the Partial Inventory collection. Terms and explanations split and coded by blind model readers, two for each list.
+
+### [Does the rule of two oceans match the meanings better than explanations dealt out at random?](two-oceans/README.md)
+
+- **Yes, but a plain reading does equally well.** 35 of 95 places against 11.2 by chance. The matches come from believers, unbelievers, the path and worship, where both readings predict the same.
+- **Statistical significance** · Yes, p = .00001, adjusted .00002. It does not support the rule. 99,999 deals. One of two tests with Holm correction. The weakness was recorded before the explanations were coded.
+- **Previously known?** First test of a rule proposed in the study of the missing days. Typed texts of the Partial Inventory collection. Terms and explanations split and coded by blind model readers, two for each list.
+
+### [Does Bahá’u’lláh explain words about God as the Manifestation more often than other words?](two-oceans/README.md)
+
+- **3 of 41 places against 16 of 271.** The upper bound for the first share is 18%. Counting “his appearance” as well gives 7 of 41 against 20 of 271, p = .047, noticed afterwards and not corrected.
+- **Statistical significance** · No, p = .47. One-sided Fisher test, fixed before the explanations were coded and outside the passing rule. Power .98 if the rule were right in 30% of places.
+- **Previously known?** First test of a rule proposed in the study of the missing days. Typed texts of the Partial Inventory collection. Terms and explanations split and coded by blind model readers, two for each list.
+
+### [Does the rule of two oceans predict how Bahá’u’lláh explains verses of the Qur’an?](two-oceans/README.md)
+
+- **No. The rule alone is right in 4 places, the plain reading alone in 7.** Words about God are explained as the Manifestation in 3 of 17 places, other words in 7 of 38. One of the four successes was a wrong split.
+- **Statistical significance** · No, p = .89 and .66, adjusted 1 and 1. Sign test and Fisher test with Holm correction, on 78 explanations in 23 texts. Power .54 if the rule were right in half of the places.
+- **Previously known?** New sample, fixed after the first result. Typed texts of the Partial Inventory collection. Terms and explanations split and coded by blind model readers, two for each list.
+
+### [Can the rule be tested on the formulas «مقصود از» and «المقصود من» alone?](two-oceans/README.md)
+
+- **No. 15 places where 20 were needed.** Of 134 terms on which two readers agreed, 119 are outside the rule. A second sample was then fixed and pooled.
+- **Statistical significance** · Not tested. 500 places in 372 texts, with 136 explanations. Threshold set in the protocol.
+- **Previously known?** New sample. Typed texts of the Partial Inventory collection. Terms and explanations split and coded by blind model readers, two for each list.
+
+### [Do the two authors explain the words “Guide us to the straight path” in the same way?](two-oceans/README.md)
+
+- **No.** For the Báb the path is what God has revealed in the Book of the age. In the Seven Valleys it is the love of God’s Essence and freedom from self, quoted from Khwája ‘Abdu’lláh.
+- **Statistical significance** · Not tested. A single case noticed afterwards. Descriptive. BB00654 ¶¶10 and 12, BH00047 ¶39.
+- **Previously known?** The passage in the Seven Valleys is well known. No earlier comparison with BB00654 was looked for.. Typed texts of the Partial Inventory collection.
+
+## The Báb’s letter meanings as a key to Bahá’u’lláh’s
+
+### [Are the meanings that Bahá’u’lláh gives to letters in the Báb’s list of letter meanings more often than by chance?](letter-meanings/README.md)
+
+- **1 of 26, where chance gives five.** The one match is Alif for the oneness of God. Counting what either reader found gives 7 of 41 against 8.8 expected.
+- **Statistical significance** · No, p = .999, adjusted 1. Exact one-sided test. Chance draws words with the same first letter from his phrases “X of God”. One of two with Holm correction. Power .96 if the key were right half the time, .37 at 30%.
+- **Previously known?** A larger and different test than the masked forecasts of letter meanings in research/semantics/README/. It uses a table made from the Báb’s texts and every passage found by a fixed search.. Typed texts of the Partial Inventory collection. Letters and meanings written down by blind model readers, two for each passage.
+
+### [Does the Báb’s list give Bahá’u’lláh’s letter meanings more often than the older Shí‘í explanations of the alphabet do?](letter-meanings/README.md)
+
+- **Neither gives any of the 26.** Both lists were cut to the same number of words for each letter.
+- **Statistical significance** · No, p = 1, adjusted 1. One-sided sign test. One of two with Holm correction. Both were needed for a hit.
+- **Previously known?** The traditional explanations are in Ma‘ání al-Akhbár, ch. 24, and al-Káfí. Typed texts of the Partial Inventory collection. Letters and meanings written down by blind model readers, two for each passage.
+
+### [Does the Báb give a letter the same meaning from one text to another?](letter-meanings/README.md)
+
+- **Seldom. 84 of 318 meanings return in a second text.** Alif has 56 meanings and Há’ 30. He writes that a letter “has many stations”. Bahá’u’lláh explains الم three times in one commentary, each time differently.
+- **Statistical significance** · More than by chance, p = .0001. For the 178 meanings that do not begin with their letter 28 against 20, p = .04. Both noticed afterwards and not corrected. 9,999 deals of the meanings inside each text.
+- **Previously known?** Found after the main test. Typed texts of the Partial Inventory collection. Letters and meanings written down by blind model readers, two for each passage.
+
+### [Does either author read a name from the order of detached letters?](letter-meanings/README.md)
+
+- **Yes. Bahá’u’lláh reads ‘Alí before Muḥammad from الم.** Lám is the letter of guardianship and Mím the letter of prophethood, and Lám stands first. He applies this to the name of the Báb. The Báb reads the same letters as Muḥammad, ‘Alí and Fáṭimah.
+- **Statistical significance** · Not tested. A stated reading noticed afterwards. Lám comes first in all eight chapters that open with both letters, so the order cannot be tested on the Qur’an. Descriptive. BH00020 ¶¶40–41 and BB00008 ¶6.
+- **Previously known?** Printed in Má’idiy-i-Ásmání 4, p. 68. No earlier discussion was found in one web search.. Typed text compared with the print and with INBA 36, p. 227, by one model reader who knew the passage.
+
+## Names spelled by called letters
+
+### [Do letters that Bahá’u’lláh calls one after another in a tablet spell a name in order?](name-code/README.md)
+
+- **Three of the three untouched texts that could spell one.** Ḥasan, Ṣádiq and Báqir. In the third, one letter stands inside a quotation. Seven other texts have letters that cannot spell a name of the table.
+- **Statistical significance** · Yes, p = .0046. Without the doubtful text p = .028. The same letters in every order. The rule was fixed after two cases had been noticed, and these two and BH03402 were left out.
+- **Previously known?** BH03402 was known to this project. No earlier list was found in one web search. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [How many tablets spell a person’s name by called letters?](name-code/README.md)
+
+- **Ten of 11,661. Eight spell a whole name and two most of one.** Báqir three times, Mihdí twice, Ḥasan, Ṣádiq, Muḥammad, and in part ‘Andalíb and Muḥammad. Where the catalogue names a recipient, the name agrees in all but the doubtful case.
+- **Statistical significance** · Not tested. A wider search made after the test. Descriptive. Four of the rows were checked in manuscripts.
+- **Previously known?** BH03402 was known. The same device spells the opening formula in the Báb’s BB00057 and BB00070 and the word Haykal in BH00007. Typed texts, with four tablets copied from photographs by model readers who did not know the purpose.
+
+### [Who is the unnamed recipient of BH00254, whose letters spell Mihdí?](name-code/README.md)
+
+- **Very probably the Mihdí of BH00365.** Both tablets greet Maḥmúd, Muḥammad-Riḍá and Muḥammad-Ṣádiq in this order. The catalogue gives BH00365 to Mírzá Mihdí Khán of Fatḥ-Ábád, and BH00254 greets the friends in Fatḥ-Ábád.
+- **Statistical significance** · Not tested. No other text by Bahá’u’lláh in the collection greets these three, in any order. Descriptive, noticed afterwards.
+- **Previously known?** The catalogue leaves the recipient empty. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Is a name written with نبيل found in plain writing in the same text, with محمد in its place?](name-code/README.md)
+
+- **3 of 30, with 1.9 expected.** The development half had 6 of 36 against 3.7.
+- **Statistical significance** · No, p = .30, adjusted 1. One of four with Holm correction. Exact upper tail, with chance from the 200 texts most similar in plain names and length. Power .41 at the rate found for names written in full.
+- **Previously known?** New count. One example was read in an earlier study, research/blind/README/. That نبيل stands for محمد is well known. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Is a name written with a letter found in plain writing in the same text, with a name that begins with that letter?](name-code/README.md)
+
+- **3 of 21, with 2.0 expected.** The development half had 7 of 26 against 2.5, which did not return.
+- **Statistical significance** · No, p = .33, adjusted 1. One of four with Holm correction. Exact upper tail, with chance from the 200 texts most similar in plain names and length. Power .22 at the same rate.
+- **Previously known?** New count. One example was read in an earlier study, research/blind/README/. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Is a name written as one letter before another found in plain writing in the same text?](name-code/README.md)
+
+- **2 of 33, with 3.0 expected.** The development half had 6 of 35 against 2.6, mostly from Ḥá before Sín.
+- **Statistical significance** · No, p = .85, adjusted 1. One of four with Holm correction. Exact upper tail, with chance from the 200 texts most similar in plain names and length. Power .30 at the same rate.
+- **Previously known?** New count. One example was read in an earlier study, research/blind/README/. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Does “A before B” give the order in which the same text writes the name plainly?](name-code/README.md)
+
+- **42 of 51 texts, with 40.2 expected.** Most pairs, such as Muḥammad-‘Alí, are far more common in one order, so chance already gives the coded one.
+- **Statistical significance** · No, p = .33, adjusted 1. One of four with Holm correction. Only texts with one of the two orders were counted.
+- **Previously known?** New count. One example was read in an earlier study, research/blind/README/. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Does the name that the scribe writes above a tablet agree with the coded name inside it?](name-code/README.md)
+
+- **Three named, three agree, none contradicts.** Muḥammad-‘Alí twice and Háshim once. One other heading repeats the code and seven places have no name. The third name stands in a sentence that introduces the tablet, so there are two headings in the strict sense.
+- **Statistical significance** · Too few for a test. The protocol asked for three headings. Predictions written down first. Two blind readers agree on every name.
+- **Previously known?** New comparison. INBA 35, 41 and 51, photographs of the Afnan Library, copied by two model readers. Two places checked again.
+
+### [Do the authors explain the code themselves?](name-code/README.md)
+
+- **Yes, in at least three places by Bahá’u’lláh and one by the Báb.** BH06472 speaks of a name that matches the number of Nabíl. BH00365 and BH11650 call a namesake of Bahá’u’lláh by the first two letters of Ḥusayn and of ‘Alí. In BB00614 the Báb writes to one whose name equals Waḥíd.
+- **Statistical significance** · Not tested. Descriptive, found by searching afterwards.
+- **Previously known?** The values of Nabíl and Waḥíd are well known. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+## The Báb’s number riddles
+
+### [Do four key words in the Báb’s passage on gold pick out substances that blind readers propose?](number-riddles/README.md)
+
+- **One of four has a match. Copper, مس, is 100 like مليك and second in both lists.** The keys for the other three fit no name in either list.
+- **Statistical significance** · No, p = .11 for all four together. Copper alone p = .054, adjusted .22. The keys were compared with 332 other words that follow “the name” in the Báb’s texts. Score is 1 divided by the rank of the first match.
+- **Previously known?** I saw the reading of copper before the test. No published solution was found, but Saiedi’s book was not available. Lists by two model readers who were not told that numbers were involved. Key words checked in a photograph of the printed edition.
+
+### [Does the same test succeed when the faulty typed passage is corrected from the photograph?](number-riddles/README.md)
+
+- **Copper is first in both lists. The other three again fit nothing.** The corrected text says that the second unnamed thing is an oil.
+- **Statistical significance** · No by the rule fixed in advance. Copper p = .027, adjusted .11, doubled for the second look .22. All four together p = .031, uncorrected for the second look. Two new readers, same keys, score and comparison.
+- **Previously known?** Second round of the test above. Lists by two model readers who were not told that numbers were involved. Key words checked in a photograph of the printed edition.
+
+### [Is the oil whose name equals الكشيف the oil of wax, شمع?](number-riddles/README.md)
+
+- **Neither of two new readers named wax.** شمع and كشيف are both 410. This was noticed after the first round and the correction of the text.
+- **Statistical significance** · No support beyond the equal number. The second round was the test of this reading.
+- **Previously known?** New reading, not supported. Lists by two model readers who were not told that numbers were involved. Key words checked in a photograph of the printed edition.
+
+### [Where the person behind a number riddle of the Báb is known from elsewhere, does the number agree?](number-riddles/README.md)
+
+- **Yes for himself, Dayyán and, if the question is his, ‘Aẓím. For Yaḥyá only in the spelling يحي. No for Áminah.** الرب and علي محمد are 202. لله and ديان are 65. عظيم and شيخ علي are 1020. وحيد and يحي are 28, while يحيى is 38. Áminah should be 275 and is 96.
+- **Statistical significance** · Not tested. Most answers were known beforehand. Descriptive. The key is usually counted without the article.
+- **Previously known?** That ‘Aẓím equals Shaykh ‘Alí is in print, credited to Lambden. The others are known or follow from the recipient. Typed texts of the Partial Inventory collection, read with a fixed script. Four passages checked in photographs of INBA 29.
+
+### [Can the number alone identify the person in the Báb’s riddles with no known answer?](number-riddles/README.md)
+
+- **No. Most keys fit between 30 and 116 ordered pairs of common names.** For القيوم the only single name is Yúsuf, and the Persian Bayán itself gives that equality. The bearer is still a guess.
+- **Statistical significance** · Not tested. Count over 201 single names and their 40,200 ordered pairs. Compound and family names are not covered.
+- **Previously known?** New count. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+### [Is the one “whose name equals the name of thy Lord, the Exalted, the Great” in the Book of Names ‘Aẓím?](number-riddles/README.md)
+
+- **Probably. Five of 14 texts to him alone open with «العلي العظيم», against 6 of 266 to others.** Only the second divine name, عظيم, gives the number of شيخ علي.
+- **Statistical significance** · Noticed afterwards. Fisher p = .00006, not corrected, and the openings are not independent. One-sided Fisher test on the first 30 words of texts with a recipient.
+- **Previously known?** The equality of the two names is in print. No earlier link to this passage was found. Typed texts of the Partial Inventory collection, read with a fixed script. Passage checked in INBA 29, page 617.
+
+### [Does the Báb’s hint about the elixir and the name شهيد work out?](number-riddles/README.md)
+
+- **Yes if the letter’s name باء, 3, is taken away. 322 less 3 is 319.** With the letter’s value, 2, or with the article on the other word it does not.
+- **Statistical significance** · Noticed afterwards, with several ways to count. Descriptive.
+- **Previously known?** New observation. Typed texts of the Partial Inventory collection, read with a fixed script.
+
+## Letters as amounts of the four elements
+
+### [Do the letters of a four-letter name take fire, air, water and earth in order in passages outside the recipe that gave the rule?](letter-recipes/README.md)
+
+- **No passage met the conditions fixed in advance.** Of 155 passages none names a four-letter word and gives elements to two of its letters in the same paragraph. The word is named elsewhere, or has two or three letters.
+- **Statistical significance** · Not scored. Exact combination of the chances for each passage was planned, with Holm correction over three tests.
+- **Previously known?** The rule comes from BB00003 ¶¶228–229. The order of the elements is conventional. Typed texts of the Partial Inventory collection, read by two model readers for each half who were not told the rule.
+
+### [Does the place of a letter in the word predict its element better than the older fixed table does?](letter-recipes/README.md)
+
+- **No passage met the same conditions.** The words noticed afterwards are listed in a separate row.
+- **Statistical significance** · Not scored. One-sided sign test over passages was planned.
+- **Previously known?** The fixed table follows the abjad order in fours. Typed texts of the Partial Inventory collection, read by two model readers for each half who were not told the rule.
+
+### [Do amounts of the elements in Bahá’u’lláh’s texts equal the letter values of a divine name?](letter-recipes/README.md)
+
+- **None of 69 passages gives amounts for a mixture.** In BH00212 ¶23 each element has two parts, such as heat and dryness. These are qualities.
+- **Statistical significance** · Not scored. Comparison with all orders of the amounts was planned.
+- **Previously known?** New question. Typed texts of the Partial Inventory collection, read by two model readers for each half who were not told the rule.
+
+### [Does a manuscript have “the number of Ḥá’” where the typed recipe for الرحيم has “the number of water”?](letter-recipes/README.md)
+
+- **Two related copies have الحآء. The older copy is blotted there and the readers rank ه first.** The prediction was written down before any photograph of the page was looked for. A line about water was also expected in the third section and is not there.
+- **Statistical significance** · One word, no p-value. The two copies that agree count as one witness. Two readers for each picture, not told what was expected. Neither is certain of any of the three words.
+- **Previously known?** New reading of BB00003 ¶215. Photographs of two Bayanic scans and Princeton Third Series 30.
+
+### [How does the Báb turn a divine name into amounts of the four elements?](letter-recipes/README.md)
+
+- **The letters in order are fire, air, water and earth, and each letter’s value is the amount.** For واحد he gives 6, 1, 8 and 4. For رحيم he gives ر to fire, ي to water and م to earth, in sections of one gate.
+- **Statistical significance** · Stated by the author. Descriptive.
+- **Previously known?** Known text. No earlier account of the rule was looked for. Typed text, with the words for the letters checked in photographs.
+
+### [Does the Báb give the letters of other words to the elements in the same order?](letter-recipes/README.md)
+
+- **Yes in all three words noticed, محمد, انا and كن.** ح is air in محمد and water in واحد. م is fire in محمد and earth in رحيم. The Alif of انا is both fire and water. A fixed table cannot give this.
+- **Statistical significance** · Noticed afterwards. The order of the elements is conventional, so agreement is weak evidence. Descriptive. Elsewhere he assigns elements by size of number, by the alphabet or by divine name.
+- **Previously known?** New collection of cases. Typed texts of the Partial Inventory collection, read by two model readers for each half who were not told the rule.
+
+### [Which letters are missing beside air, water and earth in BB00029 ¶69?](letter-recipes/README.md)
+
+- **ق, ر and ش, by the order of the alphabet.** The passage goes down the abjad order. ف stands just before and ت just after, and ص is given to fire.
+- **Statistical significance** · Restoration, not yet checked in a manuscript. Descriptive.
+- **Previously known?** New restoration. Typed text of the Partial Inventory collection.
+
+### [Does the Báb’s usage elsewhere decide between الحق and المحيي for water in BB00421 ¶1?](letter-recipes/README.md)
+
+- **It favours المحيي, which goes with water in BB00065 ¶22 and BB00022 ¶61.** BB00010 ¶141 has المحيي with air, so the usage is not fixed.
+- **Statistical significance** · Noticed afterwards. Descriptive.
+- **Previously known?** The two readings were known from the study of groups of ten. Typed texts of the Partial Inventory collection, read by two model readers for each half who were not told the rule.
+
+## The order of letters and the order of rank
+
+### [When the Báb explains the letters of a word as God, Muḥammad, ‘Alí and others, do the letters follow the order of rank?](letter-rank/README.md)
+
+- **Four usable words where the protocol asked for five.** Seven pairs of letters are in the order of rank and one is reversed, in كن.
+- **Statistical significance** · Not scored. The limit would have been missed in any case (p = .049, adjusted .097). Exact count over all orders of the ranks within each word, with Holm correction over two tests.
+- **Previously known?** New question, raised by Bahá’u’lláh’s reading of الم. Typed texts of the Partial Inventory collection, read by two model readers who were not told the authors or the question.
+
+### [Do the letters follow the order of rank when Bahá’u’lláh explains them?](letter-rank/README.md)
+
+- **One usable word where the protocol asked for five.** The word is الم in BH00020, the commentary that raised the question. Two pairs are in order and one is reversed.
+- **Statistical significance** · Not scored. The same exact count.
+- **Previously known?** New question, raised by Bahá’u’lláh’s reading of الم. Typed texts of the Partial Inventory collection, read by two model readers who were not told the authors or the question.
+
+### [Does either author read persons from the order of letters in another place than الم?](letter-rank/README.md)
+
+- **Yes. In BB00657 ¶21 the Báb gives ك to ‘Alí and ن to Muḥammad, and the reverse “in the arc of descent”.** He does not say that the order gives a name. The sentence depends on reading «فالكاف» for the typed «بالكاف».
+- **Statistical significance** · Noticed while reading. No p-value. Descriptive. Two further readers, not told what had been noticed, both preferred this reading and gave the other as well.
+- **Previously known?** Known text. The literature was not searched. One typed text. No manuscript was seen.
+
+### [Do the authors tie the order of letters to an arc of descent or ascent?](letter-rank/README.md)
+
+- **The Báb does, for كن and for لا and الّا الله. No such place was found in Bahá’u’lláh’s texts.** The Báb mentions the arcs at 16 places in 9 texts, four of them with letters named beside.
+- **Statistical significance** · Noticed afterwards. A word that can be read both ways gives no fixed order. Descriptive search for the usual words.
+- **Previously known?** The two arcs are an older idea. Typed texts of the Partial Inventory collection.
+
+## Places named by a letter
+
+### [Do the letters in “the land of Ṭá’” and similar phrases begin the name of a town in the recipient’s surname?](place-letters/README.md)
+
+- **More often than chance. 18 of 72 recipients, 12.0 expected.** A surname tells where a family came from, so many misses are expected. Without Ṣád the result falls to p = .096.
+- **Statistical significance** · p = .017, adjusted .017. 99,999 random deals of the towns among the same recipients, one-sided, with Holm correction over two tests.
+- **Previously known?** New question. The Reference Library’s notes to the Aqdas already say that Bahá’u’lláh often uses a place’s initial letter. Typed texts and catalogue of the Partial Inventory collection.
+
+### [Do these letters fit a town written out in the same text by Bahá’u’lláh?](place-letters/README.md)
+
+- **More often than chance. 41 of 885, 26.7 expected.** A wrong rule, the last letter of the name, gives 22 where 18.9 are expected. Groups of two or more letters carry most of the result.
+- **Statistical significance** · p = .0015, adjusted .0029. 99,999 random deals of the towns among texts of similar length, one-sided, with Holm correction over two tests.
+- **Previously known?** New question. The Reference Library’s notes to the Aqdas already say that Bahá’u’lláh often uses a place’s initial letter. Typed texts and catalogue of the Partial Inventory collection.
+
+### [Do the Báb and Bahá’u’lláh use the same letter for the Báb’s home?](place-letters/README.md)
+
+- **Usually not. The Báb writes the land of Fá’, Bahá’u’lláh usually the land of Shín.** The Báb has Fá’ in five texts and Shín in none. Bahá’u’lláh keeps Fá’ in BH02858 and BH00327, which speak of the Báb’s life.
+- **Statistical significance** · Noticed while reading. No p-value. Descriptive reading of all places.
+- **Previously known?** No earlier discussion found in two web searches. Printed Persian reference works were not checked. Typed texts and catalogue of the Partial Inventory collection.
+
+### [What does Bahá’u’lláh mean by “The Ṭá’ is in turmoil, and from the land of Fá’ My Herald has appeared”?](place-letters/README.md)
+
+- **He explains it himself in BH00843 ¶9, with “the land of Shín” where the verse has Fá’.** The turmoil is linked there with the coming of Badí‘. In BH00173, of 1881, the turmoil of Ṭá’ is said not to have happened yet.
+- **Statistical significance** · Noticed while reading. No p-value. Search for the rare word ولج in both authors’ texts.
+- **Previously known?** No earlier discussion found in two web searches. Printed Persian reference works were not checked. Typed texts of the Partial Inventory collection. The key lines were read in photographs of INBA 18 and INBA 34.
+
+### [Does the rule of initial letters hold for the Báb’s place letters?](place-letters/README.md)
+
+- **Six of 28 texts have an independent answer, too few for a test.** Read in context, Ṣád is Iṣfahán in three texts and Fá’ is Shíráz or Fárs in three.
+- **Statistical significance** · Not scored. None. The protocol ruled a test out because of the small number.
+- **Previously known?** New question. The Reference Library’s notes to the Aqdas already say that Bahá’u’lláh often uses a place’s initial letter. Typed texts and catalogue of the Partial Inventory collection.
+
+## Sentences that believers asked about
+
+### [When Bahá’u’lláh explains a sentence, is the key term of his answer in the first or last letters of its words?](asked-sentences/README.md)
+
+- **Two of 39 fit, 0.7 expected.** Both are three-letter words in the long paragraph around the sentence. None is in a sentence itself. The test finds a reading planted in a tenth of the sentences 95 times in 100, and 64 with the second reader’s copies.
+- **Statistical significance** · No, p = .16, adjusted .31. Second reader p = .52. Key terms dealt out again 9,999 times among 39 sentences, one-sided, with Holm correction over three tests.
+- **Previously known?** New question, proposed in the study of place letters. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Does the key term of his answer equal a word or a run of words in the sentence by abjad value?](asked-sentences/README.md)
+
+- **None of 39 fits, 0.5 expected.** A reading planted in a tenth of the sentences is found 97 times in 100, and 79 with the second reader’s copies. One planted in a twentieth is not found.
+- **Statistical significance** · No, p = 1 for both readers. Key terms dealt out again 9,999 times among 39 sentences, one-sided, with Holm correction over three tests.
+- **Previously known?** New question, proposed in the study of place letters. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Do words of his answer stand in the text that the sentence comes from?](asked-sentences/README.md)
+
+- **More often than in texts of similar length. 36% of the words against 21%, in 27 cases.** A stricter comparison made afterwards gives 31% against 24%, p = .014. Verses of the Aqdas show no excess. Shared subject matter is enough to explain it.
+- **Statistical significance** · p = .0009, adjusted .0027. Rank among the fifty nearest texts by the same author, 9,999 random draws, with Holm correction over three tests.
+- **Previously known?** New question, proposed in the study of place letters. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [How often does Bahá’u’lláh explain a sentence by letters or numbers when he is asked about it?](asked-sentences/README.md)
+
+- **Three of 39 by both readers, at most five with doubtful and longer answers.** In all five the passage asked about names its letters or numbers. This was noticed afterwards.
+- **Statistical significance** · Descriptive. The upper 95% bound for three of 39 is 19%. Coded by two readers, kappa .82 for what counts as a case.
+- **Previously known?** New question, proposed in the study of place letters. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Why does the Persian Bayán call the eighth Imám the tenth successor?](asked-sentences/README.md)
+
+- **Bahá’u’lláh explains it in BH00164 ¶15. The Primal Will is counted first and Fáṭimah third.** Counting from ‘Alí he is eighth, and from the eternal Essence eleventh. All three are called true, and the next paragraph sets such matters aside.
+- **Statistical significance** · Noticed while reading. No p-value. Descriptive reading of one typed text.
+- **Previously known?** Known text. The literature was not searched. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+## The Báb’s answers about sentences
+
+### [Does the Báb explain a sentence by letters more often than Bahá’u’lláh, when the sentence names no letter or number?](bab-answers/README.md)
+
+- **One of 24 against one of 31.** The count takes the kind of the first explanation. The Báb’s case is Qur’an 36:82, where he takes the six from هو and reads the Há’ that is left as God’s command.
+- **Statistical significance** · No, p = 1. Fisher’s exact test, two-sided, with Holm correction over four tests.
+- **Previously known?** Planned in the study of sentences that Bahá’u’lláh was asked about. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Is the key term of the Báb’s answer in the first or last letters of the sentence’s words?](bab-answers/README.md)
+
+- **None of 26 fits, 0.4 expected.** The test is weak. A reading planted in a tenth of the sentences is found 29 times in 100, and 45 with the second reader’s copies.
+- **Statistical significance** · No, p = 1. Second reader p = .50. Key terms dealt out again 9,999 times, one-sided, with Holm correction over four tests.
+- **Previously known?** Planned in the study of sentences that Bahá’u’lláh was asked about. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Does the key term of the Báb’s answer equal a word or a run of words in the sentence by abjad value?](bab-answers/README.md)
+
+- **One of 26 fits, 0.9 expected.** A reading planted in a tenth of the sentences is found 76 times in 100, and 40 with the second reader’s copies.
+- **Statistical significance** · No, p = .63, adjusted 1. Second reader p = .71. Key terms dealt out again 9,999 times, one-sided, with Holm correction over four tests.
+- **Previously known?** Planned in the study of sentences that Bahá’u’lláh was asked about. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Do words of the Báb’s answer stand in the text that the sentence comes from?](bab-answers/README.md)
+
+- **More often than in texts of similar length, but no more than words of his other answers.** 40% of the words against 19%, in 12 cases. Dealing the answers among the sources, as a stricter comparison made afterwards, gives 40% against 37%, p = .30.
+- **Statistical significance** · Planned test p = .0002, adjusted .0008. Not upheld by the stricter comparison. Rank among the fifty nearest texts by the same author, 9,999 random draws, with Holm correction over four tests.
+- **Previously known?** Planned in the study of sentences that Bahá’u’lláh was asked about. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Does the Báb draw letters only out of passages that name a letter or number, as was noticed for Bahá’u’lláh?](bab-answers/README.md)
+
+- **No. In 5 of 25 answers he reads letters of a passage that names none.** In four of them a plain explanation comes first. One of the five continues an answer of Imam ‘Alí. The steps differ each time.
+- **Statistical significance** · Descriptive. One clear case was enough by the protocol. Counted where both readers of the second round agree. They agreed on 45 of 47 items.
+- **Previously known?** Planned in the study of sentences that Bahá’u’lláh was asked about. Typed texts of the Partial Inventory collection, judged by two model readers who were not told the author.
+
+### [Do the two authors differ in how often the longer answer reads the letters of a sentence that names none?](bab-answers/README.md)
+
+- **5 of 25 for the Báb, 2 of 31 for Bahá’u’lláh.** Both of Bahá’u’lláh’s concern verses on inheritance that name letters beside the sentence. The question was asked after part of the material had been seen.
+- **Statistical significance** · No, p = .22. Fisher’s exact test, two-sided, not corrected.
+- **Previously known?** Noticed after the planned tests. Typed texts of the Partial Inventory collection, judged by two model readers who were not told the author.
+
+### [If a final ه that points to God is read as the letter Há’, as the Báb does, does it fit Bahá’u’lláh’s own explanations?](bab-answers/README.md)
+
+- **None of 21 sentences with such an ending or with هو.** None of his answers takes up the letter. The words were listed by machine, and not all of them point to God.
+- **Statistical significance** · Exploratory. Not scored. Count over the 39 sentences with known answers.
+- **Previously known?** Rule taken from BB00657 ¶8 and BB00105 ¶12. Typed texts of the Partial Inventory collection, split by two model readers who were not told the tests.
+
+### [Do the verses on the coming one that the Báb quotes from Akhláṭí give the name ‘Alí-Muḥammad?](bab-answers/README.md)
+
+- **مح joined to مد gives Muḥammad. The step for ‘Alí gives 121 and not 110.** The Báb says in BB00090 ¶18 that هو multiplied by itself shows ‘Alí. Three typed copies and one photograph were compared. “After Rá’ and Ghayn” is 1200.
+- **Statistical significance** · Noticed on the way. No p-value. Reading of BB00015 ¶103, BB00003 ¶5286 and BB00079 ¶42, with INBA 29, pp. 586–587.
+- **Previously known?** The verses are translated in Terry’s English of Nicolas’s French, without a solution. The literature was searched only briefly. Read by the investigator, a language model.
+
+## What the authors say is hidden in words
+
+### [Where do the two authors say that something is hidden in words, and how do they say it is found?](hidden-claims/README.md)
+
+- **142 statements by Bahá’u’lláh in 128 texts and 31 by the Báb in 11.** Most of Bahá’u’lláh’s speak of God’s words in general. Where a way is given it is mostly God’s gift, insight or reflection. Twenty-one of the Báb’s stand in the commentary on Joseph, largely as a rhymed refrain.
+- **Statistical significance** · Descriptive. Counted where both readers agree. They agreed on 95% of 282 places, kappa .91.
+- **Previously known?** Suggested by the two studies of the authors’ answers about sentences. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Does the Báb say more often than Bahá’u’lláh that the hidden thing is found by letters or numbers?](hidden-claims/README.md)
+
+- **4 of 28 statements, against 2 of 122.** With one vote for each text it is 4 of 11 against 2 of 112, p = .0005, checked afterwards. The Báb’s cases come from a few long works, so the kind of work may explain the difference.
+- **Statistical significance** · Yes, p = .011, adjusted .034. Fisher’s exact test, two-sided, with Holm correction over three tests.
+- **Previously known?** Suggested by the two studies of the authors’ answers about sentences. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Where a text says that it holds something hidden, do the first letters of the words around the statement form readable language?](hidden-claims/README.md)
+
+- **Mean rank .44 among comparison passages, where .50 is chance.** Thirteen texts. The test is weak. A phrase of 12 letters planted in 7 of them would be found 49 times in 100.
+- **Statistical significance** · No, p = .76. Best run of 12 letters under a letter-triple model, forward and backward, against 40 passages of equal length by the same author, with Holm correction over three tests.
+- **Previously known?** Suggested by the two studies of the authors’ answers about sentences. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Where a text says that it holds something hidden, do the last letters of the words around the statement form readable language?](hidden-claims/README.md)
+
+- **Mean rank .59 among comparison passages, where .50 is chance.** Thirteen texts. The power was measured for first letters only, where it is low.
+- **Statistical significance** · No, p = .14, adjusted .29. Best run of 12 letters under a letter-triple model, forward and backward, against 40 passages of equal length by the same author, with Holm correction over three tests.
+- **Previously known?** Suggested by the two studies of the authors’ answers about sentences. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [What does the Báb say about who can bring out the hidden meanings of the Bayán, and how?](hidden-claims/README.md)
+
+- **Only the Promised One and those whom he teaches.** Persian Bayán II.2 also lets others explain the book in one way only, by referring its “letters” to the Promised One and his Letters or to the gates of fire. Bahá’u’lláh cites the first point in BH00004 ¶364. The rule names persons and uses no letters or numbers.
+- **Statistical significance** · Noticed on the way. No p-value. Reading of BB00001 ¶¶146–148, compared with a second typed text.
+- **Previously known?** The chapter itself is known. Its use here as a limit on letter keys is the investigator’s reading. Read by the investigator, a language model.
+
+### [What is hidden in the Báb’s number of eight Váḥids of mirrors for Quddús?](hidden-claims/README.md)
+
+- **Bahá’u’lláh says that knowledge is hidden there and does not say what.** BH00006 ¶209 quotes BB00020 ¶14. The context uses the 152 mirrors to show that “mirror” is no unique title. That 152 is also a later way of writing Bahá was noticed afterwards and is not evidence. Of the numbers 1 to 19, eight and nine would both fit the name.
+- **Statistical significance** · Noticed on the way. No p-value. Reading in context. The figure 152 is in 268 of Bahá’u’lláh’s texts and in none of the Báb’s.
+- **Previously known?** God Passes By is said to cite the phrase, which was not checked in the book. The literature was searched only briefly. Read by the investigator, a language model.
+
+## Instructions to take letters out of a text
+
+### [Do the authors tell a reader to take, count or move letters, and from what?](letter-instructions/README.md)
+
+- **51 instructions, 49 by the Báb in 26 texts and 2 by Bahá’u’lláh in one.** The commonest kind works on one word that the Báb names, and in 31 of his 49 the result is stated. The search catches 12 of 46 paragraphs cited by three earlier studies, or a neighbour of them, so it misses much.
+- **Statistical significance** · Descriptive. Counted where both readers agree. They agreed on 98.5% of 263 places, kappa .95.
+- **Previously known?** Suggested by the study of what is said to be hidden. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Is an instruction about letters found in more of the Báb’s texts than of Bahá’u’lláh’s?](letter-instructions/README.md)
+
+- **26 of 83 texts in the sample, against 1 of 34.** The Báb wrote more works about letters, and texts enter the sample by the words they use. The result concerns the device and no intention.
+- **Statistical significance** · Yes, p = .0005. Fisher’s exact test, two-sided. The only test scored in this study, so no correction applies.
+- **Previously known?** Suggested by the study of what is said to be hidden. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Does a general rule that the authors state for taking letters out of a text recover Bahá’u’lláh’s known answers?](letter-instructions/README.md)
+
+- **No rule qualified, so the trial on 39 sentences was not run.** Both readers found one general rule for a text, BB00003 ¶1733. It tells the reader to see the First Unity mirrored in all letters and numbers of the Bayán, and has no step that yields words. BB00175 ¶15 and BB00421 ¶1 do not say how numbers become words.
+- **Statistical significance** · Not scored. A rule had to be coded as general and drawn from a passage by both readers, and be usable without a choice of the investigator’s.
+- **Previously known?** BB00175 and BB00421 were studied before. The use of BB00003 ¶1733 is new to this project. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author or the tests.
+
+### [Do the sums that the Báb states come out when the steps are carried out?](letter-instructions/README.md)
+
+- **21 of 22 steps.** Among them are 2001 and 2032 against 19 times اللهم, the 693 of the Qur’an’s opening letters and المتكبر, and 11 from the digits of محمد and حسين. The exception is 7 × 4 × 8 in BB00061 ¶13, which is 224 where the typed text says 228.
+- **Statistical significance** · Descriptive. Standard abjad. The investigator chose how to read each step, knowing the result. Obscure instructions were left out.
+- **Previously known?** Some of these equalities are traditional. Worked out and read by the investigator, a language model.
+
+### [Does the Báb’s stated number correct the word «طرب» in the typed text of BB00289 ¶7?](letter-instructions/README.md)
+
+- **Yes. «ضرب» is 1002, the number of the sura of Unity, and the manuscript has it.** The word comes from Qur’an 57:13, where بسور is 268 as is الله رب. The typed «طرب» would be 211. INBA 98, image 177, has «ضرب», and the figure 1002 stands over the name of the sura.
+- **Statistical significance** · Exact prediction, made before the photograph was opened. No p-value. Two model readers who were not told the question read ض, at 75 and 80%. One copy, in a small image.
+- **Previously known?** Not known from a source. The literature was not searched beyond one query. Predicted by the investigator, a language model, and read by two model readers.
+
+### [Whose death is asked about in BB00506 ¶11, and what date does the number 698 give?](letter-instructions/README.md)
+
+- **Probably Ḥájí Mírzá Áqásí. Counted in days, the question falls about 3 September 1847.** The separated letters ا ق اس ی spell اقاسی. He is reported to have died on 1 August 1849. Any number up to about 1,900 would give a possible date, so this is a prediction and no confirmation.
+- **Statistical significance** · Noticed afterwards. No p-value. 698 days before 1 August 1849. The unit is not stated in the text.
+- **Previously known?** The anagram and the count of 698 are in an earlier study here, which left name and date open. Worked out and read by the investigator, a language model.
+
+## Which words carry a figure?
+
+### [Do figures in the Báb’s running text give the number of the words beside them?](counted-words/README.md)
+
+- **2 of 66 places, where chance gives 0.6.** The rule counted the article. Read one by one, several figures fit a word without it or farther away.
+- **Statistical significance** · No, p = .10, adjusted .21. Figures dealt again 9,999 times among places of the same author with the same number of digits. One-sided, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of instructions to count letters. An earlier study asked whether figures replace names. Typed texts of the Partial Inventory collection, compared by script.
+
+### [Do figures in Bahá’u’lláh’s running text give the number of the words beside them?](counted-words/README.md)
+
+- **4 of 425 places, where chance gives 1.5.** All four are accidents when read. Most of his figures are dates or stand in place of a name.
+- **Statistical significance** · No, p = .050, adjusted .15. Figures dealt again 9,999 times among places of the same author with the same number of digits. One-sided, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of instructions to count letters. An earlier study asked whether figures replace names. Typed texts of the Partial Inventory collection, compared by script.
+
+### [Would changing the dots of one letter bring typed words into agreement with the figure beside them?](counted-words/README.md)
+
+- **2 of 485 places, where chance gives 4.5.** A figure in running text is no general check on typed words.
+- **Statistical significance** · No, p = .95. Figures dealt again 9,999 times among places of the same author with the same number of digits. One-sided, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of instructions to count letters. An earlier study asked whether figures replace names. Typed texts of the Partial Inventory collection, compared by script.
+
+### [When the Báb states the number of a named word, does he count the article?](counted-words/README.md)
+
+- **In 8 of 9 words with «ال» the figure fits without it, and in none with it.** 16 statements were found by reading and 13 agree. Elsewhere he counts the article for a purpose, as in 693 for المتكبر. The planned comparison repeated without the article has 5 hits for the Báb, where chance gives 0.9.
+- **Statistical significance** · Noticed afterwards. p = .0007 for the repeat, which confirms nothing. Selected by one reader who knew the numbers.
+- **Previously known?** The numbers for القدر, محمد, جعفر and فاطمة were discussed in an earlier study here. Worked out and read by the investigator, a language model.
+
+### [Does the source of BB00436 ¶3 have 360, the number of رفيع, where the typed text has 1360?](counted-words/README.md)
+
+- **Neither of two copies has the 1. Whether the figure is 360 is open.** Six blind model readers saw no 1. Princeton 3, f. 141v, has 36, with the same sign as the 6 in its date 1263. In the Qismatí facsimile the figure stands over the word, and its last dot may be a zero or the dot of ف.
+- **Statistical significance** · Prediction written down before the photographs were opened. Not confirmed in full. Two readers for each of three sets of details. None gave 6 as a first choice, and the 6 rests on the date.
+- **Previously known?** Not known from a source. The literature was not searched. Predicted by the investigator, a language model, and read by six model readers.
+
+### [Can a second list of the nineteen temples confirm names corrected by their numbers?](counted-words/README.md)
+
+- **One case could be checked, and it agrees: «عقد», 174, for the typed «عفد».** BB00108 is the poorer text. 32 of its 59 names have the number, against 50 in BB00005. The typed numbers of rows 11 to 19 run backwards in the first line, which hid 28 agreements.
+- **Statistical significance** · Descriptive. One case. One changed dot that gives the number. Alignment of rows 11 to 19 corrected after the first run.
+- **Previously known?** The table was studied before in one edition. BB00108 had not been compared. Typed texts of the Partial Inventory collection, compared by script.
+
+## How Bahá’u’lláh reads the Báb’s words when he quotes them
+
+### [Does the Báb’s own rule for explaining the Bayán predict whom Bahá’u’lláh takes his words to be about, better than their plain sense does?](bab-quoted/README.md)
+
+- **Better at 28 places and worse at 19, of 81.** The rule refers praise to the Promised One and blame to his deniers. Where all readers agree it is right at 37 of 62 places, the plain sense at 35, and the fixed answer “the Manifestation” at 35.
+- **Statistical significance** · No, p = .060, adjusted .12. Sign-flip test, one-sided, 99,999 draws, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of what the authors say is hidden, which found the rule. Typed texts of the Partial Inventory collection, judged by model readers, two on each side, who were not told the question.
+
+### [Is the same rule specific, or would it do as well with the applications dealt at random?](bab-quoted/README.md)
+
+- **Right at 48.3 of 81 places, where chance gives 35.4.** The rule and the plain sense agree at many of these places, so this does not favour the rule over a plain reading. Tested among the places where they differ it gives p = .034, checked afterwards.
+- **Statistical significance** · Yes, p = .00002, adjusted .00006, but not sufficient by the protocol. Applications dealt again 99,999 times among the same places, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of what the authors say is hidden, which found the rule. Typed texts of the Partial Inventory collection, judged by model readers, two on each side, who were not told the question.
+
+### [Does Bahá’u’lláh apply the Báb’s words to himself or his opponents more often than the Qur’an’s?](bab-quoted/README.md)
+
+- **70% of 89 places against 54% of 36.** Only ten texts have usable quotations of both kinds.
+- **Statistical significance** · No, p = .51. Labels dealt again within each text 99,999 times, two-sided, with Holm’s correction over three tests.
+- **Previously known?** Suggested by the study of what the authors say is hidden, which found the rule. Typed texts of the Partial Inventory collection, judged by model readers, two on each side, who were not told the question.
+
+### [How does Bahá’u’lláh get from the Báb’s words to what he applies them to?](bab-quoted/README.md)
+
+- **Letters or numbers in one of 84 places, by both readers.** He mostly applies the words as they stand. The one case is the nineteen temples in BH00132 ¶31, studied before.
+- **Statistical significance** · Descriptive. The readers agreed on 79% of the means, kappa .35, which is poor.
+- **Previously known?** Suggested by the study of what the authors say is hidden, which found the rule. Typed texts of the Partial Inventory collection, judged by model readers, two on each side, who were not told the question.
+
+### [Which sentence of the Báb’s does Bahá’u’lláh repeat in many texts?](bab-quoted/README.md)
+
+- **“He shall not be pointed to by My allusion”, from BB00078 ¶11, in 54 texts.** It goes on “nor by what is mentioned in the Bayán”. Three other sentences looked up stand in six to nine texts. It counts against a key whose answer is his name or coming.
+- **Statistical significance** · Noticed afterwards. No p-value. Exact wording, in two forms. Only the sentences brought up by longer quotations were looked up.
+- **Previously known?** The sentence is well known. Its use here as a limit on keys is the investigator’s. Read by the investigator, a language model.
+
+### [Does a key stated by the Báb fit a reading that Bahá’u’lláh makes of the Báb’s text?](bab-quoted/README.md)
+
+- **Yes, for the name Joseph in BH00367 ¶14.** He finds his own coming in “Joseph, O most great Gate”, from chapter 30. The Báb says in chapter 5 that by Joseph God intended Ḥusayn son of ‘Alí, and Bahá’u’lláh’s given name is Ḥusayn-‘Alí. He does not cite the key, and may mean only that he was once Joseph. It opens the Báb’s text and not his own.
+- **Statistical significance** · Noticed on the way. No p-value. Reading of two passages.
+- **Previously known?** The key in chapter 5 is known. The literature on the joint use was not searched. Read by the investigator, a language model.
+
+### [Does Bahá’u’lláh explain the sun that the Báb tells believers to address on Fridays as the Báb does?](bab-quoted/README.md)
+
+- **Yes. “By the sun he meant nothing but My Beauty”, BH02236 ¶1.** The Báb says in both Bayáns that the practice prepares them to speak so before the true Sun on the Day of Resurrection. It is an open symbol.
+- **Statistical significance** · Noticed on the way. No p-value. Reading of BH02236 ¶¶1–3, BB00020 ¶143 and BB00001 ¶¶1335–1336.
+- **Previously known?** The practice is known. The literature was not searched. Read by the investigator, a language model.
+
+### [Is the Lawḥ-i-Sarráj’s «العرش البهآء», “the Throne of Bahá”, the wording of the commentary on Joseph, chapter 93?](bab-quoted/README.md)
+
+- **INBA 3 and both typed texts have «الغرس», “the planted tree”.** The words differ only in their dots. Where the quotation’s wording comes from is open.
+- **Statistical significance** · Descriptive. One copy. Two model readers transcribed the line without being told what was in question, each at 82%.
+- **Previously known?** Not in the earlier list of differences between the quotations and INBA 3. Photograph of INBA 3, PDF p. 194, read by two model readers and the investigator.
+
+## Whom the authors call Joseph
+
+### [Does the Báb’s key “Joseph means Ḥusayn” explain Bahá’u’lláh’s use of the name better than the story of the prophet does?](joseph-name/README.md)
+
+- **Better at 1 of 68 places and worse at 28.** Both readers see a part of the story beside the name at 65 of the 68. A place could favour the key only without one, so the test mainly shows that he hardly ever uses the name without the story.
+- **Statistical significance** · No, p = 1. One-sided sign-flip test, 99,999 draws. Figures by both readers, without BH00367 ¶14, which suggested the question.
+- **Previously known?** Suggested by the study of the Báb’s words as Bahá’u’lláh quotes them. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or the key.
+
+### [Is the name Joseph tied to the Manifestation more than the names Moses, Abraham, Noah and Jesus are?](joseph-name/README.md)
+
+- **8 comparison figures, where the protocol asked for 10.** 24 of the 40 places drawn for Noah have the word for wailing, or no name, and 38 of the 40 for Abraham are people of that name.
+- **Statistical significance** · Not scored. The threshold was fixed before reading. A new sample needs names checked for other senses first.
+- **Previously known?** Suggested by the study of the Báb’s words as Bahá’u’lláh quotes them. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or the key.
+
+### [Does Bahá’u’lláh say anywhere besides BH00367 that Joseph means Ḥusayn, or explain one name by the other?](joseph-name/README.md)
+
+- **In no text, where at least three were predicted.** Two passages come near. In BH00032 ¶15 he is “this Joseph” and “this Ḥusayn” in one prayer, and in BH00358 ¶¶9–10 the dying Ḥusayn speaks of Joseph’s shirt. The protocol did not say how to count these.
+- **Statistical significance** · Prediction missed. No p-value. All 69 figures were read by the investigator, and every Ḥusayn within 300 words of them. Counted as widely as possible, the threshold would be reached.
+- **Previously known?** Suggested by the study of the Báb’s words as Bahá’u’lláh quotes them. Read by the investigator, a language model, with the codes of two model readers.
+
+### [Does the Imam Ḥusayn stand near Joseph more often than near Nimrod and Pharaoh, who mark other persecuted prophets?](joseph-name/README.md)
+
+- **In 5 of 55 texts, against 3 of 93.** A lead and no support. Ḥusayn is also Bahá’u’lláh’s own name, which gives another reason for it to appear.
+- **Statistical significance** · No, p = .13. Fisher’s exact test, one-sided, within 300 words. Fixed after the Joseph side had been seen and before the other side was.
+- **Previously known?** Found while checking this study. Counted by a script in the typed texts of the Partial Inventory collection.
+
+### [Whom does Bahá’u’lláh call Joseph?](joseph-name/README.md)
+
+- **The Manifestation in 36 of 61 places, other people in 11, and things such as faith in 10.** Among the people are Quddús, whose own name he adds in BH00457 ¶2, and a martyr of Isfahan in seven texts. BH01007 ¶5 has “that Joseph of Shíráz”, probably the Báb.
+- **Statistical significance** · Descriptive, counted afterwards. Places where both readers name the same referent. Kappa .88 for the referent.
+- **Previously known?** Suggested by the study of the Báb’s words as Bahá’u’lláh quotes them. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or the key.
+
+### [What does the Báb say the name Joseph means?](joseph-name/README.md)
+
+- **Ḥusayn son of ‘Alí, “Our exalted Word”, and the Qá’im by the number 156.** BB00002 ¶74 and ¶114 and BB00170 ¶9. All eleven paragraphs where he uses the name for the Imam Ḥusayn are in the commentary on Joseph.
+- **Statistical significance** · Descriptive. The two sentences of the commentary were checked in photographs of INBA 3, PDF pp. 239 and 19, by the investigator and not blind.
+- **Previously known?** Suggested by the study of the Báb’s words as Bahá’u’lláh quotes them. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or the key.
+
+### [Does Bahá’u’lláh comment elsewhere on the Báb’s verse “Joseph, O most great Gate, turn away from this tree”?](joseph-name/README.md)
+
+- **Yes, in BH00135 ¶9, where the prophecy lies in the tree.** He takes the tree for “the other one”, who denied the Hour, and does not say who Joseph is. The quotation has «المغرسة», “planted”, where INBA 3 and BH00367 have «المخرجة», “brought out”.
+- **Statistical significance** · Descriptive, noticed afterwards. One typed text of BH00135. INBA 3 was read in the photograph, PDF p. 62.
+- **Previously known?** That BH00135 explains chapter 4 was found earlier. This comment on chapter 30 was not in the list of quotations. Found and read by the investigator, a language model.
+
+## The parable of the two men
+
+### [Could letters or number values of the Báb’s parable of the two men give the terms of Bahá’u’lláh’s answer?](two-men/README.md)
+
+- **One of four terms fits, and 707 of 1,096 other passages do as well or better.** The terms were بهاء, واو, ستة and الف. Only الف fits, in the first letters read backwards.
+- **Statistical significance** · No, p = .65, adjusted .65. First and last letters in both directions and the number of each word, against passages of 94 words in the same book. Holm’s correction over two tests. The start of the passage was corrected by one word after the first run, which gave p = .66.
+- **Previously known?** Suggested by the study of the name Joseph. Computed by a script in the typed texts of the Partial Inventory collection.
+
+### [Is the letter Wáw as a meaningful “six” a key of both authors?](two-men/README.md)
+
+- **In 5 of Bahá’u’lláh’s 7 texts that give it a meaning, and in 4 of the Báb’s 28.** Both predictions were met as worded, but the wording was too loose. The Báb’s four are hours, stages, names and a six like John’s. The riddle of the alif between two Wáws is in six texts of Bahá’u’lláh’s and in none of the Báb’s.
+- **Statistical significance** · Not shown to be a shared key. The authors differ, p = .006, adjusted .013. All 234 places that name the letter. Fisher’s exact test on texts, one-sided, Holm’s correction over two tests. Most of Bahá’u’lláh’s places were known beforehand. Kappa .62 for the six.
+- **Previously known?** The riddle is by Shaykh Aḥmad. Its explanation by Bahá’u’lláh was recorded in an earlier study here. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or the riddle.
+
+### [Do Bahá’u’lláh and ‘Abdu’l-Bahá explain the parable alike, though only one uses the riddle of the Wáw?](two-men/README.md)
+
+- **Yes at three of five points: the two forerunners, the two Hours, and water that is also fire.** None of four readers sees a letter taken out of the words of the parable. ‘Abdu’l-Bahá nicknames the denier “the Lowing”, a name the Báb uses for a man of Valyán.
+- **Statistical significance** · Descriptive. No p-value. Two blind readers for each explanation. A point agrees if three of four name the same person or thing.
+- **Previously known?** Suggested by the study of the name Joseph. Typed texts of the Partial Inventory collection, read by four model readers who were not told who wrote the explanations.
+
+### [Did the Báb explain his own parable of the two men?](two-men/README.md)
+
+- **Very probably, in BB00102 ¶10 and BB00145 ¶17.** The outward sense is “the tree of unbelief and its shadow”, the inner sense two who “called to Your Cause without right”. No letters are used. He condemns both souls, while the parable praises one of two, so he may mean the pair of deniers it also mentions.
+- **Statistical significance** · Found by chance. Descriptive. Two blind readers chose this verse among six for both letters, 65 to 78% sure. The word «نفسين» is not in the Qur’an.
+- **Previously known?** Not known from a source. The literature was not searched. Found by the investigator, a language model. The verse was chosen by two model readers without sources.
+
+### [Does INBA 91 have “the two souls” in the Báb’s two answers?](two-men/README.md)
+
+- **Clear in BB00145 ¶17. In BB00102 ¶10 only as a correction in the margin.** The word in the line is faulty. Both blind readers think that the marginal word corrects it. One prefers «النفسين» and the other leaves it open.
+- **Statistical significance** · Descriptive. PDF pp. 117 and 162. The first was read by two blind model readers, the second only by the investigator, who knew the text.
+- **Previously known?** Not known from a source. Photographs published by the Afnan Library.
+
+## Words of the Báb’s known only from Bahá’u’lláh
+
+### [Are words that Bahá’u’lláh ascribes to the Báb missing from the Báb’s texts more often than his quotations of the Qur’an are from the Qur’an?](lost-words/README.md)
+
+- **39% not found against 3%. The test passes, but paraphrase explains most of it.** Most of the Báb’s misses are Persian. The one miss of the Qur’an is a Persian translation.
+- **Statistical significance** · p = .0001 as planned. It does not show that works are missing. 454 and 479 places, of which 260 and 120 were drawn after an exact search. Kinds dealt again among texts, 9,999 times. In Arabic only and without speeches it is 8 of 27 against 0 of 22, p = .005, after the fact.
+- **Previously known?** The question was left open by the study of matching quotations. Typed texts of the Partial Inventory collection, read by model readers, two for each place, who were not told the question.
+
+### [Do the sayings that match no text word for word have a source in the Báb’s texts?](lost-words/README.md)
+
+- **41 of 46 sayings, 17 of them in the same words or a close translation.** Both readers accepted 65 of 79 proposed passages and 1 of 105 decoys. Four sayings have no source, and one was accepted by one reader only.
+- **Statistical significance** · Descriptive, after the result of the planned test. Two agents proposed the sources and two fresh readers judged them among decoys. Their codes agree in 93.5% of passages.
+- **Previously known?** Single sources were known. The list was not found in a source. The grouping into sayings is the investigator’s, a language model.
+
+### [Does Bahá’u’lláh also give the Báb words that are no quotation?](lost-words/README.md)
+
+- **16 of 116 stretches are speeches in the present.** He lets the Báb reproach the people of the Bayán from the next world.
+- **Statistical significance** · Descriptive. Two blind readers agree on all 116.
+- **Previously known?** Not searched in the literature. Typed texts of the Partial Inventory collection, read by model readers, two for each place, who were not told the question.
+
+### [Which Arabic pieces ascribed to the Báb keep a fixed wording and have no source in the collection?](lost-words/README.md)
+
+- **Six short pieces, in two to nine texts each.** They speak of the nine, of rejecting the highest on earth, of a tiding, of the mirrors (two) and of meeting God in the year nine.
+- **Statistical significance** · Descriptive. Not shown to be from lost works. Two sentences with a known source were found by the same script, with scores of .9 and 1.0. Five of the six stand mostly in four related works. The typed Book of Names has less than half of the catalogued words.
+- **Previously known?** The pieces are known from Bahá’u’lláh’s works. The one on the year nine was looked for here before and not found. Computed by a script in typed texts. Translations by the investigator, a language model.
+
+### [Is “mirror of my generosity” a name that the Báb gave to Siyyid Javád-i-Karbilá’í?](lost-words/README.md)
+
+- **Yes. BB00107 ¶12 calls him the mirror of that Name.** Bahá’u’lláh names him as the recipient of the sentence in BH00005 ¶234 and BH00006 ¶70. The play is on Javád and júd.
+- **Statistical significance** · Descriptive. It predicts that the sentence stands in a letter to him from Chihríq. One passage by the Báb and two by Bahá’u’lláh. The catalogue names the recipient of BB00107.
+- **Previously known?** The recipient was known from Bahá’u’lláh. The link with BB00107 was not found in a source. Two short web searches only. Noticed by the investigator, a language model, after the test.
+
+## Acrostics in all texts
+
+### [Do the first or last letters of words, read in order, spell a hidden text anywhere in the texts of the Báb or Bahá’u’lláh?](acrostics/README.md)
+
+- **No. What passes is formulas repeated many times.** The best stretches spell «انكانك…» and the like. A planted phrase of 25 letters is found 88 times in 100, of 16 letters 47 times.
+- **Statistical significance** · No message. Many stretches pass the bound, and so do control letters, because the bound fails in repeated formulas. Those that beat the best control are formulas or alphabets. 12,309 texts, both directions, as they stand and under two keys. Text model against stream model, best stretch with a bound of N·e^−t, 14 groups. Controls: second and last but one letters.
+- **Previously known?** Earlier searches looked only for names, attested phrases or thirteen chosen places. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+### [Do the first or last letters of paragraphs or couplets, read in order, spell a hidden text?](acrostics/README.md)
+
+- **No. One Persian-looking string in a poem, BH01380, is what chance gives among 3,720 streams.** Couplets 45 to 28 of BH01380 read backward give «كهستندصبرالتربكوبن». Two blind readers found one and two words in it, as in controls, and three words in three of four real pieces.
+- **Statistical significance** · No. For BH01380, p = .0002 against shuffles of its own couplets after the fact, but 4 streams of 3,720 reach p = .001 where chance gives 3.7, adjusted p = 1. Best stretch with a bound and controls, then 1,999 random orders of each text of 10 to 400 paragraphs. A phrase of 16 letters is found 94 times in 100.
+- **Previously known?** First test of paragraph acrostics in all texts. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+### [Does the Báb’s “first of each ten letters”, or the first of each nineteen, give a readable stretch in any text?](acrostics/README.md)
+
+- **No. The only pass repeats a formula, «ماللهاعلم…» in BB00266.** A planted phrase of 30 letters is found 83 times in 100, of 20 letters 40 times.
+- **Statistical significance** · No message. Counted through the whole text and again from each paragraph, both directions, plain and under two keys. Controls: the sixth of each ten and the tenth of each nineteen.
+- **Previously known?** Extends the groups-of-ten test from three openings to all texts. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+### [Do the first letters of the words before or after a recurring word spell a hidden text?](acrostics/README.md)
+
+- **No. What passes is the Báb’s alphabets after words such as «ذات» and «ينسب», and repeated formulas.** The alphabets were found without being looked for. They score below the best control in these groups.
+- **Statistical significance** · No message. Every word that occurs at least 12 times in a text is a marker once. 3.1 million starting places in each direction group.
+- **Previously known?** Extends the marker search of the letter streams from attested phrases to any readable language. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+### [Do the reversed abjad alphabet or the Báb’s word قيوم as a repeating key turn any first or last letters into readable text?](acrostics/README.md)
+
+- **No. What passes under the keys is the same formulas and alphabets, shifted.** Four starting places of the key were tried in every stream. The alphabetical verses of BH01570 pass for paragraph endings.
+- **Statistical significance** · No message. Same streams, bound and controls as the plain reading, with five decodings counted in N.
+- **Previously known?** Extends the test of the same keys on the endings of the Arabic Hidden Words and the Súriy-i-Haykal to all texts. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+### [Do short acrostics in the first or last letters of paragraphs occur in many texts, so that the order of paragraphs fits language better than random orders?](acrostics/README.md)
+
+- **No. The real order fits worse than random orders in all eight tests.** Neighbouring paragraphs often begin with the same word. Control letters behave alike. Planted words in 5% of Bahá’u’lláh’s texts were found 10 times in 10, in 2% never. For the Báb it was 6 in 10 at 10%.
+- **Statistical significance** · No, p = 1 in all eight, Holm’s correction. 546 texts of the Báb and 5,454 of Bahá’u’lláh with at least five paragraphs, paragraph 1 left out. Sum of mean log probability per letter, against 1,999 orders of paragraphs within texts.
+- **Previously known?** First test of this kind. Computed by scripts in the typed texts of the Partial Inventory collection.
+
+## Verse acrostics in the commentary on Joseph
+
+### [Do the first letters of the rhymed verses of the commentary on Joseph, read through the whole book, spell a hidden text?](verse-acrostics/README.md)
+
+- **No. The order of verses fits Arabic no better than random orders within each chapter.** The best stretch is nine letters in chapter 2, «متيفيالاع» read backward. A planted phrase of 16 letters is found 92 times in 100, of 12 letters 68 times.
+- **Statistical significance** · No. p = .10, adjusted .31 over three families; with a leading و or ف taken off, p = .59. 4,269 verses by the typed asterisks. Best stretch over both directions and three readings (plain, reversed abjad, قيوم key), against 999 random orders of verses within chapters. Controls: second letters.
+- **Previously known?** The acrostic study named rhymed clauses as a unit the typed texts do not mark. Computed by scripts in the typed transcription of INBA 3 and the Partial Inventory collection.
+
+### [Does any single chapter of the commentary on Joseph have a readable stretch in the first letters of its verses?](verse-acrostics/README.md)
+
+- **No. One chapter of 111 at p ≤ .01, where chance gives 1.1.** Chapter 2 has p = .0003 with 9,999 orders, adjusted .10 over 333 chapter tests. Control letters give as many low chapters. A planted phrase of 12 letters puts its chapter at p ≤ .01 in 91 of 100.
+- **Statistical significance** · No message. Each chapter against 999 random orders of its own verses, count of chapters at p ≤ .01 against the binomial, Holm over 333 chapter tests
+- **Previously known?** The acrostic study named rhymed clauses as a unit the typed texts do not mark. Computed by scripts in the typed transcription of INBA 3 and the Partial Inventory collection.
+
+### [Do the last letters of the verses of the commentary on Joseph spell a hidden text?](verse-acrostics/README.md)
+
+- **Not testable. 4,254 of 4,269 verses end in alif, the rhyme.** The stream is the rhyme letter repeated; its best stretch is one letter.
+- **Statistical significance** · The test has no power here and should not be counted as a null. As for the first letters; p = .97
+- **Previously known?** The acrostic study named rhymed clauses as a unit the typed texts do not mark. Computed by scripts in the typed transcription of INBA 3 and the Partial Inventory collection.
+
+## Acrostics in the lines and pages of manuscripts
+
+### [Do the first or last letters of manuscript lines, read down the page, spell a hidden text in eleven volumes?](line-acrostics/README.md)
+
+- **No. None of 22 streams of 61,087 lines passes.** The lowest are five and six letters long, in INBA 67 and 82 under the قيوم key. A planted phrase of 25 letters is found 88 times in 100, and 65 with one letter in twenty wrong.
+- **Statistical significance** · No. Lowest p = .025, adjusted 1 over 44 streams. Best stretch over two directions and three readings (plain, reversed abjad, قيوم key). The larger of two p-values: against the same words with lines broken elsewhere, and against other orders of the same letters. 1,999 random versions each, 19,999 for p ≤ .005, Holm over 44 streams. Controls: the neighbouring letters
+- **Previously known?** The acrostic study named the lines of a manuscript page as a unit the typed texts of the collection do not mark. Computed by scripts in eleven typed volumes of the Afnan Library and the Partial Inventory collection.
+
+### [Do the first or last letters of manuscript pages spell a hidden text in the same eleven volumes?](line-acrostics/README.md)
+
+- **No. None of 22 streams of 3,379 pages passes.** The best stretch is «وعلممنيظ», eight letters in INBA 69 read backward with the abjad reversed. A planted phrase of 20 letters is found 90 times in 100.
+- **Statistical significance** · No. Lowest p = .007, adjusted .31 over 44 streams. Best stretch over two directions and three readings (plain, reversed abjad, قيوم key). The larger of two p-values: against the same words with lines broken elsewhere, and against other orders of the same letters. 1,999 random versions each, 19,999 for p ≤ .005, Holm over 44 streams. Controls: the neighbouring letters
+- **Previously known?** The acrostic study named the lines of a manuscript page as a unit the typed texts of the collection do not mark. Computed by scripts in eleven typed volumes of the Afnan Library and the Partial Inventory collection.
+
+### [Do the lines of the Afnan Library’s typed volumes follow the lines of the manuscripts?](line-acrostics/README.md)
+
+- **Yes, with slips. Both readers confirm 165 of 180 first letters and 169 of 180 last letters.** Most misses in INBA 3 stand at chapter headings, which the typist puts on lines of their own. On one page each of seven other volumes 102 of 107 written lines begin, and 102 end, with the typed word.
+- **Statistical significance** · Descriptive. Eight pages drawn at random, 180 typed and 176 written lines, aligned in order
+- **Previously known?** The typed volumes are published by the Afnan Library. Their line breaks had not been checked here. Two blind model readers of photographs of INBA 3 and 29; one page each of seven other volumes compared by the investigator, not blind.
+
+## Names in the lines of poems and the paragraphs of tablets
+
+### [Do the first letters of the lines or half-lines of poems and other texts in short lines spell a name?](name-acrostics/README.md)
+
+- **No. One name in 73 texts and three in 21 half-line streams, all of four letters.** A name planted in each of three line texts is found 93 times in 100. One name of four letters in a single text would usually be missed (11 in 100), one of eight letters found (93).
+- **Statistical significance** · No. p = .36 for lines and .10 for half-lines, adjusted .90 and .39. Sum of −ln of the exact chance of each hit, against 9,999 random orders of each text’s own units, Holm over five tests. Controls: the same names with their letters scrambled
+- **Previously known?** The acrostic study would usually miss a name; the recipient study looked only for a text’s own recipient, forward. Computed by scripts in the Partial Inventory collection.
+
+### [Do the first or last letters of paragraphs spell any of 281 names at the beginning or end of a text?](name-acrostics/README.md)
+
+- **No. 19 and 36 hits, as many as in random orders of the same paragraphs.** No hit is longer than five letters. The least likely is «ايران» in the last letters of BH01675. No single text passes.
+- **Statistical significance** · No. p = .30 and .49, adjusted .90 each. Sum of −ln of the exact chance of each hit, against 9,999 random orders of each text’s own units, Holm over five tests. Controls: the same names with their letters scrambled
+- **Previously known?** The recipient study read paragraph initials forward for the recipient’s name only. Computed by scripts in the Partial Inventory collection.
+
+### [Does the recipient’s own name stand in the first or last letters of paragraphs at the beginning or end of a text, downward or upward?](name-acrostics/README.md)
+
+- **No. Two texts, with امين and علي.** BH00114 to Ḥájí Amín and BH00028 to Varqá (‘Alí-Muḥammad).
+- **Statistical significance** · No. p = .023, adjusted .11 over five tests. Sum of −ln of the exact chance of each hit, against 9,999 deals of the recipients among texts of the same author, language, length group and sex
+- **Previously known?** Extends tests 1 and 2 of the recipient study by the upward direction; the forward part overlaps with them. Computed by scripts in the Partial Inventory collection.
+
+### [Where does Bahá’u’lláh’s pen name Darvísh stand in his poems?](name-acrostics/README.md)
+
+- **In the last couplet or the one before it in eight of 18 poems, and nowhere else in them.** BH01838, BH02406, BH02479, BH02846, BH02867, BH03242, BH03843 and BH05338. This is an open signature.
+- **Statistical significance** · Descriptive. Count made after the endings had been seen
+- **Previously known?** The pen name and the custom of signing in the last couplet are well known. Noticed by the investigator in the endings of the poems after the tests.
+
+## Years in the words of dated texts, and “after a while”
+
+### [Do the opening line or the first 20 words of a dated text add up to the year in which it was written?](year-words/README.md)
+
+- **No. 3 opening lines and 234 runs, against 1.2 and 216.1 by chance.** The opening lines are ordinary invocations. «هو الأقدس الأعظم الأبهى», worth 1298 and seen beforehand, was left out; it opens 2% of the texts of 1298 and more in 1293 and 1296. A pass needed 5 opening lines or about 40 texts.
+- **Statistical significance** · No. p = .10 and .07, adjusted .60 and .51; neither count is largest at the true year. Different pairs of phrase and month whose sum is the year. Chance: months dealt again among the years of the same block of about four years, 9,999 times; second control: years moved by −10 to +10. Holm over seven tests
+- **Previously known?** An earlier contributor reported a chronogram scan for seven target values without the run; no test against each text’s date. Computed by scripts in the Partial Inventory collection, with the catalogue’s dates.
+
+### [Do the last 20 words, later short lines, or the words after «سنة», «تاريخ», «عام» or «سال» add up to the year of the text?](year-words/README.md)
+
+- **No. 213 runs, 1 short line and 11 phrases after a date word, against 219.9, 2.2 and 7.3.** Every hit was read and none is a chronogram. The short line is «في رمضان سنة» before the figures 1296. Three hits after a date word run across the dropped figure into the next line, such as «عرض ديگر», 1304, in two letters of 1304.
+- **Statistical significance** · No. p = .72, .90 and .10, adjusted 1, 1 and .60. Different pairs of phrase and month whose sum is the year. Chance: months dealt again among the years of the same block of about four years, 9,999 times; second control: years moved by −10 to +10. Holm over seven tests
+- **Previously known?** An earlier contributor reported a chronogram scan for seven target values without the run; no test against each text’s date. Computed by scripts in the Partial Inventory collection, with the catalogue’s dates.
+
+### [Does a single word of the opening line or the last 20 words have the value of the year less 1200, as حين is 68 for 1268?](year-words/README.md)
+
+- **No. 162 hits against 155.1 by chance.** The count at the true year is not the largest of years moved by −10 to +10 (181 at −10). A pass needed about 31 more hits.
+- **Statistical significance** · No. p = .24, adjusted .73. Different pairs of phrase and month whose sum is the year. Chance: months dealt again among the years of the same block of about four years, 9,999 times; second control: years moved by −10 to +10. Holm over seven tests
+- **Previously known?** The Báb’s حين, 68 for 1268, was recorded in the epistle to Muḥammad Sháh; it had not been tried as a general dating rule. Computed by scripts in the Partial Inventory collection, with the catalogue’s dates.
+
+### [Are 1260, 1269 and 1280 more often the sum of an opening line or short line than numbers near them?](year-words/README.md)
+
+- **No. 14 phrases, 0, 12 and 2, against 10.8 for triples within 30 of them.** 1269 has 12 phrases, more than any number from 1239 to 1299 (mean 3.6). Noticed afterwards: they are invocations and prose with no mention of a year, two of them one formula spaced in two ways.
+- **Statistical significance** · No. p = .18, adjusted .71. Distinct opening lines and short lines of all texts, 9,312; 9,999 triples with each year replaced by a number within 30 of it
+- **Previously known?** An earlier contributor reported a chronogram scan for seven target values without the run; no test against each text’s date. Computed by scripts in the Partial Inventory collection, with the catalogue’s dates.
+
+### [Where do the Báb and Bahá’u’lláh say that “after a while”, «بعد حين», is a year?](year-words/README.md)
+
+- **Once. In BH06517 ¶8 Bahá’u’lláh says that the Báb quoted Qur’an 38:88 in several places, and that “after a while is the year nine”.** Of 38 places outside the Báb’s litany “at every while, before a while and after a while”, the Báb’s 22 are plain time (16) or a time foretold without a number (6), five of them Qur’an 38:88, three as Shaykh Aḥmad’s answer. Bahá’u’lláh names the year and not the number; حين is 68, and 1269 follows 1268. The readers differ on BH11432, which has the Báb’s words to ‘Aẓím.
+- **Statistical significance** · Descriptive. The readers agree on 37 of 38 places, kappa .95. Every place with بعد beside حين, 169 after repeats; 131 in the litany set aside before reading
+- **Previously known?** The year nine of the Bayán and the Qur’an 38:88 are well known; the places in this collection had not been listed. Two blind model readers of 38 places, without the author’s name or the question.
+
+## Numbers stated for words with the article
+
+### [Where a number near «عدد» equals a nearby word with «ال» in one form only, does it fit the form without the article more often than chance?](article-rule/README.md)
+
+- **Not testable. 4 votes for the Báb in new places, all without the article, and none for Bahá’u’lláh; 5 were needed.** Two readers found one of the Báb’s four votes stated: الوجه, 14. The chance control gives the shorter form a share of .93, because small numbers stand in many windows, so a count of coincidences could hardly decide the question.
+- **Statistical significance** · Not computed; fewer than 5 votes for each author. Binomial against the share for each form found with values moved by ±1 to ±15; Holm over two authors
+- **Previously known?** Noticed afterwards in the study of counted words: eight of nine stated figures fit without «ال». Computed by scripts in the Partial Inventory collection. Two blind model readers classed every vote.
+
+### [With «حساب» and «اسم» added as anchors, do numbers that both readers call stated fit words without the article more often than half the time?](article-rule/README.md)
+
+- **Not testable. 2 stated numbers in new places, both without the article: الوجه 14 and البهاء 9; 5 were needed.** The second stage found two new votes. The other was the Persian «نه», “not”, read as nine. In places cited before, البهي 17 and Bahá’u’lláh’s الهو 11 are also stated without the article. No stated number fits with it.
+- **Statistical significance** · Not computed; 2 of 5 needed. Binomial against one half, one-sided, if at least 5 stated votes
+- **Previously known?** Stage 1 of this study, too small to test. Computed by scripts in the Partial Inventory collection. Two blind model readers classed every vote.
+
+### [Where the Báb names the alif and lám of the article near a word of counting, does he count them?](article-rule/README.md)
+
+- **He names the article whenever he counts it: in BB00005 ¶¶1421 and 1424 and BB00001 ¶1277. In BB00005 ¶1151 he fixes a number “without your counting the alif and the lám”.** Without the article البهاج is 11, and ¶1150 speaks of “eleven degrees”; that link was made afterwards. Bahá’u’lláh has no such statement in the collection. ¶1151 had not been cited by an earlier study.
+- **Statistical significance** · Descriptive; 5 places in 4 texts. A search for «الالف واللام» and similar phrases within 160 letters of a word of counting
+- **Previously known?** Noticed afterwards in this study, in BB00005 ¶1151. Found by a search written after the run. Readings are the investigator’s.
+
+## Short quotations of the Báb in Bahá’u’lláh’s texts
+
+### [Stage 1: where Bahá’u’lláh explains a short quotation whose words name no letter or number, is a step by letters or numbers given at no more than one place?](short-quotes/README.md)
+
+- **Holds: 0 of 10 such places.** Both readers took 116 of the 150 matches for the writer’s own wording, and only 18 for quotations.
+- **Statistical significance** · Prediction held; fixed threshold, no p-value. Sum over places of the share of two readers giving L, at most 1, fixed before reading
+- **Previously known?** Suggested by the study of the name Joseph, which found a short quotation the ten-word search had missed; the prediction comes from the studies of asked sentences and of the Báb’s answers. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or what was counted.
+
+### [Stage 1: are letter or number steps more frequent where the quoted words name a letter or number?](short-quotes/README.md)
+
+- **Not decided: none of the 8 marked places is an explained quotation; 3 were needed.** Marked places were fixed by script before reading.
+- **Statistical significance** · Not computed. One-sided Fisher test, planned only with at least three marked explained quotations
+- **Previously known?** Suggested by the study of the name Joseph, which found a short quotation the ten-word search had missed; the prediction comes from the studies of asked sentences and of the Báb’s answers. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or what was counted.
+
+### [Stage 2: where Bahá’u’lláh explains a short quotation of the Báb introduced by his title, and its words name no letter or number, is a step by letters or numbers given at no more than one place?](short-quotes/README.md)
+
+- **Holds: 0 of 37 such places.** 45 of 98 title-cued matches are quotations by both readers. Of 51 explained short quotations in both stages, 49 apply the words as they stand and 2 give a word another sense.
+- **Statistical significance** · Prediction held; fixed threshold, no p-value. A rule used at one unmarked place in twenty would still pass about 44 times in 100. Sum over places of the share of two readers giving L, at most 1, fixed before stage 2 was drawn
+- **Previously known?** Suggested by the study of the name Joseph, which found a short quotation the ten-word search had missed; the prediction comes from the studies of asked sentences and of the Báb’s answers; stage 2 was added after stage 1 was scored. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or what was counted.
+
+### [Stage 2: are letter or number steps more frequent where the quoted words name a letter or number?](short-quotes/README.md)
+
+- **0 of 4 marked against 0 of 37 unmarked.** No step by letters at any place, marked or not, so the comparison cannot show a difference.
+- **Statistical significance** · No, p = 1, adjusted 1. One-sided Fisher test; Holm over the tests with a p-value
+- **Previously known?** Suggested by the study of the name Joseph, which found a short quotation the ten-word search had missed; the prediction comes from the studies of asked sentences and of the Báb’s answers. Typed texts of the Partial Inventory collection, judged by model readers, two for each place, who were not told the author, the question or what was counted.
+
+## The Báb’s words that name a letter or number, as Bahá’u’lláh takes them up
+
+### [Where Bahá’u’lláh explains a quotation of the Báb whose words name a letter, a number or a count, is a step by letters or numbers more frequent than at the 47 unmarked explained quotations of the short-quotation study? (L from either reader)](marked-quotes/README.md)
+
+- **Not supported: 0 of 7 marked against 0 of 47 unmarked.** «حرف» is a person or a single word, «بعدد» an idiom, and the one plain number, nine, is read as a year. Two of the seven are a Sufi saying, not the Báb’s.
+- **Statistical significance** · One-sided Fisher p = 1, Holm-adjusted 1 over two tests. Rules out a rate much above a third (95% bound .35). One-sided Fisher test, fixed before reading, with at least five explained places required
+- **Previously known?** Proposed by the study of short quotations, which had too few marked places to compare; the prediction comes from the studies of asked sentences and of the Báb’s answers. Typed texts of the Partial Inventory collection, judged by two model readers for each place, who were not told the author, the question or that the places were chosen for letters and numbers.
+
+### [The same comparison with L from both readers](marked-quotes/README.md)
+
+- **Not supported: 0 of 7 marked against 0 of 47 unmarked.** Pooled with the four marked places of the short-quotation study, 0 of 11.
+- **Statistical significance** · One-sided Fisher p = 1, Holm-adjusted 1. One-sided Fisher test, fixed before reading
+- **Previously known?** Proposed by the study of short quotations, which had too few marked places to compare; the prediction comes from the studies of asked sentences and of the Báb’s answers. Typed texts of the Partial Inventory collection, judged by two model readers for each place, who were not told the author, the question or that the places were chosen for letters and numbers.
+
+## Whose words Bahá’u’lláh takes apart by letters
+
+### [Do Bahá’u’lláh’s letter passages share a run of five or more words with a text of the Báb more often than other windows of the same length in the same texts?](letter-objects/README.md)
+
+- **Not supported: 36 of 538 touch a match, 32.3 expected.** Most shared runs are formulas. One phrase about the Há’ and the Alif, in three texts, is quoted by the Báb from an earlier author, apparently Siyyid Káẓim (not checked against an edition).
+- **Statistical significance** · One-sided p = .26, Holm-adjusted .26 over two tests. Poisson-binomial draws (100,000) from the share of windows of the same length in the same text, outside the frame, that touch a match; fixed before counting
+- **Previously known?** Proposed by the study of marked quotations: start from Bahá’u’lláh’s own letter steps and ask whose words he takes apart. Typed texts of the Partial Inventory collection; test 1 by machine, test 2 judged by two model readers for each place, who were not told the author, the question or that the Báb was of interest.
+
+### [Are words of the Báb a third or more of the words that Bahá’u’lláh takes apart by letters?](letter-objects/README.md)
+
+- **Cannot decide: 2 of 14 agreed steps (share .14, one-sided 95% upper bound .39). Six are the Kāf and Nūn of the Qur’an’s “Be”, three the writer’s own words, one Shaykh Aḥmad’s Wáw, one a place name, one disputed.** Both steps on the Báb’s words read letters he himself used as numbers: the inheritance shares of the Bayán (Ṭá is nine) and “it will not reach the Kāf”, the twentieth year, in the commentary on the Seven Proofs. Neither brings out a word.
+- **Statistical significance** · One-sided binomial p = .11 for a share below a third, Holm-adjusted .21. Too few steps; reading the rest of the frame (about 75 steps) would decide. Clopper–Pearson bound against a third, with at least 10 agreed steps required, fixed before reading
+- **Previously known?** Proposed by the study of marked quotations: start from Bahá’u’lláh’s own letter steps and ask whose words he takes apart. Typed texts of the Partial Inventory collection; test 1 by machine, test 2 judged by two model readers for each place, who were not told the author, the question or that the Báb was of interest.
+
+## Whose words Bahá’u’lláh takes apart by letters: the whole frame
+
+### [Are words of the Báb a third or more of the words that Bahá’u’lláh takes apart by letters?](letter-objects/README.md)
+
+- **Not a usual object: 6 of 86 agreed steps (share .07, one-sided 95% upper bound .13). The other 446 alone give 4 of 72 (upper bound .12). Qur’an 34, the writer’s own words 26, Shaykh Aḥmad or Siyyid Káẓim 5, names 5, readers disagree 8.** All six steps on the Báb’s words read letters or names as numbers he set himself: the inheritance shares of the Bayán (three places, including Kitáb-i-Aqdas ¶21), “the Kāf” as the twentieth year, and the nineteen temples of divine names ending in al-Mustaghíth (two places). None brings out a word. BH00388 ¶3 itself ascribes the phrase on the Há’ and the Alif to al-Káẓim. Counting a step when either reader finds one gives 7 of 114 (.06).
+- **Statistical significance** · One-sided binomial p = 6 × 10⁻⁹ for a share below a third, Holm-adjusted 1 × 10⁻⁸ over two tests. Clopper–Pearson bound against a third, with at least 10 agreed steps required, fixed before reading; pooled over both parts as the second protocol specified
+- **Previously known?** Completes the sample of 100 in the same study, which could not decide (2 of 14, upper bound .39); second protocol written after that result and before the other 446 passages were drawn. Typed texts of the Partial Inventory collection; each place judged by two model readers (Claude Opus 5.5), who were not told the author, the question or that the Báb was of interest; eight new readers for the second part.
+
+## The three derived names of the Book of Names, read in the photographs
+
+### [Are the five unread exceptions to the names-order rule in INBA 29 in the manuscript or only in the typing?](names-photographs/README.md)
+
+- **Two are not in the manuscript, two are, one cannot be read.** P. 208: the typing has ارسلا for the manuscript’s راسلا. P. 178: the scribe splits ساخرا at a line end and the typing follows. Pp. 352 and 543: both readers give لهاما لاهما الهما and مدادا مادا مديدا. P. 68: the facsimile repeats pp. 59–60 where pp. 67–68 should be.
+- **Statistical significance** · Counts only; a chance match to the exact predicted words is not a live alternative. Both readers had to agree on all three words. With the earlier collation, four of the nine typed exceptions are not in the manuscript and four are.
+- **Previously known?** Follows the names-order collation of pp. 132, 170, 383 and 535; protocol and sample hashed before any photograph was rendered. Afnan Library typed transcription and facsimile of INBA 29; each place read from the photographs by two model readers (Claude Opus 5.5) who were not told the typed text, the rule or the purpose.
+
+### [Do the typed triplets of the names-order rule stand in the photographs of INBA 29, or could an editor have regularized them?](names-photographs/README.md)
+
+- **Seven of eight resolved typed hits stand; one is written in the short form.** At p. 490 the manuscript has سابا where the typing has ساببا, the short spelling of the same participle of a doubled root. Pp. 451 and 465 unresolved. Place 4 was found on p. 301 only in a second round, because the typed page marker reads ٢٠١.
+- **Statistical significance** · One-sided 95% upper bound .47 on the share of typed hits that the manuscript lacks (1 of 8; .52 on the 7 resolved in the planned round). Ten controls drawn with a fixed seed from 42 typed hits; Clopper–Pearson bound; a reader who sees the epithet may expect a regular form, which weakens this check
+- **Previously known?** Prompted by the note at the head of the typed file that it was keyed from an editor’s corrected words without the manuscript. Afnan Library typed transcription and facsimile of INBA 29; each place read from the photographs by two model readers (Claude Opus 5.5) who were not told the typed text, the rule or the purpose.
+
+### [Do new blind readers repeat the earlier collation of four exceptions in INBA 29?](names-photographs/README.md)
+
+- **Agree at two, disagree at two, so the protocol’s stop rule applied.** Pp. 132 and 535 agree. At p. 170 the earlier reading فطا against فطارا, and at p. 383 ذ against ز. In a later round two new readers saw the dot of ذ at p. 383 and disagreed with each other at p. 170.
+- **Statistical significance** · Reader reliability; no readings of this study are used to correct the typed text. Two or more disagreements of four were fixed in advance as the stop rule
+- **Previously known?** Replicates the names-order collation. Afnan Library typed transcription and facsimile of INBA 29; each place read from the photographs by two model readers (Claude Opus 5.5) who were not told the typed text, the rule or the purpose.
+
+### [Does the scribe of INBA 29 write the short middle word at the other two gates with a doubled root?](names-photographs/README.md)
+
+- **Not borne out: neither place resolved, and no reader saw the short form.** P. 108: both readers see a fifth letter in the middle word, the long form, but one marks it unreadable. P. 549: both unsure of the middle word.
+- **Statistical significance** · Two places; no test of significance was planned. Hit needed both readers to give ضارا or ظالا
+- **Previously known?** Noticed afterwards at pp. 490 and 543; prediction written and hashed before pp. 108 and 549 were rendered. Afnan Library typed transcription and facsimile of INBA 29; each place read from the photographs by two model readers (Claude Opus 5.5) who were not told the typed text, the rule or the purpose.
+
+## Whose words Bahá’u’lláh counts by number
+
+### [Do Bahá’u’lláh’s number passages share a run of five or more words with a text of the Báb more often than other windows of the same length in the same texts?](number-objects/README.md)
+
+- **Not shown: 15 of 165 touch a match, 9.9 expected.** Four of the five agreed number steps that touch a match quote the Báb on his own numbers; the fifth is the House of Justice “to the number of Bahá” in the Aqdas.
+- **Statistical significance** · One-sided p = .054, Holm-adjusted .054 over two tests. Poisson-binomial draws (100,000) from the share of windows of the same length in the same text, outside the frame, that touch a match; matcher of the letter-objects study unchanged
+- **Previously known?** Proposed by the letter-objects study as a frame for number values without named letters, with the prediction that it would find numbers the Báb set himself; protocol hashed before any passage was drawn. Typed texts of the Partial Inventory collection; matched by machine against the Báb’s texts.
+
+### [Are words of the Báb a third or more of the words whose number value Bahá’u’lláh works with, where he writes «عدد»?](number-objects/README.md)
+
+- **Not a usual object: 11 of 65 agreed steps (share .17, one-sided 95% upper bound .27). The writer’s own words 46 (23 of them nine, the number of Bahá), Qur’an 2, names 2, cannot tell 1, readers disagree 3.** All eleven steps on the Báb’s words are numbers he set himself: al-Mustagháth as 2001, the Váḥid as 19, the nine between al-Qá’im and al-Qayyúm, «عدد الغريس» (also in BB00003), and the end of his temples at al-Mustaghíth. The prediction held at 11 of 11. Six come from the Kitáb-i-Badí‘. Coding four more places as the Báb’s, as the investigator would, gives 15 of 66, upper bound .33, still below a third.
+- **Statistical significance** · One-sided binomial p = .0025 for a share below a third, Holm-adjusted .005 over two tests. Clopper–Pearson bound against a third, with at least 10 agreed steps required, fixed before reading; kappa .99 on step and .89 on source
+- **Previously known?** Proposed by the letter-objects study as a frame for number values without named letters, with the prediction that it would find numbers the Báb set himself; protocol hashed before any passage was drawn. Typed texts of the Partial Inventory collection; each place judged by two model readers (Claude Opus 5.5), who were not told the author, the question or that the Báb was of interest.
+
+## Typed restorations of the Qur’án where both texts of the commentary on Joseph agree
+
+### [Does the INBA 3 manuscript depart from the Qur’án at runs where both typed texts of the commentary have the Qur’án’s wording?](restored-runs/README.md)
+
+- **None found: 36 of 36 sampled runs read as the Qur’án by both readers; prediction of 0 or 1 held.** Rate 0 of 36, 95% interval 0–9.7%, at most about 156 of 1,604 runs. The typed census of changed words is not shown to be incomplete here, but a rate of a few per cent is not excluded. Noticed afterwards: the anchor words given to readers lacked detached conjunctions because of the study’s own word splitter, not the typist.
+- **Statistical significance** · Single pre-registered estimate; no multiple-test correction needed. Clopper–Pearson exact interval; departure counted only where both readers agree and the investigator confirms on the image
+- **Previously known?** Left open in the Limits of the changed-word reading, which found three typed restorations of the Qur’án only where the two typed texts disagree; protocol written before the sample was drawn. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án or which places were controls; controls and two sampled places checked by the investigator on the image.
+
+### [Do blind model readers report a scribe’s changed word inside a familiar Qur’ánic run rather than the remembered wording?](restored-runs/README.md)
+
+- **Yes at 3 of 3: «الحق», «ذكر الله» and «المعلومات», each by both readers and confirmed on the image.** The same verse, Qur’án 20:14, was read with «الله» by both readers in chapter 53, where the ink has it, so the readers did not simply report one wording for the verse.
+- **Statistical significance** · Sensitivity check; not a hypothesis test. Count of controls detected by both readers against the threshold of two fixed in advance
+- **Previously known?** Control fixed in the same protocol: the audit is void if both readers report fewer than two of the three known changed words. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án or which places were controls; controls and two sampled places checked by the investigator on the image.
+
+## Typed restorations of the Qur’án where the two texts of the commentary on Joseph disagree
+
+### [Does the INBA 3 manuscript depart from the Qur’án at runs where its typed text has the Qur’án’s wording and the second typed text does not?](disputed-runs/README.md)
+
+- **Yes at 6 of 41: the scribe departs from the Qur’án and the typist restored it, each time as the second text has it; 26 as typed, 7 readers differ only by a lone verse mark, 2 not found; prediction of 1 to 6 held.** 6 of 32 resolved (95% interval 7–36%); 6 of 39 with lone verse marks set aside, a rule made afterwards. With the 14 read before, 10 of 53 resolved disagreements hide the scribe’s wording, against 0 of 36 agreements (one-sided Fisher p = .004, noticed afterwards). The departures add «كان», drop «الله» or «دون», reverse «عليم حكيم» and shorten «إنّني». Readers were given whole pages rather than the three bands the protocol named, because of a crop error.
+- **Statistical significance** · Single pre-registered count; the comparison with agreeing runs is post hoc and uncorrected. Clopper–Pearson exact interval; departure counted only where both readers agree and the investigator confirms on the image
+- **Previously known?** Left open by the changed-word reading, which read 14 of the 56 disagreements, and named as the place to look first by the study of agreeing runs; protocol written before the kit was built. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án, the second text or which places were controls; every shared departure checked by the investigator on the image.
+
+### [Do blind model readers given whole pages report known departures inside familiar Qur’ánic runs, and leave known typed wording alone?](disputed-runs/README.md)
+
+- **Yes: 4 of 4 positive controls reported by both readers; no departure at either negative control, one of which one reader did not find.** The control departures rest on the earlier manuscript check and were not looked at again.
+- **Statistical significance** · Sensitivity check; not a hypothesis test. Count of controls against the thresholds fixed in advance
+- **Previously known?** Reliability rule fixed in the same protocol: void unless both readers report at least three of four known departures and neither negative control draws one. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án, the second text or which places were controls; every shared departure checked by the investigator on the image.
+
+### [Does correcting the typed text of INBA 3 at the six newly read places change the spans that the frozen changed-word rule accepts?](disputed-runs/README.md)
+
+- **No: 56 qualifying spans with or without the six new corrections; none added or lost, so the held-out sequence and its score are unchanged.** The six departures are insertions, omissions, a reversal and a change of form inside a word, which the one-substitution rule does not take.
+- **Statistical significance** · Deterministic rerun; no test statistic. Count of qualifying spans before and after correction
+- **Previously known?** Rerun fixed in the same protocol; the changed-word reading had already rerun its rule with six corrections (55 to 56 spans). Scripts of the changed-word reading imported unchanged; corrections from the photographs as confirmed in this study and the earlier one.
+
+## The Báb’s changed words in looser Qur’ánic paraphrase
+
+### [Do the words the Báb puts into Qur’ánic sentences when he changes two or more words, read in manuscript order, join into Arabic across places?](loose-paraphrase/README.md)
+
+- **No: 13 of 47 joins attested against 13.8 for shuffled places (p = .73); substituted words alone 3 of 35 against 5.5 (p = .97).** Only joins between places are scored, because words inside one paraphrase are adjacent by construction; a first draft that scored every pair gave p = .0001 for the replaced Qur’ánic words as well and was replaced on the development data before freezing. Power on Arabic prose of the Aqdas cut into the same places: .82 for a passage through the whole sequence, .04 for a 16-place stretch.
+- **Statistical significance** · Two pre-registered sequences at .025 each (Bonferroni). One-sided permutation test, 9,999 shuffles of whole places, seed 4662
+- **Previously known?** Left open by the changed-word reading as looser paraphrase; aligner tuned on the 57 development chapters, protocol and script hashes fixed before the 54 held-out chapters were aligned. Typed INBA 3 corrected at twelve places from the photographs; Qur’án in ʿUthmání spelling reduced to the same consonantal form; word lists read blind by two model readers (Claude Opus 5.5) with no tools or labels.
+
+### [Do blind readers find the true order of the looser changed words more connected than shuffles of the same places?](loose-paraphrase/README.md)
+
+- **No: one reader found no list more connected, the other narrowly preferred a shuffle; the one command both found, «فأتوا بشهدآئكم», is a single place rewording Qur’án 2:23.** Both readers report fixed phrases within single places and nothing connecting across places. Model readers, not people.
+- **Statistical significance** · Pre-registered: a hit needed both readers to name the true order. Forced choice among five lists, two readers
+- **Previously known?** Left open by the changed-word reading as looser paraphrase; aligner tuned on the 57 development chapters, protocol and script hashes fixed before the 54 held-out chapters were aligned. Typed INBA 3 corrected at twelve places from the photographs; Qur’án in ʿUthmání spelling reduced to the same consonantal form; word lists read blind by two model readers (Claude Opus 5.5) with no tools or labels.
+
+## Doubled letters in stated numbers
+
+### [Where a text states the number of a word with a doubled consonant, does the number count the doubled letter once, as written?](doubled-letters/README.md)
+
+- **Not testable. 3 stated numbers in new places, all Bahá’u’lláh’s and all counted once (بهّاج 11, حبّ 10, وهّاب 14); none for the Báb; 5 were needed for each author.** Stage 1 used windows round «عدد», «حساب» and «اسم» and words typed with a shadda. 11 votes; readers agreed on 9. In the الله group the known للّه 95 is stated without naming the doubling, and Bahá’u’lláh’s figure 66 stands for الله in 128 places.
+- **Statistical significance** · Not computed; fewer than 5 stated votes for each author. Binomial against one half, one-sided, if at least 5 stated votes; Holm over two authors
+- **Previously known?** Two known places where the Báb names the choice: للّه 95 in the Persian Bayán VI.7 and 65 “if the doubled Lám is not counted” in BB00043 ¶4. Computed by scripts in the Partial Inventory collection. Two blind model readers classed every vote.
+
+### [With «عدّة» added as an anchor and doubled words taken from a lexicon of the whole collection, do stated numbers in new places count the doubled letter once?](doubled-letters/README.md)
+
+- **Not testable. No new stated number in new places; the two new stated votes are in places seen before (متكبّر 662, وهّاب 14), both counted once.** 18 votes, 7 new; readers agreed on 6 of 7. The Báb’s “glorify seventy times” beside سبّح and the alms counts beside كلّ were read as other.
+- **Statistical significance** · Not computed; 3 of 5 needed for Bahá’u’lláh, 0 for the Báb. As stage 1
+- **Previously known?** Stage 1 of this study, too small to test; two stated numbers missed by it were seen in BB00090 ¶18. Computed by scripts in the Partial Inventory collection. Two blind model readers classed every vote.
+
+### [Across every stated number known to the project for a word with a doubled consonant, which count fits?](doubled-letters/README.md)
+
+- **25 of 26 places fit the single count, as written; the exception is للّه 95, where writing drops a letter rather than doubling one; 2 known disagreements fit neither.** Examples: محمّد 92, عليّ 110, ربّ 202, حقّ 108, حيّ 18, ديّان 65, متكبّر 662, وهّاب and جوّاد 14, «الله ربّ» 268. That 95 is the lām of “for” added to الله as written was noticed afterwards.
+- **Statistical significance** · Descriptive; most places were seen before the question was asked. Each expression valued with doubled letters counted once and twice
+- **Previously known?** Collected for other questions by the counted-words, letter-instructions, article-rule and number-riddles studies; two places noticed afterwards in BB00090 ¶18. Census by script of numbers collected by earlier studies, with the search votes; readings of the extra places are the investigator’s.
+
+### [Where an author names a doubled or repeated letter, does he set a rule for counting it?](doubled-letters/README.md)
+
+- **222 places found; both readers class 217 as not about counting. Five are the Báb’s; only BB00043 ¶4 decides a count (once). Bahá’u’lláh never discusses it.** BB00045 ¶23 drops letters repeated between sura openings; BB00032 ¶¶27, 29 give meanings to the two written lāms of الله; BB00090 ¶19, “the alif and the repeated yā’”, is unresolved.
+- **Statistical significance** · Descriptive. Search for «تشديد», «مشدّد», «شدّة» after a letter name, and «مضاعف» or «مكرّر» within three words of one; two blind readers
+- **Previously known?** BB00043 ¶4 and the Persian Bayán VI.7. Computed by scripts in the Partial Inventory collection. Two blind model readers classed every vote.
+
+## The three disputed runs of the commentary on Joseph that were not found or placed
+
+### [Does the INBA 3 manuscript depart from the Qur’án at the three disputed runs that the earlier reading could not find or place?](disputed-runs/chapter-57/README.md)
+
+- **No: all three as typed, as predicted; total of the parent study 10 departures in 56 resolved places (95% interval 9–30%).** Noticed afterwards: the two chapter-57 places are not real disagreements, since BB00002 ¶1300 has the same verse and the collation had matched ¶1279, the chapter’s opening, which ends in the same words. Without them, 10 of 54 resolved disagreements (95% interval 9–31%) against 0 of 36 agreements (one-sided Fisher p = .004, post hoc). Chapter 63 is a real difference of verse order in the second text; the ink follows the typed text.
+- **Statistical significance** · Three pre-registered readings; the comparison with agreeing runs is post hoc and uncorrected. Clopper–Pearson exact interval; departure counted only where both readers agree and the investigator confirms on the image
+- **Previously known?** Left open by the study of disputed runs (D44 and D33 not found on written page 112, D63 not placed); protocol written before written page 114 was opened, and an addendum for chapter 63 before page 125 was opened. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án, the second text or which places were controls; every reading checked by the investigator on the image.
+
+### [Do blind model readers given six crops per page report a known omission and leave known typed wording alone?](disputed-runs/chapter-57/README.md)
+
+- **Yes in both rounds: all four readers report the missing «الله» at chapter 56; no counted departure at chapter 84.** Both second-round readers read «قد نزلنا» at chapter 84 where the typed text and the Qur’án have «أنزلنا»; the ink runs «قدانزلنا» and can be read either way, and the folding fixed in the parent study does not count a leading alif.
+- **Statistical significance** · Sensitivity check; not a hypothesis test. Count of controls against the thresholds fixed in advance
+- **Previously known?** Reliability rule fixed in the same protocol: void unless both readers report the known omission at the positive control and neither negative control draws a shared departure. Afnan Library photographs of INBA 3; each place transcribed blind by two model readers (Claude Opus 5.5), not shown the run, the Qur’án, the second text or which places were controls; every reading checked by the investigator on the image.
+
+## Who is “that Letter” on days 11, 12 and 14 of the Book of Five Modes
+
+### [Can blind readers name the figure that the register gives for days 3 to 9 from the passages on “that Letter”?](day-letters/README.md)
+
+- **No: 1 of 12 control readings named the register’s figure; the protocol required 9.** Readers counted the book’s ordinals (“the fourth Letter” on day 4, “the fifth Letter” on days 5 and 6) along the list of the Fourteen, and took images of Karbalá on day 9 for Ḥusayn. The ordinals follow the day, not the list.
+- **Statistical significance** · Reliability rule fixed in advance, not met. Count of control readings; two readers per day
+- **Previously known?** Left open by the day-register study (“Who are the Letters of days 11, 12 and 14?”); its count of the Imáms’ names had found no support. Protocol and one addendum written before any packet was read.. Four Claude Opus 5.5 subagents, two per packet, not told the day, the register, the order or which packets were controls; quoted evidence checked against the packets.
+
+### [Who is “that Letter” on days 11, 12 and 14, if the order of the Fourteen goes on (Músá, ‘Alí al-Riḍá, ‘Alí al-Hádí)?](day-letters/README.md)
+
+- **Unresolved on all three days: day 11 Ḥusayn by both readers, day 12 cannot tell by both, day 14 cannot tell and ‘Alí.** The day-11 agreement rests on the same Karbalá images that misled both readers on day 9, and the reliability rule failed, so it settles nothing. Read afterwards: ¶1367 of day 14 speaks of the ‘Alid reality in the Furqán, which would fit ‘Alí al-Hádí but is generic.
+- **Statistical significance** · No day resolved; prediction O neither supported nor contradicted; prediction H (Ḥusayn for day 11) not supported. Both readers naming the same figure, with the reliability rule met
+- **Previously known?** Left open by the day-register study (“Who are the Letters of days 11, 12 and 14?”); its count of the Imáms’ names had found no support. Protocol and one addendum written before any packet was read.. Four Claude Opus 5.5 subagents, two per packet, not told the day, the register, the order or which packets were controls; quoted evidence checked against the packets.
+
+## The printed Kitáb-i-Badí‘ at the places where Bahá’u’lláh quotes the Báb’s numbers
+
+### [Does the printed Kitáb-i-Badí‘ have «اجبناك», as typed, in the Báb’s promise to ‘Aẓím at ¶224?](badi-print/README.md)
+
+- **No: both readers read «أجبنا», without the kāf.** The print has the jím of Bahá’u’lláh’s quotations (BH00004 ¶224, BH00005 ¶206, BH00008 ¶36 as typed), not the «احببناك» of the typed Book of Five Modes ¶855, but drops the pronoun. Its footnote cites the printed Book of Five Modes, p. 255.
+- **Statistical significance** · Prediction fixed in advance; two readers per place; no test of significance. Both readers giving the same letters for the target word
+- **Previously known?** Left open by the number-objects study (“Its manuscript would settle «الغريس» or «الغرس» at ¶346”) and the lost-words study («اجبناك» against «احببناك»). Protocol hashed after four pages of the edition had been seen, none holding a target.. Eight Claude Opus 5.5 subagents, two per place, given page strips and start and end phrases only; not told the targets, the typed text or the question.
+
+### [How does the printed Kitáb-i-Badí‘ spell the years of the Qur’an, «عدد غريس», at ¶346?](badi-print/README.md)
+
+- **«غریس» with yá’, as typed (1270), followed by the editors’ figure [۱۲۶۰].** Noticed afterwards: the Báb equates the two figures, “1260, which is the year 1270 from the Call” (BB00001 ¶202), and writes «عدد الغريس» with yá’ at 9 of 10 places in his typed texts. 1270 is the span from the Call; 1260 is the Hijra year in which it ends.
+- **Statistical significance** · No direction fixed in advance; descriptive. Both readers giving the same letters for the target word
+- **Previously known?** Left open by the number-objects study (“Its manuscript would settle «الغريس» or «الغرس» at ¶346”) and the lost-words study («اجبناك» against «احببناك»). Protocol hashed after four pages of the edition had been seen, none holding a target.. Eight Claude Opus 5.5 subagents, two per place, given page strips and start and end phrases only; not told the targets, the typed text or the question.
+
+### [Does the printed Kitáb-i-Badí‘ have the typed words at the other four number steps on the Báb’s words (¶224 «تسعة», ¶532 «واحد», ¶608 «المستغاث» and «واحد»)?](badi-print/README.md)
+
+- **Yes at 4 of 4.** Over 919 letters of typed text around the six places, the print and the typed text differ only at the two targets above and at three spellings («به این» for «باين», «به عدد» for «بعدد», «بیان است» for «بيانست»), and the print omits a closing «انتهى». The two readers agreed letter for letter.
+- **Statistical significance** · Prediction fixed in advance; no test of significance. Both readers giving the same letters for the target word
+- **Previously known?** Left open by the number-objects study (“Its manuscript would settle «الغريس» or «الغرس» at ¶346”) and the lost-words study («اجبناك» against «احببناك»). Protocol hashed after four pages of the edition had been seen, none holding a target.. Eight Claude Opus 5.5 subagents, two per place, given page strips and start and end phrases only; not told the targets, the typed text or the question.
+
+## The letters for the four elements in BB00029 ¶69, in four typed texts
+
+### [Does another copy of BB00029 ¶69 have ق, ر and ش for air, water and earth, as restored?](alphabet-ladder/README.md)
+
+- **Partial: the typed INBA 67 has «للنار القاف و للهوآء الرآء و للماء الشين وللتراب التاء», the three letters in order but one rank higher; INBA 53 and 86 have the same gap as the Partial Inventory text.** In INBA 67 Ṣád has no rank and Thá’ serves both mineral and plant; the restoration alone gives an unbroken abjad from Alif to Ẓá’. Whether the INBA 67 letters are the scribe’s or the typist’s needs the photographs of INBA 67, pp. 73–74.
+- **Statistical significance** · Prediction fixed in advance by an earlier session; outcome seen before this protocol was written; no test of significance. Letter given to each rank, by script, in four typed texts
+- **Previously known?** Restoration recorded by the letter-recipes study on 13 December 2026 (“The missing letters must be ق, ر and ش”), from the Partial Inventory text alone. Protocol written and hashed after the investigator had seen the ladder lines of the three typed volumes, and before the whole texts were compared.. Script extraction from typed texts, checked by eye by the investigator (Claude Opus 5.5); no manuscript image read.
+
+### [Which typed volume does the Partial Inventory text of BB00029 follow?](alphabet-ladder/README.md)
+
+- **INBA 53: 93.4% of words matching, against 92.5% for INBA 86 and 89.0% for INBA 67, as the protocol expected.** INBA 67 is the furthest of the four from each of the others (87.4% with INBA 53 and 86), so it is a separate line of the typed text. Noticed afterwards: the Partial Inventory text has «في مقام ابجد» at the head of the ladder, where all three typed volumes have «في مقام الحد».
+- **Statistical significance** · Direction fixed in advance; descriptive. Matching words in a word-by-word alignment, as a share of the shorter text
+- **Previously known?** Restoration recorded by the letter-recipes study on 13 December 2026 (“The missing letters must be ق, ر and ش”), from the Partial Inventory text alone. Protocol written and hashed after the investigator had seen the ladder lines of the three typed volumes, and before the whole texts were compared.. Script extraction from typed texts, checked by eye by the investigator (Claude Opus 5.5); no manuscript image read.
+
+## Rhyme at paragraph ends across the five modes of the Book of Five Modes
+
+### [Do the verses section of each day rhyme more than the other four sections (share of adjacent paragraphs ending in the same letter)?](five-modes-rhyme/README.md)
+
+- **Yes: the verses rank first in 11 of 12 days, mean rank 1.25 of 5, one-sided p = .00002.** The exception is day 11, whose first section is mostly the 96 lines «قل ما شاء الله من ذلك …». Same order by the last two letters (mean rank 1.17).
+- **Statistical significance** · Within-day permutation of the five values, 100,000 shuffles; Bonferroni over two planned tests, α = .025. Mean within-day rank of R, the share of adjacent paragraph pairs whose last letters agree
+- **Previously known?** Frontier 2 proposed comparing rhyme across the modes within each group. Protocol written and hashed after the headings and section openings of BB00005 had been seen and before any paragraph ending was counted; one addendum repaired the segmentation of day 1 before any ending was printed.. Script measurement by the investigator (Claude Opus 5.5); no manuscript or print read.
+
+### [Does the Persian section of each day rhyme least?](five-modes-rhyme/README.md)
+
+- **Miss: mean rank 3.71 of 5, one-sided p = .044, above the corrected limit of .025; the four modes after the verses are close together.** Persian is lowest in 4 days, the fourth mode in 5. Noticed afterwards: each mode has its own usual last letter (verses ن 12/12 days, prayers ك 11/12, homilies ه 10/12, fourth mode ه 9/12, Persian د 9/12), so a stream of last letters first marks the mode.
+- **Statistical significance** · Within-day permutation of the five values, 100,000 shuffles; Bonferroni over two planned tests, α = .025. Mean within-day rank of R
+- **Previously known?** Frontier 2 proposed comparing rhyme across the modes within each group. Protocol written and hashed after the headings and section openings of BB00005 had been seen and before any paragraph ending was counted; one addendum repaired the segmentation of day 1 before any ending was printed.. Script measurement by the investigator (Claude Opus 5.5); no manuscript or print read.
+
+## Do the endings of the Five Modes carry over to the Book of Names?
+
+### [Do the first three sections of each name in the Book of Names end most often in the letters the Five Modes gives its first three modes (ن verses, ك prayers, ه homilies)?](names-modes-rhyme/README.md)
+
+- **Yes: 106 of 168 sections in positions 1–3 have the predicted modal letter, against about 49 by chance, one-sided p < .0001; ن 56/56, ك 24/56, ه 26/56.** Noticed afterwards: the second section ends in alif more often than in ك, mostly in the refrain «انك كنت على كل شيء قديرا»; the fourth section, not predicted, ends most often in ه, as the fourth mode does in the Five Modes.
+- **Statistical significance** · Shuffle of the four sections' endings among positions within each name, 100,000 shuffles; Bonferroni over three planned tests, α = .0167. Number of sections in positions 1–3 whose most common last letter is the predicted one
+- **Previously known?** Five-modes-rhyme noticed afterwards that each mode of BB00005 has its own usual last letter, and named this comparison as its next step. Protocol written and hashed after the unit and section markers of BB00003 had been listed and before any ending was counted; one addendum repaired the section markers before any ending was printed. While fixing the markers the openings of the sections in seven names were seen, so the order verses, prayers, homilies was known before the test.. Script measurement by the investigator (Claude Opus 5.5); no manuscript read.
+
+### [Does the position of a section in the Book of Names carry a usual last letter, whatever the letter?](names-modes-rhyme/README.md)
+
+- **Yes: mean share of sections with their position's most common letter .53, one-sided p < .0001.** The informative positions are 2 and 3; the verses' ن is close to certain for anyone who knows the genre.
+- **Statistical significance** · Shuffle of the four sections' endings among positions within each name, 100,000 shuffles; Bonferroni over three planned tests, α = .0167. Mean over the four positions of the share of sections whose modal letter is that position's most common one
+- **Previously known?** Five-modes-rhyme noticed afterwards that each mode of BB00005 has its own usual last letter, and named this comparison as its next step. Protocol written and hashed after the unit and section markers of BB00003 had been listed and before any ending was counted; one addendum repaired the section markers before any ending was printed. While fixing the markers the openings of the sections in seven names were seen, so the order verses, prayers, homilies was known before the test.. Script measurement by the investigator (Claude Opus 5.5); no manuscript read.
+
+### [Does the first section of each name rhyme most (share of adjacent paragraphs ending in the same letter)?](names-modes-rhyme/README.md)
+
+- **Yes: mean rank 1.67 of 4, one-sided p = .00007.** The first section was already known from its openings to be verses, so this replicates the five-modes result on a second work rather than predicting a mode.
+- **Statistical significance** · Shuffle of the four sections' endings among positions within each name, 100,000 shuffles; Bonferroni over three planned tests, α = .0167. Mean within-name rank of R
+- **Previously known?** Five-modes-rhyme noticed afterwards that each mode of BB00005 has its own usual last letter, and named this comparison as its next step. Protocol written and hashed after the unit and section markers of BB00003 had been listed and before any ending was counted; one addendum repaired the section markers before any ending was printed. While fixing the markers the openings of the sections in seven names were seen, so the order verses, prayers, homilies was known before the test.. Script measurement by the investigator (Claude Opus 5.5); no manuscript read.
+
+## Do Bahá’u’lláh’s prayers and tablets end in the letters of the Báb’s modes?
+
+### [Do Bahá’u’lláh’s Arabic texts that open as prayers end their paragraphs most often in ك, more than his tablets do?](baha-modes-rhyme/README.md)
+
+- **Yes: 217 of 307 prayers (71%) against 190 of 3,083 tablets (6%); difference .645, one-sided p = .00005.** Mostly grammar: a prayer addresses God in the second person. His prayers also often close on the epithets «الحكيم» and «الكريم».
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over three planned tests, α = .0167. Share of prayers with ك among their most common last letters minus the same share among tablets
+- **Previously known?** Names-modes-rhyme found the Five Modes letters (verses ن, prayers ك, homilies ه) in the sections of the Book of Names and named this comparison in Bahá’u’lláh as its next step. Protocol written and hashed before any ending was computed; one addendum, after a classification run without endings and before any ending was printed, extended the heading words and added فسبحانك. Earlier stream tests had read his paragraph endings, but none sorted them by kind of text.. Script measurement by the investigator (Claude Opus 5.5); classification of 30 random texts checked by reading their openings; no manuscript read.
+
+### [Do Bahá’u’lláh’s Arabic tablets (texts not opening as prayer or praise) end their paragraphs most often in ن, more than his prayers do?](baha-modes-rhyme/README.md)
+
+- **Yes: 1,521 of 3,083 tablets (49%) against 50 of 307 prayers (16%); difference .331, one-sided p = .00005.** Noticed afterwards: the ن is mostly the plural ending of «العالمين», «الارضين», «العارفين»; his second letter in both kinds is م, from epithets such as «الحكيم», «الكريم», «العظيم».
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over three planned tests, α = .0167. Share of tablets with ن among their most common last letters minus the same share among prayers
+- **Previously known?** Names-modes-rhyme found the Five Modes letters (verses ن, prayers ك, homilies ه) in the sections of the Book of Names and named this comparison in Bahá’u’lláh as its next step. Protocol written and hashed before any ending was computed; one addendum, after a classification run without endings and before any ending was printed, extended the heading words and added فسبحانك. Earlier stream tests had read his paragraph endings, but none sorted them by kind of text.. Script measurement by the investigator (Claude Opus 5.5); classification of 30 random texts checked by reading their openings; no manuscript read.
+
+### [Do Bahá’u’lláh’s Arabic tablets rhyme more than his prayers (share of adjacent paragraphs ending in the same letter)?](baha-modes-rhyme/README.md)
+
+- **No: mean R .317 against .283; difference .034, one-sided p = .095.** His texts opening «الحمد لله» rhyme least, mean R .14. The editor’s end mark «انتهى» closes 50 paragraphs in 28 of those texts.
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over three planned tests, α = .0167. Mean R of tablets minus mean R of prayers
+- **Previously known?** Names-modes-rhyme found the Five Modes letters (verses ن, prayers ك, homilies ه) in the sections of the Book of Names and named this comparison in Bahá’u’lláh as its next step. Protocol written and hashed before any ending was computed; one addendum, after a classification run without endings and before any ending was printed, extended the heading words and added فسبحانك. Earlier stream tests had read his paragraph endings, but none sorted them by kind of text.. Script measurement by the investigator (Claude Opus 5.5); classification of 30 random texts checked by reading their openings; no manuscript read.
+
+### [Control: do the Báb’s Arabic texts, classified by the same opening rule, end prayers in ك and tablets in ن, and do his tablets rhyme more?](baha-modes-rhyme/README.md)
+
+- **ك in prayers: yes, 60 of 122 (49%) against 39 of 294 (13%), p = .00005. ن in tablets: yes, 162 of 294 (55%) against 26 of 122 (21%), p = .00005. Rhyme: no, R .307 against .338, p = .64.** The Báb’s prayers close on alif refrains such as «قديرا» and «عزيزا» (28% of prayers), where Bahá’u’lláh’s close on epithets in م. His tablets here include visitations and commentaries, not only verses, which may be why they did not rhyme more.
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over three planned tests, α = .0167. The same three differences as the tests on Bahá’u’lláh
+- **Previously known?** Names-modes-rhyme found the Five Modes letters (verses ن, prayers ك, homilies ه) in the sections of the Book of Names and named this comparison in Bahá’u’lláh as its next step. Protocol written and hashed before any ending was computed; one addendum, after a classification run without endings and before any ending was printed, extended the heading words and added فسبحانك. Earlier stream tests had read his paragraph endings, but none sorted them by kind of text.. Script measurement by the investigator (Claude Opus 5.5); classification of 30 random texts checked by reading their openings; no manuscript read.
+
+## Do Bahá’u’lláh’s Persian prayers and tablets end in letters of their own?
+
+### [Do Bahá’u’lláh’s Persian texts that open as prayers end their paragraphs in ك, ي, or less in د, than his Persian tablets?](persian-modes-rhyme/README.md)
+
+- **Not testable: only 2 of 11 Persian prayers have three or more paragraphs. ك 0 of 2 against 14 of 290 tablets, p = 1; ي 0 of 2 against 27 of 290, p = 1; د in tablets 150 of 290 against 1 of 2, p = .73.** Noticed afterwards: د is the most common last letter of 52% of his Persian tablets, against 12% of his Arabic ones, from the Persian verb («است», «بود», «شد»); Arabic epithets such as «العالمين» and «الحكيم» close many of his Persian paragraphs too.
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over six planned tests, α = .0083. Share of prayers (tests 1–2) or tablets (test 3) with the letter among their most common last letters minus the same share in the other kind
+- **Previously known?** Baha-modes-rhyme found that Bahá’u’lláh’s Arabic prayers end in ك and his tablets in ن, and named his Persian as untested. Protocol written and hashed before any Persian or mixed ending was computed; one addendum, after a classification run without endings, added praise openings beginning «حمد» and the headings «بنام …», «بسمه …», «هوالله» before an inline search for a prayer opening.. Script measurement by the investigator (Claude Opus 5.5); openings of all 71 texts classified as prayers and 20 random tablets read after the tests; no manuscript read.
+
+### [Do Bahá’u’lláh’s mixed Arabic and Persian texts that open as prayers end their paragraphs most often in ك, more than his mixed tablets do?](persian-modes-rhyme/README.md)
+
+- **Yes: 8 of 47 prayers (17%) against 82 of 2,325 tablets (4%); difference .135, one-sided p = .00025.** The prayers in mixed texts open in Arabic («سبحانك», «لك الحمد»). After the tests about 18 of the 60 were found to be tablets, where «الهي» meant “divine” after a heading; with these out and the end mark «انتهى» dropped, 8 of 30 against 82 of 2,331, p = .00005. The ك is much weaker than in his Arabic prayers (71%).
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over six planned tests, α = .0083. Share of prayers with ك among their most common last letters minus the same share among tablets
+- **Previously known?** Baha-modes-rhyme found that Bahá’u’lláh’s Arabic prayers end in ك and his tablets in ن, and named his Persian as untested. Protocol written and hashed before any Persian or mixed ending was computed; one addendum, after a classification run without endings, added praise openings beginning «حمد» and the headings «بنام …», «بسمه …», «هوالله» before an inline search for a prayer opening.. Script measurement by the investigator (Claude Opus 5.5); openings of all 71 texts classified as prayers and 20 random tablets read after the tests; no manuscript read.
+
+### [Do Bahá’u’lláh’s mixed Arabic and Persian prayers end their paragraphs in ي (the Persian second person) more than his mixed tablets do?](persian-modes-rhyme/README.md)
+
+- **No: 8 of 47 prayers (17%) against 256 of 2,325 tablets (11%); difference .060, one-sided p = .19.** Much of the ي in these texts is the editor’s end mark «انتهى», the commonest last word of every kind. With it dropped, p = .77.
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over six planned tests, α = .0083. Share of prayers with ي among their most common last letters minus the same share among tablets
+- **Previously known?** Baha-modes-rhyme found that Bahá’u’lláh’s Arabic prayers end in ك and his tablets in ن, and named his Persian as untested. Protocol written and hashed before any Persian or mixed ending was computed; one addendum, after a classification run without endings, added praise openings beginning «حمد» and the headings «بنام …», «بسمه …», «هوالله» before an inline search for a prayer opening.. Script measurement by the investigator (Claude Opus 5.5); openings of all 71 texts classified as prayers and 20 random tablets read after the tests; no manuscript read.
+
+### [Do Bahá’u’lláh’s mixed Arabic and Persian tablets end their paragraphs in د (the Persian verb) more than his mixed prayers do?](persian-modes-rhyme/README.md)
+
+- **No: 1,024 of 2,325 tablets (44%) against 17 of 47 prayers (36%); difference .079, one-sided p = .21.** د is the first letter of every kind in his Persian and mixed texts, prayers and praise included, so it marks the language and not the kind. With the corrected opening rule, p = .088.
+- **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over six planned tests, α = .0083. Share of tablets with د among their most common last letters minus the same share among prayers
+- **Previously known?** Baha-modes-rhyme found that Bahá’u’lláh’s Arabic prayers end in ك and his tablets in ن, and named his Persian as untested. Protocol written and hashed before any Persian or mixed ending was computed; one addendum, after a classification run without endings, added praise openings beginning «حمد» and the headings «بنام …», «بسمه …», «هوالله» before an inline search for a prayer opening.. Script measurement by the investigator (Claude Opus 5.5); openings of all 71 texts classified as prayers and 20 random tablets read after the tests; no manuscript read.

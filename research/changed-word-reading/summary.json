@@ -1,0 +1,913 @@
+{
+ "chapters": 111,
+ "words": 97999,
+ "aligned_words": 11178,
+ "segments": 1873,
+ "by_differences": {
+  "0": 1683,
+  "1": 171,
+  "2": 19,
+  "3": 0
+ },
+ "one_difference": {
+  "qualifies": 55,
+  "crosses a verse end in the commentary": 28,
+  "spelling or ending only": 14,
+  "stock phrase of the commentary": 55,
+  "alignment continues after a gap": 19
+ },
+ "qualifying": {
+  "development": 27,
+  "held_out": 28
+ },
+ "per_chapter": [
+  {
+   "chapter": 1,
+   "words": 780,
+   "aligned_words": 99,
+   "segments": 19,
+   "leading_sura": 3,
+   "leading_share": 0.207
+  },
+  {
+   "chapter": 2,
+   "words": 706,
+   "aligned_words": 105,
+   "segments": 19,
+   "leading_sura": 2,
+   "leading_share": 0.246
+  },
+  {
+   "chapter": 3,
+   "words": 995,
+   "aligned_words": 150,
+   "segments": 27,
+   "leading_sura": 3,
+   "leading_share": 0.41
+  },
+  {
+   "chapter": 4,
+   "words": 666,
+   "aligned_words": 63,
+   "segments": 11,
+   "leading_sura": 18,
+   "leading_share": 0.25
+  },
+  {
+   "chapter": 5,
+   "words": 681,
+   "aligned_words": 65,
+   "segments": 10,
+   "leading_sura": 65,
+   "leading_share": 0.357
+  },
+  {
+   "chapter": 6,
+   "words": 619,
+   "aligned_words": 48,
+   "segments": 8,
+   "leading_sura": 3,
+   "leading_share": 0.5
+  },
+  {
+   "chapter": 7,
+   "words": 599,
+   "aligned_words": 89,
+   "segments": 12,
+   "leading_sura": 2,
+   "leading_share": 0.377
+  },
+  {
+   "chapter": 8,
+   "words": 534,
+   "aligned_words": 43,
+   "segments": 8,
+   "leading_sura": 50,
+   "leading_share": 0.357
+  },
+  {
+   "chapter": 9,
+   "words": 646,
+   "aligned_words": 76,
+   "segments": 13,
+   "leading_sura": 17,
+   "leading_share": 0.19
+  },
+  {
+   "chapter": 10,
+   "words": 609,
+   "aligned_words": 84,
+   "segments": 14,
+   "leading_sura": 22,
+   "leading_share": 0.312
+  },
+  {
+   "chapter": 11,
+   "words": 641,
+   "aligned_words": 62,
+   "segments": 11,
+   "leading_sura": 65,
+   "leading_share": 0.296
+  },
+  {
+   "chapter": 12,
+   "words": 752,
+   "aligned_words": 56,
+   "segments": 8,
+   "leading_sura": 33,
+   "leading_share": 0.5
+  },
+  {
+   "chapter": 13,
+   "words": 678,
+   "aligned_words": 64,
+   "segments": 12,
+   "leading_sura": 36,
+   "leading_share": 0.259
+  },
+  {
+   "chapter": 14,
+   "words": 672,
+   "aligned_words": 96,
+   "segments": 18,
+   "leading_sura": 4,
+   "leading_share": 0.17
+  },
+  {
+   "chapter": 15,
+   "words": 656,
+   "aligned_words": 62,
+   "segments": 11,
+   "leading_sura": 64,
+   "leading_share": 0.194
+  },
+  {
+   "chapter": 16,
+   "words": 703,
+   "aligned_words": 55,
+   "segments": 10,
+   "leading_sura": 45,
+   "leading_share": 0.5
+  },
+  {
+   "chapter": 17,
+   "words": 850,
+   "aligned_words": 129,
+   "segments": 23,
+   "leading_sura": 65,
+   "leading_share": 0.263
+  },
+  {
+   "chapter": 18,
+   "words": 639,
+   "aligned_words": 78,
+   "segments": 12,
+   "leading_sura": 49,
+   "leading_share": 0.242
+  },
+  {
+   "chapter": 19,
+   "words": 575,
+   "aligned_words": 35,
+   "segments": 5,
+   "leading_sura": 22,
+   "leading_share": 0.556
+  },
+  {
+   "chapter": 20,
+   "words": 783,
+   "aligned_words": 74,
+   "segments": 13,
+   "leading_sura": 3,
+   "leading_share": 0.316
+  },
+  {
+   "chapter": 21,
+   "words": 761,
+   "aligned_words": 74,
+   "segments": 14,
+   "leading_sura": 112,
+   "leading_share": 0.222
+  },
+  {
+   "chapter": 22,
+   "words": 802,
+   "aligned_words": 96,
+   "segments": 14,
+   "leading_sura": 67,
+   "leading_share": 0.542
+  },
+  {
+   "chapter": 23,
+   "words": 612,
+   "aligned_words": 51,
+   "segments": 9,
+   "leading_sura": 2,
+   "leading_share": 0.429
+  },
+  {
+   "chapter": 24,
+   "words": 902,
+   "aligned_words": 70,
+   "segments": 11,
+   "leading_sura": 22,
+   "leading_share": 0.385
+  },
+  {
+   "chapter": 25,
+   "words": 844,
+   "aligned_words": 57,
+   "segments": 9,
+   "leading_sura": 89,
+   "leading_share": 0.3
+  },
+  {
+   "chapter": 26,
+   "words": 749,
+   "aligned_words": 94,
+   "segments": 12,
+   "leading_sura": 10,
+   "leading_share": 0.457
+  },
+  {
+   "chapter": 27,
+   "words": 1234,
+   "aligned_words": 110,
+   "segments": 19,
+   "leading_sura": 17,
+   "leading_share": 0.324
+  },
+  {
+   "chapter": 28,
+   "words": 1423,
+   "aligned_words": 99,
+   "segments": 16,
+   "leading_sura": 50,
+   "leading_share": 1.0
+  },
+  {
+   "chapter": 29,
+   "words": 1309,
+   "aligned_words": 91,
+   "segments": 15,
+   "leading_sura": 17,
+   "leading_share": 0.333
+  },
+  {
+   "chapter": 30,
+   "words": 833,
+   "aligned_words": 51,
+   "segments": 10,
+   "leading_sura": 54,
+   "leading_share": 0.294
+  },
+  {
+   "chapter": 31,
+   "words": 736,
+   "aligned_words": 78,
+   "segments": 12,
+   "leading_sura": 65,
+   "leading_share": 0.404
+  },
+  {
+   "chapter": 32,
+   "words": 854,
+   "aligned_words": 88,
+   "segments": 11,
+   "leading_sura": 2,
+   "leading_share": 0.556
+  },
+  {
+   "chapter": 33,
+   "words": 787,
+   "aligned_words": 64,
+   "segments": 11,
+   "leading_sura": 21,
+   "leading_share": 0.294
+  },
+  {
+   "chapter": 34,
+   "words": 806,
+   "aligned_words": 78,
+   "segments": 14,
+   "leading_sura": 18,
+   "leading_share": 0.231
+  },
+  {
+   "chapter": 35,
+   "words": 628,
+   "aligned_words": 70,
+   "segments": 12,
+   "leading_sura": 49,
+   "leading_share": 0.244
+  },
+  {
+   "chapter": 36,
+   "words": 670,
+   "aligned_words": 86,
+   "segments": 16,
+   "leading_sura": 22,
+   "leading_share": 0.456
+  },
+  {
+   "chapter": 37,
+   "words": 840,
+   "aligned_words": 138,
+   "segments": 16,
+   "leading_sura": 18,
+   "leading_share": 0.819
+  },
+  {
+   "chapter": 38,
+   "words": 740,
+   "aligned_words": 147,
+   "segments": 21,
+   "leading_sura": 22,
+   "leading_share": 0.397
+  },
+  {
+   "chapter": 39,
+   "words": 869,
+   "aligned_words": 170,
+   "segments": 24,
+   "leading_sura": 33,
+   "leading_share": 0.371
+  },
+  {
+   "chapter": 40,
+   "words": 660,
+   "aligned_words": 54,
+   "segments": 11,
+   "leading_sura": 2,
+   "leading_share": 0.217
+  },
+  {
+   "chapter": 41,
+   "words": 1302,
+   "aligned_words": 104,
+   "segments": 16,
+   "leading_sura": 2,
+   "leading_share": 0.275
+  },
+  {
+   "chapter": 42,
+   "words": 686,
+   "aligned_words": 68,
+   "segments": 10,
+   "leading_sura": 17,
+   "leading_share": 0.3
+  },
+  {
+   "chapter": 43,
+   "words": 748,
+   "aligned_words": 81,
+   "segments": 13,
+   "leading_sura": 59,
+   "leading_share": 0.353
+  },
+  {
+   "chapter": 44,
+   "words": 854,
+   "aligned_words": 66,
+   "segments": 10,
+   "leading_sura": 2,
+   "leading_share": 0.273
+  },
+  {
+   "chapter": 45,
+   "words": 657,
+   "aligned_words": 41,
+   "segments": 8,
+   "leading_sura": 22,
+   "leading_share": 0.417
+  },
+  {
+   "chapter": 46,
+   "words": 787,
+   "aligned_words": 106,
+   "segments": 18,
+   "leading_sura": 3,
+   "leading_share": 0.42
+  },
+  {
+   "chapter": 47,
+   "words": 1382,
+   "aligned_words": 142,
+   "segments": 25,
+   "leading_sura": 2,
+   "leading_share": 0.186
+  },
+  {
+   "chapter": 48,
+   "words": 1076,
+   "aligned_words": 140,
+   "segments": 21,
+   "leading_sura": 3,
+   "leading_share": 0.506
+  },
+  {
+   "chapter": 49,
+   "words": 1208,
+   "aligned_words": 129,
+   "segments": 22,
+   "leading_sura": 2,
+   "leading_share": 0.398
+  },
+  {
+   "chapter": 50,
+   "words": 960,
+   "aligned_words": 104,
+   "segments": 20,
+   "leading_sura": 4,
+   "leading_share": 0.224
+  },
+  {
+   "chapter": 51,
+   "words": 1029,
+   "aligned_words": 165,
+   "segments": 28,
+   "leading_sura": 4,
+   "leading_share": 0.508
+  },
+  {
+   "chapter": 52,
+   "words": 967,
+   "aligned_words": 139,
+   "segments": 22,
+   "leading_sura": 2,
+   "leading_share": 0.643
+  },
+  {
+   "chapter": 53,
+   "words": 1034,
+   "aligned_words": 106,
+   "segments": 18,
+   "leading_sura": 2,
+   "leading_share": 0.246
+  },
+  {
+   "chapter": 54,
+   "words": 1187,
+   "aligned_words": 83,
+   "segments": 13,
+   "leading_sura": 18,
+   "leading_share": 0.414
+  },
+  {
+   "chapter": 55,
+   "words": 941,
+   "aligned_words": 138,
+   "segments": 25,
+   "leading_sura": 2,
+   "leading_share": 0.542
+  },
+  {
+   "chapter": 56,
+   "words": 939,
+   "aligned_words": 121,
+   "segments": 22,
+   "leading_sura": 2,
+   "leading_share": 0.855
+  },
+  {
+   "chapter": 57,
+   "words": 857,
+   "aligned_words": 79,
+   "segments": 14,
+   "leading_sura": 4,
+   "leading_share": 0.273
+  },
+  {
+   "chapter": 58,
+   "words": 905,
+   "aligned_words": 101,
+   "segments": 18,
+   "leading_sura": 18,
+   "leading_share": 0.15
+  },
+  {
+   "chapter": 59,
+   "words": 793,
+   "aligned_words": 77,
+   "segments": 15,
+   "leading_sura": 21,
+   "leading_share": 0.273
+  },
+  {
+   "chapter": 60,
+   "words": 831,
+   "aligned_words": 146,
+   "segments": 24,
+   "leading_sura": 4,
+   "leading_share": 0.484
+  },
+  {
+   "chapter": 61,
+   "words": 952,
+   "aligned_words": 141,
+   "segments": 25,
+   "leading_sura": 4,
+   "leading_share": 0.545
+  },
+  {
+   "chapter": 62,
+   "words": 997,
+   "aligned_words": 192,
+   "segments": 33,
+   "leading_sura": 5,
+   "leading_share": 0.566
+  },
+  {
+   "chapter": 63,
+   "words": 1012,
+   "aligned_words": 85,
+   "segments": 15,
+   "leading_sura": 20,
+   "leading_share": 0.214
+  },
+  {
+   "chapter": 64,
+   "words": 966,
+   "aligned_words": 117,
+   "segments": 21,
+   "leading_sura": 6,
+   "leading_share": 0.373
+  },
+  {
+   "chapter": 65,
+   "words": 994,
+   "aligned_words": 133,
+   "segments": 22,
+   "leading_sura": 6,
+   "leading_share": 0.225
+  },
+  {
+   "chapter": 66,
+   "words": 994,
+   "aligned_words": 174,
+   "segments": 29,
+   "leading_sura": 6,
+   "leading_share": 0.42
+  },
+  {
+   "chapter": 67,
+   "words": 1029,
+   "aligned_words": 109,
+   "segments": 18,
+   "leading_sura": 7,
+   "leading_share": 0.641
+  },
+  {
+   "chapter": 68,
+   "words": 1061,
+   "aligned_words": 135,
+   "segments": 20,
+   "leading_sura": 7,
+   "leading_share": 0.263
+  },
+  {
+   "chapter": 69,
+   "words": 844,
+   "aligned_words": 179,
+   "segments": 26,
+   "leading_sura": 7,
+   "leading_share": 0.439
+  },
+  {
+   "chapter": 70,
+   "words": 909,
+   "aligned_words": 117,
+   "segments": 20,
+   "leading_sura": 9,
+   "leading_share": 0.373
+  },
+  {
+   "chapter": 71,
+   "words": 1118,
+   "aligned_words": 127,
+   "segments": 23,
+   "leading_sura": 9,
+   "leading_share": 0.647
+  },
+  {
+   "chapter": 72,
+   "words": 916,
+   "aligned_words": 93,
+   "segments": 17,
+   "leading_sura": 10,
+   "leading_share": 0.595
+  },
+  {
+   "chapter": 73,
+   "words": 873,
+   "aligned_words": 96,
+   "segments": 19,
+   "leading_sura": 18,
+   "leading_share": 0.4
+  },
+  {
+   "chapter": 74,
+   "words": 827,
+   "aligned_words": 103,
+   "segments": 18,
+   "leading_sura": 10,
+   "leading_share": 0.459
+  },
+  {
+   "chapter": 75,
+   "words": 672,
+   "aligned_words": 57,
+   "segments": 10,
+   "leading_sura": 65,
+   "leading_share": 0.391
+  },
+  {
+   "chapter": 76,
+   "words": 930,
+   "aligned_words": 100,
+   "segments": 19,
+   "leading_sura": 18,
+   "leading_share": 0.34
+  },
+  {
+   "chapter": 77,
+   "words": 630,
+   "aligned_words": 59,
+   "segments": 6,
+   "leading_sura": 78,
+   "leading_share": 0.412
+  },
+  {
+   "chapter": 78,
+   "words": 488,
+   "aligned_words": 42,
+   "segments": 5,
+   "leading_sura": 4,
+   "leading_share": 1.0
+  },
+  {
+   "chapter": 79,
+   "words": 812,
+   "aligned_words": 40,
+   "segments": 6,
+   "leading_sura": null,
+   "leading_share": null
+  },
+  {
+   "chapter": 80,
+   "words": 909,
+   "aligned_words": 148,
+   "segments": 26,
+   "leading_sura": 10,
+   "leading_share": 0.328
+  },
+  {
+   "chapter": 81,
+   "words": 1028,
+   "aligned_words": 138,
+   "segments": 18,
+   "leading_sura": 2,
+   "leading_share": 0.275
+  },
+  {
+   "chapter": 82,
+   "words": 945,
+   "aligned_words": 126,
+   "segments": 24,
+   "leading_sura": 11,
+   "leading_share": 0.333
+  },
+  {
+   "chapter": 83,
+   "words": 810,
+   "aligned_words": 117,
+   "segments": 20,
+   "leading_sura": 11,
+   "leading_share": 0.756
+  },
+  {
+   "chapter": 84,
+   "words": 809,
+   "aligned_words": 135,
+   "segments": 22,
+   "leading_sura": 11,
+   "leading_share": 0.228
+  },
+  {
+   "chapter": 85,
+   "words": 830,
+   "aligned_words": 80,
+   "segments": 14,
+   "leading_sura": 64,
+   "leading_share": 0.25
+  },
+  {
+   "chapter": 86,
+   "words": 1042,
+   "aligned_words": 141,
+   "segments": 25,
+   "leading_sura": 65,
+   "leading_share": 0.264
+  },
+  {
+   "chapter": 87,
+   "words": 1012,
+   "aligned_words": 134,
+   "segments": 23,
+   "leading_sura": 14,
+   "leading_share": 0.275
+  },
+  {
+   "chapter": 88,
+   "words": 1063,
+   "aligned_words": 97,
+   "segments": 16,
+   "leading_sura": 15,
+   "leading_share": 0.375
+  },
+  {
+   "chapter": 89,
+   "words": 810,
+   "aligned_words": 81,
+   "segments": 15,
+   "leading_sura": 15,
+   "leading_share": 0.5
+  },
+  {
+   "chapter": 90,
+   "words": 917,
+   "aligned_words": 130,
+   "segments": 21,
+   "leading_sura": 4,
+   "leading_share": 0.643
+  },
+  {
+   "chapter": 91,
+   "words": 886,
+   "aligned_words": 63,
+   "segments": 11,
+   "leading_sura": 16,
+   "leading_share": 0.348
+  },
+  {
+   "chapter": 92,
+   "words": 1165,
+   "aligned_words": 137,
+   "segments": 23,
+   "leading_sura": 65,
+   "leading_share": 0.346
+  },
+  {
+   "chapter": 93,
+   "words": 945,
+   "aligned_words": 105,
+   "segments": 19,
+   "leading_sura": 16,
+   "leading_share": 0.326
+  },
+  {
+   "chapter": 94,
+   "words": 931,
+   "aligned_words": 81,
+   "segments": 14,
+   "leading_sura": 16,
+   "leading_share": 0.273
+  },
+  {
+   "chapter": 95,
+   "words": 777,
+   "aligned_words": 66,
+   "segments": 13,
+   "leading_sura": 17,
+   "leading_share": 0.342
+  },
+  {
+   "chapter": 96,
+   "words": 905,
+   "aligned_words": 122,
+   "segments": 23,
+   "leading_sura": 4,
+   "leading_share": 0.353
+  },
+  {
+   "chapter": 97,
+   "words": 812,
+   "aligned_words": 145,
+   "segments": 25,
+   "leading_sura": 33,
+   "leading_share": 0.423
+  },
+  {
+   "chapter": 98,
+   "words": 1085,
+   "aligned_words": 114,
+   "segments": 22,
+   "leading_sura": 3,
+   "leading_share": 0.324
+  },
+  {
+   "chapter": 99,
+   "words": 822,
+   "aligned_words": 161,
+   "segments": 28,
+   "leading_sura": 2,
+   "leading_share": 0.731
+  },
+  {
+   "chapter": 100,
+   "words": 1010,
+   "aligned_words": 130,
+   "segments": 23,
+   "leading_sura": 8,
+   "leading_share": 0.24
+  },
+  {
+   "chapter": 101,
+   "words": 1114,
+   "aligned_words": 201,
+   "segments": 33,
+   "leading_sura": 8,
+   "leading_share": 0.435
+  },
+  {
+   "chapter": 102,
+   "words": 1133,
+   "aligned_words": 137,
+   "segments": 23,
+   "leading_sura": 9,
+   "leading_share": 0.464
+  },
+  {
+   "chapter": 103,
+   "words": 894,
+   "aligned_words": 61,
+   "segments": 10,
+   "leading_sura": 33,
+   "leading_share": 0.556
+  },
+  {
+   "chapter": 104,
+   "words": 897,
+   "aligned_words": 73,
+   "segments": 11,
+   "leading_sura": 22,
+   "leading_share": 0.333
+  },
+  {
+   "chapter": 105,
+   "words": 853,
+   "aligned_words": 64,
+   "segments": 11,
+   "leading_sura": 5,
+   "leading_share": 0.375
+  },
+  {
+   "chapter": 106,
+   "words": 1018,
+   "aligned_words": 120,
+   "segments": 18,
+   "leading_sura": 4,
+   "leading_share": 0.73
+  },
+  {
+   "chapter": 107,
+   "words": 946,
+   "aligned_words": 112,
+   "segments": 18,
+   "leading_sura": 4,
+   "leading_share": 0.524
+  },
+  {
+   "chapter": 108,
+   "words": 986,
+   "aligned_words": 57,
+   "segments": 9,
+   "leading_sura": 20,
+   "leading_share": 0.4
+  },
+  {
+   "chapter": 109,
+   "words": 1504,
+   "aligned_words": 136,
+   "segments": 21,
+   "leading_sura": 32,
+   "leading_share": 0.357
+  },
+  {
+   "chapter": 110,
+   "words": 1055,
+   "aligned_words": 127,
+   "segments": 22,
+   "leading_sura": 5,
+   "leading_share": 0.125
+  },
+  {
+   "chapter": 111,
+   "words": 1076,
+   "aligned_words": 105,
+   "segments": 17,
+   "leading_sura": 33,
+   "leading_share": 0.4
+  }
+ ]
+}

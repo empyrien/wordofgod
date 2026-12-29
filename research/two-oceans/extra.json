@@ -1,0 +1,29 @@
+{
+ "main sample": {
+  "right by the rule": 35.0,
+  "right by the plain reading": 35.0,
+  "right by the rule, G and D only": 3.0,
+  "right by the plain reading, G and D only": 3.0,
+  "G explained as M, upper bound": 0.178,
+  "G explained as M or A": "7 of 41",
+  "X explained as M or A": "20 of 271",
+  "Fisher p for M or A": 0.0472
+ },
+ "verses": {
+  "G explained as M, upper bound": 0.396
+ },
+ "power of the Fisher test": {
+  "rule right in 30%": {
+   "main sample": 0.9765,
+   "verses": 0.0995
+  },
+  "rule right in 50%": {
+   "main sample": 1.0,
+   "verses": 0.536
+  },
+  "rule right in 70%": {
+   "main sample": 1.0,
+   "verses": 0.933
+  }
+ }
+}

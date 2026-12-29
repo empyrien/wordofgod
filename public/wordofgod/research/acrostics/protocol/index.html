@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/acrostics/protocol/">
+<meta name="description" content="The streams, the score, the controls and the two planned tests, with three addenda.">
+<title>Protocol: is there readable language in the first or last letters of any text? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: is there readable language in the first or last letters of any text?</h1>
+<p>Written on 14 December 2026, before any stream of letters was extracted or scored. Seen beforehand: the number of texts, paragraphs and words by each author, that the typed texts have hardly any punctuation, and the results of earlier studies named below.</p>
+<h2>Question</h2>
+<p>An acrostic is the simplest way to put a second text into a first one. Earlier studies looked for names of recipients, for phrases that also occur elsewhere, and for language at thirteen chosen places. None asked of every text whether its first or last letters, read in order, look like Arabic or Persian. This study does. A null result is expected. It is useful only with a measured power, so that it says how long a hidden sentence would have to be to be noticed.</p>
+<h2>Material</h2>
+<p>All originals of the Báb (BB) and Bahá’u’lláh (BH) in the pinned Partial Inventory collection, in one spelling: the 28 letters of the abjad. Marks and hamza are dropped, ة counts as ه, ى and ئ as ي, ؤ as و, and پ چ ژ گ as ب ج ز ك. Paragraphs are those of the typed file.</p>
+<p>Words of a single letter are left out of the word streams. They are mostly the word و, which some typists join to the next word, and letters that the author calls openly.</p>
+<h2>Streams</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Letters read in order</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A</td>
+<td>First letter of each word</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Last letter of each word</td>
+</tr>
+<tr>
+<td>C</td>
+<td>First letter of each paragraph</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Last letter of each paragraph</td>
+</tr>
+<tr>
+<td>E</td>
+<td>First letter of each ten letters, counted through the whole text and again from the start of each paragraph. Also the first of each nineteen, through the whole text. The Báb writes «فخذ من راس كل عشرة حرف الاول» (BB00421 ¶1).</td>
+</tr>
+<tr>
+<td>F</td>
+<td>First letter of the word after each occurrence of one marker word. Every word that occurs at least 12 times in a text serves as a marker once.</td>
+</tr>
+<tr>
+<td>G</td>
+<td>First letter of the word before such a marker</td>
+</tr>
+</tbody></table></div>
+<p>Each stream is read forward and backward, as it stands (“plain”) and after two decodings used in an <a href="../../plaintext/README/">earlier study</a> (“keyed”): the abjad order reversed, and the Báb’s word قيوم as a repeating key in its four starting positions.</p>
+<h2>Score</h2>
+<p>Two models give each letter a probability from the letters before it.</p>
+<ul>
+<li><strong>Text model.</strong> Running text of both authors without spaces, up to four letters of context, Witten–Bell smoothing.</li>
+<li><strong>Stream model.</strong> Streams of the same kind and direction, two letters of context, same smoothing.</li>
+</ul>
+<p>The collection is split in two halves by odd and even catalogue number. Each text is scored with models made from the other half. The score of a stretch is the sum of log(text probability / stream probability). The best stretch of each stream is found by adding letter by letter and starting again, with an empty context, whenever the sum falls to zero.</p>
+<p>If a stream behaves as its stream model says, the chance that a stretch starting at a given place ever reaches the score t is at most e^−t. With N starting places the chance that any does is at most N·e^−t. There are 14 groups, seven families plain and keyed. The adjusted p of a group is 14·N·e^−t for its best stretch, with N counted over both authors, both directions, and all keys and streams in the group.</p>
+<h2>Test 1: a readable stretch anywhere</h2>
+<p><strong>Hit:</strong> a stretch with adjusted p below .05.</p>
+<p><strong>Controls.</strong> The same is done with letters that nobody would use for an acrostic: the second and the last but one letter of words and paragraphs, the sixth of each ten letters, the tenth of each nineteen, and the second letter of the words beside a marker. If a control group has a stretch that passes, the bound does not hold there, and a stretch of the matching family must also score higher than the best control.</p>
+<p><strong>Reading.</strong> Stretches that pass are listed in full. One that repeats itself with a period of eight letters or less, or that runs along the alphabet, or whose words are themselves spelled-out letters, is a known kind of pattern and not a message. Any other goes to two blind readers, mixed with equal numbers of control stretches, who are asked to write out the words. It counts as a message only if both read at least three words in a row and the same ones.</p>
+<h2>Test 2: short acrostics in many texts</h2>
+<p>Most texts have few paragraphs, so a word of four to eight letters could never pass Test 1. If many texts had one, the order of paragraphs would matter. For every text with at least five paragraphs the text model scores the first letters of paragraphs 2 to the last (the first is usually an opening formula). The statistic is the sum over texts of the mean log probability per letter. It is compared with 1,999 random orders of the same paragraphs within each text. Eight tests: two authors, first and last letters, forward and backward, with Holm’s correction. Second letters are scored as a control and are not a test.</p>
+<p>A significant result would first be checked against the control, since neighbouring paragraphs that begin with the same word also make the order matter.</p>
+<h2>Power</h2>
+<p>Before the real streams are scored, phrases from other texts of the same half are planted at random places in 400 streams of each of the families A, C, E (tens, whole text) and F, at lengths of 12, 16, 20, 25, 30, 40 and 60 letters, and the share that passes Test 1 is recorded. The same is done with one letter in ten replaced at random. For Test 2, words of the length of the stream are planted in 2, 5, 10 and 20% of texts.</p>
+<h2>What will not be concluded</h2>
+<p>A null result does not exclude a shorter phrase, another unit such as lines of a manuscript or rhymed clauses that the typed text does not mark, another key, or a text that is not in the collection. A hit would be a pattern in a typed text until it is checked in a manuscript.</p>
+<h2>Addendum, after Test 1 was scored and before the steps below</h2>
+<p>Test 1 gives stretches that pass. Most repeat a formula or run along the alphabet. Several control groups have such stretches too, so the bound e^−t fails where a text repeats itself, and the rule about the best control applies. One survivor is of another kind: 18 letters in BH01380, read backward. That text is a Persian poem in couplets, and the stream model for paragraphs learned mostly from Arabic prose. The model is therefore the wrong comparison for it.</p>
+<ol>
+<li><strong>Shuffled order.</strong> For every stretch that passes and beats the controls, the units of its own stream are put in 9,999 random orders. The best score of the stream, in both directions and with the same decoding, is compared with the best scores of these orders. This keeps the letters of the text and needs no stream model to be right. It was not planned. The chance is not corrected for the choice of the text, so a value that stays above .05 after multiplying by the number of stretches tried counts against the stretch.</li>
+<li><strong>All poems.</strong> The first letters of couplets are the usual place for an acrostic in Persian verse. Every text whose paragraphs look like couplets (at least ten paragraphs, median length 8 to 16 words, at least 60% of them of 8 to 16 words) is tested in the same way, and its whole stream of first letters is printed. Number of texts not known beforehand. Holm&#39;s correction over the texts.</li>
+<li><strong>Blind reading</strong> as planned, for the survivors that are not repetitions, alphabets or spelled letters. The controls are the best stretches of the control streams that are not repetitions, and the best stretches of random orders of BH01380.</li>
+</ol>
+<h2>Second addendum, before the blind reading</h2>
+<p>The first twelve couplets of BH01380 nearly all begin with ع, “love”. When all couplets are shuffled these letters are scattered over the poem and interrupt any chance reading. A fairer comparison keeps couplets 1 to 12 in place and shuffles couplets 13 to 53. It is reported beside the first.</p>
+<p>The blind readers get the ten survivors that are not repetitions or alphabets, ten controls and four pieces of real text of 18 letters from the collection, in random order. Five of the controls are the highest-scoring stretches of 15 to 22 letters from shuffled orders of couplets 13 to 53, so they look as good to the model as the real one can. Five are from the control streams. Alphabets in BH01570 are left out, since the <a href="../../letter-streams/visits/">earlier study of three visitations</a> explains them.</p>
+<h2>Third addendum, while the blind reading was under way</h2>
+<p>A p-value for BH01380 alone does not count the other texts in which a like string could have turned up. So every text with 10 to 400 paragraphs is now compared with 1,999 random orders of its own paragraphs, for first and for last letters, as it stands and in both directions. The question is how many texts reach p = .001, against one in a thousand by chance, and whether any passes Holm&#39;s correction over all of them. Texts that repeat a formula are expected to pass. <strong>Test 2</strong> follows as planned.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

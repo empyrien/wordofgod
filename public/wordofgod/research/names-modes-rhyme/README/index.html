@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/names-modes-rhyme/README/">
+<meta name="description" content="Test whether the usual last letters of the Five Modes predict the endings of the four sections of each name in the Book of Names.">
+<title>Do the endings of the Five Modes carry over to the Book of Names? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Do the endings of the Five Modes carry over to the Book of Names?</h1>
+<p><strong>Result.</strong> Yes, for the three modes predicted. The Báb&#39;s Book of Names (<em>Kitáb-i-Asmá’</em>, BB00003) treats each divine name in four numbered sections. In the <a href="../../five-modes-rhyme/README/">Book of Five Modes</a> it had been noticed afterwards that the verses end most often in ن, the prayers in ك and the homilies in ه. Carried over unchanged, that pattern predicts the usual last letter of the first three sections of each name in the Book of Names. All three tests fixed in advance hit (α = .0167 each):</p>
+<ol>
+<li><strong>The predicted letters, by position.</strong> In the 56 names whose four sections are all long enough, 106 of 168 sections in positions 1–3 end most often in the predicted letter, where shuffling the sections within each name gives about 49 (p &lt; .0001). Each position holds separately: ن in 56 of 56 first sections, ك in 24 of 56 second sections (about 8 by chance), ه in 26 of 56 third sections (about 15).</li>
+<li><strong>Position carries an ending, whatever the letter.</strong> The share of sections with their position&#39;s most common letter is .53 (p &lt; .0001).</li>
+<li><strong>The first section rhymes most.</strong> Mean rank 1.67 of 4 by the share of adjacent paragraphs ending alike, in the 24 names where every section has at least four paragraphs (p = .00007).</li>
+</ol>
+<p><strong>Before the tests I had seen the openings of the sections in seven names, and so knew the order of the modes.</strong> Section 1 opens with «لا اله الا هو», «شهد الله» or «قل», section 2 with «سبحانك اللهم», section 3 with «الحمد لله الذي قد …». Test 1 therefore tests the letters, and not the order of the modes. No ending was seen before the run. The <a href="../protocol/">protocol</a> and its addendum say exactly what was seen.</p>
+<p><strong>What this means for reading endings.</strong> The usual last letter is a property of the Báb&#39;s mode across two works, and not of one book. Before anyone reads a run of last letters in a passage of the Báb as a message, the passage&#39;s mode has to be fixed and its letters compared with the same mode. The tables of <a href="../../five-modes-rhyme/endings.csv">five-modes-rhyme</a> and of <a href="../sections.csv">this study</a> give that baseline for Arabic verses, prayers and homilies. Nothing here concerns a hidden message.</p>
+<h2>Why this was asked</h2>
+<p><a href="../../frontiers/">Frontier 2</a> proposed comparing a fixed measure across the modes and, for the four-mode <em>Kitáb-i-Asmá’</em>, matching language and length. The five-modes study&#39;s first &quot;what to check next&quot; was this comparison. Its letter pattern was noticed afterwards in one work, so it needed a test on text it had not seen before it could serve as a baseline.</p>
+<h2>What was done</h2>
+<ul>
+<li><strong>Text.</strong> BB00003, the Partial Inventory text of the Book of Names, 5,377 paragraphs. A unit begins at a marker «[واحد … باب … NAME]», a section at «الاول في الاول» … «الرابع في الرابع» (the text itself says «و له اربع مراتب», &quot;and it has four ranks&quot;).</li>
+<li><strong>Segmentation.</strong> The first structural check found 54 of 176 units with sections 1–4 in order. An <a href="../protocol/">addendum</a>, written before any ending was printed, added the marker forms «و له اربع مراتب الأوّل فى الأوّل» and «و الرّابع فى الرّابع», the misspelling «الرّاربع», a first section without a marker where the unit opens with a heading and its next marker is 2, and the exclusion of editorial notes in brackets. Then 112 units had four sections in order. The other 64 are mostly names with a single section, or with markers missing so that prayers run inside the first section, and stay out. <a href="../units.csv"><code>units.csv</code></a> lists all 176.</li>
+<li><strong>Measure.</strong> As in five-modes-rhyme: the last letter of the last word of each paragraph, after the project&#39;s normalization, with ة folded to ه. Paragraphs of one word or under 15 letters are dropped. A section needs 3 retained paragraphs for a modal letter and 4 for a rhyme share.</li>
+<li><strong>Null.</strong> The four sections&#39; endings are shuffled among the four positions within each name, independently, 100,000 times (seed 20261216). The <a href="../measure.py">script</a> runs in about 16 seconds. The protocol was hashed before the run (<a href="../frozen.sha256"><code>frozen.sha256</code></a> holds the hash of the protocol without its addendum).</li>
+</ul>
+<h2>Results</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Mode by its openings (seen in 7 names)</th>
+<th>Most common modal letters (112 sections, ties split)</th>
+<th>Mean R</th>
+<th>Words per paragraph</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>verses</td>
+<td>ن 104.8</td>
+<td>.46</td>
+<td>84</td>
+</tr>
+<tr>
+<td>2</td>
+<td>prayers</td>
+<td>ا 40.4, ك 33.6, ن 11.2</td>
+<td>.17</td>
+<td>77</td>
+</tr>
+<tr>
+<td>3</td>
+<td>homilies</td>
+<td>ه 26.5, ن 14.1, ل 7.2</td>
+<td>.20</td>
+<td>86</td>
+</tr>
+<tr>
+<td>4</td>
+<td>fourth</td>
+<td>ه 25.8, ن 19.0, ا 6.8</td>
+<td>.12</td>
+<td>86</td>
+</tr>
+</tbody></table></div>
+<p>Sections with too few paragraphs have no modal letter, so the counts in a row add up to less than 112. The planned tests used only the 56 units in which all four sections have one. Full figures are in <a href="../result.json"><code>result.json</code></a>, section by section in <a href="../sections.csv"><code>sections.csv</code></a>, and every measured ending in <a href="../endings.csv"><code>endings.csv</code></a>.</p>
+<p><strong>Noticed afterwards.</strong></p>
+<ul>
+<li>The second section ends in alif more often than in ك. Most of these endings are one refrain, «انك كنت على كل شيء قديرا» (about 70 paragraphs), and «و صورته تصويرا». Its other usual ending is «… و خلقك», addressed to God, as in the Five Modes. So in the Book of Names the prayers close on a fixed formula more often than on the second person. A reader of endings should treat such refrains as a mark of the mode too.</li>
+<li>The fourth section, for which no letter was predicted, ends most often in ه, as the fourth mode does in the Five Modes.</li>
+<li>The verses rhyme in ن in every one of the 56 first sections, as in all 12 days of the Five Modes.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>One digital witness.</strong> The Partial Inventory text of the Book of Names follows a typed transcription. No manuscript was read. Paragraph breaks are the editor&#39;s, not necessarily the Báb&#39;s verses.</li>
+<li><strong>The order of the modes was known before the test.</strong> Test 1 is a test of the letters only, and test 3 of the rhyme of a section already seen to be verses. For anyone who knows the genre, the verses&#39; ن is close to certain in advance. Positions 2 and 3, prayers in ك and homilies in ه, are the informative part.</li>
+<li><strong>Fewer than half the units in the letter tests.</strong> Only 56 of 112 units have four sections with three or more paragraphs each, and 24 have four or more in each section. Short sections are common from Váḥid 8 onwards. The excluded units were not looked at for their endings.</li>
+<li><strong>The same author and period.</strong> Both works are the Báb&#39;s Arabic from his later years. The test says nothing about Bahá’u’lláh&#39;s writings, whose modes are not marked in this way.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>Before reading last letters in any passage of the Báb, name its mode and compare with this table and the Five Modes table.</li>
+<li>The same measure in Bahá’u’lláh&#39;s prayers and verses, where the mode would have to be judged from openings, fixed before endings are counted. Done in <a href="../../baha-modes-rhyme/README/">baha-modes-rhyme</a>: his prayers end in ك and his tablets in ن, as the Báb&#39;s modes do.</li>
+<li>The 64 units left out, with the photographs of a manuscript of the Book of Names, to place their missing section markers.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 measure.py COLLECTION --structure   # segmentation only, no endings
+python3 measure.py COLLECTION
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

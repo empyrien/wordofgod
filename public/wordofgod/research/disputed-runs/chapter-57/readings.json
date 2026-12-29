@@ -1,0 +1,112 @@
+{
+ "round1": {
+  "A": [
+   {
+    "id": "Q4",
+    "found": true,
+    "reads": "انزلنا اليك الكتاب بالحق",
+    "confidence": "high",
+    "note": "p169_b2_right then p169_b2_left, about line 10 of the band (line starting 'مرشوحا ه وانا نحن قد'). The ink reads 'وانا نحن' before 'قد'. After the place the manuscript has 'من ربك ولكن اكثر الناس', with 'ولكن' where the typist has 'لكن'."
+   },
+   {
+    "id": "Q1",
+    "found": true,
+    "reads": "لا تتخذوا الهين اثنين انما",
+    "confidence": "high",
+    "note": "p114_b1_right then p114_b1_left, about line 7 (line starting 'تحتين على امر الله البديع قد كان معروفا ه يا اهل الكتاب'). 'لاتتخذوا' is written joined, counted here as two words. 'اله' ends this line and 'واحد خالق السموات' begins the next. 'الهين' is clear."
+   },
+   {
+    "id": "Q3",
+    "found": true,
+    "reads": "ومن الناس من يتخذ من دون اندادا",
+    "confidence": "medium",
+    "note": "p111_b1_right then p111_b1_left, end of line 6 ('...وكان الله عزيزا قديما') and start of line 7 (where 'من علمائهم يحبونهم كحب الله' follows). That is 7 words, not 8: there is no 'الله' after 'من دون'. The word 'اندادا' looks like 'اذادا' because the dot of the nun is unclear."
+   },
+   {
+    "id": "Q2",
+    "found": true,
+    "reads": "الله كان عليا كبيرا",
+    "confidence": "high",
+    "note": "p114_b1_right then p114_b1_left, about line 8 ('واحد خالق السموات والارض وهو الله كان عليا كبيرا ه وكذلك قد مكنا هذا يوسف'). The ink has 'والارض وهو' where the typist has 'الأرض هو'. A verse mark 'ه' and the conjunction 'و' attached to 'وكذلك' come after 'كبيرا'; the typist's after-anchor leaves out that 'و'."
+   }
+  ],
+  "B": [
+   {
+    "id": "Q2",
+    "found": true,
+    "reads": "الله كان عليا كبيرا",
+    "confidence": "high",
+    "note": "p114_b1_right line 8 continuing into p114_b1_left line 8: 'والارض وهو الله كان عليا كبيرا ه وكذلك قد مكنا هذا يوسف'. The ink has 'كان' with no 'قد' before it. The typist's before-anchor 'السموات الأرض هو' is written 'السموات والارض وهو' in the ink. A verse-end circle follows 'كبيرا'. The ink has 'وكذلك' where the typist has 'كذلك'."
+   },
+   {
+    "id": "Q3",
+    "found": true,
+    "reads": "ومن الناس من يتخذ من دون اندادا",
+    "confidence": "medium",
+    "note": "p111_b1_left line 6 ends 'وكان الله عزيزا قديما'. The passage is the start of line 7 (p111_b1_right) and continues into p111_b1_left: 'ومن الناس من يتخذ من دون اندادا من علمائهم يحبونهم كحب الله'. No 'الله' is written between 'دون' and 'اندادا', so I count 7 words against the 8 expected. 'يتخذ' is read from the letter shapes, and its dots are faint."
+   },
+   {
+    "id": "Q4",
+    "found": true,
+    "reads": "انزلنا اليك الكتاب بالحق",
+    "confidence": "medium",
+    "note": "p169_b2_right line 9 continuing into p169_b2_left line 9: 'مرشوحا ه وانا نحن قد انزلنا اليك الكتاب بالحق من ربك ولكن اكثر الناس'. 'قد' and 'انزلنا' run together. The alif of 'انزلنا' is not certain and could be read 'نزلنا'. The ink has 'ولكن' where the typist has 'لكن'."
+   },
+   {
+    "id": "Q1",
+    "found": true,
+    "reads": "لا تتخذوا الهين اثنين انما",
+    "confidence": "medium",
+    "note": "p114_b1_right line 7 continuing into p114_b1_left line 7: 'معروفا ه يا اهل الكتاب لا تتخذوا الهين اثنين انما اله'. 'اله' ends that line, and the next line (line 8) begins 'واحد خالق السموات والارض'. 'لا' and 'تتخذوا' are written joined. I count 'لا' as a separate word, which gives 5 words and matches the expected count. 'الهين' is read from the letter shapes; I am fairly sure of it."
+   }
+  ]
+ },
+ "round2": {
+  "C": [
+   {
+    "id": "R2",
+    "found": true,
+    "reads": "ومن الناس من يتخذ من دون انداداً",
+    "confidence": "medium",
+    "note": "p111_b1_right/left, line 8; the before-anchor ends line 7 in p111_b1_left and this line begins in p111_b1_right. The ink has 'من دون' straight into 'انداداً' with no 'الله' between them. The right crop ends 'من دون اندادا' and the left crop repeats 'ون انداداً' before 'من علمائهم', so there are 7 words, not the 8 expected. The second letter of انداداً is faint: it is either nun or a dotless tooth, so it could read 'اذاداً'."
+   },
+   {
+    "id": "R3",
+    "found": true,
+    "reads": "نزلنا اليك الكتاب بالحق",
+    "confidence": "high",
+    "note": "p169_b2_right/left, line 10 of the band (the line beginning 'مرشوحاً ه وانا نحن قد'). The before-anchor is written 'وانا نحن قد'. The after-anchor is written 'من ربك ولكن اكثر الناس', with 'ولكن' rather than the typist's 'لكن'."
+   },
+   {
+    "id": "R1",
+    "found": true,
+    "reads": "الله كان على كل شيء شهيداً",
+    "confidence": "high",
+    "note": "p125_b3_left, line 4 of the band ('...في ابوابه علوا كبيراً ه وهو الله'). It continues onto the next line in p125_b3_right ('كان على كل شي شهيداً ه واذا قلت للمشركين'). 'علوا' is written without the tanwin alif-mark visible. The after-anchor is written with a joined waw: 'واذا قلت للمشركين تعالوا'."
+   }
+  ],
+  "D": [
+   {
+    "id": "R3",
+    "found": true,
+    "reads": "نزلنا اليك الكتاب بالحق",
+    "confidence": "high",
+    "note": "Page p169, band b2, second line from the bottom of the band. The line starts in p169_b2_right.png and continues in p169_b2_left.png, reading 'مرشوحا ه وانا نحن قد نزلنا اليك الكتاب بالحق من ربك ولكن اكثر الناس'. Where the typist has 'إنا', the ink reads 'وانا'."
+   },
+   {
+    "id": "R2",
+    "found": true,
+    "reads": "ومن الناس من يتخذ من دون اندادا",
+    "confidence": "medium",
+    "note": "Page p111. The before-anchor ends line 6 of band b1 (p111_b1_left.png). The place is line 7: 'ومن الناس من يتخذ من دون' in p111_b1_right.png, continuing in p111_b1_left.png as '...ون اندادا من علمائهم يحبونهم كحب الله'. 'الله' is not written between 'دون' and 'اندادا': the tail of 'دون' runs straight into 'اندادا'. That gives 7 words, not the 8 expected. The dots of 'اندادا' are faint and it could be misread as 'اذاذا', but 'اندادا' is the likely reading. The before-anchor's last word, which the typist gives as 'قديماً', may be written 'بديعا' in the ink, but that is outside the gap."
+   },
+   {
+    "id": "R1",
+    "found": true,
+    "reads": "الله كان على كل شي شهيدا و",
+    "confidence": "high",
+    "note": "Page p125, band b3. The before-anchor ends a line in p125_b3_left.png: 'عما يقول الظالمون في ابوابه علوا كبيرا ه وهو الله'. The word 'الله' sits at the very end of that line. The next line, in p125_b3_right.png, reads 'كان على كل شئ شهيدا ه واذا قلت للمشركين'. There is a verse-end mark 'ه' after 'شهيدا'. The 'و' is joined to 'واذا', so it falls inside the gap, before the typist's after-anchor 'إذا'. 'شي' is written with a hamza or dots, as 'شئ'. Page p126 was not needed."
+   }
+  ]
+ }
+}

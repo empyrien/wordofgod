@@ -1,0 +1,70 @@
+{
+ "reader": "reader-4",
+ "places": [
+  {
+   "id": "r1",
+   "found": true,
+   "address": "جناب عندلیب علیه بهآءالله",
+   "opening": "هو السّامع بالفضل و المجیب بالعدل",
+   "calls": [
+    "یا ع قد حضر کتابک",
+    "یا ن انّ النّون یسبح",
+    "یا عندلیب بما تغرّدت",
+    "یا د علیک بهآءالله",
+    "یا ل یبشّرک الغنیّ",
+    "یا قوم قد اتی الیوم"
+   ],
+   "where": "INBA 51 image 434 (written page 431 or 432), address is line 5, opening line 6, calls in body lines 2, 4, 5, 5, 6; last call image 435, line 4",
+   "confidence": "high",
+   "note": "Single letters ع, ن, د, ل stand alone after یا, each clearly spaced. The address line is spread across the full width. The letter runs on past image 435; stopped after the second image."
+  },
+  {
+   "id": "r2",
+   "found": true,
+   "address": "",
+   "opening": "بسم الله الاعظم الابهی",
+   "calls": [
+    "ان یا حآء اسمع نداء ربک",
+    "ان یا سین قد کشف ما فی الصدور",
+    "قل یا قوم ء تنکرون ما وعدتم",
+    "ان یا نون کن نون هذا البحر"
+   ],
+   "where": "INBA 34 image 108, right page line 4 of the body, left page lines 4, 6, 8",
+   "confidence": "medium",
+   "note": "Volume has only 174 images, so 211 was taken as a written page number (image 109) and the letter is one image before that. The given words are not the first of the letter: the body begins ان استمع لما یوحی الیک من شطر رحمة ربک and the given words come in body line 4 directly after ان یا حآء. The letter after یا there has no dot of its own; read حآء. The small page image was also displayed at a larger width to check this word. Some partly erased strokes stand before قل الذینهم کفروا on the left page, line 10; not readable as a call. Letter is complete on this image."
+  },
+  {
+   "id": "r3",
+   "found": true,
+   "address": "",
+   "opening": "بسم الله الاقدس الاعلی",
+   "calls": [
+    "ان یا میم اسمع نداء ربک",
+    "ان یا حآء ان استمع نداء ربک",
+    "ان یا میم ان استمع مرة اخری",
+    "قل یا قوم قد طویت السماء",
+    "ان یا حرف الدال ادع الناس",
+    "قل یا احبائی قد منع القلم"
+   ],
+   "where": "INBA 34 image 81 (written pages 155-156), opening near the foot of the right page, calls on the left page lines 1, 6, 12, 13, 18; last call image 82, right page line 3",
+   "confidence": "medium",
+   "note": "Not at image 157 or two either side; 157 was taken as a written page number (image 82) and the letter begins one image before. The given words are not the first of the letter: the body begins هذا کتاب کریم نزل بالحق من لدن عزیز علیم and the given words follow the first ان یا میم. That call is written at the foot of the right page and repeated at the head of the left page; counted once. In the second call the letter has no dot of its own; read حآء. The small page image was also displayed at a larger width to check this word. Letter ends on image 82."
+  },
+  {
+   "id": "r4",
+   "found": true,
+   "address": "",
+   "opening": "هو الظاهر الناطق العلیم الحکیم",
+   "calls": [
+    "یا میم اسمع نداءالله المهیمن",
+    "یا هآء علیک بهآءالله الابهی",
+    "یا الهی بما هدیتنی",
+    "یا دال قد اقبل الیک",
+    "یا یآء اسمع ندآء البآء قبل الهآء"
+   ],
+   "where": "INBA 84 image 212 (written page 209), calls in body lines 8 and 15; image 213 (written page 210), lines 5, 8, 10",
+   "confidence": "high",
+   "note": "یا الهی is inside a prayer the reader is told to say (قل لک الحمد یا الهی). In the last call both یا and یآء have two dots below. The letter runs on past image 213; stopped after the second image."
+  }
+ ]
+}

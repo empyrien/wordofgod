@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/hidden-claims/reader-instructions/">
+<meta name="description" content="The instructions for judging whether a text says that something is hidden in words.">
+<title>Instructions for the readers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions for the readers</h1>
+<p>You get places from Arabic and Persian religious texts. Vowel marks and punctuation have been removed. In each, one word about hiding stands between ⟦ ⟧. Decide for each place whether the writer says that something is hidden <strong>in words</strong>, and copy what he says about it. Judge each place by itself, from the Arabic or Persian. Do not look the text up, and do not guess from a similar place.</p>
+<p>Write one JSON object per line, with these keys.</p>
+<ul>
+<li><code>id</code></li>
+<li><code>claim</code>: <code>yes</code> if the writer says that something is hidden, veiled, treasured up or only hinted at <strong>in</strong> a word, letter, name, verse, tablet, book or other text. <code>no</code> if the hidden thing is somewhere else (a heart, a heaven, God’s knowledge, a shell, a person), if “hidden book”, “hidden name” or “hidden tablet” is only a title, if a text itself is hidden and nothing is said to be in it, or if a word about hiding has another meaning. <code>unsure</code> if you cannot tell.</li>
+</ul>
+<p>For <code>yes</code> and <code>unsure</code> also give:</p>
+<ul>
+<li><code>where</code>: the smallest thing it is hidden in. <code>letter</code>, <code>word</code> (or a name), <code>sentence</code> (a verse or passage), <code>work</code> (a tablet, chapter, prayer or book), or <code>all</code> (God’s words, verses or books in general).</li>
+<li><code>which</code>: <code>this</code> if it is the text being written or words of it, <code>other</code> if it is another particular text, <code>general</code> if it is no particular text.</li>
+<li><code>hidden</code>: the words, copied exactly, that say what is hidden. Empty if nothing is said.</li>
+<li><code>told</code>: <code>particular</code> if the reader learns here what it is (a person, an event, a teaching, a meaning, a name), <code>general</code> if it is only called mysteries, pearls, knowledge, wisdom, treasures and the like, <code>no</code> if nothing is said.</li>
+<li><code>means</code>: how, by what is said here, it is or may be found. <code>letters</code> (letters, numbers, dots or the order of words), <code>plain</code> (the writer explains it in words), <code>reflection</code> (reading, pondering, diving), <code>gift</code> (God, purity, insight or a chosen few), <code>withheld</code> (it will not or may not be told), <code>none</code> (nothing is said). If two fit, give the more definite one.</li>
+<li><code>quote</code>: up to 15 words, copied exactly, that show the claim.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

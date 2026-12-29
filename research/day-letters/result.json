@@ -1,0 +1,123 @@
+{
+ "control readings naming the register's figure": "1/12",
+ "reliability met": false,
+ "control days agreed on the register's figure": 0,
+ "prediction O supported on": [],
+ "prediction H (day 11)": "not supported",
+ "days": {
+  "3": {
+   "code": "GK",
+   "role": "control",
+   "readings": [
+    "Fáṭimah",
+    "‘Alí"
+   ],
+   "agreed": null,
+   "register": "Muḥammad",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "4": {
+   "code": "CK",
+   "role": "control",
+   "readings": [
+    "Ḥasan",
+    "Ḥasan"
+   ],
+   "agreed": "Ḥasan",
+   "register": "‘Alí",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "5": {
+   "code": "VV",
+   "role": "control",
+   "readings": [
+    "Ḥusayn",
+    "Fáṭimah"
+   ],
+   "agreed": null,
+   "register": "Fáṭimah",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "6": {
+   "code": "LD",
+   "role": "control",
+   "readings": [
+    "Ḥusayn",
+    "Ḥusayn"
+   ],
+   "agreed": "Ḥusayn",
+   "register": "Ḥasan",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "7": {
+   "code": "TL",
+   "role": "control",
+   "readings": [
+    "‘Alí",
+    "cannot tell"
+   ],
+   "agreed": null,
+   "register": "Ḥusayn",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "9": {
+   "code": "NW",
+   "role": "control",
+   "readings": [
+    "Ḥusayn",
+    "Ḥusayn"
+   ],
+   "agreed": "Ḥusayn",
+   "register": "Muḥammad al-Báqir",
+   "prediction_O": null,
+   "prediction_H": null
+  },
+  "11": {
+   "code": "PF",
+   "role": "test",
+   "readings": [
+    "Ḥusayn",
+    "Ḥusayn"
+   ],
+   "agreed": "Ḥusayn",
+   "register": null,
+   "prediction_O": "Músá al-Káẓim",
+   "prediction_H": "Ḥusayn",
+   "resolved": false,
+   "O": "unresolved"
+  },
+  "12": {
+   "code": "DW",
+   "role": "test",
+   "readings": [
+    "cannot tell",
+    "cannot tell"
+   ],
+   "agreed": null,
+   "register": null,
+   "prediction_O": "‘Alí al-Riḍá",
+   "prediction_H": null,
+   "resolved": false,
+   "O": "unresolved"
+  },
+  "14": {
+   "code": "WM",
+   "role": "test",
+   "readings": [
+    "cannot tell",
+    "‘Alí"
+   ],
+   "agreed": null,
+   "register": null,
+   "prediction_O": "‘Alí al-Hádí",
+   "prediction_H": null,
+   "resolved": false,
+   "O": "unresolved"
+  }
+ }
+}

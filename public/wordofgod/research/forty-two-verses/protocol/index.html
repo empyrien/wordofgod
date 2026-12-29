@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/forty-two-verses/protocol/">
+<meta name="description" content="The sample, the reading and the two predictions fixed before the manuscript readings came back.">
+<title>Protocol: do the manuscript’s verse marks give forty-two verses to a chapter? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: do the manuscript’s verse marks give forty-two verses to a chapter?</h1>
+<p>Written on 12 December 2026 after the six readers had been started and before any of their readings had been received.</p>
+<h2>Witnesses</h2>
+<ul>
+<li>Manuscript: INBA 3, facsimile PDF published by the Afnan Library, SHA-256 <code>cd363a697ec647c79d4e969ebdc9bfba997af8f95efcafe5ea1c52fda0a19357</code>. A PDF page is the written page number plus 4, except that the scan carries written pages 62–63 before 56–61.</li>
+<li>Typed transcription of the same manuscript, Afnan Library, <code>textutil</code> export, SHA-256 <code>7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189</code>. It marks verse ends with asterisks.</li>
+</ul>
+<h2>What was known when this was written</h2>
+<ul>
+<li>Every one of the 111 typed chapter headings says the chapter has forty-two verses.</li>
+<li>The typed asterisks do not: they number between 36 and 46 in 110 chapters, and 42 in only 25.</li>
+<li>A pilot reading of chapter 1 by the author of this study found 39 divider marks or verse ends in the manuscript, one of them missing from the typed transcription and one typed asterisk with no mark in the manuscript. Chapter 1 is used below only to calibrate a reader.</li>
+</ul>
+<h2>Sample</h2>
+<p>Chapters 70, 12, 29 and 30 are the first four of <code>random.Random(4662).sample(range(2, 112), 19)</code>. Chapters 32 and 67 were added because the typed transcription gives them the fewest and the most asterisks (36 and 46) outside the last chapter, which ends with a colophon. The plan was cut from eight random chapters to four before any reading came back, to limit cost.</p>
+<h2>Reading</h2>
+<p><code>kit.py</code> numbers every place in a chapter where a verse could end: after every word that carries the accusative ending <em>-an</em>, after every typed asterisk, and at the chapter’s end. The kit does not show which of these the typed transcription marks. One language-model reader per chapter looks at enlarged crops of the manuscript pages and records for every numbered place whether a divider mark follows (<code>D</code>), does not (<code>N</code>), or cannot be decided (<code>U</code>), and reports any divider elsewhere. Readers are told not to total their marks. A further reader does the same for chapter 1, where the pilot reading is the answer key. That reading came back first. It found 39 marks, as the pilot had, and the same two kinds of disagreement with the typed transcription: one mark that the transcription lacks and one asterisk with no mark. Both readings place the invocation of chapter 1 inside the heading line. The pilot was not recorded place by place, so the comparison goes no further than that.</p>
+<h2>Scoring</h2>
+<ol>
+<li>Agreement between each reader and the typed transcription over all numbered places.</li>
+<li>Every place where the reader and the typed transcription differ, and every <code>U</code>, is looked at again on a tighter crop and settled individually. The settled list is published.<ul>
+<li><em>Added after the calibration reading of chapter 1 had come back and before any reading of the six sampled chapters had been received.</em> The second look is given to a second language-model reader who has not seen the first reading or the typed marks. That reader receives the disputed places of one chapter mixed with at least as many control places drawn with <code>random.Random(4662 + chapter)</code> from the places where the first reader and the typed transcription agree, and is not told which are which. A disputed place is settled as the second reader records it. If the second reader records <code>U</code>, the place keeps the typed transcription’s reading and is listed as unresolved. The control places measure how often two readers agree.</li>
+</ul>
+</li>
+<li>A chapter’s count is the number of divider-marked units between its heading and the next heading, plus one if text follows the last divider. The invocation counts as one unit whether it stands in the heading line or after it.</li>
+</ol>
+<p>Two predictions are scored for each of the six chapters:</p>
+<ul>
+<li><strong>Forty-two.</strong> The count is exactly 42.</li>
+<li><strong>Thirty-nine.</strong> The rhymed verses that follow the detached letters number exactly 39.</li>
+</ul>
+<p>The stated number is taken to be exact in this manuscript only if all six chapters give 42. Otherwise the counts are reported as found.</p>
+<h2>Limits known in advance</h2>
+<p>The readers are language models reading photographs of one manuscript. Six chapters cannot establish the count for all 111.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

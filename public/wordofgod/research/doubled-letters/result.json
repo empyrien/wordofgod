@@ -1,0 +1,215 @@
+{
+ "rule": "protocol.md; hashes in frozen.sha256 (stage 1) and frozen-stage2.sha256 (stage 2)",
+ "prediction_1": {
+  "test": {
+   "BB": {
+    "stated_main": 0,
+    "once": 0,
+    "twice": 0,
+    "needed": 5,
+    "outcome": "not testable",
+    "p": null
+   },
+   "BH": {
+    "stated_main": 3,
+    "once": 3,
+    "twice": 0,
+    "needed": 5,
+    "outcome": "not testable",
+    "p": null
+   }
+  },
+  "stated_votes": [
+   {
+    "stage": 1,
+    "author": "BB",
+    "place": "BB00001 ¶1038",
+    "word": "لله",
+    "number": "95",
+    "form": "twice",
+    "sample": "allah"
+   },
+   {
+    "stage": 1,
+    "author": "BH",
+    "place": "BH00109 ¶19",
+    "word": "الله",
+    "number": "66",
+    "form": "once",
+    "sample": "allah"
+   },
+   {
+    "stage": 1,
+    "author": "BH",
+    "place": "BH00983 ¶4",
+    "word": "بهاج",
+    "number": "11",
+    "form": "once",
+    "sample": "main"
+   },
+   {
+    "stage": 1,
+    "author": "BH",
+    "place": "BH01286 ¶7",
+    "word": "حب",
+    "number": "10",
+    "form": "once",
+    "sample": "main"
+   },
+   {
+    "stage": 1,
+    "author": "BH",
+    "place": "BH01291 ¶9",
+    "word": "وهاب",
+    "number": "14",
+    "form": "once",
+    "sample": "main"
+   },
+   {
+    "stage": 1,
+    "author": "BB",
+    "place": "BB00007 ¶852",
+    "word": "محمد",
+    "number": "92",
+    "form": "once",
+    "sample": "seen"
+   },
+   {
+    "stage": 1,
+    "author": "BH",
+    "place": "BH00132 ¶26",
+    "word": "بهاج",
+    "number": "11",
+    "form": "once",
+    "sample": "seen"
+   },
+   {
+    "stage": 2,
+    "author": "BB",
+    "place": "BB00005 ¶1437",
+    "word": "متكبر",
+    "number": "662",
+    "form": "once",
+    "sample": "seen"
+   },
+   {
+    "stage": 2,
+    "author": "BB",
+    "place": "BB00031 ¶52",
+    "word": "وهاب",
+    "number": "14",
+    "form": "once",
+    "sample": "seen"
+   }
+  ]
+ },
+ "prediction_2": {
+  "stated_twice_votes": [
+   {
+    "stage": 1,
+    "author": "BB",
+    "place": "BB00001 ¶1038",
+    "word": "لله",
+    "number": "95",
+    "form": "twice",
+    "sample": "allah"
+   }
+  ],
+  "against_needs": "two or more stated twice votes whose paragraph does not name the doubling",
+  "outcome": "not contradicted: one such vote, the known للّه 95 of the Persian Bayán VI.7"
+ },
+ "named_places": {
+  "total": 222,
+  "by_author": {
+   "BB": 10,
+   "BH": 212
+  },
+  "about_counting_both_readers": [
+   {
+    "item": "N045",
+    "author": "BB",
+    "place": "BB00043 ¶4",
+    "word": "المشدد",
+    "reader_A": "counting / once",
+    "reader_B": "counting / once"
+   },
+   {
+    "item": "N113",
+    "author": "BB",
+    "place": "BB00045 ¶23",
+    "word": "المكررات",
+    "reader_A": "counting / once",
+    "reader_B": "counting / once"
+   },
+   {
+    "item": "N125",
+    "author": "BB",
+    "place": "BB00032 ¶27",
+    "word": "مكرر",
+    "reader_A": "counting / twice",
+    "reader_B": "counting / twice"
+   },
+   {
+    "item": "N126",
+    "author": "BB",
+    "place": "BB00032 ¶29",
+    "word": "مكرر",
+    "reader_A": "counting / twice",
+    "reader_B": "counting / not said"
+   },
+   {
+    "item": "N142",
+    "author": "BB",
+    "place": "BB00090 ¶19",
+    "word": "مكرر",
+    "reader_A": "counting / twice",
+    "reader_B": "counting / not said"
+   }
+  ],
+  "reader_agreement": "222 of 222"
+ },
+ "all_known": {
+  "distinct_expressions": 26,
+  "once": 25,
+  "twice": 1,
+  "list": [
+   "BB00001 ¶1038 لله: twice",
+   "BB00001 ¶1277 19*اللهم-2001: once",
+   "BB00001 ¶1277 2032-19*اللهم: once",
+   "BB00003 ¶5173 شيخ+علي: once",
+   "BB00005 ¶1421 متكبر+31: once",
+   "BB00005 ¶1436 حق: once",
+   "BB00005 ¶1437 متكبر: once",
+   "BB00007 ¶852 محمد: once",
+   "BB00012 ¶92 علي: once",
+   "BB00031 ¶52 وهاب: once",
+   "BB00043 ¶4 ديان: once",
+   "BB00043 ¶4 لله: once",
+   "BB00047 ¶44 1+7+3+1+6-1: once",
+   "BB00067 ¶16 رب: once",
+   "BB00067 ¶19 محمد: once",
+   "BB00079 ¶17 علي+محمد: once",
+   "BB00090 ¶18 جواد: once",
+   "BB00090 ¶18 وهاب: once",
+   "BB00289 ¶7 بسور: once",
+   "BH00109 ¶19 الله: once",
+   "BH00132 ¶26 بهاج: once",
+   "BH00983 ¶4 بهاج: once",
+   "BH01285 ¶5 محمد: once",
+   "BH01286 ¶7 حب: once",
+   "BH01291 ¶9 وهاب: once",
+   "BH06472 ¶15 محمد: once"
+  ],
+  "note": "Sample A (descriptive, includes two places noticed afterwards) and every stated vote of both stages, each place and expression once"
+ },
+ "census_tally": {
+  "BB": {
+   "once": 17,
+   "neither": 2,
+   "twice": 1
+  },
+  "BH": {
+   "once": 2
+  }
+ }
+}
