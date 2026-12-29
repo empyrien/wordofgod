@@ -22,6 +22,7 @@ def run(raw, destination):
         p
         for p in SAVED.glob("*.csv")
         if p.name.endswith(("-proposals.csv", "-grades.csv", "-sessions.csv"))
+        or p.name == "reviewer-notes.csv"
     ]
     for file in inputs:
         shutil.copyfile(file, out / file.name)

@@ -61,6 +61,14 @@ def check(index, root):
                 assert used[key] < len(lines), key
                 parse_line(r, lines[used[key]])
                 used[key] += 1
+    remarks = table(index, "reviewer-notes")
+    for row in remarks:
+        n, stamp = row["packet"], row["digest"]
+        matches = [s for s in by_name[n] if tag(s) == stamp]
+        assert len(matches) == 1 and not GRADE.match(matches[0])
+        assert "working directory" in matches[0] and "rearranged" in matches[0]
+        assert (n, stamp) not in used
+        used[n, stamp] += 1
     unseen = (
         Counter(
             (k, tag(line))
@@ -70,7 +78,14 @@ def check(index, root):
         )
         - used
     )
-    print(len(by_name), "replies checked.", sum(used.values()), "observations agree.")
+    print(
+        len(by_name),
+        "replies checked.",
+        sum(used.values()) - len(remarks),
+        "observations agree.",
+        len(remarks),
+        "notes accounted for.",
+    )
     if unseen:
         raise ValueError("Unassigned nonempty lines in " + str(sorted({k for k, d in unseen})))
 
