@@ -12636,7 +12636,7 @@ Numbers were matched to positions chosen for meaning. We also measured what chan
 - **Statistical significance** · Small within-work comparison.. The four numerical selections each missed both lengths. Their continuous comparisons passed at both.
 - **Previously known?** Supplementary test chosen after seeing the original Persian reading.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
 
-### [Will five complete ordered skips and widths from a second editorial exercise occur in the source?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#ask-for-a-longer-exact-match)
+### [Will five complete ordered skips and widths from a second editorial exercise occur in the source?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md)
 
 - **No five-part edit matched.** Sixteen further Arabic and Persian paragraphs yielded 64 proposed readings. Of these, 33 received two top grades.
 - **Statistical significance** · Descriptive coverage at all lengths.. At four steps one edit and three alternatives matched. None of 64 orders on either side matched through five.

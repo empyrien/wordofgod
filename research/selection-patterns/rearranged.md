@@ -6,7 +6,7 @@ An Arabic selection in the *Tablet to Khalíl* reached 42 words in the first rev
 
 ## From an edit to another order
 
-In the [five-part experiment](openings.md#ask-for-a-longer-exact-match) no submitted order matched. Keep the five amounts skipped and the five lengths kept. Assign the two lists independently to the five positions. How many of the other orders occur in the Báb’s texts? Of 205,936 alternatives across 64 edits there were 90 matches, spread over 14 targets. One had two locations. Only after counting them did we ask readers about those new orders.
+In the [five-part experiment](openings.md) no submitted order matched. Keep the five amounts skipped and the five lengths kept. Assign the two lists independently to the five positions. How many of the other orders occur in the Báb’s texts? Of 205,936 alternatives across 64 edits there were 90 matches, spread over 14 targets. One had two locations. Only after counting them did we ask readers about those new orders.
 
 For each match we paired an order that **does not occur**, from the same parent edit. All 90 pairs have identical counts of positions shared with the parent and of new word pairs preserved across a gap in that parent. This prevents one side from winning merely by keeping more of the editor’s choices. It cannot balance every property of the language.
 
