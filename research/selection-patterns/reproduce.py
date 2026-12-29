@@ -96,6 +96,7 @@ def run(raw, destination):
     job("neutral", "report", out)
     job("verify", raw, out, private)
     job("pair_audit", raw, "--data", out, "--export", out / "pair-audit.csv")
+    job("distances", raw, out, out)
     expected = {p.name for p in SAVED.glob("*.csv")}
     actual = {p.name for p in out.glob("*.csv")}
     changed = {s for s in expected & actual if not cmp(SAVED / s, out / s, shallow=False)}

@@ -7,6 +7,7 @@ from itertools import permutations, product
 from random import Random
 
 from conditional import combination, design, draw, hit_score
+from distances import direct, every_score
 from edits import expand, key, measure, orbit, pairs
 from earlier import segments
 from edges import letters, reads
@@ -391,6 +392,27 @@ class TestReadings(unittest.TestCase):
         self.assertEqual(must, {(1, 6, 3), (2, 6, 3)})
         self.assertEqual(jobs, [])
         self.assertEqual(must, seen)
+
+
+class DistanceTests(unittest.TestCase):
+    def test_repeated_distance(self):
+        # One admissible label for the repeated gap, all other labels free.
+        labels = (1, 2, 3, 4)
+        orders = list(permutations(labels))
+        scores = every_score({(32, 33, 34)}, {(12, 13, 14): 1}, labels, orders)
+        self.assertEqual(scores.count(1), 6)
+        self.assertEqual(scores, [int(q[0] == 3) for q in orders])
+
+    def test_signed_weights(self):
+        # Positive and negative contributions, shared roots, identical widths,
+        # and two sets of three distinct gaps. Check every assignment directly.
+        labels = (1, 2, 3, 4)
+        orders = list(permutations(labels))
+        seen = {(32, 34, 13), (12, 24, 33), (32, 24, 13), (42, 24, 13)}
+        weights = {(32, 34, 13): 9, (12, 24, 33): 3, (32, 24, 13): -1, (42, 24, 13): -2}
+        scores = every_score(seen, weights, labels, orders)
+        self.assertEqual(scores[0], 9)
+        self.assertEqual(scores, [hit_score(direct(seen, q), weights) for q in orders])
 
 
 if __name__ == "__main__":
