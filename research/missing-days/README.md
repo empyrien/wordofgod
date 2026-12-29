@@ -82,10 +82,10 @@ The catalogue places it in the Isfahan period, 1846–47. It is probably later. 
 
 ## Rerun
 
-Python 3.9 or later, no packages. `COLLECTION` is the pinned Partial Inventory folder described in the [source guide](../partial-inventory/README.md). Typed volumes can be added after it for `find.py`.
+Python 3.9 or later, no packages. `COLLECTION` is the pinned Partial Inventory folder described in the [source guide](../partial-inventory/README.md). Typed volumes can be added after it for `find.py`. *Added 18 December 2026:* [`candidates.csv`](candidates.csv) was made with ten, in this order: INBA 29, 3, 62, 69, 53, 67, 82, 86, 91 and 1 (its part of the Book of Five Modes), as listed in an [earlier coverage table](../ya-source/coverage.csv). Four of them have a fixed phrase: INBA 29, 3, 82 and 1. Without them the file has only the texts of the collection.
 
 ```sh
-python3 find.py COLLECTION
+python3 find.py COLLECTION TYPED_VOLUMES
 python3 likeness.py COLLECTION
 python3 after.py COLLECTION
 python3 oceans.py COLLECTION

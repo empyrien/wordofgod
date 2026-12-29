@@ -15,7 +15,8 @@ sys.path.insert(0, str(ROOT / "counted-words"))
 sys.path.insert(0, str(ROOT / "article-rule"))
 import inventory
 from figures import value
-from run import numbers, number_word, seen_places, tabled, WINDOW, SHIFTS
+import run as article_run
+from run import numbers, number_word, tabled, WINDOW, SHIFTS
 
 K = inventory.normalize
 SHADDA = "ّ"
@@ -129,6 +130,11 @@ def named(row):
         elif (b.startswith("مضاعف") or b.startswith("مكرر")) and near & LETTER_NAMES:
             hits.append((i, w))
     return [(i, w, " ".join(words[max(0, i - 15):i + 16])) for i, w in hits]
+
+
+def seen_places():
+    # Changed on 18 December 2026: read from ../article-rule/seen-places.csv. See the addendum in protocol.md.
+    return article_run.seen_places("doubled-letters")
 
 
 def main(folder):

@@ -12,7 +12,6 @@ import inventory
 from figures import tokens, value
 
 WINDOW, SHIFTS = 10, [d for d in range(-15, 16) if d]
-LINK = re.compile(r"id=(B[BH]\d{5})(?:&|&amp;)paragraph=(\d+)")
 
 # The number words, fixed before the run. Normalised spelling (آأإ → ا, ی → ي, ک → ك).
 UNITS = {1: "واحد واحدة واحده احد احدي", 2: "اثنان اثنين اثنتين اثنتان اثني اثنا اثنتا",
@@ -112,12 +111,16 @@ def candidates(window, skip):
             yield token, stem, bare, bare + value("ال")
 
 
-def seen_places():
-    out = set()
-    for path in ROOT.rglob("*"):
-        if path.suffix in (".md", ".csv") and HERE not in path.parents:
-            out |= {(p, int(k)) for p, k in LINK.findall(path.read_text(encoding="utf-8", errors="ignore"))}
-    return out
+# Changed on 18 December 2026: the list is read from a file. Before, it was collected from whatever the repository
+# held at the moment of the run, and so it grew with every new study. See the addendum in protocol.md.
+SEEN_FROM = ["article-rule", "doubled-letters", "doubled-letters stage 2"]
+
+
+def seen_places(search="article-rule"):
+    """Places that earlier studies had cited when the named search was run. Each later list contains the one before."""
+    upto = SEEN_FROM[:SEEN_FROM.index(search) + 1]
+    with open(HERE / "seen-places.csv", encoding="utf-8") as f:
+        return {(r["pin"], int(r["paragraph"])) for r in csv.DictReader(f) if r["seen_from"] in upto}
 
 
 def tabled(pin, k):

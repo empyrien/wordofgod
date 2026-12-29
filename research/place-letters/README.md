@@ -114,4 +114,4 @@ python3 explained.py COLLECTION
 python3 show.py COLLECTION BB
 ```
 
-[`recipients.csv`](recipients.csv) and [`same-text.csv`](same-text.csv) list every case of the two tests, [`beside.csv`](beside.csv) the towns written next to their letter, and [`explained.csv`](explained.csv) the places read for explanations. [`frozen.sha256`](frozen.sha256) has the hashes from before the scoring. The protocol has grown by its addendum since.
+[`recipients.csv`](recipients.csv) and [`same-text.csv`](same-text.csv) list every case of the two tests, [`beside.csv`](beside.csv) the towns written next to their letter, and [`explained.csv`](explained.csv) the places read for explanations. [`frozen.sha256`](frozen.sha256) has the hashes from before the scoring. The protocol has grown by its addendum since. On 18 December 2026 `after.py` was changed to list letters with equal counts in alphabetical order, so that [`after.json`](after.json) comes out the same each time. No value changed.

@@ -151,6 +151,8 @@
 <li><strong>Model readers.</strong> Both readers and the investigator are the same model, Claude Opus 5.5. No person has checked the readings.</li>
 <li><strong>Typed texts only.</strong> No manuscript was opened for this study.</li>
 </ul>
+<h2>Correction of 18 December 2026</h2>
+<p>Until this date the script collected the “places cited before” from whatever the repository held when it was run. Each new study made that list longer, and the first two columns of the table could no longer be reproduced: a rerun gave 550, 341, 140 and 70 windows in place of 556, 353, 134 and 58. The votes did not change. The original list has been recovered from the repository’s history and saved as <a href="../seen-places.csv"><code>seen-places.csv</code></a>, and the scripts now read that file. All numbers on this page come out again exactly, and no conclusion is affected. The <a href="../protocol/">protocol’s addendum</a> tells how the list was recovered and checked.</p>
 <h2>What to check next</h2>
 <ol>
 <li>A manuscript of BB00005 ¶1151 for «من غير ان تحسبن الالف واللام», and of ¶1150 for “eleven degrees”.</li>
@@ -163,6 +165,6 @@
 python3 stage2.py COLLECTION
 python3 statements.py COLLECTION
 </code></pre>
-<p><code>run.py</code> writes <a href="../result.json"><code>result.json</code></a> and <a href="../votes.csv"><code>votes.csv</code></a>. <code>stage2.py</code> writes <a href="../stage2-votes.csv"><code>stage2-votes.csv</code></a> and the readers’ sheet <a href="../stage2-items.txt"><code>stage2-items.txt</code></a>. The readers’ answers are in <a href="../readings/"><code>readings.md</code></a> and their totals in <a href="../readings.json"><code>readings.json</code></a>.</p>
+<p><code>run.py</code> writes <a href="../result.json"><code>result.json</code></a> and <a href="../votes.csv"><code>votes.csv</code></a>. <code>stage2.py</code> writes <a href="../stage2-votes.csv"><code>stage2-votes.csv</code></a> and the readers’ sheet <a href="../stage2-items.txt"><code>stage2-items.txt</code></a>. The readers’ answers are in <a href="../readings/"><code>readings.md</code></a> and their totals in <a href="../readings.json"><code>readings.json</code></a>. <a href="../seen-places.csv"><code>seen-places.csv</code></a> is the list of places cited before. <a href="../recover_seen.py"><code>recover_seen.py</code></a> built it from exports of two commits and is not needed for a rerun.</p>
 </main>
 <footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
