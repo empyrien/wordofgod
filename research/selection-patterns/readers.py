@@ -8,11 +8,13 @@ from pathlib import Path
 from sample_texts import table, tag
 
 STAGES = {
+    "Joins": ("placement",),
     "Cuts": ("choices", "fourth"),
     "Removed": ("removed",),
     "Opening": ("openinga", "openingb", "five", "rearranged"),
     "Next": (
         "furthershort",
+        "prefixshort",
         "carriedshort",
         "columnshort",
         "ownshort",
@@ -32,6 +34,7 @@ STAGES = {
     ),
     "Long": (
         "furtherlong",
+        "prefixlong",
         "carriedlong",
         "columnlong",
         "ownlong",
@@ -79,7 +82,14 @@ Use two independent judgments per passage at each length. Record all readings, i
 uncertainty and disagreement. A top grade from both readers requires a separate comparison
 of the meanings, verification against the originals and inspection of the cuts. A passage
 that occurs in several trials is printed once per panel and stage and has several key rows.
-This material uses the public Partial Inventory. Keep working excerpts local.
+For a small first panel, start with Joins. It contains 32 distinct passages in eight packets
+per panel. After standalone assessments are returned, a separate pair of readers can compare
+the texts in Relations. The Context packets compare the longer examples against their originals,
+with eight everyday checks. Those two folders use categories of meaning, not fluency scores.
+A reader must not see multiple versions of the same underlying passage.
+
+This material uses the public Partial Inventory and explicitly invented calibration exercises.
+Keep working excerpts local.
 """
 
 
@@ -89,10 +99,63 @@ def save(f, rows):
         w.writerows(rows)
 
 
+COMPARE = """# Two readings
+
+Read A as written, then compare B. Both may be shortened. They can open or close in the
+middle of a sentence. Do not repair a broken phrase by supplying words from B.
+Indicate the most important change when going from B to A.
+
+* 0 means a break inside A that prevents a coherent reading.
+* 1 means the same claim or an abridgment with the same relationships.
+* 2 means losing a restriction, condition, negation or reference changes the scope or force.
+* 3 means a specific new intelligible relationship between surviving words, such as a
+  different object for a verb. Simple generalization or reversal goes under 2.
+
+These are categories. They do not express a preference. Quote the decisive join and
+explain both readings briefly. Note uncertainties. Leave a case blank if outside your
+expertise. Do not attribute these exercises to an author or quote them as scripture.
+Return the UTF-8 CSV to the organizer.
+"""
+
+
+def comparisons(data, packets, dest, master):
+    for study, label in (("meaning", "Context"), ("relations", "Relations")):
+        rows = table(data, study + "-cases")
+        texts = {r["id"]: r for r in table(packets, study + "-local")}
+        assert len(rows) == len(texts)
+        for panel in (1, 2):
+            name = f"{label}-{panel}"
+            folder = dest / "Readers" / name
+            folder.mkdir(parents=True)
+            (folder / "Instructions.md").write_text(COMPARE, encoding="utf8")
+            sets = defaultdict(list)
+            for row in rows:
+                doc = texts[row["id"]]
+                a, b = doc["shorter"], doc["reference"]
+                assert a[0] not in "=+-@\t\r\n" and b[0] not in "=+-@\t\r\n"
+                assert tag(a) == row.get("reading", row.get("selected_sha256"))
+                assert tag(b) == row.get("context", row.get("comparison_sha256"))
+                token = "R" + tag(name + "/" + row["id"])[:10]
+                file = f"{int(row['pile']):02}.csv"
+                sets[file].append((token, a, b, "", "", ""))
+                master.append((name, file, token, study, row["item"], row["id"], tag(a + "\n" + b)))
+            for file, group in sets.items():
+                save(
+                    folder / file,
+                    [["card", "A", "B", "class", "evidence", "notes"], *sorted(group)],
+                )
+                with (folder / file).open(encoding="utf-8-sig") as stream:
+                    assert [tuple(z.values()) for z in csv.DictReader(stream)] == sorted(group)
+        print(label, len(rows), "comparisons in", len(sets), "packets per panel")
+
+
 def generate(data, packets, dest):
     dest.mkdir(parents=True, exist_ok=False)
     (dest / "Organizer.md").write_text(ADMIN, encoding="utf-8")
     master = [["panel", "file", "card", "study", "item", "original_id", "sha256"]]
+    covered = [s for group in STAGES.values() for s in group]
+    assert len(set(covered)) == len(covered)
+    assert {p.name.removesuffix("-key.csv") for p in data.glob("*-key.csv")} <= set(covered)
     for stage, studies in STAGES.items():
         by = defaultdict(list)
         for study in studies:
@@ -131,6 +194,7 @@ def generate(data, packets, dest):
                 ident = "R" + tag(name + "/anon/" + s)[:10]
                 assert ident not in expected
                 expected[ident] = s
+                assert not pins & sources[j], "A reader would see two versions of one work"
                 batches[j].append((ident, s))
                 sources[j].update(pins)
                 filename = f"{j + 1:02}.csv"
@@ -155,6 +219,7 @@ def generate(data, packets, dest):
                         actual[row["card"]] = row["passage"]
             assert actual == expected and len(actual) == len(by)
         print(stage, len(by), "readings in", n, "packets per panel")
+    comparisons(data, packets, dest, master)
     save(dest / "organizer-only.csv", master)
 
 

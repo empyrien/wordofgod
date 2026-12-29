@@ -24,6 +24,8 @@ from near import nearest
 from rearranged import exchange
 from seven import variations, route as extend_seven
 from witness import locate
+from placements import variants as locations
+from meaning import CALIBRATE
 from fourth import retained
 from uncertainty import estimate, event, convolution
 from math import gcd
@@ -353,6 +355,34 @@ class TestReadings(unittest.TestCase):
             )
             self.assertEqual(extend_seven(9, spans, 0, 98)[0], "target exhausted")
             self.assertEqual(extend_seven(9, spans[:-1], 0, 100)[0], "source exhausted")
+
+    def test_placement_window(self):
+        for width in (2, 3, 5):
+            pos = tuple(
+                i
+                for i in range(1, 77)
+                if i != 6 and i != 26 and not 45 <= i < 45 + width and i != 66
+            )
+            choices = list(locations(pos))
+            self.assertEqual(len(choices), 10 - width)
+            self.assertEqual(sum(trial == pos for _, _, _, trial in choices), 1)
+            for start, skip, ref, trial in choices:
+                self.assertEqual(len(trial), len(pos))
+                self.assertEqual(len(skip), width)
+                self.assertEqual(skip[0], 38 + start)
+                self.assertGreaterEqual(skip[0], 44)
+                self.assertLessEqual(skip[-1], 52)
+                self.assertEqual(set(trial) | set(skip), set(ref))
+                self.assertFalse({6, 26, 66} & set(ref))
+                self.assertEqual(set(trial) - set(range(44, 53)), set(pos) - set(range(44, 53)))
+
+    def test_calibration(self):
+        self.assertEqual(Counter(c for c, _, _ in CALIBRATE), {i: 2 for i in range(4)})
+        for _, base, abridged in CALIBRATE:
+            it = iter(base.split())
+            self.assertLess(len(abridged.split()), len(base.split()))
+            for word in abridged.split():
+                self.assertIn(word, it)
 
     def test_constant_order(self):
         must, jobs, seen = design(
