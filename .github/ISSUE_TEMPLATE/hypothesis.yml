@@ -1,19 +1,26 @@
 name: Propose a hypothesis
-description: Describe a reading rule and how to test the result, even if the words are unknown.
+description: Explain how to obtain Arabic or Persian and test what it says, without assuming a message.
 title: "[Hypothesis] "
 body:
   - type: textarea
     id: source
     attributes:
       label: What passage or object are you studying?
-      description: Give the author, original language, edition and passage or folio. For a cross-author cipher, identify both the passage supplying the key and the passage to decode.
+      description: Give the author, language, edition and location. If one text supplies instructions for reading another, identify both.
     validations:
       required: true
   - type: textarea
     id: procedure
     attributes:
-      label: What will this procedure produce?
-      description: Give the units, order, choices, start and stopping point. For new text, leave the words and meaning open. How will you extract Arabic or Persian and assess the joins and continuation without an answer key? A known-word prediction can only calibrate this search. See READING.md.
+      label: How will you select and order the text?
+      description: Give the units, choices, start and stopping point. Explain the role of any numbers. A numerical pattern alone cannot establish a reading.
+    validations:
+      required: true
+  - type: textarea
+    id: language
+    attributes:
+      label: What can readers assess with the counts and scores hidden?
+      description: Describe the Arabic or Persian sequence they will receive and how to judge grammar, connected meaning and continuation. Leave the wording and subject open. See READING.md.
     validations:
       required: true
   - type: textarea

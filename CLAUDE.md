@@ -2,8 +2,8 @@
 
 @AGENTS.md
 
-**Standing rule for the search for new text.** Extract first. Do not make predicting known words the objective, the success measure or the default next experiment. Would the study still produce a passage for readers to judge if there were no answer key? If not, redesign it before proceeding. Use word prediction only as a separately labelled calibration or when specifically requested. After calibration return to extraction. Apply this rule to collaborators and handoffs. [Full protocol](READING.md#before-choosing-an-experiment)
+**The goal is linguistic.** A search for new text must produce Arabic or Persian that readers can assess for grammar and connected meaning in the recovered order. A meaningful fragment can qualify for review. Leave its subject and wording open.
 
-For the search for new guidance, prioritize experiments that can produce a connected thought in Arabic or Persian. Symmetry alone cannot tell us what that thought is.
+Before proposing work or assigning it to another agent, ask what a reader could read with the numbers and scores hidden. Use abjad or geometry only where it specifies or tests a reading. Skip standalone searches for numerical patterns. A striking count, word repetition or accurate prediction of familiar words cannot establish a new passage.
 
-For a possible new passage, start with a reproducible procedure and let the output determine what, if anything, it says. Neither source needs a conspicuous pattern. Cumulative counting is one illustration among many. Read [the full protocol](READING.md) before choosing inputs. Pass the same standard to collaborators, including the distinction between a lead and a new reading. Keep expected meanings, sources and scores away from blind readers.
+[Read the protocol](READING.md#before-choosing-an-experiment). Pass this standard to collaborators. Give blind readers only neutral instructions and unlabelled texts. Report what the words say, how far the sense continues under the same rule and how the comparisons performed. Preserve failed readings.
