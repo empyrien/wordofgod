@@ -19,6 +19,11 @@ from variants import openings, revise
 from birdsong import decisions
 from phase import stats as phase_stats, unique as one_cut
 from nineteen import closure
+from anchored import selection, swap, endings
+from near import nearest
+from rearranged import exchange
+from seven import variations, route as extend_seven
+from witness import locate
 from fourth import retained
 from uncertainty import estimate, event, convolution
 from math import gcd
@@ -287,6 +292,67 @@ class TestReadings(unittest.TestCase):
             convolution([Counter({(1, 1): 2, (0, 1): 1}), Counter({(1, 0): 3})]),
             Counter({(2, 1): 6, (1, 1): 3}),
         )
+
+    def test_location_and_word_division(self):
+        self.assertEqual(list(endings("الذينهم و الذين هم".split())), [(0, 1), (3, 2)])
+        self.assertEqual(list(endings(["هم", "الذين"])), [])
+        initial = [2, 836, 9]
+        other, k, w = swap(initial, 1, 1)
+        self.assertEqual((other, k, w), ([2, 791, 45, 9], 2, 2))
+        self.assertEqual(swap(other, k, w), (initial, 1, 1))
+        self.assertEqual(locate(initial, [836, 9]), 1)
+        with self.assertRaises(ValueError):
+            locate(initial, [8])
+        with self.assertRaises(ValueError):
+            locate(initial * 2, [2])
+
+    def test_single_interval(self):
+        # One solution per block with 7, 4 and 8 units of 209.
+        seq = [1] * 57
+        for j, val in [(5, 1463), (25, 836), (45, 1672)]:
+            seq[j] = val
+        self.assertEqual(
+            selection(seq, 26, 1), ("hit", [(5, 6, 1463), (6, 7, 836), (7, 8, 1672)], 209, 1)
+        )
+        self.assertEqual(selection(seq, 27, 1)[0], "other")
+        self.assertEqual(selection(seq[:-1], 26, 1)[0], "short")
+        seq[45] += 10
+        self.assertEqual(selection(seq, 26, 1)[0], "no-third")
+        self.assertEqual(nearest(seq[-19:], 1672)[0], (10, 8, 8, 1682))
+        seq[45] = 0
+        self.assertEqual(selection(seq, 26, 1)[0], "unknown")
+
+    def test_inner_intervals(self):
+        # Two incidental hits for the target are not a unique answer.
+        seq = [1] * 57
+        for j, val in [(5, 1463), (25, 836), (45, 1672), (48, 1672)]:
+            seq[j] = val
+        self.assertEqual(selection(seq, 26, 1)[0], "no-third")
+        order = nearest(seq[-19:], 1672)
+        self.assertEqual(len(order), 45)
+        self.assertEqual(order[:2], [(0, 8, 8, 1672), (0, 11, 11, 1672)])
+        self.assertEqual(nearest([1] * 19, 9)[0], (0, 6, 14, 9))
+        with self.assertRaises(ValueError):
+            nearest([1] * 18, 9)
+
+    def test_comparison_signs(self):
+        self.assertEqual(
+            exchange([Fraction(1, 2), Fraction(1, 2), Fraction(0)]), ["1/3", 0, 2, 8, 0.25]
+        )
+        self.assertEqual(exchange([Fraction(1, 2), -Fraction(1, 2)]), ["0", 1, 2, 4, 0.75])
+
+    def test_all_sevens(self):
+        first, both = variations()
+        self.assertEqual((len(first), len(set(both))), (3, 18))
+        for gaps in both:
+            before = ((5, 3), (7, 7), (2, 7))
+            spans = before + tuple((n, 7) for n in gaps)
+            status, pos = extend_seven(9, spans, 10, 99)
+            self.assertEqual(
+                (status, len(pos), pos[16], pos[37], pos[-1]), ("available", 59, 41, 71, 109)
+            )
+            self.assertEqual(extend_seven(9, spans, 0, 98)[0], "target exhausted")
+            self.assertEqual(extend_seven(9, spans[:-1], 0, 100)[0], "source exhausted")
 
     def test_constant_order(self):
         must, jobs, seen = design(
