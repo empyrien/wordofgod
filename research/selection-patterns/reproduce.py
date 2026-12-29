@@ -59,6 +59,7 @@ def run(raw, destination):
     job("five_sample", raw, out, private)
     job("edits", raw, out, private, "F")
     job("lengths", raw, out)
+    job("prefix", raw, out, private)
     job("rearranged", raw, out, private)
     job("rearranged", "choose", out)
     job("rearranged", "extend", raw, out, private)

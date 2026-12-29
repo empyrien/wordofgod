@@ -114,7 +114,7 @@ def follow(raw, out, private, measured, inventory, prefix="", stage_prefix="furt
         j = int(spec["paragraph"])
         k = int(spec["first"]) - 1
         size = len(pairs(spec["pattern"]))
-        assert size in (3, 5)
+        assert size in (3, 4, 5)
         visible = 38 if size == 3 else 60
         assert (0 if j == 1 else ends[j - 2]) <= k and k + size <= ends[j - 1]
         counts = tuple(measured[w] for w in stream[k : min(k + size + 6, ends[j - 1])])
