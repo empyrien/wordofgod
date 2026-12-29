@@ -85,8 +85,11 @@ that occurs in several trials is printed once per panel and stage and has severa
 For a small first panel, start with Joins. It contains 32 distinct passages in eight packets
 per panel. After standalone assessments are returned, a separate pair of readers can compare
 the texts in Relations. The Context packets compare the longer examples against their originals,
-with eight everyday checks. Those two folders use categories of meaning, not fluency scores.
-A reader must not see multiple versions of the same underlying passage.
+with eight everyday checks. Those two folders use categories of meaning. All the other folders
+use fluency scores. The Close packets contain one Arabic passage each for a more demanding
+check. They include separate editions of the same passage. Do not distribute the enclosing
+folder or category names. A reader must not see multiple versions of the same underlying
+passage. The neutral repeat duplicates the earlier sheets and does not require extra cards.
 
 This material uses the public Partial Inventory and explicitly invented calibration exercises.
 Keep working excerpts local.
@@ -147,6 +150,42 @@ def comparisons(data, packets, dest, master):
                 with (folder / file).open(encoding="utf-8-sig") as stream:
                     assert [tuple(z.values()) for z in csv.DictReader(stream)] == sorted(group)
         print(label, len(rows), "comparisons in", len(sets), "packets per panel")
+
+
+CLOSE = (
+    NOTE
+    + """
+Check pronoun reference, agreement, conjunctions and the complements each verb needs.
+Distinguish defensible ellipsis or personification from a forced repair. If the passage is
+familiar, read it once more and mark anything you supplied from memory.
+"""
+)
+
+
+def close_readings(data, packets, dest, master):
+    rows = table(data, "collation-cases")
+    text = {r["id"]: r["text"] for r in table(packets, "collation-local")}
+    assert len(rows) == len(set(text.values())) == 12
+    for panel in (1, 2):
+        name = f"Close-{panel}"
+        folder = dest / "Readers" / name
+        folder.mkdir(parents=True)
+        (folder / "Instructions.md").write_text(CLOSE, encoding="utf8")
+        for j, row in enumerate(sorted(rows, key=lambda z: tag(name + "/" + z["id"])), 1):
+            ident = row["id"]
+            passage = text[ident]
+            assert tag(passage) == row["sha256"] and passage[0] not in "=+-@\t\r\n"
+            code = "C" + tag(name + "/" + ident)[:10]
+            file = f"{j:02}.csv"
+            entry = [code, passage, "", "", "", "", ""]
+            save(
+                folder / file,
+                [["card", "passage", "score", "sense", "evidence", "recognized", "notes"], entry],
+            )
+            with (folder / file).open(encoding="utf-8-sig") as stream:
+                assert [list(z.values()) for z in csv.DictReader(stream)] == [entry]
+            master.append((name, file, code, "collation", "R05-03", ident, tag(passage)))
+    print("Close", len(rows), "separate readings per panel")
 
 
 def generate(data, packets, dest):
@@ -220,6 +259,7 @@ def generate(data, packets, dest):
             assert actual == expected and len(actual) == len(by)
         print(stage, len(by), "readings in", n, "packets per panel")
     comparisons(data, packets, dest, master)
+    close_readings(data, packets, dest, master)
     save(dest / "organizer-only.csv", master)
 
 
