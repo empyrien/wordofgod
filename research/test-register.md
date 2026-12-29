@@ -12595,3 +12595,169 @@ Short readings at written, grammatical and numerical locations. Source order and
 - **Little advantage over other orders of the same words.** The immediate cuts often beat a one-word shift. Much of that difference was present regardless of order. All groups came from Arabic texts of the Báb.
 - **Statistical significance** · Exploratory comparison of eight records. Twelve of sixteen opening groups beat the shift. In the extension only three records surpassed the immediate pieces’ own mean over 24 orders. Three tied and two fell below.
 - **Previously known?** Reserved check specified after inspecting the opening comparison.. Codex and Claude sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+## Can numbers distinguish a readable edit from other orders?
+
+Numbers were matched to positions chosen for meaning. We also measured what changes when the next words are chosen only by the numbers. These are exploratory edits of Arabic and Persian, including comparison texts.
+
+### [Are readable three-span edits unusually easy to match in consecutive words of the Báb?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#isolate-the-readable-choices)
+
+- **Many exact fits, little separation.** Each source word supplies a skip by small count and a length by written letters. The order was fixed using Arabic and Persian text before numerical lookup.
+- **Statistical significance** · The combined test was primary. The smaller first-sample result did not repeat.. 63 of 88 approved edits matched against 60 of their paired alternatives. Across all other orders the difference was 4.78 points, p = .302. Sample A gave .044 and B gave .865.
+- **Previously known?** The reader proposed gaps and widths. The experiment uses one interpretation of the small count.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does one location imply the order itself is unique?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#what-happened-across-the-sample)
+
+- **No accepted match had a unique order.** The same gaps and the same widths can fit many orders. A single location for one order does not rule out others.
+- **Statistical significance** · Exact census within the tested inventory.. 27 of 88 readable edits matched one location. None of the 63 with a match was the sole supported order.
+- **Previously known?** Separate the number of places from the number of supported arrangements.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can the next consecutive words of the Báb carry forward an approved edited opening?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#let-the-numbers-choose-the-next-words)
+
+- **One readable extension, none through six steps.** A fixed draw chose a reading and address per eligible paragraph. Two exhausted sources remained stops.
+- **Statistical significance** · The whole selection had to earn two top grades at each length.. 26 drawn paragraphs. One of 24 available passed after three steps, zero after six. Appending prose passed 19 of 24 at both lengths.
+- **Previously known?** Planned independently of which topic or words might emerge.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does taking the best of all matching addresses reveal a sustained continuation?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#what-if-the-draw-missed-the-best-source)
+
+- **Even the best score was ordinary.** The scores used attested word pairs and triples across new joins. Each control repeated the whole search.
+- **Statistical significance** · One-sided p = .3061 for the maximum, .7939 for the average best result by target.. 215 of 230 locations could continue. The maximum was 6 of 9. Four leaders failed to receive joint top grades at either length.
+- **Previously known?** Separate follow-up after the fixed address draw.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the order of seven-letter words in the Book of Thirty Prayers single out the Persian reading?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/seven.md#does-the-order-matter)
+
+- **Three orders work briefly.** A 17-word edit followed by 21 selected words moves toward service and guiding others. The next selection loses a rejection of contention.
+- **Statistical significance** · Complete enumeration within groups of three. Selected example.. All 3 short orders passed the fresh review. None of 18 longer orders passed. The first 38 words do not identify one order.
+- **Previously known?** The run was noticed in a selected match. The manuscript and other divisions are documented.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can the same words of the prayer furnish readings in four additional paragraphs?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/seven.md)
+
+- **No transfer.** The same steps were applied to four more passages in the target work at the two original lengths.
+- **Statistical significance** · Small within-work comparison.. The four numerical selections each missed both lengths. Their continuous comparisons passed at both.
+- **Previously known?** Supplementary test chosen after seeing the original Persian reading.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Will five complete ordered skips and widths from a second editorial exercise occur in the source?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#ask-for-a-longer-exact-match)
+
+- **No five-part edit matched.** Sixteen further Arabic and Persian paragraphs yielded 64 proposed readings. Of these, 33 received two top grades.
+- **Statistical significance** · Descriptive coverage at all lengths.. At four steps one edit and three alternatives matched. None of 64 orders on either side matched through five.
+- **Previously known?** Different targets and a longer specification. No shortened prefix counted as a five-step success.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do all four-step matches let the numbers write a better ending?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/prefix.md)
+
+- **The date repeats a preposition.** The most promising used two instances of the same preposition in the Báb’s sermon. Both are visible in the scan. The second gives a different fifth span from the editor’s.
+- **Statistical significance** · Five locations, two sharing a target.. No location passed either length, against five continuous comparisons at both. One near miss differed by a single count.
+- **Previously known?** Exploratory check on all four-step locations, including comparison orders.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the orders selected by five consecutive source words read better than equally close unsupported orders?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/rearranged.md#from-an-edit-to-another-order)
+
+- **One of ninety on each side.** The comparisons preserved the number of retained positions and the number of joins shared with the parent edit.
+- **Statistical significance** · The descriptive exchange of whole targets gave an upper-tail fraction of .75.. 90 matches in 205,936 alternatives. In 14 targets one supported and one unsupported order passed. Eleven continuous and zero scrambled controls passed.
+- **Previously known?** After seeing the counts we fixed the selection and pairing procedure before reading the resulting passages.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the one supported order that mentions Jacob sustain its reading?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/rearranged.md#the-name-jacob)
+
+- **The shorter reading relied on an absent preposition.** The order carries an allusion to Exodus. In the original a preposition attached to Abraham covers Jacob too. The selection loses it.
+- **Statistical significance** · Single selected reading with controls. Prior biblical parallel identified by Stephen Lambden.. Both first assessments accepted 24 and 42 words. Both gave 2 at 54. Reordering later instructions passed both extensions.
+- **Previously known?** The Tablet to Khalíl had appeared in previous research. This is a separate selection exercise.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does a repeat in neutral directories retain the same readable five-span orders?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/rearranged.md#repeat-in-neutral-folders)
+
+- **The sole numerical pass lost agreement.** Two earlier calls had noticed a stage label. Every prompt was repeated unchanged in a fresh neutral folder. The passage about Jacob divided the new readers over the missing preposition.
+- **Statistical significance** · A same-model stability check. A difference cannot be attributed to the directory alone.. 43 of 416 grades and one of 208 joint decisions changed. The numerical side went from one of 90 to none. One comparison and eleven uninterrupted controls passed again.
+- **Previously known?** The first readings still determine which continuation was tested.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can a word boundary move the denial outside an otherwise identical numerical selection?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/rearranged.md#an-edition-changes-the-force-of-the-sentence)
+
+- **The two counts differ at the fifth span.** The Library combines two inventory words. The word with the negative particle moves from 46 to 45. Both witnesses contain it.
+- **Statistical significance** · Direct comparison of positions with the printed and manuscript forms checked. Strict model grading was poorly calibrated here.. No strict pass in six selected texts. Only one of six intact excerpts passed the same test. Two objections involve wording already in the source.
+- **Previously known?** Check criticisms against uncut prose before assigning them to an edit.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the row and column of a middle count in rows of nine reproduce the editorial choices?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/openings.md#a-different-numerical-convention)
+
+- **No complete editorial match.** The row gives length and the column gives skip. These roles are a conjecture prompted by a numerical example.
+- **Statistical significance** · Exact census for this convention only.. Zero of 191 three-part and zero of 64 five-part edits. One three-part comparison matched.
+- **Previously known?** A distinct use of the Báb’s illustrated counting methods.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can a running sum modulo nineteen govern the switch between omitting and keeping words?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/routes.md#a-rule-inferred-from-the-actual-cuts)
+
+- **Many tables fit the sole readable example.** All 38 decisions were checked for contradictions. The least active completion was applied beyond the chosen opening and to separate paragraphs.
+- **Statistical significance** · Refitting and choosing the best support on each trial gave p = .7175.. Two of 191 proposals and two alternatives fit some table. Only one readable edit fit, with 131,072 completions. No complete success in 16 further paragraphs.
+- **Previously known?** The compatibility test covers all possible tables. Only the stated completion was read forward.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do two parts of a paragraph put meaningful words at parallel or reflected positions?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/routes.md#folding-a-paragraph)
+
+- **Individual correspondences did not become longer readings.** For the second Tablet Claude chose three words in only the first half. The other positions were fixed by the first study.
+- **Statistical significance** · Exploratory local-shift fraction .03254 for individual coincidences across the first 16 paragraphs. No correction across hypotheses.. No complete triple in 74 exercises. One of 16 parallel selections in the second Tablet passed, as did its scrambled words. None of 15 extensions passed.
+- **Previously known?** Adapted from Claude’s Arabic design. The individual matches cannot establish language.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can the combined letter count in each pair of Persian words locate the next pair?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/persian.md)
+
+- **No continuous reading at either length.** Ten paired sets compared self-derived and borrowed gaps with shuffled and unbroken words.
+- **Statistical significance** · Exchanging whole pairs on the partial grades gave .3125, including ties.. Zero of 20 selected and zero of 20 borrowed sequences passed at either length. Seventeen unbroken excerpts passed both.
+- **Previously known?** Adapted from Claude’s Persian proposal. Separate from the 32 editorial paragraphs.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can consecutive initial and final letters supply the jumps of earlier readings?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/routes.md#two-outer-letters-at-a-time)
+
+- **Both directions match some jumps without sustained language.** The first and last letters supply two unreduced values. A one-letter word supplies the same value twice.
+- **Statistical significance** · Exact positions and fresh reading of extensions.. Of 96 openings, 16 or 17 matched depending on direction, versus 20 or 17 alternatives. No continuation in 13 displayed cases passed after six or twelve more words.
+- **Previously known?** Separate use of the two edges of the written word.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can the earlier fifty abridgments of the Most Holy Book continue by the same small counts and lengths?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/routes.md#the-earlier-fifty-exercises)
+
+- **The paragraph runs out.** Eight opening edits were expressible. The match has to stay inside the original paragraph.
+- **Statistical significance** · A stop for lack of space makes no claim about readability.. Five edits had 56 matching locations. None had room for six more steps in the same target.
+- **Previously known?** Keep the earlier 52-word task and all of its bounds.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Will uniquely divisible intervals in the middle nine of each nineteen words reveal sustained readings?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/birds.md#how-the-example-arose)
+
+- **One example survived three blocks, as did its shift.** Three disjoint blocks retain their five words at either end. In reverse, no editorial choice had all three gaps divisible by nineteen.
+- **Statistical significance** · Selected groups. The comparison across records did not favor the numerical cuts.. 529 groups qualified. One of twelve passed at both lengths, and so did a one-position shift. The original joins scored better in 178 records and worse in 209, with 67 ties.
+- **Previously known?** The procedure is ours. No text is taken as ordering these removals.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the fourth block of the address to the birds continue the divisor 209?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/numbers.md#what-the-next-block-tests)
+
+- **Four exact multiples followed by a stop.** The first three are 7, 4 and 8 units and total nineteen. The fourth is 9 units, but the cut loses the addressee.
+- **Statistical significance** · The common divisor and total were noticed after selection. A narrow reallocation rate is not a discovery probability.. The fourth sum is 1,881 across the paragraph boundary. Three of 57 Arabic fourth cuts were divisible by 209. The fifth block gives two choices under nineteen and none under 209.
+- **Previously known?** Follow-up on one chosen address. The next arithmetic was specified separately.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does a target of nineteen units determined by the first two amounts identify further passages?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/numbers.md#can-it-identify-another-passage)
+
+- **Some totals recur under a looser condition.** The extra condition can choose one cut even when other multiples of nineteen remain. The original stricter form did not recur among these hits.
+- **Statistical significance** · Among Bahá’u’lláh’s other starts the raw comparison gave .0777 and the six-panel adjustment .4662.. Nine of 342 positive targets had the required third amount. Three of eleven displayed readings across authors passed at both lengths. Nine continuous controls did so.
+- **Previously known?** The total was specified after the discovery example.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Do the four coefficients recur at any starting word in other records?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/numbers.md#move-the-starting-point)
+
+- **No second sequence in the full scan.** A looser common-unit condition gave eleven overlapping starts. All crossed a paragraph boundary.
+- **Statistical significance** · The starts share words. Counts are descriptive.. No other 7, 4, 8, 9 sequence among 5,258,036 overlapping starts. One of five readings at distinct works from the broader condition passed both stages versus two earlier shifts.
+- **Previously known?** Discovery family excluded. Coefficients and scale were noticed after seeing the song.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Can a shared expression worth 836 ending at word 26 identify a third address?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/anchored.md#free-the-opening-keep-the-end-point)
+
+- **Two starting examples only.** Both retained 49 words and had the relative expression in the same place. Two new numerical misses were examined without changing their spelling.
+- **Statistical significance** · Search conditioned on the two observations. Overlapping windows.. No additional exact third interval at 907 eligible windows or across 8,236 trials allowing endings from 25 through 33.
+- **Previously known?** A match required the expression and the numerical conditions together.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Is the full window of a near match in Gems present at the same junction in two copies?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/anchored.md#two-copies-of-gems-of-divine-mysteries)
+
+- **The witnesses differ at that location.** INBA 66 connects two landmarks directly where the inventory contains 248 intervening words. INBA 46 includes the disputed preposition.
+- **Statistical significance** · Visual collation and normalized landmarks. No priority or chronology claimed.. The first landmark ends at inventory word 8,227 and the next starts at 8,476. Library and inventory agree on the surrounding 379 normalized words.
+- **Previously known?** Local absence cannot establish why the copies differ, or whether the text occurs elsewhere.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Could the words removed by the arithmetic be the reading?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/pieces.md)
+
+- **A phrase about knowledge with no unique next step.** One of eleven short selections passed. A shifted and a reversed comparison also passed. No next set was specified uniquely.
+- **Statistical significance** · Exploratory check including the unsuccessful six-block start.. The original six-block requirement left zero out of 7,129 starts. At 13 further long routes one short selection passed and none reached the end, versus nine continuous controls at both lengths.
+- **Previously known?** A broader five-block search retained all routes, including two reaching six blocks through a larger divisor.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [When a shorter passage reads well, did the remaining words acquire a new grammatical relationship?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/meaning.md)
+
+- **Changed relations also arose in controls.** The Persian example already changed the object of seeing in the editorial opening. The birds example changed the object of rejoicing.
+- **Statistical significance** · Conditional review of selected examples by one model in separate calls.. Three of five selected orders and two of five shifts drew two accounts of a changed relationship. The short Persian opening also did. All sixteen responses to eight constructed checks were as expected.
+- **Previously known?** The review restored the complete local source and did not replace standalone scores.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.
+
+### [Does the numerical position alone produce both readability and a changed relationship?](https://github.com/empyrien/wordofgod/blob/0996d3696f6adfb94f7004743190496654807054/research/selection-patterns/placements.md)
+
+- **Other placements passed in every example.** Move the third cut through every interior position without changing its width. Restore that cut alone for the comparison.
+- **Statistical significance** · Five preselected passages and correlated alternatives. No claim of statistical independence.. Two of five numerical locations and seven of 27 others passed both requirements. Each Arabic passage of Bahá’u’lláh had three successful locations.
+- **Previously known?** The test controls the size of the omission and everything outside it.. Codex and Claude Code sessions reporting Opus 5.6, December 2026. Model readings are provisional.

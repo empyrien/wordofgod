@@ -8,6 +8,8 @@ We study how letters, numbers and visual arrangements work in the Arabic and Per
 
 Choose a procedure that could generate language even when the inputs look ordinary. A conspicuous pattern can suggest an idea, but you do not need one. [Try different mechanisms](READING.md#why-start-with-a-procedure) and keep any wording used to invent a method out of its confirmation test.
 
+**From a readable edit to its numbers.** [Trace a choice of words into the Báb’s Writings](research/selection-patterns/README.md), compare [all five ways to move one cut](research/selection-patterns/placements.md), or [make the interactive guide and unscored reading sheets](research/selection-patterns/replay.md#read-it-yourself). The first question is whether the numbers distinguish a good reading. The next is whether they keep it going.
+
 **Short Arabic and Persian readings.** [Follow the eight searches](research/short-readings/README.md) after five abjad values and three kinds of written mark. See why two promising openings lost their advantage on [the next four pieces](research/short-readings/README.md#four-more-pieces). [Prepare an independent reading](research/short-readings/replay.md#arrange-a-human-reading) of the short selections or the earlier Arabic prayers.
 
 **Recent language studies · 28 December.** [What came from the numbers?](research/two-openings/README.md) Follow one prayer through three Tablets, [check the photographs behind a repeated reply](research/two-openings/arabic.md) or [read what changes in different copies](research/two-openings/witnesses.md). The [Persian comparison](research/two-openings/persian.md) tests how many alternative endings also make sense. [Reproduce the searches and check the ratings](research/two-openings/replay.md).
