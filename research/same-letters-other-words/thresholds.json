@@ -1,0 +1,121 @@
+{
+ "P": {
+  "control_best": {
+   "across": 0,
+   "within": 0
+  },
+  "threshold": {
+   "across": 8.0,
+   "within": 8.0
+  },
+  "power_across": {
+   "10": 0.24,
+   "12": 0.465,
+   "16": 0.835,
+   "20": 0.94,
+   "25": 0.995
+  }
+ },
+ "Q1": {
+  "control_best": {
+   "across": 0,
+   "within": 0
+  },
+  "threshold": {
+   "across": 8.0,
+   "within": 8.0
+  },
+  "power_across": {
+   "10": 0.215,
+   "12": 0.395,
+   "16": 0.785,
+   "20": 0.92,
+   "25": 0.97
+  }
+ },
+ "Q2": {
+  "control_best": {
+   "across": 0,
+   "within": 0
+  },
+  "threshold": {
+   "across": 8.0,
+   "within": 8.0
+  },
+  "power_across": {
+   "10": 0.265,
+   "12": 0.505,
+   "16": 0.81,
+   "20": 0.955,
+   "25": 0.995
+  }
+ },
+ "R1": {
+  "control_best": {
+   "across": 0,
+   "within": 0
+  },
+  "threshold": {
+   "across": 8.0,
+   "within": 8.0
+  },
+  "power_across": {
+   "10": 0.405,
+   "12": 0.65,
+   "16": 0.885,
+   "20": 0.98,
+   "25": 1.0
+  }
+ },
+ "R2": {
+  "control_best": {
+   "across": 0,
+   "within": 0
+  },
+  "threshold": {
+   "across": 8.0,
+   "within": 8.0
+  },
+  "power_across": {
+   "10": 0.545,
+   "12": 0.775,
+   "16": 0.945,
+   "20": 0.985,
+   "25": 1.0
+  }
+ },
+ "S1": {
+  "control_best": {
+   "across": 29.439,
+   "within": 38.923
+  },
+  "threshold": {
+   "across": 29.439,
+   "within": 38.923
+  },
+  "power_across": {
+   "10": 0.175,
+   "12": 0.48,
+   "16": 0.91,
+   "20": 0.995,
+   "25": 1.0
+  }
+ },
+ "S2": {
+  "control_best": {
+   "across": 28.365,
+   "within": 28.365
+  },
+  "threshold": {
+   "across": 28.365,
+   "within": 28.365
+  },
+  "power_across": {
+   "10": 0.25,
+   "12": 0.615,
+   "16": 0.935,
+   "20": 0.995,
+   "25": 0.995
+  }
+ }
+}

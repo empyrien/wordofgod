@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**281 series · 1,766 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**283 series · 1,774 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 213 |
-| No reliable support | 543 |
-| Inconclusive | 252 |
-| Could not test | 94 |
+| Exact prediction missed | 214 |
+| No reliable support | 544 |
+| Inconclusive | 253 |
+| Could not test | 95 |
 | Reported only | 5 |
-| Observed | 659 |
+| Observed | 663 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -77,6 +77,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [277](../test-register.md#the-six-words-in-the-moses-passage) | 10 | The three verbs can read together, although the middle object in context is My Beauty. Seventeen of sixty orders received unanimous sentence judgments and the next six words broke the reading. | [277.1](https://github.com/empyrien/wordofgod/blob/f20139a94d513780b6fa9a4d549db4e8d64cd8c2/research/number-readings/moses.md) |
 | [279](../test-register.md#choosing-arabic-and-persian-phrases-before-looking-for-their-distances) | 7 | Of 72 chosen openings, 26 occurred among consecutive letters. None of the 2,118 twelve-step extensions passed the first shared test. One Persian recheck passed and then broke. | [279.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/first.md) |
 | [281](../test-register.md#when-a-whole-list-determines-both-ends) | 6 | One of 344 new readings and two reversals passed the first check. A Persian fragment is grammatical in isolation. All 120 arrangements of its five terms give the same last word. | [281.1](https://github.com/empyrien/wordofgod/blob/81f09e5a64ea2d2e895ac53d67bb4a9e1df3ee8f/research/number-readings/lists.md) |
+| [283](../test-register.md#do-two-passages-carry-the-same-letters-in-different-words) | 1 | Every shared series of letters is an alphabet, the month names or the list of 361 names. | [283.1](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/README.md#the-letter-search) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -233,6 +234,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [265](../test-register.md#when-parallel-wording-predicts-a-missing-phrase) | 3 | Browne’s 1892 transcription matches the predicted two words in paragraph 12. In paragraph 9 a different witness expands the short clause with a different repeated expression. | [265.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/the-third-clause/README.md) |
 | [271](../test-register.md#two-dialogues-and-two-titles) | 3 | Only the two known place dialogues pass the complete question-and-reply and sensory continuation checks. Only the known reversed title pair survives the title search. | [271.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) |
 | [272](../test-register.md#the-missing-nineteenth-name) | 2 | Princeton includes the predicted nineteenth name. Berlin lacks it and has a different, possibly canceled entry. | [272.2](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) |
+| [282](../test-register.md#where-the-missing-gates-of-the-book-of-names-went) | 7 | Copies compared here are empty at the same ten gates. Units XII–XVIII are reported in a St Petersburg manuscript that still needs to be read. | [282.1](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md) |
 
 ## How well do the tests recognize real or planted text?
 
