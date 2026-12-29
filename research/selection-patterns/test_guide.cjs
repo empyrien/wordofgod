@@ -91,6 +91,14 @@ for (let group of ["opening", "five", "rearranged"]) {
       );
       if (full) assert(cur.grade);
       if (cur.grade) assert(l("readingid").textContent.includes(cur.grade[2]));
+      assert.equal(!l("pairproof").hidden, group === "opening");
+      if (group === "opening") {
+        const info = state.data.opportunities[o.value + (cur.mode === "other" ? "-alt" : "")];
+        assert(info);
+        assert.equal(!l("pairlink").hidden, !!info.forced);
+        if (info.forced) assert(l("pairlink").href.includes(info.pin));
+        assert(allText(l("chancefact")).length > 50);
+      }
       assert.equal(l("site").children.length, cur.addresses.length);
       assert.equal(l("math").children.length, cur.steps.length);
       assert.equal(l("where").hidden, !cur.addresses.length);

@@ -18,7 +18,9 @@ diff -rq "$D/data" "$OUT/run/data"
 printf '%s\n' "$OUT"
 ```
 
-Expect 28 small tests and 322 matching tables. A fresh output directory is required. [Reproduce](reproduce.py) copies 94 observation tables before regenerating the rest. It compares both the names and the exact bytes. [Verify](verify.py) checks displayed words, addresses, separate packet assignments, duplicate observations, recorded scores and reconstructed prompt digests. A saved assessment is an input. The script cannot reproduce a judgment from the passage or read a photograph. The manuscript observations are documented separately in [copies](copies.md), [the date](prefix.md), [the prayer](seven.md), [two copies of Gems](anchored.md) and [the address to Moses](rearranged.md).
+Expect 28 small tests and 323 matching tables. A fresh output directory is required. [Reproduce](reproduce.py) copies 94 observation tables before regenerating the rest. It compares both the names and the exact bytes. [Verify](verify.py) checks displayed words, addresses, separate packet assignments, duplicate observations, recorded scores and reconstructed prompt digests. A saved assessment is an input. The script cannot reproduce a judgment from the passage or read a photograph. The manuscript observations are documented separately in [copies](copies.md), [the date](prefix.md), [the prayer](seven.md), [two copies of Gems](anchored.md) and [the address to Moses](rearranged.md).
+
+[The pair audit](pair-audit.md) is the final calculation. It uses the saved judgments and the same 1,555,484 word windows as the first comparison. It adds no model calls.
 
 ## Read it yourself
 

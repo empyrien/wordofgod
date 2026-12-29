@@ -51,6 +51,8 @@ The two halves are samples from the same protocol and share the source collectio
 
 **How could controls have a positive difference?** Common adjacent words, and the lengths or skips an editor tends to choose, can make some combinations easier to find. For each work and each normalized middle word, exchange right neighbors among triples. This keeps both adjacent-pair frequency tables and the number of opportunities. It need not correspond to a possible complete book. Paragraph style or a recurrent longer formula can still matter. Of 999 rearrangements, 301 equalled or exceeded the observed combined difference. Including the observation gives 302/1,000. The result concerns this model of ordinary co-occurrence. It gives no probability that a further message exists. [Code](conditional.py) · [Tests](data/order-test.csv) · [All draws](data/order-draws.csv)
 
+A [direct count of what the control leaves free](pair-audit.md) shows that 39 of 63 matches survive **every** permitted exchange. The expected count among the 88 is 61.75. The arithmetic is simple enough to check in three lines of the Báb’s text.
+
 ## Let the numbers choose the next words
 
 In each of the 26 paragraphs with an approved match, take one edit and one location by the fixed draw. The source ran out twice, at T17 and T19. Keep both as stops. In each remaining case read the next three instructions, then three more without resetting. Every full route adds 13–39 selected words beyond the editor's view. No reader was asked to name an expected word.

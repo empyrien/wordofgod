@@ -322,6 +322,38 @@ def generate(raw, out, partial=False):
                     indices=[x - start for x in pos], grade=audit(stage, item, arm, pos)
                 )
         transfer[para] = dict(words=src["BH00199"][2][start : start + 99], rows=rows)
+    opportunities = {}
+    for r in table(out, "pair-audit"):
+        key = r["item"] + ("-alt" if r["side"] == "alternative" else "")
+        assert key not in opportunities
+        m = {
+            k: int(r[k] or 0)
+            for k in (
+                "hits",
+                "forced",
+                "forced_others",
+                "others",
+                "n",
+                "left",
+                "right",
+                "paragraph",
+                "start",
+            )
+        }
+        assert bool(m["forced"]) == (m["left"] + m["right"] > m["n"])
+        opportunities[key] = {**m, "pin": r["pin"], "chance": float(r["chance"])}
+    assert len(opportunities) == 382
+    for story in stories:
+        if story["group"] == "opening":
+            for r in story["rows"]:
+                if r["mode"] in ("opening", "other"):
+                    k = story["item"] + ("-alt" if r["mode"] == "other" else "")
+                    proof = opportunities[k]
+                    assert len(r["addresses"]) == proof["hits"]
+                    if proof["forced"]:
+                        assert [proof["pin"], proof["paragraph"], proof["start"]] in [
+                            a[:3] for a in r["addresses"]
+                        ]
     repeated = {}
     if not partial or (out / "neutral-review.csv").exists():
         for row in table(out, "neutral-review"):
@@ -333,6 +365,7 @@ def generate(raw, out, partial=False):
         placement=placement_details(src, out, v, grades),
         jacob=revised_versions(src, out, partial),
         repeated=repeated,
+        opportunities=opportunities,
         stories=stories,
         blocks=blocks,
         birds=birds,

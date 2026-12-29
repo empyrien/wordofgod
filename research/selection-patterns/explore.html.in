@@ -115,7 +115,14 @@ footer{border-top:1px solid var(--line);margin-top:35px;padding-top:20px}
 <div id="where"><label><span class="small">Source in the Báb’s Writings</span><select id="site"></select><a target="_blank" rel="noreferrer" id="source">Open record ↗</a></label></div>
 <section class="panel"><table class="table" aria-label="Numbers required for each phrase"><thead><tr>
 <th>Word</th><th>Abjad</th><th>Skip</th><th>Keep</th><th>Positions</th></tr></thead><tbody id="math"></tbody></table>
-<p class="small" id="arithmetic"></p></section>
+<p class="small" id="arithmetic"></p>
+<details id="pairproof">
+<summary>How often would this opening match?</summary>
+<p>Keep each pair of neighboring words in the Báb’s text equally frequent. For every occurrence of the same middle word in a work, exchange only the neighbors on its right. We count three-word windows and never require the exchanges to form a readable book.</p>
+<p id="chancefact" aria-live="polite"></p>
+<p class="small" id="pairother"></p><a class="small" id="pairlink" target="_blank" rel="noreferrer"></a>
+<p class="small">This concerns the first three instructions only. It does not measure the chance of finding a hidden message. Of 63 readable edits that matched, 39 had to match under this particular comparison.</p>
+</details></section>
 <section id="jacob" hidden>
 <h2>What happened to the word “to”?</h2>
 <p>In the original, the “to” is joined to Abraham’s name. The selection leaves out that word and the name Isaac, then goes straight from “I appeared” to “Jacob.” Both first readings supplied “to” in English. A familiar story can help a reader bridge a gap.</p>
@@ -504,9 +511,10 @@ function showJacob() {
     field.replaceChildren();
     for (const [j, w] of words.entries()) {
       const n = positions[j],
-        shade = how === "main"
-          ? [30, 35, 46].includes(n)
-          : [8, 9, 31, 35, 40, 41, ...(m === "brl" ? [45, 46] : [46, 47])].includes(n);
+        shade =
+          how === "main"
+            ? [30, 35, 46].includes(n)
+            : [8, 9, 31, 35, 40, 41, ...(m === "brl" ? [45, 46] : [46, 47])].includes(n);
       field.append(element(shade ? "mark" : "span", w + " ", shade ? "kept" : ""));
     }
     put(
@@ -518,7 +526,9 @@ function showJacob() {
     "jacnote",
     how === "main"
       ? "The Library prints two words together at 40. The negation is now word 45. Our last opening span begins at 46 in both editions, so only the inventory keeps it."
-      : length === "5" ? "Each excerpt starts at word 3. Both contain the same change of person. The names occur a few words beyond this length." : "In the continuous text Abraham’s name carries the preposition that also governs Isaac and Jacob.",
+      : length === "5"
+        ? "Each excerpt starts at word 3. Both contain the same change of person. The names occur a few words beyond this length."
+        : "In the continuous text Abraham’s name carries the preposition that also governs Isaac and Jacob.",
   );
 }
 by("comparejac").onchange = showJacob;
@@ -661,11 +671,56 @@ function view() {
           " other orders of these amounts also occur. " +
           (rec.chosen ? "The first location below was selected by a fixed draw." : ""),
   );
+  showPair();
   by("where").hidden = !amount;
   by("site").replaceChildren();
   shown.addresses.forEach(([pin, p, start], k) => option("site", pin + " ¶" + p + " · word " + start, k));
   if (amount) by("site").value = "0";
   numericTable();
+}
+function showPair() {
+  const stat = data.opportunities[id + (mode === "other" ? "-alt" : "")];
+  by("pairproof").hidden = !stat;
+  if (!stat) return;
+  const prob =
+    stat.chance === 0
+      ? "0%"
+      : stat.chance < 0.0001
+        ? "less than 0.01%"
+        : stat.chance > 0.99999
+          ? "over 99.999%"
+          : (stat.chance * 100).toFixed(3) + "%";
+  by("pairlink").hidden = !stat.forced;
+  if (stat.forced) {
+    const claim =
+      stat.n === 1
+        ? "The middle word appears only once in an eligible window of this work. Its neighbors cannot move."
+        : "Among " +
+          stat.n +
+          " such windows in one work, " +
+          stat.left +
+          " have the required left value and " +
+          stat.right +
+          " have the required right value. The two sets have to overlap.";
+    put("chancefact", "A match is guaranteed somewhere under these exchanges. " + claim);
+    put("pairlink", "See why at " + stat.pin + " ¶" + stat.paragraph + " · word " + stat.start + " ↗");
+    by("pairlink").href = sourceURL(stat.pin, stat.paragraph);
+  } else {
+    put(
+      "chancefact",
+      "Under these exchanges, the chance that this order occurs somewhere is " +
+        prob +
+        "." +
+        (stat.hits ? " It occurs in the actual text." : " It has no match in the actual text."),
+    );
+  }
+  put(
+    "pairother",
+    stat.forced_others +
+      " of " +
+      stat.others +
+      " other orders are guaranteed to occur somewhere. A guaranteed match can be at a different location from the drawn one.",
+  );
 }
 function list(prefer) {
   const entries = data.stories.filter((r) => r.group === group);

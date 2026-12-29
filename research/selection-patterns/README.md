@@ -2,7 +2,7 @@
 
 **The strongest example changes the object of an Arabic verb. The strongest test of the method found no reliable preference for good readings.** We could reproduce many edits numerically. We could also reproduce almost as many less readable versions. Nothing in these studies warrants treating an experimental reading as a new teaching or as the words of an Author.
 
-[Start with an actual change in meaning](birds.md) 路 [Work through a match by hand](openings.md) 路 [Repeat the work or contribute a reading](replay.md)
+[Start with an actual change in meaning](birds.md) 路 [Work through a match by hand](openings.md) 路 [Why 39 matches were guaranteed](pair-audit.md) 路 [Repeat the work or contribute a reading](replay.md)
 
 ## Start with the words
 
@@ -11,7 +11,7 @@ We gave an editor the beginnings of Arabic and Persian paragraphs by Bah谩鈥檜鈥
 | Question | What happened |
 |---|---|
 | [Can an editor make readable selections?](openings.md) | Separate calls accepted 88 of 191 three-part edits and 19 of 191 rearrangements. |
-| [Does the arithmetic distinguish those edits?](openings.md#isolate-the-readable-choices) | 63 of the 88 had a match. So did 60 of their paired alternatives. None of the 63 was the only matching order. The primary comparison against all orders gave p = .302. |
+| [Does the arithmetic distinguish those edits?](openings.md#isolate-the-readable-choices) | 63 of the 88 had a match. So did 60 of their paired alternatives. For every one of these 63 there were at least two other orders guaranteed to match under the adjacent-pair comparison. The primary comparison against all orders gave p = .302. |
 | [Can the numbers carry on?](openings.md#let-the-numbers-choose-the-next-words) | 26 paragraphs qualified. Two sources ran out. Of 24 continuations, one passed after three further instructions and none after six. Appending ordinary prose to the same openings passed at both lengths in 19 of 24. |
 | [What was the one?](seven.md) | A Persian selection on impermanence and service held together for 38 words. All three orders of the new gaps worked. The longer reading lost the rejection of strife and broke a condition. |
 | [Could another source location work better?](openings.md) | Of 230 exact addresses, 215 could continue for three steps. None of the four highest-ranked examples by sample and language passed. The best score was ordinary after allowing a full search in each comparison. |
