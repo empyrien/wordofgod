@@ -80,6 +80,25 @@ The question is whether a reader can recover a previously unreported, intelligib
 
 **Infrastructure for reading actual words.** Record each word’s original spelling, page, polygon coordinates, image dimensions, orientation, ring or chamber, and the reader’s uncertainty. Keep connections between words as a separate proposed reading order. Two readers should be able to locate a word on the source and reconstruct a complete ordinary inscription before a new path is attempted. An instruction on a ring that specifies a starting point and direction could motivate a prospective test on a second ring. Register the path and endpoint before reading it, and retain gaps. Cambridge B.6 is a print incorporating attributed handwriting; identify the particular object and image in each record. [Circle methods and witness](geometry/circle/README.md) · [Star methods and witness](geometry/manuscript/README.md)
 
+### Could a sign change which line we read next?
+
+**Untested idea.** A mark on a circular talisman or a word in a short passage might tell a reader when to swap two lines or rotate several. Would the Arabic or Persian words read along that route express a connected thought, even part of a longer sentence?
+
+In [two circular designs](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/circles.md), nineteen signs retain their order while the letters beside them change. They may simply mark positions. The idea of treating signs as instructions comes from an [outside analogy](https://x.com/algxtradingx/status/2138461279912333345). In a [proposed reading of Greek ritual names](https://x.com/algxtradingx/status/2138189694735458621/photo/3), some vowels move whole lists. The author shows how [different sequences of moves can end in the same order](https://x.com/algxtradingx/status/2138459459257327716/photo/8). Whether any mark in the circles directs a change of line remains unknown.
+
+**Why timing matters.** Imagine two lines of words, A and B, with A first. At each mark, keep the lines in place or swap them, then read the next unused word of the first line. When you return to a line, pick up where you left off.
+
+| Illustrative instructions | Words read in order | Final order of lines |
+|---|---|---|
+| Swap, swap, keep | B₁ A₁ A₂ | A B |
+| Keep, swap, swap | A₁ B₁ A₂ | A B |
+
+Both routes use the same words and finish in the same arrangement. Reading between moves is what makes the two orders distinguishable.
+
+**The missing clue** is an independent reason in the text or manuscript to choose particular lines and assign an action to a sign. A future test would fix those choices, the start, direction, timing and stopping rule before inspecting any output. Preserve the complete sequence and its source positions.
+
+Give readers the original words alone. Mix in other routes like the pair above, shuffled words and ordinary prose, with all labels hidden. Can readers explain the same thought across the joins? Record where the sense breaks. If other routes read just as well or the unchanged rule fails on an unseen continuation, the proposed instructions remain unsupported.
+
 ## 5. Read the words that change in Qur’ánic allusions
 
 **Candidate route to a sentence.** Local word alignment can locate a short Qur’ánic passage inside a longer Arabic passage even when the surrounding prose differs. On a development sample, fix the two editions, normalization, match and gap scores, threshold, treatment of repeated phrases, and how tied alignments are resolved. Keep the reported comparisons to Qur’án 17:42 and 48:23 in the Báb’s commentary, and to 44:5 in the *Aqdas*, in the development sample. Each still needs an exact passage citation and a comparison of both originals. The historical starting point is the Báb’s documented engagement with Qur’ánic phrasing. [Lawson’s textual study](https://bahai-library.com/pdf/l/lawson_interpretation_revelation.pdf) · [A manuscript of the Báb’s commentary](https://afnanlibrary.org/qayyum-al-asma/)
